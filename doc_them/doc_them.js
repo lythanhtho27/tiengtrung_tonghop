@@ -1,10 +1,15 @@
 /* ==========================================================================
    DOC_THEM.JS — Trang "Đọc thêm"
-   - Tab Thư viện: tài liệu theo loại (doc_data.js, window.DOC_LIBRARY.texts, trường "kind"; thiếu = article):
+   - Dữ liệu tách nhỏ (sinh bởi tools/build_doc_them.py): doc_index.js (window.DOC_INDEX: mục lục mọi bài, có "w" để tính % từ đã biết),
+     doc_exams.js (window.DOC_EXAMS), texts/<g>.js (nội dung bài, nạp lười khi mở: ensureText / libDoc), world_data.js (tab Thế giới, nạp lười)
+   - Tab Thư viện: tài liệu theo loại (window.DOC_INDEX, trường "kind"; thiếu = article):
        📄 article (bài đọc) · 📚 series (truyện dài: series, series_title(_vi), chapter — gom thành bộ truyện)
        💬 dialogue (hội thoại: speakers, scene_vi, mỗi đoạn "Tên：lời") · 🏮 chengyu (thành ngữ: idiom {hz, py, hv, meaning, usage, examples})
      lọc theo loại + cấp HSK + ô tìm kiếm (tiêu đề TQ/Việt, chủ đề)
-   - Tab Luyện thi HSK: đề đọc kiểu HSK (DOC_LIBRARY.exams: sections xuanci / paixu / yuedu), bấm giờ, chấm điểm, xem lại
+   - Tab Luyện thi HSK: đề đọc kiểu HSK (DOC_EXAMS: sections xuanci / paixu / yuedu), bấm giờ, chấm điểm, xem lại
+   - Tab Thế giới Lục Lâm: nhân vật / địa danh / các bộ truyện furry (window.DOC_WORLD), chỉ hiện phần người học đã đọc tới
+   - Trình đọc truyện dài: khối "📜 Chuyện kỳ trước" (recap của các chương trước + manh mối đã biết)
+   - Tô "từ đang ôn" (có thẻ SRS ở trang khác, iv < REVIEW_IV ngày): settings.rv, dòng #doc-rv liệt kê các từ đó
    - Tab Bài của tôi: người học tự dán bài, pinyin sinh bằng HocLookup.pinyinOf
    - Tab Bài khóa đã học: bài khóa Boya của các bài đã mở (nạp lười ../boya_learning/boya_data.js)
    - Trình đọc chung: pinyin, cỡ chữ, tô từ chưa học, bản dịch, chạm để tra (shared/lookup.js),
@@ -33,8 +38,8 @@
     var CPM_WORDS = 150;                       // tốc độ ước tính để tính phút đọc
     var HAN = /[㐀-鿿]/;
     var HAN_G = /[㐀-鿿]/g;
-    var LIB = (window.DOC_LIBRARY && window.DOC_LIBRARY.texts) || [];
-    var EXAMS = (window.DOC_LIBRARY && window.DOC_LIBRARY.exams) || [];
+    var LIB = window.DOC_INDEX || [];          // mục lục; nội dung (paragraphs, pinyin, translations, questions, beyond, recap) gắn vào khi nạp
+    var EXAMS = window.DOC_EXAMS || [];
     var BOOK_NAMES = { tc1: "Chuẩn Trung cấp 1", tc2: "Chuẩn Trung cấp 2", tc3: "Trung cấp 1", tc4: "Trung cấp 2", gc1: "Cao cấp 1", gc2: "Cao cấp 2", gc3: "Cao cấp 3" };
     var BOOK_ORDER = ["tc1", "tc2", "tc3", "tc4", "gc1", "gc2", "gc3"];
 
@@ -60,6 +65,29 @@
             document.head.appendChild(s);
         });
     }
+    // Nội dung bài nằm ở texts/<g>.js (mỗi bộ truyện / mỗi loại-cấp một file), chỉ nạp khi mở bài
+    var textLoads = {};
+    function ensureText(t) {
+        if (!t) return Promise.resolve(false);
+        if (t.paragraphs) return Promise.resolve(true);
+        function take() {
+            var d = window.DOC_TEXTS && window.DOC_TEXTS[t.id];
+            if (d) Object.assign(t, d);
+            return !!d;
+        }
+        if (take()) return Promise.resolve(true);
+        var g = t.g || "";
+        if (!textLoads[g]) textLoads[g] = loadScript("texts/" + g + ".js");
+        return textLoads[g].then(function (ok) { if (!ok) delete textLoads[g]; return take(); });
+    }
+    // Mở bài thư viện sau khi đã nạp nội dung: cb(doc)
+    function libDoc(t, cb) {
+        if (!t) return;
+        ensureText(t).then(function (ok) {
+            if (ok) cb(docFromLib(t));
+            else toast("Không tải được nội dung bài (texts/" + (t.g || "?") + ".js).");
+        });
+    }
     var toastTimer;
     function toast(msg) {
         var t = $("toast");
@@ -69,7 +97,7 @@
     }
 
     // ====================================================================== Trạng thái
-    var DEFAULT_SETTINGS = { tab: "lib", kind: "all", level: 0, examLv: 0, examPy: false, py: true, pyNew: false, size: 22, hl: false, tr: "para", lookup: true, rate: 0.9, autoHide: true, comic: false, comicLayout: "grid", comicUseAI: true, cmOpen: true };
+    var DEFAULT_SETTINGS = { tab: "lib", kind: "all", level: 0, examLv: 0, examPy: false, py: true, pyNew: false, size: 22, hl: false, rv: true, tr: "para", lookup: true, rate: 0.9, autoHide: true, comic: false, comicLayout: "grid", comicUseAI: true, cmOpen: true };
     var S = (function () {
         var v = readJSON(KEY, null) || {};
         return {
@@ -144,10 +172,18 @@
     var known = null;        // Set các từ đã học
     var knownChars = null;   // Set các chữ xuất hiện trong từ đã học
     var knownVer = 0;        // tăng mỗi lần dựng lại, để bỏ bộ nhớ đệm % biết
-    function addKnown(set, raw) {
+    // "Từ đang ôn": có thẻ SRS (ở bất kỳ trang nào) mà khoảng ôn còn < REVIEW_IV ngày → tô riêng khi đọc
+    var REVIEW_IV = 21;
+    var reviewing = null;    // Map từ -> { iv, due } (lấy thẻ "non" nhất nếu từ có ở nhiều nguồn)
+    function addKnown(set, raw, card) {
         String(raw || "").split(/[\/、,，;；|\s]+/).forEach(function (p) {
             var w = cleanHz(p).replace(/[^㐀-鿿]/g, "");
-            if (w) set.add(w);
+            if (!w) return;
+            set.add(w);
+            if (card && reviewing && (card.iv || 0) < REVIEW_IV) {
+                var o = reviewing.get(w);
+                if (!o || (card.iv || 0) < o.iv) reviewing.set(w, { iv: card.iv || 0, due: card.due || 0 });
+            }
         });
     }
     function boyaIds() {
@@ -159,13 +195,17 @@
     }
     function buildKnown() {
         var set = new Set();
+        reviewing = new Map();
         var hs = readJSON("hsk_lotrinh_v1", {}) || {};
-        Object.keys(hs.srs || {}).forEach(function (id) { addKnown(set, id.slice(id.indexOf("-") + 1)); });
+        Object.keys(hs.srs || {}).forEach(function (id) { addKnown(set, id.slice(id.indexOf("-") + 1), hs.srs[id]); });
         var wl = readJSON("hsk_wl_srs_v3", {}) || {};
-        Object.keys(wl).forEach(function (id) { if (wl[id] && wl[id].hz) addKnown(set, wl[id].hz); });
-        if (window.HocMyWords) HocMyWords.all().forEach(function (e) { addKnown(set, e.hz); });
+        Object.keys(wl).forEach(function (id) { if (wl[id] && wl[id].hz) addKnown(set, wl[id].hz, wl[id]); });
+        if (window.HocMyWords) HocMyWords.all().forEach(function (e) { addKnown(set, e.hz, e.card); });
         var LT = window.LT_DATA;
-        if (LT && LT.words) boyaIds().forEach(function (id) { var w = LT.words[id]; if (w) addKnown(set, w[0]); });
+        if (LT && LT.words) {
+            var bsrs = (readJSON("boya_learning_progress_v2", {}) || {}).srs || {}, tv = readJSON("boya_tv_srs", {}) || {};
+            boyaIds().forEach(function (id) { var w = LT.words[id]; if (w) addKnown(set, w[0], bsrs[id] || tv[id]); });
+        }
         var chars = new Set();
         set.forEach(function (w) { for (var i = 0; i < w.length; i++) chars.add(w[i]); });
         known = set; knownChars = chars; knownVer++;
@@ -187,6 +227,8 @@
     // % chữ Hán thuộc từ đã biết (tách từ bằng từ điển)
     var knownCache = {};
     var segCache = {};       // key -> các từ chữ Hán đã tách (không phụ thuộc tập từ đã học, nên giữ qua các lần dựng lại)
+    // Bài thư viện: mục lục đã có sẵn danh sách từ "w" (tách giống HocLookup.segment, mỗi từ một lần) → khỏi cần nội dung bài
+    LIB.forEach(function (t) { if (t.w) segCache["lib:" + t.id] = t.w.split(" ").filter(function (x) { return HAN.test(x); }); });
     function segOf(key, paras) {
         if (!segCache[key]) {
             var arr = [];
@@ -213,7 +255,7 @@
     }
 
     // ====================================================================== Tab
-    var TABS = ["lib", "mine", "boya", "exam"];
+    var TABS = ["lib", "mine", "boya", "exam", "world"];
     function setTab(tab) {
         if (TABS.indexOf(tab) < 0) tab = "lib";
         S.settings.tab = tab; save();
@@ -222,6 +264,7 @@
         if (tab === "lib") renderLib();
         else if (tab === "mine") renderMine();
         else if (tab === "exam") renderExamList();
+        else if (tab === "world") renderWorld();
         else renderBoya();
     }
 
@@ -402,7 +445,7 @@
         var list = fitCands().filter(function (t) { return !segCache["lib:" + t.id]; }), i = 0;
         function step() {
             var end = Math.min(list.length, i + 12);
-            for (; i < end; i++) segOf("lib:" + list[i].id, list[i].paragraphs);
+            for (; i < end; i++) segOf("lib:" + list[i].id, list[i].paragraphs || []);
             if (i < list.length) { setTimeout(step, 0); return; }
             fitWarming = false;
             if (!$("list-view").hidden && S.settings.tab === "lib") renderForYou();
@@ -464,7 +507,7 @@
             return;
         }
         var t = libById(id);
-        if (t) { open(docFromLib(t)); return; }
+        if (t) { libDoc(t, open); return; }
         var m = mineById(id);
         if (m) open(docFromMine(m));
     }
@@ -517,7 +560,7 @@
             '<div class="tc-top"><span class="lv lv-' + t.level + '">HSK ' + t.level + "</span>" + (inSeries ? "" : kindBadge(k)) +
             (hasAI ? '<span class="kd kd-ai">✨ Tranh AI</span>' : isH4 ? '<span class="kd kd-comic">🎨 Truyện tranh</span>' : "") +
             (t.topic ? '<span class="topic">' + esc(t.topic) + "</span>" : "") + readBadge(t.id) + "</div>" + body +
-            '<div class="tc-meta">' + metaBits(t.id, t.chars || hanCount(t.paragraphs.join(""))) + "</div>" +
+            '<div class="tc-meta">' + metaBits(t.id, t.chars || 0) + "</div>" +
             '<div data-known="' + esc(t.id) + '">' + knownHTML(knownPct("lib:" + t.id, t.paragraphs)) + "</div>" +
             (isH4 ? '<div class="tc-actions"><button type="button" class="btn btn-sm cm-open-btn" data-comic-id="' + esc(t.id) + '">🎨 Đọc truyện tranh</button></div>' : "") +
             "</div>";
@@ -532,7 +575,7 @@
         return '<button class="btn btn-sm" data-id="' + esc(first.id) + '">🔁 Đọc lại từ chương 1</button>';
     }
     function seriesCard(s) {
-        var N = s.chapters.length, d = seriesDoneN(s), chars = s.chapters.reduce(function (a, c) { return a + (c.chars || hanCount(c.paragraphs.join(""))); }, 0);
+        var N = s.chapters.length, d = seriesDoneN(s), chars = s.chapters.reduce(function (a, c) { return a + (c.chars || 0); }, 0);
         var dueN = s.chapters.filter(function (c) { return isRereadDue(c.id); }).length;
         var isH4 = s.level >= 4, hasAI = s.chapters.some(function (c) { return window.HocComicArt && HocComicArt.hasAI(c.id); });
         var targetCh = seriesNext(s) || s.chapters[0];
@@ -564,7 +607,7 @@
         document.querySelectorAll("[data-known]").forEach(function (el) {
             var id = el.getAttribute("data-known"), isMine = !!mineById(id), paras = null;
             if (isMine) paras = splitParas(mineById(id).text);
-            else { var t = libById(id); paras = t ? t.paragraphs : null; }
+            else { var t = libById(id); paras = t ? t.paragraphs || [] : null; }   // bài thư viện: % biết lấy từ mục lục (segCache)
             if (paras) el.innerHTML = knownHTML(knownPct((isMine ? "mine:" : "lib:") + id, paras));
         });
         if (!$("list-view").hidden && S.settings.tab === "lib") renderForYou();
@@ -895,6 +938,7 @@
             : "";
         $("doc-sernav").innerHTML = seriesNavHTML();
         $("doc-sernav").hidden = !d.series;
+        renderRecap();
         renderDlgBar();
         renderIdiom();
         renderBeyond();
@@ -994,8 +1038,43 @@
     }
     function gotoLib(id) {
         var t = libById(id); if (!t) return;
-        openDoc(docFromLib(t), false);
-        try { history.replaceState({ reader: 1 }, "", doc.url); } catch (er) {}
+        libDoc(t, function (d) {
+            openDoc(d, false);
+            try { history.replaceState({ reader: 1 }, "", doc.url); } catch (er) {}
+        });
+    }
+
+    // ---------------------------------------------------------------------- Truyện dài: "📜 Chuyện kỳ trước"
+    // recap của mỗi chương (texts/<bộ>.js, nguồn tools/doc_them_src/recap/sN.json): {zh, vi, clues:[{zh,vi}]}
+    // Chương k: tóm tắt chương k−1 (bấm "xem các chương trước" để hiện cả 1..k−1) + mọi manh mối của chương 1..k−1.
+    var recapAll = false;
+    function recapOf(c) { return c.recap || (window.DOC_TEXTS && DOC_TEXTS[c.id] && DOC_TEXTS[c.id].recap) || null; }
+    function recapHTML(zh) { return HocLookup.ready() ? HocLookup.rubyHTML(zh) : esc(zh); }
+    function renderRecap() {
+        var box = $("doc-recap"), s = doc && doc.series;
+        var prev = [];
+        if (s) for (var i = 0; i < s.chapters.length && s.chapters[i].id !== doc.id; i++) prev.push(s.chapters[i]);
+        var have = prev.filter(function (c) { return recapOf(c); });
+        if (!s || !prev.length || !have.length) { box.hidden = true; box.innerHTML = ""; recapAll = false; return; }
+        var last = prev[prev.length - 1], show = recapAll ? have : have.slice(-1);
+        var clues = [];
+        have.forEach(function (c) { (recapOf(c).clues || []).forEach(function (q) { clues.push({ ch: chapterNo(c), zh: q.zh, vi: q.vi }); }); });
+        var gap = S.read[last.id] && S.read[last.id].at ? Math.floor((Date.now() - S.read[last.id].at) / DAY) : null;
+        box.innerHTML = '<summary><span>📜 Chuyện kỳ trước' + (gap != null && gap >= 2 ? " <small>· bạn đọc chương " + chapterNo(last) + " cách đây " + gap + " ngày</small>" : "") + "</span></summary>" +
+            show.map(function (c) {
+                var R = recapOf(c);
+                return '<div class="rc-item"><div class="rc-ch">Chương ' + chapterNo(c) + " · " + esc(c.title) + "</div>" +
+                    '<div class="rc-zh cn" data-lk-text="' + esc(R.zh) + '">' + recapHTML(R.zh) + "</div>" +
+                    '<div class="rc-vi">' + esc(R.vi) + "</div></div>";
+            }).join("") +
+            (have.length > 1 ? '<button type="button" class="btn btn-sm" data-recap-more>' + (recapAll ? "Chỉ xem chương " + chapterNo(last) : "📖 Xem tóm tắt cả " + have.length + " chương trước") + "</button>" : "") +
+            (clues.length ? '<div class="rc-clues"><div class="rc-h">🔎 Manh mối đã biết (' + clues.length + ")</div><ol>" + clues.map(function (q) {
+                return '<li><span class="cn">' + esc(q.zh) + '</span> <span class="muted">— ' + esc(q.vi) + '</span> <small class="rc-cno">ch. ' + q.ch + "</small></li>";
+            }).join("") + "</ol></div>" : "");
+        box.open = S.settings.recapOpen !== false;
+        box.hidden = false;
+        // tóm tắt cũng chạm để tra như bài đọc (cần từ điển)
+        if (!HocLookup.ready()) HocLookup.loadDict(DICT_URL).then(function () { if (doc && doc.series === s && !box.hidden) renderRecap(); });
     }
 
     // ---------------------------------------------------------------------- Hội thoại: bảng vai + "Tôi đóng vai"
@@ -1134,15 +1213,19 @@
     // Tô các chữ thuộc từ chưa học + tính % biết của bài đang mở
     function markNew() {
         if (!doc || !known || !HocLookup.ready()) return;
-        var tot = 0, ok = 0;
+        var tot = 0, ok = 0, rv = {};
         document.querySelectorAll("#doc-body .ptext").forEach(function (el) {
             var text = el.getAttribute("data-lk-text") || "", pos = 0;
             HocLookup.segment(text).forEach(function (s) {
                 var len = s.t.length;
                 if (HAN.test(s.t)) {
-                    var kn = isKnownTok(s.t), n = hanCount(s.t);
+                    var kn = isKnownTok(s.t), n = hanCount(s.t), cls = !kn ? "nw" : reviewing && reviewing.has(s.t) ? "rv" : "";
                     tot += n; if (kn) ok += n;
-                    if (!kn) for (var i = pos; i < pos + len; i++) { var c = el.querySelector('.lk-c[data-i="' + i + '"]'); if (c) c.classList.add("nw"); }
+                    if (cls === "rv") rv[s.t] = (rv[s.t] || 0) + 1;
+                    if (cls) for (var i = pos; i < pos + len; i++) {
+                        var c = el.querySelector('.lk-c[data-i="' + i + '"]');
+                        if (c) { c.classList.add(cls); if (cls === "rv") c.setAttribute("data-rv", s.t); }
+                    }
                 }
                 pos += len;
             });
@@ -1150,7 +1233,38 @@
         $("doc-body").classList.add("nw-ready");       // pinyin "chỉ từ chưa học" dựa vào .nw nên chỉ bật sau khi đã tô
         var k = $("doc-known");
         if (k) k.textContent = tot ? "🧠 Biết " + Math.round(ok * 100 / tot) + "% từ" : "";
+        renderReviewLine(rv);
         renderActive();
+    }
+    // Dòng "🔁 Bài này có N từ bạn đang ôn": từ đến hạn hôm nay đứng trước; chạm một từ để nháy mọi chỗ nó xuất hiện
+    var RV_SHOW = 16;
+    function renderReviewLine(rv) {
+        var box = $("doc-rv"), words = Object.keys(rv || {});
+        if (!words.length) { box.hidden = true; box.innerHTML = ""; return; }
+        var now = Date.now(), D = window.HOC_DICT && HOC_DICT.w;
+        words.sort(function (a, b) {
+            var A = reviewing.get(a), B = reviewing.get(b), da = A.due && A.due <= now ? 0 : 1, db = B.due && B.due <= now ? 0 : 1;
+            return da - db || A.iv - B.iv || rv[b] - rv[a];
+        });
+        var dueN = words.filter(function (w) { var o = reviewing.get(w); return o.due && o.due <= now; }).length;
+        var on = S.settings.rv !== false;
+        box.hidden = false;
+        box.innerHTML = '<div class="rv-head"><span>🔁 Bài này có <b>' + words.length + "</b> từ bạn đang ôn" + (dueN ? " · <b>" + dueN + "</b> từ đến hạn hôm nay" : "") + "</span>" +
+            '<button type="button" class="btn btn-sm" data-rv-toggle>' + (on ? "Ẩn tô màu" : "🖍 Tô màu") + "</button></div>" +
+            '<div class="rv-words">' + words.slice(0, RV_SHOW).map(function (w) {
+                var o = reviewing.get(w), info = D && D[w], due = o.due && o.due <= now;
+                return '<button type="button" class="rv-w' + (due ? " due" : "") + '" data-rv-word="' + esc(w) + '" title="' + esc((info ? info[2] : "") + " · ôn lại sau " + o.iv + " ngày") + '">' +
+                    '<b class="cn">' + esc(w) + "</b>" + (rv[w] > 1 ? "<small>×" + rv[w] + "</small>" : "") + (due ? "<i>⏰</i>" : "") + "</button>";
+            }).join("") + (words.length > RV_SHOW ? '<span class="muted small">+' + (words.length - RV_SHOW) + " từ nữa</span>" : "") + "</div>" +
+            '<div class="muted small rv-hint">Gặp lại từ trong truyện là một lần ôn tự nhiên. Chạm một từ để xem nó nằm ở đâu.</div>';
+    }
+    function flashReviewWord(w) {
+        var els = [].slice.call(document.querySelectorAll('#doc-body .lk-c[data-rv="' + w.replace(/"/g, "") + '"]'));
+        if (!els.length) return;
+        document.querySelectorAll("#doc-body .lk-c.rv-hot").forEach(function (c) { c.classList.remove("rv-hot"); });
+        els.forEach(function (c) { c.classList.add("rv-hot"); });
+        els[0].scrollIntoView({ block: "center", behavior: "smooth" });
+        setTimeout(function () { els.forEach(function (c) { c.classList.remove("rv-hot"); }); }, 2600);
     }
 
     // ---------------------------------------------------------------------- Học chủ động từ mới của bài (shared/active.js), lưu vào Từ của tôi
@@ -1365,6 +1479,7 @@
         rd.classList.toggle("no-py", hidePy);
         rd.classList.toggle("py-new", !hidePy && !!st.pyNew);
         rd.classList.toggle("hl-new", !!st.hl);
+        rd.classList.toggle("rv-on", st.rv !== false);
         rd.classList.toggle("no-lookup", !st.lookup);
         rd.classList.toggle("comic-mode", !!st.comic);
         rd.classList.remove("tr-off", "tr-para", "tr-all");
@@ -1642,6 +1757,110 @@
     var BLANK = /[（(]\s*[）)]/;
     function examById(id) { for (var i = 0; i < EXAMS.length; i++) if (EXAMS[i].id === id) return EXAMS[i]; return null; }
     function examCount(e) { return (e.sections || []).reduce(function (s, x) { return s + (x.items || []).length; }, 0); }
+    // ====================================================================== Tab Thế giới Lục Lâm (world_data.js, nguồn tools/doc_them_src/world/world.json)
+    // Chống lộ tình tiết: nhân vật/địa danh chỉ hiện khi đã đọc chương "first"; fact chỉ hiện khi đã đọc chương "after";
+    // tóm tắt cả bộ chỉ hiện khi đã đọc hết bộ. settings.worldAll = hiện tất cả (người học tự chọn).
+    var worldReady = null, worldGroup = "";
+    function ensureWorld() {
+        if (window.DOC_WORLD) return Promise.resolve(true);
+        if (!worldReady) worldReady = loadScript("world_data.js").then(function (ok) { if (!ok) worldReady = null; return !!window.DOC_WORLD; });
+        return worldReady;
+    }
+    function seenCh(id) { return !!S.settings.worldAll || isDone(id); }
+    function serTitle(sid) { var s = SERIES.map[sid]; return s ? s.title : sid; }
+    function renderWorld() {
+        var box = $("world-box");
+        if (!window.DOC_WORLD) {
+            box.innerHTML = '<div class="empty">Đang tải…</div>';
+            ensureWorld().then(function (ok) {
+                if (ok) { if (S.settings.tab === "world") renderWorld(); }
+                else box.innerHTML = '<div class="empty">Chưa có dữ liệu Thế giới Lục Lâm (world_data.js).</div>';
+            });
+            return;
+        }
+        var W = window.DOC_WORLD, all = !!S.settings.worldAll;
+        var chars = W.characters || [], places = W.places || [], sers = W.series || [];
+        var metC = chars.filter(function (c) { return seenCh(c.first); }), metP = places.filter(function (p) { return seenCh(p.first); });
+        var serStat = sers.map(function (x) { var s = SERIES.map[x.series]; return { x: x, s: s, d: s ? seriesDoneN(s) : 0, n: s ? s.chapters.length : 0 }; });
+        var serDone = serStat.filter(function (o) { return o.n && o.d === o.n; }).length;
+        var html = '<div class="card w-head"><h2>🌍 Thế giới Lục Lâm</h2>' +
+            '<div class="muted">Các bộ truyện furry từ <b class="cn">失物招领处的狐狸</b> trở đi cùng chung một thế giới. Nhân vật, địa danh và bí mật chỉ hiện ra khi bạn đã đọc tới chương có họ.</div>' +
+            '<div class="w-stats"><span>🐾 Đã gặp <b>' + metC.length + "/" + chars.length + "</b> nhân vật</span><span>🗺️ <b>" + metP.length + "/" + places.length +
+            "</b> địa danh</span><span>📚 Đọc hết <b>" + serDone + "/" + sers.length + "</b> bộ</span></div>" +
+            '<label class="check small"><input type="checkbox" id="w-all"' + (all ? " checked" : "") + "> Hiện tất cả (có thể lộ tình tiết các bộ chưa đọc)</label></div>";
+
+        // Dòng thời gian các bộ truyện
+        // Chuỗi vụ án của Dạ Bạch nối tiếp nhau: giới thiệu vụ sau có thể lộ chuyện vụ trước, nên chỉ hiện khi đã đọc hết vụ liền trước (hoặc đã bắt đầu đọc)
+        var prevChain = null;
+        serStat.forEach(function (o) {
+            o.locked = false;
+            if (!/Dạ Bạch/.test(o.x.kind_vi || "")) return;
+            if (prevChain && !all && !o.d && !(prevChain.n && prevChain.d === prevChain.n)) o.locked = prevChain;
+            prevChain = o;
+        });
+        html += '<h3 class="w-h">📚 Các bộ truyện theo thứ tự</h3><div class="w-tl">' + serStat.map(function (o, i) {
+            var x = o.x, s = o.s, st = !o.n ? "" : o.d === o.n ? "done" : o.d ? "doing" : "", nx = s && seriesNext(s);
+            var full = (o.n && o.d === o.n) || all;
+            if (o.locked) return '<div class="w-ser locked"><div class="w-dot">' + (i + 1) + '</div><div class="w-ser-b">' +
+                '<div class="w-ser-t"><b class="cn">' + esc(serTitle(x.series)) + "</b>" + (s && s.title_vi ? ' <span class="muted">' + esc(s.title_vi) + "</span>" : "") + "</div>" +
+                '<div class="w-ser-k">' + esc(x.kind_vi || "") + (s ? " · HSK " + s.level + " · chưa đọc" : "") + "</div>" +
+                '<div class="w-ser-h muted">🔒 Đọc hết <span class="cn">' + esc(serTitle(o.locked.x.series)) + "</span> trước để xem giới thiệu (tránh lộ tình tiết).</div></div></div>";
+            return '<div class="w-ser ' + st + '"><div class="w-dot">' + (i + 1) + '</div><div class="w-ser-b">' +
+                '<div class="w-ser-t"><b class="cn">' + esc(serTitle(x.series)) + "</b>" + (s && s.title_vi ? ' <span class="muted">' + esc(s.title_vi) + "</span>" : "") + "</div>" +
+                '<div class="w-ser-k">' + esc(x.kind_vi || "") + (s ? " · HSK " + s.level + " · " + (o.d === o.n ? "✓ đã đọc hết" : o.d ? "đang đọc " + o.d + "/" + o.n : "chưa đọc") : "") + "</div>" +
+                '<div class="w-ser-h">' + esc(full ? x.summary_vi || x.hook_vi || "" : x.hook_vi || "") + "</div>" +
+                (s ? '<button type="button" class="btn btn-sm" data-id="' + esc((nx || s.chapters[0]).id) + '">' + (nx ? (o.d ? "▶ Đọc tiếp chương " : "▶ Đọc chương ") + chapterNo(nx) : "🔁 Đọc lại") + "</button>" : "") +
+                "</div></div>";
+        }).join("") + "</div>";
+
+        // Nhân vật (lọc theo nhóm / nơi)
+        var groups = [];
+        chars.forEach(function (c) { if (c.group && groups.indexOf(c.group) < 0) groups.push(c.group); });
+        if (worldGroup && groups.indexOf(worldGroup) < 0) worldGroup = "";
+        html += '<h3 class="w-h">🐾 Nhân vật</h3><div class="chips" id="w-groups"><button class="chip' + (worldGroup ? "" : " on") + '" data-wg="">Tất cả<small>' + metC.length + "</small></button>" +
+            groups.map(function (g) {
+                var n = metC.filter(function (c) { return c.group === g; }).length;
+                return n ? '<button class="chip' + (worldGroup === g ? " on" : "") + '" data-wg="' + esc(g) + '"><span class="cn">' + esc(g) + "</span><small>" + n + "</small></button>" : "";
+            }).join("") + "</div>";
+        var list = metC.filter(function (c) { return !worldGroup || c.group === worldGroup; });
+        var hidden = chars.length - metC.length;
+        html += (list.length ? '<div class="w-grid">' + list.map(charCard).join("") + "</div>"
+                : '<div class="empty">Bạn chưa gặp nhân vật nào. Hãy đọc chương 1 của <b class="cn">失物招领处的狐狸</b> hoặc <b class="cn">星之泪失窃案</b>.</div>') +
+            (hidden && list.length ? '<div class="muted small w-locked">❓ Còn <b>' + hidden + "</b> nhân vật bạn chưa gặp — đọc tiếp các bộ truyện để mở khóa.</div>" : "");
+
+        // Địa danh
+        html += '<h3 class="w-h">🗺️ Địa danh</h3><div class="w-grid w-places">' + metP.map(function (p) {
+            return '<div class="card w-card"><div class="w-name"><b class="cn">' + esc(p.zh) + '</b><button class="pt" data-wsay="' + esc(p.zh) + '" title="Nghe">🔊</button></div>' +
+                '<div class="w-py">' + esc(p.py || "") + " · " + esc(p.vi || "") + "</div>" +
+                '<div class="w-intro">' + esc(p.intro_vi || "") + "</div>" + firstLink(p.first) + "</div>";
+        }).join("") + "</div>" + (places.length > metP.length ? '<div class="muted small w-locked">❓ Còn ' + (places.length - metP.length) + " địa danh chưa mở khóa.</div>" : "");
+        box.innerHTML = html;
+    }
+    function firstLink(id) {
+        var t = libById(id); if (!t) return "";
+        var s = seriesOf(t);
+        return '<div class="w-first muted small">Xuất hiện lần đầu: <a href="?id=' + encodeURIComponent(id) + '" data-id="' + esc(id) + '">' + esc(s ? s.title + " · chương " + chapterNo(t) : t.title) + "</a></div>";
+    }
+    function charCard(c) {
+        var facts = (c.facts || []).filter(function (f) { return seenCh(f.after); });
+        var lockedF = (c.facts || []).length - facts.length;
+        var q = c.quote && seenCh(c.quote.from || c.first) ? c.quote : null;
+        return '<div class="card w-card"><div class="w-name"><b class="cn">' + esc(c.zh) + '</b><button class="pt" data-wsay="' + esc(c.zh) + '" title="Nghe tên">🔊</button>' +
+            '<span class="w-sp"><span class="cn">' + esc(c.species_zh || "") + "</span> · " + esc(c.species_vi || "") + "</span></div>" +
+            '<div class="w-py">' + esc(c.py || "") + " · " + esc(c.vi || "") + "</div>" +
+            '<div class="w-intro">' + esc(c.intro_vi || "") + "</div>" +
+            ((c.traits || []).length ? '<div class="w-traits">' + c.traits.map(function (t) {
+                return '<button type="button" class="w-tr" data-wsay="' + esc(t.zh) + '" title="' + esc(t.py + " · " + t.vi) + '"><b class="cn">' + esc(t.zh) + "</b><small>" + esc(t.py) + " · " + esc(t.vi) + "</small></button>";
+            }).join("") + "</div>" : "") +
+            (q ? '<blockquote class="w-q"><span class="cn">' + esc(q.zh) + '</span><button class="pt" data-wsay="' + esc(q.zh) + '" title="Nghe">🔊</button><div class="muted small">' + esc(q.vi) + "</div></blockquote>" : "") +
+            (facts.length ? '<ul class="w-facts">' + facts.map(function (f) { return "<li>" + esc(f.vi) + "</li>"; }).join("") + "</ul>" : "") +
+            (lockedF ? '<div class="muted small">🔒 ' + lockedF + " điều nữa sẽ hiện khi bạn đọc tiếp.</div>" : "") +
+            '<div class="w-in">' + (c.series || []).map(function (sid) {
+                var s = SERIES.map[sid], d = s && seriesDoneN(s) === s.chapters.length;
+                return '<span class="w-sc' + (d ? " done" : "") + '" title="' + esc(s ? s.title_vi : "") + '"><span class="cn">' + esc(serTitle(sid)) + "</span></span>";
+            }).join("") + "</div>" + firstLink(c.first) + "</div>";
+    }
+
     function renderExamList() {
         var lv = S.settings.examLv || 0, counts = {};
         EXAMS.forEach(function (e) { counts[e.level] = (counts[e.level] || 0) + 1; });
@@ -1891,7 +2110,7 @@
             toast("Không tìm thấy đề “" + exam + "”.");
         } else if (id) {
             var t = libById(id);
-            if (t) { openDoc(docFromLib(t), push); return; }
+            if (t) { $("list-view").hidden = true; libDoc(t, function (d) { openDoc(d, push); }); return; }
             toast("Không tìm thấy bài “" + id + "”.");
         } else if (mine) {
             var m = mineById(mine);
@@ -1933,11 +2152,11 @@
             if (cm) {
                 e.stopPropagation();
                 var tc = libById(cm.dataset.comicId);
-                if (tc) { S.settings.comic = true; save(); open(docFromLib(tc)); }
+                if (tc) { S.settings.comic = true; save(); libDoc(tc, open); }
                 return;
             }
             var c = e.target.closest("[data-id]");
-            if (c) { var t = libById(c.dataset.id); if (t) open(docFromLib(t)); return; }
+            if (c) { var t = libById(c.dataset.id); if (t) libDoc(t, open); return; }
             var sr = e.target.closest("[data-series]");
             if (sr) { libSeries = sr.dataset.series; renderLib(); window.scrollTo(0, Math.max(0, $("lib-list").getBoundingClientRect().top + window.scrollY - 76)); }
         }
@@ -1948,7 +2167,7 @@
                 var co = e.target.closest("[data-comic-open]");
                 if (co) {
                     var tc = libById(co.dataset.comicOpen);
-                    if (tc) { S.settings.comic = true; save(); open(docFromLib(tc)); }
+                    if (tc) { S.settings.comic = true; save(); libDoc(tc, open); }
                     return;
                 }
                 var lvBtn = e.target.closest("[data-cm-lv]");
@@ -2137,6 +2356,16 @@
             onSentence: sentenceSaved
         });
 
+        // tóm tắt "Chuyện kỳ trước" cũng chạm để tra
+        HocLookup.attach($("doc-recap"), {
+            dictUrl: DICT_URL,
+            getSrc: function () { return doc ? doc.src + " · tóm tắt" : "Đọc thêm"; },
+            enabled: function () { return !!S.settings.lookup; },
+            speak: speakWord,
+            onAdd: function () { buildKnown(); markNew(); },
+            isKnown: function (hz) { return !!(known && known.has(hz)); },
+            getContextVi: function (el) { var it = el && el.closest && el.closest(".rc-item"); var v = it && it.querySelector(".rc-vi"); return v ? v.textContent : ""; }
+        });
         $("doc-active").addEventListener("click", function (e) { if (e.target.closest("#act-go")) startActive(); });
         $("lib-foryou").addEventListener("click", function (e) {
             var b = e.target.closest("[data-look-add]");
@@ -2144,6 +2373,31 @@
             if (e.target.closest("[data-look-all]")) { e.preventDefault(); lookupAdd(lookupSuggest().map(function (x) { return x.hz; })); }
         });
         $("doc-beyond").addEventListener("click", function (e) { var b = e.target.closest("[data-bw]"); if (b) toggleBeyond(+b.dataset.bw); });
+        $("doc-rv").addEventListener("click", function (e) {
+            if (e.target.closest("[data-rv-toggle]")) {
+                S.settings.rv = S.settings.rv === false; save(); applySettings();
+                e.target.closest("[data-rv-toggle]").textContent = S.settings.rv ? "Ẩn tô màu" : "🖍 Tô màu";
+                return;
+            }
+            var w = e.target.closest("[data-rv-word]");
+            if (w) { if (S.settings.rv === false) { S.settings.rv = true; save(); applySettings(); } flashReviewWord(w.dataset.rvWord); }
+        });
+        $("world-box").addEventListener("click", function (e) {
+            var sy = e.target.closest("[data-wsay]");
+            if (sy) { e.preventDefault(); speakWord(sy.dataset.wsay); return; }
+            var g = e.target.closest("[data-wg]");
+            if (g) { worldGroup = g.dataset.wg; renderWorld(); return; }
+            var c = e.target.closest("[data-id]");
+            if (c) { e.preventDefault(); var t = libById(c.dataset.id); if (t) libDoc(t, open); }
+        });
+        $("world-box").addEventListener("change", function (e) {
+            if (e.target.id === "w-all") { S.settings.worldAll = e.target.checked; save(); renderWorld(); }
+        });
+        $("doc-recap").addEventListener("toggle", function () { S.settings.recapOpen = $("doc-recap").open; save(); });
+        $("doc-recap").addEventListener("click", function (e) {
+            var m = e.target.closest("[data-recap-more]");
+            if (m) { recapAll = !recapAll; renderRecap(); }
+        });
         // Truyện dài: chuyển chương (thanh trên + cuối bài)
         $("reader").addEventListener("click", function (e) {
             var g = e.target.closest("[data-goto]");
@@ -2191,7 +2445,7 @@
             else if (b.id === "btn-end-back") backToList();
             else if (b.id === "btn-next") {
                 var n = nextDoc();
-                if (n) { openDoc(docFromLib(n), false); try { history.replaceState({ reader: 1 }, "", doc.url); } catch (er) {} }
+                if (n) libDoc(n, function (d) { openDoc(d, false); try { history.replaceState({ reader: 1 }, "", doc.url); } catch (er) {} });
             }
         });
 
@@ -2218,7 +2472,7 @@
 
     // Lộ ra cho test tự động
     window.__DT = {
-        state: S, openLib: function (id) { open(docFromLib(libById(id))); }, doc: function () { return doc; },
+        state: S, openLib: function (id) { libDoc(libById(id), open); }, ensureText: function (id) { return ensureText(libById(id)); }, doc: function () { return doc; },
         openExam: function (id) { pushed = true; openExam(examById(id), true); }, exam: function () { return ex; },
         setExamAns: setExamAns, submitExam: submitExam, series: SERIES, units: UNITS, setMyRole: function (n) { myRole = n; },
         rrOf: rrOf, rereadDue: rereadDue, isRereadDue: isRereadDue, forYou: forYouData, renderLib: renderLib, setRead: setRead,

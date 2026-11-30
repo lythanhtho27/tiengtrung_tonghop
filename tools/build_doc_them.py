@@ -1,14 +1,19 @@
 # -*- coding: utf-8 -*-
 """
-Gom tài liệu đọc (mọi tools/doc_them_src/*.json; exam*.json là đề luyện thi) thành doc_them/doc_data.js:
-  window.DOC_LIBRARY.exams = [đề luyện thi, xem BRIEF_MORE.md]; mỗi bài có thêm "kind" (article/series/dialogue/chengyu)
-  và các trường riêng của loại đó (series, series_title, chapter, speakers, scene_vi, idiom).
-  window.DOC_LIBRARY = { texts: [ {
-      id, level, title, title_vi, topic, chars,            # chars: số chữ Hán
+Gom tài liệu đọc (mọi tools/doc_them_src/*.json; exam*.json là đề luyện thi) thành dữ liệu trang Đọc thêm, TÁCH NHỎ
+để trang không phải nạp hết (~5MB) mỗi lần mở:
+  doc_them/doc_index.js  window.DOC_INDEX = [ { id, kind (article/series/dialogue/chengyu), level, title, title_vi, topic, chars,
+                             g (nhóm file nội dung), w ("từ1 từ2 …" các từ khác nhau trong bài, để tính % từ đã biết),
+                             + series, series_title(_vi), chapter, speakers, scene_vi, idiom nếu có } … ]
+                         (trang Hôm nay cũng dùng file này để gợi ý bài)
+  doc_them/doc_exams.js  window.DOC_EXAMS = [đề luyện thi, xem BRIEF_MORE.md]
+  doc_them/texts/<g>.js  nội dung bài, nạp lười khi mở bài: window.DOC_TEXTS["<id>"] = {
       paragraphs: [zh…], pinyin: ["xiǎo shí hou …" …],     # pinyin: mỗi đoạn một chuỗi, đúng THỨ TỰ các chữ Hán trong đoạn, cách nhau 1 dấu cách
       translations: [vi…], questions: [{q, q_vi, options, answer, explain_vi}],
-      beyond: [[từ, pinyin, HÁN VIỆT, nghĩa], …]           # từ ngoài phạm vi HSK ≤ cấp bài (để học trước)
-  } … ] }
+      beyond: [[từ, pinyin, HÁN VIỆT, nghĩa], …],          # từ ngoài phạm vi HSK ≤ cấp bài (để học trước)
+      recap: {zh, vi, clues: [{zh, vi}]}                   # chỉ truyện dài: tóm tắt chương (doc_them_src/recap/sN.json)
+  }   g = mã bộ truyện ("s8") hoặc "<loại>-<cấp>" ("article-4", "dialogue-4", "chengyu-5")
+  doc_them/world_data.js window.DOC_WORLD = doc_them_src/world/world.json (tab Thế giới Lục Lâm)
 Chạy (cần pypinyin, jieba):  python tools/build_doc_them.py
 """
 import glob
@@ -261,14 +266,55 @@ def main():
     texts.sort(key=lambda t: (KIND_ORDER.get(t["kind"], 9), int(re.sub(r"\D", "", t.get("series", "")) or 0),  # s10 sau s9
                 t["level"] if t["kind"] != "series" else 0, t.get("chapter", 0), t["id"]))
     exams.sort(key=lambda e: (e.get("level", 0), e["id"]))
-    out = os.path.join(ROOT, "doc_them", "doc_data.js")
-    os.makedirs(os.path.dirname(out), exist_ok=True)
-    with open(out, "w", encoding="utf-8") as f:
-        f.write("/* Sinh tự động bởi tools/build_doc_them.py từ tools/doc_them_src/ — không sửa tay */\nwindow.DOC_LIBRARY = ")
-        json.dump({"texts": texts, "exams": exams}, f, ensure_ascii=False, separators=(",", ":"))
-        f.write(";\n")
+    # Tóm tắt chương truyện dài (doc_them_src/recap/sN.json: { "<id>": {zh, vi, clues} })
+    recaps = {}
+    for p in sorted(glob.glob(os.path.join(SRC, "recap", "*.json"))):
+        recaps.update(json.load(open(p, encoding="utf-8")))
+    ids = {t["id"] for t in texts}
+    bad = [k for k in recaps if k not in ids]
+    assert not bad, ("recap có id không tồn tại", bad[:5])
+    for t in texts:
+        if t["id"] in recaps:
+            t["recap"] = recaps[t["id"]]
+    missing = [t["id"] for t in texts if t["kind"] == "series" and "recap" not in t]
+    if missing:
+        print(f"!! {len(missing)} chương truyện dài chưa có tóm tắt (recap), ví dụ: {missing[:6]}")
 
-    # Mục lục nhẹ cho trang khác (hom_nay) gợi ý bài vừa sức mà không phải nạp doc_data.js (~3MB):
+    DOCDIR = os.path.join(ROOT, "doc_them")
+    TXTDIR = os.path.join(DOCDIR, "texts")
+    os.makedirs(TXTDIR, exist_ok=True)
+
+    def group_of(t):
+        return t["series"] if t["kind"] == "series" and t.get("series") else f'{t["kind"]}-{t["level"]}'
+    HEAVY = ("paragraphs", "pinyin", "translations", "questions", "beyond", "recap")
+    groups = {}
+    for t in texts:
+        t["g"] = group_of(t)
+        groups.setdefault(t["g"], {})[t["id"]] = {k: t[k] for k in HEAVY if k in t}
+    for old in glob.glob(os.path.join(TXTDIR, "*.js")):
+        if os.path.splitext(os.path.basename(old))[0] not in groups:
+            os.remove(old)
+    for g, items in groups.items():
+        with open(os.path.join(TXTDIR, g + ".js"), "w", encoding="utf-8") as f:
+            f.write("/* Sinh tự động bởi tools/build_doc_them.py — nội dung bài nhóm " + g + ", không sửa tay */\n"
+                    "Object.assign(window.DOC_TEXTS = window.DOC_TEXTS || {}, ")
+            json.dump(items, f, ensure_ascii=False, separators=(",", ":"))
+            f.write(");\n")
+    with open(os.path.join(DOCDIR, "doc_exams.js"), "w", encoding="utf-8") as f:
+        f.write("/* Sinh tự động bởi tools/build_doc_them.py từ tools/doc_them_src/exam*.json — không sửa tay */\nwindow.DOC_EXAMS = ")
+        json.dump(exams, f, ensure_ascii=False, separators=(",", ":"))
+        f.write(";\n")
+    old_data = os.path.join(DOCDIR, "doc_data.js")
+    if os.path.exists(old_data):
+        os.remove(old_data)   # bản gộp cũ (~5MB), đã thay bằng doc_index.js + texts/*.js
+    world_src = os.path.join(SRC, "world", "world.json")
+    if os.path.exists(world_src):
+        with open(os.path.join(DOCDIR, "world_data.js"), "w", encoding="utf-8") as f:
+            f.write("/* Sinh tự động bởi tools/build_doc_them.py từ tools/doc_them_src/world/world.json — không sửa tay */\nwindow.DOC_WORLD = ")
+            json.dump(json.load(open(world_src, encoding="utf-8")), f, ensure_ascii=False, separators=(",", ":"))
+            f.write(";\n")
+
+    # Mục lục (trang Đọc thêm + trang Hôm nay gợi ý bài vừa sức):
     # w = các từ khác nhau trong bài, tách khớp dài nhất theo từ điển giống HocLookup.segment (để tính "% từ đã biết")
     maxlen = max(len(k) for k in dic)
     def segment_words(text):
@@ -295,21 +341,22 @@ def main():
             for w in segment_words(para):
                 if w not in ws:
                     ws.append(w)
-        e = {"id": t["id"], "kind": t["kind"], "level": t["level"], "title": t["title"], "title_vi": t["title_vi"], "chars": t["chars"], "w": " ".join(ws)}
-        for k in ("series", "series_title", "series_title_vi", "chapter"):
+        e = {"id": t["id"], "kind": t["kind"], "level": t["level"], "title": t["title"], "title_vi": t["title_vi"], "topic": t["topic"],
+             "chars": t["chars"], "g": t["g"], "w": " ".join(ws)}
+        for k in ("series", "series_title", "series_title_vi", "chapter", "speakers", "scene_vi", "idiom"):
             if k in t:
                 e[k] = t[k]
         index.append(e)
     idx_out = os.path.join(ROOT, "doc_them", "doc_index.js")
     with open(idx_out, "w", encoding="utf-8") as f:
-        f.write("/* Sinh tự động bởi tools/build_doc_them.py — mục lục nhẹ của doc_data.js (gợi ý bài ở trang Hôm nay) */\nwindow.DOC_INDEX = ")
+        f.write("/* Sinh tự động bởi tools/build_doc_them.py — mục lục Đọc thêm (nội dung bài ở texts/*.js) */\nwindow.DOC_INDEX = ")
         json.dump(index, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
     build_sents(texts, segment_words)
     for t in texts:
         print(f"{t['id']:8s} {t['kind']:8s} HSK{t['level']} {t['chars']:5d} chữ  {len(t['paragraphs']):2d} đoạn  {len(t['questions'])} câu hỏi  ngoài cấp {len(t['beyond'])}  {t['title']}")
     from collections import Counter
-    print(f"-> {out}: {len(texts)} bài {dict(Counter(t['kind'] for t in texts))}, {len(exams)} đề luyện thi")
+    print(f"-> doc_them/doc_index.js + texts/ ({len(groups)} nhóm): {len(texts)} bài {dict(Counter(t['kind'] for t in texts))}, {len(exams)} đề luyện thi")
 
 
 if __name__ == "__main__":

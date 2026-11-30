@@ -1,0 +1,818 @@
+{
+  "characters": [
+    {
+      "id": "acheng",
+      "zh": "阿橙", "py": "Ā Chéng", "vi": "A Chanh",
+      "species_zh": "红狐狸", "species_vi": "cáo đỏ",
+      "group": "绿林城",
+      "first": "s6-01",
+      "series": ["s6", "s7", "s9", "s10", "s13", "s15"],
+      "intro_vi": "Cáo đỏ 19 tuổi từ làng Vụ Sơn lên thành Lục Lâm tìm việc. Mũi cực thính, nên được bác Rùa nhận làm phụ việc ở phòng đồ thất lạc của ga.",
+      "traits": [{"zh": "善良", "py": "shànliáng", "vi": "tốt bụng"}, {"zh": "好奇", "py": "hàoqí", "vi": "tò mò"}, {"zh": "紧张", "py": "jǐnzhāng", "vi": "hay hồi hộp"}],
+      "quote": {"zh": "龟伯，那个盒子……是谁的？", "vi": "Bác Rùa, cái hộp kia… là của ai vậy ạ?", "from": "s6-01"},
+      "facts": [
+        {"after": "s6-05", "vi": "Mặt dưới hộp nhạc trên kệ cao khắc chữ “给小橙” — tên mà mẹ vẫn gọi cậu."},
+        {"after": "s6-11", "vi": "Tìm lại bố là Chanh Viễn ở ga Tuyết Thành; hộp nhạc là quà sinh nhật bố làm cho cậu."},
+        {"after": "s6-12", "vi": "Được bác Rùa chọn làm người kế nghiệp phòng đồ thất lạc."}
+      ]
+    },
+    {
+      "id": "guibo",
+      "zh": "龟伯", "py": "Guī Bó", "vi": "bác Rùa",
+      "species_zh": "乌龟", "species_vi": "rùa",
+      "group": "绿林城",
+      "first": "s6-01",
+      "series": ["s6", "s7", "s9", "s10"],
+      "intro_vi": "Rùa già quản phòng đồ thất lạc ở tầng hầm ga Trung tâm Lục Lâm suốt sáu mươi năm. Chậm rãi, hay uống trà, nói ít mà sâu.",
+      "traits": [{"zh": "慢", "py": "màn", "vi": "chậm rãi"}, {"zh": "安静", "py": "ānjìng", "vi": "điềm tĩnh"}, {"zh": "耐心", "py": "nàixīn", "vi": "kiên nhẫn"}],
+      "quote": {"zh": "那是一个八音盒。它在这儿等了十四年了。", "vi": "Đó là một chiếc hộp nhạc. Nó đã đợi ở đây mười bốn năm rồi.", "from": "s6-01"},
+      "facts": [
+        {"after": "s6-02", "vi": "Câu cửa miệng: “每一件东西都在等一个人。” (Mỗi món đồ đều đang đợi một người.)"},
+        {"after": "s6-09", "vi": "Mười hai năm trước từng nhận thư của một bệnh viện ở Tuyết Thành hỏi về hộp nhạc; bác giữ hộp, chờ con của chủ nhân tự tìm đến."},
+        {"after": "s6-12", "vi": "Trao chìa khóa phòng, nhận A Chanh làm người kế nghiệp."}
+      ]
+    },
+    {
+      "id": "baishuang",
+      "zh": "白霜", "py": "Bái Shuāng", "vi": "Bạch Sương",
+      "species_zh": "灰狼", "species_vi": "sói xám",
+      "group": "绿林城",
+      "first": "s6-02",
+      "series": ["s6", "s8", "s9", "s10", "s11", "s13", "s15"],
+      "intro_vi": "Sói xám, nữ cảnh sát tuần tra ở ga Lục Lâm. Rất nghiêm với quy định, bề ngoài lạnh lùng.",
+      "traits": [{"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "认真", "py": "rènzhēn", "vi": "nghiêm túc, chu đáo"}, {"zh": "冷", "py": "lěng", "vi": "lạnh lùng"}],
+      "quote": {"zh": "这次就算了，下次不许再随便进来。", "vi": "Lần này thì bỏ qua, lần sau không được tự tiện vào nữa.", "from": "s6-02"},
+      "facts": [
+        {"after": "s6-06", "vi": "Hồi nhỏ từng bị lạc ở ga này, bác Rùa ngồi cùng cô cả đêm — vì thế cô làm cảnh sát ở đây. Ngượng thì tai giật giật."},
+        {"after": "s8-01", "vi": "Chuyển sang đội điều tra, hay cãi nhau với thám tử Dạ Bạch nhưng rất tin anh."},
+        {"after": "s10-10", "vi": "Năm 12 tuổi từng viết thư gửi chính mình mười năm sau: mong khi ấy có một người bạn tin mình."},
+        {"after": "s11-12", "vi": "Chính thức yêu Dạ Bạch dưới đèn băng ở Tuyết Thành."},
+        {"after": "s13-12", "vi": "Nhận lời cầu hôn của Dạ Bạch."},
+        {"after": "s15-09", "vi": "Chính cô bí mật mời bố của Dạ Bạch đến biểu diễn ở đám cưới."},
+        {"after": "s15-12", "vi": "Kết hôn với Dạ Bạch, cài trâm bạc Bông Tuyết của nhà họ Bạch."}
+      ]
+    },
+    {
+      "id": "doudou",
+      "zh": "豆豆", "py": "Dòudou", "vi": "Đậu Đậu",
+      "species_zh": "白兔", "species_vi": "thỏ trắng",
+      "group": "绿林城",
+      "first": "s6-03",
+      "series": ["s6", "s8", "s9", "s10", "s13", "s15"],
+      "intro_vi": "Thỏ giao hàng bằng xe đạp, ở phòng ngay cạnh A Chanh. Nói nhanh, biết mọi tin đồn trong phố, rất thích điều tra.",
+      "traits": [{"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình"}, {"zh": "活泼", "py": "huópō", "vi": "hoạt bát"}, {"zh": "话多", "py": "huà duō", "vi": "nói nhiều"}],
+      "quote": {"zh": "快起床，大侦探！今天我们一定要知道送伞的是谁！", "vi": "Dậy mau, đại thám tử! Hôm nay bọn mình nhất định phải biết ai là người mang ô tới!", "from": "s6-03"},
+      "facts": [
+        {"after": "s6-10", "vi": "Bạn thân của A Chanh; lúc cậu lên Tuyết Thành, Đậu Đậu tặng đôi găng tay dày giữ ấm."},
+        {"after": "s9-06", "vi": "Lỡ miệng kể chuyện ngày nào cũng giao trà lên tháp chuông cũ — manh mối quan trọng của vụ Họa mi."}
+      ]
+    },
+    {
+      "id": "xiongshen",
+      "zh": "熊婶", "py": "Xióng Shěn", "vi": "thím Gấu",
+      "species_zh": "棕熊", "species_vi": "gấu nâu",
+      "group": "绿林城",
+      "first": "s6-03",
+      "series": ["s6", "s8", "s9", "s10", "s11", "s15"],
+      "intro_vi": "Gấu nâu bán mì ở tầng dưới, cho A Chanh thuê căn gác mái. Giọng to, tốt bụng, hay cho khách thêm trứng.",
+      "traits": [{"zh": "热心", "py": "rèxīn", "vi": "nhiệt tình, tốt bụng"}, {"zh": "大方", "py": "dàfang", "vi": "hào phóng"}],
+      "quote": {"zh": "房租不贵。下班晚了就下来吃碗面，我给你多加一个鸡蛋！", "vi": "Tiền thuê không đắt đâu. Tan làm muộn thì xuống ăn bát mì, thím cho thêm một quả trứng!", "from": "s6-03"},
+      "facts": [
+        {"after": "s8-01", "vi": "Gọi Dạ Bạch là “小白”, hay mang mì lên văn phòng thám tử trên lầu quán."},
+        {"after": "s15-01", "vi": "Lo cỗ cưới và mì trường thọ cho Dạ Bạch và Bạch Sương."}
+      ]
+    },
+    {
+      "id": "xiangnainai",
+      "zh": "象奶奶", "py": "Xiàng nǎinai", "vi": "bà Voi",
+      "species_zh": "大象", "species_vi": "voi",
+      "group": "绿林城",
+      "first": "s6-04",
+      "series": ["s6"],
+      "intro_vi": "Voi già hiền hậu, tai rất thính, sống ở thành Lục Lâm đã lâu nên nhớ nhiều chuyện cũ của nhà ga.",
+      "traits": [{"zh": "温柔", "py": "wēnróu", "vi": "dịu dàng"}, {"zh": "善良", "py": "shànliáng", "vi": "hiền lành"}],
+      "quote": {"zh": "今年夏天，他走了。我想，这个城市里，一定还有很多像他一样忘了带伞的人吧。", "vi": "Mùa hè năm nay, ông ấy đi rồi. Bà nghĩ, trong thành phố này chắc chắn vẫn còn nhiều người hay quên mang ô giống như ông ấy.", "from": "s6-04"},
+      "facts": [
+        {"after": "s6-04", "vi": "Chính bà mỗi thứ Tư mang ô vàng tới ga, để ai quên ô thì mượn — vì nhớ người chồng ngày xưa hay quên ô."}
+      ]
+    },
+    {
+      "id": "huanshifu",
+      "zh": "獾师傅", "py": "Huān shīfu", "vi": "bác thợ Lửng",
+      "species_zh": "獾", "species_vi": "lửng",
+      "group": "绿林城",
+      "first": "s6-08",
+      "series": ["s6", "s8", "s15"],
+      "intro_vi": "Lửng mở tiệm đồng hồ nhỏ ở phố bên cạnh ga. Cộc cằn, ít nói, nhưng tay nghề rất giỏi.",
+      "traits": [{"zh": "脾气不好", "py": "píqi bù hǎo", "vi": "khó tính"}, {"zh": "不爱说话", "py": "bú ài shuōhuà", "vi": "ít nói"}, {"zh": "细心", "py": "xìxīn", "vi": "tỉ mỉ"}],
+      "quote": {"zh": "后来的事，你去问你的老板吧。他知道的比我多。", "vi": "Chuyện về sau, cháu đi mà hỏi ông chủ của cháu. Ông ấy biết nhiều hơn tôi.", "from": "s6-08"},
+      "facts": [
+        {"after": "s6-08", "vi": "Từng làm cùng Chanh Viễn ở xưởng sửa đồng hồ của ga; chính ông đem hộp nhạc nộp cho phòng đồ thất lạc."},
+        {"after": "s8-07", "vi": "Nhớ người mua bộ hẹn giờ trong vụ Giọt Lệ Sao: rất cao, phải cúi thấp mới qua được cửa."},
+        {"after": "s15-08", "vi": "Lặng lẽ hàn lại cánh gãy của trâm bạc Bông Tuyết cho bà nội Bạch Sương."}
+      ]
+    },
+    {
+      "id": "chengyuan",
+      "zh": "橙远", "py": "Chéng Yuǎn", "vi": "Chanh Viễn",
+      "species_zh": "红狐狸", "species_vi": "cáo đỏ",
+      "group": "绿林城",
+      "first": "s6-05",
+      "series": ["s6"],
+      "intro_vi": "Bố của A Chanh, một thợ sửa đồng hồ khéo tay. Ông rời nhà lên thành Lục Lâm làm việc từ khi A Chanh còn nhỏ.",
+      "traits": [{"zh": "手巧", "py": "shǒu qiǎo", "vi": "khéo tay"}, {"zh": "能干", "py": "nénggàn", "vi": "giỏi giang"}],
+      "quote": null,
+      "facts": [
+        {"after": "s6-08", "vi": "Từng mất ba tháng làm hộp nhạc tặng sinh nhật con trai, rồi đi gấp sang thành phố khác sửa tháp đồng hồ và không trở về."},
+        {"after": "s6-09", "vi": "Bị thương khi sửa tháp đồng hồ, mất nhiều ký ức; hiện vẫn sửa đồng hồ ở ga Tuyết Thành."},
+        {"after": "s6-11", "vi": "Chiếc chìa khóa đồng ông luôn đeo trên cổ mở được hộp nhạc; ký ức trở lại, ông nhận ra con trai."},
+        {"after": "s6-12", "vi": "Chuyển về làm ở xưởng đồng hồ ga Lục Lâm cùng bác thợ Lửng."}
+      ]
+    },
+    {
+      "id": "luming",
+      "zh": "鹿鸣", "py": "Lù Míng", "vi": "Lộc Minh",
+      "species_zh": "鹿", "species_vi": "hươu",
+      "group": "绿林城",
+      "first": "s8-01",
+      "series": ["s8", "s9", "s10", "s11", "s13", "s15"],
+      "intro_vi": "Hươu cái 19 tuổi, phóng viên thực tập của báo Lục Lâm Nhật báo, mơ viết được một tin lớn. Hồi hộp là tai cụp xuống, việc gì cũng ghi vào sổ nhỏ.",
+      "traits": [{"zh": "认真", "py": "rènzhēn", "vi": "chăm chỉ"}, {"zh": "紧张", "py": "jǐnzhāng", "vi": "hay hồi hộp"}, {"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình"}],
+      "quote": null,
+      "facts": [
+        {"after": "s8-12", "vi": "Bài báo 《被误会的面具》 của cô giúp cứu bảo tàng; cô trở thành cộng sự bán thời gian của Dạ Bạch."},
+        {"after": "s9-01", "vi": "Đã là phóng viên chính thức của Lục Lâm Nhật báo."},
+        {"after": "s11-12", "vi": "Nhảy cùng Lăng Phong trong lễ cưới dưới đèn băng, hẹn viết thư cho nhau."},
+        {"after": "s15-12", "vi": "Nhận lời tỏ tình của Lăng Phong sau đám cưới của Dạ Bạch."}
+      ]
+    },
+    {
+      "id": "yebai",
+      "zh": "夜白", "py": "Yè Bái", "vi": "Dạ Bạch",
+      "species_zh": "黑猫", "species_vi": "mèo đen",
+      "group": "绿林城",
+      "first": "s8-01",
+      "series": ["s8", "s9", "s10", "s11", "s13", "s15"],
+      "intro_vi": "Thám tử lười biếng ở tầng hai quán mì thím Gấu, mê cá khô. Mắt nhắm mà vẫn đoán đúng mọi chuyện từ những chi tiết nhỏ.",
+      "traits": [{"zh": "懒", "py": "lǎn", "vi": "lười"}, {"zh": "细心", "py": "xìxīn", "vi": "tỉ mỉ"}, {"zh": "聪明", "py": "cōngming", "vi": "thông minh"}],
+      "quote": {"zh": "眼睛会骗人，细节不会。", "vi": "Mắt có thể lừa người, chi tiết thì không.", "from": "s8-01"},
+      "facts": [
+        {"after": "s10-01", "vi": "Ngượng thì giả vờ ngủ, nhưng đuôi cứ quẫy nên bị lộ."},
+        {"after": "s10-11", "vi": "Tặng Bạch Sương một lá thư, hẹn mười năm sau mới được mở."},
+        {"after": "s11-12", "vi": "Dưới đèn băng ở Tuyết Thành, vụng về nói với Bạch Sương: “Chúng ta ở bên nhau nhé.”"},
+        {"after": "s13-12", "vi": "Cầu hôn Bạch Sương trên cầu Ngàn Đèn, cô đồng ý."},
+        {"after": "s15-03", "vi": "Bố anh là ảo thuật gia Dạ Ảnh, người đã bỏ đi khi anh 10 tuổi."},
+        {"after": "s15-12", "vi": "Kết hôn với Bạch Sương ở nhà kính vườn bách thảo."}
+      ]
+    },
+    {
+      "id": "gaoyuan",
+      "zh": "高远", "py": "Gāo Yuǎn", "vi": "Cao Viễn",
+      "species_zh": "长颈鹿", "species_vi": "hươu cao cổ",
+      "group": "绿林城",
+      "first": "s8-02",
+      "series": ["s8", "s9"],
+      "intro_vi": "Hươu cao cổ, giám đốc bảo tàng Lục Lâm. Hiền, lịch sự, luôn quàng một chiếc khăn len đỏ dài, yêu bảo tàng 70 năm tuổi như nhà mình.",
+      "traits": [{"zh": "礼貌", "py": "lǐmào", "vi": "lịch sự"}, {"zh": "温和", "py": "wēnhé", "vi": "hiền hòa"}, {"zh": "高", "py": "gāo", "vi": "cao"}],
+      "quote": {"zh": "请一定要帮我们找回星之泪，那是博物馆的心啊。", "vi": "Xin nhất định giúp chúng tôi tìm lại Giọt Lệ Sao, đó là trái tim của bảo tàng đấy.", "from": "s8-02"},
+      "facts": [
+        {"after": "s8-09", "vi": "Mọi manh mối đều chỉ về ông: chính ông đã lấy Giọt Lệ Sao."},
+        {"after": "s8-11", "vi": "Thừa nhận tự dựng vụ trộm để cứu bảo tàng sắp đóng cửa vì nợ; việc ông xấu hổ nhất là đã im lặng khi Hôi Hôi bị bắt oan."},
+        {"after": "s8-12", "vi": "Nhận hình phạt nhẹ, nghỉ việc nhưng vẫn đến bảo tàng làm tình nguyện viên."}
+      ]
+    },
+    {
+      "id": "yanyan",
+      "zh": "艳艳", "py": "Yànyàn", "vi": "Diễm Diễm",
+      "species_zh": "孔雀", "species_vi": "công",
+      "group": "绿林城",
+      "first": "s8-05",
+      "series": ["s8"],
+      "intro_vi": "Công, nhà thiết kế trang sức nổi tiếng, kiêu kỳ, đuôi dài lộng lẫy. Cô từng muốn mua Giọt Lệ Sao.",
+      "traits": [{"zh": "骄傲", "py": "jiāo'ào", "vi": "kiêu hãnh"}, {"zh": "漂亮", "py": "piàoliang", "vi": "lộng lẫy"}],
+      "quote": {"zh": "我艳艳想要的东西，从来不用偷。", "vi": "Thứ Diễm Diễm tôi muốn, chưa bao giờ cần phải trộm.", "from": "s8-05"},
+      "facts": [
+        {"after": "s8-05", "vi": "Được gỡ nghi ngờ nhờ chiếc đuôi dài quét bụi; hóa ra cô đến tìm giám đốc để tặng tiền cho bảo tàng."},
+        {"after": "s8-12", "vi": "Góp tiền giúp bảo tàng không phải đóng cửa."}
+      ]
+    },
+    {
+      "id": "huihui",
+      "zh": "灰灰", "py": "Huīhuī", "vi": "Hôi Hôi",
+      "species_zh": "浣熊", "species_vi": "gấu mèo",
+      "group": "绿林城",
+      "first": "s8-03",
+      "series": ["s8", "s9"],
+      "intro_vi": "Gấu mèo có “mặt nạ” đen quanh mắt, hồi trẻ từng ăn trộm, nay làm ở trạm thu gom phế liệu. Bị bắt vì có mặt sau bảo tàng đúng đêm mất đá.",
+      "traits": [{"zh": "老实", "py": "lǎoshi", "vi": "thật thà"}, {"zh": "安静", "py": "ānjìng", "vi": "lặng lẽ"}],
+      "quote": {"zh": "我只是想去看看展览。我……我没有进去，我什么也没拿。", "vi": "Tôi chỉ muốn đi xem triển lãm. Tôi… tôi không vào trong, tôi không lấy gì cả.", "from": "s8-03"},
+      "facts": [
+        {"after": "s8-08", "vi": "Tối hôm đó anh đến để lén trả lại chiếc huy hiệu từng lấy ở bảo tàng hồi nhỏ — ông giám đốc cũ là người đầu tiên tin anh."},
+        {"after": "s8-12", "vi": "Được minh oan và trở thành hướng dẫn viên của bảo tàng."}
+      ]
+    },
+    {
+      "id": "xiaoye",
+      "zh": "小夜", "py": "Xiǎo Yè", "vi": "Tiểu Dạ",
+      "species_zh": "夜莺", "species_vi": "họa mi",
+      "group": "绿林城",
+      "first": "s9-01",
+      "series": ["s9"],
+      "intro_vi": "Họa mi, ca sĩ trẻ nổi tiếng nhất thành phố. Hiền, trông mệt mỏi, giọng khàn, lúc nào cũng ngậm kẹo và uống trà thông cổ.",
+      "traits": [{"zh": "温柔", "py": "wēnróu", "vi": "dịu dàng"}, {"zh": "有名", "py": "yǒumíng", "vi": "nổi tiếng"}, {"zh": "累", "py": "lèi", "vi": "mệt mỏi"}],
+      "quote": {"zh": "如果……你发现自己一直在说谎，你会怎么做？", "vi": "Nếu… chị phát hiện ra mình vẫn luôn nói dối, chị sẽ làm gì?", "from": "s9-01"},
+      "facts": [
+        {"after": "s9-08", "vi": "Cô tự bỏ đi, trốn trên tháp chuông cũ ở nhà thầy dạy nhạc để nghỉ giọng; giọng hỏng nên cô đã bị ép hát nhép ba buổi."},
+        {"after": "s9-11", "vi": "Tự kể sự thật trước khán giả, rồi hát khẽ bài thầy dạy hồi nhỏ, không cần micro."},
+        {"after": "s9-12", "vi": "Làm hòa và song ca với Bách Linh trong sảnh bảo tàng."}
+      ]
+    },
+    {
+      "id": "jinzui",
+      "zh": "金嘴", "py": "Jīn Zuǐ", "vi": "Kim Chủy",
+      "species_zh": "鹦鹉", "species_vi": "vẹt",
+      "group": "绿林城",
+      "first": "s9-01",
+      "series": ["s9"],
+      "intro_vi": "Vẹt sặc sỡ, người quản lý của Tiểu Dạ. Ăn nói khéo, nắm mọi lịch trình của cô, hay trả lời thay cô và có thói quen lặp lại câu cuối hai lần.",
+      "traits": [{"zh": "会说话", "py": "huì shuōhuà", "vi": "khéo ăn nói"}, {"zh": "精明", "py": "jīngmíng", "vi": "lanh lợi"}],
+      "quote": {"zh": "年轻人嘛，越唱越有精神，越唱越有精神！", "vi": "Người trẻ mà, càng hát càng hăng, càng hát càng hăng!", "from": "s9-01"},
+      "facts": [
+        {"after": "s9-08", "vi": "Chính ông nấp sau màn bắt chước giọng Tiểu Dạ khi cô bị ép hát nhép."},
+        {"after": "s9-10", "vi": "Bị Bạch Sương kéo màn bắt quả tang: ông là kẻ dựng vụ bắt cóc giả."},
+        {"after": "s9-11", "vi": "Thú nhận cả đời mình chỉ biết bắt chước giọng người khác."}
+      ]
+    },
+    {
+      "id": "bailing",
+      "zh": "百灵", "py": "Bǎilíng", "vi": "Bách Linh",
+      "species_zh": "百灵鸟", "species_vi": "chim sơn ca",
+      "group": "绿林城",
+      "first": "s9-02",
+      "series": ["s9"],
+      "intro_vi": "Sơn ca, ca sĩ đối thủ của Tiểu Dạ, giọng sáng và vững. Tiểu Dạ mất tích mà cô vẫn tập hát như thường, nên nhiều người nghi cô ghen tị.",
+      "traits": [{"zh": "自信", "py": "zìxìn", "vi": "tự tin"}, {"zh": "直接", "py": "zhíjiē", "vi": "thẳng thắn"}],
+      "quote": null,
+      "facts": [
+        {"after": "s9-04", "vi": "Có chứng cứ ngoại phạm; cô cãi nhau với Tiểu Dạ chỉ vì khuyên bạn nghỉ hát kẻo hỏng giọng hẳn."},
+        {"after": "s9-12", "vi": "Làm hòa và song ca cùng Tiểu Dạ."}
+      ]
+    },
+    {
+      "id": "huiyu",
+      "zh": "灰羽先生", "py": "Huī Yǔ xiānsheng", "vi": "thầy Hôi Vũ",
+      "species_zh": "猫头鹰", "species_vi": "cú mèo",
+      "group": "绿林城",
+      "first": "s9-08",
+      "series": ["s9"],
+      "intro_vi": "Cú mèo già sống trên tháp chuông cũ ở phố cổ, thầy dạy nhạc thuở nhỏ của Tiểu Dạ. Thức đêm ngủ ngày, rất cảnh giác với người lạ.",
+      "traits": [{"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "小心", "py": "xiǎoxīn", "vi": "cẩn trọng"}],
+      "quote": {"zh": "这里不欢迎客人。你们是谁？谁让你们来的？", "vi": "Ở đây không chào đón khách. Các người là ai? Ai bảo các người đến?", "from": "s9-08"},
+      "facts": [
+        {"after": "s9-12", "vi": "Ngồi hàng ghế đầu trong buổi hát chân thật của học trò ở bảo tàng."}
+      ]
+    },
+    {
+      "id": "huigeyeye",
+      "zh": "灰鸽爷爷", "py": "Huī Gē yéye", "vi": "ông Bồ Câu Xám",
+      "species_zh": "鸽子", "species_vi": "bồ câu",
+      "group": "绿林城",
+      "first": "s10-01",
+      "series": ["s10"],
+      "intro_vi": "Bồ câu già, làm trưởng bưu điện cũ ở phố cổ suốt năm mươi năm. Coi mỗi lá thư như một lời hứa.",
+      "traits": [{"zh": "认真", "py": "rènzhēn", "vi": "tận tụy"}, {"zh": "慈祥", "py": "cíxiáng", "vi": "hiền từ"}],
+      "quote": {"zh": "七夕那天上午，一封都不会少。", "vi": "Sáng ngày Thất tịch, không thiếu một lá nào.", "from": "s10-01"},
+      "facts": [
+        {"after": "s10-12", "vi": "Nghỉ hưu vui vẻ, nhưng ngày nào cũng ghé uống trà ở bưu điện mới."}
+      ]
+    },
+    {
+      "id": "ali",
+      "zh": "阿栗", "py": "Ā Lì", "vi": "A Lật",
+      "species_zh": "松鼠", "species_vi": "sóc",
+      "group": "绿林城",
+      "first": "s10-01",
+      "series": ["s10"],
+      "intro_vi": "Sóc 22 tuổi, bưu tá trẻ nhất của bưu điện, nhanh nhẹn, ăn hạt dẻ suốt ngày nên vỏ rơi khắp nơi. Hễ gặp Thích Thích là đỏ mặt.",
+      "traits": [{"zh": "害羞", "py": "hàixiū", "vi": "e thẹn"}, {"zh": "勤快", "py": "qínkuai", "vi": "siêng năng"}, {"zh": "快", "py": "kuài", "vi": "nhanh nhẹn"}],
+      "quote": {"zh": "爷爷，今天的信送完了！", "vi": "Ông ơi, thư hôm nay giao xong rồi ạ!", "from": "s10-01"},
+      "facts": [
+        {"after": "s10-09", "vi": "Mười năm trước cậu cũng viết thư tỏ tình cho Thích Thích, ký tên thật là Lật Dương; vỏ hạt dẻ trong kho là đêm cậu định lấy lại thư rồi thôi."},
+        {"after": "s10-11", "vi": "Cùng Thích Thích nói thật lòng trên cầu Ô Thước."}
+      ]
+    },
+    {
+      "id": "cici",
+      "zh": "刺刺", "py": "Cìcì", "vi": "Thích Thích",
+      "species_zh": "刺猬", "species_vi": "nhím",
+      "group": "绿林城",
+      "first": "s10-01",
+      "series": ["s10"],
+      "intro_vi": "Nhím 22 tuổi, mở tiệm hoa nhỏ đối diện bưu điện, bạn học cũ của A Lật. Dịu dàng, rất nhút nhát, ngày nào cũng ghé hỏi khi nào giao thư Thất tịch.",
+      "traits": [{"zh": "温柔", "py": "wēnróu", "vi": "dịu dàng"}, {"zh": "害羞", "py": "hàixiū", "vi": "e thẹn"}, {"zh": "胆小", "py": "dǎnxiǎo", "vi": "nhát gan"}],
+      "quote": {"zh": "爷爷，七夕的信……什么时候送？", "vi": "Ông ơi, thư Thất tịch… khi nào thì giao ạ?", "from": "s10-01"},
+      "facts": [
+        {"after": "s10-07", "vi": "Cô là người lấy hộp thư thời gian: cuộn tròn trốn trong một bưu kiện ghi sai địa chỉ để vào kho, sáng hôm sau được 'trả về người gửi'."},
+        {"after": "s10-08", "vi": "Cô chỉ muốn lấy lại lá thư tỏ tình viết cho A Lật năm 12 tuổi, vì sợ mất tình bạn."},
+        {"after": "s10-12", "vi": "Cùng A Lật trông coi 'bưu điện thời gian + tiệm hoa'."}
+      ]
+    },
+    {
+      "id": "yeying",
+      "zh": "夜影", "py": "Yè Yǐng", "vi": "Dạ Ảnh",
+      "species_zh": "黑猫", "species_vi": "mèo đen",
+      "group": "绿林城",
+      "first": "s15-01",
+      "series": ["s15"],
+      "intro_vi": "Mèo đen già, lông quanh mõm đã bạc, ảo thuật gia lưu diễn. Có người đặt ẩn danh mời ông biểu diễn tặng đám cưới của Dạ Bạch.",
+      "traits": [{"zh": "手巧", "py": "shǒu qiǎo", "vi": "khéo tay"}, {"zh": "神秘", "py": "shénmì", "vi": "bí ẩn"}],
+      "quote": null,
+      "facts": [
+        {"after": "s15-02", "vi": "Hai mươi năm trước từng bị đồn là 'ảo thuật gia trộm ngọc'."},
+        {"after": "s15-03", "vi": "Là bố của Dạ Bạch, bỏ đi khi anh 10 tuổi."},
+        {"after": "s15-09", "vi": "Mới biết mình đã được minh oan từ 20 năm trước: chuỗi ngọc được tìm thấy trong rương phục trang của nhà hát."},
+        {"after": "s15-10", "vi": "Hai mươi năm qua, tháng nào ông cũng gửi tiền ẩn danh nuôi con; ở sân ga, Dạ Bạch gọi ông là “Bố”."},
+        {"after": "s15-12", "vi": "Biến ra nhẫn cưới từ một bông hoa trong đám cưới của con trai."}
+      ]
+    },
+    {
+      "id": "xiaoman_otter",
+      "zh": "小满", "py": "Xiǎo Mǎn", "vi": "Tiểu Mãn",
+      "species_zh": "水獭", "species_vi": "rái cá",
+      "group": "沙漠",
+      "first": "s7-01",
+      "series": ["s7"],
+      "intro_vi": "Rái cá 18 tuổi, học việc ở tiệm bản đồ của bác Hạc tại thành Lục Lâm, vẽ bản đồ rất giỏi. Quê cô là làng Liễu Loan bên sông Thanh Xuyên, nay sông đang cạn dần.",
+      "traits": [{"zh": "勇敢", "py": "yǒnggǎn", "vi": "dũng cảm"}, {"zh": "聪明", "py": "cōngming", "vi": "thông minh"}, {"zh": "固执", "py": "gùzhí", "vi": "bướng bỉnh"}],
+      "quote": {"zh": "鹤师傅，您看，这是我舅爷的记号！", "vi": "Bác Hạc, bác xem này, đây là ký hiệu của ông cậu cháu!", "from": "s7-01"},
+      "facts": [
+        {"after": "s7-03", "vi": "Có thể 'ngửi' thấy nước dưới lòng đất — nhờ vậy được Thạch Đầu đồng ý dẫn đường."},
+        {"after": "s7-11", "vi": "Cùng cả đoàn khơi lại mạch nước, hồ Trăng sáng bạc trở lại."},
+        {"after": "s7-12", "vi": "Sông Thanh Xuyên đầy nước trở lại; cô vẽ tấm bản đồ mới có ký hiệu lá liễu ở góc."}
+      ]
+    },
+    {
+      "id": "shitou",
+      "zh": "石头", "py": "Shítou", "vi": "Thạch Đầu",
+      "species_zh": "骆驼", "species_vi": "lạc đà",
+      "group": "沙漠",
+      "first": "s7-02",
+      "series": ["s7"],
+      "intro_vi": "Lạc đà già, từng là người dẫn đường giỏi nhất sa mạc, nay chỉ bán trà ở trấn Sa Khẩu và không vào sa mạc nữa. Cộc cằn, ít nói.",
+      "traits": [{"zh": "不爱说话", "py": "bú ài shuōhuà", "vi": "ít nói"}, {"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "有经验", "py": "yǒu jīngyàn", "vi": "dày dạn kinh nghiệm"}],
+      "quote": {"zh": "可是沙漠会吃掉一切——水、路，还有人。", "vi": "Nhưng sa mạc sẽ nuốt chửng tất cả — nước, đường đi, và cả con người.", "from": "s7-02"},
+      "facts": [
+        {"after": "s7-07", "vi": "Bốn mươi năm trước, vì ông ốm nặng mà Thanh Hòa quay về khi chỉ còn hai ngày đường; đọc nhật ký, ông mới biết bạn chưa từng trách mình."},
+        {"after": "s7-11", "vi": "Thả chiếc lá liễu khô xuống hồ Trăng: “Thanh Hòa, chúng ta tới rồi.”"},
+        {"after": "s7-12", "vi": "Mỗi năm dẫn người vào sa mạc chăm sóc hồ Trăng."}
+      ]
+    },
+    {
+      "id": "diandian",
+      "zh": "点点", "py": "Diǎndiǎn", "vi": "Điểm Điểm",
+      "species_zh": "麻雀", "species_vi": "chim sẻ",
+      "group": "沙漠",
+      "first": "s7-02",
+      "series": ["s7"],
+      "intro_vi": "Chim sẻ nhỏ ở trấn Sa Khẩu, nói liến thoắng — chưa ai kịp trả lời câu đầu đã hỏi thêm năm câu. Mơ được đi phiêu lưu.",
+      "traits": [{"zh": "活泼", "py": "huópō", "vi": "hoạt bát"}, {"zh": "好奇", "py": "hàoqí", "vi": "tò mò"}, {"zh": "话多", "py": "huà duō", "vi": "nói nhiều"}],
+      "quote": {"zh": "你是从城里来的吧？你的毛真亮！", "vi": "Chị từ thành phố đến phải không? Lông chị bóng ghê!", "from": "s7-02"},
+      "facts": [
+        {"after": "s7-03", "vi": "Trốn trong túi hành lý để được theo đoàn vào sa mạc."},
+        {"after": "s7-12", "vi": "Trở thành 'nhà thám hiểm nhỏ nhất' của trấn Sa Khẩu."}
+      ]
+    },
+    {
+      "id": "momo",
+      "zh": "墨墨", "py": "Mòmò", "vi": "Mặc Mặc",
+      "species_zh": "穿山甲", "species_vi": "tê tê",
+      "group": "沙漠",
+      "first": "s7-03",
+      "series": ["s7"],
+      "intro_vi": "Tê tê, sinh viên địa chất, rất nhút nhát nhưng hiểu đá và đất, đào cực giỏi. Vừa bỏ đoàn thám hiểm của Lăng Phong.",
+      "traits": [{"zh": "胆小", "py": "dǎnxiǎo", "vi": "nhát gan"}, {"zh": "害羞", "py": "hàixiū", "vi": "e thẹn"}, {"zh": "有知识", "py": "yǒu zhīshi", "vi": "hiểu biết"}],
+      "quote": {"zh": "那个……对不起，打扰一下。", "vi": "Ừm… xin lỗi, làm phiền một chút.", "from": "s7-03"},
+      "facts": [
+        {"after": "s7-10", "vi": "Phát hiện một trận động đất năm xưa làm sập vách đá, chặn mạch nước chảy vào hồ — vì thế hồ khô và sông cạn."},
+        {"after": "s7-12", "vi": "Được nhận làm nghiên cứu bảo vệ hồ Trăng."}
+      ]
+    },
+    {
+      "id": "lingfeng",
+      "zh": "凌风", "py": "Líng Fēng", "vi": "Lăng Phong",
+      "species_zh": "雪豹", "species_vi": "báo tuyết",
+      "group": "沙漠",
+      "first": "s7-02",
+      "series": ["s7", "s11", "s15"],
+      "intro_vi": "Báo tuyết, nhà thám hiểm trẻ nổi tiếng trên báo. Kiêu ngạo, nhiều tiền, muốn mua nửa tấm bản đồ hồ Trăng bằng mọi giá.",
+      "traits": [{"zh": "骄傲", "py": "jiāo'ào", "vi": "kiêu ngạo"}, {"zh": "有名", "py": "yǒumíng", "vi": "nổi tiếng"}, {"zh": "自信", "py": "zìxìn", "vi": "tự tin"}],
+      "quote": {"zh": "这里的钱，够您再开十家茶馆。我只要那半张图。", "vi": "Số tiền này đủ cho ông mở thêm mười quán trà nữa. Tôi chỉ cần nửa tấm bản đồ đó.", "from": "s7-02"},
+      "facts": [
+        {"after": "s7-06", "vi": "Có trong tay cuốn nhật ký cũ của Thanh Hòa."},
+        {"after": "s7-07", "vi": "Kể chuyện người cha luôn coi thường mình; bắt đầu mềm lại và nhập đoàn."},
+        {"after": "s7-12", "vi": "Viết bài báo ghi tên cả năm người đã tìm ra hồ Trăng."},
+        {"after": "s11-01", "vi": "Làm phù rể cho Đại Giác, bạn đại học của anh."},
+        {"after": "s15-12", "vi": "Tỏ tình với Lộc Minh và được đồng ý."}
+      ]
+    },
+    {
+      "id": "qinghe",
+      "zh": "青禾", "py": "Qīng Hé", "vi": "Thanh Hòa",
+      "species_zh": "水獭", "species_vi": "rái cá",
+      "group": "沙漠",
+      "first": "s7-01",
+      "series": ["s7"],
+      "intro_vi": "Ông cậu của Tiểu Mãn, đã mất. Bốn mươi năm trước ông rời Liễu Loan vào sa mạc tìm hồ Trăng, trở về tay trắng và rất ít khi kể về chuyến đi. Dấu riêng của ông là chiếc lá liễu.",
+      "traits": [{"zh": "勇敢", "py": "yǒnggǎn", "vi": "dũng cảm"}, {"zh": "沉默", "py": "chénmò", "vi": "trầm lặng"}],
+      "quote": null,
+      "facts": [
+        {"after": "s7-07", "vi": "Nhật ký cho thấy ông chọn quay về để cứu người bạn Thạch Đầu đang ốm: “湖可以等，朋友不能等。” (Hồ có thể đợi, bạn bè thì không.)"}
+      ]
+    },
+    {
+      "id": "dajiao",
+      "zh": "大角", "py": "Dà Jiǎo", "vi": "Đại Giác",
+      "species_zh": "驯鹿", "species_vi": "tuần lộc",
+      "group": "北极星号",
+      "first": "s11-01",
+      "series": ["s11"],
+      "intro_vi": "Tuần lộc, chú rể hiền lành hơi vụng, sừng to hay va vào cửa. Đang về Tuyết Thành làm đám cưới, mang theo chiếc nhẫn Băng Tinh của bà nội.",
+      "traits": [{"zh": "老实", "py": "lǎoshi", "vi": "hiền lành"}, {"zh": "不好意思", "py": "bù hǎoyìsi", "vi": "hay ngượng"}],
+      "quote": {"zh": "我叫大角，这是我的未婚妻雪绒。", "vi": "Tôi là Đại Giác, đây là vợ sắp cưới của tôi, Tuyết Nhung.", "from": "s11-01"},
+      "facts": [
+        {"after": "s11-10", "vi": "Nhẫn được tìm thấy; 'hoa văn lạ' trong lòng nhẫn thật ra là hai chữ “给毛”."},
+        {"after": "s11-12", "vi": "Cưới Tuyết Nhung dưới đèn băng, mời bà Mao làm 'bà' danh dự."}
+      ]
+    },
+    {
+      "id": "xuerong",
+      "zh": "雪绒", "py": "Xuě Róng", "vi": "Tuyết Nhung",
+      "species_zh": "北极兔", "species_vi": "thỏ Bắc Cực",
+      "group": "北极星号",
+      "first": "s11-01",
+      "series": ["s11"],
+      "intro_vi": "Thỏ Bắc Cực trắng muốt, vợ sắp cưới của Đại Giác. Hay lo lắng cho chú rể vụng về của mình.",
+      "traits": [{"zh": "温柔", "py": "wēnróu", "vi": "dịu dàng"}, {"zh": "担心", "py": "dānxīn", "vi": "hay lo"}],
+      "quote": null,
+      "facts": [
+        {"after": "s11-06", "vi": "Chiếc hộp nhung bị nghi trong túi cô chỉ đựng chiếc đồng hồ cô định tặng Đại Giác trong lễ cưới."},
+        {"after": "s11-12", "vi": "Kết hôn với Đại Giác trong lễ hội đèn băng."}
+      ]
+    },
+    {
+      "id": "diaolaoban",
+      "zh": "貂老板", "py": "Diāo lǎobǎn", "vi": "ông chủ Điêu",
+      "species_zh": "紫貂", "species_vi": "chồn zibelin",
+      "group": "北极星号",
+      "first": "s11-01",
+      "series": ["s11"],
+      "intro_vi": "Chồn zibelin buôn trang sức, mảnh khảnh, nói rất nhanh. Vừa thấy nhẫn Băng Tinh đã đòi trả mười vạn để mua.",
+      "traits": [{"zh": "说话快", "py": "shuōhuà kuài", "vi": "nói nhanh"}, {"zh": "瘦", "py": "shòu", "vi": "mảnh khảnh"}, {"zh": "精明", "py": "jīngmíng", "vi": "tinh ranh"}],
+      "quote": {"zh": "这个戒指，我出十万。", "vi": "Chiếc nhẫn này, tôi trả mười vạn.", "from": "s11-01"},
+      "facts": [
+        {"after": "s11-04", "vi": "Đêm đó ông chỉ lén ra toa ăn ăn vụng bánh vì vợ bắt ăn kiêng; tiệm trang sức của ông đang thua lỗ."}
+      ]
+    },
+    {
+      "id": "maonainai",
+      "zh": "毛奶奶", "py": "Máo nǎinai", "vi": "bà Mao",
+      "species_zh": "羊驼", "species_vi": "lạc đà alpaca",
+      "group": "北极星号",
+      "first": "s11-01",
+      "series": ["s11"],
+      "intro_vi": "Alpaca già lông màu kem, hiền hậu, đeo kính dày, lúc nào cũng đan len. Đi Tuyết Thành thăm bạn cũ.",
+      "traits": [{"zh": "慈祥", "py": "cíxiáng", "vi": "hiền từ"}, {"zh": "手巧", "py": "shǒu qiǎo", "vi": "khéo tay"}],
+      "quote": null,
+      "facts": [
+        {"after": "s11-04", "vi": "Tặng Lộc Minh một chiếc khăn quàng màu kem vừa đan xong."},
+        {"after": "s11-10", "vi": "Chính là 'Kim Đan Len', tên trộm chưa từng bị bắt ở Tuyết Thành 20 năm trước. Nhẫn Băng Tinh do người chồng thợ bạc làm tặng bà, bà nghèo phải bán; bà lấy lại nó và giấu trong tua rua khăn của Lộc Minh."},
+        {"after": "s11-12", "vi": "Được nhà Đại Giác cho đeo nhẫn một ngày và mời làm 'bà' danh dự của đám cưới."}
+      ]
+    },
+    {
+      "id": "baishan",
+      "zh": "白山", "py": "Bái Shān", "vi": "Bạch Sơn",
+      "species_zh": "灰狼", "species_vi": "sói xám",
+      "group": "雪城",
+      "first": "s11-02",
+      "series": ["s11", "s15"],
+      "intro_vi": "Bố của Bạch Sương, cựu cảnh sát trưởng Tuyết Thành, nổi tiếng nghiêm khắc. Dạ Bạch rất sợ phải ra mắt ông.",
+      "traits": [{"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "严格", "py": "yángé", "vi": "khắt khe"}],
+      "quote": null,
+      "facts": [
+        {"after": "s11-11", "vi": "Thử tài Dạ Bạch bằng một 'vụ án' cũ trong nhà, và lần đầu bật cười."},
+        {"after": "s15-01", "vi": "Đã quý con rể tương lai, khen Dạ Bạch chăm sóc con gái mình rất tốt."}
+      ]
+    },
+    {
+      "id": "linxia",
+      "zh": "林夏", "py": "Lín Xià", "vi": "Lâm Hạ",
+      "species_zh": "柴犬", "species_vi": "chó Shiba",
+      "group": "蓝湾镇",
+      "first": "s12-01",
+      "series": ["s12"],
+      "intro_vi": "Chó Shiba, biên tập viên vừa nghỉ việc vì kiệt sức. Theo di chúc của bà nội, cô về giữ hiệu sách Thủy triều trên đảo nhỏ, nơi cô sống mỗi mùa hè thuở bé.",
+      "traits": [{"zh": "认真", "py": "rènzhēn", "vi": "nghiêm túc"}, {"zh": "细心", "py": "xìxīn", "vi": "tinh ý"}, {"zh": "累", "py": "lèi", "vi": "mệt mỏi"}],
+      "quote": null,
+      "facts": [
+        {"after": "s12-02", "vi": "Dân biên tập nên vừa nhìn mảnh giấy đã biết: “这不是年轻人的字。” (Đây không phải chữ của người trẻ.)"},
+        {"after": "s12-11", "vi": "Bật đèn hải đăng soi đường cứu bác Hải; cùng Hải Sinh nói thật lòng."},
+        {"after": "s12-12", "vi": "Quyết định ở lại giữ hiệu sách Thủy triều."}
+      ]
+    },
+    {
+      "id": "haisheng",
+      "zh": "海生", "py": "Hǎi Shēng", "vi": "Hải Sinh",
+      "species_zh": "斑海豹", "species_vi": "hải cẩu đốm",
+      "group": "蓝湾镇",
+      "first": "s12-01",
+      "series": ["s12"],
+      "intro_vi": "Hải cẩu đốm, người giữ hải đăng cuối đảo. Trầm lặng, bơi rất giỏi, hay mang sách qua biển trong chiếc túi chống nước.",
+      "traits": [{"zh": "安静", "py": "ānjìng", "vi": "trầm lặng"}, {"zh": "温柔", "py": "wēnróu", "vi": "dịu dàng"}],
+      "quote": {"zh": "我叫海生，是看灯塔的。", "vi": "Tôi là Hải Sinh, người giữ hải đăng.", "from": "s12-01"},
+      "facts": [
+        {"after": "s12-06", "vi": "Thừa nhận người bơi đến ban đêm là anh, nhưng những mảnh giấy không phải anh viết: anh đang giữ bí mật cho một người."},
+        {"after": "s12-07", "vi": "Anh bơi theo để bảo vệ ông nội và đã hứa không nói với ai, sợ ông bị đưa vào viện."},
+        {"after": "s12-11", "vi": "Cùng Lâm Hạ nói thật lòng dưới ánh hải đăng."},
+        {"after": "s12-12", "vi": "Thành người mượn sách mới của hiệu sách."}
+      ]
+    },
+    {
+      "id": "haibo",
+      "zh": "海伯", "py": "Hǎi Bó", "vi": "bác Hải",
+      "species_zh": "海豹", "species_vi": "hải cẩu",
+      "group": "蓝湾镇",
+      "first": "s12-07",
+      "series": ["s12"],
+      "intro_vi": "Hải cẩu già, ông nội của Hải Sinh, từng là thủy thủ. Sống trong căn nhà nhỏ sau hải đăng, mắt đã kém, hay quên chuyện gần mà nhớ rõ chuyện xưa.",
+      "traits": [{"zh": "健忘", "py": "jiànwàng", "vi": "hay quên"}, {"zh": "慈祥", "py": "cíxiáng", "vi": "hiền từ"}],
+      "quote": {"zh": "今天星期几？", "vi": "Hôm nay thứ mấy?", "from": "s12-07"},
+      "facts": [
+        {"after": "s12-07", "vi": "Chính ông viết những mảnh giấy “秋，……”: ông quên bà Lâm Thu đã mất, vẫn bơi tới hiệu sách mỗi khi triều lên."},
+        {"after": "s12-08", "vi": "Năm mươi năm trước là người yêu của bà Lâm Thu; suốt 50 năm sau, thứ Tư nào ông cũng mượn một cuốn sách."},
+        {"after": "s12-11", "vi": "Nhận lại tập thơ 《海上的灯》 cùng lá thư bà để lại cho ông."}
+      ]
+    },
+    {
+      "id": "lindong",
+      "zh": "林冬", "py": "Lín Dōng", "vi": "Lâm Đông",
+      "species_zh": "柴犬", "species_vi": "chó Shiba",
+      "group": "蓝湾镇",
+      "first": "s12-02",
+      "series": ["s12"],
+      "intro_vi": "Chó Shiba, anh họ của Lâm Hạ, mặc bộ vest hơi nhàu, lúc nào cũng cười. Muốn em bán ngay hiệu sách cho nhà đầu tư.",
+      "traits": [{"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình (bề ngoài)"}, {"zh": "着急", "py": "zháojí", "vi": "nôn nóng"}],
+      "quote": {"zh": "小夏，你来得正好！", "vi": "Tiểu Hạ, em đến đúng lúc lắm!", "from": "s12-02"},
+      "facts": [
+        {"after": "s12-09", "vi": "Là kẻ lục tung hiệu sách để tìm 'cuốn sách đầu tiên' vì nợ nần; anh xấu hổ xin lỗi."},
+        {"after": "s12-12", "vi": "Ở lại trấn làm việc trả nợ."}
+      ]
+    },
+    {
+      "id": "henainai",
+      "zh": "鹤奶奶", "py": "Hè nǎinai", "vi": "bà Hạc",
+      "species_zh": "丹顶鹤", "species_vi": "sếu đầu đỏ",
+      "group": "雾山村",
+      "first": "s13-01",
+      "series": ["s13"],
+      "intro_vi": "Sếu đầu đỏ già, chủ lữ quán Vân Thê trăm năm tuổi. Hiền nhưng bướng, nhất quyết không bán lữ quán; từ khi chồng mất, bà khóa phòng nhạc của ông lại.",
+      "traits": [{"zh": "固执", "py": "gùzhí", "vi": "cố chấp"}, {"zh": "善良", "py": "shànliáng", "vi": "hiền hậu"}],
+      "quote": null,
+      "facts": [
+        {"after": "s13-09", "vi": "Bà nói: “我早就知道了。” — bà đã biết sự thật về 'bóng ma' từ trước."},
+        {"after": "s13-10", "vi": "Từ đêm đầu bà đã nhận ra tiếng ho của chồng trong bản ghi âm, nhưng im lặng để được nghe lại tiếng đàn của ông."},
+        {"after": "s13-12", "vi": "Phòng nhạc mở cửa lại, bà chơi lại bản nhạc của ông."}
+      ]
+    },
+    {
+      "id": "hexiaoya",
+      "zh": "鹤小雅", "py": "Hè Xiǎoyǎ", "vi": "Hạc Tiểu Nhã",
+      "species_zh": "丹顶鹤", "species_vi": "sếu đầu đỏ",
+      "group": "雾山村",
+      "first": "s13-01",
+      "series": ["s13"],
+      "intro_vi": "Cháu gái bà Hạc, làm việc ở thành phố, về làng để thuyết phục bà bán lữ quán. Thẳng tính; vừa thấy A Viễn là mặt lạnh tanh.",
+      "traits": [{"zh": "直接", "py": "zhíjiē", "vi": "thẳng thắn"}, {"zh": "孝顺", "py": "xiàoshùn", "vi": "hiếu thảo"}],
+      "quote": {"zh": "您一个人守着这么大的旅馆，我在城里怎么放心？", "vi": "Bà một mình giữ cái lữ quán to thế này, cháu ở thành phố sao yên tâm được?", "from": "s13-01"},
+      "facts": [
+        {"after": "s13-04", "vi": "Hóa ra cô và A Viễn từng yêu nhau thời đi học."},
+        {"after": "s13-11", "vi": "Cùng A Viễn nói thật lòng trên cầu Ngàn Đèn."}
+      ]
+    },
+    {
+      "id": "ayuan",
+      "zh": "阿远", "py": "Ā Yuǎn", "vi": "A Viễn",
+      "species_zh": "灰兔", "species_vi": "thỏ xám",
+      "group": "雾山村",
+      "first": "s13-01",
+      "series": ["s13"],
+      "intro_vi": "Thỏ xám, quản lý kiêm thợ sửa chữa của lữ quán Vân Thê, lúc nào cũng cầm tua vít. Tận tụy, yêu lữ quán như nhà.",
+      "traits": [{"zh": "勤劳", "py": "qínláo", "vi": "chăm chỉ"}, {"zh": "能干", "py": "nénggàn", "vi": "đảm đang"}, {"zh": "沉默", "py": "chénmò", "vi": "trầm lặng"}],
+      "quote": {"zh": "我叫阿远，是这儿的经理，也是修理工。", "vi": "Tôi là A Viễn, quản lý ở đây, kiêm luôn thợ sửa chữa.", "from": "s13-01"},
+      "facts": [
+        {"after": "s13-08", "vi": "Chính anh khoác khăn trải giường làm 'bóng ma' và giấu loa nhỏ dưới đàn piano — muốn lữ quán nổi tiếng trên mạng để khỏi phá sản."},
+        {"after": "s13-11", "vi": "Làm lành với Tiểu Nhã trên cầu Ngàn Đèn."}
+      ]
+    },
+    {
+      "id": "huanglaoban",
+      "zh": "黄老板", "py": "Huáng lǎobǎn", "vi": "ông chủ Hoàng",
+      "species_zh": "黄鼠狼", "species_vi": "chồn vàng",
+      "group": "雾山村",
+      "first": "s13-01",
+      "series": ["s13"],
+      "intro_vi": "Chồn vàng đi giày da bóng loáng, muốn mua đất của lữ quán để xây khu nghỉ dưỡng. Lúc nào cũng cười và không ngừng ép giá.",
+      "traits": [{"zh": "精明", "py": "jīngmíng", "vi": "khôn khéo"}, {"zh": "爱笑", "py": "ài xiào", "vi": "hay cười"}],
+      "quote": {"zh": "闹鬼的旅馆，谁还敢来住？我的价钱可不会一直等着您。", "vi": "Lữ quán có ma, ai còn dám đến ở? Cái giá của tôi không chờ bà mãi đâu.", "from": "s13-01"},
+      "facts": [
+        {"after": "s13-09", "vi": "Hóa ra ông không liên quan gì tới chuyện 'ma'."},
+        {"after": "s13-11", "vi": "Ông lớn lên ở làng, từng được ông Hạc giúp; ông đề nghị đầu tư sửa lữ quán thay vì mua."}
+      ]
+    },
+    {
+      "id": "xueqiu",
+      "zh": "雪球", "py": "Xuěqiú", "vi": "Tuyết Cầu",
+      "species_zh": "白鼬", "species_vi": "chồn ermine",
+      "group": "雾山村",
+      "first": "s13-01",
+      "series": ["s13"],
+      "intro_vi": "Chồn ermine trắng muốt, nhà văn viết truyện ma, đã ở lữ quán ba tuần. Khẳng định 'bóng ma' là thật vì tận mắt thấy hai lần.",
+      "traits": [{"zh": "兴奋", "py": "xīngfèn", "vi": "hào hứng"}, {"zh": "好奇", "py": "hàoqí", "vi": "tò mò"}],
+      "quote": null,
+      "facts": [
+        {"after": "s13-09", "vi": "Bài đăng 'thấy ma' của anh lên mạng sớm 10 phút: anh đã theo dõi và biết trước ai là 'bóng ma', nhưng giữ bí mật để có truyện viết."},
+        {"after": "s13-12", "vi": "Viết truyện về lữ quán 'có một người không muốn mất nhà'."}
+      ]
+    },
+    {
+      "id": "duoduo",
+      "zh": "朵朵", "py": "Duǒduǒ", "vi": "Đóa Đóa",
+      "species_zh": "小熊猫", "species_vi": "gấu trúc đỏ",
+      "group": "山城",
+      "first": "s14-01",
+      "series": ["s14"],
+      "intro_vi": "Gấu trúc đỏ 23 tuổi, thừa kế quầy bánh bao nhỏ của bố ở chợ đêm dưới dốc Thập Bát Thê. Chăm chỉ, nấu ngon, hay nhớ người bố đã mất.",
+      "traits": [{"zh": "勤劳", "py": "qínláo", "vi": "chăm chỉ"}, {"zh": "能干", "py": "nénggàn", "vi": "giỏi giang"}, {"zh": "好奇", "py": "hàoqí", "vi": "tò mò"}],
+      "quote": {"zh": "是谁放的呢？", "vi": "Ai để vậy nhỉ?", "from": "s14-01"},
+      "facts": [
+        {"after": "s14-06", "vi": "Biết người để hạc giấy mỗi tối là Hùng Thạch."},
+        {"after": "s14-09", "vi": "Lấy lại sổ công thức của bố từ A Điềm mà không hề giận em."},
+        {"after": "s14-12", "vi": "Đáp lại lời tỏ tình của Hùng Thạch bằng một xửng bánh bao làm riêng."}
+      ]
+    },
+    {
+      "id": "xiongshi",
+      "zh": "熊石", "py": "Xióng Shí", "vi": "Hùng Thạch",
+      "species_zh": "黑熊", "species_vi": "gấu đen",
+      "group": "山城",
+      "first": "s14-01",
+      "series": ["s14"],
+      "intro_vi": "Gấu đen lái cáp treo ca đêm, mọi người gọi là “anh Thạch Đầu”. To lớn mà rất nhút nhát; tối nào 11 giờ rưỡi cũng đến ăn một xửng bánh, ngồi một góc.",
+      "traits": [{"zh": "害羞", "py": "hàixiū", "vi": "nhút nhát"}, {"zh": "高大", "py": "gāodà", "vi": "cao lớn"}, {"zh": "安静", "py": "ānjìng", "vi": "lặng lẽ"}],
+      "quote": {"zh": "一笼小笼包，谢谢。", "vi": "Một xửng bánh bao nhỏ, cảm ơn.", "from": "s14-01"},
+      "facts": [
+        {"after": "s14-06", "vi": "Chính anh để hạc giấy mỗi tối, gấp từ vé cáp treo đã dùng, vì không biết nói chuyện."},
+        {"after": "s14-12", "vi": "Tỏ tình với Đóa Đóa bằng lời viết trong con hạc giấy cuối cùng, trên chuyến cáp treo đêm."}
+      ]
+    },
+    {
+      "id": "lameijie",
+      "zh": "辣妹姐", "py": "Làmèi jiě", "vi": "chị Lạt Muội",
+      "species_zh": "老虎", "species_vi": "hổ",
+      "group": "山城",
+      "first": "s14-01",
+      "series": ["s14"],
+      "intro_vi": "Hổ cái chủ quầy lẩu cay cạnh quầy Đóa Đóa. Nói to, cười vang nửa con phố, rất mê se duyên.",
+      "traits": [{"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình"}, {"zh": "爽快", "py": "shuǎngkuai", "vi": "sởi lởi"}],
+      "quote": {"zh": "快十一点半了，你的‘缆车熊’要来了吧？", "vi": "Sắp mười một giờ rưỡi rồi, ‘anh gấu cáp treo’ của em sắp đến rồi nhỉ?", "from": "s14-01"},
+      "facts": [
+        {"after": "s14-10", "vi": "Đề nghị cả chợ cùng làm một 'bàn ăn chung' mỗi tối."}
+      ]
+    },
+    {
+      "id": "tutuye",
+      "zh": "秃秃爷", "py": "Tūtū yé", "vi": "ông Ngốc Ngốc",
+      "species_zh": "秃鹫", "species_vi": "kền kền",
+      "group": "山城",
+      "first": "s14-02",
+      "series": ["s14"],
+      "intro_vi": "Kền kền già quản lý chợ đêm, nghiêm khắc và khó tính, hay chắp tay sau lưng đi tới đi lui.",
+      "traits": [{"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "严格", "py": "yángé", "vi": "khắt khe"}],
+      "quote": {"zh": "我早就说过，晚上收摊要把东西收好。夜市这么乱，丢东西是早晚的事。", "vi": "Tôi đã nói từ lâu rồi, tối dọn hàng phải cất đồ cho cẩn thận. Chợ đêm lộn xộn thế này, mất đồ là chuyện sớm muộn.", "from": "s14-02"},
+      "facts": [
+        {"after": "s14-03", "vi": "Tuyên bố nếu còn mất đồ sẽ dẹp các quầy nhỏ."},
+        {"after": "s14-10", "vi": "Thật ra ông biết có ai đó đói, đêm nào cũng lén để đồ ăn ở cửa hầm; giờ ông hối hận vì lời dọa dẹp chợ."}
+      ]
+    },
+    {
+      "id": "atian",
+      "zh": "阿甜", "py": "Ā Tián", "vi": "A Điềm",
+      "species_zh": "狐狸", "species_vi": "cáo con",
+      "group": "山城",
+      "first": "s14-08",
+      "series": ["s14"],
+      "intro_vi": "Cô bé cáo 9 tuổi, cùng anh trai A Tráng chăm bà nội ốm trong căn nhà dột cạnh hầm trú ẩn; bố mẹ đi làm ở thành phố xa.",
+      "traits": [{"zh": "可爱", "py": "kě'ài", "vi": "đáng yêu"}, {"zh": "懂事", "py": "dǒngshì", "vi": "hiểu chuyện"}],
+      "quote": {"zh": "我叫阿甜，他是我哥哥阿壮。", "vi": "Em là A Điềm, đây là anh em, A Tráng.", "from": "s14-08"},
+      "facts": [
+        {"after": "s14-08", "vi": "Hai anh em lấy đồ ăn mềm mang về cho bà rụng răng, và để lại sỏi trắng để 'xin lỗi' vì bà dạy lấy của ai phải trả."},
+        {"after": "s14-09", "vi": "Lấy nhầm sổ công thức của bố Đóa Đóa vì tưởng là sổ vẽ, còn tô màu một trang."},
+        {"after": "s14-11", "vi": "Được Đóa Đóa dạy làm bánh bao theo sổ của bố cô."}
+      ]
+    },
+    {
+      "id": "xiaoman_fox",
+      "zh": "小满", "py": "Xiǎo Mǎn", "vi": "Tiểu Mãn",
+      "species_zh": "北极狐", "species_vi": "cáo Bắc Cực",
+      "group": "雪松镇",
+      "first": "s16-01",
+      "series": ["s16"],
+      "intro_vi": "Cáo Bắc Cực 22 tuổi, bưu tá duy nhất của thị trấn Tuyết Tùng, mùa đông lông trắng muốt. Vui vẻ, tò mò, từ nhỏ đã mơ được đi xem thành phố lớn. (Khác Tiểu Mãn rái cá ở bộ “Đi tìm hồ Trăng”.)",
+      "traits": [{"zh": "开朗", "py": "kāilǎng", "vi": "vui vẻ"}, {"zh": "好奇", "py": "hàoqí", "vi": "tò mò"}, {"zh": "爱说话", "py": "ài shuōhuà", "vi": "hay nói"}],
+      "quote": {"zh": "春天……住在哪儿呢？", "vi": "Mùa xuân… sống ở đâu nhỉ?", "from": "s16-01"},
+      "facts": [
+        {"after": "s16-05", "vi": "Hiểu ra thư “寄给春天” là của bà Lộc, người đang dần quên."},
+        {"after": "s16-07", "vi": "Biết người viết thư trả lời là Hôi Nham, xin lỗi vì đã nghi oan anh."},
+        {"after": "s16-11", "vi": "Viết thư trả lời Hôi Nham: “雪化的时候，我在桥上等你。” (Khi tuyết tan, em sẽ đợi anh trên cầu.)"},
+        {"after": "s16-12", "vi": "Gặp Hôi Nham trên cây cầu gỗ khi tuyết tan."}
+      ]
+    },
+    {
+      "id": "huiyan",
+      "zh": "灰岩", "py": "Huī Yán", "vi": "Hôi Nham",
+      "species_zh": "灰狼", "species_vi": "sói xám",
+      "group": "雪松镇",
+      "first": "s16-01",
+      "series": ["s16"],
+      "intro_vi": "Sói xám, đội viên cứu hộ núi mới chuyển đến thị trấn. Cao lớn, ít nói, trên tai có một vết sẹo, trông dữ dằn nên ai cũng hơi sợ.",
+      "traits": [{"zh": "高大", "py": "gāodà", "vi": "cao lớn"}, {"zh": "不爱说话", "py": "bú ài shuōhuà", "vi": "ít nói"}, {"zh": "凶", "py": "xiōng", "vi": "trông dữ"}],
+      "quote": null,
+      "facts": [
+        {"after": "s16-03", "vi": "Nấu canh rất ngon, được cảm ơn là đỏ tai."},
+        {"after": "s16-07", "vi": "Chính anh viết thư ký tên 'Mùa xuân' cho bà Lộc, chép lại cách viết của ông Xuân Sinh để bà không phải đợi mãi."},
+        {"after": "s16-11", "vi": "Viết cho Tiểu Mãn một lá thư mà không dám ký tên."},
+        {"after": "s16-12", "vi": "Cùng Tiểu Mãn nói thật lòng trên cây cầu gỗ."}
+      ]
+    },
+    {
+      "id": "lunainai",
+      "zh": "鹿奶奶", "py": "Lù nǎinai", "vi": "bà Lộc",
+      "species_zh": "驯鹿", "species_vi": "tuần lộc",
+      "group": "雪松镇",
+      "first": "s16-02",
+      "series": ["s16"],
+      "intro_vi": "Tuần lộc 82 tuổi, sống một mình trong căn nhà gỗ gần cây cầu cũ cuối thị trấn. Nhà lúc nào cũng ấm, bà hay hỏi Tiểu Mãn khi nào 'mùa xuân' về.",
+      "traits": [{"zh": "慈祥", "py": "cíxiáng", "vi": "hiền từ"}, {"zh": "温暖", "py": "wēnnuǎn", "vi": "ấm áp"}],
+      "quote": {"zh": "说好了要回来的。我得好好等着。", "vi": "Đã hẹn là sẽ về rồi. Bà phải chờ cho thật tốt.", "from": "s16-02"},
+      "facts": [
+        {"after": "s16-05", "vi": "'Mùa xuân' là tên bà gọi chồng — ông Xuân Sinh, bưu tá ngày xưa, đã mất mười năm; thư không địa chỉ là bà viết cho ông."},
+        {"after": "s16-09", "vi": "Được cứu trên cây cầu trong đêm bão tuyết; bên lò sưởi, bà nhớ ra ông đã mất."},
+        {"after": "s16-10", "vi": "Mỗi tuần viết thư cho cả thị trấn, kể chuyện xưa của bà và ông Xuân Sinh."}
+      ]
+    },
+    {
+      "id": "mimi",
+      "zh": "蜜蜜", "py": "Mìmì", "vi": "Mật Mật",
+      "species_zh": "棕熊", "species_vi": "gấu nâu",
+      "group": "雪松镇",
+      "first": "s16-01",
+      "series": ["s16"],
+      "intro_vi": "Gấu nâu, bạn thân của Tiểu Mãn, mở tiệm bánh mật ong trên phố chính. Mê đọc tiểu thuyết tình cảm và mê se duyên.",
+      "traits": [{"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình"}, {"zh": "浪漫", "py": "làngmàn", "vi": "lãng mạn"}],
+      "quote": {"zh": "不过我觉得，长得凶的人，心里不一定凶。小说里都是这么写的。", "vi": "Nhưng mình thấy, người trông dữ thì trong lòng chưa chắc đã dữ. Trong tiểu thuyết đều viết như vậy cả.", "from": "s16-01"},
+      "facts": [
+        {"after": "s16-10", "vi": "Phát hiện một lá thư không tên mới được đặt vào ngăn kéo 'thư không giao được' của Tiểu Mãn."}
+      ]
+    }
+  ],
+  "places": [
+    {"id": "lulin", "zh": "绿林城", "py": "Lǜlín Chéng", "vi": "thành Lục Lâm", "first": "s6-01", "intro_vi": "Thành phố lớn nơi mọi loài cùng sống và làm việc; cửa, ghế, toa tàu đều có đủ cỡ, từ cửa to cho voi đến cửa nhỏ cho chuột."},
+    {"id": "zhongyangzhan", "zh": "绿林中央站", "py": "Lǜlín Zhōngyāng Zhàn", "vi": "ga Trung tâm Lục Lâm", "first": "s6-01", "intro_vi": "Nhà ga lớn của thành phố, có tàu điện ngầm và tàu đi xa; ngày nào cũng đông nghịt đủ loài."},
+    {"id": "shiwuchu", "zh": "失物招领处", "py": "shīwù zhāolǐngchù", "vi": "phòng đồ thất lạc", "first": "s6-01", "intro_vi": "Căn phòng ở tầng hầm của ga: kệ cao đầy đồ, mùi trà và giấy cũ. Mọi món đồ đều được ghi vào sổ đăng ký."},
+    {"id": "zhentanshe", "zh": "夜白侦探社", "py": "Yè Bái zhēntànshè", "vi": "văn phòng thám tử Dạ Bạch", "first": "s8-01", "intro_vi": "Văn phòng thám tử nhỏ trên tầng hai quán mì của thím Gấu, cùng tòa nhà với gác mái của A Chanh và phòng của Đậu Đậu. Cửa thường không khóa."},
+    {"id": "wushan", "zh": "雾山村", "py": "Wùshān Cūn", "vi": "làng Vụ Sơn", "first": "s6-01", "intro_vi": "Làng núi sương mù, quê của cáo đỏ A Chanh; đi tàu một chặng là tới thành Lục Lâm."},
+    {"id": "xuecheng", "zh": "雪城", "py": "Xuěchéng", "vi": "Tuyết Thành", "first": "s6-09", "intro_vi": "Thành phố phương bắc nhiều tuyết, có tàu đi từ ga Lục Lâm."},
+    {"id": "shakou", "zh": "沙口镇", "py": "Shākǒu Zhèn", "vi": "trấn Sa Khẩu", "first": "s7-02", "intro_vi": "Thị trấn nhỏ nắng gắt ở rìa sa mạc, có quán trà và chợ; mỗi ngày chỉ một chuyến tàu dừng."},
+    {"id": "yuelianghu", "zh": "月亮湖", "py": "Yuèliang Hú", "vi": "hồ Trăng", "first": "s7-01", "intro_vi": "Cái hồ trong truyền thuyết, ẩn sâu giữa sa mạc; người ta kể đêm trăng tròn, nước hồ sáng như mặt trăng."},
+    {"id": "bowuguan", "zh": "绿林博物馆", "py": "Lǜlín Bówùguǎn", "vi": "bảo tàng Lục Lâm", "first": "s8-02", "intro_vi": "Bảo tàng 70 năm tuổi, cũ và vắng khách. Sảnh trần rất cao có đèn chùm pha lê và mô hình cây cổ thụ cao chạm trần."},
+    {"id": "youju", "zh": "老邮局", "py": "lǎo yóujú", "vi": "bưu điện cũ", "first": "s10-01", "intro_vi": "Bưu điện lâu đời ở phố cổ Lục Lâm, cuối tháng sẽ đóng cửa. Nổi tiếng với hòm thư thời gian: thư gửi hôm nay, đúng mười năm sau mới giao, vào ngày Thất tịch."},
+    {"id": "beijixing", "zh": "北极星号", "py": "Běijíxīng Hào", "vi": "tàu Bắc Cực Tinh", "first": "s11-01", "intro_vi": "Tàu giường nằm chạy đêm từ ga Lục Lâm lên Tuyết Thành. Vì loài nào cũng đi chuyến này nên móc treo áo trong khoang cao gần chạm trần."},
+    {"id": "chaoxi", "zh": "潮汐书店", "py": "Cháoxī Shūdiàn", "vi": "Hiệu sách Thủy triều", "first": "s12-01", "intro_vi": "Hiệu sách cũ trên đảo nhỏ ngoài trấn biển Lam Loan. Chỉ đi qua được con đê đá khi triều xuống nên 'chỉ mở cửa khi triều xuống'; cuối đảo có ngọn hải đăng cũ."},
+    {"id": "yunqi", "zh": "云栖旅馆", "py": "Yúnqī Lǚguǎn", "vi": "lữ quán Vân Thê", "first": "s13-01", "intro_vi": "Lữ quán gỗ trăm năm tuổi ở lưng chừng núi phía trên làng Vụ Sơn, có suối nước nóng và một phòng nhạc khóa kín. Giữa làng là cầu Ngàn Đèn, nơi cả làng thả đèn mỗi dịp lễ."},
+    {"id": "shancheng", "zh": "山城夜市", "py": "Shānchéng yèshì", "vi": "chợ đêm Sơn Thành", "first": "s14-01", "intro_vi": "Chợ đêm dưới chân dốc Thập Bát Thê ở thành phố núi Sơn Thành, mở từ 7 giờ tối tới khuya; trên đầu là cáp treo vượt sông."},
+    {"id": "xuesong", "zh": "雪松镇", "py": "Xuěsōng Zhèn", "vi": "thị trấn Tuyết Tùng", "first": "s16-01", "intro_vi": "Thị trấn nhỏ nhà gỗ mái nhọn dưới chân núi tuyết. Mùa đông đường xuống núi bị chặn, thư từ mỗi tuần chỉ đến một lần."}
+  ],
+  "series": [
+    {"series": "s6", "kind_vi": "Đời thường ấm áp + bí ẩn", "hook_vi": "A Chanh lên thành Lục Lâm, làm phụ việc ở phòng đồ thất lạc của ga — và thấy trên kệ cao nhất một hộp nhạc khắc hoa văn giống hệt cửa nhà mình.", "summary_vi": "Hộp nhạc là quà sinh nhật Chanh Viễn làm cho con trai trước khi đi sửa tháp đồng hồ ở nơi khác. Ông bị thương, mất trí nhớ và ở lại Tuyết Thành; bác Rùa biết chuyện qua một lá thư cũ nên giữ hộp chờ. A Chanh cùng Bạch Sương lên Tuyết Thành; chiếc chìa khóa đồng ông luôn đeo mở được hộp, khúc hát ru đánh thức ký ức, hai bố con đoàn tụ. A Chanh trở thành người kế nghiệp của bác Rùa."},
+    {"series": "s7", "kind_vi": "Phiêu lưu sa mạc", "hook_vi": "Nửa tấm bản đồ không ai nhận đưa cô rái cá Tiểu Mãn tới rìa sa mạc, lần theo dấu người ông cậu từng đi tìm hồ Trăng 40 năm trước.", "summary_vi": "Thạch Đầu, Điểm Điểm, Mặc Mặc và đối thủ Lăng Phong cùng Tiểu Mãn vượt bão cát, Cổng Gió và một ngày không nước. Nhật ký cho thấy năm xưa Thanh Hòa quay về để cứu Thạch Đầu. Hồ Trăng đã khô vì động đất chặn mạch nước; cả đoàn đào thông dòng chảy, hồ sáng lại đêm trăng tròn và sông Thanh Xuyên ở quê Tiểu Mãn đầy nước trở lại."},
+    {"series": "s8", "kind_vi": "Trinh thám · Vụ án thứ nhất của Dạ Bạch", "hook_vi": "Viên Giọt Lệ Sao biến mất khỏi tủ kính còn nguyên khóa trong mười phút mất điện ở bảo tàng Lục Lâm. Phóng viên thực tập Lộc Minh theo chân một thám tử mèo đen lười biếng.", "summary_vi": "Thủ phạm là giám đốc Cao Viễn: ông dùng bộ hẹn giờ gây mất điện, mở tủ bằng chìa của mình rồi vươn cổ đặt viên đá vào tổ chim trên ngọn mô hình cây, định 'tìm lại' trước báo chí để cứu bảo tàng sắp đóng cửa vì nợ. Gấu mèo Hôi Hôi bị bắt oan được minh oan; bài báo của Lộc Minh khiến cả thành phố quyên góp cứu bảo tàng."},
+    {"series": "s9", "kind_vi": "Trinh thám · Vụ án thứ hai của Dạ Bạch", "hook_vi": "Ca sĩ họa mi Tiểu Dạ biến mất trước đêm nhạc lớn, rồi một giọng trầm lạ gọi điện đòi tiền chuộc.", "summary_vi": "Không hề có kẻ bắt cóc: Tiểu Dạ hỏng giọng, bị quản lý Kim Chủy ép hát nhép trong khi ông nấp sau màn bắt chước giọng cô. Cô bỏ đến tháp chuông của thầy cũ; Kim Chủy đốt lá thư cô để lại và dựng vụ bắt cóc giả bằng điện thoại trong sảnh nhà hát. Ông bị bắt quả tang sau màn trong đêm diễn, còn Tiểu Dạ tự kể sự thật và hát bằng giọng thật của mình."},
+    {"series": "s10", "kind_vi": "Trinh thám + tình cảm · Vụ án thứ ba của Dạ Bạch", "hook_vi": "Sắp tới Thất tịch, hộp 312 lá thư thời gian biến mất khỏi kho bưu điện, dù khóa cửa vẫn nguyên.", "summary_vi": "Thích Thích cuộn tròn trốn trong một bưu kiện ghi sai địa chỉ để vào kho, trong bóng tối ôm cả hộp thư, rồi được bưu điện 'trả về người gửi' — chính tiệm hoa của cô. Cô chỉ muốn lấy lại lá thư tỏ tình viết cho A Lật năm 12 tuổi và trả lại dần các thư khác. Trong hộp còn lá thư A Lật viết cho cô; hai người thành đôi đêm hội đèn, và Dạ Bạch tặng Bạch Sương một lá thư mười năm."},
+    {"series": "s11", "kind_vi": "Trinh thám + tình cảm · Vụ án thứ tư của Dạ Bạch", "hook_vi": "Trên chuyến tàu đêm lên Tuyết Thành ra mắt bố Bạch Sương, chiếc nhẫn Băng Tinh biến mất khỏi chiếc hộp vẫn khóa; tàu kẹt giữa bão tuyết, không ai xuống được.", "summary_vi": "Thủ phạm là bà Mao — 'Kim Đan Len', tên trộm chưa từng bị bắt 20 năm trước. Chiếc nhẫn do người chồng thợ bạc làm tặng bà, bà nghèo đã phải bán. Bà phát trà an thần, dùng kim đan mở khóa trong hai phút tàu qua đường hầm tối, rồi giấu nhẫn trong tua rua chiếc khăn tặng Lộc Minh. Bà tự thú và được mời dự đám cưới; dưới đèn băng, Dạ Bạch và Bạch Sương chính thức yêu nhau."},
+    {"series": "s12", "kind_vi": "Bí ẩn + tình cảm ở trấn biển", "hook_vi": "Lâm Hạ về giữ hiệu sách của bà nội trên đảo nhỏ. Đêm triều lên, không ai qua được đê, vậy mà sáng ra trên quầy lại có sách ướt và mảnh giấy gửi người bà đã mất.", "summary_vi": "Người để giấy là bác Hải, người yêu 50 năm trước của bà Lâm Thu: ông quên bà đã mất nên vẫn bơi qua mỗi khi triều lên, còn cháu ông là Hải Sinh bơi theo bảo vệ và giữ bí mật. 'Cuốn sách đầu tiên' — tập thơ 《海上的灯》 kèm lá thư chưa gửi — nằm trong chiếc ghế dài bên cửa sổ nhìn ra hải đăng. Đêm đại triều, Lâm Hạ bật đèn hải đăng cứu bác Hải và trả sách cho ông, rồi ở lại giữ hiệu sách bên Hải Sinh."},
+    {"series": "s13", "kind_vi": "Trinh thám + tình cảm · Vụ án thứ năm của Dạ Bạch", "hook_vi": "Bóng trắng ở hành lang và tiếng đàn từ căn phòng khóa kín khiến lữ quán Vân Thê vắng khách. Còn Dạ Bạch thì lén mang theo một chiếc nhẫn.", "summary_vi": "'Bóng ma' là A Viễn khoác khăn trải giường; tiếng đàn phát ra từ chiếc loa nhỏ giấu dưới piano với bản ghi âm cũ của ông Hạc — anh muốn lữ quán nổi tiếng để khỏi phá sản. Nhà văn Tuyết Cầu đã biết trước nên đăng bài sớm 10 phút, còn bà Hạc cũng biết từ đầu. Bài báo thật của Lộc Minh kéo khách tới, ông chủ Hoàng đầu tư sửa lữ quán, và Dạ Bạch cầu hôn Bạch Sương thành công trên cầu Ngàn Đèn."},
+    {"series": "s14", "kind_vi": "Tình cảm + bí ẩn nhẹ ở thành phố núi", "hook_vi": "Tối nào trên quầy bánh bao của Đóa Đóa cũng có một con hạc giấy vàng. Cùng lúc đó, chợ đêm bắt đầu mất đồ ăn.", "summary_vi": "Hạc giấy là của anh gấu lái cáp treo Hùng Thạch, gấp từ vé cáp treo vì không dám nói chuyện. Người lấy đồ ăn là hai cáo con A Điềm và A Tráng, mang đồ mềm về cho bà ốm và để lại sỏi trắng xin lỗi; A Điềm còn lấy nhầm sổ công thức của bố Đóa Đóa. Ông Ngốc Ngốc khó tính hóa ra vẫn lén để đồ ăn cho các em; cả chợ lập bàn ăn chung, và Hùng Thạch tỏ tình bằng con hạc cuối cùng."},
+    {"series": "s15", "kind_vi": "Trinh thám + gia đình · Vụ án thứ sáu của Dạ Bạch", "hook_vi": "Bảy ngày trước đám cưới của Dạ Bạch và Bạch Sương, trâm bạc Bông Tuyết nhà họ Bạch biến mất trong màn ảo thuật của một ông mèo đen già.", "summary_vi": "Trâm chưa từng mất trong lúc diễn: bà nội Bạch Sương làm gãy một cánh, lén mang tới bác thợ Lửng sửa, nên hộp trống từ đầu. Ảo thuật gia Dạ Ảnh là bố Dạ Bạch; vụ 'trộm ngọc' 20 năm trước đã được minh oan trong một mẩu tin nhỏ không ai đọc, và suốt 20 năm ông vẫn gửi tiền nuôi con. Bạch Sương là người bí mật mời ông. Cha con làm lành, đám cưới trọn vẹn, Lăng Phong tỏ tình với Lộc Minh."},
+    {"series": "s16", "kind_vi": "Tình cảm + bí ẩn nhẹ ở thị trấn tuyết", "hook_vi": "Mỗi sáng thứ Hai, cô bưu tá Tiểu Mãn lại thấy trong hòm thư một lá thư không tem, không địa chỉ, chỉ ghi “寄给春天”.", "summary_vi": "Người viết là bà Lộc, quên rằng chồng bà — ông Xuân Sinh, người bà gọi là 'Mùa xuân' — đã mất. Anh sói cứu hộ Hôi Nham, người bị Tiểu Mãn nghi oan, thật ra viết thư trả lời, bắt chước cách viết của ông để an ủi bà. Đêm bão tuyết, hai người cứu bà trên cây cầu cũ; bà nhớ lại và cảm ơn Hôi Nham. Khi tuyết tan, Tiểu Mãn và Hôi Nham hẹn nhau trên cầu."}
+  ]
+}

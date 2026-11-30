@@ -1,0 +1,91 @@
+{
+ "s11-01": {
+  "zh": "白霜带夜白坐北极星号去雪城，给奶奶过八十岁生日，鹿鸣也一起去。车上，驯鹿大角拿出奶奶留下的冰晶戒指，说要在婚礼上送给雪绒。貂老板想出十万买，大角不卖，羊驼毛奶奶却一直看着戒指。",
+  "vi": "Bạch Sương đưa Dạ Bạch đi tàu Bắc Cực Tinh đến Tuyết Thành mừng thọ tám mươi của bà nội, Lộc Minh cũng đi cùng. Trên tàu, tuần lộc Đại Giác lấy ra chiếc nhẫn Băng Tinh bà nội để lại, nói sẽ tặng Tuyết Nhung trong lễ cưới. Ông chủ Điêu muốn trả mười vạn để mua, Đại Giác không bán, còn bà Mao lạc đà alpaca thì cứ nhìn chiếc nhẫn mãi.",
+  "clues": [
+   {"zh": "毛奶奶说眼睛不好，织毛线却从来不看手。", "vi": "Bà Mao nói mắt kém, nhưng đan len chẳng bao giờ nhìn tay."},
+   {"zh": "毛奶奶看着戒指，拿茶杯的手轻轻发抖。", "vi": "Bà Mao nhìn chiếc nhẫn, tay cầm cốc trà khẽ run."},
+   {"zh": "夜里两点过隧道，车厢的灯会关两分钟。", "vi": "Hai giờ đêm tàu qua đường hầm, đèn toa sẽ tắt hai phút."}
+  ]
+ },
+ "s11-02": {
+  "zh": "毛奶奶给大家送了安神茶，只有夜白怕烫，把茶倒掉了。夜里两点，火车进了隧道，夜白迷迷糊糊听见一种小小的声音。第二天早上，大雪埋住了铁路，大角盒子里的戒指却不见了。",
+  "vi": "Bà Mao mời mọi người trà an thần, chỉ có Dạ Bạch sợ nóng nên đã đổ trà đi. Hai giờ đêm, tàu vào đường hầm, Dạ Bạch mơ màng nghe thấy một tiếng động nhỏ. Sáng hôm sau, tuyết lớn vùi lấp đường ray, còn chiếc nhẫn trong hộp của Đại Giác thì đã biến mất.",
+  "clues": [
+   {"zh": "毛奶奶问过大角，盒子的锁结不结实，放在哪儿。", "vi": "Bà Mao từng hỏi Đại Giác khóa hộp có chắc không, cất ở đâu."},
+   {"zh": "隧道里，夜白听见“咔嗒、咔嗒”的声音。", "vi": "Trong đường hầm, Dạ Bạch nghe thấy tiếng “cạch, cạch”."},
+   {"zh": "盒子的锁没坏，大衣挂在很高的衣钩上。", "vi": "Khóa hộp không hỏng, áo khoác treo trên móc rất cao."}
+  ]
+ },
+ "s11-03": {
+  "zh": "火车停在雪地里，谁也下不了车，白霜开始调查。大家把整节车厢找了一遍，也没找到戒指。貂老板说小乌鸦乌乌偷的，可她的宝贝都不是真银子。这时，冬冬发现貂老板房间旁边的通风口松了。",
+  "vi": "Tàu dừng giữa đồng tuyết, không ai xuống được, Bạch Sương bắt đầu điều tra. Mọi người lục soát cả toa tàu mà vẫn không tìm thấy chiếc nhẫn. Ông chủ Điêu nói quạ con Ô Ô đã lấy trộm, nhưng báu vật của cô bé chẳng có món nào là bạc thật. Lúc đó, Đông Đông phát hiện lỗ thông gió cạnh phòng ông chủ Điêu bị lỏng.",
+  "clues": [
+   {"zh": "大衣领子上有一根奶油色的毛。", "vi": "Trên cổ áo khoác có một sợi lông màu kem."},
+   {"zh": "通风口很窄，只有很瘦的动物才钻得过去。", "vi": "Lỗ thông gió rất hẹp, chỉ con vật rất gầy mới chui qua được."}
+  ]
+ },
+ "s11-04": {
+  "zh": "貂老板承认夜里从通风口出去过，可他只是去餐车偷吃蛋糕，凌风可以证明。毛奶奶织好一条围巾，送给了鹿鸣。傍晚，凌风说他在隧道里看见过一点红光，跟列车长手电筒的颜色一样。",
+  "vi": "Ông chủ Điêu thừa nhận đêm qua có chui ra qua lỗ thông gió, nhưng chỉ để lén ăn bánh ngọt ở toa ăn, Lăng Phong có thể làm chứng. Bà Mao đan xong một chiếc khăn quàng, tặng cho Lộc Minh. Chiều tối, Lăng Phong nói trong đường hầm anh từng thấy một đốm sáng đỏ, cùng màu với đèn pin của trưởng tàu.",
+  "clues": [
+   {"zh": "貂老板的首饰店生意不好，他很想要那枚戒指。", "vi": "Tiệm trang sức của ông chủ Điêu làm ăn kém, ông rất muốn chiếc nhẫn."},
+   {"zh": "毛奶奶花了一个上午，织好了一条奶油色的围巾。", "vi": "Bà Mao mất một buổi sáng để đan xong một chiếc khăn màu kem."},
+   {"zh": "隧道里，走廊那头有一点慢慢移动的红光。", "vi": "Trong đường hầm, cuối hành lang có một đốm sáng đỏ di chuyển chậm."}
+  ]
+ },
+ "s11-05": {
+  "zh": "冬冬说他只是在查车，可他怎么跳也够不着高高的衣钩。夜白说，拿走戒指的人一定能轻松碰到衣钩。这时，大角在雪绒的包里发现了一个绒布盒子，雪绒哭着跑开了。",
+  "vi": "Đông Đông nói mình chỉ đi kiểm tra tàu, nhưng nhảy thế nào cũng không với tới chiếc móc treo cao. Dạ Bạch nói người lấy chiếc nhẫn chắc chắn có thể dễ dàng chạm tới móc áo. Lúc đó, Đại Giác phát hiện trong túi của Tuyết Nhung có một chiếc hộp nhung, Tuyết Nhung khóc rồi bỏ chạy.",
+  "clues": [
+   {"zh": "车厢里的椅子是固定的，离衣钩太远。", "vi": "Ghế trong toa được gắn cố định, cách móc áo quá xa."},
+   {"zh": "毛奶奶送的围巾，一头比另一头重一点儿。", "vi": "Chiếc khăn bà Mao tặng có một đầu nặng hơn đầu kia một chút."}
+  ]
+ },
+ "s11-06": {
+  "zh": "雪绒的盒子里是一块手表，是她想在婚礼上送给大角的礼物。大角向她道歉，两个人和好了。夜白把每个人夜里做的事写下来，觉得有地方不对。这时，冬冬说扫雪车明天晚上才到，车上的吃的也快没了。",
+  "vi": "Trong hộp của Tuyết Nhung là một chiếc đồng hồ, món quà cô định tặng Đại Giác trong lễ cưới. Đại Giác xin lỗi cô, hai người làm lành. Dạ Bạch ghi lại việc mỗi người làm trong đêm, và thấy có chỗ không ổn. Lúc này, Đông Đông báo xe dọn tuyết tối mai mới đến, đồ ăn trên tàu cũng sắp hết.",
+  "clues": [
+   {"zh": "很多人都说，喝完茶以后睡得特别沉。", "vi": "Nhiều người đều nói uống trà xong thì ngủ rất say."}
+  ]
+ },
+ "s11-07": {
+  "zh": "大家把吃的分着吃，夜白给白霜爸爸的鱼干也被吃光了。毛奶奶说起她去世的老伴儿。晚上，白霜告诉夜白，她的信里写了很多他的事。夜深了，鹿鸣忽然想起一篇旧报纸上的文章。",
+  "vi": "Mọi người chia nhau đồ ăn, túi cá khô Dạ Bạch định tặng bố Bạch Sương cũng bị ăn sạch. Bà Mao kể về người chồng đã khuất của mình. Buổi tối, Bạch Sương nói với Dạ Bạch rằng trong thư cô đã viết rất nhiều chuyện về anh. Đêm khuya, Lộc Minh bỗng nhớ ra một bài báo cũ.",
+  "clues": [
+   {"zh": "毛奶奶的老伴儿以前是做银器的。", "vi": "Chồng bà Mao trước đây làm đồ bạc."},
+   {"zh": "二十年前，雪城有一个从来没被抓到的小偷。", "vi": "Hai mươi năm trước, Tuyết Thành có một tên trộm chưa từng bị bắt."}
+  ]
+ },
+ "s11-08": {
+  "zh": "鹿鸣说，二十年前雪城有个小偷叫“毛线针”，每次偷完东西都会留下一朵毛线小花。白霜觉得不能只凭一个故事就怀疑老人。夜白又看了一次戒指盒，在绒布下面找到了一朵奶油色的毛线小花。",
+  "vi": "Lộc Minh kể hai mươi năm trước ở Tuyết Thành có một tên trộm gọi là “Kim Đan Len”, mỗi lần trộm xong đều để lại một bông hoa len nhỏ. Bạch Sương thấy không thể chỉ dựa vào một câu chuyện mà nghi ngờ người già. Dạ Bạch xem lại hộp nhẫn một lần nữa, và tìm thấy dưới lớp nhung một bông hoa len nhỏ màu kem.",
+  "clues": [
+   {"zh": "“毛线针”每次都留下一朵毛线织的小花。", "vi": "“Kim Đan Len” lần nào cũng để lại một bông hoa nhỏ đan bằng len."},
+   {"zh": "盒子的绒布下面，有一朵奶油色的毛线小花。", "vi": "Dưới lớp nhung trong hộp có một bông hoa len nhỏ màu kem."}
+  ]
+ },
+ "s11-09": {
+  "zh": "夜白关了灯，毛奶奶在黑暗里织毛线，一针也没错，她的眼镜也是平的。夜白讲出了那天夜里发生的事。毛奶奶却笑着问，戒指在哪儿呢？夜白想了想，向鹿鸣借她的围巾。",
+  "vi": "Dạ Bạch tắt đèn, bà Mao đan len trong bóng tối mà không sai một mũi nào, kính của bà cũng chỉ là kính phẳng. Dạ Bạch kể lại những gì đã xảy ra đêm hôm đó. Nhưng bà Mao mỉm cười hỏi: vậy chiếc nhẫn ở đâu? Dạ Bạch nghĩ một lúc, rồi hỏi mượn chiếc khăn quàng của Lộc Minh.",
+  "clues": [
+   {"zh": "关了灯，毛奶奶织毛线一针也没错。", "vi": "Tắt đèn rồi, bà Mao đan len vẫn không sai một mũi."},
+   {"zh": "毛奶奶的眼镜片是平的，字一点儿也没变大。", "vi": "Mắt kính của bà Mao là kính phẳng, chữ chẳng to lên chút nào."}
+  ]
+ },
+ "s11-10": {
+  "zh": "戒指就藏在鹿鸣围巾的流苏里。毛奶奶承认自己就是“毛线针”，这枚戒指是她丈夫五十年前亲手为她做的，里面刻着“给毛”。第二天火车到了雪城，白霜的爸爸白山正在站台上等着。",
+  "vi": "Chiếc nhẫn được giấu trong tua rua chiếc khăn của Lộc Minh. Bà Mao thừa nhận mình chính là “Kim Đan Len”, chiếc nhẫn này do chồng bà tự tay làm tặng bà năm mươi năm trước, bên trong khắc hai chữ “给毛” (tặng Mao). Hôm sau tàu đến Tuyết Thành, bố của Bạch Sương là Bạch Sơn đang đứng chờ trên sân ga.",
+  "clues": []
+ },
+ "s11-11": {
+  "zh": "在白家的晚饭上，白山问了夜白很多问题。白山说起二十多年前一个蛋糕不见的案子，夜白只问了三个问题，就知道是五岁的白霜吃的。这时大角打来电话，说想请毛奶奶来参加婚礼。",
+  "vi": "Trong bữa tối ở nhà họ Bạch, Bạch Sơn hỏi Dạ Bạch rất nhiều câu. Bạch Sơn kể về vụ một chiếc bánh kem biến mất hơn hai mươi năm trước, Dạ Bạch chỉ hỏi ba câu là biết người ăn chính là Bạch Sương lúc năm tuổi. Lúc đó Đại Giác gọi điện tới, nói muốn mời bà Mao đến dự lễ cưới.",
+  "clues": []
+ },
+ "s11-12": {
+  "zh": "冰灯节的婚礼上，毛奶奶亲手把戒指戴在雪绒手上，成了大角家的奶奶。凌风请鹿鸣跳舞，说以后给她写信。夜白在冰灯下对白霜说：“我们，在一起吧。”白霜笑着拉起了他的手。",
+  "vi": "Trong lễ cưới ở hội đèn băng, bà Mao tự tay đeo nhẫn cho Tuyết Nhung và trở thành bà nội của nhà Đại Giác. Lăng Phong mời Lộc Minh nhảy, nói sau này sẽ viết thư cho cô. Dưới đèn băng, Dạ Bạch nói với Bạch Sương: “Chúng ta ở bên nhau nhé.” Bạch Sương mỉm cười nắm lấy tay anh.",
+  "clues": []
+ }
+}

@@ -1,0 +1,89 @@
+{
+  "s7-01": {
+    "zh": "水獭小满在鹤师傅的地图店当学徒，奶奶来信说柳湾的青川河越来越浅。阿橙送来半张旧地图，角上的柳叶和“月亮湖”是舅爷青禾的记号。鹤师傅说青禾四十年前和骆驼石头去过沙漠，小满决定去沙口镇。",
+    "vi": "Cô rái cá Tiểu Mãn học việc ở tiệm bản đồ của bác thợ Hạc, bà nội viết thư nói sông Thanh Xuyên ở Liễu Loan ngày càng cạn. A Chanh mang tới nửa tấm bản đồ cũ, chiếc lá liễu và chữ “hồ Trăng” ở góc là dấu riêng của ông cậu Thanh Hòa. Bác Hạc kể bốn mươi năm trước Thanh Hòa từng cùng lạc đà Thạch Đầu vào sa mạc, Tiểu Mãn quyết định đi trấn Sa Khẩu.",
+    "clues": [
+      {"zh": "地图的边很整齐，像是被剪刀剪开的。", "vi": "Mép bản đồ rất thẳng, như bị kéo cắt đôi."},
+      {"zh": "一条虚线伸进沙漠，到纸边就断了。", "vi": "Một đường nét đứt đi vào sa mạc, đến mép giấy thì đứt."}
+    ]
+  },
+  "s7-02": {
+    "zh": "小满到了沙漠边的沙口镇，小麻雀点点带她去找老骆驼石头。石头看到青禾的名字，却让她回家。这时探险家凌风来了，要用很多钱买石头手里的另外半张地图。",
+    "vi": "Tiểu Mãn đến trấn Sa Khẩu bên rìa sa mạc, chú chim sẻ nhỏ Điểm Điểm dẫn cô đi tìm lạc đà già Thạch Đầu. Thạch Đầu thấy tên Thanh Hòa nhưng lại bảo cô về nhà. Lúc đó nhà thám hiểm Lăng Phong đến, muốn bỏ nhiều tiền mua nửa tấm bản đồ còn lại đang ở trong tay Thạch Đầu.",
+    "clues": [
+      {"zh": "另外半张月亮湖地图在石头手里。", "vi": "Nửa còn lại của bản đồ hồ Trăng nằm trong tay Thạch Đầu."}
+    ]
+  },
+  "s7-03": {
+    "zh": "石头不卖地图，他让小满在干河床里找到水，才带她进沙漠。离开凌风的穿山甲墨墨帮她看土，她在河道转弯的地方闻到了水，挖出了清水。第二天三个伙伴出发了，石头的大包里却传出了一声“啾”。",
+    "vi": "Thạch Đầu không bán bản đồ, ông đặt điều kiện Tiểu Mãn phải tìm được nước ở lòng sông khô thì mới dẫn cô vào sa mạc. Chú tê tê Mặc Mặc vừa rời đoàn của Lăng Phong giúp cô xem đất, cô ngửi thấy nước ở khúc quanh lòng sông và đào ra nước trong. Hôm sau ba người bạn lên đường, nhưng trong chiếc túi lớn của Thạch Đầu lại vọng ra một tiếng “chíp”.",
+    "clues": [
+      {"zh": "黏土上面会留住水，最可能在河道转弯的地方。", "vi": "Nước sẽ đọng lại trên lớp đất sét, nhiều khả năng nhất là ở khúc quanh của lòng sông."}
+    ]
+  },
+  "s7-04": {
+    "zh": "点点偷偷躲在包里跟来了，队伍变成了四个。石头教大家白天休息，晚上看星星赶路。他说起青禾，却又停住了，小满觉得那次旅行一定发生过什么。第二天下午，点点看见西边来了沙暴。",
+    "vi": "Điểm Điểm đã lén trốn trong túi đi theo, đoàn có thêm thành viên thứ tư. Thạch Đầu dạy mọi người ban ngày nghỉ, ban đêm nhìn sao mà đi. Ông kể về Thanh Hòa rồi lại ngừng, Tiểu Mãn cảm thấy chuyến đi năm ấy chắc chắn đã xảy ra chuyện gì đó. Chiều hôm sau, Điểm Điểm thấy bão cát kéo đến từ phía tây.",
+    "clues": [
+      {"zh": "沙子上的花纹告诉你风从哪儿来。", "vi": "Hoa văn trên cát cho biết gió từ đâu tới."}
+    ]
+  },
+  "s7-05": {
+    "zh": "大家躲进一个旧站，点点为了拿水壶被风卷走了。石头带着小满走进沙暴，小满闻到水壶的味道，找到了点点。风停以后，一面石墙露了出来，夜里远处传来了像唱歌一样的声音。",
+    "vi": "Mọi người nấp vào một trạm cũ, Điểm Điểm vì muốn nhặt bình nước mà bị gió cuốn đi. Thạch Đầu dẫn Tiểu Mãn đi vào cơn bão cát, Tiểu Mãn ngửi thấy mùi bình nước và tìm thấy Điểm Điểm. Gió ngừng, một bức tường đá lộ ra, ban đêm từ xa vọng lại âm thanh như tiếng hát.",
+    "clues": [
+      {"zh": "石墙上刻着水獭和骆驼并肩走，头上有圆月。", "vi": "Trên tường đá khắc một con rái cá và một con lạc đà đi sánh vai, trên đầu có trăng tròn."},
+      {"zh": "墙下写着：“月圆之夜，跟着唱歌的石头走”。", "vi": "Dưới tường viết: “Đêm trăng tròn, hãy đi theo những tảng đá biết hát”."}
+    ]
+  },
+  "s7-06": {
+    "zh": "墨墨说唱歌的声音是风吹过石洞发出来的，地图上也画着这些石头。大家在山谷里发现了受伤的凌风，小满把自己的水给了他。凌风拿出一本画着柳叶的旧本子，说这是青禾的日记。",
+    "vi": "Mặc Mặc nói tiếng hát là do gió thổi qua các hốc đá, trên bản đồ cũng có vẽ những tảng đá này. Mọi người phát hiện Lăng Phong bị thương trong thung lũng, Tiểu Mãn đưa nước của mình cho anh. Lăng Phong lấy ra một cuốn sổ cũ vẽ lá liễu, nói đây là nhật ký của Thanh Hòa.",
+    "clues": [
+      {"zh": "地图左半边最后画着几块怪石，旁边写着“歌”字。", "vi": "Cuối nửa bên trái bản đồ vẽ mấy tảng đá kỳ lạ, bên cạnh viết chữ “ca”."}
+    ]
+  },
+  "s7-07": {
+    "zh": "日记里写着，四十年前石头病了，青禾离湖只有两天，却扶着朋友回去了。石头一直以为青禾怪他，读完哭了。凌风也决定跟大家一起走，可是第二天，水袋破了，水只够喝一天。",
+    "vi": "Nhật ký viết rằng bốn mươi năm trước Thạch Đầu bị ốm, Thanh Hòa chỉ còn cách hồ hai ngày đường nhưng đã dìu bạn quay về. Thạch Đầu luôn tưởng Thanh Hòa trách mình, đọc xong ông bật khóc. Lăng Phong cũng quyết định đi cùng mọi người, nhưng hôm sau túi nước bị thủng, nước chỉ còn đủ uống một ngày.",
+    "clues": [
+      {"zh": "日记最后写：风之门在骨头谷后面。", "vi": "Cuối nhật ký viết: Cổng Gió ở phía sau thung lũng Xương."}
+    ]
+  },
+  "s7-08": {
+    "zh": "没有水了，石头把自己的水给了点点，后来累得跪倒在沙子里。小满不愿丢下他，在黑色的石头下面闻到了水，墨墨挖土，凌风推开大石头，大家终于喝到了水。晚上点点飞上天，看见前面有骨头谷，还有一道银光。",
+    "vi": "Hết nước, Thạch Đầu nhường phần nước của mình cho Điểm Điểm, rồi kiệt sức quỵ xuống cát. Tiểu Mãn không chịu bỏ ông lại, cô ngửi thấy nước dưới bãi đá đen, Mặc Mặc đào đất, Lăng Phong đẩy tảng đá lớn ra, cuối cùng mọi người cũng được uống nước. Buổi tối Điểm Điểm bay lên trời, thấy phía trước có thung lũng Xương và một tia sáng bạc.",
+    "clues": [
+      {"zh": "这种黑色石头的缝儿里能存水。", "vi": "Khe của loại đá đen này giữ được nước."},
+      {"zh": "骨头谷后面两座高山中间，有一道银光在闪。", "vi": "Giữa hai ngọn núi cao sau thung lũng Xương có một tia sáng bạc lấp lánh."}
+    ]
+  },
+  "s7-09": {
+    "zh": "风之门一直刮大风，只有月亮到头顶的时候才停几分钟。大家拼好两张半地图，分好工作，在风停的时候走进了第二条路，最后把石头拉了出来。可是门后面没有湖，只有一片干裂的土地。",
+    "vi": "Cổng Gió lúc nào cũng có gió lớn, chỉ khi trăng lên đến đỉnh đầu mới ngừng vài phút. Mọi người ghép hai nửa tấm bản đồ, chia việc cho nhau, nhân lúc gió ngừng đi vào nhánh đường thứ hai, cuối cùng kéo được Thạch Đầu ra. Nhưng sau cổng không có hồ, chỉ có một vùng đất khô nứt nẻ.",
+    "clues": [
+      {"zh": "风之门只在月亮走到头顶时停几分钟。", "vi": "Cổng Gió chỉ ngừng vài phút khi trăng lên đến đỉnh đầu."},
+      {"zh": "进门后路分三条，第二条旁边画着柳叶。", "vi": "Vào cổng đường chia ba nhánh, cạnh nhánh thứ hai có vẽ lá liễu."}
+    ]
+  },
+  "s7-10": {
+    "zh": "这里以前是一个大湖，凌风很生气，点点也哭了。小满却闻到水就在附近，墨墨发现一堆乱石堵住了水流进湖的路，这也可能是青川变干的原因。天黑以前，墨墨听见大石头下面有水在流。",
+    "vi": "Nơi này trước kia là một cái hồ lớn, Lăng Phong rất tức giận, Điểm Điểm cũng khóc. Nhưng Tiểu Mãn ngửi thấy nước ở ngay gần đây, Mặc Mặc phát hiện một đống đá lộn xộn đã chặn đường nước chảy vào hồ, đó cũng có thể là lý do sông Thanh Xuyên bị cạn. Trước khi trời tối, Mặc Mặc nghe thấy bên dưới tảng đá lớn có nước đang chảy.",
+    "clues": [
+      {"zh": "石壁上有一条很高的白线。", "vi": "Trên vách đá có một vạch trắng ở rất cao."},
+      {"zh": "乱石的断面颜色不一样。", "vi": "Mặt vỡ của đống đá lộn xộn có màu sắc khác nhau."}
+    ]
+  },
+  "s7-11": {
+    "zh": "大家花了两天搬石头，凌风也不愿意一个人先走。月圆之夜，最后一块大石头倒了，清水冲了出来，月亮湖又有了水。石头把青禾的柳叶放在水上，小满看见湖水流进一条石缝，正对着青川的方向。",
+    "vi": "Mọi người mất hai ngày dời đá, Lăng Phong cũng không chịu đi trước một mình. Đêm trăng tròn, tảng đá lớn cuối cùng đổ xuống, nước trong phun trào ra, hồ Trăng lại có nước. Thạch Đầu thả chiếc lá liễu của Thanh Hòa lên mặt nước, Tiểu Mãn thấy nước hồ chảy vào một khe đá hướng đúng về phía sông Thanh Xuyên.",
+    "clues": [
+      {"zh": "柳叶被水带进了西边石壁下的一条窄缝。", "vi": "Chiếc lá liễu bị nước cuốn vào một khe hẹp dưới vách đá phía tây."}
+    ]
+  },
+  "s7-12": {
+    "zh": "五个人回到沙口镇，每个人都有了新的开始。小满回到柳湾，青川的水涨起来了，奶奶说是月亮湖醒了。小满画了一张新地图，寄给鹤师傅和阿橙，信封上写着：“给需要找路的人。”",
+    "vi": "Năm người trở về trấn Sa Khẩu, mỗi người đều có một khởi đầu mới. Tiểu Mãn về đến Liễu Loan, nước sông Thanh Xuyên đã dâng lên, bà nội nói đó là hồ Trăng đã thức dậy. Tiểu Mãn vẽ một tấm bản đồ mới, gửi cho bác thợ Hạc và A Chanh, trên phong bì viết: “Tặng những người cần tìm đường.”",
+    "clues": []
+  }
+}

@@ -1,0 +1,89 @@
+{
+ "s8-01": {
+  "zh": "实习记者鹿鸣去采访住在熊婶面馆楼上的侦探夜白。夜白闭着眼睛，就说出了她的很多事情。这时，警察白霜打来电话：绿林博物馆的星之泪昨天晚上被偷了。",
+  "vi": "Phóng viên thực tập Lộc Minh đi phỏng vấn thám tử Dạ Bạch sống trên lầu tiệm mì của thím Gấu. Dạ Bạch nhắm mắt mà vẫn nói ra rất nhiều chuyện về cô. Lúc đó, cảnh sát Bạch Sương gọi điện tới: viên Giọt Lệ Sao của bảo tàng Lục Lâm đã bị trộm tối qua.",
+  "clues": []
+ },
+ "s8-02": {
+  "zh": "馆长高远说，开幕晚会上停电十分钟，灯亮以后宝石就不见了。玻璃没有破，柜子是用钥匙打开的，钥匙只有两把。夜白躺在地上看吊灯。最后，警察局说抓到了嫌疑人浣熊灰灰。",
+  "vi": "Giám đốc bảo tàng Cao Viễn kể rằng trong buổi tiệc khai mạc, điện mất mười phút, đèn sáng lại thì viên đá quý đã biến mất. Kính không vỡ, tủ được mở bằng chìa khóa, mà chìa khóa chỉ có hai chiếc. Dạ Bạch nằm ngửa trên sàn nhìn chùm đèn. Cuối cùng, sở cảnh sát báo đã bắt được nghi phạm là gấu mèo Hôi Hôi.",
+  "clues": [
+   {"zh": "两把钥匙在高远和夜灵身上，他们说钥匙没离开过自己。", "vi": "Hai chiếc chìa khóa ở chỗ Cao Viễn và Dạ Linh, cả hai nói chìa chưa từng rời người."},
+   {"zh": "灯亮的时候，水晶吊灯还在轻轻地摇。", "vi": "Lúc đèn sáng lại, chùm đèn pha lê vẫn còn khẽ đung đưa."},
+   {"zh": "吊灯下面的地板上有一层刚掉下来的灰。", "vi": "Trên sàn ngay dưới chùm đèn có một lớp bụi như vừa rơi xuống."}
+  ]
+ },
+ "s8-03": {
+  "zh": "灰灰以前偷过东西，大家都说他就是小偷。他说只是想去看展览，却说不清为什么带着黑手套。夜白闻了手套，看了他的指甲，说小偷不是他，真正的小偷还在博物馆里。",
+  "vi": "Hôi Hôi từng ăn trộm trước đây, nên ai cũng nói cậu chính là kẻ trộm. Cậu nói chỉ muốn đi xem triển lãm, nhưng không giải thích được vì sao lại mang găng tay đen. Dạ Bạch ngửi đôi găng, xem móng tay của cậu, rồi nói kẻ trộm không phải cậu, kẻ trộm thật vẫn còn ở trong bảo tàng.",
+  "clues": [
+   {"zh": "手套上没有金属的味道，也没有玻璃柜的味道。", "vi": "Đôi găng không có mùi kim loại, cũng không có mùi của tủ kính."},
+   {"zh": "灰灰的指甲干干净净。", "vi": "Móng tay của Hôi Hôi sạch sẽ."}
+  ]
+ },
+ "s8-04": {
+  "zh": "白霜列出了四个嫌疑人。保安夜灵说，停电时听见了奇怪的声音。电工土豆发现电闸上接着一个定时器。鹿鸣在垃圾桶里捡到一封银行的信：还不上钱，博物馆就要关门了。",
+  "vi": "Bạch Sương lập danh sách bốn nghi phạm. Bảo vệ Dạ Linh nói lúc mất điện đã nghe thấy những tiếng động lạ. Thợ điện Thổ Đậu phát hiện cầu dao bị gắn một bộ hẹn giờ. Lộc Minh nhặt được trong thùng rác một lá thư của ngân hàng: nếu không trả được tiền, bảo tàng sẽ phải đóng cửa.",
+  "clues": [
+   {"zh": "夜灵听见天花板附近有很高的“沙沙”声。", "vi": "Dạ Linh nghe thấy tiếng “sột soạt” rất cao, gần trần nhà."},
+   {"zh": "脚步声很慢很轻，每一步之间离得很远。", "vi": "Tiếng bước chân rất chậm, rất nhẹ, mỗi bước cách nhau rất xa."},
+   {"zh": "定时器设好了九点停电，十分钟后来电。", "vi": "Bộ hẹn giờ được cài cắt điện lúc chín giờ, mười phút sau có điện lại."}
+  ]
+ },
+ "s8-05": {
+  "zh": "鹿鸣怀疑孔雀艳艳，可是展台周围的灰一点儿也没被她的长尾巴扫乱。艳艳说，她那天是想送钱给博物馆，馆长不肯收。晚上回到侦探社，门下塞着一张纸条：“别再查了。”",
+  "vi": "Lộc Minh nghi ngờ nàng công Diễm Diễm, nhưng lớp bụi quanh bục trưng bày không hề bị chiếc đuôi dài của cô quét rối. Diễm Diễm nói hôm đó cô muốn tặng tiền cho bảo tàng, nhưng giám đốc không chịu nhận. Tối về đến văn phòng thám tử, dưới cửa có nhét một mẩu giấy: “Đừng điều tra nữa.”",
+  "clues": [
+   {"zh": "展台周围的灰没乱，只有几个普通的脚印。", "vi": "Lớp bụi quanh bục trưng bày không bị rối, chỉ có vài dấu chân bình thường."},
+   {"zh": "门下有一张没有名字的纸条：“别再查了。”", "vi": "Dưới cửa có một mẩu giấy không ký tên: “Đừng điều tra nữa.”"}
+  ]
+ },
+ "s8-06": {
+  "zh": "夜里，他们在博物馆里重新停电十分钟。夜白在古树模型下捡到一片新鲜的金合欢叶，又爬上树，发现高处的灰被蹭掉了。这时，走廊里出现一个矮矮的黑影，跑进了地下室。",
+  "vi": "Ban đêm, họ cho mất điện lại mười phút trong bảo tàng. Dạ Bạch nhặt được một chiếc lá keo tươi dưới mô hình cây cổ thụ, rồi trèo lên cây và phát hiện bụi trên cao đã bị cọ mất. Lúc đó, trong hành lang xuất hiện một bóng đen thấp lùn, chạy xuống tầng hầm.",
+  "clues": [
+   {"zh": "古树模型下有一片新鲜的金合欢叶。", "vi": "Dưới mô hình cây cổ thụ có một chiếc lá keo còn tươi."},
+   {"zh": "大概五米高的树枝上，灰被蹭掉了一大块。", "vi": "Trên cành cây cao khoảng năm mét, một mảng bụi lớn đã bị cọ mất."}
+  ]
+ },
+ "s8-07": {
+  "zh": "黑影是电工土豆，他想自己找证据，交出了定时器。獾师傅说，买定时器的是一个很高的客人。这时局长决定，明天要正式控告灰灰。",
+  "vi": "Bóng đen là thợ điện Thổ Đậu, cậu muốn tự đi tìm bằng chứng và đã nộp lại bộ hẹn giờ. Bác Lửng nói người mua bộ hẹn giờ là một vị khách rất cao. Lúc này, cục trưởng quyết định ngày mai sẽ chính thức buộc tội Hôi Hôi.",
+  "clues": [
+   {"zh": "定时器上贴着“獾记钟表店”的标签。", "vi": "Trên bộ hẹn giờ có dán nhãn “Tiệm đồng hồ Lửng Ký”."},
+   {"zh": "买定时器的人戴帽子，围巾包住脸，进门要弯腰。", "vi": "Người mua đội mũ, khăn quàng che kín mặt, vào cửa phải cúi người."}
+  ]
+ },
+ "s8-08": {
+  "zh": "鹿鸣去废品站找灰灰。灰灰说，他小时候偷过博物馆的一枚星星徽章，那天晚上是想把它还回去。夜里，鹿鸣看晚会的照片，发现了一件奇怪的事。",
+  "vi": "Lộc Minh đến bãi phế liệu tìm Hôi Hôi. Hôi Hôi kể hồi nhỏ cậu từng lấy trộm một chiếc huy hiệu ngôi sao của bảo tàng, tối hôm đó cậu muốn mang trả lại. Ban đêm, Lộc Minh xem ảnh buổi tiệc và phát hiện một chuyện lạ.",
+  "clues": [
+   {"zh": "八点五十五分，馆长的红围巾干干净净。", "vi": "Lúc tám giờ năm mươi lăm, khăn quàng đỏ của giám đốc còn sạch sẽ."},
+   {"zh": "九点十五分，同一条围巾上沾满了灰。", "vi": "Lúc chín giờ mười lăm, cũng chiếc khăn ấy lại dính đầy bụi."}
+  ]
+ },
+ "s8-09": {
+  "zh": "夜白和鹿鸣把所有的线索从头排了一遍，所有的线都指向了馆长高远。可是他们还不知道星之泪在哪儿。这时豆豆跑来说，高远明天要开记者会，说星之泪就要找回来了。",
+  "vi": "Dạ Bạch và Lộc Minh xếp lại mọi manh mối từ đầu, và tất cả đều chỉ về giám đốc Cao Viễn. Nhưng họ vẫn chưa biết Giọt Lệ Sao ở đâu. Lúc đó Đậu Đậu chạy đến báo rằng ngày mai Cao Viễn sẽ mở họp báo, nói Giọt Lệ Sao sắp được tìm lại.",
+  "clues": [
+   {"zh": "高远说停电时在办公室，可是没有人看见。", "vi": "Cao Viễn nói lúc mất điện ông ở văn phòng, nhưng không ai nhìn thấy."}
+  ]
+ },
+ "s8-10": {
+  "zh": "鹿鸣明白了，宝石被偷能让全城重新注意博物馆。她想到宝石可能藏在古树模型顶上的鸟窝里。夜白爬上去一看，星之泪已经被人拿走了。",
+  "vi": "Lộc Minh hiểu ra rằng việc viên đá bị trộm có thể khiến cả thành phố chú ý lại đến bảo tàng. Cô nghĩ viên đá có thể được giấu trong tổ chim trên ngọn mô hình cây cổ thụ. Dạ Bạch trèo lên xem thì Giọt Lệ Sao đã bị ai đó lấy đi.",
+  "clues": [
+   {"zh": "鸟窝里有一个鸟蛋大小的小坑，坑里干干净净。", "vi": "Trong tổ chim có một hõm nhỏ cỡ quả trứng chim, bên trong sạch sẽ."}
+  ]
+ },
+ "s8-11": {
+  "zh": "记者会上，高远说宝石是在库房里找到的。夜白讲出了那十分钟里发生的一切，还拿出鸟窝里小坑的照片。高远承认是他做的，纸条也是他塞的，他向大家道歉，跟白霜走了。",
+  "vi": "Tại buổi họp báo, Cao Viễn nói viên đá được tìm thấy trong nhà kho. Dạ Bạch kể lại tất cả những gì đã xảy ra trong mười phút ấy, còn đưa ra ảnh chụp cái hõm trong tổ chim. Cao Viễn thừa nhận chính ông đã làm, mẩu giấy cũng do ông nhét, ông xin lỗi mọi người rồi đi theo Bạch Sương.",
+  "clues": []
+ },
+ "s8-12": {
+  "zh": "灰灰被放了出来，大家向他道歉，那枚徽章也回到了玻璃柜里。鹿鸣的文章让全城都来帮助博物馆，博物馆不用关门了。鹿鸣成了侦探社的助手，这时门外又有人来敲门。",
+  "vi": "Hôi Hôi được thả ra, mọi người xin lỗi cậu, chiếc huy hiệu cũng trở về tủ kính. Bài báo của Lộc Minh khiến cả thành phố đến giúp bảo tàng, bảo tàng không phải đóng cửa nữa. Lộc Minh trở thành trợ lý của văn phòng thám tử, đúng lúc đó lại có người gõ cửa.",
+  "clues": []
+ }
+}

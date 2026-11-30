@@ -32,6 +32,7 @@
             <button class="tab" data-tab="mine" role="tab">✍️ Bài của tôi</button>
             <button class="tab" data-tab="boya" role="tab">📖 Bài khóa đã học</button>
             <button class="tab" data-tab="exam" role="tab">📝 Luyện thi HSK</button>
+            <button class="tab" data-tab="world" role="tab">🌍 Thế giới Lục Lâm</button>
         </nav>
 
         <!-- Tab 1: Thư viện -->
@@ -76,6 +77,11 @@
             <div class="summary card" id="exam-summary"></div>
             <div class="chips" id="exam-levels"></div>
             <div class="text-list" id="exam-list"></div>
+        </section>
+
+        <!-- Tab 5: Thế giới Lục Lâm (nhân vật, địa danh, các bộ truyện furry s6+; chỉ hiện phần đã đọc tới) -->
+        <section id="tab-world" class="tab-pane" hidden>
+            <div id="world-box"></div>
         </section>
     </main>
 
@@ -123,12 +129,14 @@
                 <div class="doc-meta" id="doc-meta"></div>
             </header>
             <nav class="ser-nav" id="doc-sernav" hidden></nav>
+            <details class="card recap" id="doc-recap" hidden></details>
             <div class="card dlg-bar" id="doc-dlg" hidden></div>
             <div class="card idiom" id="doc-idiom" hidden></div>
 
             <div id="doc-result"></div>
             <div class="card act-box" id="doc-active" hidden></div>
             <details class="card beyond" id="doc-beyond" hidden></details>
+            <div class="rv-line" id="doc-rv" hidden></div>
             <article class="doc-body" id="doc-body"></article>
             <section class="quiz" id="doc-quiz" hidden></section>
             <div class="doc-end" id="doc-end"></div>
@@ -158,7 +166,8 @@
     <script src="../shared/visual.js"></script>
     <script src="../shared/lookup.js"></script>
     <script src="../shared/active.js"></script>
-    <script src="doc_data.js"></script>
+    <script src="doc_index.js"></script>
+    <script src="doc_exams.js"></script>
     <script src="comic_data.js"></script>
     <script src="comic_art.js"></script>
     <script src="doc_them.js"></script>

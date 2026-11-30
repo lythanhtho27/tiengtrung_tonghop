@@ -1,0 +1,85 @@
+{
+ "s9-01": {
+  "zh": "鹿鸣去采访歌星小夜，可是问题几乎都被经纪人金嘴抢着回答了。小夜偷偷问鹿鸣，如果发现自己一直在说谎，会怎么做。第二天一早，金嘴冲进侦探社，说小夜不见了。",
+  "vi": "Lộc Minh đi phỏng vấn ca sĩ Tiểu Dạ, nhưng gần như mọi câu hỏi đều bị người quản lý Kim Chủy giành trả lời. Tiểu Dạ lén hỏi Lộc Minh rằng nếu phát hiện mình vẫn luôn nói dối thì cô sẽ làm gì. Sáng sớm hôm sau, Kim Chủy xông vào văn phòng thám tử, nói Tiểu Dạ đã mất tích.",
+  "clues": [
+   {"zh": "小夜的声音又哑又干，垃圾桶里满是润喉糖盒子。", "vi": "Giọng Tiểu Dạ khàn và khô, thùng rác đầy vỏ hộp kẹo ngậm họng."},
+   {"zh": "金嘴说话常常把一句话说两遍。", "vi": "Kim Chủy hay nói một câu hai lần."}
+  ]
+ },
+ "s9-02": {
+  "zh": "夜白和鹿鸣来到大剧院，小夜的化妆间窗户开着，屋里却整整齐齐。窗台上有一根夜莺的羽毛。在胖经理的办公室里，电话响了，一个陌生的声音说：“小夜在我手里。”",
+  "vi": "Dạ Bạch và Lộc Minh đến nhà hát lớn, cửa sổ phòng hóa trang của Tiểu Dạ mở toang, nhưng trong phòng lại gọn gàng ngăn nắp. Trên bậu cửa sổ có một chiếc lông họa mi. Trong văn phòng giám đốc Bàng, điện thoại reo, một giọng lạ nói: “Tiểu Dạ đang ở trong tay tôi.”",
+  "clues": [
+   {"zh": "化妆间里椅子没倒，东西都摆得好好的。", "vi": "Trong phòng hóa trang ghế không đổ, đồ đạc vẫn bày ngay ngắn."},
+   {"zh": "那杯胖大海茶还在桌上，只喝了一半。", "vi": "Cốc trà bàng đại hải vẫn ở trên bàn, mới uống một nửa."},
+   {"zh": "小夜不见了，百灵却一点儿也不着急。", "vi": "Tiểu Dạ mất tích, vậy mà Bách Linh chẳng hề sốt ruột."}
+  ]
+ },
+ "s9-03": {
+  "zh": "电话里的人要一百万，还要取消演唱会。白霜觉得小夜已经被带出了城，就带人去了城外的河边。夜白把录音听了很多遍，最后说，打电话的人离他们很近。",
+  "vi": "Người trong điện thoại đòi một triệu và bắt hủy buổi hòa nhạc. Bạch Sương cho rằng Tiểu Dạ đã bị đưa ra khỏi thành phố, nên dẫn người ra bờ sông ngoại thành. Dạ Bạch nghe đi nghe lại đoạn ghi âm rất nhiều lần, cuối cùng nói người gọi điện đang ở rất gần họ.",
+  "clues": [
+   {"zh": "电话的最后一句是：“明白了吗？明白了吗？”", "vi": "Câu cuối trong điện thoại là: “Hiểu chưa? Hiểu chưa?”"},
+   {"zh": "录音后面有“哗啦哗啦”的水声和清脆的响声。", "vi": "Đằng sau đoạn ghi âm có tiếng nước “ào ào” và những tiếng leng keng trong trẻo."},
+   {"zh": "电话是从一部公用电话打来的。", "vi": "Cuộc gọi được gọi từ một máy điện thoại công cộng."}
+  ]
+ },
+ "s9-04": {
+  "zh": "大家都说百灵嫉妒小夜，可是她那天晚上一直在录音室。她和小夜吵架，是因为担心小夜的嗓子。胖经理也说出了剧院的保险。夜里，鹿鸣看小夜以前的演唱会视频，发现有地方不对。",
+  "vi": "Mọi người đều nói Bách Linh ghen tị với Tiểu Dạ, nhưng đêm đó cô ở phòng thu suốt. Cô cãi nhau với Tiểu Dạ là vì lo cho giọng hát của Tiểu Dạ. Giám đốc Bàng cũng kể ra chuyện bảo hiểm của nhà hát. Ban đêm, Lộc Minh xem video các buổi hòa nhạc trước đây của Tiểu Dạ và phát hiện có chỗ không ổn.",
+  "clues": [
+   {"zh": "百灵说，小夜嗓子哑了，还每天练四五个小时。", "vi": "Bách Linh nói Tiểu Dạ đã khàn giọng mà ngày nào cũng tập bốn năm tiếng."},
+   {"zh": "演唱会如果因为意外取消，保险公司会赔钱。", "vi": "Nếu buổi hòa nhạc bị hủy vì sự cố, công ty bảo hiểm sẽ bồi thường."}
+  ]
+ },
+ "s9-05": {
+  "zh": "鹿鸣发现，唱到最高的音时，小夜的嘴是闭着的，歌声却没有停。夜白说这是最重要的细节，问她城里谁能唱出别人的声音。这时金嘴跑来说，绑匪又打电话了，要他们把钱送到车站的失物招领处。",
+  "vi": "Lộc Minh phát hiện khi hát đến nốt cao nhất, mỏ của Tiểu Dạ khép lại mà tiếng hát vẫn không dừng. Dạ Bạch nói đây là chi tiết quan trọng nhất, rồi hỏi cô trong thành phố ai có thể hát bằng giọng của người khác. Lúc đó Kim Chủy chạy tới nói kẻ bắt cóc lại gọi điện, bắt họ mang tiền đến phòng đồ thất lạc ở nhà ga.",
+  "clues": [
+   {"zh": "三场演出的同一个高音，每次都有一点儿不一样。", "vi": "Cùng một nốt cao trong ba buổi diễn, lần nào cũng hơi khác nhau."},
+   {"zh": "高音响起时，舞台旁边的红幕布动了一下。", "vi": "Khi nốt cao vang lên, tấm màn đỏ cạnh sân khấu khẽ động."}
+  ]
+ },
+ "s9-06": {
+  "zh": "白霜带着假钱在失物招领处等了一整夜，却没有人来拿箱子。早上，豆豆说她每天都往老钟楼送一杯胖大海茶。夜白听了说，不用再等了，因为根本就没有绑匪。",
+  "vi": "Bạch Sương mang tiền giả chờ cả đêm ở phòng đồ thất lạc, nhưng không ai đến lấy vali. Buổi sáng, Đậu Đậu kể ngày nào cô cũng giao một cốc trà bàng đại hải lên tháp chuông cũ. Dạ Bạch nghe xong nói không cần chờ nữa, vì vốn dĩ chẳng có kẻ bắt cóc nào cả.",
+  "clues": [
+   {"zh": "点茶的客人从不露面，钱压在猫头鹰的羽毛下。", "vi": "Người đặt trà không bao giờ lộ mặt, tiền được đè dưới một chiếc lông cú."},
+   {"zh": "送茶是从小夜失踪那天早上开始的。", "vi": "Việc giao trà bắt đầu từ sáng hôm Tiểu Dạ mất tích."}
+  ]
+ },
+ "s9-07": {
+  "zh": "夜白闻到金嘴身上有烧纸的味道。白霜在他的办公室里找到半封烧焦的信，是小夜写的。夜白没让白霜马上抓人。下午，胖经理宣布演唱会照常举行，金嘴说小夜一定会回来。",
+  "vi": "Dạ Bạch ngửi thấy trên người Kim Chủy có mùi giấy cháy. Bạch Sương tìm thấy trong văn phòng ông nửa lá thư cháy dở, do Tiểu Dạ viết. Dạ Bạch không để Bạch Sương bắt người ngay. Buổi chiều, giám đốc Bàng tuyên bố buổi hòa nhạc vẫn diễn ra như cũ, Kim Chủy nói Tiểu Dạ nhất định sẽ trở về.",
+  "clues": [
+   {"zh": "金嘴说身上的烟味是楼下烤肉，可楼下没人卖东西。", "vi": "Kim Chủy nói mùi khói là do dưới lầu nướng thịt, nhưng dưới đó chẳng có ai bán gì."},
+   {"zh": "信上写着：“我不能再骗喜欢我的人了……别找我。”", "vi": "Trên thư viết: “Tôi không thể tiếp tục lừa những người yêu quý tôi nữa… đừng tìm tôi.”"}
+  ]
+ },
+ "s9-08": {
+  "zh": "夜白和鹿鸣在老钟楼上找到了小夜，她的老师灰羽一直在照顾她。小夜说，她的嗓子坏了以后，是金嘴躲在幕布后面用她的声音唱歌。她明白了，明天舞台上会有另一个“小夜”。",
+  "vi": "Dạ Bạch và Lộc Minh tìm thấy Tiểu Dạ trên tháp chuông cũ, thầy của cô là Hôi Vũ vẫn luôn chăm sóc cô. Tiểu Dạ kể rằng từ khi giọng cô hỏng, chính Kim Chủy đã nấp sau tấm màn hát bằng giọng của cô. Cô hiểu ra rằng tối mai trên sân khấu sẽ có một “Tiểu Dạ” khác.",
+  "clues": []
+ },
+ "s9-09": {
+  "zh": "夜白把所有细节讲给白霜听：根本没有绑匪，电话是金嘴在剧院喷泉旁边打的。他烧掉小夜的信，是为了争取时间。因为没有足够的证据，小夜决定明天晚上自己去剧院。",
+  "vi": "Dạ Bạch kể lại mọi chi tiết cho Bạch Sương nghe: vốn chẳng có kẻ bắt cóc, cuộc gọi là do Kim Chủy gọi cạnh đài phun nước trong nhà hát. Ông ta đốt thư của Tiểu Dạ là để kéo dài thời gian. Vì chưa đủ bằng chứng, Tiểu Dạ quyết định tối mai tự mình đến nhà hát.",
+  "clues": []
+ },
+ "s9-10": {
+  "zh": "演唱会上，一只打扮成小夜的白鸽在台上张嘴，歌声却和小夜一模一样。真正的小夜在侧幕里等着。唱到最高的音时，白霜一把扯下红幕布，后面站着正在唱歌的金嘴。",
+  "vi": "Trong buổi hòa nhạc, một con bồ câu trắng hóa trang thành Tiểu Dạ há mỏ trên sân khấu, còn tiếng hát thì giống hệt Tiểu Dạ. Tiểu Dạ thật đang chờ trong cánh gà. Đến nốt cao nhất, Bạch Sương giật phăng tấm màn đỏ, phía sau là Kim Chủy đang hát.",
+  "clues": []
+ },
+ "s9-11": {
+  "zh": "白霜在台上放了绑匪电话的录音。小夜走上舞台，向观众说出真相，用自己的声音唱了一首歌，大家给了她最真心的掌声。金嘴说他害怕失去一切，被带走了。",
+  "vi": "Bạch Sương phát đoạn ghi âm cuộc gọi của kẻ bắt cóc ngay trên sân khấu. Tiểu Dạ bước lên sân khấu, nói ra sự thật với khán giả và hát một bài bằng chính giọng của mình, mọi người dành cho cô những tràng vỗ tay chân thành nhất. Kim Chủy nói ông sợ mất tất cả, rồi bị đưa đi.",
+  "clues": []
+ },
+ "s9-12": {
+  "zh": "金嘴受到了比较轻的处罚。百灵和小夜和好了，三个月后，两人在博物馆开了一场不用话筒的小音乐会。夜白告诉鹿鸣，他从金嘴第一次冲进门的时候就开始怀疑他了。",
+  "vi": "Kim Chủy chịu hình phạt khá nhẹ. Bách Linh và Tiểu Dạ làm lành, ba tháng sau hai người tổ chức một buổi hòa nhạc nhỏ không dùng micro ở bảo tàng. Dạ Bạch nói với Lộc Minh rằng anh đã bắt đầu nghi ngờ Kim Chủy ngay từ lần đầu ông ta xông vào cửa.",
+  "clues": []
+ }
+}

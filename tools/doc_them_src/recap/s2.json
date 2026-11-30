@@ -1,0 +1,125 @@
+{
+  "s2-01": {
+    "zh": "钟表修理师林小满来到青溪镇，替顾文山检查有名的“金鹤钟”。她认识了经理苏晴和腿脚不方便的何师傅，还看了五年前拍的金鹤钟宣传片。顾老先生说展柜钥匙只有他有，又请她不管发现什么都先只告诉他。",
+    "vi": "Thợ sửa đồng hồ Lâm Tiểu Mãn đến thị trấn Thanh Khê để kiểm tra “đồng hồ Hạc Vàng” nổi tiếng cho ông Cố Văn Sơn. Cô làm quen với quản lý Tô Tình và bác Hà đi lại khó khăn, còn xem đoạn phim quảng bá về đồng hồ Hạc Vàng quay năm năm trước. Ông Cố nói chìa khóa tủ kính chỉ mình ông có, rồi dặn cô dù phát hiện gì cũng chỉ nói riêng với ông trước.",
+    "clues": [
+      {"zh": "北京来的收藏家想出高价买金鹤钟。", "vi": "Một nhà sưu tầm từ Bắc Kinh muốn trả giá cao mua đồng hồ Hạc Vàng."},
+      {"zh": "展柜的钥匙只有顾老先生有。", "vi": "Chìa khóa tủ kính chỉ ông Cố có."},
+      {"zh": "顾老先生请她发现什么先只告诉他。", "vi": "Ông Cố dặn cô phát hiện gì thì chỉ nói riêng với ông trước."}
+    ]
+  },
+  "s2-02": {
+    "zh": "六点钟响时，林小满听出金鹤钟少了第五个音，音梳断了一个齿。晚饭时，顾明远要父亲把钟卖给方立，两人吵了起来，苏晴说她的旧手机丢了。大雨淹了桥，谁也出不去，顾老先生说明天要宣布一个让人意外的决定。",
+    "vi": "Khi chuông điểm sáu giờ, Lâm Tiểu Mãn nghe ra đồng hồ Hạc Vàng thiếu nốt thứ năm, lược âm bị gãy một răng. Bữa tối, Cố Minh Viễn đòi bố bán đồng hồ cho Phương Lập, hai người cãi nhau, Tô Tình kể chiếc điện thoại cũ của cô bị mất. Mưa lớn làm ngập cầu, không ai ra ngoài được, ông Cố nói ngày mai sẽ công bố một quyết định bất ngờ.",
+    "clues": [
+      {"zh": "金鹤钟少了第五个音。", "vi": "Đồng hồ Hạc Vàng thiếu nốt thứ năm."},
+      {"zh": "三年前钟送到苏州修过，是苏晴联系的。", "vi": "Ba năm trước đồng hồ được đem đi Tô Châu sửa, do Tô Tình liên hệ."},
+      {"zh": "苏晴说她的旧手机上个星期丢了。", "vi": "Tô Tình nói chiếc điện thoại cũ của cô bị mất từ tuần trước."}
+    ]
+  },
+  "s2-03": {
+    "zh": "十点十分，林小满听见“咚”的一声，以为是雷；十一点，她听见了金鹤钟的音乐。她下楼时，苏晴、顾小雨和周然都在厨房，苏晴说汤九点三刻就开始炖了。十一点二十分苏晴上楼后尖叫起来：金鹤钟不见了，顾老先生倒在楼梯口。",
+    "vi": "Mười giờ mười, Lâm Tiểu Mãn nghe một tiếng “thịch”, tưởng là tiếng sấm, đến mười một giờ, cô nghe thấy tiếng nhạc của đồng hồ Hạc Vàng. Khi cô xuống lầu, Tô Tình, Cố Tiểu Vũ và Chu Nhiên đều đang ở bếp, Tô Tình nói nồi canh đã hầm từ chín giờ bốn lăm. Mười một giờ hai mươi Tô Tình lên lầu rồi hét lên: đồng hồ Hạc Vàng biến mất, ông Cố nằm ở đầu cầu thang.",
+    "clues": [
+      {"zh": "汤很淡，排骨还硬得咬不动。", "vi": "Canh còn rất nhạt, sườn vẫn cứng không cắn nổi."},
+      {"zh": "苏晴的头发梢是湿的。", "vi": "Đuôi tóc của Tô Tình bị ướt."},
+      {"zh": "展柜的锁没有被撬过的痕迹。", "vi": "Ổ khóa tủ kính không có dấu vết bị cạy."}
+    ]
+  },
+  "s2-04": {
+    "zh": "顾老先生的手表停在十一点十五分，周然认为钟是十一点以后被偷的。展柜钥匙还在老先生的口袋里，顾明远、方立和何师傅都说自己在睡觉，没有人能证明。后门架子上有一双雨靴沾满了新鲜的泥。",
+    "vi": "Đồng hồ đeo tay của ông Cố dừng ở mười một giờ mười lăm, Chu Nhiên cho rằng đồng hồ Hạc Vàng bị trộm sau mười một giờ. Chìa khóa tủ kính vẫn ở trong túi ông cụ, Cố Minh Viễn, Phương Lập và bác Hà đều nói mình đang ngủ, không ai làm chứng được. Trên giá cạnh cửa sau có một đôi ủng dính đầy bùn mới.",
+    "clues": [
+      {"zh": "手表上调时间的小圆头突出了一点儿。", "vi": "Núm chỉnh giờ của chiếc đồng hồ đeo tay nhô ra một chút."},
+      {"zh": "展柜钥匙在老先生的睡衣口袋里。", "vi": "Chìa khóa tủ kính nằm trong túi áo ngủ của ông cụ."},
+      {"zh": "后门有一双雨靴沾满了新鲜的泥。", "vi": "Ở cửa sau có một đôi ủng dính đầy bùn mới."}
+    ]
+  },
+  "s2-05": {
+    "zh": "林小满从顾明远皮鞋上的黄沙看出他说了谎。他承认十点到十点半在车里打电话借钱，还说十点四十看见展厅里有手电筒的光。他又说，父亲上个月一个人去了香港，说过“这个馆里，有人对不起我”。",
+    "vi": "Từ cát vàng trên giày da của Cố Minh Viễn, Lâm Tiểu Mãn nhận ra anh nói dối. Anh thừa nhận từ mười giờ đến mười giờ rưỡi ngồi trong xe gọi điện về chuyện vay tiền, còn nói lúc mười giờ bốn mươi thấy ánh đèn pin trong phòng trưng bày. Anh kể thêm, tháng trước bố anh một mình đi Hồng Kông và từng nói “trong bảo tàng này, có người có lỗi với tôi”.",
+    "clues": [
+      {"zh": "十点四十，展厅里有手电筒的光。", "vi": "Mười giờ bốn mươi, trong phòng trưng bày có ánh đèn pin."},
+      {"zh": "顾老先生上个月一个人去了香港。", "vi": "Tháng trước ông Cố một mình đi Hồng Kông."},
+      {"zh": "老先生说：“这个馆里，有人对不起我。”", "vi": "Ông cụ từng nói: “Trong bảo tàng này, có người có lỗi với tôi.”"}
+    ]
+  },
+  "s2-06": {
+    "zh": "方立说自己十点就睡了，口袋里却有一支紫色手电筒。顾小雨说她一直在和同学视频，下楼时看见自己的红雨衣挂在厨房门后。在方立的房间里，他们发现了一张图录：两年前，一座一模一样的金鹤钟在香港拍卖了。",
+    "vi": "Phương Lập nói mình đi ngủ từ mười giờ, nhưng trong túi lại có một chiếc đèn pin màu tím. Cố Tiểu Vũ nói cô luôn gọi video với bạn, khi xuống lầu thấy chiếc áo mưa đỏ của mình treo sau cửa bếp. Trong phòng Phương Lập, hai người thấy một trang danh mục: hai năm trước, một chiếc đồng hồ Hạc Vàng giống hệt đã được đấu giá ở Hồng Kông.",
+    "clues": [
+      {"zh": "方立有一支紫色的手电筒。", "vi": "Phương Lập có một chiếc đèn pin màu tím."},
+      {"zh": "顾小雨的红雨衣挂在厨房门后。", "vi": "Chiếc áo mưa đỏ của Cố Tiểu Vũ treo sau cửa bếp."},
+      {"zh": "两年前香港拍卖过一座一样的金鹤钟。", "vi": "Hai năm trước ở Hồng Kông từng đấu giá một chiếc đồng hồ Hạc Vàng giống hệt."}
+    ]
+  },
+  "s2-07": {
+    "zh": "林小满反复听录音，总觉得钟声有哪里不对，却想不起来。何师傅门口的雨靴上有后院的黑泥，他说半夜去看过排水沟，然后就不再开口。天亮时，开船的老王打来电话，说方立要出钱让他马上送自己走。",
+    "vi": "Lâm Tiểu Mãn nghe đi nghe lại đoạn ghi âm, luôn thấy tiếng chuông có chỗ nào đó không ổn nhưng không nhớ ra. Đôi ủng trước cửa phòng bác Hà dính bùn đen ở sân sau, bác nói nửa đêm đã ra xem rãnh thoát nước, rồi không chịu nói thêm gì. Trời sáng, lão Vương chèo thuyền gọi điện, nói Phương Lập muốn trả tiền để ông đưa đi ngay.",
+    "clues": [
+      {"zh": "钟声好像有哪里不对。", "vi": "Tiếng chuông hình như có chỗ nào đó không ổn."},
+      {"zh": "何师傅的雨靴上有后院的黑泥。", "vi": "Ủng của bác Hà dính bùn đen ở sân sau."},
+      {"zh": "方立天一亮就想坐船离开。", "vi": "Trời vừa sáng Phương Lập đã muốn đi thuyền rời khỏi đây."}
+    ]
+  },
+  "s2-08": {
+    "zh": "方立说出了身份：他是香港拍卖公司的鉴定师，怀疑顾家的钟三年前修理时被换成了复制品。他承认十点四十去过展厅，那时展柜已经开着，钟已经不见了。可是他十一点又听见了钟声，林小满终于想起了钟声哪里不对。",
+    "vi": "Phương Lập nói ra thân phận: anh là chuyên viên giám định của một công ty đấu giá Hồng Kông, nghi đồng hồ nhà họ Cố đã bị tráo thành bản sao khi đem sửa ba năm trước. Anh thừa nhận lúc mười giờ bốn mươi đã vào phòng trưng bày, khi đó tủ kính đã mở và đồng hồ đã biến mất. Nhưng đến mười một giờ anh lại nghe thấy tiếng chuông, Lâm Tiểu Mãn cuối cùng cũng nhớ ra tiếng chuông sai ở đâu.",
+    "clues": [
+      {"zh": "十点四十，展柜已经空了。", "vi": "Mười giờ bốn mươi, tủ kính đã trống."},
+      {"zh": "钟不见了，十一点却还有钟声。", "vi": "Đồng hồ đã biến mất, nhưng mười một giờ vẫn có tiếng chuông."},
+      {"zh": "方立不肯说是谁请他来的。", "vi": "Phương Lập không chịu nói ai đã mời anh đến."}
+    ]
+  },
+  "s2-09": {
+    "zh": "林小满发现，十一点的音乐一个音也不少，和五年前的宣传片一样，所以那不是钟，是录音。她在展厅的大花瓶里找到一部旧手机，闹钟设在二十三点。这时苏晴来了，说这是她丢的那部手机。",
+    "vi": "Lâm Tiểu Mãn nhận ra bản nhạc lúc mười một giờ không thiếu một nốt nào, giống đoạn phim quảng bá năm năm trước, nên đó không phải đồng hồ mà là bản ghi âm. Cô tìm thấy một chiếc điện thoại cũ trong chiếc bình hoa lớn ở phòng trưng bày, báo thức đặt lúc hai mươi ba giờ. Đúng lúc đó Tô Tình đến, nói đây là chiếc điện thoại cô làm mất.",
+    "clues": [
+      {"zh": "十一点的钟声一个音也不少。", "vi": "Tiếng chuông lúc mười một giờ không thiếu một nốt nào."},
+      {"zh": "花瓶里的旧手机闹钟设在二十三点。", "vi": "Chiếc điện thoại cũ trong bình hoa đặt báo thức lúc hai mươi ba giờ."},
+      {"zh": "这部手机是苏晴说丢了的那部。", "vi": "Chiếc điện thoại này là chiếc Tô Tình nói đã làm mất."}
+    ]
+  },
+  "s2-10": {
+    "zh": "苏晴说有人捡了她的手机来陷害她。林小满指出，手表的小圆头被拉出来过，有人改了时间，老先生可能十点十分就摔倒了。周然顺着脚印，在何师傅的工具屋里找到了用棉袄包着的金鹤钟，并带走了何师傅。",
+    "vi": "Tô Tình nói có người nhặt được điện thoại để vu oan cho cô. Lâm Tiểu Mãn chỉ ra núm chỉnh giờ của đồng hồ đeo tay từng bị kéo ra, có người đã sửa giờ, ông cụ có lẽ đã ngã từ khoảng mười giờ mười. Chu Nhiên lần theo dấu chân, tìm thấy đồng hồ Hạc Vàng bọc trong áo bông ở nhà kho dụng cụ của bác Hà, rồi đưa bác Hà đi.",
+    "clues": [
+      {"zh": "苏晴在晚饭时主动提起手机丢了。", "vi": "Trong bữa tối, Tô Tình tự nhắc đến chuyện mất điện thoại."},
+      {"zh": "有人把手表调到了十一点十五分。", "vi": "Có người đã chỉnh đồng hồ đeo tay về mười một giờ mười lăm."},
+      {"zh": "钟藏在何师傅的工具屋里。", "vi": "Đồng hồ được giấu trong nhà kho dụng cụ của bác Hà."}
+    ]
+  },
+  "s2-11": {
+    "zh": "方立用紫光手电筒证明找到的钟是复制品，林小满也发现音梳是便宜的铜做的。工具屋里的脚印两边一样深，不像左脚拖地的何师傅，而且备用钥匙挂在厨房门后。可是何师傅却突然说，钟是他偷的，老爷也是他推的。",
+    "vi": "Phương Lập dùng đèn pin tia tím chứng minh chiếc đồng hồ tìm được là bản sao, Lâm Tiểu Mãn cũng phát hiện lược âm làm bằng đồng rẻ tiền. Dấu chân trong nhà kho hai bên sâu như nhau, không giống bác Hà luôn lê chân trái, hơn nữa chìa khóa dự phòng treo sau cửa bếp. Nhưng bác Hà lại đột nhiên nói chính bác lấy trộm đồng hồ và đẩy ông chủ ngã.",
+    "clues": [
+      {"zh": "找到的金鹤钟是复制品。", "vi": "Chiếc đồng hồ Hạc Vàng tìm được là bản sao."},
+      {"zh": "木屋里的脚印没有拖地的痕迹。", "vi": "Dấu chân trong nhà kho không có vết lê trên đất."},
+      {"zh": "工具屋的备用钥匙挂在厨房门后。", "vi": "Chìa khóa dự phòng của nhà kho treo sau cửa bếp."}
+    ]
+  },
+  "s2-12": {
+    "zh": "林小满问了几个问题，就看出何师傅在保护别人。何师傅说那晚看见一个穿红雨衣的人抱着东西去工具屋，他以为是顾小雨，可是录像证明小雨一直在房间里。红雨衣很小，口袋里还有一把新配的展柜钥匙。",
+    "vi": "Lâm Tiểu Mãn hỏi vài câu đã nhận ra bác Hà đang bảo vệ người khác. Bác Hà kể đêm đó thấy một người mặc áo mưa đỏ ôm đồ đi về nhà kho, bác tưởng là Cố Tiểu Vũ, nhưng đoạn video chứng minh Tiểu Vũ luôn ở trong phòng. Chiếc áo mưa đỏ rất nhỏ, trong túi còn có một chiếc chìa khóa tủ kính mới đánh.",
+    "clues": [
+      {"zh": "有人穿着红雨衣抱着东西去了工具屋。", "vi": "Có người mặc áo mưa đỏ ôm đồ đi đến nhà kho."},
+      {"zh": "红雨衣很小，高个子男人穿不进去。", "vi": "Áo mưa đỏ rất nhỏ, đàn ông cao lớn không mặc vừa."},
+      {"zh": "雨衣口袋里有一把新配的展柜钥匙。", "vi": "Trong túi áo mưa có một chiếc chìa khóa tủ kính mới đánh."}
+    ]
+  },
+  "s2-13": {
+    "zh": "林小满把理由告诉周然：没炖烂的汤、湿头发、只有苏晴有的录音，还有三年前送修的钟。她认为苏晴怕假钟被发现，才让它“被偷”，而请方立来的人就是顾老先生。这时顾老先生醒了，叫了一声“小晴”，林小满请大家到展厅去。",
+    "vi": "Lâm Tiểu Mãn nói với Chu Nhiên các lý do: nồi canh hầm chưa nhừ, mái tóc ướt, bản ghi âm chỉ Tô Tình có, và chiếc đồng hồ được đem sửa ba năm trước. Cô cho rằng Tô Tình sợ đồng hồ giả bị phát hiện nên mới để nó “bị trộm”, còn người mời Phương Lập đến chính là ông Cố. Lúc đó ông Cố tỉnh lại, gọi một tiếng “Tiểu Tình”, Lâm Tiểu Mãn mời mọi người đến phòng trưng bày.",
+    "clues": []
+  },
+  "s2-14": {
+    "zh": "苏晴承认了一切：三年前为了给妈妈做手术，她卖了真钟，换上了复制品。那天晚上顾老先生在楼梯口等她，拉她时滑倒了，她害怕得改了表、藏了钟。方立说，真的金鹤钟已经被顾老先生买回来了，就在这座房子里。",
+    "vi": "Tô Tình thừa nhận tất cả: ba năm trước, để có tiền mổ cho mẹ, cô đã bán chiếc đồng hồ thật và thay bằng bản sao. Tối hôm đó ông Cố ngồi đợi cô ở đầu cầu thang, khi kéo cô lại thì bị trượt ngã, cô sợ hãi nên đã sửa giờ đồng hồ và giấu chiếc đồng hồ đi. Phương Lập nói chiếc đồng hồ Hạc Vàng thật đã được ông Cố mua lại, đang ở ngay trong ngôi nhà này.",
+    "clues": []
+  },
+  "s2-15": {
+    "zh": "顾老先生慢慢好了起来，他决定把钟表馆送给青溪镇，还希望法院对苏晴从轻处理。林小满把真的金鹤钟放回展柜，中午十二点，大家听到了一个音也不少的钟声。离开前，她还修好了复制品，让两座钟并排放在一起。",
+    "vi": "Ông Cố dần hồi phục, ông quyết định tặng bảo tàng đồng hồ cho thị trấn Thanh Khê, còn mong tòa án xử nhẹ cho Tô Tình. Lâm Tiểu Mãn đặt chiếc đồng hồ Hạc Vàng thật trở lại tủ kính, mười hai giờ trưa, mọi người được nghe tiếng chuông không thiếu một nốt nào. Trước khi đi, cô còn sửa xong bản sao, để hai chiếc đồng hồ đặt cạnh nhau.",
+    "clues": []
+  }
+}

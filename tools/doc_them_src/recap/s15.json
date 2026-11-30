@@ -1,0 +1,89 @@
+{
+  "s15-01": {
+    "zh": "离婚礼还有七天，白霜的家人来到了绿林城。奶奶带来一个装着雪花银簪的小木盒，说婚礼以前谁也不能打开。孔经理说有人匿名请了一位魔术师。魔术师夜影一进门，夜白手里的杯子就掉在地上摔碎了。",
+    "vi": "Còn bảy ngày nữa là đến đám cưới, gia đình Bạch Sương đã đến thành phố Lục Lâm. Bà nội mang theo một chiếc hộp gỗ nhỏ đựng cây trâm bạc Bông Tuyết, bảo rằng trước đám cưới không ai được mở. Quản lý Khổng nói có người giấu tên đã mời một ảo thuật gia. Ảo thuật gia Dạ Ảnh vừa bước vào cửa, chiếc cốc trong tay Dạ Bạch đã rơi xuống đất vỡ tan.",
+    "clues": [
+      {"zh": "奶奶不让任何人打开木盒，新娘也不行。", "vi": "Bà nội không cho ai mở chiếc hộp gỗ, kể cả cô dâu."},
+      {"zh": "奶奶说星期四她要出去取点儿东西。", "vi": "Bà nội nói thứ Năm bà phải ra ngoài lấy chút đồ."},
+      {"zh": "请魔术师的人付了钱，却没有留名字。", "vi": "Người mời ảo thuật gia đã trả tiền nhưng không để lại tên."}
+    ]
+  },
+  "s15-02": {
+    "zh": "彩排那天，夜白没有来。夜影表演让木盒消失又回来，可是盒子打开以后，雪花银簪不见了。夜影说他从来没打开过盖子，孔经理却认出他就是二十年前偷珍珠项链的魔术师。",
+    "vi": "Hôm tổng duyệt, Dạ Bạch không đến. Dạ Ảnh biểu diễn làm chiếc hộp gỗ biến mất rồi quay về, nhưng khi mở hộp ra thì cây trâm bạc Bông Tuyết đã không còn. Dạ Ảnh nói ông chưa từng mở nắp hộp, nhưng quản lý Khổng lại nhận ra ông chính là ảo thuật gia đã trộm chuỗi ngọc trai hai mươi năm trước.",
+    "clues": [
+      {"zh": "夜影接过盒子时，小声说：“怎么这么轻？”", "vi": "Lúc nhận chiếc hộp, Dạ Ảnh khẽ nói: “Sao lại nhẹ thế này?”"},
+      {"zh": "盒子打开时，奶奶脸色发白，一句话也没说。", "vi": "Khi hộp được mở, bà nội tái mặt, không nói một lời."},
+      {"zh": "夜影说他从头到尾都没有打开过盖子。", "vi": "Dạ Ảnh nói từ đầu đến cuối ông không hề mở nắp hộp."}
+    ]
+  },
+  "s15-03": {
+    "zh": "白霜检查了夜影的外套和整个花房，什么也没找到。鹿鸣在空盒子的绒布上发现了一个雪花形状的印子，旁边还有几粒新的银末。晚上，夜白在天台上告诉鹿鸣：夜影是他的爸爸。",
+    "vi": "Bạch Sương kiểm tra áo khoác của Dạ Ảnh và cả nhà kính nhưng không tìm thấy gì. Trên lớp nhung của chiếc hộp rỗng, Lộc Minh phát hiện một vết lõm hình bông tuyết, bên cạnh còn có vài hạt mạt bạc mới. Buổi tối, trên sân thượng, Dạ Bạch nói với Lộc Minh: Dạ Ảnh là bố của anh.",
+    "clues": [
+      {"zh": "绒布上只有五个花瓣的印子很清楚，第六个很浅。", "vi": "Trên lớp nhung chỉ có năm vết cánh hoa rõ nét, vết thứ sáu rất mờ."},
+      {"zh": "第六个花瓣那里有几粒亮闪闪的新银末。", "vi": "Ở chỗ cánh hoa thứ sáu có vài hạt mạt bạc mới lấp lánh."},
+      {"zh": "奶奶轻轻地说：“等到星期四就好了。”", "vi": "Bà nội khẽ nói: “Đợi đến thứ Năm là ổn thôi.”"}
+    ]
+  },
+  "s15-04": {
+    "zh": "夜白说，二十年前报纸说爸爸是小偷，后来爸爸丢下他走了。鹿鸣在奶奶的包里看到一张画着雪花的小纸片，又在匿名信上看到写得很用力的“白”字。白霜不让夜白查这个案子，两个人第一次吵了架。",
+    "vi": "Dạ Bạch kể rằng hai mươi năm trước báo chí nói bố anh là kẻ trộm, sau đó bố bỏ anh mà đi. Lộc Minh thấy trong túi của bà nội một mảnh giấy nhỏ có vẽ bông tuyết, lại thấy trên bức thư giấu tên những chữ “Bạch” viết rất mạnh tay. Bạch Sương không cho Dạ Bạch điều tra vụ này, hai người cãi nhau lần đầu tiên.",
+    "clues": [
+      {"zh": "奶奶的小纸片上印着“绿林站”，还画着一朵雪花。", "vi": "Mảnh giấy nhỏ của bà nội in chữ “ga Lục Lâm”, còn vẽ một bông tuyết."},
+      {"zh": "匿名信上“白”字的最后一横几乎把纸划破。", "vi": "Nét ngang cuối của chữ “Bạch” trên thư giấu tên gần như làm rách cả giấy."},
+      {"zh": "白霜说：“这个案子，你别查了，让我来。”", "vi": "Bạch Sương nói: “Vụ này anh đừng điều tra nữa, để em lo.”"}
+    ]
+  },
+  "s15-05": {
+    "zh": "孔经理在网上卖老首饰，承认很想借发簪拍照。凌风帮鹿鸣看了店里的监控，那天晚上孔经理一步也没离开过。夜白和白霜又吵了一架，熊婶看见夜白站在夜影住的旅馆门前，始终没有敲门。",
+    "vi": "Quản lý Khổng bán trang sức cổ trên mạng, ông thừa nhận rất muốn mượn cây trâm để chụp ảnh. Lăng Phong giúp Lộc Minh xem camera trong cửa hàng, tối hôm đó quản lý Khổng không rời đi một bước. Dạ Bạch và Bạch Sương lại cãi nhau, thím Gấu thấy Dạ Bạch đứng trước cửa nhà trọ nơi Dạ Ảnh ở mà mãi không gõ cửa.",
+    "clues": [
+      {"zh": "彩排时，第一个提出用发簪表演的是孔经理。", "vi": "Lúc tổng duyệt, người đầu tiên đề nghị dùng cây trâm để biểu diễn là quản lý Khổng."},
+      {"zh": "监控显示孔经理整夜都在店里打包。", "vi": "Camera cho thấy quản lý Khổng ở trong cửa hàng đóng gói suốt đêm."}
+    ]
+  },
+  "s15-06": {
+    "zh": "夜白终于敲开了夜影的门，夜影说他没拿发簪，二十年前也没有。夜白问他当年为什么要走，然后难过地离开了。鹿鸣到报社查旧报纸，在一个月后的第六版角落里找到一条小消息：珍珠项链在剧院的服装箱里找到了。",
+    "vi": "Cuối cùng Dạ Bạch cũng gõ cửa phòng Dạ Ảnh, Dạ Ảnh nói ông không lấy cây trâm, hai mươi năm trước cũng không. Dạ Bạch hỏi vì sao năm đó ông bỏ đi, rồi buồn bã rời khỏi. Lộc Minh đến tòa soạn tra báo cũ, ở góc trang sáu của số báo một tháng sau, cô tìm thấy một mẩu tin nhỏ: chuỗi ngọc trai đã được tìm thấy trong rương trang phục của nhà hát.",
+    "clues": [
+      {"zh": "夜影说：“我没拿发簪。二十年前，我也没有。”", "vi": "Dạ Ảnh nói: “Tôi không lấy cây trâm. Hai mươi năm trước, tôi cũng không.”"},
+      {"zh": "旧报纸第六版角落有一条只有几十个字的消息。", "vi": "Ở góc trang sáu tờ báo cũ có một mẩu tin chỉ vài chục chữ."}
+    ]
+  },
+  "s15-07": {
+    "zh": "凌风送鹿鸣回家，约她婚礼以后去看月亮湖。夜白看完旧报纸，又变回了冷静的侦探，和鹿鸣重新整理了每一个细节。今天正是星期四，夜白抓起外套，要去火车站找修钟表的獾师傅。",
+    "vi": "Lăng Phong đưa Lộc Minh về nhà, hẹn cô sau đám cưới đi xem hồ Trăng. Đọc xong tờ báo cũ, Dạ Bạch trở lại là một thám tử bình tĩnh, cùng Lộc Minh sắp xếp lại từng chi tiết. Hôm nay đúng là thứ Năm, Dạ Bạch vớ lấy áo khoác, muốn đến nhà ga tìm bác thợ Lửng sửa đồng hồ.",
+    "clues": [
+      {"zh": "绿林站的獾师傅不但修钟表，还会修银器。", "vi": "Bác thợ Lửng ở ga Lục Lâm không chỉ sửa đồng hồ mà còn biết sửa đồ bạc."},
+      {"zh": "夜白问：从雪城到绿林城，盒子一直在谁的手里？", "vi": "Dạ Bạch hỏi: từ Tuyết Thành đến Lục Lâm, chiếc hộp luôn ở trong tay ai?"}
+    ]
+  },
+  "s15-08": {
+    "zh": "在钟表工作室，獾师傅正在修一朵银雪花，这时奶奶也来取东西了。奶奶承认，她来以前不小心弄断了一个花瓣，盒子从一开始就是空的。她向夜影道了歉，回去的路上，夜白却问白霜是谁请他爸爸来的。",
+    "vi": "Ở xưởng đồng hồ, bác thợ Lửng đang sửa một bông tuyết bạc, đúng lúc đó bà nội cũng đến lấy đồ. Bà thừa nhận trước khi đến đây bà đã lỡ làm gãy một cánh hoa, chiếc hộp trống rỗng ngay từ đầu. Bà xin lỗi Dạ Ảnh, nhưng trên đường về, Dạ Bạch lại hỏi Bạch Sương ai đã mời bố anh đến.",
+    "clues": [
+      {"zh": "夜白问是谁请了夜影，白霜一下子停住了脚步。", "vi": "Dạ Bạch hỏi ai đã mời Dạ Ảnh, Bạch Sương liền khựng bước."}
+    ]
+  },
+  "s15-09": {
+    "zh": "白霜承认是她匿名请来了夜影，因为她想让夜白在婚礼上有一个家人。夜白早就从“白”字认出了她的字，两个人和好了。鹿鸣把旧报纸的复印件送给夜影，可是星期六早上，夜影已经退了房，只留下一张纸条。",
+    "vi": "Bạch Sương thừa nhận chính cô đã giấu tên mời Dạ Ảnh đến, vì cô muốn Dạ Bạch có một người thân trong đám cưới. Dạ Bạch đã sớm nhận ra nét chữ của cô qua chữ “Bạch”, hai người làm lành với nhau. Lộc Minh mang bản sao tờ báo cũ đến cho Dạ Ảnh, nhưng sáng thứ Bảy, Dạ Ảnh đã trả phòng, chỉ để lại một mẩu giấy.",
+    "clues": []
+  },
+  "s15-10": {
+    "zh": "姨妈打来电话说，二十年来每个月都有人寄钱来，信封上写着“给孩子的”。夜白明白了那个人是谁，马上跑向火车站。在站台上，他追上了正要上车的夜影，轻轻地叫了一声“爸”。",
+    "vi": "Dì gọi điện đến nói rằng suốt hai mươi năm, tháng nào cũng có người gửi tiền đến, trên phong bì ghi “Cho đứa trẻ”. Dạ Bạch hiểu ra người đó là ai, lập tức chạy đến nhà ga. Trên sân ga, anh đuổi kịp Dạ Ảnh đang sắp lên tàu, khẽ gọi một tiếng “Bố”.",
+    "clues": []
+  },
+  "s15-11": {
+    "zh": "夜影没有上车，父子俩说出了藏了二十年的心里话。晚上大家在熊婶的面馆吃饭，奶奶把修好的银簪插在白霜头上。夜白请爸爸在婚礼上用戒指变魔术，凌风也说婚礼以后有话想对鹿鸣说。",
+    "vi": "Dạ Ảnh không lên tàu, hai bố con nói ra những lời đã giấu trong lòng suốt hai mươi năm. Buổi tối mọi người ăn cơm ở quán mì của thím Gấu, bà nội cài cây trâm bạc đã sửa xong lên tóc Bạch Sương. Dạ Bạch nhờ bố dùng nhẫn cưới làm ảo thuật trong đám cưới, Lăng Phong cũng nói sau đám cưới có chuyện muốn nói với Lộc Minh.",
+    "clues": []
+  },
+  "s15-12": {
+    "zh": "婚礼上，夜影把一朵白花变成了两枚戒指，大家热烈地鼓掌。夜白和白霜交换了戒指，这一次戒指没有掉。晚上，凌风向鹿鸣说了“我喜欢你”，鹿鸣红着脸答应做他的女朋友。",
+    "vi": "Trong đám cưới, Dạ Ảnh biến một bông hoa trắng thành hai chiếc nhẫn, mọi người vỗ tay nhiệt liệt. Dạ Bạch và Bạch Sương trao nhẫn cho nhau, lần này chiếc nhẫn không bị rơi. Buổi tối, Lăng Phong nói với Lộc Minh “Anh thích em”, Lộc Minh đỏ mặt đồng ý làm bạn gái anh.",
+    "clues": []
+  }
+}

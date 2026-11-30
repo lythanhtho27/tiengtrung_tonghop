@@ -1,0 +1,84 @@
+{
+ "s10-01": {
+  "zh": "老邮局月底就要关门了，七夕那天要送出最后一批时光邮筒的信，一共三百一十二封。鹿鸣去采访，认识了灰鸽爷爷、邮递员阿栗和开花店的刺刺。第二天早上，仓库门还锁着，装信的木盒子却不见了。",
+  "vi": "Bưu điện cũ sẽ đóng cửa vào cuối tháng, ngày Thất tịch sẽ giao đợt thư cuối cùng của hòm thư thời gian, tổng cộng ba trăm mười hai lá. Lộc Minh đến phỏng vấn và quen ông Bồ Câu Xám, anh đưa thư A Lật và cô Thích Thích mở tiệm hoa. Sáng hôm sau, cửa kho vẫn khóa, nhưng chiếc hộp gỗ đựng thư đã biến mất.",
+  "clues": [
+   {"zh": "仓库的钥匙只有两把，在灰鸽爷爷和阿栗那儿。", "vi": "Kho chỉ có hai chiếc chìa khóa, ở chỗ ông Bồ Câu Xám và A Lật."},
+   {"zh": "刺刺每天都来问七夕的信什么时候送。", "vi": "Ngày nào Thích Thích cũng đến hỏi khi nào giao thư Thất tịch."}
+  ]
+ },
+ "s10-02": {
+  "zh": "仓库的门和锁都好好的，唯一的窗户又高又小。夜白在红绒布上看到很多小洞，又在地上找到一点儿黄色的粉。最后，白霜在书架下面发现了一堆栗子壳，大家都看向了阿栗。",
+  "vi": "Cửa và ổ khóa nhà kho đều nguyên vẹn, cửa sổ duy nhất vừa cao vừa nhỏ. Dạ Bạch thấy trên tấm nhung đỏ có rất nhiều lỗ nhỏ, lại tìm thấy một chút bột màu vàng trên sàn. Cuối cùng, Bạch Sương phát hiện một đống vỏ hạt dẻ dưới giá sách, mọi người đều quay sang nhìn A Lật.",
+  "clues": [
+   {"zh": "红绒布上有很多很小的洞，像被针扎过。", "vi": "Tấm nhung đỏ có rất nhiều lỗ nhỏ li ti, như bị kim đâm."},
+   {"zh": "仓库的地上有一点儿黄色的粉。", "vi": "Trên sàn nhà kho có một chút bột màu vàng."},
+   {"zh": "一个写错地址的大包裹在仓库里放了一夜。", "vi": "Một bưu kiện lớn ghi sai địa chỉ đã nằm trong kho qua đêm."}
+  ]
+ },
+ "s10-03": {
+  "zh": "阿栗说上个星期晚上一个人进过仓库，却不肯说为什么。夜白发现栗子壳上落满了灰，不是昨晚留下的。那天深夜，鹿鸣看见一个高大的黑影在邮局外面量墙，正是建筑公司的石经理。",
+  "vi": "A Lật nói tuần trước có một buổi tối anh vào kho một mình, nhưng không chịu nói lý do. Dạ Bạch phát hiện vỏ hạt dẻ phủ đầy bụi, không phải để lại từ tối qua. Khuya hôm đó, Lộc Minh nhìn thấy một bóng đen cao lớn đang đo tường bên ngoài bưu điện, chính là giám đốc Thạch của công ty xây dựng.",
+  "clues": [
+   {"zh": "栗子壳上落满了灰，至少放了好几天。", "vi": "Vỏ hạt dẻ phủ đầy bụi, ít nhất đã nằm đó mấy ngày."},
+   {"zh": "阿栗上星期晚上一个人进过仓库，不肯说原因。", "vi": "Tuần trước A Lật vào kho một mình vào buổi tối, không chịu nói lý do."},
+   {"zh": "石经理希望邮局早点儿关门。", "vi": "Giám đốc Thạch mong bưu điện sớm đóng cửa."}
+  ]
+ },
+ "s10-04": {
+  "zh": "石经理太大了，进不了仓库的门，那天晚上他也在公司开会。他走的时候说，他妈妈也有一封信在盒子里。鹿鸣去花店买花，刺刺听说信不见了，吓得剪刀都掉了。第二天早上，邮筒里多了二十封时光信。",
+  "vi": "Giám đốc Thạch quá to lớn, không vào lọt cửa kho, tối hôm đó ông cũng họp ở công ty. Lúc ra về ông nói mẹ ông cũng có một lá thư trong hộp. Lộc Minh đến tiệm hoa mua hoa, Thích Thích nghe nói thư bị mất thì sợ đến rơi cả kéo. Sáng hôm sau, trong hòm thư có thêm hai mươi lá thư thời gian.",
+  "clues": [
+   {"zh": "刺刺的鼻子和刺上都沾着黄色的花粉。", "vi": "Mũi và gai của Thích Thích đều dính phấn hoa màu vàng."},
+   {"zh": "刺刺问：“七夕的信，还能送吗？”", "vi": "Thích Thích hỏi: “Thư Thất tịch còn giao được không?”"}
+  ]
+ },
+ "s10-05": {
+  "zh": "从那天起，每天早上邮筒里都会多出一些时光信。大家发现地上的黄粉是百合花粉，夜白说小偷是在找其中的一封信。白霜约夜白七夕见面，夜白却没答应。数完以后，还少一封信没有回来。",
+  "vi": "Từ hôm đó, mỗi sáng trong hòm thư lại có thêm một ít thư thời gian. Mọi người phát hiện bột vàng trên sàn là phấn hoa bách hợp, Dạ Bạch nói kẻ trộm đang tìm một lá thư trong số đó. Bạch Sương hẹn Dạ Bạch gặp nhau ngày Thất tịch, nhưng Dạ Bạch lại không nhận lời. Đếm xong, vẫn còn một lá thư chưa trở về.",
+  "clues": [
+   {"zh": "还回来的信封上也有很多小洞，还有百合花香。", "vi": "Phong bì được trả lại cũng có nhiều lỗ nhỏ, còn có mùi hoa bách hợp."},
+   {"zh": "信一封也没有弄坏。", "vi": "Không một lá thư nào bị làm hỏng."}
+  ]
+ },
+ "s10-06": {
+  "zh": "夜白在登记本上查到那个写错地址的大包裹，寄件人是刺刺花店。夜白从信里抽出一封交给灰鸽爷爷，爷爷又请他保管。他们来到花店，门上却挂着“今天休息”。",
+  "vi": "Dạ Bạch tra sổ đăng ký và tìm ra bưu kiện lớn ghi sai địa chỉ, người gửi là tiệm hoa Thích Thích. Dạ Bạch rút ra một lá thư đưa cho ông Bồ Câu Xám, ông lại nhờ anh giữ giúp. Họ đến tiệm hoa, nhưng trên cửa treo tấm biển “Hôm nay nghỉ”.",
+  "clues": [
+   {"zh": "包裹寄到鹊桥路九十九号，可那条路只有八十号。", "vi": "Bưu kiện gửi đến số 99 đường Ô Thước, nhưng đường đó chỉ có đến số 80."},
+   {"zh": "包裹送来时很轻，第二天退回时重多了。", "vi": "Bưu kiện lúc gửi đến rất nhẹ, hôm sau trả về thì nặng hơn nhiều."}
+  ]
+ },
+ "s10-07": {
+  "zh": "花店后院里放着那个退回的大纸箱，里面有很多小洞、黄色花粉和一根红线。夜白说，刺刺是藏在包裹里被搬进仓库的，第二天又和信一起被送回了花店。三个人决定夜里在邮筒对面等她。",
+  "vi": "Trong sân sau tiệm hoa có chiếc thùng các-tông lớn bị trả về, bên trong đầy lỗ nhỏ, phấn hoa vàng và một sợi chỉ đỏ. Dạ Bạch nói Thích Thích đã trốn trong bưu kiện để được khiêng vào kho, hôm sau lại cùng những lá thư được gửi trả về tiệm hoa. Ba người quyết định đêm đó chờ cô ở phía đối diện hòm thư.",
+  "clues": [
+   {"zh": "山羊大叔说，刺刺这几天总是半夜出门。", "vi": "Chú Dê bán bánh bao nói mấy hôm nay Thích Thích cứ nửa đêm lại ra ngoài."}
+  ]
+ },
+ "s10-08": {
+  "zh": "半夜，刺刺来到邮筒前，拿着最后一封信，却不敢放进去。她说，那是她十二岁时写的情书，她怕送出去以后连朋友都做不成。夜白拿出保管的那封信，收信人是刺刺，寄信人是栗阳。",
+  "vi": "Nửa đêm, Thích Thích đến trước hòm thư, cầm lá thư cuối cùng nhưng không dám bỏ vào. Cô nói đó là bức thư tình cô viết năm mười hai tuổi, cô sợ gửi đi rồi hai người ngay cả bạn bè cũng không làm được. Dạ Bạch lấy ra lá thư anh đang giữ, người nhận là Thích Thích, người gửi là Lật Dương.",
+  "clues": []
+ },
+ "s10-09": {
+  "zh": "原来栗阳就是阿栗，他上星期晚上进仓库也是为了自己的信，最后却什么都没拿。刺刺把自己的信放回了木盒子。白霜说这个案子就当作一场误会，谁也不告诉阿栗。",
+  "vi": "Hóa ra Lật Dương chính là A Lật, tối tuần trước anh vào kho cũng là vì lá thư của mình, nhưng cuối cùng chẳng lấy gì cả. Thích Thích đặt lá thư của mình trở lại hộp gỗ. Bạch Sương nói vụ này coi như một sự hiểu lầm, không ai được nói cho A Lật biết.",
+  "clues": []
+ },
+ "s10-10": {
+  "zh": "七夕那天，石经理读了妈妈的信，决定不拆邮局了。白霜收到十二岁时写给自己的信，夜白说他什么都信她。最后两封信同时送到了阿栗和刺刺手里，两个人隔着人群看向了对方。",
+  "vi": "Ngày Thất tịch, giám đốc Thạch đọc thư của mẹ và quyết định không phá bưu điện nữa. Bạch Sương nhận được lá thư năm mười hai tuổi viết cho chính mình, Dạ Bạch nói cô nói gì anh cũng tin. Hai lá thư cuối cùng được trao cùng lúc vào tay A Lật và Thích Thích, hai người nhìn nhau qua đám đông.",
+  "clues": []
+ },
+ "s10-11": {
+  "zh": "鹊桥灯会上，阿栗和刺刺说出了心里话，刺刺第一次拉住了阿栗的手。在河边，夜白把一个时光邮局的红信封交给白霜，说十年以后才能拆。白霜笑着说，到时候要他陪她一起拆。",
+  "vi": "Tại hội đèn cầu Ô Thước, A Lật và Thích Thích nói ra lời trong lòng, lần đầu tiên Thích Thích nắm lấy tay A Lật. Bên bờ sông, Dạ Bạch trao cho Bạch Sương một phong bì đỏ của bưu điện thời gian, nói mười năm sau mới được mở. Bạch Sương mỉm cười nói đến lúc đó anh phải cùng cô mở.",
+  "clues": []
+ },
+ "s10-12": {
+  "zh": "老邮局没有被拆，变成了“时光邮局”，由阿栗和刺刺一起负责。新的时光邮筒开放了，大家都写了信。鹿鸣登出了《十年后的情书》，白霜还给夜白送来了自己做的鱼。",
+  "vi": "Bưu điện cũ không bị phá mà trở thành “Bưu điện Thời gian”, do A Lật và Thích Thích cùng phụ trách. Hòm thư thời gian mới được mở, ai cũng viết thư. Lộc Minh đăng bài “Bức thư tình mười năm sau”, còn Bạch Sương mang đến cho Dạ Bạch món cá tự tay mình nấu.",
+  "clues": []
+ }
+}

@@ -461,3 +461,71 @@ a { color: inherit; }
 .lk-sug-w small { color: var(--muted); font-size: 12px; max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .lk-sug-w i { font-style: normal; font-size: 11px; color: var(--warn); font-weight: 700; }
 .lk-sug-w button { border: 0; border-radius: 50%; width: 26px; height: 26px; background: var(--ui-primary-soft); color: var(--primary); font-weight: 700; cursor: pointer; }
+
+/* Từ đang ôn (có thẻ SRS, iv < 21 ngày): nền xanh nhạt dưới chữ; chạm từ ở dòng #doc-rv để nháy mọi chỗ */
+.reader.rv-on .lk-c.rv { background: linear-gradient(transparent 62%, var(--ok-soft) 62%); }
+.lk-c.rv-hot { background: var(--ui-highlight) !important; border-radius: 3px; transition: background .2s; }
+.rv-line { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--ok); border-radius: var(--ui-radius-lg); padding: 10px 14px; margin-bottom: 14px; font-size: 14px; }
+.rv-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rv-words { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; align-items: center; }
+.rv-w { border: 1px solid var(--border); background: var(--surface-2); border-radius: 99px; padding: 3px 10px; cursor: pointer; display: inline-flex; gap: 4px; align-items: baseline; }
+.rv-w b { font-size: 16px; font-weight: 600; }
+.rv-w small { color: var(--muted); font-size: 11.5px; }
+.rv-w i { font-style: normal; font-size: 12px; }
+.rv-w.due { border-color: var(--warn); background: var(--warn-soft); }
+.rv-w:hover { border-color: var(--ok); }
+.rv-hint { margin-top: 6px; }
+
+/* Truyện dài: 📜 Chuyện kỳ trước */
+.recap summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.recap summary::-webkit-details-marker { display: none; }
+.recap summary::after { content: "▾"; color: var(--muted); }
+.recap[open] summary::after { content: "▴"; }
+.recap summary small { font-weight: 500; color: var(--muted); }
+.rc-item { margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--border); }
+.rc-ch { font-size: 12.5px; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
+.rc-zh { font-size: 19px; line-height: 2.1; }
+.rc-vi { color: var(--ui-text-2); font-size: 14px; margin-top: 2px; }
+.recap [data-recap-more] { margin-top: 10px; }
+.rc-clues { margin-top: 12px; background: var(--surface-2); border-radius: 10px; padding: 10px 12px; }
+.rc-h { font-weight: 700; font-size: 14px; }
+.rc-clues ol { margin: 6px 0 0; padding-left: 22px; font-size: 14px; }
+.rc-clues li { margin: 3px 0; }
+.rc-clues li .cn { font-size: 16px; }
+.rc-cno { color: var(--muted); }
+
+/* Tab Thế giới Lục Lâm */
+.w-head h2 { margin: 0 0 6px; }
+.w-stats { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 10px 0 8px; font-size: 14px; }
+.w-h { margin: 22px 0 10px; font-size: 17px; }
+.w-tl { position: relative; padding-left: 4px; }
+.w-ser { display: flex; gap: 12px; padding-bottom: 14px; position: relative; }
+.w-ser:not(:last-child)::before { content: ""; position: absolute; left: 15px; top: 32px; bottom: 0; width: 2px; background: var(--border); }
+.w-dot { flex: none; width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px; background: var(--surface-2); border: 2px solid var(--border); position: relative; z-index: 1; }
+.w-ser.doing .w-dot { border-color: var(--primary); color: var(--primary); }
+.w-ser.done .w-dot { background: var(--ok); border-color: var(--ok); color: #fff; }
+.w-ser-b { flex: 1; min-width: 0; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+.w-ser-t b { font-size: 17px; }
+.w-ser-k { font-size: 12.5px; color: var(--muted); margin: 2px 0 4px; }
+.w-ser-h { font-size: 14px; margin-bottom: 8px; }
+.w-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 12px; }
+.w-card { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.w-name { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.w-name b { font-size: 24px; }
+.w-sp { font-size: 12.5px; color: var(--muted); margin-left: auto; }
+.w-py { font-size: 13px; color: var(--muted); }
+.w-intro { font-size: 14px; }
+.w-traits { display: flex; flex-wrap: wrap; gap: 5px; }
+.w-tr { border: 1px solid var(--border); background: var(--surface-2); border-radius: 8px; padding: 3px 8px; cursor: pointer; display: inline-flex; flex-direction: column; align-items: flex-start; line-height: 1.25; }
+.w-tr b { font-size: 16px; }
+.w-tr small { font-size: 11px; color: var(--muted); }
+.w-tr:hover { border-color: var(--primary); }
+.w-q { margin: 2px 0; padding: 6px 10px; border-left: 3px solid var(--primary); background: var(--surface-2); border-radius: 0 8px 8px 0; }
+.w-q .cn { font-size: 16px; }
+.w-facts { margin: 0; padding-left: 18px; font-size: 13.5px; }
+.w-in { display: flex; flex-wrap: wrap; gap: 4px; }
+.w-sc { font-size: 12px; border: 1px solid var(--border); border-radius: 99px; padding: 1px 8px; color: var(--muted); }
+.w-sc.done { border-color: var(--ok); color: var(--ok); }
+.w-first a { color: var(--primary); }
+.w-locked { margin-top: 10px; }
+.w-ser.locked .w-ser-b { border-style: dashed; }

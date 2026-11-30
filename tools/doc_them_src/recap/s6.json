@@ -1,0 +1,86 @@
+{
+  "s6-01": {
+    "zh": "红狐狸阿橙第一次来绿林城，在车站丢了背包，后来在失物招领处用鼻子找到了它。老乌龟龟伯请他留下来当助手。阿橙看见最上面的架子上有一个旧盒子，龟伯说那是八音盒，已经等了十四年。",
+    "vi": "Chú cáo đỏ A Chanh lần đầu đến thành Lục Lâm, bị mất ba lô ở nhà ga, sau đó dùng mũi tìm lại được nó ở phòng đồ thất lạc. Rùa già bác Rùa mời cậu ở lại làm trợ lý. A Chanh thấy trên tầng kệ cao nhất có một chiếc hộp cũ, bác Rùa nói đó là hộp nhạc, đã đợi ở đây mười bốn năm.",
+    "clues": [
+      {"zh": "盒子盖上刻着狐狸尾巴，和阿橙家门上的花纹一模一样。", "vi": "Nắp hộp khắc một chiếc đuôi cáo, giống hệt hoa văn trên cửa nhà A Chanh."},
+      {"zh": "妈妈说，家门上的花纹是爸爸离开以前刻的。", "vi": "Mẹ kể hoa văn trên cửa nhà là do bố khắc trước khi rời nhà."}
+    ]
+  },
+  "s6-02": {
+    "zh": "阿橙开始学登记失物。他用鼻子帮小老鼠米米找红围巾，在停车场的旧车厢里找到了它，却被巡逻警察白霜当成了小偷。米米说清楚以后，白霜告诉阿橙，每个星期三都有人故意在车站丢同一样东西。",
+    "vi": "A Chanh bắt đầu học ghi sổ đồ thất lạc. Cậu dùng mũi giúp cô bé chuột Mễ Mễ tìm chiếc khăn quàng đỏ, tìm thấy nó trong một toa tàu cũ ở bãi đỗ, nhưng lại bị cảnh sát tuần tra Bạch Sương tưởng là kẻ trộm. Sau khi Mễ Mễ giải thích rõ, Bạch Sương nói với A Chanh rằng thứ Tư nào cũng có người cố ý đánh rơi cùng một thứ ở nhà ga.",
+    "clues": [
+      {"zh": "每个星期三，都有人故意把同一样东西“丢”在车站。", "vi": "Thứ Tư nào cũng có người cố ý “đánh rơi” cùng một thứ ở nhà ga."}
+    ]
+  },
+  "s6-03": {
+    "zh": "阿橙住进了熊婶面馆楼上的阁楼，认识了送快递的兔子豆豆。失物招领处已经有九把一样的黄雨伞，都是星期三在车站门口发现的。阿橙和豆豆决定在下雨的星期三躲起来，看看送伞的是谁。",
+    "vi": "A Chanh dọn đến gác mái trên quán mì của thím Gấu, quen cô thỏ giao hàng Đậu Đậu. Phòng đồ thất lạc đã có chín chiếc ô vàng giống hệt nhau, đều được tìm thấy ở cổng nhà ga vào thứ Tư. A Chanh và Đậu Đậu quyết định nấp vào một ngày thứ Tư có mưa để xem ai là người mang ô tới.",
+    "clues": [
+      {"zh": "黄雨伞特别大，每把都一模一样。", "vi": "Những chiếc ô vàng rất to, chiếc nào cũng giống hệt nhau."},
+      {"zh": "伞上的纸条写着：“给忘了带伞的人”。", "vi": "Mảnh giấy trên ô viết: “Dành cho người quên mang ô”."},
+      {"zh": "伞上有淡淡的花生和青草的味道。", "vi": "Trên ô có mùi lạc và cỏ xanh thoang thoảng."}
+    ]
+  },
+  "s6-04": {
+    "zh": "送伞的是大象奶奶，她的老伴儿以前总是忘了带伞，今年夏天走了。龟伯把那些伞放在“黄雨伞角”，谁都可以免费借。走以前，大象奶奶说阿橙很像以前车站里修钟的红狐狸，他还会修八音盒。",
+    "vi": "Người mang ô là bà Voi, ông nhà bà ngày trước lúc nào cũng quên mang ô, mùa hè năm nay ông đã mất. Bác Rùa đặt những chiếc ô ấy ở “Góc ô vàng”, ai cũng có thể mượn miễn phí. Lúc ra về, bà Voi nói A Chanh trông rất giống chú cáo đỏ sửa đồng hồ ở nhà ga ngày trước, chú ấy còn biết sửa cả hộp nhạc.",
+    "clues": [
+      {"zh": "以前车站里有一只修钟的红狐狸，还会修八音盒。", "vi": "Ngày trước ở nhà ga có một chú cáo đỏ sửa đồng hồ, còn biết sửa cả hộp nhạc."}
+    ]
+  },
+  "s6-05": {
+    "zh": "阿橙想起爸爸橙远就是来绿林城修钟的，可是龟伯说时候到了他才会知道。值夜班的时候，阿橙爬上去拿八音盒，被白霜发现了，龟伯原谅了他。他在盒子底下发现了三个字：“给小橙”。",
+    "vi": "A Chanh nhớ ra bố mình là Chanh Viễn cũng đã lên thành Lục Lâm sửa đồng hồ, nhưng bác Rùa nói khi đến lúc cậu sẽ biết. Lúc trực đêm, A Chanh trèo lên lấy hộp nhạc thì bị Bạch Sương phát hiện, bác Rùa tha lỗi cho cậu. Cậu phát hiện dưới đáy hộp có ba chữ: “Tặng Tiểu Chanh”.",
+    "clues": [
+      {"zh": "八音盒锁着，打不开，摇起来里面叮当响。", "vi": "Hộp nhạc bị khóa, không mở được, lắc lên bên trong kêu leng keng."},
+      {"zh": "盒子底下刻着“给小橙”，只有妈妈这样叫阿橙。", "vi": "Dưới đáy hộp khắc “Tặng Tiểu Chanh”, mà chỉ có mẹ gọi A Chanh như vậy."}
+    ]
+  },
+  "s6-06": {
+    "zh": "阿橙和白霜一起帮走丢的小狼找到了爸爸妈妈。白霜说她小时候也在车站走丢过，是龟伯陪了她一夜，两个人成了朋友。阿橙把爸爸的事告诉了她，第二天白霜查到，十四年前橙远来报过案，丢了一把小铜钥匙。",
+    "vi": "A Chanh và Bạch Sương cùng giúp một chú sói con đi lạc tìm lại bố mẹ. Bạch Sương kể hồi nhỏ cô cũng từng bị lạc ở nhà ga, chính bác Rùa đã ở bên cô suốt đêm, và hai người trở thành bạn. A Chanh kể chuyện về bố cho cô nghe, hôm sau Bạch Sương tra ra mười bốn năm trước Chanh Viễn từng đến trình báo mất một chiếc chìa khóa đồng nhỏ.",
+    "clues": [
+      {"zh": "爸爸十四年前来绿林城修钟，写了三年信后就没有消息了。", "vi": "Mười bốn năm trước bố lên thành Lục Lâm sửa đồng hồ, viết thư về ba năm rồi bặt tin."},
+      {"zh": "十四年前，橙远报案说丢了一把小铜钥匙。", "vi": "Mười bốn năm trước, Chanh Viễn trình báo mất một chiếc chìa khóa đồng nhỏ."}
+    ]
+  },
+  "s6-07": {
+    "zh": "三个朋友在旧登记本里找到了八音盒的记录，是一只穿蓝衣服的獾交来的。下面还有龟伯写的一行字：“特别的东西，等主人的孩子来。”豆豆说附近钟表店的老板就是一只獾，他们找了过去，店门却关着。",
+    "vi": "Ba người bạn tìm thấy ghi chép về hộp nhạc trong cuốn sổ đăng ký cũ, người nộp là một con lửng mặc áo xanh. Bên dưới còn có một dòng chữ của bác Rùa: “Đồ đặc biệt, đợi con của chủ nhân đến.” Đậu Đậu nói ông chủ tiệm đồng hồ gần đó chính là một con lửng, họ tìm đến nhưng tiệm lại đóng cửa.",
+    "clues": [
+      {"zh": "十四年前十月九日，一只穿蓝衣服的獾交来了八音盒。", "vi": "Ngày chín tháng Mười mười bốn năm trước, một con lửng mặc áo xanh nộp hộp nhạc."},
+      {"zh": "龟伯写着：等主人的孩子来。", "vi": "Bác Rùa ghi: đợi con của chủ nhân đến."},
+      {"zh": "钟表店的老板是一只总穿蓝围裙的獾。", "vi": "Ông chủ tiệm đồng hồ là một con lửng lúc nào cũng đeo tạp dề xanh."}
+    ]
+  },
+  "s6-08": {
+    "zh": "獾师傅以前和橙远一起在车站修钟，八音盒是橙远给儿子做的生日礼物。后来橙远去北方修一座老钟楼，把盒子交给獾师傅，就再也没有回来。獾师傅说，后来的事要问龟伯。",
+    "vi": "Bác thợ Lửng ngày trước cùng Chanh Viễn sửa đồng hồ ở nhà ga, hộp nhạc là quà sinh nhật Chanh Viễn làm cho con trai. Sau đó Chanh Viễn đi phương bắc sửa một tháp đồng hồ cũ, gửi chiếc hộp lại cho bác thợ Lửng rồi không bao giờ quay về nữa. Bác thợ Lửng nói chuyện về sau thì phải hỏi bác Rùa.",
+    "clues": [
+      {"zh": "橙远走以前，到处在找一把钥匙。", "vi": "Trước khi đi, Chanh Viễn tìm một chiếc chìa khóa khắp nơi."},
+      {"zh": "獾师傅给橙远写的信，都没有回音。", "vi": "Thư bác thợ Lửng viết cho Chanh Viễn đều không có hồi âm."}
+    ]
+  },
+  "s6-09": {
+    "zh": "阿橙问龟伯为什么不告诉他，龟伯拿出一封十二年前雪城医院寄来的信。信上说，一只红狐狸修钟楼时受了重伤，忘了很多事。白霜打电话问到，橙远的伤早就好了，现在还在雪城的火车站修钟。",
+    "vi": "A Chanh hỏi bác Rùa vì sao không nói với cậu, bác Rùa lấy ra một bức thư từ bệnh viện ở Tuyết Thành gửi đến mười hai năm trước. Thư viết một chú cáo đỏ bị thương nặng khi sửa tháp đồng hồ, quên mất rất nhiều chuyện. Bạch Sương gọi điện hỏi được rằng vết thương của Chanh Viễn đã lành từ lâu, bây giờ ông vẫn đang sửa đồng hồ ở ga tàu Tuyết Thành.",
+    "clues": []
+  },
+  "s6-10": {
+    "zh": "阿橙担心爸爸不认识他，妈妈让他替自己去看看爸爸。大家来车站送他，龟伯把八音盒交给了他，白霜也请假上了车。到了雪城车站，阿橙听见有人吹着妈妈的歌，一只老狐狸正在梯子上修大钟。",
+    "vi": "A Chanh lo bố không nhận ra mình, mẹ bảo cậu thay mẹ đi gặp bố. Mọi người ra ga tiễn cậu, bác Rùa trao hộp nhạc cho cậu, Bạch Sương cũng xin nghỉ phép lên tàu. Đến ga Tuyết Thành, A Chanh nghe có người huýt sáo bài hát của mẹ, một con cáo già đang đứng trên thang sửa chiếc đồng hồ lớn.",
+    "clues": []
+  },
+  "s6-11": {
+    "zh": "老狐狸不认识阿橙，可是他的手还记得八音盒。他脖子上一直挂着一把小铜钥匙，正好打开了盒子，里面是妈妈的歌和“小橙，生日快乐”的纸片。爸爸终于想起了小橙，紧紧地抱住了他。",
+    "vi": "Con cáo già không nhận ra A Chanh, nhưng đôi tay ông vẫn nhớ chiếc hộp nhạc. Trên cổ ông luôn đeo một chiếc chìa khóa đồng nhỏ, nó vừa khít mở được chiếc hộp, bên trong vang lên bài hát của mẹ và có mảnh giấy “Tiểu Chanh, chúc mừng sinh nhật con”. Bố cuối cùng cũng nhớ ra Tiểu Chanh, ôm chặt lấy cậu.",
+    "clues": []
+  },
+  "s6-12": {
+    "zh": "橙远给妈妈打了电话，留在绿林城和獾师傅一起修钟。龟伯把失物招领处的钥匙交给了阿橙，大家在熊婶的面馆里庆祝。阿橙帮一只丢了东西的小刺猬，告诉它每一件东西都在等一个人。",
+    "vi": "Chanh Viễn gọi điện cho mẹ, rồi ở lại thành Lục Lâm cùng bác thợ Lửng sửa đồng hồ. Bác Rùa trao chìa khóa phòng đồ thất lạc cho A Chanh, mọi người cùng ăn mừng ở quán mì của thím Gấu. A Chanh giúp một chú nhím con bị mất đồ, nói với nó rằng mỗi món đồ đều đang đợi một người.",
+    "clues": []
+  }
+}

@@ -29,7 +29,7 @@ word_learning/        Giáo trình HSK 3.0 (词汇速记速练手册)
 hsk_lotrinh/          Lộ trình từ vựng HSK 1–6 (SRS, đọc nhanh)
   hsk_lotrinh.html/.css/.js, hsk_vocab_data.js
 doc_them/             Đọc thêm: 393 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
-  doc_them.html/.css/.js, doc_data.js (sinh tự động)
+  doc_them.html/.css/.js; sinh tự động: doc_index.js (mục lục), doc_exams.js, texts/<nhóm>.js (nội dung bài, nạp lười), world_data.js
   comic_art.js (chế độ Truyện tranh: khung tranh + bong bóng thoại), comic_data.js (sinh tự động), comics/<series>/*.webp
 thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của mọi trang): tổng quan, dự báo ôn 7/30 ngày, theo tuần, theo cấp, heatmap, tốc độ, từ hay quên
   thong_ke.html/.css/.js
@@ -46,7 +46,8 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
-  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json
+  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
+                      recap/sN.json (tóm tắt từng chương truyện dài + manh mối, quy cách ở recap/README.md), world/world.json (tab Thế giới Lục Lâm)
                       + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S16.md (dàn ý bộ truyện s6–s16), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
   comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md
   scratch/            Script xử lý một lần (OCR, kiểm tra, sửa dữ liệu), chỉ để tham khảo
@@ -172,7 +173,7 @@ Không sửa tay các file dữ liệu sinh tự động. Sửa nguồn rồi ch
 | `tuvung/vocab_data.js` / `.json` | `sach_boya/tc1.html` … `tc4.html` | `python tools/extract_vocab.py` ⚠️ Bản `vocab_data` hiện tại có vài chỗ đã được sửa tay (ví dụ câu ví dụ "精神～"). Chạy lại script sẽ mất các chỗ sửa đó, nên kiểm tra `git diff` trước khi giữ. |
 | Âm Hán Việt: cột 8 của `hsk_vocab_data.js`, trường `han_viet` của `word_learning/json_data/quyen_*` | `tools/hanviet/hv_*.tsv` + `overrides.tsv` (sửa âm sai ở `overrides.tsv`) | `extract_hsk_vocab.py` tự điền khi Excel không có `[..]`. Với HSK 3.0 chạy `python tools/add_hanviet_wl.py` (ghi cả `.json` lẫn `.js`, giữ định dạng; dùng `--force` để ghi đè). |
 | `shared/dict_vi.js` | dữ liệu 3 trang + `tools/hanviet/` | `python tools/build_dict.py` (chạy sau khi đổi dữ liệu hoặc âm Hán Việt) |
-| `doc_them/doc_data.js` (~3MB), `doc_them/doc_index.js` (~340KB: mục lục, mỗi bài có danh sách từ `w`, `hom_nay` dùng để gợi ý bài vừa sức) và `doc_them/doc_sents.js` (~2,2MB: 11.172 câu ví dụ cho 5.378 từ, 98% có bản dịch từng câu, `hom_nay` dùng khi ôn) | mọi `tools/doc_them_src/*.json` (`exam*.json` là đề luyện thi) | `python tools/build_doc_them.py` (cần `pypinyin`, `jieba`). Script tự tính pinyin từng chữ và danh sách "từ ngoài cấp" (so với HSK 2.0 cộng HSK 3.0 cùng cấp; cụm tách nhầm cho vào `SPLIT_ARTIFACTS`). |
+| `doc_them/doc_index.js` (~700KB: mục lục mọi bài, mỗi bài có nhóm `g` và danh sách từ `w`; trang Đọc thêm và `hom_nay` dùng), `doc_them/texts/<g>.js` (nội dung bài, 27 file: mỗi bộ truyện `s8.js`, còn lại theo loại-cấp `article-4.js`; trang chỉ nạp file của bài đang mở), `doc_them/doc_exams.js` (đề luyện thi), `doc_them/world_data.js` (từ `world/world.json`) và `doc_them/doc_sents.js` (~2,2MB: 11.172 câu ví dụ cho 5.378 từ, 98% có bản dịch từng câu, `hom_nay` dùng khi ôn) | mọi `tools/doc_them_src/*.json` (`exam*.json` là đề luyện thi) + `recap/*.json` + `world/world.json` | `python tools/build_doc_them.py` (cần `pypinyin`, `jieba`). Script tự tính pinyin từng chữ và danh sách "từ ngoài cấp" (so với HSK 2.0 cộng HSK 3.0 cùng cấp; cụm tách nhầm cho vào `SPLIT_ARTIFACTS`). |
 | `shared/hanzi_parts.js` (~170KB: tách bộ của khoảng 3.300 chữ trong `HOC_DICT`) | `tools/hanzi_parts/dictionary.txt` (Make Me a Hanzi, tự tải nếu thiếu) + `tools/hanviet/` + `tools/hanzi_parts/unihan_vi.tsv` + bảng `RADICALS` (tên bộ thủ biến thể) trong script | `python tools/build_visual.py` (chạy sau `build_dict.py` khi thêm chữ mới) |
 | `shared/vocab_img/*.webp`, `shared/vocab_img_map.js`, trang duyệt `tools/scratch/review_vocab_img.html` | Wikipedia / Wikimedia Commons (cần mạng và `Pillow`) | `python tools/fetch_vocab_img.py --levels 1,2,3` (hoặc `--source boya`, `--words …`); bỏ ảnh sai: `--block từ1,từ2` (xóa ảnh và ghi vào blocklist để không tải lại). ⚠️ Không tải thêm ảnh cho từ trừu tượng (đợt Wikidata HSK 4–6 có 46% ảnh sai/kém). Script tra theo mặt chữ nên hay sai nghĩa (大方 → huyện Đại Phương) hoặc lấy nhầm ảnh khung chủ đề chung của nhiều bài: **phải duyệt bằng mắt mọi ảnh mới tải**. `vocab_img_meta.json` chưa có tác giả/giấy phép ảnh. |
 | `luyen_tap/lt_data.js`, `lt_data_wl.js` | `hsk_lotrinh/hsk_vocab_data.js` (câu ví dụ), `boya_learning/boya_data.json` (từ + câu ví dụ ngữ pháp), `word_learning/json_data/quyen_*.json` (câu ví dụ) | `python tools/build_luyen_tap.py` (cần `pypinyin`, `jieba`). Chạy lại sau khi đổi dữ liệu ở các trang kia. |
@@ -255,16 +256,20 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
   - 30 hội thoại (`kind:"dialogue"`): mỗi đoạn có dạng "Tên：lời", kèm `speakers`, `scene_vi`.
   - 50 thành ngữ (`kind:"chengyu"`, có `idiom{hz,py,hv,meaning,usage,examples}`).
   - 14 đề luyện đọc (`exams`): 8 đề HSK 4, 6 đề HSK 5. Mỗi đề gồm 选词填空 5 câu, 排列顺序 5 câu, 阅读理解 6 câu.
-- **4 tab:**
+- **Dữ liệu tách nhỏ** (từ 11/2026, trước đó là một file `doc_data.js` ~5,5MB): trang nạp `doc_index.js` + `doc_exams.js`; `LIB` = `DOC_INDEX` (không có nội dung). Mở bài thì `libDoc(t, cb)` → `ensureText(t)` nạp `texts/<t.g>.js` (gán vào `window.DOC_TEXTS`) rồi gắn nội dung vào đối tượng bài. **Mọi chỗ mở bài thư viện phải đi qua `libDoc`**, không gọi thẳng `docFromLib`. "% từ đã biết" ở thư viện tính từ `w` của mục lục (`segCache` dựng sẵn), không cần nội dung.
+- **5 tab:**
   - **Thư viện:** lọc theo loại (Bài đọc / Truyện dài / Hội thoại / Thành ngữ), theo cấp và theo ô tìm kiếm.
     - Truyện dài hiện thành thẻ từng bộ, có tiến độ, nút "Đọc tiếp chương k" và nút chuyển chương trước/sau.
     - Hội thoại hiện tên người nói tô màu theo vai; có chế độ "🎤 Tôi đóng vai" (che lượt của người học, chờ người học tự nói).
     - Thành ngữ có khối đầu bài, mỗi chữ có `data-zizu`.
   - **📝 Luyện thi HSK:** làm đề, bấm giờ tùy chọn, chấm điểm từng phần, xem lời giải; kết quả lưu ở `doc_them_v1.exams[id]`. URL `?exam=e4-01`.
   - **Bài của tôi:** dán văn bản bất kỳ; pinyin sinh bằng `HocLookup.pinyinOf`.
+  - **🌍 Thế giới Lục Lâm** (`renderWorld`, dữ liệu `world_data.js` nạp lười): dòng thời gian các bộ furry s6+ (tiến độ, giới thiệu; tóm tắt có lời giải chỉ hiện khi đọc hết bộ), thẻ nhân vật (tên + pinyin + Hán Việt, loài, giới thiệu, từ tính cách bấm để nghe, câu nói đặc trưng, các bộ xuất hiện) lọc theo nhóm/nơi, địa danh. **Chống lộ tình tiết:** nhân vật/địa danh chỉ hiện khi đã đọc (`done`) chương `first`; `facts[].after`, `quote.from` cũng vậy; ô "Hiện tất cả" = `settings.worldAll`. Viết thêm bộ furry mới thì bổ sung `world/world.json`.
   - **Bài khóa đã học:** các bài trong `boya_learning_progress_v2.lessons`. `boya_data.js` chỉ nạp khi mở tab; chữ và pinyin lấy từ `chinese_html` bằng DOMParser. Bài nào số đoạn khác số bản dịch thì bản dịch được chia theo tỉ lệ độ dài.
 - **Trình đọc chung:**
   - Pinyin ba nấc (`settings.py` + `settings.pyNew`: tất cả → chỉ trên từ chưa học → tắt; "chỉ từ chưa học" ẩn `rt` của chữ không có `.nw`, bật sau khi `markNew` tô xong), cỡ chữ, tô từ chưa học, dịch (tắt / từng đoạn / tất cả), chạm để tra (`HocLookup.attach`; khung tra có "🇻🇳 Dịch câu này" = `sentenceVi`: tách câu đoạn Trung và bản dịch, số câu bằng nhau thì ghép theo thứ tự, không ghép được thì không hiện).
+  - **📜 Chuyện kỳ trước** (`renderRecap`, khối `#doc-recap`): ở chương k ≥ 2 của truyện dài, hiện tóm tắt chương k−1 (nút xem cả 1..k−1) + "🔎 Manh mối đã biết" gộp `clues` các chương trước; nhắc "bạn đọc chương trước cách đây N ngày". Tóm tắt chạm để tra được. Mở/đóng nhớ ở `settings.recapOpen`. Viết bộ truyện mới thì **phải viết thêm `recap/sN.json`** (build báo `!!` nếu thiếu).
+  - **Từ đang ôn** (`reviewing` dựng trong `buildKnown`: từ có thẻ SRS ở bất kỳ nguồn nào với `iv < REVIEW_IV` = 21 ngày): chữ có class `.rv` (nền xanh nhạt khi reader có `.rv-on`, `settings.rv`); dòng `#doc-rv` "🔁 Bài này có N từ bạn đang ôn · M từ đến hạn hôm nay" liệt kê từ (đến hạn có ⏰), chạm một từ để nháy mọi chỗ nó xuất hiện. Chỉ hiển thị, không ghi SRS.
   - Nghe cả bài hoặc từng đoạn, "Nhại" từng câu.
   - Đọc tính giờ, đếm chữ/phút chỉ tính chữ Hán.
 - **Lịch đọc lại** (quy tắc chung, `hom_nay` dùng y hệt):
@@ -273,7 +278,7 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Khối "✨ Dành cho bạn"** ở đầu Thư viện gồm: Đọc tiếp, Đọc lại hôm nay, Vừa sức (3 bài chưa đọc biết 90–95% từ, ưu tiên truyện).
 - **"% từ đã biết":** so với chữ Hán của mọi thẻ SRS và "Từ của tôi". Thẻ Boya được đổi id sang chữ Hán qua `luyen_tap/lt_data.js`.
 - **URL:** `?id=h3-02`, `?mine=<id>`, `?boya=tc1_bai1&r=0`.
-- **Key lưu:** `doc_them_v1` = `{settings, mine[], read{id:{done, at, quiz, cpm[]}}}`, được đồng bộ. Tóm tắt ghi qua `HocProgress("doc_them")`. Hàm cho test để lộ ở `window.__DT`.
+- **Key lưu:** `doc_them_v1` = `{settings (… rv, recapOpen, worldAll), mine[], read{id:{done, at, quiz, cpm[]}}}`, được đồng bộ. Tóm tắt ghi qua `HocProgress("doc_them")`. Hàm cho test để lộ ở `window.__DT`.
 - **Thêm bài mới:** viết theo `tools/doc_them_src/BRIEF.md` vào `hskN.json`, rồi chạy `build_doc_them.py`.
 
 ## Luyện tập (`luyen_tap/`)

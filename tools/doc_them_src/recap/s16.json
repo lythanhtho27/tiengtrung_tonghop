@@ -1,0 +1,90 @@
+{
+  "s16-01": {
+    "zh": "小满是雪松镇唯一的邮差，镇上的人都说山上救援站新来的狼灰岩很凶。一天早上，她在邮筒里发现了一封没有邮票、也没有地址的信。信封上只写着四个字：“寄给春天”。",
+    "vi": "Tiểu Mãn là bưu tá duy nhất của thị trấn Tuyết Tùng, người trong thị trấn đều nói con sói Hôi Nham mới đến trạm cứu hộ trên núi rất dữ. Một buổi sáng, cô phát hiện trong hòm thư một lá thư không có tem, cũng không có địa chỉ. Trên phong bì chỉ viết bốn chữ: “Gửi mùa xuân”.",
+    "clues": [
+      {"zh": "信封上没有邮票，也没有收信人的名字。", "vi": "Phong bì không có tem, cũng không có tên người nhận."},
+      {"zh": "信上的字歪歪扭扭，每一笔都好像在发抖。", "vi": "Chữ trên thư xiêu vẹo, nét nào cũng như đang run."},
+      {"zh": "信有一股淡淡的香味，很像晒干的花。", "vi": "Lá thư có mùi thơm thoang thoảng, rất giống hoa phơi khô."}
+    ]
+  },
+  "s16-02": {
+    "zh": "每个星期一，邮筒里都会多一封“寄给春天”的信，小满只好把它们放进抽屉。鹿奶奶家里有淡淡的香味，她问小满春天什么时候回来。回去的路上，小满的雪橇翻了，一只灰色的狼冲过来抱住了她。",
+    "vi": "Thứ Hai nào trong hòm thư cũng có thêm một lá thư “Gửi mùa xuân”, Tiểu Mãn đành cất chúng vào ngăn kéo. Nhà bà Lộc có mùi thơm thoang thoảng, bà hỏi Tiểu Mãn bao giờ mùa xuân trở về. Trên đường về, xe trượt tuyết của Tiểu Mãn bị lật, một con sói xám lao tới ôm lấy cô.",
+    "clues": [
+      {"zh": "三封信的信封、字和香味都一模一样。", "vi": "Phong bì, nét chữ và mùi thơm của ba lá thư giống hệt nhau."},
+      {"zh": "鹿奶奶的窗户上挂着一把干薰衣草。", "vi": "Trên cửa sổ nhà bà Lộc treo một bó oải hương khô."},
+      {"zh": "鹿奶奶说：“说好了要回来的。我得好好等着。”", "vi": "Bà Lộc nói: “Đã hứa là sẽ về mà. Ta phải chờ cho tử tế.”"}
+    ]
+  },
+  "s16-03": {
+    "zh": "灰岩把小满背到救援站，帮她包好伤口，还给她做了一碗好喝的汤。小满发现他的书桌上有很多信纸，手指上还有深蓝色的印子。星期三晚上，她看见灰岩在鹿奶奶家门口弯下腰，把手伸向门的下面。",
+    "vi": "Hôi Nham cõng Tiểu Mãn về trạm cứu hộ, băng bó vết thương cho cô, còn nấu cho cô một bát canh rất ngon. Tiểu Mãn phát hiện trên bàn của anh có rất nhiều giấy viết thư, trên ngón tay còn có những vết màu xanh đậm. Tối thứ Tư, cô thấy Hôi Nham cúi xuống trước cửa nhà bà Lộc, đưa tay về phía khe dưới cửa.",
+    "clues": [
+      {"zh": "灰岩右手的手指上有深蓝色的印子。", "vi": "Ngón tay phải của Hôi Nham có những vết màu xanh đậm."},
+      {"zh": "山羊阿姨说他这个月买了五本信纸。", "vi": "Dì Dê nói tháng này anh đã mua năm tập giấy viết thư."},
+      {"zh": "灰岩在门口左看右看，好像怕被人看见。", "vi": "Hôi Nham nhìn trước ngó sau ở cửa, như sợ bị người khác nhìn thấy."}
+    ]
+  },
+  "s16-04": {
+    "zh": "星期三晚上，小满和蜜蜜躲在木柴后面，却什么也没看到。小满回去找手套时，发现门口多了一串新的狼脚印。第二天，鹿奶奶高兴地说春天给她回信了，还指了指一张穿邮差衣服的驯鹿的旧照片。",
+    "vi": "Tối thứ Tư, Tiểu Mãn và Mật Mật nấp sau đống củi nhưng chẳng thấy gì. Lúc Tiểu Mãn quay lại tìm găng tay, cô phát hiện trước cửa có thêm một chuỗi dấu chân sói mới. Hôm sau, bà Lộc vui vẻ nói mùa xuân đã viết thư trả lời bà, còn chỉ vào một tấm ảnh cũ chụp một chú tuần lộc mặc đồ bưu tá.",
+    "clues": [
+      {"zh": "十分钟里，门前多了一串很大的狼脚印。", "vi": "Chỉ trong mười phút, trước cửa có thêm một chuỗi dấu chân sói rất to."},
+      {"zh": "鹿奶奶说春天让她好好吃饭，早点儿睡。", "vi": "Bà Lộc nói mùa xuân dặn bà ăn uống đầy đủ, ngủ sớm."},
+      {"zh": "照片上的邮差服和小满穿的一模一样。", "vi": "Bộ đồ bưu tá trong ảnh giống hệt bộ Tiểu Mãn đang mặc."}
+    ]
+  },
+  "s16-05": {
+    "zh": "胖胖局长说，照片上的是以前的邮差春生，他已经走了十年了，鹿奶奶的记性也越来越不好。小满闻到信上的薰衣草香味，明白了这些信是鹿奶奶写给春生的。可是她忽然想到：给奶奶写回信的又是谁呢？",
+    "vi": "Cục trưởng Bàn Bàn nói người trong ảnh là ông Xuân Sinh, người bưu tá ngày trước, ông đã mất mười năm rồi, trí nhớ của bà Lộc cũng ngày càng kém. Tiểu Mãn ngửi thấy mùi oải hương trên thư, hiểu ra những lá thư này là bà Lộc viết cho ông Xuân Sinh. Nhưng cô chợt nghĩ: vậy người viết thư trả lời bà là ai?",
+    "clues": [
+      {"zh": "信封上是干薰衣草的香味。", "vi": "Phong bì có mùi oải hương khô."},
+      {"zh": "春生走了十年，奶奶却说收到了他的回信。", "vi": "Ông Xuân Sinh đã mất mười năm, vậy mà bà lại nói đã nhận được thư trả lời của ông."}
+    ]
+  },
+  "s16-06": {
+    "zh": "鹿奶奶给小满看了“春天”的新信和春生以前写的旧信。小满发现新信是用深蓝色墨水写的，字也不一样，她以为灰岩在骗奶奶。她生气地跑到救援站，在书桌上看到一封写了一半的信，第一行是“亲爱的小鹿”。",
+    "vi": "Bà Lộc cho Tiểu Mãn xem lá thư mới của “mùa xuân” và những lá thư cũ ông Xuân Sinh viết ngày trước. Tiểu Mãn phát hiện thư mới được viết bằng mực xanh đậm, nét chữ cũng khác, cô cho rằng Hôi Nham đang lừa bà. Cô tức giận chạy lên trạm cứu hộ, thấy trên bàn một lá thư viết dở, dòng đầu tiên là “Tiểu Lộc thân yêu”.",
+    "clues": [
+      {"zh": "旧信的字圆圆的，新信的字又直又硬。", "vi": "Chữ trong thư cũ tròn trịa, chữ trong thư mới thì thẳng và cứng."},
+      {"zh": "新信和旧信里都有“路被雪藏起来了”。", "vi": "Cả thư mới lẫn thư cũ đều có câu “con đường bị tuyết giấu đi”."}
+    ]
+  },
+  "s16-07": {
+    "zh": "灰岩说，他在旧木桥上找到过迷路的鹿奶奶，不忍心告诉她真相，就学春生的样子给她写回信。小满知道自己误会了他，红着脸向他道歉。晚上她去看鹿奶奶，却发现门开着，屋子里一个人也没有。",
+    "vi": "Hôi Nham kể rằng anh từng tìm thấy bà Lộc bị lạc trên cây cầu gỗ cũ, không nỡ nói cho bà biết sự thật, nên đã bắt chước ông Xuân Sinh viết thư trả lời bà. Tiểu Mãn biết mình đã hiểu lầm anh, đỏ mặt xin lỗi anh. Buổi tối cô đến thăm bà Lộc, nhưng thấy cửa mở toang, trong nhà không có ai.",
+    "clues": [
+      {"zh": "春生的旧信里写着：“雪化的时候，我在桥上等你。”", "vi": "Thư cũ của ông Xuân Sinh viết: “Khi tuyết tan, anh đợi em trên cầu.”"}
+    ]
+  },
+  "s16-08": {
+    "zh": "小满打电话叫来灰岩，两个人冒着暴风雪去找鹿奶奶。灰岩闻着味道带路，小满也说出了自己以前怀疑他的事。最后，他们在旧木桥的中间看见了一个小小的驯鹿身影。",
+    "vi": "Tiểu Mãn gọi điện cho Hôi Nham, hai người đội bão tuyết đi tìm bà Lộc. Hôi Nham lần theo mùi dẫn đường, Tiểu Mãn cũng nói ra chuyện trước đây mình từng nghi ngờ anh. Cuối cùng, họ nhìn thấy một bóng tuần lộc nhỏ bé ở giữa cây cầu gỗ cũ.",
+    "clues": [
+      {"zh": "奶奶的味道先到了邮筒，又绕着几家店转了一圈。", "vi": "Mùi của bà đến hòm thư trước, rồi đi vòng quanh mấy cửa hàng."}
+    ]
+  },
+  "s16-09": {
+    "zh": "他们在桥上找到了鹿奶奶，灰岩把她背回了家。喝了热汤以后，奶奶想起春生已经走了十年。她问这些回信是谁写的，灰岩走上前，低下头说了一声对不起。",
+    "vi": "Họ tìm thấy bà Lộc trên cầu, Hôi Nham cõng bà về nhà. Uống canh nóng xong, bà nhớ ra ông Xuân Sinh đã mất mười năm rồi. Bà hỏi những lá thư trả lời này là ai viết, Hôi Nham bước lên, cúi đầu nói một tiếng xin lỗi.",
+    "clues": []
+  },
+  "s16-10": {
+    "zh": "奶奶没有生气，还谢谢灰岩让她多过了一个能收到信的冬天。后来，奶奶把她和春生的故事写成信，请小满送给镇上的每一家。一天，蜜蜜在抽屉里发现了一封没有名字、也没有地址的新信。",
+    "vi": "Bà Lộc không giận, còn cảm ơn Hôi Nham đã cho bà thêm một mùa đông có thư để nhận. Về sau, bà viết câu chuyện của bà và ông Xuân Sinh thành thư, nhờ Tiểu Mãn gửi đến từng nhà trong thị trấn. Một hôm, Mật Mật phát hiện trong ngăn kéo một lá thư mới không có tên, cũng không có địa chỉ.",
+    "clues": [
+      {"zh": "抽屉里多了一封白色的信，没有名字和地址。", "vi": "Trong ngăn kéo có thêm một lá thư màu trắng, không tên, không địa chỉ."}
+    ]
+  },
+  "s16-11": {
+    "zh": "那封信是用深蓝色墨水写的，写信的人每天早上都从救援站的窗户看小满走过。信的最后没有名字，只画了一朵小雪花。小满写了回信，写上灰岩的名字和地址，最后加了一句“雪化的时候，我在桥上等你”。",
+    "vi": "Lá thư ấy được viết bằng mực xanh đậm, người viết sáng nào cũng nhìn Tiểu Mãn đi qua từ cửa sổ trạm cứu hộ. Cuối thư không ký tên, chỉ vẽ một bông tuyết nhỏ. Tiểu Mãn viết thư trả lời, ghi tên và địa chỉ của Hôi Nham, cuối thư thêm một câu “Khi tuyết tan, em đợi anh trên cầu”.",
+    "clues": []
+  },
+  "s16-12": {
+    "zh": "四月，雪化了，春天终于来到了雪松镇。鹿奶奶每天都读镇上的人写给她的回信。小满在木桥上等到了灰岩，灰岩当面说他喜欢她，小满轻轻地握住了他的手。",
+    "vi": "Tháng Tư, tuyết tan, mùa xuân cuối cùng cũng đến thị trấn Tuyết Tùng. Ngày nào bà Lộc cũng đọc những lá thư người trong thị trấn viết trả lời bà. Tiểu Mãn đợi được Hôi Nham trên cây cầu gỗ, Hôi Nham nói thẳng với cô rằng anh thích cô, Tiểu Mãn khẽ nắm lấy tay anh.",
+    "clues": []
+  }
+}
