@@ -1049,7 +1049,11 @@
     // Chương k: tóm tắt chương k−1 (bấm "xem các chương trước" để hiện cả 1..k−1) + mọi manh mối của chương 1..k−1.
     var recapAll = false;
     function recapOf(c) { return c.recap || (window.DOC_TEXTS && DOC_TEXTS[c.id] && DOC_TEXTS[c.id].recap) || null; }
-    function recapHTML(zh) { return HocLookup.ready() ? HocLookup.rubyHTML(zh) : esc(zh); }
+    function recapHTML(R) {
+        // R.py do build tính sẵn (đúng cả chữ hiếm); dữ liệu cũ không có thì tự sinh pinyin
+        if (R.py) return HocLookup.rubyHTML(R.zh, R.py.split(" "));
+        return HocLookup.ready() ? HocLookup.rubyHTML(R.zh) : esc(R.zh);
+    }
     function renderRecap() {
         var box = $("doc-recap"), s = doc && doc.series;
         var prev = [];
@@ -1064,7 +1068,7 @@
             show.map(function (c) {
                 var R = recapOf(c);
                 return '<div class="rc-item"><div class="rc-ch">Chương ' + chapterNo(c) + " · " + esc(c.title) + "</div>" +
-                    '<div class="rc-zh cn" data-lk-text="' + esc(R.zh) + '">' + recapHTML(R.zh) + "</div>" +
+                    '<div class="rc-zh cn" data-lk-text="' + esc(R.zh) + '">' + recapHTML(R) + "</div>" +
                     '<div class="rc-vi">' + esc(R.vi) + "</div></div>";
             }).join("") +
             (have.length > 1 ? '<button type="button" class="btn btn-sm" data-recap-more>' + (recapAll ? "Chỉ xem chương " + chapterNo(last) : "📖 Xem tóm tắt cả " + have.length + " chương trước") + "</button>" : "") +

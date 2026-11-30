@@ -28,7 +28,7 @@ word_learning/        Giáo trình HSK 3.0 (词汇速记速练手册)
   word_learning.html/.css/.js, hsk_book_data.js, json_data/quyen_*.js(.json)
 hsk_lotrinh/          Lộ trình từ vựng HSK 1–6 (SRS, đọc nhanh)
   hsk_lotrinh.html/.css/.js, hsk_vocab_data.js
-doc_them/             Đọc thêm: 393 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
+doc_them/             Đọc thêm: 423 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
   doc_them.html/.css/.js; sinh tự động: doc_index.js (mục lục), doc_exams.js, texts/<nhóm>.js (nội dung bài, nạp lười), world_data.js
   comic_art.js (chế độ Truyện tranh: khung tranh + bong bóng thoại), comic_data.js (sinh tự động), comics/<series>/*.webp
 thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của mọi trang): tổng quan, dự báo ôn 7/30 ngày, theo tuần, theo cấp, heatmap, tốc độ, từ hay quên
@@ -46,9 +46,9 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
-  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
+  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
                       recap/sN.json (tóm tắt từng chương truyện dài + manh mối, quy cách ở recap/README.md), world/world.json (tab Thế giới Lục Lâm)
-                      + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S16.md (dàn ý bộ truyện s6–s16), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
+                      + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S18.md (dàn ý bộ truyện s6–s18), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
   comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md
   scratch/            Script xử lý một lần (OCR, kiểm tra, sửa dữ liệu), chỉ để tham khảo
 ```
@@ -233,9 +233,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 
 ## Đọc thêm (`doc_them/`)
 
-- **Nội dung** (sáng tác mới; quy cách trong `BRIEF.md` và `BRIEF_MORE.md`): 393 bài, khoảng 304.000 chữ Hán.
-  - 117 bài đọc (`kind:"article"`): HSK 1–2 mỗi cấp 5 bài, HSK 3: 15, HSK 4: 41, HSK 5: 36, HSK 6: 15. Phần lớn là truyện ngắn, vì người dùng thích truyện; trong đó 22 truyện ngắn furry độc lập (`f4-01..11`, `f5-01..11`; 06–08 ở `furry_hsk4b/5b.json`, 09–11 ở `furry_hsk4c/5c.json`; quy cách ở `BRIEF_FURRY.md`).
-  - 16 bộ truyện dài, 196 chương (`kind:"series"`, có các trường `series`, `series_title(_vi)`, `chapter`):
+- **Nội dung** (sáng tác mới; quy cách trong `BRIEF.md` và `BRIEF_MORE.md`): 423 bài, khoảng 332.000 chữ Hán.
+  - 123 bài đọc (`kind:"article"`): HSK 1–2 mỗi cấp 5 bài, HSK 3: 15, HSK 4: 44, HSK 5: 39, HSK 6: 15. Phần lớn là truyện ngắn, vì người dùng thích truyện; trong đó 28 truyện ngắn furry độc lập (`f4-01..14`, `f5-01..14`; 06–08 ở `furry_hsk4b/5b.json`, 09–11 ở `furry_hsk4c/5c.json`, 12–14 ở `furry_hsk4d/5d.json`; quy cách ở `BRIEF_FURRY.md`).
+  - 18 bộ truyện dài, 220 chương (`kind:"series"`, có các trường `series`, `series_title(_vi)`, `chapter`):
     - s1 一碗汤的距离 (HSK 4, 12 chương);
     - s2 十一点的钟声, trinh thám (HSK 5, 15 chương);
     - s3 等一盏灯, tình cảm đô thị (HSK 4→5, 15 chương);
@@ -251,7 +251,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
     - s13 雾山旅馆的幽灵, vụ án thứ năm của 夜白: "bóng ma" ở lữ quán 云栖旅馆 làng 雾山村, 夜白 cầu hôn 白霜 trên cầu 千灯桥 (HSK 5, 12 chương, `BRIEF_S13.md`);
     - s14 山城夜市的纸鹤, furry tình cảm + bí ẩn nhẹ, nhân vật mới ở chợ đêm thành phố núi 山城 (朵朵 × 熊石) (HSK 4, 12 chương, `BRIEF_S14.md`);
     - s15 婚礼前的魔术, vụ án thứ sáu của 夜白: trâm bạc nhà họ Bạch biến mất trong tuần chuẩn bị đám cưới, 夜白 gặp lại bố là ảo thuật gia 夜影, 鹿鸣 × 凌风 (HSK 5, 12 chương, `BRIEF_S15.md`);
-    - s16 寄给春天的信, furry tình cảm + bí ẩn nhẹ ở thị trấn tuyết 雪松镇: thư không địa chỉ "寄给春天" (小满 × 灰岩, 鹿奶奶) (HSK 4, 12 chương, `BRIEF_S16.md`).
+    - s16 寄给春天的信, furry tình cảm + bí ẩn nhẹ ở thị trấn tuyết 雪松镇: thư không địa chỉ "寄给春天" (小满 × 灰岩, 鹿奶奶) (HSK 4, 12 chương, `BRIEF_S16.md`);
+    - s17 紫云谷的配方, vụ án thứ bảy của 夜白: tuần trăng mật ở thung lũng oải hương 紫云谷, cuốn 《香谱》 của bà chồn hôi 香婆婆 (mất khứu giác) bị đánh tráo, 鹿鸣 × 凌风 (HSK 5, 12 chương, `BRIEF_S17.md`);
+    - s18 麦香镇的老面, furry trinh thám nhỏ + tình cảm "từ đối thủ thành người yêu" ở trấn lúa mì 麦香镇: hũ bột cái 80 năm bị lấy trộm (麦穗 hamster × 金鬃 sư tử) (HSK 4, 12 chương, `BRIEF_S18.md`).
   - Người dùng thích nhất truyện furry trinh thám + tình cảm: viết thêm thì ưu tiên thể loại này. Bộ truyện được sắp theo số (`s10` sau `s9`) trong `build_doc_them.py`.
   - 30 hội thoại (`kind:"dialogue"`): mỗi đoạn có dạng "Tên：lời", kèm `speakers`, `scene_vi`.
   - 50 thành ngữ (`kind:"chengyu"`, có `idiom{hz,py,hv,meaning,usage,examples}`).
@@ -264,11 +266,11 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
     - Thành ngữ có khối đầu bài, mỗi chữ có `data-zizu`.
   - **📝 Luyện thi HSK:** làm đề, bấm giờ tùy chọn, chấm điểm từng phần, xem lời giải; kết quả lưu ở `doc_them_v1.exams[id]`. URL `?exam=e4-01`.
   - **Bài của tôi:** dán văn bản bất kỳ; pinyin sinh bằng `HocLookup.pinyinOf`.
-  - **🌍 Thế giới Lục Lâm** (`renderWorld`, dữ liệu `world_data.js` nạp lười): dòng thời gian các bộ furry s6+ (tiến độ, giới thiệu; tóm tắt có lời giải chỉ hiện khi đọc hết bộ), thẻ nhân vật (tên + pinyin + Hán Việt, loài, giới thiệu, từ tính cách bấm để nghe, câu nói đặc trưng, các bộ xuất hiện) lọc theo nhóm/nơi, địa danh. **Chống lộ tình tiết:** nhân vật/địa danh chỉ hiện khi đã đọc (`done`) chương `first`; `facts[].after`, `quote.from` cũng vậy; ô "Hiện tất cả" = `settings.worldAll`. Viết thêm bộ furry mới thì bổ sung `world/world.json`.
+  - **🌍 Thế giới Lục Lâm** (`renderWorld`, dữ liệu `world_data.js` nạp lười): dòng thời gian các bộ furry s6+ (tiến độ, giới thiệu; tóm tắt có lời giải chỉ hiện khi đọc hết bộ), thẻ nhân vật (tên + pinyin + Hán Việt, loài, giới thiệu, từ tính cách bấm để nghe, câu nói đặc trưng, các bộ xuất hiện) lọc theo nhóm/nơi, địa danh. **Chống lộ tình tiết:** nhân vật/địa danh chỉ hiện khi đã đọc (`done`) chương `first`; `facts[].after`, `quote.from` cũng vậy; ô "Hiện tất cả" = `settings.worldAll`. Giới thiệu (`hook_vi`) của vụ án Dạ Bạch (bộ có "Dạ Bạch" trong `kind_vi`) chỉ hiện khi đã đọc hết vụ liền trước, vì giới thiệu vụ sau hay lộ chuyện tình của vụ trước. Viết thêm bộ furry mới thì bổ sung `world/world.json`.
   - **Bài khóa đã học:** các bài trong `boya_learning_progress_v2.lessons`. `boya_data.js` chỉ nạp khi mở tab; chữ và pinyin lấy từ `chinese_html` bằng DOMParser. Bài nào số đoạn khác số bản dịch thì bản dịch được chia theo tỉ lệ độ dài.
 - **Trình đọc chung:**
   - Pinyin ba nấc (`settings.py` + `settings.pyNew`: tất cả → chỉ trên từ chưa học → tắt; "chỉ từ chưa học" ẩn `rt` của chữ không có `.nw`, bật sau khi `markNew` tô xong), cỡ chữ, tô từ chưa học, dịch (tắt / từng đoạn / tất cả), chạm để tra (`HocLookup.attach`; khung tra có "🇻🇳 Dịch câu này" = `sentenceVi`: tách câu đoạn Trung và bản dịch, số câu bằng nhau thì ghép theo thứ tự, không ghép được thì không hiện).
-  - **📜 Chuyện kỳ trước** (`renderRecap`, khối `#doc-recap`): ở chương k ≥ 2 của truyện dài, hiện tóm tắt chương k−1 (nút xem cả 1..k−1) + "🔎 Manh mối đã biết" gộp `clues` các chương trước; nhắc "bạn đọc chương trước cách đây N ngày". Tóm tắt chạm để tra được. Mở/đóng nhớ ở `settings.recapOpen`. Viết bộ truyện mới thì **phải viết thêm `recap/sN.json`** (build báo `!!` nếu thiếu).
+  - **📜 Chuyện kỳ trước** (`renderRecap`, khối `#doc-recap`): ở chương k ≥ 2 của truyện dài, hiện tóm tắt chương k−1 (nút xem cả 1..k−1) + "🔎 Manh mối đã biết" gộp `clues` các chương trước; nhắc "bạn đọc chương trước cách đây N ngày". Tóm tắt chạm để tra được; pinyin của tóm tắt do build tính sẵn (`recap.py`). Mở/đóng nhớ ở `settings.recapOpen`. Viết bộ truyện mới thì **phải viết thêm `recap/sN.json`** (build báo `!!` nếu thiếu).
   - **Từ đang ôn** (`reviewing` dựng trong `buildKnown`: từ có thẻ SRS ở bất kỳ nguồn nào với `iv < REVIEW_IV` = 21 ngày): chữ có class `.rv` (nền xanh nhạt khi reader có `.rv-on`, `settings.rv`); dòng `#doc-rv` "🔁 Bài này có N từ bạn đang ôn · M từ đến hạn hôm nay" liệt kê từ (đến hạn có ⏰), chạm một từ để nháy mọi chỗ nó xuất hiện. Chỉ hiển thị, không ghi SRS.
   - Nghe cả bài hoặc từng đoạn, "Nhại" từng câu.
   - Đọc tính giờ, đếm chữ/phút chỉ tính chữ Hán.

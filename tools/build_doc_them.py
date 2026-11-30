@@ -275,7 +275,8 @@ def main():
     assert not bad, ("recap có id không tồn tại", bad[:5])
     for t in texts:
         if t["id"] in recaps:
-            t["recap"] = recaps[t["id"]]
+            # py: pinyin từng chữ của tóm tắt (trang không phải tự đoán, kể cả chữ hiếm ngoài HOC_DICT)
+            t["recap"] = dict(recaps[t["id"]], py=han_pinyin(recaps[t["id"]]["zh"]))
     missing = [t["id"] for t in texts if t["kind"] == "series" and "recap" not in t]
     if missing:
         print(f"!! {len(missing)} chương truyện dài chưa có tóm tắt (recap), ví dụ: {missing[:6]}")

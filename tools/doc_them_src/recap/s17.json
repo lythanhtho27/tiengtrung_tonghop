@@ -1,0 +1,145 @@
+{
+ "s17-01": {
+  "zh": "鹿鸣和凌风来紫云谷写香水节，发现夜白和白霜也在这里度蜜月。他们认识了香婆婆和她的两个徒弟紫苏、木樨。晚饭时，金先生想买《香谱》，被香婆婆拒绝。夜里，鹿鸣听见金先生在打电话，说“星期二”“照计划”。",
+  "vi": "Lộc Minh và Lăng Phong đến thung lũng Tử Vân viết bài về hội nước hoa, thì phát hiện Dạ Bạch và Bạch Sương cũng đang hưởng tuần trăng mật ở đây. Họ làm quen với bà Hương và hai học trò của bà là Tử Tô, Mộc Tê. Trong bữa tối, ông Kim muốn mua cuốn “Hương Phổ” nhưng bị bà Hương từ chối. Đêm đó, Lộc Minh nghe thấy ông Kim gọi điện thoại, nói “thứ Ba”, “theo kế hoạch”.",
+  "clues": [
+   {
+    "zh": "金先生请香婆婆闻新香水，她说：“老了，今天鼻子累了。”",
+    "vi": "Ông Kim mời bà Hương ngửi nước hoa mới, bà nói: “Già rồi, hôm nay mũi mệt rồi.”"
+   },
+   {
+    "zh": "香婆婆往身上喷了很多香水，大家都打喷嚏。",
+    "vi": "Bà Hương xịt rất nhiều nước hoa lên người, ai cũng hắt hơi."
+   },
+   {
+    "zh": "金先生身上总有很浓的雪松香水味。",
+    "vi": "Trên người ông Kim lúc nào cũng có mùi nước hoa tuyết tùng rất đậm."
+   }
+  ]
+ },
+ "s17-02": {
+  "zh": "香婆婆带大家参观香坊，给大家闻《香谱》，鹿鸣拍了照片。木樨摔倒，打破了一瓶夜来香，大家咳着跑出去了大约一分钟。那天夜里，凌风和金先生下棋到两点。第二天早上，木樨跑来说《香谱》不见了。",
+  "vi": "Bà Hương dẫn mọi người tham quan Hương Phường, cho mọi người ngửi cuốn “Hương Phổ”, Lộc Minh chụp ảnh. Mộc Tê ngã, làm vỡ một lọ dạ lý hương, mọi người vừa ho vừa chạy ra ngoài khoảng một phút. Đêm hôm đó, Lăng Phong và ông Kim đánh cờ tới hai giờ. Sáng hôm sau, Mộc Tê chạy đến báo cuốn “Hương Phổ” đã biến mất.",
+  "clues": [
+   {
+    "zh": "金先生把皮包放在过道上，木樨好像被什么绊了一下。",
+    "vi": "Ông Kim đặt chiếc cặp da xuống lối đi, Mộc Tê hình như bị vật gì làm vấp."
+   },
+   {
+    "zh": "只有香婆婆没咳，她还小声问紫苏：“这瓶是什么味道？”",
+    "vi": "Chỉ bà Hương không ho, bà còn hỏi nhỏ Tử Tô: “Lọ này là mùi gì?”"
+   },
+   {
+    "zh": "金先生说帮忙关柜子，最后一个出来。",
+    "vi": "Ông Kim nói giúp đóng tủ, là người ra cuối cùng."
+   }
+  ]
+ },
+ "s17-03": {
+  "zh": "玻璃柜锁得好好的，窗户也插着，可是《香谱》不见了。白霜一个一个地问，夜白虽然说不破案，却一直在看。木樨说半夜看见香坊里有灯光和一条狐狸尾巴。这时，一把和香婆婆的一样的钥匙从紫苏口袋里掉了出来。",
+  "vi": "Tủ kính vẫn khóa cẩn thận, cửa sổ cũng cài then, nhưng cuốn “Hương Phổ” đã biến mất. Bạch Sương hỏi từng người, còn Dạ Bạch tuy nói không phá án nhưng vẫn luôn quan sát. Mộc Tê kể nửa đêm thấy trong Hương Phường có ánh đèn và một cái đuôi cáo. Đúng lúc này, một chiếc chìa khóa giống hệt chìa của bà Hương rơi ra từ túi Tử Tô.",
+  "clues": [
+   {
+    "zh": "木樨说，星期二傍晚六点，书还在柜子里。",
+    "vi": "Mộc Tê nói sáu giờ chiều thứ Ba, cuốn sách vẫn còn trong tủ."
+   },
+   {
+    "zh": "屋里夜来香的味道还很浓，大家都捂着鼻子，只有香婆婆不捂。",
+    "vi": "Trong phòng mùi dạ lý hương vẫn rất nồng, mọi người đều bịt mũi, chỉ bà Hương thì không."
+   },
+   {
+    "zh": "紫苏的手上总有很浓的精油味，每天早上都是这样。",
+    "vi": "Tay Tử Tô lúc nào cũng có mùi tinh dầu rất đậm, sáng nào cũng vậy."
+   }
+  ]
+ },
+ "s17-04": {
+  "zh": "紫苏只说“我没有拿”，不肯解释钥匙的事，香婆婆看着她，什么也没说。凌风和羊大婶证明金先生那天夜里一直在客栈。羊大婶说金先生寄了包裹，木樨到处借钱。第二天早上，驴村长在紫苏的衣柜里找到一本紫色封面的书。",
+  "vi": "Tử Tô chỉ nói “Tôi không lấy”, không chịu giải thích chuyện chiếc chìa, bà Hương nhìn cô mà không nói gì. Lăng Phong và thím Dương làm chứng đêm hôm đó ông Kim luôn ở quán trọ. Thím Dương kể ông Kim đã gửi một bưu kiện, còn Mộc Tê thì đi vay tiền khắp nơi. Sáng hôm sau, trưởng thôn Lư tìm thấy một cuốn sách bìa tím trong tủ quần áo của Tử Tô.",
+  "clues": [
+   {
+    "zh": "星期三早上，金先生寄了一个“香水样品”包裹，邮车星期五才来。",
+    "vi": "Sáng thứ Tư, ông Kim gửi một bưu kiện “mẫu nước hoa”, thứ Sáu xe bưu điện mới lên."
+   },
+   {
+    "zh": "木樨最近到处借钱，没人知道为什么。",
+    "vi": "Dạo này Mộc Tê đi vay tiền khắp nơi, không ai biết vì sao."
+   },
+   {
+    "zh": "香婆婆知道钥匙的事以后，没有生气，看起来很难过。",
+    "vi": "Biết chuyện chiếc chìa, bà Hương không giận mà trông rất buồn."
+   }
+  ]
+ },
+ "s17-05": {
+  "zh": "紫苏衣柜里的本子是假的：没有味道，只有一点点雪松味，后面全是空白。紫苏说她星期二夜里在香坊发现书是假的，才把它带回来，却不肯说钥匙是哪儿来的。她告诉鹿鸣，真的香谱星期二下午就不在柜子里了。",
+  "vi": "Cuốn sổ trong tủ áo của Tử Tô là đồ giả: không có mùi, chỉ có một chút mùi tuyết tùng, các trang sau đều trống. Tử Tô nói đêm thứ Ba cô phát hiện ở Hương Phường cuốn sổ là giả nên mới mang về, nhưng không chịu nói chìa khóa ở đâu ra. Cô nói với Lộc Minh rằng cuốn Hương Phổ thật từ chiều thứ Ba đã không còn trong tủ.",
+  "clues": [
+   {
+    "zh": "假香谱没有味道，只有一点点雪松味。",
+    "vi": "Cuốn Hương Phổ giả không có mùi, chỉ thoảng chút mùi tuyết tùng."
+   },
+   {
+    "zh": "假香谱只有第一页有字，后面都是空白。",
+    "vi": "Cuốn Hương Phổ giả chỉ có chữ ở trang đầu, các trang sau trống trơn."
+   },
+   {
+    "zh": "紫苏的手上有好几种精油的香味。",
+    "vi": "Trên tay Tử Tô có mùi thơm của mấy loại tinh dầu."
+   }
+  ]
+ },
+ "s17-06": {
+  "zh": "星期四晚上，凌风和鹿鸣在薰衣草田看萤火虫。凌风说星期二夜里金先生下棋时总看手表。鹿鸣比较两张照片，发现丝带的位置和封面的角都变了。她明白了：香谱是在那一分钟里被换的。",
+  "vi": "Tối thứ Năm, Lăng Phong và Lộc Minh ngắm đom đóm ở cánh đồng oải hương. Lăng Phong kể đêm thứ Ba lúc đánh cờ ông Kim cứ xem đồng hồ. Lộc Minh so hai tấm ảnh, phát hiện vị trí ruy băng và góc bìa đều đã thay đổi. Cô hiểu ra: cuốn Hương Phổ đã bị đánh tráo trong một phút ấy.",
+  "clues": [
+   {
+    "zh": "星期二夜里，金先生总看手表，还问是不是过了十二点。",
+    "vi": "Đêm thứ Ba, ông Kim cứ xem đồng hồ, còn hỏi đã quá mười hai giờ chưa."
+   },
+   {
+    "zh": "前一张照片：丝带在快到最后的地方，封面的角磨旧了。",
+    "vi": "Ảnh trước: ruy băng kẹp gần cuối sổ, góc bìa đã sờn."
+   },
+   {
+    "zh": "后一张照片：丝带在第一页，封面的角像新的一样。",
+    "vi": "Ảnh sau: ruy băng ở trang đầu, góc bìa như mới."
+   }
+  ]
+ },
+ "s17-07": {
+  "zh": "夜白不再休息，和大家一起分析：书是白天被换的，夜里的不在场证明没有用。皮包、雪松味和最后离开香坊的人，都指向金先生。他们还猜到香婆婆闻不到味道，紫苏是她的鼻子。星期五一早他们赶到邮局，邮车却刚刚开走。",
+  "vi": "Dạ Bạch thôi nghỉ ngơi, cùng mọi người phân tích: cuốn sổ bị tráo ban ngày, nên bằng chứng ngoại phạm ban đêm vô dụng. Cái cặp da, mùi tuyết tùng và người rời Hương Phường cuối cùng đều chỉ về ông Kim. Họ còn đoán ra bà Hương không ngửi được mùi, Tử Tô là cái mũi của bà. Sáng sớm thứ Sáu họ vội tới bưu điện, nhưng xe bưu điện vừa mới chạy đi.",
+  "clues": []
+ },
+ "s17-08": {
+  "zh": "凌风带鹿鸣走悬崖边的小路，在石桥上拦住了邮车。驴村长让大家当面打开包裹，《香水的历史》的书皮里面就是真的香谱。回到客栈，金先生笑着问：包裹是他寄的，可是谁能证明书是他放进去的？",
+  "vi": "Lăng Phong dẫn Lộc Minh đi lối nhỏ men vách núi, chặn được xe bưu điện trên cầu đá. Trưởng thôn Lư cho mở gói hàng trước mặt mọi người, bên trong bìa bọc cuốn “Lịch sử nước hoa” chính là Hương Phổ thật. Về tới quán trọ, ông Kim mỉm cười hỏi: gói hàng là ông gửi, nhưng ai chứng minh được sách là do ông bỏ vào?",
+  "clues": [
+   {
+    "zh": "《香水的历史》的书皮上有淡淡的雪松味。",
+    "vi": "Bìa bọc cuốn “Lịch sử nước hoa” thoang thoảng mùi tuyết tùng."
+   }
+  ]
+ },
+ "s17-09": {
+  "zh": "白霜在金先生的皮包里找到了《香谱》的紫色线头，鹿鸣的照片拍到了他的手按在玻璃柜上。金先生只好承认，被警察带走了。香婆婆说她从冬天起就闻不到味道了，紫苏一直在替她闻。木樨却一个人在溪边洗一个碎瓶子。",
+  "vi": "Bạch Sương tìm thấy trong cặp da của ông Kim những sợi chỉ tím của cuốn “Hương Phổ”, ảnh của Lộc Minh chụp được tay ông đặt trên tủ kính. Ông Kim đành thừa nhận và bị cảnh sát đưa đi. Bà Hương nói từ mùa đông bà đã không ngửi được mùi nữa, Tử Tô vẫn luôn ngửi thay bà. Còn Mộc Tê thì một mình bên suối rửa một chiếc chai vỡ.",
+  "clues": []
+ },
+ "s17-10": {
+  "zh": "木樨觉得是自己给了小偷那一分钟。原来他借钱是为了给香婆婆买药。紫苏第一次对他笑了。晚上，紫苏却说香水节以后她要离开紫云谷。",
+  "vi": "Mộc Tê cảm thấy chính mình đã cho tên trộm một phút đó. Hóa ra cậu vay tiền là để mua thuốc cho bà Hương. Tử Tô lần đầu tiên cười với cậu. Buổi tối, Tử Tô lại nói sau hội nước hoa cô sẽ rời khỏi thung lũng Tử Vân.",
+  "clues": []
+ },
+ "s17-11": {
+  "zh": "香婆婆、木樨和鹿鸣劝紫苏留下来。紫苏用鼻子，木樨用手，在天亮以前配好了“紫云”的最后一滴。凌风对鹿鸣说，以后要多留在绿林城。天亮时，一阵新的香味飘满了山谷。",
+  "vi": "Bà Hương, Mộc Tê và Lộc Minh khuyên Tử Tô ở lại. Tử Tô dùng mũi, Mộc Tê dùng tay, trước lúc trời sáng đã pha xong giọt cuối cùng của “Tử Vân”. Lăng Phong nói với Lộc Minh, sau này anh sẽ ở lại thành phố Lục Lâm nhiều hơn. Lúc trời sáng, một làn hương mới bay khắp thung lũng.",
+  "clues": []
+ },
+ "s17-12": {
+  "zh": "香水节上，香婆婆宣布了两个接班人：紫苏的鼻子，木樨的手。大家都喜欢“紫云”的味道。夜白说这次蜜月还是没有破案，因为破案的人是鹿鸣。",
+  "vi": "Ở hội nước hoa, bà Hương công bố hai người kế nghiệp: cái mũi của Tử Tô, đôi tay của Mộc Tê. Mọi người đều thích mùi hương của “Tử Vân”. Dạ Bạch nói tuần trăng mật lần này vẫn không phá án, vì người phá án là Lộc Minh.",
+  "clues": []
+ }
+}
