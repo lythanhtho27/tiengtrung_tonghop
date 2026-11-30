@@ -381,7 +381,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3 }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3 }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -602,7 +602,8 @@
             it.ex = pickExample(g);
             return it.ex && it.ex.zh.indexOf(g.hz) >= 0 ? "cloze" : "type";
         }
-        const bag = [];
+        const off = new Set(S.settings.qtOff || []);
+        let bag = [];
         if (iv < 14) bag.push(["mchz", 4], ["build", 3], ["tone", 3]);
         else {
             it.ex = pickExample(g);
@@ -611,6 +612,8 @@
             if (listen) bag.push(["lchz", 25]);
             bag.push(["tf", 15]);
         }
+        bag = bag.filter(b => !off.has(b[0]));             // dạng người học đã tắt (settings.qtOff)
+        if (!bag.length) return "pick";
         // bốc theo trọng số; dạng nào không dựng được (thiếu pinyin, thiếu phương án nhiễu…) thì bốc dạng khác
         while (bag.length) {
             let sum = bag.reduce((a, b) => a + b[1], 0), r = Math.random() * sum, i = 0;
@@ -618,7 +621,19 @@
             const q = bag.splice(i, 1)[0][0];
             if (prepChoice(it, q)) return q;
         }
-        return prepChoice(it, "mchz") ? "mchz" : "pick";
+        return !off.has("mchz") && prepChoice(it, "mchz") ? "mchz" : "pick";
+    }
+    // Các dạng chọn bật/tắt được (settings.qtOff = danh sách dạng đã tắt)
+    const QT_LIST = [
+        ["mchz", "Nghĩa → chọn chữ Hán", "3–13 ngày"], ["build", "Ghép chữ", "3 ngày trở lên"], ["tone", "Chọn thanh điệu (pinyin)", "3–13 ngày"],
+        ["mcloze", "Chọn từ điền vào câu truyện", "từ 14 ngày"], ["lchz", "Nghe → chọn từ", "từ 14 ngày, cần bật 🎧"], ["tf", "Đúng / Sai nhanh (6 giây)", "từ 14 ngày"],
+    ];
+    function renderQt() {
+        const off = new Set(S.settings.qtOff || []);
+        $("qt-list").innerHTML = QT_LIST.map(([k, name, when]) =>
+            `<label class="check"><input type="checkbox" data-qt="${k}" ${off.has(k) ? "" : "checked"}> ${esc(name)} <small class="muted">(${esc(when)})</small></label>`).join("");
+        const on = QT_LIST.length - QT_LIST.filter(x => off.has(x[0])).length;
+        $("qt-sum").textContent = on === QT_LIST.length ? "· bật cả 6 dạng" : `· bật ${on}/${QT_LIST.length} dạng`;
     }
 
     // ---------------------------------------------------------------------- Phương án nhiễu cho các dạng chọn
@@ -1755,6 +1770,8 @@
         $("wrap-answer").hidden = $("wrap-listen").hidden = !act;
         $("opt-answer").value = S.settings.answer === "type" ? "type" : "choose";
         $("wrap-recall").hidden = !act || S.settings.answer !== "type";
+        $("qt-box").hidden = !act || S.settings.answer === "type";
+        renderQt();
         if (window.HocActive) { $("opt-recall").value = HocActive.settings().recall; $("opt-listen").checked = !!HocActive.audio().listen; }
         $("opt-story").checked = !!S.settings.storyEx;
         if (nDue) setTimeout(ensureSents, 800);      // nạp sẵn câu ví dụ từ truyện trước khi bắt đầu ôn
@@ -1872,6 +1889,15 @@
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
     $("opt-mode").onchange = e => { S.settings.cardMode = e.target.value; save(); };
     $("opt-read-goal").onchange = e => { S.settings.readGoal = +e.target.value; save(); renderHome(); };
+    $("qt-list").onchange = e => {
+        const k = e.target.dataset.qt;
+        if (!k) return;
+        const off = new Set(S.settings.qtOff || []);
+        if (e.target.checked) off.delete(k); else off.add(k);
+        S.settings.qtOff = Array.from(off);
+        save();
+        renderQt();
+    };
     $("skip-lv").onchange = e => {
         const lv = +e.target.dataset.skipLv;
         if (!lv) return;
