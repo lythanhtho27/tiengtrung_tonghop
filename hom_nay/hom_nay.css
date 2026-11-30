@@ -309,5 +309,23 @@ select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--ui-bord
 .rate.sugg { box-shadow: 0 0 0 3px var(--ui-primary-soft), 0 0 0 4px currentColor; }
 .rate.sugg.r1 { background: var(--bad-soft); color: var(--bad); } .rate.sugg.r2 { background: var(--warn-soft); color: var(--warn); }
 .rate.sugg.r3 { background: var(--ok-soft); color: var(--ok); } .rate.sugg.r4 { background: var(--ui-primary-soft); color: var(--primary); }
-@media (max-width: 640px) { .q-opts { grid-template-columns: 1fr; gap: 8px; } .q-opt kbd { display: none; } }
+/* Các dạng chọn (settings.answer = "choose") */
+.fc-q-ctx { color: var(--muted); font-style: italic; text-align: center; max-width: 520px; line-height: 1.5; }
+.q-opts.q-hz .q-opt span { font-family: var(--cn); font-size: 24px; }
+.q-opts.q-py .q-opt span { color: var(--ui-pinyin); font-size: 19px; font-weight: 600; }
+.b-slots { display: flex; gap: 8px; justify-content: center; }
+.b-slot { width: 56px; height: 56px; border-radius: 12px; border: 2px dashed var(--ui-border-strong); display: flex; align-items: center; justify-content: center; font-family: var(--cn); font-size: 30px; }
+.b-slot.on { border-style: solid; border-color: var(--primary); background: var(--ui-primary-soft); }
+.b-tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: 100%; max-width: 380px; }
+.b-tile { position: relative; height: 56px; border-radius: 12px; border: 2px solid var(--border); background: var(--surface-2); color: var(--text); font-family: var(--cn); font-size: 26px; cursor: pointer; }
+.b-tile:hover:not(:disabled) { border-color: var(--primary); }
+.b-tile:disabled { opacity: .3; cursor: default; }
+.b-tile kbd { position: absolute; top: 3px; left: 5px; font-size: 10px; }
+.tf-claim { font-size: 20px; font-weight: 700; text-align: center; }
+.tf-timer { width: 100%; max-width: 380px; height: 6px; border-radius: 3px; background: var(--surface-2); overflow: hidden; }
+.tf-timer i { display: block; height: 100%; width: 100%; background: var(--primary); }
+.tf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; width: 100%; max-width: 380px; }
+.tf-row .q-opt { justify-content: center; font-weight: 700; }
+.tf-yes span { color: var(--ok); } .tf-no span { color: var(--bad); }
+@media (max-width: 640px) { .q-opts { grid-template-columns: 1fr; gap: 8px; } .q-opt kbd, .b-tile kbd { display: none; } .q-opts.q-hz { grid-template-columns: 1fr 1fr; } }
 @media (hover: none) { .kb-only { display: none; } }
