@@ -387,7 +387,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8 }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -417,7 +417,7 @@
     // Ngày "đạt" khi ôn ≥ 10 thẻ hoặc xong bước 2 (bài mới) / bước 3 (đọc)
     function checkDayOk() {
         const d = today();
-        const ok = (d.r || 0) >= STREAK_MIN || !!d.steps.learn || !!d.steps.read || readCountToday() > 0;
+        const ok = (d.r || 0) >= STREAK_MIN || !!d.steps.learn || !!d.steps.gram || !!d.steps.read || readCountToday() > 0;
         const k = dayKey();
         if (ok && S.streak.last !== k) {
             S.streak.count = S.streak.last === yesterdayKey() ? (S.streak.count || 0) + 1 : 1;
@@ -1104,7 +1104,7 @@
     function mixQueue(groups, sents, grams) {
         const q = groups.map(g => ({ g, again: false }));
         const extras = (sents || []).map(e => ({ sent: e, again: false }))
-            .concat((grams || []).map(gr => ({ gram: gr, again: false })));
+            .concat((grams || []).map(gr => gr.np ? { np: gr, again: false } : { gram: gr, again: false }));
         if (!extras.length) return q;
         const step = Math.max(1, Math.floor((q.length + extras.length) / extras.length));
         extras.forEach((it, i) => q.splice(Math.min(q.length, i * step + Math.floor(step / 2)), 0, it));
@@ -1113,6 +1113,91 @@
     function gramDueList() {
         if (S.settings.grammar === false || !window.HocSRS || !window.HOC_EXTRA || !HOC_EXTRA.grammar) return [];
         try { return HocSRS.grammarDue(HOC_EXTRA.grammar, 3); } catch (e) { return []; }
+    }
+
+    // ---------------------------------------------------------------------- Ngữ pháp HSK (trang ngu_phap)
+    // Bước 1: mỗi điểm ngữ pháp đến hạn hỏi 1 câu (chọn từ / vị trí / câu sai), chấm xong ghi ngược vào ngu_phap_v1.
+    // Bước "📐 Ngữ pháp hôm nay": dẫn sang ngu_phap.html?today=1, xong khi số câu làm hôm nay ≥ settings.npGoal.
+    // ⚠ npHash/npIk/npSchedule là bản chép của ngu_phap.js: sửa bên đó thì sửa cả ở đây.
+    const NP_KEY = "ngu_phap_v1", NP_MAX = 4, NP_REVIEW_T = { choose: 1, pos: 1, error: 1 };
+    const NP_TNAME = { choose: "Chọn từ điền", pos: "Chọn vị trí đặt từ", error: "Tìm câu sai" };
+    let npLoading = null;
+    function npState() {
+        const o = readJSON(NP_KEY, null) || {};
+        return { settings: o.settings || {}, pts: o.pts || {}, items: o.items || {}, days: o.days || {} };
+    }
+    function ensureNP() {
+        if (window.NP_DATA) return Promise.resolve(true);
+        if (npLoading) return npLoading;
+        npLoading = new Promise(res => {
+            const sc = document.createElement("script");
+            sc.src = "../ngu_phap/np_data.js";
+            sc.onload = () => res(!!window.NP_DATA);
+            sc.onerror = () => { npLoading = null; res(false); };
+            document.head.appendChild(sc);
+        });
+        return npLoading;
+    }
+    function npHash(str) { let h = 5381; for (let i = 0; i < str.length; i++) h = ((h << 5) + h + str.charCodeAt(i)) | 0; return (h >>> 0).toString(36); }
+    const npIk = (p, e) => p.id + ":" + npHash(e.full || JSON.stringify(e));
+    function npSchedule(card, r, noFuzz) {
+        const c = Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0, n: 0, ok: 0 }, card || {});
+        const now = Date.now();
+        if (r === 1) { c.lapses++; c.reps = 0; c.iv = 1; c.ef = Math.max(1.3, c.ef - 0.2); }
+        else {
+            c.reps++;
+            if (c.reps === 1) c.iv = r === 2 ? 1 : r === 3 ? 2 : 4;
+            else if (c.reps === 2) c.iv = r === 2 ? 3 : r === 3 ? 6 : 8;
+            else c.iv = Math.max(c.iv + 1, Math.round(c.iv * (r === 2 ? 1.2 : r === 3 ? c.ef : c.ef * 1.3)));
+            c.ef = Math.max(1.3, c.ef + (r === 2 ? -0.15 : r === 4 ? 0.15 : 0));
+        }
+        if (!noFuzz && window.HocSRS && HocSRS.fuzzIv) { try { c.iv = HocSRS.fuzzIv(c.iv); } catch (e) {} }
+        c.due = startOfDay(now) + c.iv * DAY;
+        c.last = now;
+        if (!c.first) c.first = now;
+        return c;
+    }
+    // id các điểm đã học đang đến hạn (không cần nạp np_data.js)
+    function npDueIds() {
+        const pts = npState().pts, now = Date.now();
+        return Object.keys(pts).filter(id => pts[id] && pts[id].due <= now).sort((a, b) => pts[a].due - pts[b].due);
+    }
+    function npDueList() {
+        if (S.settings.npReview === false || !window.NP_DATA) return [];
+        const st = npState(), by = new Map((NP_DATA.points || []).map(p => [p.id, p])), now = Date.now();
+        return npDueIds().filter(id => by.has(id)).slice(0, NP_MAX).map(id => {
+            const p = by.get(id);
+            // câu từng sai trước, rồi câu chưa làm, rồi câu làm lâu nhất
+            const cand = p.ex.filter(e => NP_REVIEW_T[e.t]).map(e => {
+                const x = st.items[npIk(p, e)];
+                const sc = !x ? 2 : x.w ? 3 : (1 - (x.c || 0) / Math.max(1, x.t || 1)) + Math.min(1, (now - (x.at || 0)) / (30 * DAY));
+                return { e, sc: sc + Math.random() * 0.5 };
+            }).sort((a, b) => b.sc - a.sc);
+            return cand.length ? { np: true, p, e: cand[0].e } : null;
+        }).filter(Boolean);
+    }
+    // số câu ngữ pháp HSK sẽ hỏi ở bước 1 (khi chưa nạp dữ liệu thì đếm thô theo lịch)
+    function npDueCount() {
+        if (S.settings.npReview === false) return 0;
+        return window.NP_DATA ? npDueList().length : Math.min(NP_MAX, npDueIds().length);
+    }
+    function npStepState() {
+        const on = S.settings.npStep !== false;
+        const goal = Math.max(1, +S.settings.npGoal || 8);
+        const n = ((npState().days[dayKey()] || {}).n) || 0;
+        return { on, goal, n, done: on && n >= goal };
+    }
+    function npSummary(o) {
+        if (!window.HocProgress || !window.NP_DATA) return;
+        const now = Date.now(), pts = o.pts || {}, all = NP_DATA.points || [];
+        const due = all.filter(p => pts[p.id] && pts[p.id].due <= now).length;
+        const nextNew = all.find(p => !pts[p.id]);
+        HocProgress.save("ngu_phap", Object.assign({}, HocProgress.load("ngu_phap") || {}, {
+            due, learned: all.filter(p => pts[p.id]).length, total: all.length,
+            next: due ? `Ôn ${due} điểm ngữ pháp` : nextNew ? "Ngữ pháp: " + nextNew.title : "Luyện ngữ pháp",
+            nextUrl: "ngu_phap/ngu_phap.html" + (due ? "?today=1" : nextNew ? "?p=" + nextNew.id : ""),
+            today: { n: ((o.days || {})[dayKey()] || {}).n || 0 },
+        }));
     }
     function newSession(groups, practice, remainAfter, sents, grams) {
         hardMap = new Map(collectHard().map(g => [g.key, g.forgot]));
@@ -1136,9 +1221,13 @@
         renderCard();
     }
     function startReview() {
+        if (!window.NP_DATA && S.settings.npReview !== false && npDueIds().length) {
+            ensureNP().then(ok => { if (!ok) S.settings.npReview = false; startReview(); });     // không nạp được thì bỏ qua phần ngữ pháp HSK phiên này
+            return;
+        }
         const all = collectDue();
         const sAll = sentDue();
-        const gAll = gramDueList();
+        const gAll = gramDueList().concat(npDueList());
         if (!all.length && !sAll.length && !gAll.length) { toast("Không còn thẻ nào đến hạn. Tuyệt vời!"); renderHome(); return; }
         const limit = +S.settings.limit || 0;
         let groups = all, sents = sAll, grams = gAll;
@@ -1237,6 +1326,7 @@
         $("btn-flip").classList.add("btn-primary");
         if (it.sent) { renderSentCard(it); return; }
         if (it.gram) { renderGramCard(it); return; }
+        if (it.np) { renderNpCard(it); return; }
         if (!it.mode) {
             it.q = activeOn() ? pickActive(it) : "";
             it.mode = it.q || pickMode(g);
@@ -1268,6 +1358,7 @@
         const it = curItem(), box = $("fc-hintbox");
         if (!it || !box) return;
         if (it.sent) { showSentHint(it, box); return; }
+        if (it.gram || it.np) return;
         if (it.q) {
             it.hint = (it.hint || 0) + 1;
             if (it.q === "ltype" || it.q === "lchz") { box.innerHTML = `Nghĩa: <b>${esc(meaningOnly(it.g.vi))}</b>`; box.hidden = false; return; }
@@ -1311,6 +1402,7 @@
         const it = s.queue[0], g = it.g;
         if (it.sent) { flipSent(it); showActiveRes(it); return; }
         if (it.gram) { flipGram(it); showActiveRes(it); return; }
+        if (it.np) { flipNp(it); showActiveRes(it); return; }
         $("fc-front").className = "fc-front m-back";
         $("fc-front").innerHTML = `<div class="fc-hz">${zizuHTML(g.hz)}</div>
             <button class="say" id="fc-say" type="button" title="Nghe phát âm" aria-label="Nghe phát âm">🔊</button>`;
@@ -1369,6 +1461,7 @@
         const it = s.queue.shift();
         if (it.sent) { rateSent(it, r); return; }
         if (it.gram) { rateGram(it, r); return; }
+        if (it.np) { rateNp(it, r); return; }
         if (s.practice) {                       // luyện riêng: không ghi gì vào lịch ôn / bộ đếm
             s.rated++;
             if (!it.again) { s.stats[r]++; s.done++; }
@@ -1511,6 +1604,7 @@
         if (!it) return;
         if (it.sent) { if (session.flipped) speak(it.sent.zh, slow ? 0.5 : undefined); return; }
         if (it.gram) { if (session.flipped) speak(it.gram.zh, slow ? 0.5 : undefined); return; }
+        if (it.np) { if (session.flipped) speak(it.np.e.full, slow ? 0.5 : undefined); return; }
         speak(it.g.hz, slow ? 0.5 : undefined);
     }
 
@@ -1607,6 +1701,109 @@
         renderCard();
     }
 
+    // ---------------------------------------------------------------------- Thẻ "📐 Ngữ pháp HSK" (trang ngu_phap)
+    function renderNpCard(it) {
+        const p = it.np.p, e = it.np.e;
+        it.res = null;
+        $("fc-mode").textContent = "📐 " + (NP_TNAME[e.t] || "Ngữ pháp");
+        $("fc-mode").className = "fc-mode m-gram";
+        $("fc-src").innerHTML = `<span class="s-gram">Ngữ pháp HSK ${esc(p.level)}</span>`;
+        $("fc-again").hidden = !it.again;
+        $("fc-hard").hidden = true;
+        $("fc-rare").hidden = true;
+        let h = "";
+        if (e.t === "pos") {
+            it.opts = ["A", "B", "C", "D"].map((o, i) => ({ o, i }));
+            const segs = e.q.split(/\{[A-D]\}/);
+            let sent = "";
+            segs.forEach((x, k) => { sent += esc(x); if (k < 4) sent += `<b class="np-mk">${"ABCD"[k]}</b>`; });
+            h = `<div class="fc-q-sub">Đặt <b class="np-word">${esc(e.word)}</b> vào vị trí đúng</div>
+                <div class="fc-sent np-sent">${sent}</div>
+                <div class="q-opts np-pos">${it.opts.map((x, k) => `<button class="q-opt" type="button" data-gopt="${k}"><kbd>${k + 1}</kbd><span>${x.o}</span></button>`).join("")}</div>`;
+        } else {
+            it.opts = shuffled(e.opts.map((o, i) => ({ o, i })));
+            const sent = e.t === "choose" ? e.q.split("＿＿").map(esc).join(`<span class="gap">＿＿</span>`) : "";
+            h = (e.t === "choose"
+                    ? `<div class="fc-sent np-sent">${sent}</div><div class="fc-q-sub">Chọn từ thích hợp điền vào chỗ trống</div>`
+                    : `<div class="fc-q-sub">Câu nào <b>SAI</b> ngữ pháp?</div>`)
+                + `<div class="q-opts ${e.t === "choose" ? "q-hz" : "np-sents"}">${it.opts.map((x, k) => `<button class="q-opt" type="button" data-gopt="${k}"><kbd>${k + 1}</kbd><span>${esc(x.o)}</span></button>`).join("")}</div>`;
+        }
+        $("fc-front").className = "fc-front m-q";
+        $("fc-front").innerHTML = h;
+        $("fc-back").hidden = true;
+        $("fcard").classList.remove("flipped");
+        $("fc-hint").hidden = true;
+        $("btn-flip").hidden = false;
+        $("btn-flip").innerHTML = "Không biết";
+        $("btn-flip").classList.remove("btn-primary");
+        $("rate-row").hidden = true;
+        session.t0 = performance.now();
+        window.scrollTo(0, 0);
+    }
+    function chooseNpOpt(it, idx) {
+        const x = it.opts && it.opts[idx];
+        if (!x || session.flipped) return;
+        const e = it.np.e, ok = x.i === e.a;
+        it.res = { ok, typed: e.t === "pos" ? "vị trí " + x.o : x.o, sugg: ok ? 3 : 1, why: "" };
+        session.ansAt = Date.now();
+        flip();
+    }
+    function flipNp(it) {
+        const p = it.np.p, e = it.np.e, res = it.res || {};
+        $("fc-front").className = "fc-front m-sent m-back";
+        $("fc-front").innerHTML = `<div class="fc-sent">${esc(e.full)}</div>
+            <button class="say" type="button" data-say="${esc(e.full)}" title="Nghe cả câu" aria-label="Nghe cả câu">🔊</button>`;
+        $("fc-py").textContent = e.py || "";
+        $("fc-hv").textContent = "";
+        $("fc-vi").textContent = e.vi || "";
+        $("fc-twins").hidden = true;
+        $("fc-confuse").hidden = true;
+        const yours = !res.ok && res.typed ? `<div class="np-yours">Bạn chọn: <span class="${e.t === "pos" ? "" : "cn"}">${esc(res.typed)}</span>${e.t === "pos" ? ` · đúng là vị trí <b>${"ABCD"[e.a]}</b>` : ""}</div>` : "";
+        const err = e.t === "error" ? `<div class="np-yours">Câu sai: <span class="cn">${esc(e.opts[e.a])}</span> → sửa lại thành câu ở trên.</div>` : "";
+        $("fc-extra").innerHTML = yours + err
+            + `<div class="gram-lbl">📘 ${esc(p.title)}</div>`
+            + `<div class="gram-pat">${String(p.pattern || "").split(" · ").map(x => `<div>${esc(x)}</div>`).join("")}</div>`
+            + `<div class="gram-exp">💡 ${esc(e.why)}</div>`
+            + `<a class="np-link" href="../ngu_phap/ngu_phap.html?p=${encodeURIComponent(p.id)}&from=hom_nay" target="_blank" rel="noopener">Xem lý thuyết & luyện thêm điểm này ↗</a>`;
+        $("fc-vis").innerHTML = "";
+        $("fc-ex").innerHTML = "";
+        $("fc-note").innerHTML = "";
+        $("fc-back").hidden = false;
+        $("fcard").classList.add("flipped");
+        $("btn-flip").hidden = true;
+        $("rate-row").hidden = false;
+        const live = npState().pts[p.id];
+        for (let r = 1; r <= 4; r++) $("iv-" + r).textContent = it.again ? "" : ivText(npSchedule(live, r, true).iv);
+        if (S.settings.speak) speak(e.full);
+    }
+    function rateNp(it, r) {
+        const s = session, p = it.np.p, e = it.np.e;
+        if (!it.again) {           // ghi ngược vào ngu_phap_v1 (đọc lại key ngay trước khi ghi)
+            const o = readJSON(NP_KEY, null) || {};
+            o.settings = o.settings || {}; o.pts = o.pts || {}; o.items = o.items || {}; o.days = o.days || {};
+            const ok = !!(it.res && it.res.ok), now = Date.now(), k = npIk(p, e);
+            const x = o.items[k] || { t: 0, c: 0 };
+            x.t = (x.t || 0) + 1; if (ok) x.c = (x.c || 0) + 1; x.w = ok ? 0 : 1; x.at = now;
+            o.items[k] = x;
+            const dd = o.days[dayKey()] || (o.days[dayKey()] = { n: 0, ok: 0 });
+            dd.n++; if (ok) dd.ok++;
+            const old = o.pts[p.id];
+            if (!old || old.due <= now || r === 1) o.pts[p.id] = npSchedule(old, r);
+            const c = o.pts[p.id];
+            c.n = (c.n || 0) + 1; if (ok) c.ok = (c.ok || 0) + 1;
+            writeJSON(NP_KEY, o);
+            npSummary(o);
+        }
+        s.rated++;
+        if (!it.again) { s.stats[r]++; s.done++; }
+        if (r === 1) s.queue.push({ np: it.np, again: true });
+        const d = today();
+        d.r = (d.r || 0) + 1;
+        if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
+        save();
+        renderCard();
+    }
+
     function finishReview(quit) {
         const s = session;
         if (!s) return;
@@ -1614,7 +1811,7 @@
         $("practice-note").hidden = true;
         if ("speechSynthesis" in window) speechSynthesis.cancel();
         if (s.practice) { finishPractice(s, quit); return; }
-        const remain = collectDue().concat(sentDue(), gramDueList());
+        const remain = collectDue().concat(sentDue(), gramDueList(), npDueList());
         lastDueCount = remain.length;
         if (!quit || !remain.length) { today().steps.review = true; }
         checkDayOk();
@@ -1631,13 +1828,15 @@
         ].map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
         const st = stepState();
         const acts = [];
-        if (remain.length) acts.push(`<button class="btn ${st.learn.done && st.read.done ? "btn-primary" : ""}" id="res-more">🔁 Ôn tiếp (${fmt(remain.length)})</button>`);
+        if (remain.length) acts.push(`<button class="btn ${st.learn.done && st.read.done && (!st.gram.on || st.gram.done) ? "btn-primary" : ""}" id="res-more">🔁 Ôn tiếp (${fmt(remain.length)})</button>`);
         if (!st.learn.done && st.learn.items.length) {
             const n = st.learn.items[0];
             acts.unshift(`<a class="btn btn-primary" href="${esc(n.url)}">Bước 2 · ▶ ${esc(n.label)}</a>`);
+        } else if (st.gram.on && !st.gram.done) {
+            acts.unshift(`<a class="btn btn-primary" href="${esc(npTodayUrl(st.gram))}">Bước 3 · 📐 Luyện ngữ pháp</a>`);
         } else if (!st.read.done) {
             const r0 = (readSuggestions() || [])[0];
-            acts.unshift(`<a class="btn btn-primary" href="${esc(r0 ? r0.url : "../doc_them/doc_them.html")}">Bước 3 · 📖 ${esc(r0 ? r0.title : "Đọc 1 bài")}</a>`);
+            acts.unshift(`<a class="btn btn-primary" href="${esc(r0 ? r0.url : "../doc_them/doc_them.html")}">Bước ${st.gram.on ? 4 : 3} · 📖 ${esc(r0 ? r0.title : "Đọc 1 bài")}</a>`);
         }
         acts.push(`<button class="btn" id="res-home">Về buổi học hôm nay</button>`);
         $("res-actions").innerHTML = acts.join("");
@@ -2002,6 +2201,7 @@
         return {
             review: { done: !!steps.review },
             learn: { done: newN > 0 || !!steps.learn, n: newN, items: nl.items, stage: nl.stage },
+            gram: npStepState(),
             read: (function () { const n = readCountToday(), g = readGoal(); return { done: n >= g, n, goal: g }; })(),
         };
     }
@@ -2060,19 +2260,22 @@
         const due = collectDue();
         const sdue = sentDue();
         const gdue = gramDueList();
-        lastDueCount = due.length + sdue.length + gdue.length;
+        const npN = npDueCount();
+        lastDueCount = due.length + sdue.length + gdue.length + npN;
         const st = stepState();
         // ghi nhận bước 2/3 vừa xong ở trang khác (bài mới, đọc)
         const d = today();
         let changed = false;
-        if (!due.length && !sdue.length && !gdue.length && !d.steps.review && (d.r || 0) > 0) { d.steps.review = true; changed = true; }
+        if (!due.length && !sdue.length && !gdue.length && !npN && !d.steps.review && (d.r || 0) > 0) { d.steps.review = true; changed = true; }
         if (st.learn.done && !d.steps.learn) { d.steps.learn = true; changed = true; }
+        if (st.gram.done && !d.steps.gram) { d.steps.gram = true; changed = true; }
         if (st.read.done && !d.steps.read) { d.steps.read = true; changed = true; }
         if (checkDayOk()) changed = true;
         save();
-        const nDue = due.length + sdue.length + gdue.length;
+        const nDue = due.length + sdue.length + gdue.length + npN;
         const reviewDone = !nDue || !!d.steps.review;
-        const flags = [reviewDone, st.learn.done, st.read.done];
+        const stepIds = ["step-review", "step-learn"].concat(st.gram.on ? ["step-gram"] : [], ["step-read"]);
+        const flags = [reviewDone, st.learn.done].concat(st.gram.on ? [st.gram.done] : [], [st.read.done]);
         const curStep = flags.indexOf(false);
 
         // Đầu trang
@@ -2084,14 +2287,15 @@
         $("hero-title").textContent = nDone === NSTEP ? "🎉 Xong buổi học hôm nay!" : "Buổi học hôm nay";
         $("hero-note").textContent = nDone === NSTEP
             ? `Bạn đã làm đủ ${NSTEP} bước. Có thể ôn thêm hoặc học thêm nếu còn thời gian.`
-            : `Đã xong ${nDone}/${NSTEP} bước · khoảng 30–45 phút: ôn tập → học bài mới → đọc 1 bài.`;
+            : `Đã xong ${nDone}/${NSTEP} bước · khoảng 30–45 phút: ôn tập → học bài mới${st.gram.on ? " → ngữ pháp" : ""} → đọc bài.`;
         $("day-bar").style.width = Math.round(nDone / NSTEP * 100) + "%";
         const sk = currentStreak();
         $("streak-n").textContent = sk;
         $("streak").classList.toggle("cold", !(S.streak.last === dayKey()));
 
         // Bước 1
-        ["step-review", "step-learn", "step-read"].forEach((id, i) => {
+        $("step-gram").hidden = !st.gram.on;
+        stepIds.forEach((id, i) => {
             $(id).classList.toggle("done", flags[i]);
             $(id).classList.toggle("current", i === curStep);
             $(id).querySelector(".step-num").textContent = flags[i] ? "✓" : i + 1;
@@ -2100,18 +2304,20 @@
         let cards = 0;
         due.forEach(g => uniqSrc(g).forEach(src => { bySrc[src] = (bySrc[src] || 0) + 1; }));
         due.forEach(g => { cards += g.cards.length; });
-        const dueTxt = [due.length ? `${fmt(due.length)} từ` : "", sdue.length ? `${fmt(sdue.length)} câu` : "", gdue.length ? `${fmt(gdue.length)} ngữ pháp` : ""].filter(Boolean).join(" + ");
+        const ngN = gdue.length + npN;
+        const dueTxt = [due.length ? `${fmt(due.length)} từ` : "", sdue.length ? `${fmt(sdue.length)} câu` : "", ngN ? `${fmt(ngN)} ngữ pháp` : ""].filter(Boolean).join(" + ");
         setTag("review-tag", reviewDone, dueTxt || "Không còn thẻ");
         const todayR = d.r || 0;
         const sentTxt = sdue.length ? ` và <b>${fmt(sdue.length)}</b> câu ✂️ đến hạn` : "";
         $("review-note").innerHTML = due.length
-            ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}${gdue.length ? `, kèm <b>${fmt(gdue.length)}</b> câu ngữ pháp Boya` : ""}.`
+            ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}${ngN ? `, kèm <b>${fmt(ngN)}</b> câu ngữ pháp` : ""}.`
               + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "") + " Từ quá hạn lâu và hay quên được hỏi trước."
-            : (sdue.length || gdue.length) ? `Có ${[sdue.length ? `<b>${fmt(sdue.length)}</b> câu ✂️` : "", gdue.length ? `<b>${fmt(gdue.length)}</b> câu ngữ pháp 📐` : ""].filter(Boolean).join(" và ")} đến hạn.` + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "")
+            : (sdue.length || ngN) ? `Có ${[sdue.length ? `<b>${fmt(sdue.length)}</b> câu ✂️` : "", ngN ? `<b>${fmt(ngN)}</b> câu ngữ pháp 📐` : ""].filter(Boolean).join(" và ")} đến hạn.` + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "")
             : todayR ? `Đã ôn ${fmt(todayR)} lượt hôm nay. Không còn thẻ nào đến hạn.` : "Không có thẻ nào đến hạn hôm nay. Hãy sang bước 2.";
         $("review-src").innerHTML = SRC_KEYS.filter(k => bySrc[k]).map(k => `<span class="src-chip">${esc(SRC[k].name)}<b>${fmt(bySrc[k])}</b></span>`).join("")
             + (sdue.length ? `<span class="src-chip">✂️ ${esc(SENT_LABEL)}<b>${fmt(sdue.length)}</b></span>` : "")
-            + (gdue.length ? `<span class="src-chip">📐 Ngữ pháp<b>${fmt(gdue.length)}</b></span>` : "");
+            + (gdue.length ? `<span class="src-chip">📐 Ngữ pháp Boya<b>${fmt(gdue.length)}</b></span>` : "")
+            + (npN ? `<span class="src-chip">📐 Ngữ pháp HSK<b>${fmt(npN)}</b></span>` : "");
         $("btn-review").hidden = !nDue;
         const lim = +S.settings.limit || 0;
         $("btn-review").textContent = reviewDone && nDue ? `🔁 Ôn tiếp (${fmt(nDue)})` : `▶ Bắt đầu ôn${lim && nDue > lim ? ` ${lim} thẻ` : ""}`;
@@ -2129,6 +2335,8 @@
         if (window.HocActive) { $("opt-recall").value = HocActive.settings().recall; $("opt-listen").checked = !!HocActive.audio().listen; }
         $("opt-story").checked = !!S.settings.storyEx;
         $("opt-grammar").checked = S.settings.grammar !== false;
+        $("opt-np-review").checked = S.settings.npReview !== false;
+        $("opt-np-step").checked = S.settings.npStep !== false;
         $("opt-freq-tier").checked = S.settings.freqTier !== false;
         if (nDue) setTimeout(ensureSents, 800);      // nạp sẵn câu ví dụ từ truyện trước khi bắt đầu ôn
         renderSkip();
@@ -2148,11 +2356,51 @@
 
         renderFresh();
 
-        // Bước 3 · Đọc 1 bài
-        renderRead(st.read, curStep === 2);
-        if (!window.DOC_INDEX) ensureDocIndex().then(ok => { if (ok && !$("home").hidden) renderRead(stepState().read, curStep === 2); });
+        // Bước 3 · Ngữ pháp hôm nay
+        const readIdx = stepIds.indexOf("step-read");
+        if (st.gram.on) renderGramStep(st.gram, curStep === stepIds.indexOf("step-gram"));
+        if (!window.NP_DATA && (st.gram.on || (S.settings.npReview !== false && npDueIds().length)))
+            ensureNP().then(ok => { if (ok && !$("home").hidden && !session) renderHome(); });
+
+        // Bước 4 · Đọc bài
+        renderRead(st.read, curStep === readIdx);
+        if (!window.DOC_INDEX) ensureDocIndex().then(ok => { if (ok && !$("home").hidden) renderRead(stepState().read, curStep === readIdx); });
         if (changed) writeSummary();
     }
+    function npTodayUrl(gs) {
+        return `../ngu_phap/ngu_phap.html?today=1&n=${Math.max(4, gs.goal - gs.n)}&from=hom_nay`;
+    }
+    function renderGramStep(gs, isCur) {
+        setTag("gram-tag", gs.done, `${fmt(gs.n)}/${gs.goal} câu`);
+        $("opt-np-goal").value = String(gs.goal);
+        $("btn-gram").href = npTodayUrl(gs);
+        $("btn-gram").className = "btn" + (isCur ? " btn-primary" : "");
+        $("btn-gram").textContent = gs.done ? "🎯 Luyện thêm" : `🎯 Luyện ${Math.max(4, gs.goal - gs.n)} câu hôm nay`;
+        const st = npState(), pts = st.pts, D = window.NP_DATA;
+        const nDue = npDueIds().length;
+        if (!D) {
+            $("gram-note").textContent = "Đang tải bài ngữ pháp…";
+            $("gram-list").innerHTML = "";
+            return;
+        }
+        const all = D.points || [], lv = +st.settings.lv || 0;
+        const learned = all.filter(p => pts[p.id]).length;
+        const fresh = all.filter(p => !pts[p.id] && (!lv || p.level === lv));
+        const weak = all.filter(p => { const c = pts[p.id]; return c && c.due > Date.now() && (c.n || 0) >= 3 && (c.ok || 0) / c.n < 0.7; })
+            .sort((a, b) => pts[a.id].ok / pts[a.id].n - pts[b.id].ok / pts[b.id].n);
+        $("gram-note").innerHTML = (gs.done
+            ? `Hôm nay bạn đã làm <b>${fmt(gs.n)}</b> câu ngữ pháp, đạt mục tiêu 🎉.`
+            : `Mỗi ngày làm ${gs.goal} câu: ôn điểm đến hạn, luyện lại điểm còn yếu rồi học thêm điểm mới (đọc giải thích ngay trong bài). Hôm nay đã làm <b>${fmt(gs.n)}</b>/${gs.goal} câu.`)
+            + ` <span class="muted">Đã học ${fmt(learned)}/${fmt(all.length)} điểm${nDue ? ` · ${fmt(nDue)} điểm đến hạn` : ""}.</span>`;
+        const row = (href, tag, title, meta, go) => `<a class="lesson" href="${esc(href)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, tag.lv || 4))})">
+                <span><span class="rd-tag">${tag.t}</span><b>${esc(title)}</b><small>${esc(meta)}</small></span><span class="go">${go}</span></a>`;
+        const out = [];
+        const P = id => `../ngu_phap/ngu_phap.html?p=${encodeURIComponent(id)}&from=hom_nay`;
+        if (fresh[0]) out.push(row(P(fresh[0].id), { t: "📘 Điểm mới", lv: fresh[0].level }, fresh[0].title, `HSK ${fresh[0].level} · ${fresh[0].cat} · đọc giải thích, lỗi hay mắc rồi làm bài`, "Học ▶"));
+        if (weak[0]) { const c = pts[weak[0].id]; out.push(row(P(weak[0].id), { t: "💪 Còn yếu", lv: weak[0].level }, weak[0].title, `HSK ${weak[0].level} · đúng ${Math.round(c.ok / c.n * 100)}% · xem lại lỗi hay mắc`, "Luyện ▶")); }
+        $("gram-list").innerHTML = out.join("");
+    }
+
     function renderRead(rs, isCur) {
         const done = rs.done, sug = readSuggestions();
         $("read-h").textContent = `Đọc ${rs.goal} bài`;
@@ -2246,6 +2494,9 @@
     $("opt-listen").onchange = e => HocActive.setAudio("listen", e.target.checked);
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
     $("opt-grammar").onchange = e => { S.settings.grammar = e.target.checked; save(); renderHome(); };
+    $("opt-np-review").onchange = e => { S.settings.npReview = e.target.checked; save(); renderHome(); };
+    $("opt-np-step").onchange = e => { S.settings.npStep = e.target.checked; save(); renderHome(); };
+    $("opt-np-goal").onchange = e => { S.settings.npGoal = +e.target.value; save(); renderHome(); };
     $("opt-freq-tier").onchange = e => { S.settings.freqTier = e.target.checked; save(); };
     $("opt-mode").onchange = e => { S.settings.cardMode = e.target.value; save(); };
     $("opt-read-goal").onchange = e => { S.settings.readGoal = +e.target.value; save(); renderHome(); };
@@ -2299,7 +2550,7 @@
     if (window.HocNotes) HocNotes.onChange(() => { if (!$("home").hidden && !document.querySelector("#hard-list textarea")) renderHard(); });
     $("btn-flip").onclick = () => {
         const it = curItem();
-        if (it && it.gram && !session.flipped) { it.res = { ok: false, typed: "", sugg: 1, why: "" }; flip(); return; }
+        if (it && (it.gram || it.np) && !session.flipped) { it.res = { ok: false, typed: "", sugg: 1, why: "" }; flip(); return; }
         it && it.q && !it.self ? answerActive(false, "") : flip();
     };
     $("fcard").addEventListener("click", e => {
@@ -2319,6 +2570,7 @@
         if (e.target.closest(".note-box") || e.target.closest("[data-zizu]")) return;   // ghi chú / Họ chữ tự xử lý
         const gopt = e.target.closest("[data-gopt]"), cur = curItem();
         if (gopt && cur && cur.gram && !session.flipped) { chooseGramOpt(cur, +gopt.dataset.gopt); return; }
+        if (gopt && cur && cur.np && !session.flipped) { chooseNpOpt(cur, +gopt.dataset.gopt); return; }
         const opt = e.target.closest("[data-opt]");
         if (opt && cur && CHOICE_Q.has(cur.q) && !session.flipped) { chooseOpt(cur, +opt.dataset.opt); return; }
         const tf = e.target.closest("[data-tf]");
@@ -2344,7 +2596,7 @@
         const say = e.target.closest("[data-say]");
         if (say) { e.stopPropagation(); speak(say.dataset.say); return; }
         if (e.target.closest("#fc-say")) { e.stopPropagation(); sayCur(); return; }
-        if (cur && ((cur.q && !cur.self) || cur.gram)) return;                                          // ôn chủ động / ngữ pháp: phải trả lời, không lật bằng cách chạm thẻ
+        if (cur && ((cur.q && !cur.self) || cur.gram || cur.np)) return;                                          // ôn chủ động / ngữ pháp: phải trả lời, không lật bằng cách chạm thẻ
         flip();
     });
     $("rate-row").addEventListener("click", e => { const b = e.target.closest("[data-rate]"); if (b) rate(+b.dataset.rate); });
@@ -2360,6 +2612,8 @@
         const it0 = curItem(), need = it0 && it0.q && !it0.self && !session.flipped;       // đang chờ trả lời
         if (it0 && it0.gram && !session.flipped && /^[1-4]$/.test(e.key)) {
             e.preventDefault(); chooseGramOpt(it0, +e.key - 1);
+        } else if (it0 && it0.np && !session.flipped && /^[1-4]$/.test(e.key)) {
+            e.preventDefault(); chooseNpOpt(it0, +e.key - 1);
         } else if (need && CHOICE_Q.has(it0.q) && /^[1-4]$/.test(e.key)) {
             e.preventDefault(); chooseOpt(it0, +e.key - 1);
         } else if (need && it0.q === "tf" && /^[12]$/.test(e.key)) {
@@ -2372,7 +2626,7 @@
         } else if (e.key === " " || e.key === "Enter") {
             if (e.key === "Enter" && tag === "BUTTON" && session.flipped && e.target.closest("#fcard")) return;   // Enter trên nút trong thẻ
             e.preventDefault();
-            if (!session.flipped) flip();
+            if (!session.flipped) { if (it0 && (it0.gram || it0.np)) it0.res = { ok: false, typed: "", sugg: 1, why: "" }; flip(); }
             else if (e.key === " ") sayCur();
             else if (it0 && it0.res && Date.now() - (session.ansAt || 0) > 350) rate(it0.res.sugg);
         } else if ((e.key === "h" || e.key === "H") && !session.flipped) showHint();
@@ -2398,5 +2652,5 @@
     show("home");
     // test tự động có thể dùng
     window.__HN = { collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
-        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice };
+        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt };
 })();

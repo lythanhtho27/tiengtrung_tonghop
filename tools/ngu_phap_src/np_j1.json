@@ -1,0 +1,155 @@
+[
+  {
+    "id": "j-gen-he-yu",
+    "level": 4,
+    "cat": "Giới từ & trật tự từ",
+    "title": "跟 / 和 / 同 / 与 (với, và)",
+    "pattern": "S + 跟/和/同/与 + người + V (见面、结婚、商量、聊天、吵架…) · A + 跟/和/同/与 + B (nối hai danh từ) · A + 跟 + B + 一样/差不多/有关",
+    "explain": "跟, 和, 同, 与 vừa là giới từ 'với' (跟朋友见面 = gặp bạn), vừa là liên từ 'và' nối hai danh từ (我和你). 跟 hay dùng trong khẩu ngữ, 和 dùng được mọi nơi, 同 và 与 mang màu sắc văn viết (与 hay gặp trong tiêu đề, văn bản). Quan trọng nhất: các động từ cần 'người cùng làm' như 见面, 结婚, 商量, 聊天, 吵架, 合作 phải đưa người đó lên TRƯỚC động từ bằng 跟/和: 跟他见面, không nói 见面他 như tiếng Việt 'gặp anh ấy'. Ngoài ra 和/跟 chỉ nối danh từ hoặc cụm danh từ, không nối hai tính từ hay hai vế câu như chữ 'và' của tiếng Việt.",
+    "points": [
+      "见面、结婚、商量、聊天、吵架、离婚 không mang tân ngữ chỉ người: 跟他见面, 和她结婚.",
+      "跟/和 + người đứng trước động từ, sau chủ ngữ và phó từ (想、已经、没…).",
+      "和/跟 nối danh từ; nối hai tính từ dùng 又…又… hoặc 很…，也很…; nối hai vế dùng 还/也.",
+      "同, 与 nghĩa như 跟/和 nhưng trang trọng, văn viết.",
+      "跟…一样 / 跟…差不多 / 跟…有关: 跟 đứng trước vật so sánh."
+    ],
+    "mistakes": [
+      {"wrong": "我明天要见面我的老师。", "right": "我明天要跟我的老师见面。", "why": "见面 không có tân ngữ; người gặp phải đưa lên trước bằng 跟/和."},
+      {"wrong": "她很漂亮和很聪明。", "right": "她又漂亮又聪明。", "why": "和 không nối hai tính từ/vị ngữ như chữ 'và' của tiếng Việt."},
+      {"wrong": "我想结婚她。", "right": "我想跟她结婚。", "why": "结婚 cũng giống 见面: 跟/和 + người + 结婚."}
+    ],
+    "examples": [
+      {"zh": "周末我常常跟朋友一起打球。", "vi": "Cuối tuần tôi thường chơi bóng với bạn bè."},
+      {"zh": "这件事我得和家里人商量一下。", "vi": "Việc này tôi phải bàn với người nhà một chút."},
+      {"zh": "老师与学生之间应该互相尊重。", "vi": "Giữa thầy và trò nên tôn trọng lẫn nhau."},
+      {"zh": "我的看法跟你的差不多。", "vi": "Cách nhìn của tôi gần giống của bạn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "下个星期我要＿＿女朋友的父母见面。", "opts": ["跟", "对", "给", "向"], "a": 0, "vi": "Tuần sau tôi sẽ gặp bố mẹ bạn gái.", "why": "见面 cần 'người cùng gặp' đứng trước: 跟 + người + 见面. 对, 给, 向 không đi với 见面."},
+      {"t": "choose", "q": "小狐狸阿栗打算明年＿＿刺刺结婚。", "opts": ["和", "给", "对", "把"], "a": 0, "vi": "Cáo nhỏ A Lật định sang năm kết hôn với Thích Thích.", "why": "结婚 không mang tân ngữ, người kết hôn cùng đứng trước với 和/跟. 给, 对, 把 đều sai."},
+      {"t": "choose", "q": "我买了苹果，＿＿买了香蕉。", "opts": ["还", "和", "跟", "同"], "a": 0, "vi": "Tôi mua táo, còn mua cả chuối.", "why": "Nối hai vế (hai hành động 买) dùng phó từ 还 trước động từ. 和, 跟, 同 chỉ nối danh từ, không đứng đầu vế câu."},
+      {"t": "choose", "q": "我们班的情况＿＿你们班差不多。", "opts": ["跟", "比", "对", "像"], "a": 0, "vi": "Tình hình lớp chúng tôi gần giống lớp các bạn.", "why": "A 跟 B 差不多/一样 là cấu trúc so sánh ngang bằng. 比 không đi với 差不多; 像 phải đi với 一样; 对 không dùng để so sánh."},
+      {"t": "order", "parts": ["我想", "跟你", "商量", "一件事。"], "vi": "Tôi muốn bàn với bạn một việc.", "why": "Động từ năng nguyện 想 đứng trước cụm giới từ 跟你, cụm giới từ đứng trước động từ 商量."},
+      {"t": "order", "parts": ["他", "从来", "没有", "跟别人", "吵过架。"], "alt": ["他跟别人从来没有吵过架。"], "vi": "Anh ấy chưa bao giờ cãi nhau với ai.", "why": "跟别人 đứng trước 吵架 (động từ ly hợp, 过 chen vào giữa). 从来没有 có thể đứng trước hoặc sau 跟别人."},
+      {"t": "pos", "q": "{A}周末{B}我{C}想{D}朋友一起去爬山。", "word": "和", "a": 3, "vi": "Cuối tuần tôi muốn đi leo núi với bạn bè.", "why": "和 + người đứng ngay trước người đó và sau động từ năng nguyện 想: 想和朋友一起…."},
+      {"t": "pos", "q": "{A}老师{B}已经{C}我谈过{D}这个问题了。", "word": "跟", "a": 2, "vi": "Thầy giáo đã nói chuyện với tôi về vấn đề này rồi.", "why": "Phó từ 已经 đứng trước cụm giới từ 跟我; 跟我 đứng trước động từ 谈."},
+      {"t": "error", "opts": ["我们在学校门口见面吧。", "我昨天见面他了。", "她和男朋友结婚三年了。", "我要同经理商量一下。"], "a": 1, "fix": "我昨天跟他见面了。", "vi": "Hôm qua tôi đã gặp anh ấy.", "why": "见面 không mang tân ngữ chỉ người; người Việt hay dịch 'gặp anh ấy' thành 见面他. Phải nói 跟他见面."},
+      {"t": "error", "opts": ["我和妹妹都喜欢小猫。", "这本书与那本书的内容差不多。", "他很聪明和很努力。", "你跟他说一下吧。"], "a": 2, "fix": "他又聪明又努力。", "vi": "Anh ấy vừa thông minh vừa chăm chỉ.", "why": "和 chỉ nối danh từ; nối hai tính từ dùng 又…又… hoặc 很聪明，也很努力."},
+      {"t": "trans", "vi": "Tôi muốn bàn với bố mẹ rồi mới quyết định.", "parts": ["我想", "跟父母", "商量", "以后", "再决定。"], "extra": ["商量父母", "对父母"], "why": "商量 không mang tân ngữ chỉ người: 跟父母商量, không nói 商量父母."},
+      {"t": "trans", "vi": "Cô ấy đã kết hôn với một người Việt Nam.", "parts": ["她", "跟", "一个越南人", "结婚了。"], "extra": ["结婚", "对"], "why": "跟 + người + 结婚; không nói 结婚一个越南人 theo trật tự tiếng Việt."}
+    ]
+  },
+  {
+    "id": "j-tongguo-jingguo",
+    "level": 5,
+    "cat": "Giới từ & trật tự từ",
+    "title": "通过 / 经过 / 根据 (thông qua, trải qua, căn cứ vào)",
+    "pattern": "通过 + phương tiện/cách thức/người trung gian，S + V · 经过 + quá trình (thời gian, thảo luận, nỗ lực…)，S + kết quả · 经过 + nơi chốn (đi ngang qua) · 根据 + căn cứ (quy định, điều tra, tình hình…)，S + V",
+    "explain": "Ba giới từ này người Việt hay lẫn vì đều có thể dịch là 'qua'. 通过 = 'thông qua, bằng cách': nhấn mạnh phương tiện, cách làm, người trung gian (通过网络, 通过朋友). 通过 còn là động từ 'thông qua, đỗ' (通过考试, 申请通过了). 经过 = 'trải qua': nhấn mạnh một quá trình có thời gian rồi mới có kết quả (经过三年的努力, 经过讨论); 经过 còn là động từ 'đi ngang qua' một nơi (经过学校门口). 根据 = 'căn cứ vào, theo': phía sau là căn cứ, cơ sở để kết luận hay hành động (根据调查, 根据规定).",
+    "points": [
+      "通过 + phương tiện/cách thức/người: 通过电视, 通过这次活动.",
+      "经过 + quá trình có thời gian: 经过一年的学习, 经过反复讨论.",
+      "经过 + nơi chốn = đi ngang qua; 通过 + nơi chốn = đi xuyên qua (隧道、大门).",
+      "根据 + căn cứ: 根据天气预报, 根据规定, 根据你的情况.",
+      "通过 còn là động từ: 通过考试 (thi đỗ), 计划通过了 (được thông qua)."
+    ],
+    "mistakes": [
+      {"wrong": "根据他的帮助，我找到了工作。", "right": "通过他的帮助，我找到了工作。", "why": "'Sự giúp đỡ' là phương tiện, không phải căn cứ để kết luận → 通过 (hoặc 在他的帮助下)."},
+      {"wrong": "我每天上学都通过一个公园。", "right": "我每天上学都经过一个公园。", "why": "Đi ngang qua một nơi dùng 经过; 通过 là đi xuyên qua (cửa, đường hầm)."}
+    ],
+    "examples": [
+      {"zh": "通过这次旅行，我交了很多新朋友。", "vi": "Qua chuyến du lịch này, tôi kết được nhiều bạn mới."},
+      {"zh": "经过几次失败，他终于成功了。", "vi": "Trải qua mấy lần thất bại, anh ấy cuối cùng đã thành công."},
+      {"zh": "根据大家的意见，我们修改了计划。", "vi": "Căn cứ ý kiến của mọi người, chúng tôi đã sửa kế hoạch."},
+      {"zh": "回家的时候，我会经过一家书店。", "vi": "Lúc về nhà, tôi sẽ đi ngang qua một hiệu sách."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "每天上班我都要＿＿那家咖啡馆。", "opts": ["经过", "通过", "根据", "按照"], "a": 0, "vi": "Mỗi ngày đi làm tôi đều phải đi ngang qua quán cà phê đó.", "why": "Đi ngang qua một địa điểm → 经过. 通过 + nơi chốn là đi xuyên qua (隧道、大门); 根据, 按照 không đi với nơi chốn."},
+      {"t": "choose", "q": "＿＿网络，我们可以很快地了解世界各地的新闻。", "opts": ["通过", "经过", "根据", "关于"], "a": 0, "vi": "Thông qua mạng, chúng ta có thể nhanh chóng biết tin tức khắp nơi trên thế giới.", "why": "网络 là phương tiện → 通过. 经过 cần một quá trình; 根据 cần một căn cứ để kết luận; 关于 = 'về' (chủ đề)."},
+      {"t": "choose", "q": "＿＿天气预报，明天会下大雨。", "opts": ["根据", "通过", "经过", "由于"], "a": 0, "vi": "Theo dự báo thời tiết, ngày mai sẽ mưa to.", "why": "Dự báo thời tiết là căn cứ cho nhận định 'mai mưa' → 根据. 由于 chỉ nguyên nhân (dự báo không gây ra mưa); 通过, 经过 không hợp nghĩa."},
+      {"t": "choose", "q": "他的留学申请已经＿＿了，下个月就可以出发。", "opts": ["通过", "经过", "根据"], "a": 0, "vi": "Đơn xin du học của anh ấy đã được duyệt, tháng sau là có thể lên đường.", "why": "通过 làm động từ: 'được thông qua, được duyệt'. 经过, 根据 không có nghĩa này."},
+      {"t": "order", "parts": ["经过", "认真的", "调查，", "警察", "找到了小偷。"], "alt": ["警察经过认真的调查，找到了小偷。"], "vi": "Qua điều tra kỹ lưỡng, cảnh sát đã tìm ra tên trộm.", "why": "经过 + quá trình (调查) đứng đầu câu hoặc sau chủ ngữ 警察, sau đó là kết quả."},
+      {"t": "order", "parts": ["我们", "可以根据", "自己的情况", "选择", "课程。"], "vi": "Chúng ta có thể chọn khóa học căn cứ theo tình hình của bản thân.", "why": "可以 đứng trước cụm giới từ 根据…; cụm giới từ đứng trước động từ 选择."},
+      {"t": "pos", "q": "{A}这次{B}比赛，{C}我们{D}学到了很多东西。", "word": "通过", "a": 0, "vi": "Qua cuộc thi lần này, chúng tôi học được rất nhiều điều.", "why": "通过 + 这次比赛 (cách thức, dịp) làm trạng ngữ đầu câu, đứng trước cả cụm danh từ 这次比赛."},
+      {"t": "pos", "q": "小兔子{A}每天{B}上学{C}都要{D}一座小桥。", "word": "经过", "a": 3, "vi": "Thỏ con mỗi ngày đi học đều phải đi qua một cây cầu nhỏ.", "why": "经过 là động từ 'đi ngang qua', đứng sau 都要 và ngay trước nơi chốn 一座小桥."},
+      {"t": "error", "opts": ["根据老师的帮助，我通过了考试。", "根据调查，大部分学生喜欢上网课。", "经过反复讨论，公司改变了计划。", "他通过电子邮件通知了大家。"], "a": 0, "fix": "在老师的帮助下，我通过了考试。", "vi": "Nhờ sự giúp đỡ của thầy, tôi đã thi đỗ.", "why": "根据 cần một căn cứ (điều tra, quy định); 'sự giúp đỡ' không phải căn cứ. Nói 在…的帮助下 hoặc 通过老师的帮助."},
+      {"t": "error", "opts": ["这个办法是根据大家的意见改的。", "经过一年的学习，她能看懂中文报纸了。", "我每天坐公交车通过学校门口。", "我们通过这次活动交了很多朋友。"], "a": 2, "fix": "我每天坐公交车经过学校门口。", "vi": "Mỗi ngày tôi đi xe buýt ngang qua cổng trường.", "why": "Đi ngang qua một nơi → 经过; 通过 là đi xuyên qua."},
+      {"t": "trans", "vi": "Thông qua cuốn sách này, tôi hiểu thêm về văn hóa Trung Quốc.", "parts": ["通过", "这本书，", "我", "更了解", "中国文化了。"], "extra": ["经过", "根据"], "why": "Cuốn sách là phương tiện để hiểu → 通过. 经过 cần quá trình, 根据 cần căn cứ kết luận."},
+      {"t": "trans", "vi": "Căn cứ quy định của trường, học sinh không được hút thuốc trong lớp học.", "parts": ["根据", "学校的规定，", "学生", "不能在教室里", "抽烟。"], "extra": ["通过", "在教室里抽烟不能"], "why": "Quy định là căn cứ → 根据. Trạng ngữ nơi chốn 在教室里 đứng trước động từ, sau 不能."}
+    ]
+  },
+  {
+    "id": "j-suizhe-yanzhe",
+    "level": 5,
+    "cat": "Giới từ & trật tự từ",
+    "title": "随着 / 沿着 / 顺着 (cùng với, dọc theo, xuôi theo)",
+    "pattern": "随着 + sự thay đổi (发展、增长、变化…)，S + 越来越…/ thay đổi · 沿着 + con đường/bờ (路、河边、海边…) + V · 顺着 + hướng/dấu vết/âm thanh + V · 顺着 + người = chiều theo ý",
+    "explain": "随着 = 'cùng với, theo đà': phía sau là một sự thay đổi (经济的发展, 年龄的增长, 时间的推移), vế sau nói điều gì cũng thay đổi theo; thường đứng đầu câu. 沿着 = 'dọc theo': phía sau là một vật cụ thể có chiều dài như đường, sông, bờ biển. 顺着 = 'xuôi theo, lần theo': theo một hướng tự nhiên, dấu vết, âm thanh, manh mối (顺着声音找, 顺着线索查); 顺着 + người còn có nghĩa 'chiều theo ý ai'. Không dùng 沿着 với sự thay đổi trừu tượng, và không dùng 随着 với con đường.",
+    "points": [
+      "随着 + danh từ chỉ thay đổi (发展、提高、增长、变化), vế sau thường có 越来越 / 也.",
+      "沿着 + vật cụ thể có chiều dài: 沿着这条路, 沿着河边.",
+      "顺着 + hướng, âm thanh, dấu vết, manh mối: 顺着声音, 顺着线索.",
+      "顺着 + người = chiều theo: 别什么都顺着孩子."
+    ],
+    "mistakes": [
+      {"wrong": "沿着社会的发展，人们的观念也变了。", "right": "随着社会的发展，人们的观念也变了。", "why": "Sự thay đổi trừu tượng (发展) đi với 随着; 沿着 chỉ dùng với đường, bờ… cụ thể."},
+      {"wrong": "你随着这条街走，就能看到银行。", "right": "你沿着这条街走，就能看到银行。", "why": "Đi dọc một con đường → 沿着 (hoặc 顺着), không dùng 随着."}
+    ],
+    "examples": [
+      {"zh": "随着生活水平的提高，人们越来越重视健康。", "vi": "Cùng với mức sống được nâng cao, người ta ngày càng coi trọng sức khỏe."},
+      {"zh": "沿着这条河往下走，就是我的老家。", "vi": "Đi dọc theo con sông này xuống là quê tôi."},
+      {"zh": "他顺着脚印找到了那只迷路的小羊。", "vi": "Anh ấy lần theo dấu chân tìm được con cừu non bị lạc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿经济的发展，人们的生活越来越好了。", "opts": ["随着", "沿着", "顺着", "跟着"], "a": 0, "vi": "Cùng với sự phát triển kinh tế, đời sống người dân ngày càng tốt hơn.", "why": "Sau chỗ trống là sự thay đổi (发展), vế sau có 越来越 → 随着. 沿着, 顺着 cần đường/hướng cụ thể; 跟着 = đi theo ai."},
+      {"t": "choose", "q": "我们＿＿河边散散步吧。", "opts": ["沿着", "随着", "通过", "对着"], "a": 0, "vi": "Chúng ta đi dạo dọc bờ sông đi.", "why": "河边 là vật cụ thể có chiều dài, đi dọc theo → 沿着. 随着 dùng với sự thay đổi; 通过 là phương tiện; 对着 = hướng mặt về."},
+      {"t": "choose", "q": "小狗＿＿声音找到了躲在树后的小猫。", "opts": ["顺着", "随着", "沿着", "跟"], "a": 0, "vi": "Chó con lần theo tiếng kêu tìm được mèo con trốn sau gốc cây.", "why": "Lần theo âm thanh, dấu vết → 顺着. 沿着 cần vật cụ thể có chiều dài (đường, bờ), không đi với 声音; 随着 dùng với sự thay đổi."},
+      {"t": "choose", "q": "父母不能什么事都＿＿孩子，该说“不”的时候就要说。", "opts": ["顺着", "沿着", "随着"], "a": 0, "vi": "Cha mẹ không thể việc gì cũng chiều theo con, lúc cần nói 'không' thì phải nói.", "why": "顺着 + người = chiều theo ý người đó. 沿着, 随着 không có nghĩa này."},
+      {"t": "order", "parts": ["随着", "年龄的", "增长，", "他", "越来越", "懂事了。"], "alt": ["他随着年龄的增长，越来越懂事了。"], "vi": "Cùng với tuổi tác tăng lên, cậu ấy ngày càng hiểu chuyện.", "why": "随着 + sự thay đổi làm trạng ngữ, thường đứng đầu câu (cũng có thể sau chủ ngữ 他); vế sau dùng 越来越."},
+      {"t": "order", "parts": ["我们", "沿着", "这条小路", "一直", "往前走吧。"], "alt": ["我们一直沿着这条小路往前走吧。"], "vi": "Chúng ta cứ đi thẳng dọc theo con đường nhỏ này nhé.", "why": "沿着 + con đường đứng trước động từ 走; phó từ 一直 có thể đứng trước 沿着 hoặc trước 往前走."},
+      {"t": "pos", "q": "{A}天气{B}变冷，{C}来这里{D}旅游的人少了。", "word": "随着", "a": 0, "vi": "Theo đà thời tiết trở lạnh, người đến đây du lịch ít đi.", "why": "随着 đứng đầu câu, trước cụm chỉ thay đổi 天气变冷."},
+      {"t": "pos", "q": "眼泪{A}她的{B}脸{C}流了{D}下来。", "word": "顺着", "a": 0, "vi": "Nước mắt chảy xuống theo gò má cô ấy.", "why": "顺着 + đường đi tự nhiên (她的脸) đứng trước động từ 流; giới từ đứng trước cả cụm danh từ 她的脸."},
+      {"t": "error", "opts": ["我们沿着湖边跑了一圈。", "沿着科技的发展，手机越来越便宜了。", "随着时间一天天过去，他慢慢忘了那件事。", "顺着这条线索，警察找到了小偷。"], "a": 1, "fix": "随着科技的发展，手机越来越便宜了。", "vi": "Cùng với sự phát triển của khoa học công nghệ, điện thoại ngày càng rẻ.", "why": "Sự thay đổi trừu tượng (科技的发展) đi với 随着, không dùng 沿着."},
+      {"t": "error", "opts": ["随着天气变暖，花都开了。", "你别什么都顺着他。", "随着年龄增长，奶奶的记忆力越来越差。", "随着这条路走，就能看到车站。"], "a": 3, "fix": "沿着这条路走，就能看到车站。", "vi": "Đi dọc con đường này là thấy nhà ga.", "why": "Đi dọc con đường → 沿着 (hoặc 顺着); 随着 chỉ đi với sự thay đổi."},
+      {"t": "trans", "vi": "Cùng với sự phát triển của Internet, mua sắm trên mạng ngày càng phổ biến.", "parts": ["随着", "互联网的发展，", "网上购物", "越来越", "普遍了。"], "extra": ["沿着", "跟着"], "why": "Sự phát triển (发展) + vế sau 越来越 → 随着."},
+      {"t": "trans", "vi": "Họ đi bộ dọc theo bờ biển về khách sạn.", "parts": ["他们", "沿着", "海边", "走回了", "酒店。"], "extra": ["随着", "走在"], "why": "Đi dọc bờ biển (vật cụ thể có chiều dài) → 沿着 + 海边, đứng trước động từ 走."}
+    ]
+  },
+  {
+    "id": "j-chen-ping-kao",
+    "level": 5,
+    "cat": "Giới từ & trật tự từ",
+    "title": "趁 / 凭 / 靠 (nhân lúc, dựa vào, nhờ vào)",
+    "pattern": "趁 + thời cơ/lúc (热、年轻、周末、他不在…) + V · 凭 + năng lực/bằng chứng/giấy tờ + V (凭票入场, 凭什么…) · 靠 + người/nguồn sống + V (靠父母生活) · 靠在 + nơi (dựa vào)",
+    "explain": "趁 = 'nhân lúc, tranh thủ': phía sau là thời cơ, điều kiện thuận lợi đang có (趁热吃, 趁年轻, 趁他不在). 凭 = 'dựa vào, bằng': phía sau là năng lực, bằng chứng hay giấy tờ làm cơ sở (凭实力, 凭票入场, 凭什么说…? = dựa vào đâu mà nói). 靠 = 'dựa vào, nhờ vào': nhấn mạnh nguồn lực, chỗ dựa để sống hay làm việc (靠父母生活, 靠旅游业); 靠 còn là động từ 'tựa vào' (靠在墙上). 凭 và 靠 đều dùng được với 自己的努力, nhưng 'vé, giấy tờ, bằng chứng' chỉ đi với 凭, còn 'sống nhờ ai' chỉ đi với 靠.",
+    "points": [
+      "趁 + lúc/điều kiện đang có: 趁热, 趁年轻, 趁大家都在.",
+      "凭 + giấy tờ, bằng chứng, năng lực: 凭票, 凭学生证, 凭实力; 凭什么 = dựa vào đâu (chất vấn).",
+      "靠 + chỗ dựa, nguồn sống: 靠父母, 靠打工生活, 主要靠旅游业.",
+      "靠 còn là động từ 'tựa vào': 靠在墙上, 靠窗的座位."
+    ],
+    "mistakes": [
+      {"wrong": "请大家靠票入场。", "right": "请大家凭票入场。", "why": "Vé, giấy tờ, bằng chứng làm cơ sở → 凭."},
+      {"wrong": "你趁什么说我错了？", "right": "你凭什么说我错了？", "why": "Câu chất vấn 'dựa vào đâu mà…' cố định là 凭什么."}
+    ],
+    "examples": [
+      {"zh": "趁现在不忙，我们去喝杯咖啡吧。", "vi": "Nhân lúc bây giờ không bận, chúng ta đi uống ly cà phê đi."},
+      {"zh": "他凭一张老照片找到了失散多年的哥哥。", "vi": "Anh ấy dựa vào một tấm ảnh cũ tìm được người anh thất lạc nhiều năm."},
+      {"zh": "这个村子的人主要靠种茶生活。", "vi": "Người trong làng này chủ yếu sống nhờ trồng chè."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "饺子＿＿热吃吧，凉了就不好吃了。", "opts": ["趁", "凭", "靠", "当"], "a": 0, "vi": "Sủi cảo ăn lúc còn nóng đi, nguội rồi sẽ không ngon.", "why": "Nhân lúc còn nóng (thời cơ đang có) → 趁热. 凭, 靠 = dựa vào; 当 cần 当…的时候."},
+      {"t": "choose", "q": "各位观众请＿＿票入场。", "opts": ["凭", "靠", "趁", "按"], "a": 0, "vi": "Mời quý khán giả vào cửa theo vé.", "why": "Vé là giấy tờ làm cơ sở → 凭票入场 (cụm cố định). 靠 là sống nhờ, dựa dẫm; 趁 là nhân lúc; 按 không đi với 票 như vậy."},
+      {"t": "choose", "q": "他已经三十岁了，还在＿＿父母生活。", "opts": ["靠", "凭", "趁", "对"], "a": 0, "vi": "Anh ta đã ba mươi tuổi rồi mà vẫn sống nhờ bố mẹ.", "why": "Sống nhờ ai (chỗ dựa, nguồn sống) → 靠. 凭 dùng với năng lực, giấy tờ; 趁 là nhân lúc."},
+      {"t": "choose", "q": "你＿＿什么说是我拿了你的书？", "opts": ["凭", "趁", "靠"], "a": 0, "vi": "Bạn dựa vào đâu mà nói là tôi lấy sách của bạn?", "why": "Hỏi bằng chứng 'dựa vào đâu mà…' → 凭什么 (cụm cố định). 趁什么, 靠什么说 không dùng."},
+      {"t": "order", "parts": ["我们", "趁", "周末", "去", "看看", "奶奶吧。"], "alt": ["趁周末我们去看看奶奶吧。"], "vi": "Chúng ta tranh thủ cuối tuần đi thăm bà đi.", "why": "趁 + thời cơ (周末) đứng trước động từ 去; cụm 趁周末 có thể đứng đầu câu hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["他", "完全", "是", "靠自己的", "努力", "成功的。"], "alt": ["他是完全靠自己的努力成功的。"], "vi": "Anh ấy hoàn toàn nhờ nỗ lực của bản thân mà thành công.", "why": "是…的 nhấn mạnh cách thức: 是 + 靠自己的努力 + 成功的; 完全 có thể đứng trước 是 hoặc trước 靠."},
+      {"t": "pos", "q": "弟弟{A}妈妈不注意，{B}偷偷{C}吃了{D}一块巧克力。", "word": "趁", "a": 0, "vi": "Em trai nhân lúc mẹ không để ý, lén ăn một miếng sô-cô-la.", "why": "趁 đứng sau chủ ngữ 弟弟, trước điều kiện thuận lợi 妈妈不注意."},
+      {"t": "pos", "q": "我姐姐{A}一口流利的汉语，{B}找到了{C}一份{D}翻译工作。", "word": "凭", "a": 0, "vi": "Chị tôi nhờ vốn tiếng Trung lưu loát mà tìm được một công việc phiên dịch.", "why": "凭 + năng lực (一口流利的汉语) đứng sau chủ ngữ 我姐姐, trước cụm danh từ chỉ năng lực."},
+      {"t": "error", "opts": ["这次比赛他是趁实力赢的。", "趁商店打折，我买了一件大衣。", "这个城市主要靠旅游业发展经济。", "请凭学生证借书。"], "a": 0, "fix": "这次比赛他是凭实力赢的。", "vi": "Trận đấu lần này anh ấy thắng bằng thực lực.", "why": "Thực lực là năng lực làm cơ sở → 凭实力; 趁 chỉ dùng với thời cơ, lúc thuận lợi."},
+      {"t": "error", "opts": ["趁大家都在，我宣布一个好消息。", "凭你的成绩，一定能考上好大学。", "他累得凭在墙上睡着了。", "我们不能什么事都靠别人。"], "a": 2, "fix": "他累得靠在墙上睡着了。", "vi": "Anh ấy mệt đến nỗi tựa vào tường ngủ thiếp đi.", "why": "Tựa người vào vật → động từ 靠 (靠在墙上); 凭 không có nghĩa này."},
+      {"t": "trans", "vi": "Nhân lúc trời còn chưa mưa, chúng ta mau về nhà thôi.", "parts": ["趁", "还没下雨，", "我们", "快回家吧。"], "extra": ["凭", "靠"], "why": "Nhân lúc điều kiện còn thuận lợi → 趁."},
+      {"t": "trans", "vi": "Anh ấy sống bằng nghề viết sách.", "parts": ["他", "靠", "写书", "生活。"], "extra": ["趁", "生活靠"], "why": "Nguồn sống → 靠 + việc làm + 生活; cụm giới từ đứng trước động từ 生活, không đặt sau như tiếng Việt."}
+    ]
+  }
+]

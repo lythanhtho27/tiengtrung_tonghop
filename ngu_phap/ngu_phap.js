@@ -17,6 +17,8 @@
     const TNAME = { choose: "Chọn từ điền", order: "Sắp xếp câu", pos: "Chọn vị trí đặt từ", error: "Tìm câu sai", trans: "Dịch ghép câu" };
     const DEF_SET = { speak: true, py: true, n: 12, lv: 0, cat: "", weak: false };
     const $ = id => document.getElementById(id);
+    const FROM_HN = new URLSearchParams(location.search).get("from") === "hom_nay";     // mở từ Buổi học hôm nay
+    const HN_URL = "../hom_nay/hom_nay.html";
     const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 
@@ -99,8 +101,9 @@
         document.body.dataset.view = v;
         window.scrollTo(0, 0);
     }
+    if (FROM_HN) { $("btn-back").href = HN_URL; $("btn-back").title = "Về Buổi học hôm nay"; }
     $("btn-back").addEventListener("click", e => {
-        if (document.body.dataset.view === "home") return;           // về trang chủ
+        if (document.body.dataset.view === "home" || (FROM_HN && document.body.dataset.view !== "quiz")) return;   // về trang chủ / Buổi học hôm nay
         e.preventDefault();
         if (document.body.dataset.view === "quiz") { exitQuiz(); return; }
         renderHome();
@@ -109,7 +112,8 @@
     // ================================================================ Trang chính
     function renderHome() {
         show("home");
-        if (location.search) history.replaceState(null, "", location.pathname);
+        const q0 = FROM_HN ? "?from=hom_nay" : "";
+        if (location.search !== q0) history.replaceState(null, "", location.pathname + q0);
         const now = Date.now();
         const due = PTS.filter(p => S.pts[p.id] && S.pts[p.id].due <= now);
         const fresh = PTS.filter(p => !S.pts[p.id]);
@@ -249,7 +253,7 @@
             const items = (st.dataset.start === "wrong" ? wrongs : p.ex).map(ex => ({ p, e: ex }));
             startQuiz(shuffle(items), { title: p.title, point: p });
         };
-        history.replaceState(null, "", "?p=" + encodeURIComponent(p.id));
+        history.replaceState(null, "", "?p=" + encodeURIComponent(p.id) + (FROM_HN ? "&from=hom_nay" : ""));
     }
 
     // ================================================================ Chọn câu cho buổi luyện
@@ -280,8 +284,8 @@
         if (out.length < n) fresh.slice(2).forEach(p => add(p, 4));
         return shuffle(out);
     }
-    function startToday() {
-        const items = buildToday(+S.settings.n || 12);
+    function startToday(nOverride) {
+        const items = buildToday(nOverride || +S.settings.n || 12);
         if (!items.length) { toast("Chưa có câu nào để luyện."); return; }
         startQuiz(items, { title: "Luyện hôm nay", today: true });
     }
@@ -502,9 +506,11 @@
                 <div class="big">${pct}%</div>
                 <p>Đúng <b>${ok}/${n}</b> câu ở lần trả lời đầu${pct >= 90 ? " · Xuất sắc! 🎉" : pct >= 70 ? " · Khá tốt 👍" : " · Đọc lại lý thuyết rồi luyện thêm nhé 💪"}</p>
                 <div class="q-actions">
-                    <button class="btn btn-primary" type="button" data-again>Luyện tiếp</button>
+                    ${FROM_HN ? `<a class="btn btn-primary" href="${HN_URL}">← Về Buổi học hôm nay</a>` : ""}
+                    <button class="btn ${FROM_HN ? "" : "btn-primary"}" type="button" data-again>Luyện tiếp</button>
                     <button class="btn" type="button" data-home>Về danh sách</button>
                 </div>
+                ${FROM_HN ? `<p class="muted small">Hôm nay đã làm ${(S.days[dayKey()] || {}).n || 0} câu ngữ pháp.</p>` : ""}
             </div>
             <div class="card"><h2>Theo điểm ngữ pháp</h2><div class="res-list">${rows.sort((a, b) => a.ok / a.n - b.ok / b.n).map(o => {
                 const c = S.pts[o.p.id];
@@ -525,7 +531,7 @@
     const qs = new URLSearchParams(location.search);
     summary();
     if (qs.get("p") && BY.has(qs.get("p"))) renderPoint(BY.get(qs.get("p")));
-    else if (qs.get("today") === "1" && PTS.length) { renderHome(); startToday(); }
+    else if (qs.get("today") === "1" && PTS.length) { renderHome(); startToday(Math.min(40, +qs.get("n") || 0)); }
     else renderHome();
 
     window.__NP = { state: () => S, quiz: () => Q, buildToday, startQuiz, startToday, startByType, answer, renderPoint, renderHome, schedule, pStat, ik };

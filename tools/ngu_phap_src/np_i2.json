@@ -1,0 +1,152 @@
+[
+  {
+    "id": "i-xinghao-duokui",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "幸亏 / 幸好 / 多亏 (may mà, nhờ có)",
+    "pattern": "幸亏/幸好 + (S) + V…，不然/要不然/否则… · 幸亏/幸好…，S + 才… · 多亏 + (了) + danh từ / người，(S + 才)… · 这次多亏了你",
+    "explain": "幸亏 và 幸好 nghĩa như nhau: 'may mà', là phó từ, theo sau là cả một vế câu (幸亏你提醒我). Vế sau thường có 不然/要不然/否则 (nếu không thì…) hoặc 才 (mới…). 多亏 = 'nhờ có, may nhờ', ngoài cách dùng như 幸亏 còn có thể làm động từ, đi thẳng với danh từ hoặc người: 多亏了你, 多亏大家的帮助 — ý biết ơn ai đó. 幸亏/幸好 KHÔNG đi thẳng với danh từ và không thêm 了.",
+    "points": [
+      "幸亏/幸好 + vế câu, vế sau: 不然/要不然/否则… hoặc S + 才….",
+      "多亏 (了) + người / danh từ: nhờ có… (多亏了你, 多亏老师的帮助).",
+      "Không nói 幸亏了你, 幸亏大家的帮助 (幸亏 cần cả vế câu: 幸亏有大家帮忙).",
+      "幸亏 có thể đứng trước hoặc sau chủ ngữ: 幸亏我带了伞 / 我幸亏带了伞."
+    ],
+    "mistakes": [
+      {"wrong": "幸亏了你，我才没迟到。", "right": "多亏了你，我才没迟到。", "why": "幸亏 là phó từ, không mang 了 và không đi thẳng với người. 'Nhờ có bạn' = 多亏了你."},
+      {"wrong": "幸亏医生的帮助，我很快就好了。", "right": "多亏医生的帮助，我很快就好了。", "why": "Sau 幸亏 phải là một vế câu (幸亏医生帮了我); đi thẳng với danh từ thì dùng 多亏."}
+    ],
+    "examples": [
+      {"zh": "幸亏你告诉我，不然我就白跑一趟了。", "vi": "May mà bạn bảo tôi, không thì tôi đã đi một chuyến uổng công rồi."},
+      {"zh": "幸好路上不堵车，我们才按时到了。", "vi": "May mà trên đường không kẹt xe, chúng tôi mới đến đúng giờ."},
+      {"zh": "这次能成功，多亏了大家。", "vi": "Lần này thành công được là nhờ có mọi người."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这次＿＿了你，要不然我一定会迷路。", "opts": ["多亏", "幸亏", "幸好"], "a": 0, "vi": "Lần này may nhờ có bạn, không thì tôi chắc chắn đã lạc đường.", "why": "Đi thẳng với người (你) và có 了 → 多亏了. 幸亏, 幸好 là phó từ, cần cả vế câu, không nói 幸亏了你."},
+      {"t": "choose", "q": "幸亏你提醒我，＿＿我就忘了带护照了。", "opts": ["不然", "所以", "因此", "但是"], "a": 0, "vi": "May mà bạn nhắc tôi, không thì tôi đã quên mang hộ chiếu rồi.", "why": "幸亏…，不然… = may mà…, nếu không thì… (nói hậu quả nếu không có điều may đó). 所以, 因此, 但是 sai logic."},
+      {"t": "choose", "q": "＿＿我们早出发了一个小时，才没误了飞机。", "opts": ["幸好", "难怪", "虽然"], "a": 0, "vi": "May mà chúng tôi xuất phát sớm một tiếng, mới không lỡ chuyến bay.", "why": "幸好…，才… = may mà… mới…. 难怪 (thảo nào) và 虽然 (tuy) không đi với 才 như vậy."},
+      {"t": "choose", "q": "＿＿大家的帮助，我们才按时完成了任务。", "opts": ["多亏", "幸好", "只要"], "a": 0, "vi": "Nhờ có sự giúp đỡ của mọi người, chúng tôi mới hoàn thành nhiệm vụ đúng hạn.", "why": "Đi thẳng với cụm danh từ (大家的帮助) → 多亏. 幸好 cần cả vế câu; 只要 phải đi với 就."},
+      {"t": "order", "parts": ["幸亏", "带了", "雨伞，", "不然", "我就", "被淋湿了。"], "vi": "May mà mang ô, không thì tôi đã bị ướt rồi.", "why": "幸亏 + vế câu (带了雨伞)，不然 + hậu quả; 就 đứng sau chủ ngữ 我."},
+      {"t": "order", "parts": ["多亏了", "小狐狸", "的提醒，", "我们", "才找到了", "回家的路。"], "alt": ["我们多亏了小狐狸的提醒，才找到了回家的路。"], "vi": "Nhờ có cáo con nhắc, chúng tôi mới tìm được đường về nhà.", "why": "多亏了 + danh từ (小狐狸的提醒)，S + 才…; 多亏 có thể đứng trước hoặc sau chủ ngữ."},
+      {"t": "pos", "q": "这件事能办成，{A}全{B}了{C}你的{D}帮忙。", "word": "多亏", "a": 1, "vi": "Việc này làm được, hoàn toàn nhờ có bạn giúp.", "why": "全 (hoàn toàn) đứng trước động từ 多亏; 了 đứng ngay sau 多亏: 全多亏了你的帮忙."},
+      {"t": "pos", "q": "{A}你{B}提醒，{C}我{D}才没忘。", "word": "幸亏", "a": 0, "vi": "May mà bạn nhắc, tôi mới không quên.", "why": "幸亏 đứng đầu vế câu 'bạn nhắc' (幸亏你提醒); vế sau dùng S + 才…, không đặt 幸亏 trước 才."},
+      {"t": "error", "opts": ["幸亏了你，我才没迷路。", "多亏你的帮助，我们才赢了比赛。", "幸亏你来了，不然我真不知道怎么办。", "幸好雨停了，我们可以出去玩了。"], "a": 0, "fix": "多亏了你，我才没迷路。", "vi": "Nhờ có bạn, tôi mới không bị lạc.", "why": "幸亏 là phó từ, không mang 了 và không đi thẳng với người; 'nhờ có bạn' = 多亏了你."},
+      {"t": "error", "opts": ["幸好我带了钥匙，不然就进不去了。", "多亏了这位司机，我们才没迟到。", "我们幸亏了早到，才买到票。", "幸亏你提醒了我。"], "a": 2, "fix": "幸亏我们早到，才买到票。", "vi": "May mà chúng tôi đến sớm, mới mua được vé.", "why": "幸亏 không mang 了; theo sau nó là cả vế câu: 幸亏我们早到."},
+      {"t": "trans", "vi": "May mà tôi đã ghi lại số điện thoại của cô ấy, không thì đã không liên lạc được với cô ấy rồi.", "parts": ["幸亏", "我", "记下了", "她的电话号码，", "不然", "就联系不上她了。"], "alt": ["我幸亏记下了她的电话号码，不然就联系不上她了。"], "extra": ["所以", "联系不了上"], "why": "幸亏…，不然… = may mà…, nếu không thì…. 'Không liên lạc được' là 联系不上 (bổ ngữ khả năng)."},
+      {"t": "trans", "vi": "Nhờ có sự giúp đỡ của cô giáo, tôi mới thi đỗ.", "parts": ["多亏了", "老师的帮助，", "我", "才", "考上了。"], "alt": ["我多亏了老师的帮助，才考上了。"], "extra": ["幸亏了", "就"], "why": "Đi thẳng với danh từ (老师的帮助) → 多亏了; vế sau dùng 才 (mới), không dùng 就."}
+    ]
+  },
+  {
+    "id": "i-haoburongyi-zongsuan",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "好不容易 / 好容易 / 总算 (khó khăn lắm mới, cuối cùng cũng)",
+    "pattern": "S + 好不容易/好容易 + (才) + V… (khó khăn lắm mới) · …真是好不容易 (vị ngữ: thật không dễ) · S + 总算 + V + 了 (cuối cùng cũng) · 总算 + 还… (tạm coi là)",
+    "explain": "Đặc biệt: 好不容易 và 好容易 khi đứng trước động từ có nghĩa GIỐNG NHAU: 'khó khăn lắm mới…', thường đi với 才 (好不容易才买到票). Chữ 不 ở đây không mang nghĩa phủ định! Nhưng khi làm vị ngữ (cuối câu) thì khác: 真是好不容易 = 'thật không dễ', còn 好容易 = 'rất dễ'. 总算 = 'cuối cùng cũng' (sau khi chờ đợi, cố gắng), không đi với 才; 总算 còn có nghĩa 'tạm coi là' (总算还不错).",
+    "points": [
+      "好不容易 = 好容易 (trước động từ): khó khăn lắm mới…, hay đi với 才.",
+      "Làm vị ngữ: 好不容易 = không dễ; 好容易 = rất dễ (nghĩa ngược!).",
+      "总算 + V + 了: cuối cùng cũng; không nói 总算才.",
+      "Không thêm 很 trước 好不容易 (好 đã là 'rất')."
+    ],
+    "mistakes": [
+      {"wrong": "我总算才找到了工作。", "right": "我好不容易才找到了工作。", "why": "总算 không đi với 才. Muốn dùng 才 thì dùng 好不容易/好容易; hoặc nói 我总算找到工作了."},
+      {"wrong": "我们很好不容易才到了山顶。", "right": "我们好不容易才到了山顶。", "why": "好不容易 đã có 好 (rất), không thêm 很."},
+      {"wrong": "学好一门外语真是好容易啊！", "right": "学好一门外语真是好不容易啊！", "why": "Làm vị ngữ, 好容易 nghĩa là 'rất dễ'; muốn nói 'thật không dễ' phải dùng 好不容易."}
+    ],
+    "examples": [
+      {"zh": "我好不容易才把这本书看完。", "vi": "Tôi khó khăn lắm mới đọc xong cuốn sách này."},
+      {"zh": "下了三天雨，今天总算晴了。", "vi": "Mưa ba ngày, hôm nay cuối cùng cũng nắng."},
+      {"zh": "这次比赛虽然没拿第一，但总算还不错。", "vi": "Cuộc thi lần này tuy không giành giải nhất nhưng cũng tạm coi là khá."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我们找了一个多小时，＿＿才找到那家饭馆。", "opts": ["好不容易", "总算", "终于"], "a": 0, "vi": "Chúng tôi tìm hơn một tiếng, khó khăn lắm mới tìm thấy quán ăn đó.", "why": "Có 才 → dùng 好不容易 (…才…). 总算, 终于 đã mang nghĩa 'cuối cùng', không đi với 才."},
+      {"t": "choose", "q": "这次考试虽然不是第一名，但＿＿还不错。", "opts": ["总算", "好不容易", "好容易"], "a": 0, "vi": "Kỳ thi lần này tuy không đứng nhất nhưng cũng tạm coi là khá.", "why": "总算 + 还… = tạm coi là…. 好不容易, 好容易 cần một động từ chỉ việc làm được, không đi với 还不错."},
+      {"t": "choose", "q": "能考上北京大学，真是＿＿啊！", "opts": ["好不容易", "好容易", "总算"], "a": 0, "vi": "Thi đỗ được Đại học Bắc Kinh, thật không dễ chút nào!", "why": "Làm vị ngữ, 好不容易 = 'thật không dễ'; 好容易 đứng cuối câu lại có nghĩa 'rất dễ' (ngược nghĩa). 总算 là phó từ, không làm vị ngữ."},
+      {"t": "choose", "q": "＿＿等到周末，没想到又要加班。", "opts": ["好容易", "很容易", "不容易"], "a": 0, "vi": "Khó khăn lắm mới đợi được đến cuối tuần, không ngờ lại phải tăng ca.", "why": "Trước động từ, 好容易 = 好不容易: khó khăn lắm mới…. 很容易 (rất dễ) sai nghĩa; 不容易 không dùng làm trạng ngữ như vậy."},
+      {"t": "order", "parts": ["我", "好不容易", "才", "买到了", "这张票。"], "vi": "Tôi khó khăn lắm mới mua được tấm vé này.", "why": "S + 好不容易 + 才 + V: khó khăn lắm mới…; 好不容易 đứng trước 才."},
+      {"t": "order", "parts": ["经过", "三天的努力，", "问题", "总算", "解决了。"], "alt": ["问题经过三天的努力，总算解决了。"], "vi": "Sau ba ngày nỗ lực, vấn đề cuối cùng cũng được giải quyết.", "why": "总算 đứng sau chủ ngữ 问题, trước động từ 解决了; 经过… là trạng ngữ, thường đứng đầu câu."},
+      {"t": "pos", "q": "雨下了一个星期，今天{A}停{B}了，我们{C}去{D}公园玩吧。", "word": "总算", "a": 0, "vi": "Mưa cả tuần, hôm nay cuối cùng cũng tạnh, chúng ta đi công viên chơi đi.", "why": "总算 + V + 了: cuối cùng cũng tạnh. Câu rủ rê với 吧 không dùng 总算."},
+      {"t": "pos", "q": "他{A}考了三次，{B}才{C}拿到{D}驾照。", "word": "好不容易", "a": 1, "vi": "Anh ấy thi ba lần, khó khăn lắm mới lấy được bằng lái.", "why": "好不容易 đứng ngay trước 才: 好不容易才拿到 = khó khăn lắm mới lấy được."},
+      {"t": "error", "opts": ["我好不容易才找到这本书。", "我好容易才找到这本书。", "我总算才找到这本书。", "等了半天，车总算来了。"], "a": 2, "fix": "我总算找到了这本书。", "vi": "Cuối cùng tôi cũng tìm được cuốn sách này.", "why": "总算 (cuối cùng cũng) không đi với 才; muốn dùng 才 thì dùng 好不容易/好容易."},
+      {"t": "error", "opts": ["这次比赛，我们很好不容易才赢了。", "他好容易才睡着，别吵醒他。", "工作总算找到了，我可以放心了。", "一个人在国外生活，真是好不容易。"], "a": 0, "fix": "这次比赛，我们好不容易才赢了。", "vi": "Trận đấu lần này, chúng tôi khó khăn lắm mới thắng.", "why": "好不容易 đã có 好 (rất), không thêm 很 phía trước."},
+      {"t": "trans", "vi": "Tôi khó khăn lắm mới làm cho bố mẹ đồng ý.", "parts": ["我", "好不容易", "才", "让爸爸妈妈", "同意了。"], "extra": ["很容易", "不"], "why": "'Khó khăn lắm mới…' = 好不容易 + 才 + V. Chữ 不 trong 好不容易 không phủ định, đừng thêm 不 vào động từ."},
+      {"t": "trans", "vi": "Đợi cả buổi, cuối cùng anh ấy cũng đến.", "parts": ["等了半天，", "他", "总算", "来了。"], "extra": ["才", "刚"], "why": "'Cuối cùng cũng' = 总算 + V + 了; 总算 không đi với 才."}
+    ]
+  },
+  {
+    "id": "i-jinliang-jinkuai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "尽量 / 尽快 / 尽力 (cố gắng, càng sớm càng tốt, hết sức)",
+    "pattern": "S + 尽量 + V / 多·少·早… + V (cố gắng hết mức có thể) · S + 尽快 + V (càng nhanh càng tốt) · S + 尽力 (+ 了 / 的) · 尽力 + V (dốc hết sức)",
+    "explain": "尽量 (jǐnliàng) là phó từ = 'cố gắng trong khả năng', đứng trước động từ hoặc trước 多/少/早/不 + V (尽量少吃糖, 尽量不迟到). 尽快 = 'càng nhanh càng tốt', đứng trước động từ, hay dùng trong yêu cầu, hứa hẹn (请尽快回复). 尽力 là động từ = 'dốc hết sức', đứng một mình làm vị ngữ được (我已经尽力了, 我会尽力的), cũng có thể đứng trước động từ khác (尽力帮助). Không nói 我已经尽量了.",
+    "points": [
+      "尽量 + 多/少/早/不 + V: cố gắng… (尽量少用手机).",
+      "尽快 + V: càng sớm càng tốt (尽快完成).",
+      "尽力 là động từ: 我尽力了, 我会尽力的; không nói 我尽量了.",
+      "Đừng dịch 'cố gắng nhanh' thành 尽量快 khi có thể nói gọn 尽快."
+    ],
+    "mistakes": [
+      {"wrong": "我已经尽量了，结果还是不好。", "right": "我已经尽力了，结果还是不好。", "why": "尽量 là phó từ, phải có động từ theo sau; muốn nói 'đã cố hết sức rồi' dùng động từ 尽力了."},
+      {"wrong": "请尽力少吃油的东西。", "right": "请尽量少吃油的东西。", "why": "Trước 少/多/早 + V dùng 尽量 (cố gắng hạn chế, trong khả năng), không dùng 尽力."}
+    ],
+    "examples": [
+      {"zh": "这件事我会尽力的，但是不能保证成功。", "vi": "Việc này tôi sẽ cố hết sức, nhưng không thể đảm bảo thành công."},
+      {"zh": "出门在外，尽量别一个人走夜路。", "vi": "Ra ngoài xa nhà, cố gắng đừng đi đường đêm một mình."},
+      {"zh": "收到通知后，请尽快到办公室报名。", "vi": "Sau khi nhận được thông báo, hãy đến văn phòng đăng ký càng sớm càng tốt."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "上课的时候，请大家＿＿少用手机。", "opts": ["尽量", "尽快", "尽力"], "a": 0, "vi": "Trong giờ học, mọi người hãy cố gắng hạn chế dùng điện thoại.", "why": "尽量 + 少 + V: cố gắng ít…. 尽快少 (càng nhanh càng ít) vô nghĩa; 尽力 không đứng trước 少 + V."},
+      {"t": "choose", "q": "收到邮件后，请＿＿回复我们。", "opts": ["尽快", "尽力", "连忙"], "a": 0, "vi": "Sau khi nhận email, xin hãy trả lời chúng tôi càng sớm càng tốt.", "why": "Yêu cầu làm nhanh → 尽快 + V. 尽力回复 (dốc sức trả lời) không hợp; 连忙 không dùng trong câu yêu cầu."},
+      {"t": "choose", "q": "比赛输了没关系，我们已经＿＿了。", "opts": ["尽力", "尽量", "尽快"], "a": 0, "vi": "Thua trận không sao, chúng ta đã cố hết sức rồi.", "why": "尽力 là động từ, làm vị ngữ được: 已经尽力了. 尽量, 尽快 là phó từ, cần động từ theo sau."},
+      {"t": "choose", "q": "明天的会很重要，你＿＿早点儿来。", "opts": ["尽量", "尽力", "尽快"], "a": 0, "vi": "Cuộc họp ngày mai rất quan trọng, bạn cố gắng đến sớm một chút.", "why": "尽量 + 早点儿 + V. 尽快 đã có nghĩa 'sớm', ghép với 早点儿 thành thừa; 尽力 không đứng trước 早点儿."},
+      {"t": "order", "parts": ["我们", "会", "尽快", "把结果", "告诉您的。"], "vi": "Chúng tôi sẽ báo kết quả cho ông/bà sớm nhất có thể.", "why": "Phó từ 尽快 đứng sau động từ năng nguyện 会 và trước cụm 把: 会尽快把…."},
+      {"t": "order", "parts": ["医生", "让", "他", "尽量", "少喝酒。"], "vi": "Bác sĩ bảo anh ấy cố gắng uống ít rượu.", "why": "Câu kiêm ngữ 让 + 他 + V; 尽量 đứng trước 少喝酒."},
+      {"t": "pos", "q": "这件事{A}我{B}会{C}帮你{D}的。", "word": "尽力", "a": 2, "vi": "Việc này tôi sẽ dốc sức giúp bạn.", "why": "尽力 đứng sau động từ năng nguyện 会, trước động từ chính 帮: 会尽力帮你的."},
+      {"t": "pos", "q": "为了健康，你{A}应该{B}多{C}运动{D}。", "word": "尽量", "a": 1, "vi": "Vì sức khỏe, bạn nên cố gắng vận động nhiều.", "why": "尽量 đứng sau 应该, ngay trước 多 + V: 应该尽量多运动."},
+      {"t": "error", "opts": ["我已经尽量了，可是还是没做完。", "我会尽力帮你的。", "请你尽快回电话。", "我尽量早点儿回来。"], "a": 0, "fix": "我已经尽力了，可是还是没做完。", "vi": "Tôi đã cố hết sức rồi, nhưng vẫn chưa làm xong.", "why": "尽量 là phó từ, không đứng cuối làm vị ngữ; 'đã cố hết sức' = 已经尽力了."},
+      {"t": "error", "opts": ["老师让我们尽快交作业。", "他尽力完成了任务。", "请尽力少吃甜的东西。", "我们尽量不麻烦别人。"], "a": 2, "fix": "请尽量少吃甜的东西。", "vi": "Hãy cố gắng ăn ít đồ ngọt.", "why": "Trước 少 + V dùng 尽量 (cố gắng hạn chế), không dùng 尽力."},
+      {"t": "trans", "vi": "Cửa hàng sẽ giao đồ đến nhà bạn càng sớm càng tốt.", "parts": ["商店", "会", "尽快", "把东西", "送到你家。"], "alt": ["商店会把东西尽快送到你家。"], "extra": ["尽力了", "越快越"], "why": "'Càng sớm càng tốt' = 尽快, đứng trước động từ hoặc trước cụm 把. 尽力了 là vị ngữ hoàn chỉnh, không chen vào giữa câu."},
+      {"t": "trans", "vi": "Tôi đã cố hết sức rồi.", "parts": ["我", "已经", "尽力", "了。"], "extra": ["尽量", "很"], "why": "尽力 là động từ, đứng cuối câu với 了 được; 尽量 là phó từ, phải có động từ theo sau."}
+    ]
+  },
+  {
+    "id": "i-mingming-que",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "明明 / 却 / 倒 (rõ ràng là / nhưng lại / lại)",
+    "pattern": "S + 明明 + V/Adj，(S) + 却/还/为什么… (rõ ràng là… mà lại…) · Vế 1，S + 却 + V (nhưng lại) · S + 倒 + V/Adj (lại, trái với dự đoán) · S + 倒是 + Adj，就是/可是… (… thì có…, nhưng…)",
+    "explain": "明明 = 'rõ ràng là', nêu một sự thật hiển nhiên, vế sau nói điều trái với sự thật đó, thường mang giọng trách, bất mãn (明明是你错了，你还不承认). 却 = 'nhưng lại', là phó từ nên phải đứng SAU chủ ngữ (他却没来), khác với 但是/可是 là liên từ đứng trước chủ ngữ. 倒 = 'lại' (kết quả ngược với điều mong đợi), cũng đứng sau chủ ngữ; 倒是…，就是/可是… = 'thì cũng… nhưng…' (nhượng bộ một ý rồi nêu điểm chưa tốt).",
+    "points": [
+      "明明 + sự thật, vế sau trái ngược (thường kèm 却/还/为什么).",
+      "却, 倒 là phó từ: đứng sau chủ ngữ. Không nói 却他 / 倒他.",
+      "但是/可是 đứng trước chủ ngữ; có thể kết hợp: 但是他却….",
+      "倒是 + Adj，就是…: … thì có… nhưng… (样子倒是好看，就是贵)."
+    ],
+    "mistakes": [
+      {"wrong": "大家都来了，却他没来。", "right": "大家都来了，他却没来。", "why": "却 là phó từ, phải đứng sau chủ ngữ 他. Muốn đặt trước chủ ngữ thì dùng liên từ 可是/但是."},
+      {"wrong": "我以为他会生气，倒他笑了。", "right": "我以为他会生气，他倒笑了。", "why": "倒 cũng là phó từ, đứng sau chủ ngữ."}
+    ],
+    "examples": [
+      {"zh": "他明明听见了，却装作没听见。", "vi": "Rõ ràng anh ta nghe thấy rồi, lại giả vờ không nghe thấy."},
+      {"zh": "已经十二月了，天气却一点儿也不冷。", "vi": "Đã tháng Mười Hai rồi mà thời tiết lại chẳng lạnh chút nào."},
+      {"zh": "没想到弟弟倒比哥哥高。", "vi": "Không ngờ em trai lại cao hơn anh trai."},
+      {"zh": "这个房子大倒是大，就是离公司太远了。", "vi": "Căn nhà này rộng thì có rộng, chỉ là cách công ty xa quá."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他＿＿知道这件事，却说不知道。", "opts": ["明明", "难怪", "总算"], "a": 0, "vi": "Rõ ràng anh ta biết chuyện này, lại nói là không biết.", "why": "明明 + sự thật (biết), vế sau 却 + điều trái ngược (nói không biết). 难怪 (thảo nào), 总算 (cuối cùng cũng) sai nghĩa."},
+      {"t": "choose", "q": "大家都到了，＿＿小王还没来。", "opts": ["可是", "却", "倒"], "a": 0, "vi": "Mọi người đều đến rồi, nhưng Tiểu Vương vẫn chưa đến.", "why": "Chỗ trống ở trước chủ ngữ 小王 → phải dùng liên từ 可是. 却, 倒 là phó từ, phải đứng sau chủ ngữ (小王却…)."},
+      {"t": "choose", "q": "这件衣服样子＿＿挺好看，就是太贵了。", "opts": ["倒是", "却是", "明明"], "a": 0, "vi": "Cái áo này kiểu dáng thì cũng khá đẹp, chỉ là đắt quá.", "why": "倒是…，就是… = … thì có… nhưng… (nhượng bộ rồi nêu điểm chưa tốt). 却是, 明明 không đi với 就是 theo cách này."},
+      {"t": "choose", "q": "我说了好几遍，他＿＿还是听不懂。", "opts": ["却", "明明", "倒是"], "a": 0, "vi": "Tôi nói mấy lần rồi, vậy mà anh ấy vẫn không hiểu.", "why": "Kết quả trái với mong đợi (nói nhiều lần mà vẫn không hiểu) → 却 sau chủ ngữ. 明明 phải đứng ở vế nêu sự thật; 倒是 dùng để nhượng bộ, không hợp."},
+      {"t": "order", "parts": ["你", "明明", "看见了，", "为什么", "说没看见？"], "vi": "Rõ ràng bạn nhìn thấy rồi, sao lại nói là không thấy?", "why": "S + 明明 + sự thật，为什么… (vế sau hỏi vặn, trách móc)."},
+      {"t": "order", "parts": ["他", "很努力，", "成绩", "却", "一直", "不太好。"], "vi": "Anh ấy rất chăm chỉ, nhưng thành tích lại luôn không tốt lắm.", "why": "却 đứng sau chủ ngữ của vế 2 (成绩), trước phó từ 一直."},
+      {"t": "pos", "q": "{A}大家都很着急，{B}他{C}一点儿{D}也不着急。", "word": "倒", "a": 2, "vi": "Mọi người đều rất sốt ruột, anh ấy lại chẳng sốt ruột chút nào.", "why": "倒 là phó từ, đứng sau chủ ngữ 他: 他倒一点儿也不着急. Không đặt trước chủ ngữ."},
+      {"t": "pos", "q": "他是中国人，{A}汉语{B}说得{C}不太{D}好。", "word": "却", "a": 1, "vi": "Anh ấy là người Trung Quốc, nhưng tiếng Trung lại nói không tốt lắm.", "why": "却 đứng sau chủ đề 汉语, trước động từ 说得: 汉语却说得不太好."},
+      {"t": "error", "opts": ["我等了他一个小时，却他没来。", "大家都觉得很难，他倒觉得很容易。", "这本书明明是我的，你怎么拿走了？", "他学得很认真，成绩却不理想。"], "a": 0, "fix": "我等了他一个小时，他却没来。", "vi": "Tôi đợi anh ấy một tiếng, vậy mà anh ấy lại không đến.", "why": "却 là phó từ, phải đứng sau chủ ngữ 他."},
+      {"t": "error", "opts": ["明明是你错了，你还不道歉。", "东西不贵，质量倒不错。", "他虽然很累，心里却很高兴。", "我以为他会生气，倒他笑了。"], "a": 3, "fix": "我以为他会生气，他倒笑了。", "vi": "Tôi tưởng anh ấy sẽ giận, anh ấy lại cười.", "why": "倒 là phó từ, đứng sau chủ ngữ 他, không đứng trước chủ ngữ như liên từ 但是."},
+      {"t": "trans", "vi": "Rõ ràng là bạn đã đồng ý rồi, sao lại không đi nữa?", "parts": ["你", "明明", "答应了，", "为什么", "又不去了？"], "extra": ["却你", "倒是"], "why": "明明 đứng sau chủ ngữ 你, nêu sự thật 'đã đồng ý'; vế sau hỏi vặn 为什么…."},
+      {"t": "trans", "vi": "Đã mùa hè rồi, mà thời tiết lại không nóng lắm.", "parts": ["已经", "夏天了，", "天气", "却", "不太热。"], "extra": ["但是却天气", "明明"], "why": "却 (nhưng lại) đứng sau chủ ngữ 天气; không đặt 却 trước chủ ngữ."}
+    ]
+  }
+]

@@ -15,7 +15,7 @@ Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK*
 
 ```
 index.html            Trang chủ: banner "Buổi học hôm nay" + lộ trình 4 chặng + công cụ
-hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng) → bài mới → đọc 1 bài
+hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng, kèm câu ngữ pháp) → bài mới → ngữ pháp → đọc bài
   hom_nay.html/.css/.js
 audio/                MP3 bài khóa Boya (Trung cap 1–4, Cao cap 1–3), DÙNG CHUNG
 boya_learning/        Boya Learning: bài khóa 7 quyển + audio + từ vựng
@@ -36,7 +36,7 @@ thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của m
 luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe – viết từ/câu, chép chính tả + nghe hiểu Đúng/Sai với câu truyện, 15 trò chơi; lấy từ đã học ở mọi trang
   luyen_tap.html/.css/.js, lt_data.js, lt_data_wl.js (sinh tự động), lt_games_data.js (dữ liệu trò chơi viết sẵn)
   games/<id>.js       Mỗi trò chơi một file, tự đăng ký vào window.LT_GAMES (API: games/README.md)
-ngu_phap/             Luyện ngữ pháp HSK 3–5: 112 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + 1.216 câu luyện 5 dạng, ôn theo lịch từng điểm
+ngu_phap/             Luyện ngữ pháp HSK 3–5: 160 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + 1.792 câu luyện 5 dạng, ôn theo lịch từng điểm
   ngu_phap.html/.css/.js, np_data.js (sinh tự động từ tools/ngu_phap_src/np_*.json)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
 shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
@@ -47,7 +47,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   extract_hsk_vocab.py, extract_vocab.py, word_list_data/HSK1-HSK6_full.xlsx
   hanviet/            Bảng âm Hán Việt theo (chữ, pinyin): hv_1..3.tsv, overrides.tsv (sửa tay), hanviet.py
   add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
-  build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) — 10 câu/điểm; đợt 2 (12 câu/điểm): np_e1..e3 (câu phức 2), np_f1..f3 (năng nguyện, 不/没, lượng từ, số từ, phương vị), np_g1..g3 (phó từ 2), np_h1..h3 (cấu trúc cố định) + BRIEF.md (quy cách)
+  build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) — 10 câu/điểm; đợt 2 (12 câu/điểm): np_e1..e3 (câu phức 2), np_f1..f3 (năng nguyện, 不/没, lượng từ, số từ, phương vị), np_g1..g3 (phó từ 2), np_h1..h3 (cấu trúc cố định); đợt 3 (12 câu/điểm: 4 choose, 2 order, 2 pos, 2 error, 2 trans): np_i1..i3 (phó từ 3: 只/光, 根本, 赶紧, 幸亏, 尽量, 未必, 白…), np_j1..j3 (giới từ & cấu trúc: 跟/和, 通过/根据, 随着, 趁/凭/靠, 至于, 为…而, 进行/加以, 像…似的), np_k1..k3 (câu phức & câu đặc biệt: 先…然后, 要么, 要不是, 就算, 等到, 一…也不, 于是, 然而, liên động, hai tân ngữ, bị động nâng cao, câu 有), np_l1..l3 (V起来, V不了/不起, 了 với thời lượng, 了/过/着, từ dễ nhầm 认为/以为, 知道/认识, 变/改变, 发现/发明, 合适/适合, 突然/忽然, lượng từ trùng điệp, 所/之/其) + BRIEF.md (quy cách)
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
@@ -212,20 +212,22 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Dữ liệu hiển thị:** `luyen_tap/lt_data.js` (id → chữ, nghĩa, câu ví dụ) và `shared/dict_vi.js` (Hán Việt). Thẻ Boya chỉ được lấy khi id có trong `LT_DATA.words`, nên phải chạy lại `build_luyen_tap.py` khi đổi dữ liệu Boya.
 - **Bước 2 · Học bài mới:** gợi ý bài tiếp theo của chặng hiện tại (logic chặng chép từ `index.html`). Xong khi hôm nay có học từ mới.
 - (Bước Luyện tập 10 phút đã bỏ theo yêu cầu người dùng; trang `luyen_tap` vẫn ở mục Công cụ bổ trợ.)
-- **Bước 3 · Đọc N bài** (mục tiêu `settings.readGoal` 1/2/3/5, mặc định 3; người dùng thích đọc nhiều): nạp lười `doc_them/doc_index.js`, gợi ý tối đa 8 bài (`READ_MAX`):
+- **Bước 3 · 📐 Ngữ pháp hôm nay** (`settings.npStep`, mặc định bật; tắt thì bước ẩn và số bước còn 3; người dùng muốn học ngữ pháp mỗi ngày): nút chính mở `ngu_phap.html?today=1&n=<số câu còn thiếu, ≥ 4>&from=hom_nay`, kèm gợi ý "📘 Điểm mới" (điểm chưa học đầu tiên theo cấp đang lọc ở `ngu_phap_v1.settings.lv`) và "💪 Còn yếu" (điểm chưa đến hạn, `n ≥ 3`, đúng < 70%). Xong khi `ngu_phap_v1.days[hôm nay].n ≥ settings.npGoal` (5/8/12/20, mặc định 8; tính cả câu ngữ pháp HSK ôn ở bước 1). Ghi `steps.gram`, được tính vào streak. Banner trang chủ hiện "Ngữ pháp n/N câu". `renderGramStep`, `npStepState`, `npTodayUrl`.
+- **Bước 4 · Đọc N bài** (mục tiêu `settings.readGoal` 1/2/3/5, mặc định 3; người dùng thích đọc nhiều): nạp lười `doc_them/doc_index.js`, gợi ý tối đa 8 bài (`READ_MAX`):
   - Đọc tiếp: chương kế của tối đa 3 bộ truyện đang đọc dở;
   - Đọc lại: tối đa 3 bài đến hạn theo quy tắc `rr` (xem mục Đọc thêm);
   - 🎯 Ôn từ đến hạn: 1 bài chưa đọc biết ≥ 80% chứa nhiều từ đang đến hạn nhất;
   - Vừa sức (≥ 3 bài, mỗi loại bài tối đa 2): tầng 1 cấp ≥ trình độ − 1 và biết ≥ 90% từ trong `w`; tầng 2 cùng khoảng cấp (không cao hơn trình độ), biết ≥ 75%, nhiều nhất trước; tầng 3 cấp thấp hơn nhưng biết 90–95%;
   - 💪 Thử sức (1 bài): cấp ≥ trình độ, biết 80–89%, ưu tiên cấp cao hơn rồi tới truyện.
   - Xong khi số bài đọc xong hôm nay (`readCountToday()`, tính cả đọc lại) ≥ mục tiêu. Banner trang chủ hiện "Đọc n/N bài". Streak được tính khi đọc xong ít nhất 1 bài.
+- **Thẻ "📐 Ngữ pháp HSK"** (`settings.npReview`, mặc định bật): mỗi điểm đến hạn trong `ngu_phap_v1.pts` hỏi 1 câu dạng `choose`/`pos`/`error` (câu từng sai → chưa làm → làm lâu nhất), tối đa `NP_MAX` = 4 điểm/phiên, không bị cắt theo giới hạn số thẻ. `ngu_phap/np_data.js` (~1,1MB) chỉ nạp lười (`ensureNP`) khi có điểm đến hạn hoặc bước 3 đang bật. Chấm xong ghi ngược vào `ngu_phap_v1` (bản ghi câu `items[npIk]`, `days.n/ok`, lịch điểm bằng `npSchedule` theo mức người học chọn; điểm chưa đến hạn chỉ dời lịch khi Quên) và cập nhật `HocProgress("ngu_phap")`. **`npHash`/`npIk`/`npSchedule` là bản chép của `ngu_phap.js`, sửa bên đó thì sửa cả ở đây.** Trang chủ đếm thêm tối đa 4 vào số thẻ đến hạn.
 - **Thẻ "✂️ Câu của tôi"** (`HocSentences.due()`) & **"📐 Ngữ pháp Boya"** (`HocSRS.grammarDue`, tối đa 3 thẻ/ngày khi bật `settings.grammar`):
   - Rải xen trong hàng đợi bước 1, không gộp với thẻ từ. Câu của tôi chiếm tối đa ~30% khi giới hạn số thẻ.
   - Ngữ pháp Boya hỏi điền cặp liên từ (`1–4` chọn phương án), mặt sau hiện cấu trúc + giải thích + chấm SM-2 lưu vào `hoc_grammar_v1`.
   - Mặt trước là câu đã che từ, có ô gõ thử. Mặt sau là câu đầy đủ kèm `ctx_vi` và link mở lại bài.
   - Trang có khối quản lý "✂️ Câu của tôi (N)".
 - **Tạm ẩn theo cấp HSK** (`settings.skipLv`, ví dụ `[1,2,3]`): thẻ `hsk_lotrinh` của các cấp này không được hỏi ở bước 1, không tính vào số đến hạn ở `hom_nay` và trang chủ (banner + khung "Ôn tập hôm nay"); lịch SRS giữ nguyên. `hsk_lotrinh` cũng đọc cài đặt này (`skipLevels()`, `dueIds()` bỏ cấp ẩn; ghi chú "tạm ẩn N từ · hiện lại" ở kế hoạch học và tab Ôn tập), biểu đồ dự báo 7 ngày cũng bỏ cấp ẩn; nhưng tóm tắt `due` gửi trang chủ vẫn đếm đủ (`dueIds(true)`) vì trang chủ tự trừ phần ẩn.
-- **Key lưu:** `hom_nay_v1` = `{settings{limit, speak, review, answer, qtOff, storyEx, cardMode, skipLv}, days{date:{r, ok, steps}}, streak}`. Streak tăng khi ôn ≥ 10 lượt hoặc xong bước 2 (bài mới) / bước 3 (đọc). Tóm tắt ghi qua `HocProgress("hom_nay")`.
+- **Key lưu:** `hom_nay_v1` = `{settings{limit, speak, review, answer, qtOff, storyEx, cardMode, skipLv, readGoal, grammar, npReview, npStep, npGoal}, days{date:{r, ok, steps{review, learn, gram, read}}}, streak}`. Streak tăng khi ôn ≥ 10 lượt hoặc xong bước 2 (bài mới) / bước 3 (ngữ pháp) / bước 4 (đọc). Tóm tắt ghi qua `HocProgress("hom_nay")`.
 - **Hai cách ôn** (`settings.review`: `active` mặc định | `flip`; người dùng muốn giữ cả hai):
   - **`active` · Ôn chủ động** (`pickActive`, `renderActiveFront`, `answerActive`): hỏi theo độ chín (iv lớn nhất của nhóm), iv < 3 hoặc vừa quên → `pick` chọn nghĩa. Cách trả lời `settings.answer`:
     - `choose` (mặc định, không cần bộ gõ; người dùng thấy gõ pinyin theo nghĩa ngắn kiểu "đáng" khó đoán đúng từ): 3–13 → trộn `mchz` nghĩa → chọn chữ Hán (kèm câu ví dụ tiếng Việt để rõ nghĩa), `build` ghép chữ từ 6–8 ô (phím 1–8, Backspace), `tone` chọn pinyin đúng thanh; ≥ 14 → `mcloze` chọn từ điền vào câu truyện, `build`, `lchz` nghe chọn từ, `tf` Đúng/Sai trong 6 giây (đúng chỉ gợi ý tối đa Khó). Phương án nhiễu (`similarWords`, `prepChoice`): từ có chung chữ / cùng số chữ / nghĩa gần (`hz`) hoặc âm gần (`py`), loại từ có chung một nghĩa (`senses`) để không có hai đáp án cùng đúng; nguồn là `LT_DATA.words` + `HOC_DICT.w`. Dạng nào không dựng được thì bốc dạng khác. Người học tắt được từng dạng ở khối "🎯 Dạng câu hỏi" (`settings.qtOff`, `renderQt`; người dùng thấy chọn thanh điệu khó vì các phương án quá giống nhau); tắt hết dạng của một giai đoạn thì hỏi `pick`.
@@ -339,7 +341,7 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **5 dạng bài** (mỗi bài có `vi`, `why`, `full`, `py`): `choose` (1 hoặc 2 chỗ trống `＿＿`, phương án cặp dạng `A…B`), `order` (mảnh theo đúng thứ tự, `alt` = câu đúng khác), `pos` (`{A}{B}{C}{D}` + `word`), `error` (chọn câu sai, `fix`), `trans` (dịch Việt → Trung bằng mảnh, `extra` = mảnh nhiễu). Mỗi điểm ≥ 3 choose, ≥ 2 order, ≥ 2 pos, ≥ 1 error, ≥ 1 trans.
 - **Trang:** danh sách theo nhóm (lọc cấp/nhóm/tìm/chỉ điểm yếu, trạng thái Mới/Đến hạn/Cần luyện/Đang học/Đã vững), trang một điểm (cấu trúc, giải thích, lỗi hay mắc, ví dụ có 🔊, làm lại câu đã sai), "🎯 Luyện hôm nay" (`buildToday`: điểm đến hạn → điểm yếu → 1–2 điểm mới theo cấp đang lọc → điểm đúng ít; mỗi điểm 2–4 câu, câu đang sai/chưa làm trước; điểm mới mở sẵn lý thuyết ở câu đầu). "🧩 Luyện theo dạng bài" (`startByType`: chỉ một dạng hoặc trộn, theo cấp đang lọc, tối đa 2 câu/điểm, câu sai/chưa làm trước). Câu sai hỏi lại cuối buổi, điểm tính lần đầu. Phím 1–4 / A–D, Enter, Backspace.
 - **Lịch ôn theo điểm** (`applyResults`, cả khi thoát giữa chừng): tỉ lệ đúng ≥ 90% → Nhớ (đúng hết ≥ 4 câu → Dễ), ≥ 70% → Khó, < 70% → Quên; điểm chưa đến hạn mà làm tốt thì không đẩy lịch. `schedule()` SM-2 rút gọn + `HocSRS.fuzzIv`.
-- **Key** `ngu_phap_v1` = `{settings{speak, py, n, lv, cat, weak}, pts{id: thẻ + n, ok}, items{"id:hash(full)": {t, c, w, at}}, days}` (đồng bộ). Tóm tắt `HocProgress("ngu_phap")` (`due` = số điểm đến hạn). URL `?p=<id>`, `?today=1`. Test: `window.__NP`.
+- **Key** `ngu_phap_v1` = `{settings{speak, py, n, lv, cat, weak}, pts{id: thẻ + n, ok}, items{"id:hash(full)": {t, c, w, at}}, days}` (đồng bộ). Tóm tắt `HocProgress("ngu_phap")` (`due` = số điểm đến hạn). URL `?p=<id>`, `?today=1` (`&n=<số câu>` ghi đè số câu buổi đó), thêm `&from=hom_nay` thì nút ← và màn kết quả dẫn về Buổi học hôm nay. Test: `window.__NP`.
 - **Thêm điểm/bài:** viết theo `tools/ngu_phap_src/BRIEF.md` (file mới `np_*.json`, mỗi file 4 điểm), chạy `--check` rồi build.
 
 ## Lộ trình từ vựng HSK (`hsk_lotrinh/`)

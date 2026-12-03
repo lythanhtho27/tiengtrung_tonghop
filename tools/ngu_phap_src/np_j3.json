@@ -1,0 +1,159 @@
+[
+  {
+    "id": "j-jinxing-jiayi",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "对…进行 / 加以 / 给予 / 受到 (động từ hình thức văn viết)",
+    "pattern": "S + 对 + đối tượng + 进行 + V hai âm tiết (调查、研究、讨论、检查…) · 对 + đối tượng + 加以 + V hai âm tiết (改正、解决、说明…) · 对/给 + người + 给予 + 帮助/支持/表扬… · S + 受到 + (ai đó)的 + 欢迎/批评/影响/表扬…",
+    "explain": "Đây là các 'động từ hình thức' rất hay gặp trong văn viết, báo chí và đề HSK 5: bản thân chúng gần như không mang nghĩa, nghĩa chính nằm ở động từ phía sau. 进行 và 加以 đứng trước một động từ HAI âm tiết dùng như danh từ (进行调查, 加以改正), không đi với động từ một âm tiết (không nói 进行看, 进行改) và không có tân ngữ đứng sau: đối tượng phải đưa lên trước bằng 对. 给予 = 'dành cho, trao cho' (cấp trên cho cấp dưới): 给予帮助/支持/奖励. 受到 = 'nhận được, bị': chủ ngữ là người/vật chịu tác động, dùng cả nghĩa tốt lẫn xấu (受到欢迎, 受到批评).",
+    "points": [
+      "进行/加以 + động từ hai âm tiết; đối tượng đứng trước với 对.",
+      "Không nói 进行调查这个问题; phải nói 对这个问题进行调查.",
+      "给予 = trao cho (giúp đỡ, ủng hộ, khen thưởng); chủ ngữ là người cho.",
+      "受到 = nhận/bị (欢迎、表扬、批评、影响); chủ ngữ là người nhận.",
+      "Trước 进行 có thể có 了: 进行了讨论; định ngữ đặt trước động từ phía sau: 进行认真的研究."
+    ],
+    "mistakes": [
+      {"wrong": "我们进行讨论了这个问题。", "right": "我们对这个问题进行了讨论。", "why": "Sau 进行 + động từ không có tân ngữ; đối tượng phải đưa lên trước bằng 对."},
+      {"wrong": "医生对他进行看。", "right": "医生对他进行检查。", "why": "进行 chỉ đi với động từ hai âm tiết (检查、治疗), không đi với 看."},
+      {"wrong": "这个节目给予了观众的欢迎。", "right": "这个节目受到了观众的欢迎。", "why": "Chủ ngữ là bên nhận sự hoan nghênh → 受到; 给予 là bên trao."}
+    ],
+    "examples": [
+      {"zh": "工厂对每一件产品都要进行严格的检查。", "vi": "Nhà máy phải kiểm tra nghiêm ngặt từng sản phẩm."},
+      {"zh": "对大家提出的意见，我们会认真加以考虑。", "vi": "Đối với các ý kiến mọi người nêu ra, chúng tôi sẽ cân nhắc nghiêm túc."},
+      {"zh": "社会各界给予了灾区很大的支持。", "vi": "Các giới trong xã hội đã dành cho vùng thiên tai sự ủng hộ rất lớn."},
+      {"zh": "这种做法受到了很多人的批评。", "vi": "Cách làm này bị nhiều người phê bình."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "专家们正在对这个问题进行深入的＿＿。", "opts": ["研究", "看", "想", "查"], "a": 0, "vi": "Các chuyên gia đang nghiên cứu sâu vấn đề này.", "why": "进行 chỉ đi với động từ hai âm tiết như 研究、调查; 看, 想, 查 là một âm tiết, không đứng sau 进行."},
+      {"t": "choose", "q": "这部电影上映以后，＿＿了年轻观众的欢迎。", "opts": ["受到", "给予", "进行", "加以"], "a": 0, "vi": "Bộ phim này sau khi công chiếu được khán giả trẻ hoan nghênh.", "why": "Bộ phim là bên nhận sự hoan nghênh → 受到…的欢迎. 给予 là trao cho; 进行, 加以 không đi với 欢迎."},
+      {"t": "choose", "q": "学校对表现好的学生＿＿了奖励。", "opts": ["给予", "受到", "得到", "遭到"], "a": 0, "vi": "Nhà trường đã khen thưởng những học sinh có biểu hiện tốt.", "why": "Chủ ngữ 学校 là bên trao phần thưởng → 给予. 受到, 得到, 遭到 đều là bên nhận, không hợp với chủ ngữ 学校."},
+      {"t": "choose", "q": "对作文里的这些错误，你要及时＿＿改正。", "opts": ["加以", "给予", "受到", "得到"], "a": 0, "vi": "Đối với những lỗi trong bài văn này, bạn phải kịp thời sửa chữa.", "why": "对 + đối tượng + 加以 + động từ hai âm tiết (改正) = tiến hành xử lý. 给予, 受到, 得到 không đi với 改正."},
+      {"t": "order", "parts": ["警察", "对这件事", "进行了", "认真的", "调查。"], "alt": ["对这件事警察进行了认真的调查。"], "vi": "Cảnh sát đã điều tra kỹ lưỡng việc này.", "why": "对 + đối tượng đứng trước 进行; định ngữ 认真的 đặt trước động từ 调查 phía sau 进行."},
+      {"t": "order", "parts": ["他的建议", "受到了", "大家的", "一致", "支持。"], "vi": "Đề xuất của anh ấy nhận được sự ủng hộ nhất trí của mọi người.", "why": "Chủ ngữ là bên nhận + 受到了 + (ai)的 + 一致 + 支持."},
+      {"t": "pos", "q": "公司{A}新员工{B}进行了{C}三天的{D}培训。", "word": "对", "a": 0, "vi": "Công ty đã đào tạo nhân viên mới ba ngày.", "why": "对 đứng trước đối tượng 新员工, cả cụm đứng trước 进行."},
+      {"t": "pos", "q": "{A}这家餐厅的{B}服务{C}客人的{D}好评。", "word": "受到了", "a": 2, "vi": "Dịch vụ của nhà hàng này được khách khen ngợi.", "why": "受到了 đứng sau chủ ngữ 这家餐厅的服务, trước cụm (ai)的 + 好评."},
+      {"t": "error", "opts": ["政府对困难家庭给予了帮助。", "我们要对这个计划进行改。", "他的行为受到了大家的批评。", "对这些问题，我们会认真加以研究。"], "a": 1, "fix": "我们要对这个计划进行修改。", "vi": "Chúng ta phải sửa đổi kế hoạch này.", "why": "进行 chỉ đi với động từ hai âm tiết; 改 → 修改."},
+      {"t": "error", "opts": ["医生对病人进行了检查。", "这本书受到了年轻人的喜爱。", "学校对他的错误加以批评。", "我们进行了调查这个问题。"], "a": 3, "fix": "我们对这个问题进行了调查。", "vi": "Chúng tôi đã điều tra vấn đề này.", "why": "Sau 进行 + động từ không có tân ngữ; đối tượng đưa lên trước bằng 对."},
+      {"t": "trans", "vi": "Nhà trường đã khen ngợi những học sinh này.", "parts": ["学校", "对这些学生", "给予了", "表扬。"], "extra": ["受到了", "表扬他们"], "why": "Chủ ngữ là bên trao → 给予; đối tượng đưa lên trước với 对, sau 表扬 không thêm tân ngữ."},
+      {"t": "trans", "vi": "Ý kiến của anh ấy bị nhiều người phản đối.", "parts": ["他的意见", "受到了", "很多人的", "反对。"], "extra": ["给予了", "被"], "why": "Chủ ngữ là bên chịu tác động → 受到 + (ai)的 + 反对; 受到 đã mang nghĩa bị động nên không thêm 被."}
+    ]
+  },
+  {
+    "id": "j-tongshi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "在…的同时 / 与此同时 / 同时 (đồng thời, trong khi)",
+    "pattern": "在 + V/sự việc + 的同时，(S) + 也/还 + V · Vế 1。/；与此同时，vế 2 · A，同时(也/还) + B · S + 同时 + V (cùng lúc)",
+    "explain": "在…的同时 = 'trong khi…, đồng thời với…': nối hai việc cùng diễn ra hoặc thêm một yêu cầu bên cạnh việc chính, vế sau thường có 也/还 (在发展经济的同时，也要保护环境). Nhớ có 的 trước 同时. 与此同时 = 'cùng lúc đó, trong khi đó': đứng đầu vế sau, nói hai sự việc ở hai nơi/hai chủ thể xảy ra cùng thời điểm (thường là sự kiện cụ thể). 同时 một mình có hai cách: làm liên từ 'đồng thời, ngoài ra' (他是医生，同时也是作家) hoặc làm phó từ trước động từ 'cùng lúc' (两人同时到达). Đừng nhầm với 当时 = 'lúc đó'.",
+    "points": [
+      "在 + việc + 的同时: không quên 的; vế sau hay có 也/还.",
+      "与此同时 đứng đầu vế sau, nói hai sự việc xảy ra cùng lúc.",
+      "同时 (liên từ) = đồng thời, ngoài ra: 他是A，同时也是B.",
+      "同时 (phó từ) đứng trước động từ: 同时到达, 同时举手.",
+      "同时 ≠ 当时 (lúc đó)."
+    ],
+    "mistakes": [
+      {"wrong": "在学习同时，也要注意休息。", "right": "在学习的同时，也要注意休息。", "why": "Khung đầy đủ là 在…的同时, không bỏ 的."},
+      {"wrong": "她是一名老师，与此同时是一位母亲。", "right": "她是一名老师，同时也是一位母亲。", "why": "Nói hai thân phận/đặc điểm của cùng một người dùng 同时; 与此同时 dùng cho hai sự việc xảy ra cùng lúc."}
+    ],
+    "examples": [
+      {"zh": "在帮助别人的同时，我们自己也会感到快乐。", "vi": "Trong khi giúp đỡ người khác, bản thân chúng ta cũng cảm thấy vui vẻ."},
+      {"zh": "小鹿在森林里迷了路。与此同时，她的家人正在到处找她。", "vi": "Hươu con bị lạc trong rừng. Cùng lúc đó, gia đình cô bé đang tìm khắp nơi."},
+      {"zh": "这个工作很辛苦，同时也很有意义。", "vi": "Công việc này rất vất vả, đồng thời cũng rất có ý nghĩa."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "在提高产品质量的＿＿，我们也要降低成本。", "opts": ["同时", "当时", "同样", "一起"], "a": 0, "vi": "Đồng thời với việc nâng cao chất lượng sản phẩm, chúng ta cũng phải giảm giá thành.", "why": "Khung cố định 在…的同时. 当时 = lúc đó; 同样 = tương tự; 一起 = cùng nhau, đều không ghép với 在…的."},
+      {"t": "choose", "q": "他是一名医生，＿＿也是一位作家。", "opts": ["同时", "当时", "一起", "一样"], "a": 0, "vi": "Anh ấy là một bác sĩ, đồng thời cũng là một nhà văn.", "why": "Thêm một thân phận khác của cùng một người → 同时(也). 当时 chỉ thời điểm; 一起, 一样 không nối hai vế như vậy."},
+      {"t": "choose", "q": "小狐狸在城里找工作；＿＿，他的好朋友在乡下开了一家面包店。", "opts": ["与此同时", "于是", "因此", "甚至"], "a": 0, "vi": "Cáo nhỏ tìm việc trong thành phố; cùng lúc đó, bạn thân của cậu mở một tiệm bánh ở quê.", "why": "Hai sự việc của hai nhân vật xảy ra cùng thời gian → 与此同时. 于是, 因此 chỉ kết quả; 甚至 là tăng tiến, đều không có quan hệ đó."},
+      {"t": "choose", "q": "两个人跑得一样快，最后＿＿到达了终点。", "opts": ["同时", "与此同时", "当时", "随时"], "a": 0, "vi": "Hai người chạy nhanh như nhau, cuối cùng cùng lúc về đích.", "why": "Phó từ 同时 đứng trước động từ = cùng lúc. 与此同时 chỉ đứng đầu vế câu; 当时 (lúc đó) và 随时 (bất cứ lúc nào) không hợp với 最后 và nghĩa câu."},
+      {"t": "order", "parts": ["在", "学习汉语的", "同时，", "他", "也", "了解了", "中国文化。"], "alt": ["他在学习汉语的同时，也了解了中国文化。"], "vi": "Trong khi học tiếng Trung, anh ấy cũng hiểu thêm về văn hóa Trung Quốc.", "why": "在…的同时 đứng đầu câu hoặc sau chủ ngữ 他; vế sau dùng 也 trước động từ."},
+      {"t": "order", "parts": ["这台手机", "价格便宜，", "同时", "质量", "也不错。"], "vi": "Chiếc điện thoại này giá rẻ, đồng thời chất lượng cũng không tồi.", "why": "同时 (liên từ) đứng đầu vế sau, trước chủ ngữ nhỏ 质量; 也 đứng trước vị ngữ."},
+      {"t": "pos", "q": "{A}他工作{B}很忙，{C}还要照顾{D}生病的母亲。", "word": "同时", "a": 2, "vi": "Anh ấy công việc rất bận, đồng thời còn phải chăm sóc người mẹ bị bệnh.", "why": "同时 đứng đầu vế sau, trước 还要: 同时还要…."},
+      {"t": "pos", "q": "比赛在北京举行，{A}全国{B}有上亿人{C}在电视前{D}观看。", "word": "与此同时", "a": 0, "vi": "Cuộc thi được tổ chức ở Bắc Kinh, cùng lúc đó cả nước có hàng trăm triệu người xem trước màn hình.", "why": "与此同时 đứng đầu vế sau, trước toàn bộ vế 全国有上亿人…."},
+      {"t": "error", "opts": ["在努力工作同时，也要注意身体。", "他会说英语，同时也会说法语。", "比赛开始了，与此同时，外面下起了大雨。", "两个人同时举起了手。"], "a": 0, "fix": "在努力工作的同时，也要注意身体。", "vi": "Trong khi làm việc chăm chỉ, cũng phải chú ý sức khỏe.", "why": "Khung đầy đủ 在…的同时; không bỏ 的."},
+      {"t": "error", "opts": ["在发展经济的同时，也要保护环境。", "他是我的老师，与此同时是我的朋友。", "这个办法很简单，同时也很有效。", "灯突然灭了，与此同时，门外传来了敲门声。"], "a": 1, "fix": "他是我的老师，同时也是我的朋友。", "vi": "Ông ấy là thầy giáo của tôi, đồng thời cũng là bạn tôi.", "why": "Hai thân phận của cùng một người dùng 同时(也); 与此同时 dành cho hai sự việc xảy ra cùng lúc."},
+      {"t": "trans", "vi": "Trong khi kiếm tiền, đừng quên quan tâm đến gia đình.", "parts": ["在", "赚钱的", "同时，", "别忘了", "关心家人。"], "extra": ["当时", "同样"], "why": "在 + việc + 的同时: nói thêm một điều cần làm song song với việc chính."},
+      {"t": "trans", "vi": "Hai chú mèo cùng lúc nhảy lên bàn.", "parts": ["两只小猫", "同时", "跳上了", "桌子。"], "extra": ["与此同时", "当时"], "why": "'Cùng lúc' trước động từ → phó từ 同时; 与此同时 chỉ đứng đầu vế câu."}
+    ]
+  },
+  {
+    "id": "j-ganxingqu",
+    "level": 4,
+    "cat": "Giới từ & trật tự từ",
+    "title": "Cụm giới từ cố định: 对…感兴趣 / 对…有影响 / 给…留下印象 / 向…学习 / 跟…有关",
+    "pattern": "S + 对 + N + 感兴趣 · A + 对 + B + 有影响/有好处/有帮助/有害 · A + 给 + người + 留下(了) + …印象 · S + 向 + người + 学习 · A + 跟 + B + 有关(系)/没关系",
+    "explain": "Nhiều cụm trong tiếng Trung có giới từ 'đi kèm' cố định, phải học thuộc cả cụm. Tiếng Việt nói 'thích thú cái gì', 'ảnh hưởng đến cái gì', 'để lại ấn tượng cho ai', 'học hỏi ai', 'liên quan đến cái gì', nên người Việt hay đặt đối tượng SAU động từ (感兴趣中国文化 - sai). Trong tiếng Trung, đối tượng phải đưa lên TRƯỚC bằng giới từ: 对中国文化感兴趣, 对身体有好处, 给我留下印象, 向他学习, 跟这件事有关. Mỗi cụm chỉ đi với một giới từ nhất định: không nói 给…感兴趣 hay 对…留下印象.",
+    "points": [
+      "对 + N + 感兴趣 (không nói 感兴趣 + N).",
+      "对 + N + 有影响 / 有好处 / 有帮助 / 有害.",
+      "给 + người + 留下 + 印象 / 回忆.",
+      "向 + người + 学习 (học tập theo gương ai).",
+      "跟/和 + N + 有关 / 有关系 / 没关系."
+    ],
+    "mistakes": [
+      {"wrong": "我很感兴趣中国功夫。", "right": "我对中国功夫很感兴趣。", "why": "感兴趣 không có tân ngữ; đối tượng đưa lên trước bằng 对."},
+      {"wrong": "他对我留下了很好的印象。", "right": "他给我留下了很好的印象。", "why": "Cụm cố định 给 + người + 留下印象."},
+      {"wrong": "这个问题有关环境。", "right": "这个问题跟环境有关。", "why": "Trong khẩu ngữ thường dùng 跟/和 + N + 有关; không đặt N sau 有关 như tiếng Việt 'liên quan đến…'."}
+    ],
+    "examples": [
+      {"zh": "我妹妹从小就对画画儿感兴趣。", "vi": "Em gái tôi từ nhỏ đã thích vẽ."},
+      {"zh": "常喝绿茶对身体有好处。", "vi": "Thường xuyên uống trà xanh có lợi cho sức khỏe."},
+      {"zh": "那次旅行给我留下了美好的回忆。", "vi": "Chuyến đi đó để lại cho tôi những kỷ niệm đẹp."},
+      {"zh": "他的成功跟他的努力有很大关系。", "vi": "Thành công của anh ấy có liên quan lớn đến sự nỗ lực của anh ấy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我＿＿中国历史很感兴趣。", "opts": ["对", "给", "向", "跟"], "a": 0, "vi": "Tôi rất có hứng thú với lịch sử Trung Quốc.", "why": "Cụm cố định 对…感兴趣. 给, 向, 跟 không đi với 感兴趣."},
+      {"t": "choose", "q": "第一次见面，他就＿＿我留下了很深的印象。", "opts": ["给", "对", "向", "跟"], "a": 0, "vi": "Lần đầu gặp mặt, anh ấy đã để lại cho tôi ấn tượng rất sâu sắc.", "why": "Cụm cố định 给 + người + 留下印象. Người Việt hay dùng 对 vì nghĩ 'đối với tôi', nhưng 对…留下印象 sai."},
+      {"t": "choose", "q": "他做事又认真又诚实，我们都应该＿＿他学习。", "opts": ["向", "给", "对", "被"], "a": 0, "vi": "Anh ấy làm việc vừa nghiêm túc vừa trung thực, chúng ta đều nên học tập anh ấy.", "why": "Học tập theo gương ai → 向 + người + 学习. 给, 对, 被 không đi với 学习 theo nghĩa này."},
+      {"t": "choose", "q": "这次考试没考好，＿＿他的粗心有很大关系。", "opts": ["跟", "对", "给", "向"], "a": 0, "vi": "Lần thi này làm không tốt có liên quan lớn đến sự cẩu thả của cậu ấy.", "why": "Cụm cố định 跟…有关系. 对, 给, 向 không đi với 有关系."},
+      {"t": "order", "parts": ["每天", "散步", "对", "老人的身体", "有好处。"], "vi": "Mỗi ngày đi dạo có lợi cho sức khỏe người già.", "why": "Chủ ngữ là 每天散步; 对 + đối tượng đứng trước 有好处."},
+      {"t": "order", "parts": ["这本小说", "给我", "留下了", "很深的", "印象。"], "vi": "Cuốn tiểu thuyết này để lại cho tôi ấn tượng rất sâu.", "why": "给 + người đứng trước động từ 留下, định ngữ 很深的 đặt trước 印象."},
+      {"t": "pos", "q": "小熊{A}从小{B}就{C}画画儿{D}很感兴趣。", "word": "对", "a": 2, "vi": "Gấu nhỏ từ bé đã rất thích vẽ.", "why": "对 đứng ngay trước đối tượng 画画儿, sau phó từ 就; cụm 对…很感兴趣."},
+      {"t": "pos", "q": "他的成功{A}他的{B}努力{C}有很大的{D}关系。", "word": "跟", "a": 0, "vi": "Thành công của anh ấy có liên quan lớn đến sự nỗ lực của anh ấy.", "why": "跟 đứng trước cả cụm danh từ 他的努力, tạo khung 跟…有关系."},
+      {"t": "error", "opts": ["我很感兴趣中国电影。", "抽烟对健康有害。", "你应该向哥哥学习。", "这件事跟我没关系。"], "a": 0, "fix": "我对中国电影很感兴趣。", "vi": "Tôi rất thích phim Trung Quốc.", "why": "感兴趣 không mang tân ngữ; dùng 对 + N + 感兴趣."},
+      {"t": "error", "opts": ["多看书对学习汉语有帮助。", "她对音乐一点儿也不感兴趣。", "这次旅行对我留下了美好的回忆。", "大家都应该向这位老师学习。"], "a": 2, "fix": "这次旅行给我留下了美好的回忆。", "vi": "Chuyến đi này để lại cho tôi những kỷ niệm đẹp.", "why": "留下 + 回忆/印象 đi với 给 + người, không đi với 对."},
+      {"t": "trans", "vi": "Ngủ quá muộn có ảnh hưởng không tốt đến sức khỏe.", "parts": ["睡得太晚", "对健康", "有", "不好的", "影响。"], "extra": ["影响健康", "给"], "why": "对 + N + 有…影响: đối tượng chịu ảnh hưởng đưa lên trước bằng 对."},
+      {"t": "trans", "vi": "Bệnh này có liên quan đến thói quen ăn uống.", "parts": ["这种病", "跟", "饮食习惯", "有关。"], "extra": ["对", "关于"], "why": "A 跟 B 有关: B đứng giữa 跟 và 有关, không đặt sau như tiếng Việt."}
+    ]
+  },
+  {
+    "id": "j-xiang-sishi",
+    "level": 5,
+    "cat": "So sánh",
+    "title": "So sánh ví von: 像…似的 / 好像…一样 / 仿佛 / 跟…似的",
+    "pattern": "A + 像/好像 + B + 一样/似的 (+ Adj/V) · V/Adj + 得 + 像 + B + 一样/似的 · A + 跟 + B + 似的 · A + 仿佛 + V/B (+ 一样/似的)",
+    "explain": "Dùng để ví von 'như, giống như, cứ như là'. 像…一样 và 像…似的 (似的 đọc shìde) là khung hay gặp nhất: 像 đứng trước vật so sánh, 一样/似的 đứng sau, tính từ (nếu có) đứng sau cả khung: 像花一样美. 好像…(一样/似的) = 'hình như, cứ như là', hay dùng khi nói cảm giác, giả định. 跟…似的 là dạng khẩu ngữ. 仿佛 = 'dường như, phảng phất' (văn viết), là phó từ, đứng trước động từ. Giống câu so sánh 比, trước tính từ sau khung 像…一样 không thêm 很/非常.",
+    "points": [
+      "像 + B + 一样/似的 + Adj: 像冰一样冷; tính từ đứng sau khung.",
+      "V/Adj + 得 + 像…似的: 高兴得像个孩子似的.",
+      "好像…似的 = cứ như là (cảm giác, giả định).",
+      "仿佛 là phó từ văn viết, đứng trước động từ: 仿佛回到了过去.",
+      "Không thêm 很/非常 trước tính từ sau 像…一样."
+    ],
+    "mistakes": [
+      {"wrong": "她的眼睛像星星一样很亮。", "right": "她的眼睛像星星一样亮。", "why": "Khung ví von đã chỉ mức độ, không thêm 很 trước tính từ."},
+      {"wrong": "他跑得一样像风。", "right": "他跑得像风一样。", "why": "Trật tự là 像 + vật so sánh + 一样; tiếng Việt 'nhanh như gió' không có 一样 nên người Việt hay đặt sai."}
+    ],
+    "examples": [
+      {"zh": "孩子们开心得像过年似的。", "vi": "Bọn trẻ vui như Tết."},
+      {"zh": "这里的春天好像一幅美丽的画。", "vi": "Mùa xuân ở đây giống như một bức tranh đẹp."},
+      {"zh": "听了他的话，我仿佛看到了希望。", "vi": "Nghe lời anh ấy, tôi dường như nhìn thấy hy vọng."},
+      {"zh": "他瘦得跟竹竿似的。", "vi": "Anh ta gầy như cây sào tre."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "拿到礼物以后，他高兴得＿＿个孩子似的，又唱又跳。", "opts": ["像", "比", "被", "对"], "a": 0, "vi": "Nhận được quà, anh ấy vui như một đứa trẻ, vừa hát vừa nhảy.", "why": "Khung ví von 像…似的. 比 dùng để so sánh hơn kém, không đi với 似的; 被, 对 không hợp."},
+      {"t": "choose", "q": "这个小姑娘的脸红得像苹果＿＿。", "opts": ["一样", "似乎", "比较", "同样"], "a": 0, "vi": "Mặt cô bé này đỏ như quả táo.", "why": "像 + B + 一样 là khung cố định. 似乎 = hình như (phó từ, đứng trước động từ); 比较, 同样 không đứng cuối khung 像."},
+      {"t": "choose", "q": "站在山顶上看下去，我们＿＿走进了一幅画里。", "opts": ["仿佛", "比如", "例如", "至于"], "a": 0, "vi": "Đứng trên đỉnh núi nhìn xuống, chúng tôi dường như bước vào trong một bức tranh.", "why": "仿佛 = dường như, là phó từ đứng trước động từ 走进. 比如, 例如 dùng để nêu ví dụ; 至于 chuyển chủ đề."},
+      {"t": "choose", "q": "这孩子说话的样子，跟个小大人＿＿。", "opts": ["似的", "比", "像", "那么"], "a": 0, "vi": "Dáng vẻ nói chuyện của đứa bé này cứ như một người lớn tí hon.", "why": "Khẩu ngữ 跟…似的 = giống như. 比, 像 không đứng cuối câu; 那么 không khép khung với 跟."},
+      {"t": "order", "parts": ["她的", "笑容", "像", "阳光", "一样", "温暖。"], "vi": "Nụ cười của cô ấy ấm áp như ánh nắng.", "why": "Chủ ngữ + 像 + vật so sánh + 一样 + tính từ; tính từ đứng sau cả khung."},
+      {"t": "order", "parts": ["他", "好像", "什么", "都没听见", "似的。"], "alt": ["好像他什么都没听见似的。"], "vi": "Anh ta cứ như là chẳng nghe thấy gì.", "why": "好像…似的 bao lấy phần giả định 什么都没听见; 好像 đứng sau chủ ngữ hoặc đầu câu đều được."},
+      {"t": "pos", "q": "雪{A}下得{B}很大，{C}整个城市{D}盖上了一层白色的被子。", "word": "仿佛", "a": 3, "vi": "Tuyết rơi rất dày, cả thành phố dường như được đắp một lớp chăn trắng.", "why": "仿佛 là phó từ, đứng sau chủ ngữ 整个城市, trước động từ 盖上."},
+      {"t": "pos", "q": "小狐狸{A}跑得{B}飞快，{C}一阵风{D}似的。", "word": "像", "a": 2, "vi": "Cáo nhỏ chạy nhanh như bay, như một cơn gió.", "why": "像 đứng trước vật so sánh 一阵风, cùng 似的 tạo khung 像…似的."},
+      {"t": "error", "opts": ["孩子们像小鸟似的飞出了教室。", "他累得一样像牛。", "月亮好像一只小船。", "他仿佛没听到我的话。"], "a": 1, "fix": "他累得像牛一样。", "vi": "Anh ấy mệt như trâu.", "why": "Trật tự đúng: 像 + vật so sánh + 一样; 一样 luôn đứng sau vật so sánh."},
+      {"t": "error", "opts": ["她紧张得跟什么似的。", "我仿佛又回到了小时候。", "这里的风景像画一样很美。", "他的手冷得像冰一样。"], "a": 2, "fix": "这里的风景像画一样美。", "vi": "Phong cảnh ở đây đẹp như tranh.", "why": "Sau khung 像…一样 tính từ đứng trơn, không thêm 很 (giống quy tắc câu so sánh 比)."},
+      {"t": "trans", "vi": "Căn phòng này lạnh như mùa đông vậy.", "parts": ["这个房间", "冷得", "像", "冬天", "一样。"], "extra": ["比", "很冷"], "why": "Adj + 得 + 像 + vật so sánh + 一样; không dùng 比 để ví von."},
+      {"t": "trans", "vi": "Chuyện hôm qua dường như chỉ là một giấc mơ.", "parts": ["昨天的事", "仿佛", "只是", "一场梦。"], "extra": ["比如", "一样的"], "why": "仿佛 (dường như) là phó từ, đứng sau chủ ngữ, trước 只是."}
+    ]
+  }
+]

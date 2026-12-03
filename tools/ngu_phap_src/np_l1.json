@@ -1,0 +1,161 @@
+[
+  {
+    "id": "l-qilai-pingjia",
+    "level": 4,
+    "cat": "Bổ ngữ",
+    "title": "V起来 để đánh giá (看起来/听起来/用起来) và 想起来 / 想出来",
+    "pattern": "S + V起来 + tính từ/nhận xét (看起来很新、用起来很方便) · A 起来 + 容易/难 (说起来容易，做起来难) · 想起来 = nhớ ra điều đã biết: 想起 + O + 来 · 想出来 = nghĩ ra cái mới: 想出 + (O) + (来)",
+    "explain": "V起来 đứng sau động từ giác quan hoặc hành động để nói \"khi làm việc đó thì thấy thế nào\": 看起来 (trông có vẻ), 听起来 (nghe có vẻ), 用起来 (dùng thấy), 吃起来 (ăn thấy). Phía sau luôn là lời nhận xét. Riêng 看上去 cũng có nghĩa \"trông có vẻ\", nhưng 用上去、吃上去 thì không có. Với động từ 想: 想起来 là nhớ ra cái vốn đã biết (tên, chuyện cũ); 想出来 là nghĩ ra cái chưa có (cách, ý tưởng). Tân ngữ chen giữa: 想起他的名字来、想出一个办法来.",
+    "points": [
+      "V起来 + nhận xét: 看起来很累、听起来不错、用起来很方便、闻起来很香",
+      "说起来容易，做起来难: hai vế đối nhau",
+      "想起来 = nhớ ra (đã biết từ trước); 想出来 = nghĩ ra (tạo ra cái mới)",
+      "Tân ngữ đứng giữa: 想起 + O + 来、想出 + O + 来; phủ định khả năng: 想不起来、想不出来"
+    ],
+    "mistakes": [
+      {"wrong": "这个软件用上去很方便。", "right": "这个软件用起来很方便。", "why": "Chỉ có 看上去 mang nghĩa \"trông có vẻ\"; các động từ khác (用、吃、听…) dùng 起来 để đánh giá."},
+      {"wrong": "我想不起来一个好办法。", "right": "我想不出一个好办法来。", "why": "Cách giải quyết là cái mới phải nghĩ ra → 想出(来). 想起来 chỉ dùng cho điều đã biết rồi mà quên."},
+      {"wrong": "我想起来了他的名字。", "right": "我想起他的名字来了。", "why": "Tân ngữ đứng giữa 想起 và 来 (hoặc nói 我想起了他的名字). Người Việt hay để tân ngữ ở cuối như \"nhớ ra tên anh ấy\"."}
+    ],
+    "examples": [
+      {"zh": "你看起来有点儿累，休息一下吧。", "vi": "Trông bạn có vẻ hơi mệt, nghỉ một chút đi."},
+      {"zh": "这首歌听起来很熟悉。", "vi": "Bài hát này nghe có vẻ rất quen."},
+      {"zh": "我想起来了，我们去年见过面。", "vi": "Tôi nhớ ra rồi, năm ngoái chúng ta từng gặp nhau."},
+      {"zh": "他想出了一个好主意。", "vi": "Anh ấy nghĩ ra một ý hay."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个菜看＿＿很好吃，你尝尝吧。", "opts": ["起来", "出来", "上来", "下去"], "a": 0, "vi": "Món này trông có vẻ rất ngon, bạn nếm thử đi.", "why": "Nhận xét qua vẻ bề ngoài: 看起来 + tính từ. 看出来 là \"nhìn ra (phát hiện)\", không đi với lời nhận xét như vậy."},
+      {"t": "choose", "q": "这个手机用＿＿很方便，老人也会用。", "opts": ["起来", "上去", "出来", "下来"], "a": 0, "vi": "Chiếc điện thoại này dùng rất tiện, người già cũng biết dùng.", "why": "Đánh giá khi dùng → 用起来. \"上去\" chỉ đi với 看 (看上去), không nói 用上去."},
+      {"t": "choose", "q": "这件事说＿＿容易，做＿＿难。", "opts": ["起来…起来", "出来…出来", "上去…上去", "下来…下来"], "a": 0, "vi": "Việc này nói thì dễ, làm thì khó.", "why": "Mẫu cố định 说起来容易，做起来难: V起来 + nhận xét ở cả hai vế."},
+      {"t": "choose", "q": "这个问题太难了，我想了半天也没想＿＿好办法。", "opts": ["出", "起", "下", "开"], "a": 0, "vi": "Câu hỏi này khó quá, tôi nghĩ mãi cũng không nghĩ ra cách hay.", "why": "Cách giải quyết là cái mới phải nghĩ ra → 想出. 想起 là nhớ ra điều đã biết, 想开 là \"nghĩ thoáng\"."},
+      {"t": "order", "parts": ["你的", "计划", "听起来", "非常不错。"], "vi": "Kế hoạch của bạn nghe có vẻ rất hay.", "why": "Chủ ngữ (你的计划) + 听起来 + lời nhận xét. 听起来 dùng khi đánh giá điều mình nghe người khác kể."},
+      {"t": "order", "parts": ["我", "终于", "想起", "她的名字", "来了。"], "vi": "Cuối cùng tôi cũng nhớ ra tên cô ấy.", "why": "Nhớ ra điều đã biết → 想起来; tân ngữ 她的名字 chen giữa 想起 và 来."},
+      {"t": "pos", "q": "{A}这件{B}衣服{C}穿{D}很舒服。", "word": "起来", "a": 3, "vi": "Chiếc áo này mặc vào thấy rất thoải mái.", "why": "起来 đứng ngay sau động từ 穿, trước lời nhận xét 很舒服: 穿起来很舒服."},
+      {"t": "pos", "q": "{A}我{B}一时{C}想不{D}他的电话号码来。", "word": "起", "a": 3, "vi": "Nhất thời tôi không nhớ ra số điện thoại của anh ấy.", "why": "Số điện thoại là điều đã biết mà quên → 想不起…来; 起 đứng sau 想不, tân ngữ chen trước 来."},
+      {"t": "error", "opts": ["这个菜闻起来很香。", "他看上去只有二十岁。", "这台电脑用上去很方便。", "这个故事听起来很有意思。"], "a": 2, "fix": "这台电脑用起来很方便。", "vi": "Chiếc máy tính này dùng thấy rất tiện.", "why": "Chỉ 看 mới đi với 上去 để đánh giá. Với 用 phải nói 用起来."},
+      {"t": "error", "opts": ["我想起来了，明天是妈妈的生日。", "大家一起想出了一个好主意。", "那个人的名字我怎么也想不起来。", "我想不起来解决这个问题的办法。"], "a": 3, "fix": "我想不出解决这个问题的办法。", "vi": "Tôi không nghĩ ra cách giải quyết vấn đề này.", "why": "Cách giải quyết là cái mới cần nghĩ ra → 想不出(来). 想不起来 chỉ dùng khi quên mất điều đã biết."},
+      {"t": "trans", "vi": "Cái túi này trông có vẻ rất đắt.", "parts": ["这个包", "看起来", "很贵。"], "extra": ["看出来", "看上来"], "why": "\"Trông có vẻ\" = 看起来 (hoặc 看上去), theo sau là nhận xét. Không có 看上来; 看出来 là \"nhìn ra\"."},
+      {"t": "trans", "vi": "Tôi đã nghĩ ra một cách hay.", "parts": ["我", "想出了", "一个", "好办法。"], "extra": ["想起了", "想来了"], "why": "Cách hay là cái mới nghĩ ra → 想出; 想起 chỉ là nhớ ra điều đã biết."}
+    ]
+  },
+  {
+    "id": "l-buliao-buqi",
+    "level": 5,
+    "cat": "Bổ ngữ",
+    "title": "Bổ ngữ khả năng V得了/V不了, V得起/V不起, V得动/V不动, V得下/V不下",
+    "pattern": "V + 得/不 + 了 (liǎo): làm được hay không (nói chung, hoặc vì quá nhiều) · V + 得/不 + 起: có đủ tiền/điều kiện không (买不起、住不起) · V + 得/不 + 动: có đủ sức để di chuyển/làm không (走不动、搬不动) · V + 得/不 + 下: có đủ chỗ chứa không (坐不下、放不下、吃不下)",
+    "explain": "Bốn bổ ngữ khả năng này cho biết lý do làm được hay không làm được. 了 (đọc liǎo) là khả năng chung: có việc nên 去不了, đồ ăn nhiều quá nên 吃不了. 起 nói về tiền bạc, điều kiện: 买不起 = không đủ tiền mua. 动 nói về sức lực: 走不动 = mệt quá không đi nổi, 搬不动 = nặng quá không khiêng nổi. 下 nói về chỗ chứa: 坐不下 = không đủ chỗ ngồi, 吃不下 = no rồi không ăn thêm được. Tiếng Việt chỉ nói \"không … được / nổi\" nên người Việt hay dùng lẫn, cần nhìn lý do trong câu.",
+    "points": [
+      "了 (liǎo): làm được không nói chung, hoặc vì quá nhiều: 去不了、吃不了这么多",
+      "起: đủ tiền/điều kiện: 买不起、吃不起、住不起",
+      "动: đủ sức: 走不动、拿不动、搬得动",
+      "下: đủ chỗ chứa: 坐得下、放不下、吃不下 (no rồi)",
+      "Không dùng 没 với bổ ngữ khả năng: 买不起, không nói 没买得起"
+    ],
+    "mistakes": [
+      {"wrong": "这么贵的手机我买不了起。", "right": "这么贵的手机我买不起。", "why": "Bổ ngữ khả năng chỉ có một thành phần: 买不起. Không ghép 了 với 起."},
+      {"wrong": "这个箱子太重了，我搬不起。", "right": "这个箱子太重了，我搬不动。", "why": "Lý do là nặng (sức lực) → 搬不动. 起 dùng cho tiền bạc, điều kiện."},
+      {"wrong": "这辆车不能坐下八个人。", "right": "这辆车坐不下八个人。", "why": "Nói không đủ chỗ chứa dùng bổ ngữ khả năng V不下, tự nhiên hơn 不能坐下."}
+    ],
+    "examples": [
+      {"zh": "我明天有事，去不了。", "vi": "Ngày mai tôi có việc, không đi được."},
+      {"zh": "这里的房子太贵了，我们住不起。", "vi": "Nhà ở đây đắt quá, chúng tôi không ở nổi."},
+      {"zh": "爷爷年纪大了，走不动了。", "vi": "Ông lớn tuổi rồi, đi không nổi nữa."},
+      {"zh": "这个教室坐得下五十个人。", "vi": "Phòng học này ngồi được năm mươi người."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这么多菜，我一个人吃不＿＿。", "opts": ["了", "起", "动", "住"], "a": 0, "vi": "Nhiều món thế này, một mình tôi ăn không hết.", "why": "Lý do là quá nhiều → 吃不了. 吃不起 là không đủ tiền ăn, 吃不动 là không nhai nổi."},
+      {"t": "choose", "q": "这家饭店太贵了，我们吃不＿＿。", "opts": ["起", "了", "下", "动"], "a": 0, "vi": "Nhà hàng này đắt quá, chúng ta ăn không nổi.", "why": "Lý do là tiền (太贵) → 吃不起."},
+      {"t": "choose", "q": "我走了一整天，累得走不＿＿了。", "opts": ["动", "起", "下", "住"], "a": 0, "vi": "Tôi đi cả ngày, mệt đến mức đi không nổi nữa.", "why": "Lý do là hết sức (累) → 走不动."},
+      {"t": "choose", "q": "这个箱子太小，放不＿＿这么多衣服。", "opts": ["下", "起", "动", "到"], "a": 0, "vi": "Cái va li này nhỏ quá, không để vừa nhiều quần áo thế này.", "why": "Lý do là không đủ chỗ chứa → 放不下."},
+      {"t": "order", "parts": ["这么贵的房子", "我们", "根本", "买不起。"], "alt": ["我们这么贵的房子根本买不起。"], "vi": "Căn nhà đắt thế này chúng ta hoàn toàn không mua nổi.", "why": "Tân ngữ đưa lên đầu câu làm chủ đề; 根本 + 买不起 (không đủ tiền)."},
+      {"t": "order", "parts": ["你", "一个人", "搬得动", "这张桌子", "吗？"], "alt": ["这张桌子你一个人搬得动吗？"], "vi": "Một mình bạn khiêng nổi cái bàn này không?", "why": "Hỏi về sức lực → 搬得动; câu hỏi có/không thêm 吗 ở cuối."},
+      {"t": "pos", "q": "明天{A}的会你{B}来{C}了{D}吗？", "word": "得", "a": 2, "vi": "Cuộc họp ngày mai bạn đến được không?", "why": "Bổ ngữ khả năng: V + 得 + 了 → 来得了. 得 đứng giữa động từ và 了."},
+      {"t": "pos", "q": "{A}这个箱子{B}太重了，我{C}搬{D}。", "word": "不动", "a": 3, "vi": "Cái thùng này nặng quá, tôi khiêng không nổi.", "why": "不动 đứng ngay sau động từ 搬: 搬不动. Không đặt 不 trước động từ."},
+      {"t": "error", "opts": ["这个房间住得下四个人。", "我太累了，走不动了。", "这么贵的车，我买不了起。", "明天我有事，去不了。"], "a": 2, "fix": "这么贵的车，我买不起。", "vi": "Xe đắt thế này, tôi không mua nổi.", "why": "Lý do là tiền → 买不起; không ghép 了 và 起 với nhau."},
+      {"t": "error", "opts": ["这么多饭我一个人吃不了。", "你一个人搬得动这台冰箱吗？", "这本书太贵，我没买得起。", "这辆车坐得下七个人。"], "a": 2, "fix": "这本书太贵，我买不起。", "vi": "Cuốn sách này đắt quá, tôi không mua nổi.", "why": "Phủ định bổ ngữ khả năng là V不C (买不起), không dùng 没."},
+      {"t": "trans", "vi": "Tôi no quá rồi, một miếng cũng không ăn thêm được nữa.", "parts": ["我", "太饱了，", "一口也", "吃不下了。"], "extra": ["不吃下", "吃不起"], "why": "No rồi, bụng không còn chỗ → 吃不下. 吃不起 là không đủ tiền."},
+      {"t": "trans", "vi": "Chiếc xe này ngồi được năm người.", "parts": ["这辆车", "坐得下", "五个人。"], "extra": ["坐下得", "坐得起"], "why": "Nói về chỗ chứa → 坐得下; 得 đứng giữa động từ và 下."}
+    ]
+  },
+  {
+    "id": "l-le-shiliang",
+    "level": 4,
+    "cat": "Trợ từ & thời thể",
+    "title": "了 với thời lượng: 学了两年 và 学了两年了, 三天没睡好了",
+    "pattern": "V + 了 + thời lượng (+ O): việc đã kéo dài bao lâu, thường đã kết thúc · V + 了 + thời lượng + 了: đến giờ đã kéo dài bao lâu, vẫn còn tiếp tục · V + O + V + 了 + thời lượng (+ 了) · Thời lượng + 没 + V + 了: đã bao lâu không làm",
+    "explain": "Khi nói một việc kéo dài bao lâu, vị trí của 了 thay đổi nghĩa. 我学了两年汉语 = tôi đã học hai năm (chuyện đã qua, có thể đã thôi học). 我学了两年汉语了 = tôi học được hai năm rồi, đến giờ vẫn đang học. Muốn nói \"đã bao lâu không làm gì\" thì thời lượng đứng TRƯỚC 没: 三天没睡好了、好几天没见了 (khác tiếng Việt \"không ngủ ngon ba ngày rồi\"). Động từ ly hợp như 睡觉、见面 thì thời lượng chen giữa: 睡了八个小时(觉).",
+    "points": [
+      "V了 + thời lượng: đã làm bao lâu (thường đã xong): 昨天我等了他一个小时",
+      "V了 + thời lượng + 了: đến giờ đã bao lâu, còn tiếp tục: 我在这儿住了三年了",
+      "Có tân ngữ: 学汉语学了两年 hoặc 学了两年汉语; tân ngữ đại từ đứng trước thời lượng: 等了他一个小时",
+      "Bao lâu không làm: thời lượng + 没 + V + 了: 三天没睡好了",
+      "Ly hợp từ: 睡了八个小时(觉)、见了一次面, không nói 睡觉了八个小时"
+    ],
+    "mistakes": [
+      {"wrong": "我没睡好三天了。", "right": "我三天没睡好了。", "why": "Nói \"đã bao lâu không làm\" thì thời lượng đứng trước 没. Người Việt hay để thời lượng ở cuối như tiếng Việt."},
+      {"wrong": "昨天我睡觉了八个小时。", "right": "昨天我睡了八个小时。", "why": "睡觉 là động từ ly hợp: thời lượng chen giữa 睡 và 觉 (睡了八个小时觉) hoặc bỏ 觉."},
+      {"wrong": "我等了一个小时他。", "right": "我等了他一个小时。", "why": "Tân ngữ là đại từ chỉ người thì đứng trước thời lượng."}
+    ],
+    "examples": [
+      {"zh": "我学了三年汉语了，还想继续学。", "vi": "Tôi học tiếng Trung được ba năm rồi, vẫn muốn học tiếp."},
+      {"zh": "去年夏天他在北京住了两个月。", "vi": "Mùa hè năm ngoái anh ấy ở Bắc Kinh hai tháng."},
+      {"zh": "我们好几天没见了，你去哪儿了？", "vi": "Mấy hôm nay chúng ta không gặp nhau, bạn đi đâu vậy?"},
+      {"zh": "她看电视看了一个晚上。", "vi": "Cô ấy xem ti vi cả buổi tối."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我来北京已经三年＿＿，现在还住在这儿。", "opts": ["了", "过", "着", "的"], "a": 0, "vi": "Tôi đến Bắc Kinh đã ba năm rồi, bây giờ vẫn sống ở đây.", "why": "Đến giờ đã kéo dài bao lâu (vẫn còn ở) → thời lượng + 了 ở cuối câu."},
+      {"t": "choose", "q": "这篇文章我＿＿两个小时了，还没写完。", "opts": ["写了", "写着", "写过", "在写"], "a": 0, "vi": "Bài văn này tôi viết hai tiếng rồi mà vẫn chưa xong.", "why": "Mẫu V + 了 + thời lượng + 了: đã làm bao lâu đến giờ. 着、过、在 không đi với thời lượng như vậy."},
+      {"t": "choose", "q": "我们好几天没联系＿＿，你最近忙什么呢？", "opts": ["了", "过", "着", "的"], "a": 0, "vi": "Mấy hôm nay chúng ta không liên lạc, dạo này bạn bận gì vậy?", "why": "Thời lượng + 没 + V + 了 = đã bao lâu không làm, tính đến bây giờ."},
+      {"t": "choose", "q": "我已经三天没＿＿了，眼睛都红了。", "opts": ["睡好", "睡得好", "好睡", "睡过好"], "a": 0, "vi": "Tôi đã ba ngày không ngủ ngon rồi, mắt đỏ cả lên.", "why": "没 + V + bổ ngữ kết quả (睡好). Sau 没 không dùng bổ ngữ trạng thái 睡得好."},
+      {"t": "order", "parts": ["他", "在这家公司", "工作了", "十年了。"], "vi": "Anh ấy làm ở công ty này được mười năm rồi (vẫn đang làm).", "why": "Nơi chốn 在这家公司 đứng trước động từ; V了 + thời lượng + 了 = vẫn tiếp tục đến nay."},
+      {"t": "order", "parts": ["我", "已经", "两个星期", "没", "运动了。"], "vi": "Tôi đã hai tuần không tập thể dục rồi.", "why": "Thời lượng 两个星期 đứng trước 没; 已经 đứng trước thời lượng."},
+      {"t": "pos", "q": "{A}我{B}已经{C}三天{D}吃早饭了。", "word": "没", "a": 3, "vi": "Tôi đã ba ngày không ăn sáng rồi.", "why": "Thời lượng đứng trước 没: 三天没吃早饭了."},
+      {"t": "pos", "q": "昨天我{A}等{B}他半个小时{C}，他{D}才来。", "word": "了", "a": 1, "vi": "Hôm qua tôi đợi anh ấy nửa tiếng, anh ấy mới đến.", "why": "Việc đã xong trong quá khứ → V + 了 + (tân ngữ đại từ) + thời lượng: 等了他半个小时. Không thêm 了 cuối vì việc chờ đã kết thúc."},
+      {"t": "error", "opts": ["我来中国两年了。", "他病了三天了，还没好。", "我们已经十年没见面了。", "昨天我睡觉了八个小时。"], "a": 3, "fix": "昨天我睡了八个小时。", "vi": "Hôm qua tôi ngủ tám tiếng.", "why": "睡觉 là động từ ly hợp: thời lượng chen giữa (睡了八个小时觉) hoặc chỉ dùng 睡."},
+      {"t": "error", "opts": ["我学了三年汉语了。", "她在这儿等你半天了。", "我等了一个小时他。", "他们结婚五年了。"], "a": 2, "fix": "我等了他一个小时。", "vi": "Tôi đợi anh ấy một tiếng.", "why": "Tân ngữ đại từ chỉ người (他) đứng trước thời lượng: 等了他一个小时."},
+      {"t": "trans", "vi": "Tôi học tiếng Trung được hai năm rồi (vẫn đang học).", "parts": ["我", "学汉语", "学了", "两年了。"], "extra": ["两年学", "了两年"], "why": "Có tân ngữ thì lặp động từ: 学汉语 + 学了 + thời lượng + 了 (vẫn tiếp tục)."},
+      {"t": "trans", "vi": "Tôi đã một tuần không gọi điện cho mẹ rồi.", "parts": ["我", "已经", "一个星期", "没给妈妈打电话了。"], "extra": ["没一个星期", "不给妈妈打电话"], "why": "Thời lượng đứng trước 没 (一个星期没…了), không đặt cuối câu như tiếng Việt; việc đã qua dùng 没, không dùng 不."}
+    ]
+  },
+  {
+    "id": "l-le-guo-zhe-zai",
+    "level": 4,
+    "cat": "Trợ từ & thời thể",
+    "title": "Tổng hợp phân biệt 了 / 过 / 着 / 在(正在)",
+    "pattern": "V + 了: hành động đã hoàn thành · V + 过: đã từng (kinh nghiệm) · V + 着: trạng thái kéo dài / cách thức (笑着说) · 在/正在 + V (+ 呢): đang làm",
+    "explain": "Bốn từ đều liên quan đến thời gian của hành động nhưng khác nhau: 了 cho biết việc đã xong (我买了一本书). 过 nói về kinh nghiệm đã từng có (我去过长城), phủ định 没 + V + 过. 着 chỉ trạng thái đang kéo dài (门开着、墙上挂着画) hoặc cách làm một việc khác (笑着说). 在/正在 nói hành động đang diễn ra lúc đó (他正在吃饭呢). Thói quen lặp lại (常常、每天) không dùng 了; phủ định quá khứ 没 + V thì bỏ 了.",
+    "points": [
+      "了: đã xong; phủ định 没 + V (bỏ 了)",
+      "过: đã từng; phủ định 没 + V + 过; hay đi với 从来没、以前",
+      "着: trạng thái kéo dài (开着、穿着、放着) hoặc V1着V2 (站着说话)",
+      "在/正在 + V (+ 呢): đang làm vào một thời điểm",
+      "Thói quen, việc lặp lại (常常、每天) không dùng 了"
+    ],
+    "mistakes": [
+      {"wrong": "我小时候常常去了奶奶家。", "right": "我小时候常常去奶奶家。", "why": "Việc lặp lại thành thói quen (常常) không dùng 了."},
+      {"wrong": "我没看了那部电影。", "right": "我没看那部电影。", "why": "Phủ định việc đã qua dùng 没 + V, bỏ 了. Muốn nói \"chưa từng\" thì 没看过."},
+      {"wrong": "我从来没吃了北京烤鸭。", "right": "我从来没吃过北京烤鸭。", "why": "\"Chưa bao giờ, chưa từng\" là kinh nghiệm → 没 + V + 过."}
+    ],
+    "examples": [
+      {"zh": "我去过两次上海。", "vi": "Tôi từng đến Thượng Hải hai lần."},
+      {"zh": "外面下着雨，带把伞吧。", "vi": "Bên ngoài đang mưa, mang theo ô đi."},
+      {"zh": "妈妈正在做饭呢。", "vi": "Mẹ đang nấu cơm."},
+      {"zh": "我昨天买了一件新衣服。", "vi": "Hôm qua tôi mua một bộ quần áo mới."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我去＿＿长城，那儿真美！", "opts": ["过", "着", "在", "正"], "a": 0, "vi": "Tôi từng đến Vạn Lý Trường Thành, ở đó đẹp thật!", "why": "Nói kinh nghiệm đã từng có → V + 过."},
+      {"t": "choose", "q": "你进来的时候，他＿＿打电话呢。", "opts": ["正在", "了", "过", "着"], "a": 0, "vi": "Lúc bạn đi vào, anh ấy đang gọi điện thoại.", "why": "Hành động đang diễn ra vào một thời điểm → 正在 + V + 呢. 了/过/着 đứng sau động từ, không đứng trước."},
+      {"t": "choose", "q": "门开＿＿，可是里面一个人也没有。", "opts": ["着", "过", "在", "正"], "a": 0, "vi": "Cửa đang mở, nhưng bên trong không có ai cả.", "why": "Trạng thái kéo dài (cửa vẫn để mở) → V + 着."},
+      {"t": "choose", "q": "我从来没吃＿＿这么好吃的饺子。", "opts": ["过", "了", "着", "在"], "a": 0, "vi": "Tôi chưa bao giờ ăn sủi cảo ngon thế này.", "why": "从来没 + V + 过 = chưa từng. Sau 没 không dùng 了."},
+      {"t": "order", "parts": ["黑板上", "写着", "几个", "大字。"], "vi": "Trên bảng có viết mấy chữ to.", "why": "Câu tồn tại: nơi chốn + V着 + số lượng + vật. 着 chỉ trạng thái kéo dài."},
+      {"t": "order", "parts": ["我", "以前", "学过", "一点儿", "日语。"], "alt": ["以前我学过一点儿日语。"], "vi": "Trước đây tôi từng học một chút tiếng Nhật.", "why": "以前 + V过 = trước đây từng làm; 以前 đứng đầu câu hoặc sau chủ ngữ đều được."},
+      {"t": "pos", "q": "{A}他{B}笑{C}说{D}：“欢迎你们！”", "word": "着", "a": 2, "vi": "Anh ấy cười nói: \"Chào mừng các bạn!\"", "why": "V1着 + V2: 笑着说 = vừa cười vừa nói, 着 chỉ cách thức của hành động sau."},
+      {"t": "pos", "q": "{A}这本小说{B}我{C}看{D}两遍。", "word": "过", "a": 3, "vi": "Cuốn tiểu thuyết này tôi từng đọc hai lần.", "why": "过 đứng ngay sau động từ, trước số lần: 看过两遍."},
+      {"t": "error", "opts": ["桌子上放着几本书。", "他去过两次北京。", "我小时候常常去了外婆家。", "我到的时候，他们正在开会。"], "a": 2, "fix": "我小时候常常去外婆家。", "vi": "Hồi nhỏ tôi thường đến nhà bà ngoại.", "why": "Thói quen lặp lại (常常) không dùng 了."},
+      {"t": "error", "opts": ["我没去过上海。", "他在门口站着呢。", "昨天我没看了那场比赛。", "她穿着一条红裙子。"], "a": 2, "fix": "昨天我没看那场比赛。", "vi": "Hôm qua tôi không xem trận đấu đó.", "why": "Phủ định việc đã qua dùng 没 + V, phải bỏ 了."},
+      {"t": "trans", "vi": "Tôi chưa bao giờ đến Hà Nội.", "parts": ["我", "从来", "没", "去过", "河内。"], "extra": ["去了", "不"], "why": "\"Chưa bao giờ\" = 从来没 + V + 过. Không dùng 了 hay 不."},
+      {"t": "trans", "vi": "Lúc mẹ về, tôi đang làm bài tập.", "parts": ["妈妈回来的时候，", "我", "正在", "做作业。"], "extra": ["做了", "着"], "why": "Hành động đang diễn ra vào lúc một việc khác xảy ra → 正在 + V."}
+    ]
+  }
+]

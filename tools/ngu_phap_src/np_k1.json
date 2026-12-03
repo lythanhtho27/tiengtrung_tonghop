@@ -1,0 +1,150 @@
+[
+  {
+    "id": "k-xian-ranhou",
+    "level": 3,
+    "cat": "Câu phức & liên từ",
+    "title": "Trình tự 先…然后/再/接着…最后",
+    "pattern": "S + 先 + V1，然后 + (S) + V2 · S + 先 + V1，(S) + 再 + V2 · 先…，接着…，最后…",
+    "explain": "Dùng để kể các bước làm việc theo thứ tự: 先 là “trước tiên”, 然后 là “sau đó”, 再 là “rồi mới”, 接着 là “tiếp theo”, 最后 là “cuối cùng”. Điểm khó là vị trí: 先 và 再 là phó từ nên đứng SAU chủ ngữ, ngay trước động từ (我先吃饭, 你再走); còn 然后, 接着, 最后 có thể đứng đầu vế, trước chủ ngữ (然后我们去看电影). Tiếng Việt nói “trước tiên bạn…” nên người Việt hay đặt 先 trước chủ ngữ — đó là lỗi.",
+    "points": [
+      "先 đứng sau chủ ngữ, trước động từ: 我先…, không nói 先我….",
+      "再 cũng là phó từ: (S) + 再 + V; không đặt 再 trước chủ ngữ.",
+      "然后/接着/最后 đứng đầu vế, có thể đứng trước chủ ngữ mới: 然后我们….",
+      "Có thể dùng 然后再 cùng nhau: 先…，然后再…."
+    ],
+    "mistakes": [
+      {"wrong": "先你把门打开，再进去。", "right": "你先把门打开，再进去。", "why": "先 là phó từ, đứng sau chủ ngữ 你, không đứng đầu câu như “trước tiên” trong tiếng Việt."},
+      {"wrong": "我先去换衣服，再你们出发吧。", "right": "我先去换衣服，然后你们出发吧。", "why": "Vế sau có chủ ngữ mới 你们 thì dùng 然后 ở đầu vế; 再 phải đứng sau chủ ngữ (你们再出发)."}
+    ],
+    "examples": [
+      {"zh": "我们先去吃午饭，然后去逛书店。", "vi": "Chúng ta đi ăn trưa trước, sau đó đi dạo hiệu sách."},
+      {"zh": "你先休息一下，再开始工作吧。", "vi": "Bạn nghỉ một lát đã rồi hãy bắt đầu làm việc."},
+      {"zh": "先把米洗干净，接着放水，最后打开电饭锅。", "vi": "Trước tiên vo gạo sạch, tiếp theo cho nước, cuối cùng bật nồi cơm điện."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我们＿＿吃饭，然后去看电影吧。", "opts": ["先", "最后", "又", "才"], "a": 0, "vi": "Chúng ta ăn cơm trước, sau đó đi xem phim nhé.", "why": "Bước đầu tiên dùng 先, bước sau dùng 然后. 最后 là bước cuối, không đứng trước 然后; 又 dùng cho việc đã xảy ra."},
+      {"t": "choose", "q": "你先把菜洗干净，＿＿放进锅里。", "opts": ["再", "先", "又", "还"], "a": 0, "vi": "Bạn rửa rau sạch trước rồi mới cho vào nồi.", "why": "先…再…: làm việc trước rồi mới làm việc sau. 又 dùng cho việc lặp lại đã xảy ra, 还 không chỉ trình tự."},
+      {"t": "choose", "q": "先坐地铁到人民广场，＿＿换公交车，最后走五分钟就到了。", "opts": ["然后", "最后", "所以", "先"], "a": 0, "vi": "Trước tiên đi tàu điện ngầm đến quảng trường Nhân Dân, sau đó đổi xe buýt, cuối cùng đi bộ năm phút là tới.", "why": "Ba bước: 先 → 然后 → 最后. 最后 đã dùng cho bước cuối; 所以 chỉ nguyên nhân – kết quả."},
+      {"t": "choose", "q": "我先去银行取钱，＿＿我们一起去买东西。", "opts": ["然后", "再", "先", "才"], "a": 0, "vi": "Tôi đi ngân hàng rút tiền trước, sau đó chúng ta cùng đi mua đồ.", "why": "Sau chỗ trống là chủ ngữ mới 我们 → dùng 然后 (đứng trước chủ ngữ được). 再 và 才 là phó từ, phải đứng sau chủ ngữ: 我们再…."},
+      {"t": "order", "parts": ["他每天早上", "先跑步，", "然后洗澡，", "最后", "吃早饭。"], "vi": "Mỗi sáng anh ấy chạy bộ trước, sau đó tắm, cuối cùng ăn sáng.", "why": "Trình tự 先 → 然后 → 最后; 最后 đứng trước bước cuối cùng."},
+      {"t": "order", "parts": ["你", "先", "填一下", "这张表，", "再", "去三号窗口交钱。"], "vi": "Bạn điền tờ đơn này trước, rồi ra quầy số ba nộp tiền.", "why": "先 đứng sau chủ ngữ 你; 再 đứng trước động từ của bước sau."},
+      {"t": "pos", "q": "{A}我们{B}先去博物馆，然后{C}去公园，{D}回酒店。", "word": "最后", "a": 3, "vi": "Chúng ta đi bảo tàng trước, sau đó đi công viên, cuối cùng về khách sạn.", "why": "最后 đứng đầu bước cuối cùng (回酒店); không đứng cạnh 然后."},
+      {"t": "pos", "q": "到了北京以后，{A}你{B}先休息一下，{C}我们{D}去吃烤鸭。", "word": "再", "a": 3, "vi": "Đến Bắc Kinh rồi, bạn nghỉ ngơi một chút trước, rồi chúng ta đi ăn vịt quay.", "why": "再 là phó từ, đứng sau chủ ngữ 我们 và ngay trước động từ 去; không đặt trước chủ ngữ."},
+      {"t": "error", "opts": ["我们先吃饭，然后去散步。", "你先写作业，再看电视。", "先你洗手，再吃水果。", "他先去了银行，然后去了邮局。"], "a": 2, "fix": "你先洗手，再吃水果。", "vi": "Con rửa tay trước rồi hãy ăn hoa quả.", "why": "先 là phó từ, phải đứng sau chủ ngữ 你, không đứng đầu câu."},
+      {"t": "error", "opts": ["你先去买票，我再去找座位。", "我们先看说明书，然后再安装。", "老师先讲课，接着学生做练习。", "我先做完作业，再我去打球。"], "a": 3, "fix": "我先做完作业，再去打球。", "vi": "Tôi làm xong bài tập trước rồi mới đi chơi bóng.", "why": "再 không đứng trước chủ ngữ. Cùng chủ ngữ thì bỏ 我 ở vế sau: 再去打球."},
+      {"t": "trans", "vi": "Chúng ta đi siêu thị mua đồ trước, sau đó về nhà nấu cơm.", "parts": ["我们", "先去", "超市买东西，", "然后", "回家做饭。"], "extra": ["以前", "先我们"], "why": "“Trước” chỉ trình tự là 先 (đứng sau chủ ngữ), không phải 以前 (trước đây)."},
+      {"t": "trans", "vi": "Cô ấy rửa rau trước, tiếp đó thái thịt, cuối cùng bật bếp.", "parts": ["她先洗菜，", "接着", "切肉，", "最后", "开火。"], "extra": ["后来", "最后先"], "why": "Kể các bước: 先 → 接着 → 最后. 后来 dùng kể chuyện đã qua (về sau), không dùng cho các bước làm liên tiếp."}
+    ]
+  },
+  {
+    "id": "k-yaome",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Lựa chọn 要么…要么 / 或者 / 还是",
+    "pattern": "A + 还是 + B？(câu hỏi lựa chọn) · A + 或者 + B (câu trần thuật) · 要么 + A，要么 + B (hoặc là… hoặc là…, chỉ có hai đường)",
+    "explain": "Tiếng Việt đều nói “hay/hoặc”, nhưng tiếng Trung chia rõ: 还是 dùng trong câu HỎI lựa chọn (你喝茶还是喝咖啡？), cuối câu không thêm 吗; 或者 dùng trong câu kể, câu đề nghị (周末我看书或者听音乐). 还是 cũng dùng trong câu kể khi nói điều chưa quyết định hoặc sau 不管/无论. 要么…要么… là “hoặc là… hoặc là…”, nhấn mạnh chỉ có hai khả năng, phải chọn một, giọng dứt khoát; 要么 luôn đi thành cặp.",
+    "points": [
+      "Câu hỏi lựa chọn: A 还是 B？ — không thêm 吗.",
+      "Câu kể/đề nghị: A 或者 B (都可以/都行).",
+      "要么…要么: hai lựa chọn duy nhất, dứt khoát; không dùng 要么 một mình.",
+      "Sau 不管/无论 dùng 还是: 不管刮风还是下雨…."
+    ],
+    "mistakes": [
+      {"wrong": "你喜欢猫或者狗？", "right": "你喜欢猫还是狗？", "why": "Câu hỏi bắt người nghe chọn một → dùng 还是, không dùng 或者."},
+      {"wrong": "你去还是不去吗？", "right": "你去还是不去？", "why": "Câu hỏi lựa chọn với 还是 đã là câu hỏi, không thêm 吗."}
+    ],
+    "examples": [
+      {"zh": "这件衣服你要红的还是蓝的？", "vi": "Chiếc áo này bạn lấy cái màu đỏ hay màu xanh?"},
+      {"zh": "你可以坐公交车或者骑自行车去。", "vi": "Bạn có thể đi xe buýt hoặc đạp xe đi."},
+      {"zh": "要么你现在就走，要么留下来帮忙。", "vi": "Hoặc là bạn đi ngay bây giờ, hoặc là ở lại giúp một tay."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你喝茶＿＿喝咖啡？", "opts": ["还是", "或者", "要么", "而且"], "a": 0, "vi": "Bạn uống trà hay uống cà phê?", "why": "Câu hỏi lựa chọn (dấu ？, bắt chọn một) → 还是. 或者 dùng trong câu kể."},
+      {"t": "choose", "q": "周末我常常去爬山，＿＿在家看书。", "opts": ["或者", "还是", "要么", "而且"], "a": 0, "vi": "Cuối tuần tôi thường đi leo núi hoặc ở nhà đọc sách.", "why": "Câu kể (không phải câu hỏi) → 或者. 要么 phải đi thành cặp; 而且 là “hơn nữa”, không hợp với hai việc thay thế nhau."},
+      {"t": "choose", "q": "＿＿你去，＿＿我去，总得有一个人去。", "opts": ["要么…要么", "还是…还是", "一边…一边", "越…越"], "a": 0, "vi": "Hoặc là bạn đi, hoặc là tôi đi, kiểu gì cũng phải có một người đi.", "why": "Chỉ có hai khả năng, phải chọn một → 要么…要么. 还是…还是 không dùng trong câu kể kiểu này; 一边…一边 là vừa… vừa…."},
+      {"t": "choose", "q": "要么现在就出发，＿＿就别去了。", "opts": ["要么", "还是", "或者", "而且"], "a": 0, "vi": "Hoặc là xuất phát ngay bây giờ, hoặc là đừng đi nữa.", "why": "要么 luôn đi thành cặp 要么…要么; vế trước đã có 要么 thì vế sau cũng phải là 要么."},
+      {"t": "order", "parts": ["你", "想", "坐火车", "还是", "坐飞机？"], "vi": "Bạn muốn đi tàu hỏa hay đi máy bay?", "why": "Câu hỏi lựa chọn: A 还是 B？, hai phương án đặt hai bên 还是."},
+      {"t": "order", "parts": ["我们周末", "要么去爬山，", "要么", "在家", "看电影。"], "vi": "Cuối tuần chúng tôi hoặc là đi leo núi, hoặc là ở nhà xem phim.", "why": "要么…要么 đứng trước mỗi lựa chọn; trạng ngữ nơi chốn 在家 đứng trước động từ 看."},
+      {"t": "pos", "q": "{A}你{B}明天{C}后天来{D}都可以。", "word": "或者", "a": 2, "vi": "Bạn đến ngày mai hoặc ngày kia đều được.", "why": "Câu kể có 都可以 → nối hai lựa chọn bằng 或者, đặt giữa 明天 và 后天."},
+      {"t": "pos", "q": "你是{A}今天走{B}明天走{C}？我好{D}去送你。", "word": "还是", "a": 1, "vi": "Bạn đi hôm nay hay ngày mai? Để tôi còn đi tiễn bạn.", "why": "Câu hỏi lựa chọn (是…还是…？): 还是 đặt giữa hai phương án."},
+      {"t": "error", "opts": ["你喝红茶还是绿茶？", "我们坐地铁或者打车去都行。", "你要咖啡还是茶吗？", "要么你来，要么我去。"], "a": 2, "fix": "你要咖啡还是茶？", "vi": "Bạn muốn cà phê hay trà?", "why": "Câu hỏi lựa chọn với 还是 không thêm 吗 ở cuối."},
+      {"t": "error", "opts": ["周末我一般看书或者听音乐。", "你明天来还是后天来？", "今天晚上我想吃饺子还是面条。", "要么同意，要么不同意，你快说吧。"], "a": 2, "fix": "今天晚上我想吃饺子或者面条。", "vi": "Tối nay tôi muốn ăn sủi cảo hoặc mì.", "why": "Đây là câu kể, không hỏi ai → dùng 或者, không dùng 还是."},
+      {"t": "trans", "vi": "Bạn muốn đi hôm nay hay ngày mai?", "parts": ["你", "想", "今天去", "还是", "明天去？"], "extra": ["或者", "明天去吗？"], "why": "Câu hỏi “… hay …?” = A 还是 B？, không dùng 或者 và không thêm 吗."},
+      {"t": "trans", "vi": "Hoặc là bạn xin lỗi anh ấy, hoặc là sau này đừng gặp anh ấy nữa.", "parts": ["要么你", "向他道歉，", "要么", "以后", "别再见他了。"], "extra": ["还是", "或者"], "why": "“Hoặc là… hoặc là…” dứt khoát, chỉ hai đường → 要么…要么, hai 要么 đi thành cặp."}
+    ]
+  },
+  {
+    "id": "k-yaobushi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Nếu không nhờ/vì 要不是… và giả định …的话",
+    "pattern": "要不是 + điều có thật，(S) + 就/早就/肯定 + kết quả đã có thể xảy ra (+ 了) · (如果/要是) + điều kiện + 的话，(S) + 就 + …",
+    "explain": "要不是 nghĩa là “nếu không phải vì / nếu không nhờ”: sau nó là một việc ĐÃ xảy ra thật, vế sau nói kết quả lẽ ra đã xảy ra nếu không có việc đó (thực tế không xảy ra), hay có 就, 早就, 肯定, 可能 và 了. Ví dụ 要不是你提醒我，我就忘了 = thực tế bạn có nhắc, nên tôi không quên. 的话 đặt ở CUỐI vế điều kiện, nghĩa là “nếu… thì”; có thể đi với 如果/要是 hoặc đứng một mình (你忙的话，就别来了). Không đặt 的话 ở đầu câu.",
+    "points": [
+      "要不是 + sự thật (đã xảy ra); vế sau là kết quả giả định trái với thực tế.",
+      "Vế sau 要不是 hay có 就/早就/肯定/可能 … 了.",
+      "的话 đứng cuối vế điều kiện: (如果)…的话，就….",
+      "Có thể bỏ 如果, chỉ dùng …的话; không đặt 的话 đầu câu."
+    ],
+    "mistakes": [
+      {"wrong": "要不是你帮我，我顺利完成了任务。", "right": "要不是你帮我，我不可能顺利完成任务。", "why": "Vế sau 要不是 nói điều LẼ RA đã xảy ra nếu không có sự giúp đỡ (không hoàn thành được), không phải điều thực tế đã xảy ra."},
+      {"wrong": "的话你不舒服，就早点儿回家吧。", "right": "你不舒服的话，就早点儿回家吧。", "why": "的话 đứng ở cuối vế điều kiện, không đứng đầu câu."}
+    ],
+    "examples": [
+      {"zh": "要不是你提醒我，我早就把她的生日忘了。", "vi": "Nếu không nhờ bạn nhắc, tôi đã quên mất sinh nhật cô ấy rồi."},
+      {"zh": "要不是堵车，我们半个小时就到了。", "vi": "Nếu không phải vì tắc đường, chúng tôi nửa tiếng là đến rồi."},
+      {"zh": "你觉得累的话，就先回去休息吧。", "vi": "Nếu bạn thấy mệt thì về nghỉ trước đi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿你提醒我，我早就把这件事忘了。", "opts": ["要不是", "要是", "因为", "虽然"], "a": 0, "vi": "Nếu không nhờ bạn nhắc, tôi đã quên chuyện này từ lâu rồi.", "why": "Thực tế bạn có nhắc, nên tôi không quên → 要不是 (nếu không nhờ). Dùng 要是/因为 thì thành “vì bạn nhắc nên tôi quên”, vô lý."},
+      {"t": "choose", "q": "要不是这场大雨，我们＿＿到山顶了。", "opts": ["早就", "才", "还", "却"], "a": 0, "vi": "Nếu không phải vì trận mưa to này, chúng tôi đã lên đến đỉnh núi từ lâu rồi.", "why": "Vế sau 要不是 nói kết quả lẽ ra đã xảy ra, hay dùng 早就…了. 才 (mới) mâu thuẫn với 了 ở đây."},
+      {"t": "choose", "q": "明天下雨＿＿，比赛就推迟。", "opts": ["的话", "要不是", "否则", "不然"], "a": 0, "vi": "Nếu ngày mai mưa thì trận đấu sẽ hoãn lại.", "why": "Điều kiện giả định ở tương lai, đặt 的话 ở cuối vế điều kiện. 要不是 phải đứng đầu vế và đi với sự thật đã xảy ra; 否则/不然 đứng đầu vế sau."},
+      {"t": "choose", "q": "要不是他开车送我去医院，＿＿。", "opts": ["我可能就危险了", "我很快就好了", "我自己去了医院", "我很感谢他"], "a": 0, "vi": "Nếu không nhờ anh ấy lái xe đưa tôi đi bệnh viện, có lẽ tôi đã gặp nguy hiểm rồi.", "why": "Vế sau 要不是 là điều lẽ ra đã xảy ra nếu không có anh ấy giúp → nguy hiểm. Các phương án khác không phải kết quả giả định."},
+      {"t": "order", "parts": ["要不是", "你", "帮我", "找到钥匙，", "我今天", "就进不了门了。"], "vi": "Nếu không nhờ bạn tìm giúp chìa khóa, hôm nay tôi đã không vào được nhà rồi.", "why": "要不是 + việc có thật (bạn tìm được chìa khóa); vế sau 就…了 là kết quả giả định."},
+      {"t": "order", "parts": ["你", "有时间", "的话，", "就来", "我家吃饭吧。"], "alt": ["有时间的话，你就来我家吃饭吧。"], "vi": "Nếu bạn có thời gian thì đến nhà tôi ăn cơm nhé.", "why": "的话 đứng cuối vế điều kiện; 就 mở đầu phần kết quả. Chủ ngữ 你 có thể đứng đầu câu hoặc đầu vế sau."},
+      {"t": "pos", "q": "你{A}明天{B}有空{C}，{D}我们一起去看展览吧。", "word": "的话", "a": 2, "vi": "Nếu ngày mai bạn rảnh thì chúng ta cùng đi xem triển lãm nhé.", "why": "的话 đặt ở cuối vế điều kiện (sau 有空), trước dấu phẩy."},
+      {"t": "pos", "q": "{A}这场大雪{B}，我们{C}早就{D}到家了。", "word": "要不是", "a": 0, "vi": "Nếu không phải vì trận tuyết lớn này, chúng tôi đã về đến nhà từ lâu rồi.", "why": "要不是 đứng đầu vế, ngay trước điều có thật (这场大雪)."},
+      {"t": "error", "opts": ["要不是你帮忙，我一个人肯定做不完。", "要是你不想去的话，就别去了。", "要不是他迟到，我们就能赶上火车了。", "要不是你帮我，我顺利完成了作业。"], "a": 3, "fix": "要不是你帮我，我不可能顺利完成作业。", "vi": "Nếu không nhờ bạn giúp, tôi không thể hoàn thành bài tập suôn sẻ được.", "why": "Vế sau 要不是 phải là kết quả giả định trái với thực tế (không xong được), không phải điều đã thật sự xảy ra."},
+      {"t": "error", "opts": ["如果明天下雨的话，我们就不去公园了。", "你喜欢的话，就送给你吧。", "的话你累了，就休息一会儿吧。", "要不是有地图，我们早就迷路了。"], "a": 2, "fix": "你累了的话，就休息一会儿吧。", "vi": "Nếu bạn mệt rồi thì nghỉ một lát đi.", "why": "的话 đứng ở cuối vế điều kiện, không đứng đầu câu như “nếu” trong tiếng Việt."},
+      {"t": "trans", "vi": "Nếu không nhờ cậu giúp, tớ đã không tìm được công việc này.", "parts": ["要不是", "你", "帮忙，", "我", "就找不到", "这份工作了。"], "extra": ["如果你", "我找到了"], "why": "“Nếu không nhờ” + việc có thật → 要不是; vế sau là kết quả giả định 就找不到…了."},
+      {"t": "trans", "vi": "Nếu bạn không thích thì đừng ăn nữa.", "parts": ["你", "不喜欢", "的话，", "就", "别吃了。"], "extra": ["要不是", "的话就"], "why": "Điều kiện giả định thông thường dùng …的话，就…. 要不是 chỉ dùng với sự thật đã xảy ra."}
+    ]
+  },
+  {
+    "id": "k-jiusuan",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Cho dù 就算…也 / 就是…也",
+    "pattern": "就算 + giả định，(S) + 也 + … · 就是 + giả định/trường hợp cực đoan，(S) + 也 + …",
+    "explain": "就算 và 就是 (khi đi với 也) nghĩa là “cho dù, dẫu cho”, giống 即使/哪怕 nhưng mang giọng nói hằng ngày hơn. Vế sau luôn có 也 (đặt sau chủ ngữ), cho biết kết quả không thay đổi. Khác 虽然: 虽然 nói một sự thật và đi với 但是/可是; 就算 thường nói một giả định (có thể chưa xảy ra) và đi với 也. Không ghép chéo 虽然…也 hay 就算…但是.",
+    "points": [
+      "就算/就是 + giả định，S + 也 + kết quả không đổi.",
+      "也 là phó từ, đứng sau chủ ngữ vế sau: 就算…，我也….",
+      "虽然 + sự thật → 但是/可是; 就算 + giả định → 也.",
+      "就是 = “cho dù” chỉ khi đi với 也 ở vế sau."
+    ],
+    "mistakes": [
+      {"wrong": "虽然明天下大雪，我们也要去上课。", "right": "就算明天下大雪，我们也要去上课。", "why": "Chuyện ngày mai là giả định, và vế sau dùng 也 → phải dùng 就算. 虽然 nói sự thật và đi với 但是."},
+      {"wrong": "就算你不告诉我，我就知道了。", "right": "就算你不告诉我，我也知道。", "why": "Vế sau của 就算 dùng 也, không dùng 就."}
+    ],
+    "examples": [
+      {"zh": "就算工作再忙，他也每天给家里打电话。", "vi": "Cho dù công việc có bận đến đâu, ngày nào anh ấy cũng gọi điện về nhà."},
+      {"zh": "这种小事，就是孩子也会做。", "vi": "Việc nhỏ như thế này, đến trẻ con cũng biết làm."},
+      {"zh": "就算没有人支持我，我也不会放弃。", "vi": "Cho dù không ai ủng hộ tôi, tôi cũng sẽ không bỏ cuộc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿明天下大雨，我也要去机场接你。", "opts": ["就算", "虽然", "只要", "因为"], "a": 0, "vi": "Cho dù ngày mai mưa to, tôi cũng sẽ ra sân bay đón bạn.", "why": "Mưa ngày mai là giả định, vế sau có 也 → 就算. 虽然 nói sự thật và đi với 但是; 只要 đi với 就."},
+      {"t": "choose", "q": "就算你不说，我＿＿知道是谁做的。", "opts": ["也", "就", "才", "却"], "a": 0, "vi": "Cho dù bạn không nói, tôi cũng biết là ai làm.", "why": "就算 luôn đi với 也 ở vế sau. 就/才 thuộc cặp khác (只要…就, 只有…才)."},
+      {"t": "choose", "q": "这个箱子太重了，就是两个人＿＿抬不动。", "opts": ["也", "就", "才", "再"], "a": 0, "vi": "Cái thùng này nặng quá, cho dù hai người cũng không khiêng nổi.", "why": "就是…也 = cho dù… cũng: nêu trường hợp cực đoan (hai người) mà kết quả vẫn không đổi."},
+      {"t": "choose", "q": "＿＿他已经道歉了，可是我还是很生气。", "opts": ["虽然", "就算", "就是", "哪怕"], "a": 0, "vi": "Tuy anh ấy đã xin lỗi rồi, nhưng tôi vẫn rất giận.", "why": "Xin lỗi là sự thật đã xảy ra, vế sau có 可是 → 虽然. 就算/就是/哪怕 phải đi với 也."},
+      {"t": "order", "parts": ["就算", "失败了", "一百次，", "她", "也不会", "放弃。"], "alt": ["她就算失败了一百次，也不会放弃。"], "vi": "Cho dù thất bại một trăm lần, cô ấy cũng sẽ không bỏ cuộc.", "why": "就算 + giả định; 也不会 + kết quả không đổi. Chủ ngữ 她 có thể đứng trước 就算 hoặc đầu vế sau."},
+      {"t": "order", "parts": ["这个问题", "就是", "老师来了，", "也", "解决不了。"], "alt": ["就是老师来了，这个问题也解决不了。"], "vi": "Vấn đề này cho dù thầy giáo có đến cũng không giải quyết được.", "why": "就是 + trường hợp cực đoan (thầy đến), vế sau có 也 đứng ngay trước động từ."},
+      {"t": "pos", "q": "{A}花再多的钱，{B}我{C}也{D}要把病治好。", "word": "就算", "a": 0, "vi": "Cho dù tốn bao nhiêu tiền, tôi cũng phải chữa khỏi bệnh.", "why": "就算 đứng đầu vế giả định (花再多的钱), không chen vào vế sau."},
+      {"t": "pos", "q": "就算明天下雨，{A}我们{B}会{C}按时{D}出发。", "word": "也", "a": 1, "vi": "Cho dù ngày mai mưa, chúng tôi cũng sẽ xuất phát đúng giờ.", "why": "也 là phó từ, đứng sau chủ ngữ 我们 và trước động từ năng nguyện 会."},
+      {"t": "error", "opts": ["就算你不去，我也要去。", "虽然今天很冷，但是他没穿外套。", "就算你不喜欢，就应该试一试。", "这件事就是他知道了，也没关系。"], "a": 2, "fix": "就算你不喜欢，也应该试一试。", "vi": "Cho dù bạn không thích, cũng nên thử một lần.", "why": "就算 đi với 也, không đi với 就."},
+      {"t": "error", "opts": ["就算没有人帮忙，我也能做完。", "就是再忙，也要吃早饭。", "他虽然很累，但是很开心。", "虽然明天下雨，我也要去爬山。"], "a": 3, "fix": "就算明天下雨，我也要去爬山。", "vi": "Cho dù ngày mai mưa, tôi cũng sẽ đi leo núi.", "why": "Mưa ngày mai là giả định, vế sau có 也 → dùng 就算, không dùng 虽然."},
+      {"t": "trans", "vi": "Cho dù bạn có xin lỗi, cô ấy cũng chưa chắc tha thứ cho bạn.", "parts": ["就算", "你", "道歉了，", "她", "也不一定", "原谅你。"], "extra": ["虽然", "她就"], "why": "“Cho dù… cũng…” = 就算…也…; 也 đứng sau chủ ngữ 她."},
+      {"t": "trans", "vi": "Câu hỏi này cho dù là chuyên gia cũng không trả lời được.", "parts": ["这个问题", "就是", "专家", "也", "回答不了。"], "extra": ["但是", "才"], "why": "就是 + trường hợp cực đoan (chuyên gia) + 也 + kết quả không đổi."}
+    ]
+  }
+]

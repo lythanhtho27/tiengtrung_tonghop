@@ -1,0 +1,158 @@
+[
+  {
+    "id": "l-renwei-yiwei",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phân biệt 认为 / 以为 / 觉得",
+    "pattern": "以为 + mệnh đề: tưởng là (thường hóa ra sai): 我以为…，原来… · 认为 + mệnh đề: cho rằng (nhận định, đánh giá; dùng được 被认为) · 觉得 + tính từ/mệnh đề: cảm thấy (cảm giác cơ thể, cảm xúc; khẩu ngữ)",
+    "explain": "Cả ba đều có thể dịch là \"nghĩ\" nhưng khác nhau rõ. 以为 là \"tưởng\": điều mình nghĩ thường hóa ra không đúng, hay đi với 原来、其实、还以为…呢. 认为 là \"cho rằng\": đưa ra nhận định, đánh giá có lý do, giọng nghiêm túc; có thể nói 被认为 (được cho là), 一致认为. 觉得 là \"cảm thấy\": dùng được cho cảm giác cơ thể (觉得冷、觉得累) và cảm xúc, còn khi nêu ý kiến thì giống 认为 nhưng nhẹ, khẩu ngữ. Cảm giác cơ thể chỉ dùng 觉得; điều nghĩ sai chỉ dùng 以为.",
+    "points": [
+      "以为 = tưởng (sai sự thật): 我以为你走了，原来你还在",
+      "认为 = cho rằng (nhận định); 被认为、大家一致认为",
+      "觉得 = cảm thấy: cảm giác cơ thể, cảm xúc (觉得冷、觉得很高兴); nêu ý kiến nhẹ nhàng",
+      "Không nói 认为冷、以为饿; không nói 被觉得、被以为"
+    ],
+    "mistakes": [
+      {"wrong": "我认为有点儿冷。", "right": "我觉得有点儿冷。", "why": "Cảm giác cơ thể (lạnh, đói, mệt) chỉ dùng 觉得."},
+      {"wrong": "我认为他是老师，原来他是学生。", "right": "我以为他是老师，原来他是学生。", "why": "Điều mình nghĩ hóa ra sai (原来…) → 以为 = tưởng."},
+      {"wrong": "他被觉得是最好的医生。", "right": "他被认为是最好的医生。", "why": "\"Được cho là\" chỉ nói 被认为."}
+    ],
+    "examples": [
+      {"zh": "我以为今天要下雨，没想到是个大晴天。", "vi": "Tôi tưởng hôm nay sẽ mưa, không ngờ trời nắng đẹp."},
+      {"zh": "我认为这个问题应该马上解决。", "vi": "Tôi cho rằng vấn đề này nên giải quyết ngay."},
+      {"zh": "跑完步以后，我觉得很舒服。", "vi": "Chạy bộ xong, tôi cảm thấy rất dễ chịu."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我＿＿你已经回国了，原来你还在北京！", "opts": ["以为", "认为", "觉得"], "a": 0, "vi": "Tôi tưởng bạn đã về nước rồi, hóa ra bạn vẫn còn ở Bắc Kinh!", "why": "Điều nghĩ trước đó sai (原来…) → 以为 = tưởng."},
+      {"t": "choose", "q": "外面下雪了，我＿＿有点儿冷。", "opts": ["觉得", "认为", "以为"], "a": 0, "vi": "Bên ngoài tuyết rơi rồi, tôi thấy hơi lạnh.", "why": "Cảm giác cơ thể (冷) chỉ dùng 觉得."},
+      {"t": "choose", "q": "这种做法被很多医生＿＿是不健康的。", "opts": ["认为", "以为", "觉得"], "a": 0, "vi": "Cách làm này bị nhiều bác sĩ cho là không tốt cho sức khỏe.", "why": "\"Được/bị cho là\" = 被认为. Không nói 被以为、被觉得."},
+      {"t": "choose", "q": "我本来＿＿考试会很难，考完以后才＿＿其实挺简单的。", "opts": ["以为…觉得", "认为…以为", "觉得…以为"], "a": 0, "vi": "Tôi vốn tưởng bài thi sẽ rất khó, thi xong mới thấy thật ra khá dễ.", "why": "Vế đầu là điều tưởng sai (本来…) → 以为; vế sau là cảm nhận thật sau khi thi → 觉得. 以为 không dùng cho nhận định đúng."},
+      {"t": "order", "parts": ["我", "还以为", "你", "今天", "不来了呢。"], "alt": ["我还以为今天你不来了呢。", "今天我还以为你不来了呢。"], "vi": "Tôi còn tưởng hôm nay bạn không đến nữa chứ.", "why": "还以为…呢 = cứ tưởng là… (nhưng không phải). 今天 đặt trước hoặc sau 你 đều được."},
+      {"t": "order", "parts": ["很多人", "认为", "早睡早起", "对身体", "有好处。"], "vi": "Nhiều người cho rằng ngủ sớm dậy sớm có lợi cho sức khỏe.", "why": "认为 + mệnh đề nhận định; 对身体 đứng trước 有好处."},
+      {"t": "pos", "q": "{A}我{B}他是老师，{C}原来{D}他是学生。", "word": "以为", "a": 1, "vi": "Tôi tưởng anh ấy là giáo viên, hóa ra anh ấy là học sinh.", "why": "以为 đứng sau chủ ngữ 我, trước mệnh đề bị nghĩ sai; 原来 báo sự thật."},
+      {"t": "pos", "q": "{A}你{B}这本书{C}有意思{D}吗？", "word": "觉得", "a": 1, "vi": "Bạn thấy cuốn sách này có hay không?", "why": "觉得 đứng sau chủ ngữ 你, trước mệnh đề 这本书有意思."},
+      {"t": "error", "opts": ["我觉得有点儿累。", "我以为他是中国人，其实他是韩国人。", "我认为很冷，想多穿一件衣服。", "大家都认为这个办法不错。"], "a": 2, "fix": "我觉得很冷，想多穿一件衣服。", "vi": "Tôi thấy rất lạnh, muốn mặc thêm một cái áo.", "why": "Cảm giác cơ thể chỉ dùng 觉得, không dùng 认为."},
+      {"t": "error", "opts": ["我觉得这件衣服有点儿贵。", "我还以为你生病了呢。", "他被以为是公司最努力的员工。", "我认为我们应该早点儿出发。"], "a": 2, "fix": "他被认为是公司最努力的员工。", "vi": "Anh ấy được cho là nhân viên chăm chỉ nhất công ty.", "why": "\"Được cho là\" = 被认为. 以为 mang nghĩa \"tưởng (sai)\" nên không dùng ở đây."},
+      {"t": "trans", "vi": "Tôi còn tưởng bạn biết từ lâu rồi chứ.", "parts": ["我", "还以为", "你", "早就知道了呢。"], "extra": ["认为", "觉得"], "why": "\"Còn tưởng… chứ\" (thật ra không phải) = 还以为…呢."},
+      {"t": "trans", "vi": "Tôi cảm thấy hơi đói.", "parts": ["我", "觉得", "有点儿", "饿。"], "extra": ["认为", "一点儿"], "why": "Cảm giác cơ thể → 觉得; \"hơi\" trước tính từ là 有点儿, không phải 一点儿."}
+    ]
+  },
+  {
+    "id": "l-zhidao-renshi",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phân biệt 知道 / 认识 / 了解 / 熟悉",
+    "pattern": "知道 + thông tin/sự việc/mệnh đề: biết · 认识 + người / chữ / đường: quen, nhận ra · 了解 + người/sự việc: hiểu rõ (sâu) · 熟悉 (+ O) / 对…很熟悉: quen thuộc",
+    "explain": "Tiếng Việt đều nói \"biết\" nhưng tiếng Trung tách ra. 知道 là biết một thông tin, một sự việc: 我知道他的电话、你知道明天考试吗. 认识 là quen biết một người (đã gặp, biết mặt), hoặc nhận ra chữ, đường: 认识这个字、认识路. 了解 là hiểu rõ, hiểu sâu về người hay sự việc, có thể nói 很了解、不太了解. 熟悉 là quen thuộc do tiếp xúc nhiều, vừa là tính từ (很熟悉) vừa mang tân ngữ (熟悉环境), hay dùng mẫu 对…很熟悉. Biết tin tức không dùng 认识; quen một người không nói 知道他 (知道他 = biết có người đó).",
+    "points": [
+      "知道: biết thông tin, sự việc, mệnh đề: 我知道他去哪儿了",
+      "认识: quen người; nhận ra chữ, đường: 认识他、认识这个字",
+      "了解: hiểu rõ, hiểu sâu: 很了解他、了解中国文化",
+      "熟悉: quen thuộc: 对这里很熟悉、熟悉新环境",
+      "Không nói 很知道、很认识 (认识 có thể 不太认识 nhưng không chỉ mức hiểu)"
+    ],
+    "mistakes": [
+      {"wrong": "我认识明天要考试。", "right": "我知道明天要考试。", "why": "Biết một thông tin, sự việc → 知道. 认识 dùng cho người, chữ, đường."},
+      {"wrong": "我很知道他。", "right": "我很了解他。", "why": "Hiểu rõ một người → 了解; 知道 không đi với 很 theo kiểu này."},
+      {"wrong": "我对这个城市很认识。", "right": "我对这个城市很熟悉。", "why": "Mẫu 对…很 + tính từ: chỉ 熟悉 (hoặc 了解) dùng được; 认识 không phải tính từ."}
+    ],
+    "examples": [
+      {"zh": "我认识他，可是不知道他住在哪儿。", "vi": "Tôi quen anh ấy, nhưng không biết anh ấy sống ở đâu."},
+      {"zh": "想了解一个国家，最好先学它的语言。", "vi": "Muốn hiểu một đất nước, tốt nhất nên học ngôn ngữ của nó trước."},
+      {"zh": "他在这儿住了十年，对这里很熟悉。", "vi": "Anh ấy sống ở đây mười năm, rất quen thuộc với nơi này."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我们是去年在大学里＿＿的。", "opts": ["认识", "知道", "了解", "熟悉"], "a": 0, "vi": "Chúng tôi quen nhau năm ngoái ở trường đại học.", "why": "Quen biết lần đầu một người → 认识. 了解、熟悉 cần thời gian dài, không dùng cho lúc mới gặp."},
+      {"t": "choose", "q": "你＿＿明天几点开会吗？", "opts": ["知道", "认识", "熟悉", "了解"], "a": 0, "vi": "Bạn có biết ngày mai mấy giờ họp không?", "why": "Hỏi một thông tin cụ thể → 知道."},
+      {"t": "choose", "q": "我刚搬到这个城市，对这里的路还不太＿＿。", "opts": ["熟悉", "认识", "知道"], "a": 0, "vi": "Tôi mới chuyển đến thành phố này, đường xá ở đây còn chưa quen lắm.", "why": "Mẫu 对… + 不太 + tính từ: 熟悉 là tính từ \"quen thuộc\". 认识、知道 không dùng trong mẫu 对…不太…."},
+      {"t": "choose", "q": "我们认识三年了，可是我觉得我还不太＿＿他。", "opts": ["了解", "认识", "知道"], "a": 0, "vi": "Chúng tôi quen nhau ba năm rồi, nhưng tôi thấy mình vẫn chưa hiểu rõ anh ấy lắm.", "why": "Đã quen rồi (认识三年) nhưng chưa hiểu sâu → 了解."},
+      {"t": "order", "parts": ["你", "认识", "黑板上的", "这个字吗？"], "vi": "Bạn có nhận ra chữ này trên bảng không?", "why": "Nhận ra mặt chữ → 认识 + chữ. 黑板上的 bổ nghĩa cho 这个字."},
+      {"t": "order", "parts": ["为了", "了解", "中国文化，", "他", "去了北京。"], "alt": ["他为了了解中国文化，去了北京。"], "vi": "Để hiểu văn hóa Trung Quốc, anh ấy đã đến Bắc Kinh.", "why": "了解 + văn hóa/sự việc = tìm hiểu, hiểu sâu. Vế 为了… đứng đầu câu hoặc sau chủ ngữ."},
+      {"t": "pos", "q": "{A}我{B}不{C}他住在{D}哪儿。", "word": "知道", "a": 2, "vi": "Tôi không biết anh ấy sống ở đâu.", "why": "Biết một thông tin (anh ấy ở đâu) → 不知道 + mệnh đề."},
+      {"t": "pos", "q": "小熊{A}对{B}这片森林{C}很{D}。", "word": "熟悉", "a": 3, "vi": "Gấu con rất quen thuộc với khu rừng này.", "why": "Mẫu 对 + đối tượng + 很熟悉: 熟悉 là tính từ nên đứng sau 很, ở cuối câu."},
+      {"t": "error", "opts": ["我认识他十年了。", "我不知道他的电话号码。", "我认识明天要停电。", "他很了解中国的历史。"], "a": 2, "fix": "我知道明天要停电。", "vi": "Tôi biết ngày mai sẽ mất điện.", "why": "Biết một sự việc, thông tin → 知道, không dùng 认识."},
+      {"t": "error", "opts": ["你认识去火车站的路吗？", "我对上海很熟悉。", "这件事你知道吗？", "我们是好朋友，我很知道她。"], "a": 3, "fix": "我们是好朋友，我很了解她。", "vi": "Chúng tôi là bạn thân, tôi rất hiểu cô ấy.", "why": "Hiểu rõ một người → 很了解; không nói 很知道."},
+      {"t": "trans", "vi": "Tôi quen anh ấy, nhưng không hiểu anh ấy lắm.", "parts": ["我", "认识他，", "但是", "不太了解他。"], "extra": ["知道他，", "不太认识他。"], "why": "Quen mặt một người → 认识; hiểu sâu về người đó → 了解."},
+      {"t": "trans", "vi": "Bạn có biết anh ấy đi đâu rồi không?", "parts": ["你", "知道", "他去哪儿了", "吗？"], "extra": ["认识", "了解"], "why": "Biết một thông tin → 知道 + mệnh đề; cả câu là câu hỏi có/không nên thêm 吗."}
+    ]
+  },
+  {
+    "id": "l-bian-gaibian",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phân biệt 变 / 变成 / 改变 / 变化 / 改",
+    "pattern": "变 + tính từ + 了 / 变得 + tính từ: trở nên · 变成 + danh từ: biến thành · 改变 + O (kế hoạch, thói quen, cách nghĩ…): thay đổi (ngoại động) · 变化: sự thay đổi (danh từ) / thay đổi (nội động, không mang tân ngữ) · 改 + O: sửa, đổi (改作业、改时间)",
+    "explain": "Người Việt hay dịch tất cả thành \"thay đổi\". 变 là \"trở nên\", theo sau là tính từ: 天气变冷了、她变漂亮了. 变成 là \"biến thành\" một thứ khác, theo sau là danh từ: 水变成冰. 改变 là làm cho cái gì thay đổi, mang tân ngữ trừu tượng: 改变计划、改变习惯、改变看法. 变化 chủ yếu là danh từ \"sự thay đổi\" (变化很大、发生了变化), khi làm động từ cũng không mang tân ngữ. 改 là sửa, đổi cụ thể: 改作文、改错字、把时间改到明天.",
+    "points": [
+      "变 + tính từ: 变冷了、变胖了 (hoặc 变得很冷)",
+      "变成 + danh từ: 变成冰、变成一个大城市",
+      "改变 + O: 改变主意、改变生活习惯 (làm cho thay đổi)",
+      "变化 = sự thay đổi: 变化很大、有了很大的变化; không nói 变化 + tân ngữ",
+      "改 = sửa/đổi cụ thể: 改作业、改时间、改成…"
+    ],
+    "mistakes": [
+      {"wrong": "我们要变化自己的坏习惯。", "right": "我们要改变自己的坏习惯。", "why": "变化 không mang tân ngữ. Làm cho thói quen thay đổi → 改变 + O."},
+      {"wrong": "几年不见，她变成很漂亮了。", "right": "几年不见，她变漂亮了。", "why": "变成 theo sau là danh từ; với tính từ dùng 变 + tính từ hoặc 变得 + tính từ."},
+      {"wrong": "老师，请您帮我改变一下作文。", "right": "老师，请您帮我改一下作文。", "why": "Sửa bài viết cụ thể → 改. 改变 dùng cho kế hoạch, thói quen, cách nghĩ."}
+    ],
+    "examples": [
+      {"zh": "秋天到了，树叶变黄了。", "vi": "Mùa thu đến rồi, lá cây chuyển vàng."},
+      {"zh": "这个小村子变成了一个旅游城市。", "vi": "Ngôi làng nhỏ này đã trở thành một thành phố du lịch."},
+      {"zh": "十年来，这里的变化非常大。", "vi": "Mười năm nay, nơi này thay đổi rất lớn."},
+      {"zh": "一本书改变了他的想法。", "vi": "Một cuốn sách đã thay đổi suy nghĩ của anh ấy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "天气＿＿冷了，多穿点儿衣服吧。", "opts": ["变", "变化", "改变", "改"], "a": 0, "vi": "Trời trở lạnh rồi, mặc thêm áo đi.", "why": "\"Trở nên\" + tính từ (冷) → 变冷了."},
+      {"t": "choose", "q": "冬天到了，湖里的水都＿＿冰了。", "opts": ["变成", "变化", "改变", "改"], "a": 0, "vi": "Mùa đông đến rồi, nước trong hồ đều đóng thành băng.", "why": "Theo sau là danh từ (冰) và nghĩa \"biến thành\" → 变成."},
+      {"t": "choose", "q": "老师，我的作文写得不好，请您帮我＿＿一下。", "opts": ["改", "变", "变化", "变成"], "a": 0, "vi": "Thưa cô, bài văn của em viết chưa tốt, nhờ cô sửa giúp em một chút.", "why": "Sửa bài viết cụ thể → 改."},
+      {"t": "choose", "q": "这次旅行＿＿了我对生活的看法。", "opts": ["改变", "变化", "变", "变成"], "a": 0, "vi": "Chuyến đi này đã thay đổi cách nhìn của tôi về cuộc sống.", "why": "Làm cho cách nhìn (tân ngữ 看法) thay đổi → 改变 + O. 变化 không mang tân ngữ."},
+      {"t": "order", "parts": ["这几年", "他的", "变化", "真大啊！"], "alt": ["他的变化这几年真大啊！"], "vi": "Mấy năm nay anh ấy thay đổi nhiều thật!", "why": "变化 là danh từ làm chủ ngữ (他的变化), vị ngữ là 真大."},
+      {"t": "order", "parts": ["我们", "把会议时间", "改到了", "明天下午。"], "vi": "Chúng tôi đã dời giờ họp sang chiều mai.", "why": "Đổi thời gian cụ thể → 改; 把 + tân ngữ + 改到 + thời gian mới."},
+      {"t": "pos", "q": "{A}小镇{B}以前{C}很安静，现在{D}热闹了。", "word": "变", "a": 3, "vi": "Thị trấn nhỏ trước đây rất yên tĩnh, bây giờ trở nên náo nhiệt rồi.", "why": "变 + tính từ + 了: 变热闹了 = trở nên náo nhiệt."},
+      {"t": "pos", "q": "{A}他{B}想{C}一下{D}自己的生活习惯。", "word": "改变", "a": 2, "vi": "Anh ấy muốn thay đổi thói quen sinh hoạt của mình một chút.", "why": "改变 + O (习惯); 想 là động từ năng nguyện đứng trước, 一下 đứng sau động từ."},
+      {"t": "error", "opts": ["他变了很多。", "这里的变化很大。", "我们要变化自己的说话方式。", "水变成了冰。"], "a": 2, "fix": "我们要改变自己的说话方式。", "vi": "Chúng ta phải thay đổi cách nói chuyện của mình.", "why": "变化 không mang tân ngữ; làm cho cái gì thay đổi → 改变 + O."},
+      {"t": "error", "opts": ["请帮我改一下这个句子。", "天气慢慢变暖和了。", "一年不见，他变成很高了。", "这件事改变了他的一生。"], "a": 2, "fix": "一年不见，他变高了。", "vi": "Một năm không gặp, cậu ấy cao lên rồi.", "why": "Theo sau là tính từ (高) thì dùng 变 + tính từ (变高了), không dùng 变成."},
+      {"t": "trans", "vi": "Anh ấy biến căn phòng nhỏ thành một quán cà phê.", "parts": ["他", "把小房间", "变成了", "一个咖啡馆。"], "extra": ["变化了", "改变了"], "why": "Biến A thành B (danh từ) → 把 A 变成 B. 变化、改变 không đi với \"thành + danh từ\" như vậy."},
+      {"t": "trans", "vi": "Tôi đã thay đổi ý định rồi.", "parts": ["我", "已经", "改变了", "主意。"], "extra": ["变化了", "变成了"], "why": "Làm cho ý định thay đổi → 改变主意; 变化 không mang tân ngữ, 变成 cần \"thành cái gì\"."}
+    ]
+  },
+  {
+    "id": "l-faxian-faming",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phân biệt 发现 / 发明 / 发生 / 出现",
+    "pattern": "发现 + cái đã có sẵn / mệnh đề: phát hiện, nhận ra · 发明 + cái mới tạo ra: phát minh · 发生 + sự việc (事、事故、变化): xảy ra · Nơi chốn + 出现 + người/vật; S + 出现 + 在 + nơi chốn: xuất hiện",
+    "explain": "发现 là phát hiện, nhận ra cái vốn đã có nhưng trước đó chưa biết: 发现一个秘密、发现钱包丢了. 发明 là phát minh, tạo ra cái trước đây chưa có: 发明电话. 发生 là xảy ra, chủ ngữ hoặc tân ngữ là sự việc: 发生了一件事、事故是怎么发生的. 出现 là xuất hiện, hiện ra, dùng cho người hoặc vật: 门口出现了一个人、他出现在我面前. Người là chủ thể hành động không dùng 发生; cái có sẵn trong tự nhiên không dùng 发明.",
+    "points": [
+      "发现: tìm ra cái đã có / nhận ra sự thật: 发现问题、我发现他不高兴",
+      "发明: tạo ra cái mới: 纸是中国人发明的",
+      "发生: sự việc xảy ra: 发生了什么事？",
+      "出现: người/vật hiện ra: 天上出现了彩虹、他突然出现在门口"
+    ],
+    "mistakes": [
+      {"wrong": "爱迪生发现了电灯。", "right": "爱迪生发明了电灯。", "why": "Đèn điện là thứ con người tạo ra → 发明. 发现 dùng cho cái vốn có sẵn."},
+      {"wrong": "他突然发生在我面前。", "right": "他突然出现在我面前。", "why": "Người hiện ra → 出现. 发生 chỉ dùng cho sự việc."},
+      {"wrong": "我回家才发明钥匙丢了。", "right": "我回家才发现钥匙丢了。", "why": "Nhận ra một sự thật → 发现."}
+    ],
+    "examples": [
+      {"zh": "他发现自己的钱包不见了。", "vi": "Anh ấy phát hiện ví của mình biến mất."},
+      {"zh": "电话是谁发明的？", "vi": "Điện thoại là do ai phát minh?"},
+      {"zh": "昨天晚上这里发生了什么事？", "vi": "Tối qua ở đây đã xảy ra chuyện gì?"},
+      {"zh": "下过雨以后，天上出现了彩虹。", "vi": "Sau cơn mưa, trên trời xuất hiện cầu vồng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "纸是中国古代人＿＿的。", "opts": ["发明", "发现", "发生", "出现"], "a": 0, "vi": "Giấy là do người Trung Quốc thời cổ đại phát minh.", "why": "Giấy là thứ con người tạo ra, trước đó chưa có → 发明."},
+      {"t": "choose", "q": "我回到家才＿＿手机忘在饭店了。", "opts": ["发现", "发明", "发生", "出现"], "a": 0, "vi": "Về đến nhà tôi mới phát hiện điện thoại để quên ở nhà hàng.", "why": "Nhận ra một sự thật → 发现 + mệnh đề."},
+      {"t": "choose", "q": "昨天这条路上＿＿了一起交通事故。", "opts": ["发生", "发现", "发明"], "a": 0, "vi": "Hôm qua trên con đường này xảy ra một vụ tai nạn giao thông.", "why": "Sự việc (事故) xảy ra → 发生."},
+      {"t": "choose", "q": "我们正说着话，门口突然＿＿了一只大狗。", "opts": ["出现", "发生", "发明", "发现"], "a": 0, "vi": "Chúng tôi đang nói chuyện thì ở cửa bỗng xuất hiện một con chó to.", "why": "Nơi chốn + 出现 + người/vật = xuất hiện. 发生 dùng cho sự việc; 门口 không thể \"phát hiện\"."},
+      {"t": "order", "parts": ["你", "发现", "他最近", "有点儿奇怪吗？"], "vi": "Bạn có nhận ra dạo này anh ấy hơi lạ không?", "why": "发现 + mệnh đề (他最近有点儿奇怪) = nhận ra; 吗 ở cuối câu hỏi."},
+      {"t": "order", "parts": ["这件事", "是", "什么时候", "发生的？"], "vi": "Chuyện này xảy ra lúc nào?", "why": "Sự việc (这件事) làm chủ ngữ của 发生; 是…的 hỏi thời gian."},
+      {"t": "pos", "q": "{A}科学家们{B}在海底{C}了一种{D}新的鱼。", "word": "发现", "a": 2, "vi": "Các nhà khoa học đã phát hiện một loài cá mới dưới đáy biển.", "why": "Loài cá vốn có sẵn trong tự nhiên → 发现; đứng sau trạng ngữ nơi chốn 在海底, trước 了."},
+      {"t": "pos", "q": "{A}这种情况{B}以前{C}从来没有{D}过。", "word": "出现", "a": 3, "vi": "Tình huống này trước đây chưa từng xuất hiện.", "why": "从来没有 + V + 过: 出现 đứng giữa 没有 và 过."},
+      {"t": "error", "opts": ["他发现了一个秘密。", "昨天发生了一件奇怪的事。", "爱迪生发现了电灯。", "天上出现了一道彩虹。"], "a": 2, "fix": "爱迪生发明了电灯。", "vi": "Edison đã phát minh ra đèn điện.", "why": "Đèn điện là thứ tạo ra mới → 发明, không dùng 发现."},
+      {"t": "error", "opts": ["这里发生过什么事？", "大家都发现小兔不见了。", "狐狸突然发生在我面前。", "这个问题是谁发现的？"], "a": 2, "fix": "狐狸突然出现在我面前。", "vi": "Con cáo bỗng xuất hiện trước mặt tôi.", "why": "Con vật/người hiện ra → 出现; 发生 chỉ dùng cho sự việc."},
+      {"t": "trans", "vi": "Máy tính là do ai phát minh?", "parts": ["电脑", "是", "谁", "发明的？"], "extra": ["发现的？", "出现"], "why": "Máy tính là thứ tạo ra mới → 发明; 是…的 nhấn mạnh người làm."},
+      {"t": "trans", "vi": "Tôi phát hiện mình đi nhầm đường rồi.", "parts": ["我", "发现", "自己", "走错路了。"], "extra": ["发明", "出现"], "why": "Nhận ra một sự thật → 发现 + mệnh đề."}
+    ]
+  }
+]

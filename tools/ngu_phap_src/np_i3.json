@@ -1,0 +1,156 @@
+[
+  {
+    "id": "i-weibi-buyiding",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "未必 / 不一定 / 不见得 / 必然 (chưa chắc / tất yếu)",
+    "pattern": "S + 未必/不一定/不见得 + V/Adj (chưa chắc) · …还不一定 (còn chưa chắc, chưa quyết) · 那不见得 / 那可未必 (đáp lại: không hẳn) · 必然 + 会/要 + V · 必然的 + danh từ / 是必然的 (tất yếu)",
+    "explain": "未必, 不一定, 不见得 đều nghĩa 'chưa chắc', đứng trước động từ hoặc tính từ để phủ định nhẹ một nhận định (贵的未必好). 未必 hơi trang trọng; 不见得 khẩu ngữ, hay dùng để phản bác ý người khác. Riêng 不一定 còn làm vị ngữ được để nói một việc chưa quyết định (我去不去还不一定) — 未必, 不见得 không dùng như vậy. 必然 nghĩa ngược lại: 'tất yếu, chắc chắn theo quy luật', làm định ngữ (必然结果), vị ngữ (是必然的) hoặc trạng ngữ (必然会…); 必然 không dùng trong câu yêu cầu, dặn dò (khi đó dùng 一定).",
+    "points": [
+      "未必 / 不一定 / 不见得 + V/Adj: chưa chắc (他未必知道).",
+      "Việc chưa quyết định: …还不一定 (không nói 还未必).",
+      "必然: tất yếu theo quy luật (必然的结果, 必然会失败).",
+      "Yêu cầu, dặn dò dùng 一定, không dùng 必然 (你一定要来)."
+    ],
+    "mistakes": [
+      {"wrong": "明天去哪儿玩还未必。", "right": "明天去哪儿玩还不一定。", "why": "Nói một việc chưa được quyết định thì dùng 不一定 làm vị ngữ; 未必 phải có động từ/tính từ theo sau."},
+      {"wrong": "你必然要按时吃药。", "right": "你一定要按时吃药。", "why": "必然 nói quy luật tất yếu, không dùng để dặn dò, yêu cầu; dặn dò dùng 一定."}
+    ],
+    "examples": [
+      {"zh": "成绩好的学生，工作能力未必就强。", "vi": "Học sinh có thành tích tốt chưa chắc năng lực làm việc đã giỏi."},
+      {"zh": "这次谁去出差还不一定，要等经理决定。", "vi": "Lần này ai đi công tác còn chưa chắc, phải đợi giám đốc quyết định."},
+      {"zh": "他说这家饭馆最好吃，我看不见得。", "vi": "Anh ấy nói quán này ngon nhất, tôi thấy chưa hẳn."},
+      {"zh": "不注意休息，身体必然会出问题。", "vi": "Không chú ý nghỉ ngơi thì sức khỏe tất sẽ có vấn đề."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我明天去不去还＿＿，要看天气怎么样。", "opts": ["不一定", "未必", "不见得", "必然"], "a": 0, "vi": "Mai tôi có đi hay không còn chưa chắc, phải xem thời tiết thế nào.", "why": "Việc chưa quyết định, đứng cuối làm vị ngữ → 还不一定. 未必, 不见得 cần động từ/tính từ theo sau; 必然 sai nghĩa."},
+      {"t": "choose", "q": "身体变差是长期不运动的＿＿结果。", "opts": ["必然", "未必", "不一定", "不见得"], "a": 0, "vi": "Sức khỏe kém đi là kết quả tất yếu của việc lâu ngày không vận động.", "why": "Làm định ngữ trước danh từ 结果, nghĩa 'tất yếu' → 必然. Ba từ còn lại là phó từ phủ định nhẹ, không đứng trước danh từ."},
+      {"t": "choose", "q": "——他肯定会喜欢这个礼物。——那＿＿，他不太喜欢红色。", "opts": ["不见得", "必然", "一定"], "a": 0, "vi": "— Anh ấy chắc chắn sẽ thích món quà này. — Chưa hẳn đâu, anh ấy không thích màu đỏ lắm.", "why": "Đáp lại để phản bác (khẩu ngữ) → 那不见得. 必然, 一定 là đồng ý, mâu thuẫn với lý do 'không thích màu đỏ' phía sau."},
+      {"t": "choose", "q": "你明天＿＿要早点儿来，别迟到啊！", "opts": ["一定", "必然", "未必"], "a": 0, "vi": "Mai bạn nhất định phải đến sớm một chút, đừng đến muộn nhé!", "why": "Dặn dò, yêu cầu dùng 一定. 必然 chỉ quy luật tất yếu, không dùng để dặn dò; 未必 (chưa chắc) sai nghĩa."},
+      {"t": "order", "parts": ["他", "说的", "未必", "是", "真的。"], "vi": "Điều anh ta nói chưa chắc là thật.", "why": "Chủ ngữ 他说的 + 未必 + 是…; 未必 đứng trước động từ 是."},
+      {"t": "order", "parts": ["多吃水果", "不一定", "能", "让人", "变瘦。"], "vi": "Ăn nhiều hoa quả chưa chắc đã giúp người ta gầy đi.", "why": "不一定 đứng trước động từ năng nguyện 能 (không nói 能不一定)."},
+      {"t": "pos", "q": "压力太大，{A}会{B}影响{C}身体{D}健康。", "word": "必然", "a": 0, "vi": "Áp lực quá lớn tất sẽ ảnh hưởng đến sức khỏe.", "why": "必然 làm trạng ngữ, đứng trước động từ năng nguyện 会: 必然会 + V."},
+      {"t": "pos", "q": "价格{A}高的{B}东西，质量{C}好{D}。", "word": "未必", "a": 2, "vi": "Đồ giá cao chất lượng chưa chắc đã tốt.", "why": "未必 là phó từ, đứng sau chủ ngữ 质量, ngay trước tính từ 好."},
+      {"t": "error", "opts": ["这件事他未必知道。", "这次比赛谁赢还未必呢。", "这种做法不见得对。", "名牌大学毕业的人不一定都能找到好工作。"], "a": 1, "fix": "这次比赛谁赢还不一定呢。", "vi": "Trận đấu lần này ai thắng còn chưa chắc đâu.", "why": "Việc chưa có kết quả, làm vị ngữ cuối câu → 还不一定; 未必 cần động từ/tính từ theo sau."},
+      {"t": "error", "opts": ["骄傲的人必然会失败。", "有钱人未必快乐。", "你必然要按时来上课。", "他的话不见得可信。"], "a": 2, "fix": "你一定要按时来上课。", "vi": "Bạn nhất định phải đến lớp đúng giờ.", "why": "Câu dặn dò, yêu cầu dùng 一定; 必然 chỉ dùng để nói quy luật, kết quả tất yếu."},
+      {"t": "trans", "vi": "Đồ đắt chưa chắc đã là đồ tốt.", "parts": ["贵的", "未必", "就是", "好的。"], "extra": ["必然", "不未必"], "why": "未必 (chưa chắc) đứng trước 就是; 必然 nghĩa ngược lại (tất yếu)."},
+      {"t": "trans", "vi": "Anh ấy chưa chắc sẽ đồng ý với cách làm của bạn.", "parts": ["他", "不见得", "会", "同意", "你的做法。"], "extra": ["必然", "会不"], "why": "不见得 đứng trước động từ năng nguyện 会: 不见得会 + V = chưa chắc sẽ…."}
+    ]
+  },
+  {
+    "id": "i-ouer-youshi",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "偶尔 / 有时 / 不时 / 时常 (thỉnh thoảng, thường)",
+    "pattern": "S + 偶尔 + V (thỉnh thoảng, ít khi) · 偶尔 + 一次 / 偶尔的… · 有时(候)…，有时(候)… (có khi… có khi…) · S + 不时 + V (thỉnh thoảng lại…, trong một khoảng thời gian ngắn) · S + 时常 + V (thường xuyên)",
+    "explain": "偶尔 = 'thỉnh thoảng, hiếm khi', tần suất thấp; có thể bổ nghĩa cho số lượng (偶尔一次). 有时(候) = 'có khi', hay dùng thành cặp 有时…有时… để nói hai tình huống luân phiên, và có thể đứng trước chủ ngữ. 不时 = 'thỉnh thoảng lại…', dùng để miêu tả một cảnh trong khoảng thời gian ngắn, hành động lặp đi lặp lại khá nhiều (他不时看看手表). 时常 = 'thường, hay' (giống 经常), tần suất cao. Tất cả là phó từ, đứng TRƯỚC động từ, không đặt cuối câu như tiếng Việt ('tôi đi xem phim thỉnh thoảng').",
+    "points": [
+      "偶尔: ít khi; 偶尔一次 / 偶尔喝一点儿.",
+      "有时…有时…: có khi… có khi… (không nói 偶尔…偶尔…).",
+      "不时: thỉnh thoảng lại…, miêu tả cảnh trong lúc ngắn.",
+      "时常 = 经常: thường xuyên, ngược với 偶尔.",
+      "Phó từ tần suất đứng trước động từ, không đứng cuối câu."
+    ],
+    "mistakes": [
+      {"wrong": "我去那家咖啡馆偶尔。", "right": "我偶尔去那家咖啡馆。", "why": "Tiếng Việt có thể đặt 'thỉnh thoảng' cuối câu, nhưng tiếng Trung phó từ tần suất phải đứng trước động từ."},
+      {"wrong": "他偶尔在家吃饭，偶尔在外面吃饭。", "right": "他有时在家吃饭，有时在外面吃饭。", "why": "Hai tình huống luân phiên dùng cặp 有时…有时…; 偶尔 không dùng thành cặp như vậy."}
+    ],
+    "examples": [
+      {"zh": "我平时不喝酒，偶尔跟朋友喝一杯。", "vi": "Bình thường tôi không uống rượu, thỉnh thoảng uống một ly với bạn bè."},
+      {"zh": "这孩子有时很安静，有时又特别调皮。", "vi": "Đứa trẻ này có khi rất yên lặng, có khi lại cực kỳ nghịch ngợm."},
+      {"zh": "等车的时候，她不时往远处看。", "vi": "Lúc đợi xe, cô ấy thỉnh thoảng lại nhìn ra xa."},
+      {"zh": "他时常去看望退休的老师。", "vi": "Anh ấy thường đến thăm thầy giáo đã nghỉ hưu."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这里的天气很奇怪，＿＿晴天，＿＿下雨。", "opts": ["有时…有时", "偶尔…偶尔", "不时…不时", "时常…时常"], "a": 0, "vi": "Thời tiết ở đây rất lạ, có khi nắng, có khi mưa.", "why": "Hai tình huống luân phiên → 有时…有时…. 偶尔, 不时, 时常 không dùng thành cặp như vậy."},
+      {"t": "choose", "q": "他平时不喝酒，只是过年的时候＿＿喝一点儿。", "opts": ["偶尔", "时常", "不时"], "a": 0, "vi": "Bình thường anh ấy không uống rượu, chỉ thỉnh thoảng uống một chút vào dịp Tết.", "why": "Tần suất thấp (平时不喝, 只是过年) → 偶尔. 时常 (thường xuyên) mâu thuẫn; 不时 dùng để tả cảnh trong lúc ngắn, không nói thói quen."},
+      {"t": "choose", "q": "开会的时候，他＿＿看看手表，好像有什么急事。", "opts": ["不时", "偶尔", "一向"], "a": 0, "vi": "Lúc họp, anh ấy thỉnh thoảng lại xem đồng hồ, có vẻ như có việc gấp.", "why": "Miêu tả hành động lặp lại nhiều lần trong một khoảng ngắn (cuộc họp) → 不时. 一向 nói thói quen từ trước tới nay, không dùng cho hành động lặp lại trong một cuộc họp; 偶尔 (hiếm khi) không hợp với 'có việc gấp'."},
+      {"t": "choose", "q": "＿＿一次迟到没关系，但不能每天都迟到。", "opts": ["偶尔", "不时", "时常", "有时"], "a": 0, "vi": "Thỉnh thoảng đi muộn một lần thì không sao, nhưng không được ngày nào cũng muộn.", "why": "偶尔 bổ nghĩa được cho số lượng: 偶尔一次. 不时, 时常, 有时 không đứng trước 一次 như vậy."},
+      {"t": "order", "parts": ["我", "周末", "偶尔", "去公园", "跑步。"], "alt": ["周末我偶尔去公园跑步。", "我偶尔周末去公园跑步。"], "vi": "Cuối tuần tôi thỉnh thoảng ra công viên chạy bộ.", "why": "偶尔 đứng trước cụm động từ 去公园跑步; trạng ngữ thời gian 周末 đứng trước hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["他们俩", "有时", "也会", "吵架。"], "alt": ["有时他们俩也会吵架。"], "vi": "Hai người họ có khi cũng cãi nhau.", "why": "有时 đứng trước động từ (trước 也会), cũng có thể đứng đầu câu trước chủ ngữ."},
+      {"t": "pos", "q": "等妈妈的时候，{A}小狗{B}抬头{C}看{D}门口。", "word": "不时", "a": 1, "vi": "Lúc đợi mẹ, chú chó con thỉnh thoảng lại ngẩng đầu nhìn ra cửa.", "why": "不时 là phó từ, đứng sau chủ ngữ 小狗, trước cả cụm động từ 抬头看."},
+      {"t": "pos", "q": "我平时{A}不看电视，{B}只是{C}看看{D}新闻。", "word": "偶尔", "a": 2, "vi": "Bình thường tôi không xem tivi, chỉ thỉnh thoảng xem tin tức.", "why": "偶尔 đứng sau 只是, ngay trước động từ 看看: 只是偶尔看看."},
+      {"t": "error", "opts": ["他偶尔会给我打电话。", "我们有时去爬山，有时去游泳。", "我去那家咖啡馆偶尔。", "他时常去图书馆看书。"], "a": 2, "fix": "我偶尔去那家咖啡馆。", "vi": "Tôi thỉnh thoảng đến quán cà phê đó.", "why": "Phó từ tần suất 偶尔 phải đứng trước động từ, không đặt cuối câu như tiếng Việt."},
+      {"t": "error", "opts": ["他时常帮助别人。", "他偶尔在家吃饭，偶尔在外面吃饭。", "上课时，他不时看看窗外。", "我偶尔也会想家。"], "a": 1, "fix": "他有时在家吃饭，有时在外面吃饭。", "vi": "Anh ấy có khi ăn ở nhà, có khi ăn ở ngoài.", "why": "Hai tình huống luân phiên dùng 有时…有时…; 偶尔 không dùng thành cặp."},
+      {"t": "trans", "vi": "Thỉnh thoảng tôi cũng nấu cơm.", "parts": ["我", "偶尔", "也", "做饭。"], "alt": ["偶尔我也做饭。"], "extra": ["时常", "做饭偶尔"], "why": "偶尔 (thỉnh thoảng) đứng trước 也 và động từ; 时常 nghĩa là 'thường xuyên', khác nghĩa."},
+      {"t": "trans", "vi": "Lúc nghe giảng, cô ấy thỉnh thoảng lại ghi vài chữ vào vở.", "parts": ["听课的时候，", "她", "不时", "在本子上", "写几个字。"], "alt": ["她听课的时候，不时在本子上写几个字。"], "extra": ["写在本子上", "偶尔的"], "why": "不时 (thỉnh thoảng lại) đứng trước cụm giới từ 在本子上; nơi chốn của hành động đứng trước động từ 写."}
+    ]
+  },
+  {
+    "id": "i-bai-baibai",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "白 / 白白 (uổng công; không mất tiền)",
+    "pattern": "S + 白 + V (+ 了…) (uổng công: 白跑一趟, 白等了) · 没白 + V (không uổng công) · 白 + V (không mất tiền: 白吃, 白送, 白给) · 白白(地) + V (uổng phí, mất không: 白白浪费, 白白失去)",
+    "explain": "白 làm phó từ, đứng trước động từ, có hai nghĩa: (1) 'uổng công, công cốc' — làm mà không có kết quả (白跑了一趟, 白等了半天); phủ định là 没白 + V = 'không uổng công'. (2) 'không mất tiền, không công' (白吃, 白送, 白给). 白白 nhấn mạnh sự lãng phí, mất mát đáng tiếc, có thể thêm 地 và hay đi với động từ hai chữ (白白浪费, 白白失去). 白 một mình không làm vị ngữ được: 'công sức uổng phí' phải nói 白费了, không nói 白了.",
+    "points": [
+      "白 + V: uổng công (白跑一趟, 白学了).",
+      "白 + V: không mất tiền (白送, 白吃).",
+      "白白(地) + 浪费/失去…: mất không, phí hoài; 白 không thêm 地.",
+      "白 luôn đứng trước động từ: 白跑了一趟, không nói 跑白了.",
+      "'Uổng phí rồi' = 白费了, không nói 白了."
+    ],
+    "mistakes": [
+      {"wrong": "商店关门了，我跑白了一趟。", "right": "商店关门了，我白跑了一趟。", "why": "白 là phó từ, phải đứng trước động từ 跑; không đặt sau động từ như bổ ngữ."},
+      {"wrong": "我们准备了一个月，努力全白了。", "right": "我们准备了一个月，努力全白费了。", "why": "白 (uổng) không làm vị ngữ một mình; phải dùng 白费 (uổng phí)."}
+    ],
+    "examples": [
+      {"zh": "他不在家，我白等了一个晚上。", "vi": "Anh ấy không có nhà, tôi đợi không cả một buổi tối."},
+      {"zh": "这次比赛我们没白练，拿了第二名。", "vi": "Cuộc thi lần này chúng tôi không uổng công luyện tập, giành được giải nhì."},
+      {"zh": "超市开业第一天，买一送一，等于白送一个。", "vi": "Ngày đầu siêu thị khai trương, mua một tặng một, bằng như cho không một cái."},
+      {"zh": "年轻的时候不努力，就白白浪费了最好的时间。", "vi": "Lúc còn trẻ không cố gắng thì đã phí hoài khoảng thời gian đẹp nhất."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "因为一场大雨，我们＿＿地浪费了一个下午。", "opts": ["白白", "白", "空"], "a": 0, "vi": "Vì một trận mưa to, chúng tôi đã phí hoài cả một buổi chiều.", "why": "Có 地 và đi với 浪费 → 白白地. 白 không thêm 地; 空地 là 'bãi đất trống', sai nghĩa."},
+      {"t": "choose", "q": "这次参观活动是＿＿的，不用买票。", "opts": ["免费", "白", "白白"], "a": 0, "vi": "Hoạt động tham quan lần này là miễn phí, không cần mua vé.", "why": "Làm vị ngữ 是…的 với nghĩa 'không mất tiền' → 免费. 白 chỉ mang nghĩa 'không mất tiền' khi đứng trước động từ (白吃, 白送); 是白的 lại thành 'màu trắng'."},
+      {"t": "choose", "q": "饭馆今天休息，我们＿＿跑了一趟。", "opts": ["白", "免费", "白色"], "a": 0, "vi": "Hôm nay quán ăn nghỉ, chúng tôi đi một chuyến công cốc.", "why": "Làm mà không có kết quả → 白 + V (白跑了一趟). 免费 (miễn phí) và 白色 (màu trắng) sai nghĩa."},
+      {"t": "choose", "q": "这本书写得真好，我没＿＿买。", "opts": ["白", "白白地", "免费"], "a": 0, "vi": "Cuốn sách này viết thật hay, tôi mua không uổng tiền.", "why": "没白 + V = không uổng công / không phí tiền. 没白白地买 không tự nhiên; 没免费买 sai nghĩa."},
+      {"t": "order", "parts": ["今天", "博物馆", "不开门，", "我们", "白跑了一趟。"], "alt": ["博物馆今天不开门，我们白跑了一趟。"], "vi": "Hôm nay bảo tàng không mở cửa, chúng tôi đi một chuyến công cốc.", "why": "白 đứng trước động từ: 白跑了一趟; trạng ngữ 今天 có thể đứng trước hoặc sau chủ ngữ 博物馆."},
+      {"t": "order", "parts": ["不要", "让", "这么好的机会", "白白", "浪费了。"], "vi": "Đừng để một cơ hội tốt như thế bị phí hoài.", "why": "白白 đứng ngay trước động từ hai chữ 浪费, nhấn mạnh mất mát đáng tiếc."},
+      {"t": "pos", "q": "早知道他不在家，我{A}就{B}不{C}跑{D}这一趟了。", "word": "白", "a": 2, "vi": "Biết sớm anh ấy không có nhà thì tôi đã không phải đi chuyến công cốc này.", "why": "白 đứng ngay trước động từ 跑, sau 不: 就不白跑这一趟了."},
+      {"t": "pos", "q": "这么好的机会，{A}你{B}放弃了{C}，{D}太可惜了。", "word": "白白", "a": 1, "vi": "Cơ hội tốt như vậy mà bạn bỏ phí mất, tiếc quá.", "why": "白白 là phó từ, đứng sau chủ ngữ 你, trước động từ 放弃了."},
+      {"t": "error", "opts": ["我跑白了一趟，他不在家。", "这些水果是白送的，不要钱。", "我们白等了一个下午。", "不要白白浪费时间。"], "a": 0, "fix": "我白跑了一趟，他不在家。", "vi": "Tôi đi một chuyến công cốc, anh ấy không có nhà.", "why": "白 là phó từ, đứng trước động từ: 白跑, không đặt sau động từ."},
+      {"t": "error", "opts": ["这次旅行我没白去。", "我的努力全都白了。", "东西坏了，钱白花了。", "他白白失去了一次好机会。"], "a": 1, "fix": "我的努力全都白费了。", "vi": "Công sức của tôi đều uổng phí cả rồi.", "why": "白 (uổng) không làm vị ngữ một mình; phải dùng động từ 白费."},
+      {"t": "trans", "vi": "Đừng lo lắng uổng công nữa, anh ấy không sao đâu.", "parts": ["别", "白", "担心了，", "他", "没事。"], "extra": ["白色", "担心白"], "why": "白 + V = làm uổng công; 白 đứng trước động từ 担心, không đứng sau."},
+      {"t": "trans", "vi": "Những tờ báo này là cho không, không mất tiền.", "parts": ["这些报纸", "都是", "白给的，", "不要钱。"], "extra": ["给白的，", "免费给"], "why": "Nghĩa 'không mất tiền' dùng 白 + V (白给); 白 đứng trước động từ (白给), không đặt sau như 给白; 白白 thì nhấn mạnh sự lãng phí."}
+    ]
+  },
+  {
+    "id": "i-yigong-yiqi",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "一共 / 总共 / 一起 / 一块儿 (tổng cộng / cùng nhau)",
+    "pattern": "S + 一共/总共 + (V) + số lượng (tổng cộng) · 一共 + 多少…？ · S + (跟/和 + ai) + 一起/一块儿 + V (cùng nhau) · 在一起 / 在一块儿 (ở bên nhau)",
+    "explain": "Tiếng Việt 'chung, cùng' dễ làm người học nhầm hai nhóm này. 一共 và 总共 = 'tổng cộng', luôn đi với số lượng, có thể đứng thẳng trước số lượng mà không cần động từ (一共三百块). 一起 và 一块儿 = 'cùng nhau', nói nhiều người làm cùng một việc, thường đi với 跟/和… (我跟你一起去); 一块儿 là khẩu ngữ. 一起 còn làm danh từ chỉ nơi chốn trong 在一起 (ở bên nhau). Tất cả đứng TRƯỚC động từ: 我们一起去, không nói 我们去一起.",
+    "points": [
+      "一共 / 总共 + số lượng: tổng cộng (一共有二十个人).",
+      "一起 / 一块儿 + V: cùng nhau (一块儿 là khẩu ngữ).",
+      "跟/和 + người + 一起 + V: cùng với ai làm gì.",
+      "Đứng trước động từ: 我们一起去, không nói 我们去一起."
+    ],
+    "mistakes": [
+      {"wrong": "周末我们去一起看电影吧。", "right": "周末我们一起去看电影吧。", "why": "Tiếng Việt nói 'đi cùng nhau', nhưng 一起 là phó từ, phải đứng trước động từ 去."},
+      {"wrong": "我们班一起有二十个学生。", "right": "我们班一共有二十个学生。", "why": "Nói tổng số lượng dùng 一共/总共; 一起 nghĩa là 'cùng nhau', không dùng để cộng số."}
+    ],
+    "examples": [
+      {"zh": "这两本书一共八十五块。", "vi": "Hai cuốn sách này tổng cộng tám mươi lăm tệ."},
+      {"zh": "这次活动总共来了三百多人。", "vi": "Hoạt động lần này tổng cộng có hơn ba trăm người đến."},
+      {"zh": "下班以后，我跟同事一块儿去吃饭了。", "vi": "Sau giờ làm, tôi cùng đồng nghiệp đi ăn."},
+      {"zh": "只要我们在一起，就什么都不怕。", "vi": "Chỉ cần chúng ta ở bên nhau thì chẳng sợ gì cả."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个月他＿＿请了三次假。", "opts": ["一共", "一起", "一块儿"], "a": 0, "vi": "Tháng này anh ấy xin nghỉ tổng cộng ba lần.", "why": "Cộng số lần (三次) → 一共. 一起, 一块儿 nghĩa là 'cùng nhau', không dùng để tính tổng."},
+      {"t": "choose", "q": "周末我们＿＿去看电影吧。", "opts": ["一起", "一共", "总共"], "a": 0, "vi": "Cuối tuần chúng ta cùng đi xem phim nhé.", "why": "Nhiều người cùng làm một việc → 一起. 一共, 总共 phải đi với số lượng."},
+      {"t": "choose", "q": "他们俩已经在＿＿五年了。", "opts": ["一起", "一共", "共同"], "a": 0, "vi": "Hai người họ đã ở bên nhau năm năm rồi.", "why": "在一起 = ở bên nhau (一起 làm từ chỉ nơi chốn sau 在). 在一共, 在共同 không nói."},
+      {"t": "choose", "q": "这本书＿＿有十二课，我们已经学了八课。", "opts": ["总共", "一起", "一块儿"], "a": 0, "vi": "Cuốn sách này tổng cộng có mười hai bài, chúng tôi đã học tám bài.", "why": "Tổng số bài → 总共 + 有 + số lượng. 一起, 一块儿 chỉ 'cùng nhau', không tính tổng."},
+      {"t": "order", "parts": ["我", "想", "跟你", "一起", "去旅行。"], "vi": "Tôi muốn cùng bạn đi du lịch.", "why": "Thứ tự: S + động từ năng nguyện 想 + 跟你 + 一起 + V."},
+      {"t": "order", "parts": ["这些", "水果", "一共", "多少钱？"], "vi": "Chỗ hoa quả này tổng cộng bao nhiêu tiền?", "why": "一共 đứng thẳng trước số lượng/từ hỏi số lượng 多少钱 mà không cần động từ."},
+      {"t": "pos", "q": "我们{A}去{B}吃{C}饭{D}吧。", "word": "一块儿", "a": 0, "vi": "Chúng ta cùng nhau đi ăn cơm đi.", "why": "一块儿 (cùng nhau, khẩu ngữ) là phó từ, đứng trước động từ đầu tiên 去."},
+      {"t": "pos", "q": "参加这次比赛的{A}国家{B}有{C}二十个{D}。", "word": "一共", "a": 1, "vi": "Các nước tham gia cuộc thi lần này tổng cộng có hai mươi nước.", "why": "一共 đứng sau chủ ngữ (…的国家), trước động từ 有: 一共有二十个."},
+      {"t": "error", "opts": ["我们去一起吃饭吧。", "我们班一共有三十个人。", "明天我们一块儿去吧。", "他们俩经常在一起。"], "a": 0, "fix": "我们一起去吃饭吧。", "vi": "Chúng ta cùng đi ăn cơm nhé.", "why": "一起 là phó từ, đứng trước động từ 去; không đặt sau động từ như tiếng Việt 'đi cùng nhau'."},
+      {"t": "error", "opts": ["我们总共走了十公里。", "你跟我一起去吗？", "这些书一起有五十本。", "这件衣服和这条裤子一共三百块。"], "a": 2, "fix": "这些书一共有五十本。", "vi": "Chỗ sách này tổng cộng có năm mươi cuốn.", "why": "Tính tổng số lượng dùng 一共/总共, không dùng 一起."},
+      {"t": "trans", "vi": "Tôi đã đến Bắc Kinh tổng cộng ba lần.", "parts": ["我", "一共", "去过", "三次", "北京。"], "alt": ["我一共去过北京三次。"], "extra": ["一起", "三次去过"], "why": "一共 đứng trước động từ; số lần (三次) đứng sau động từ, không đứng trước như tiếng Việt nói 'ba lần đi'."},
+      {"t": "trans", "vi": "Cuối tuần chúng ta cùng nhau đi leo núi nhé!", "parts": ["周末", "我们", "一起", "去爬山", "吧！"], "alt": ["我们周末一起去爬山吧！"], "extra": ["一共", "去一起"], "why": "一起 đứng trước động từ 去; 一共 dùng cho tổng số lượng, không có nghĩa 'cùng nhau'."}
+    ]
+  }
+]

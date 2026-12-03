@@ -1,0 +1,151 @@
+[
+  {
+    "id": "j-zhiyu-eryan",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "至于 / 就…而言 / 就…来说 (còn về, xét về)",
+    "pattern": "Vế 1，至于 + chủ đề mới，vế 2 · 就 + phạm vi/phương diện + 而言/来说，S + nhận xét",
+    "explain": "至于 = 'còn về, còn như': đứng đầu vế sau để chuyển sang một chủ đề liên quan nhưng khác với điều vừa nói (我负责买票，至于酒店，你们决定吧). 就…而言 và 就…来说 = 'xét về…, đối với… mà nói': giới hạn phạm vi hoặc góc nhìn của nhận xét phía sau (就价格而言, 就我个人来说); 而言 trang trọng hơn 来说. Người học hay nhầm 至于 với 甚至 (thậm chí) hoặc 以至 (đến nỗi), và hay ghép lẫn 至于…而言 (sai).",
+    "points": [
+      "至于 đứng đầu vế sau, giới thiệu chủ đề mới: …，至于A，….",
+      "就 + phương diện + 而言/来说: xét về phương diện đó.",
+      "Không ghép 至于…而言 hay 关于…来说.",
+      "至于 ≠ 甚至 (thậm chí) ≠ 以至 (đến nỗi)."
+    ],
+    "mistakes": [
+      {"wrong": "至于质量而言，这家店最好。", "right": "就质量而言，这家店最好。", "why": "Giới hạn phương diện dùng 就…而言; 至于 không đi với 而言."},
+      {"wrong": "我只知道他来了，甚至他什么时候走，我不清楚。", "right": "我只知道他来了，至于他什么时候走，我不清楚。", "why": "Chuyển sang chủ đề khác dùng 至于; 甚至 = thậm chí."}
+    ],
+    "examples": [
+      {"zh": "这个周末我们去郊外玩，至于吃什么，到时候再说。", "vi": "Cuối tuần này chúng ta ra ngoại ô chơi, còn ăn gì thì lúc đó tính."},
+      {"zh": "就交通而言，住在市中心最方便。", "vi": "Xét về giao thông thì sống ở trung tâm thành phố là tiện nhất."},
+      {"zh": "就我来说，周末最好的休息就是睡懒觉。", "vi": "Với tôi mà nói, nghỉ ngơi tốt nhất cuối tuần là ngủ nướng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我只负责买机票，＿＿住哪个酒店，你们自己决定吧。", "opts": ["至于", "甚至", "由于", "以便"], "a": 0, "vi": "Tôi chỉ phụ trách mua vé máy bay, còn ở khách sạn nào thì các bạn tự quyết nhé.", "why": "Chuyển sang chủ đề liên quan nhưng khác (khách sạn) → 至于. 甚至 = thậm chí; 由于 = do; 以便 = để tiện."},
+      {"t": "choose", "q": "＿＿价格＿＿，这台电脑一点儿也不贵。", "opts": ["就…而言", "至于…而言", "关于…来说", "由于…而言"], "a": 0, "vi": "Xét về giá cả, chiếc máy tính này không đắt chút nào.", "why": "Giới hạn phương diện → 就…而言. Không có cấu trúc 至于…而言, 关于…来说, 由于…而言."},
+      {"t": "choose", "q": "他能不能来我不知道，＿＿我，明天一定到。", "opts": ["至于", "甚至", "关于", "由于"], "a": 0, "vi": "Anh ấy có đến được không thì tôi không biết, còn tôi thì mai nhất định đến.", "why": "Chuyển từ 'anh ấy' sang 'tôi' → 至于 + 我. 关于我 = 'về tôi' (chủ đề nói tới), không hợp với vế sau 一定到."},
+      {"t": "choose", "q": "＿＿我们公司来说，最大的问题是缺少人才。", "opts": ["就", "至于", "关于", "由于"], "a": 0, "vi": "Đối với công ty chúng tôi mà nói, vấn đề lớn nhất là thiếu nhân tài.", "why": "Cấu trúc cố định 就…来说. 至于, 关于, 由于 không đi với 来说."},
+      {"t": "order", "parts": ["就", "这次考试", "而言，", "大部分同学", "都", "考得不错。"], "vi": "Xét về kỳ thi lần này, phần lớn các bạn đều làm bài khá tốt.", "why": "就 + phạm vi + 而言 đứng đầu câu, sau đó là chủ ngữ và nhận xét."},
+      {"t": "order", "parts": ["我同意去旅行，", "至于", "去哪儿，", "我们", "以后再商量吧。"], "vi": "Tôi đồng ý đi du lịch, còn đi đâu thì sau này chúng ta bàn tiếp.", "why": "至于 mở đầu vế sau, giới thiệu chủ đề mới 去哪儿, rồi mới đến nhận xét."},
+      {"t": "pos", "q": "这件事{A}我{B}已经{C}说清楚了，{D}他信不信，就不是我的事了。", "word": "至于", "a": 3, "vi": "Việc này tôi đã nói rõ rồi, còn anh ta có tin hay không thì không phải việc của tôi nữa.", "why": "至于 đứng đầu vế sau, trước chủ đề mới 他信不信."},
+      {"t": "pos", "q": "{A}学习{B}汉语{C}来说，{D}写汉字是最难的。", "word": "就", "a": 0, "vi": "Đối với việc học tiếng Trung mà nói, viết chữ Hán là khó nhất.", "why": "就 đứng trước cả phạm vi 学习汉语, tạo khung 就…来说."},
+      {"t": "error", "opts": ["至于这个问题而言，我们还要再讨论。", "就我个人而言，我更喜欢安静的地方。", "钱的问题已经解决了，至于时间，你来定吧。", "就质量来说，这家的产品是最好的。"], "a": 0, "fix": "就这个问题而言，我们还要再讨论。", "vi": "Xét về vấn đề này, chúng ta còn cần thảo luận thêm.", "why": "而言 đi với 就 (就…而言); không có cấu trúc 至于…而言."},
+      {"t": "error", "opts": ["就环境而言，这个城市很适合生活。", "我会尽力帮你，至于结果怎么样，就看你自己了。", "我们先把作业做完，甚至玩游戏的事，明天再说。", "就目前的情况来说，我们还不能出发。"], "a": 2, "fix": "我们先把作业做完，至于玩游戏的事，明天再说。", "vi": "Chúng ta làm xong bài tập trước đã, còn chuyện chơi game thì mai tính.", "why": "Chuyển sang chủ đề khác → 至于; 甚至 = thậm chí, dùng để tăng tiến."},
+      {"t": "trans", "vi": "Xét về dinh dưỡng mà nói, món ăn này rất tốt cho sức khỏe.", "parts": ["就", "营养", "而言，", "这道菜", "对身体很好。"], "extra": ["至于", "关于"], "why": "Giới hạn phương diện 'xét về dinh dưỡng' → 就…而言."},
+      {"t": "trans", "vi": "Tôi đã mua vé xong rồi, còn khách sạn thì bạn đặt nhé.", "parts": ["我已经", "买好票了，", "至于", "酒店，", "你来订吧。"], "extra": ["甚至", "以至"], "why": "'Còn về' chuyển sang chủ đề khác → 至于, không phải 甚至/以至."}
+    ]
+  },
+  {
+    "id": "j-na-laishuo",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "拿…来说 / 比如 / 例如 / 像…这样的 (lấy ví dụ)",
+    "pattern": "Nhận xét chung，拿 + ví dụ + 来说，… · …，比如/例如 + A、B (和C) · 像 + A + 这样(的) + N",
+    "explain": "Đều dùng để nêu ví dụ nhưng cách đặt khác nhau. 拿…来说 = 'lấy… làm ví dụ': đưa ra một ví dụ rồi nói kỹ về nó, bắt buộc có 来说 (拿我来说，…). 比如 / 例如 = 'ví dụ như': đứng trước một hoặc vài ví dụ liệt kê, 例如 trang trọng hơn. 像…这样的 + danh từ = 'những… như…': ví dụ đứng giữa 像 và 这样的, rồi mới đến danh từ chung (像他这样的人). Người học hay quên 来说 sau 拿, hoặc quên 这样(的) sau 像.",
+    "points": [
+      "拿 + ví dụ + 来说: không bỏ 来说.",
+      "比如/例如 + A、B: liệt kê ví dụ, thường đặt sau nhận xét chung.",
+      "像 + A + 这样的 + N: 像你这样的学生.",
+      "Không nói 比如…来说 hay 像…来说."
+    ],
+    "mistakes": [
+      {"wrong": "拿我，每天都要喝三杯咖啡。", "right": "拿我来说，每天都要喝三杯咖啡。", "why": "拿…来说 là khung cố định, thiếu 来说 thì câu sai."},
+      {"wrong": "像他认真的人不多。", "right": "像他这样认真的人不多。", "why": "像 + A + 这样(的) + N; thiếu 这样 thì không thành cấu trúc."}
+    ],
+    "examples": [
+      {"zh": "现在年轻人的压力很大，拿我哥哥来说，每天都加班到晚上十点。", "vi": "Bây giờ áp lực của người trẻ rất lớn, lấy anh trai tôi làm ví dụ, ngày nào cũng tăng ca đến mười giờ tối."},
+      {"zh": "我去过很多地方，比如西安、成都和桂林。", "vi": "Tôi đã đi nhiều nơi, ví dụ như Tây An, Thành Đô và Quế Lâm."},
+      {"zh": "像这样的好机会，以后可能不会再有了。", "vi": "Cơ hội tốt như thế này, sau này có lẽ sẽ không còn nữa."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "中国的城市变化都很大，＿＿上海＿＿，十年前这里还没有这么多高楼。", "opts": ["拿…来说", "对…来说", "像…一样", "比如…来说"], "a": 0, "vi": "Các thành phố Trung Quốc đều thay đổi rất lớn, lấy Thượng Hải làm ví dụ, mười năm trước ở đây chưa có nhiều nhà cao tầng như vậy.", "why": "Đưa ra một ví dụ rồi nói kỹ → 拿…来说. 对…来说 là 'đối với… mà nói' (góc nhìn), không nêu ví dụ; 比如 không đi với 来说."},
+      {"t": "choose", "q": "我喜欢很多运动，＿＿游泳、跑步、打篮球。", "opts": ["比如", "拿", "对", "至于"], "a": 0, "vi": "Tôi thích nhiều môn thể thao, ví dụ như bơi, chạy bộ, chơi bóng rổ.", "why": "Liệt kê ví dụ → 比如. 拿 cần 来说; 对, 至于 không dùng để liệt kê."},
+      {"t": "choose", "q": "＿＿他＿＿的好人，现在已经不多了。", "opts": ["像…这样", "拿…来说", "比如…这样", "例如…这样"], "a": 0, "vi": "Người tốt như anh ấy bây giờ không còn nhiều nữa.", "why": "像 + A + 这样的 + danh từ (好人). 比如, 例如 không đi với 这样的 theo khung này; 拿…来说 không đứng trước danh từ."},
+      {"t": "choose", "q": "很多动物冬天都要冬眠，＿＿熊和蛇。", "opts": ["例如", "拿", "至于", "就"], "a": 0, "vi": "Nhiều loài động vật mùa đông phải ngủ đông, ví dụ như gấu và rắn.", "why": "Liệt kê ví dụ (văn viết) → 例如. 拿 phải có 来说; 至于 chuyển chủ đề; 就 không dùng ở đây."},
+      {"t": "order", "parts": ["拿", "我们班", "来说，", "一半的同学", "都", "去过中国。"], "vi": "Lấy lớp chúng tôi làm ví dụ, một nửa số bạn đều đã từng đến Trung Quốc.", "why": "拿 + ví dụ + 来说 đứng đầu câu, sau đó là phần nói chi tiết về ví dụ."},
+      {"t": "order", "parts": ["像", "小熊这样", "热心的", "邻居，", "真的", "不多见。"], "vi": "Hàng xóm nhiệt tình như Gấu nhỏ thật sự hiếm thấy.", "why": "像 + A + 这样 + định ngữ (热心的) + danh từ (邻居) làm chủ ngữ; 真的 đứng trước vị ngữ 不多见."},
+      {"t": "pos", "q": "很多水果都是从南方运来的，{A}芒果{B}、香蕉{C}和{D}椰子。", "word": "比如", "a": 0, "vi": "Nhiều loại trái cây đều được chở từ miền Nam lên, ví dụ như xoài, chuối và dừa.", "why": "比如 đứng trước cả dãy ví dụ được liệt kê."},
+      {"t": "pos", "q": "{A}我{B}这样的{C}初学者，{D}最怕听写。", "word": "像", "a": 0, "vi": "Người mới học như tôi sợ nhất là nghe viết.", "why": "像 đứng trước ví dụ 我: 像我这样的初学者."},
+      {"t": "error", "opts": ["像你这样认真的学生，老师都喜欢。", "拿我们公司，员工的平均年龄只有二十八岁。", "这里有很多好玩的地方，比如长城和故宫。", "拿天气来说，南方比北方暖和多了。"], "a": 1, "fix": "拿我们公司来说，员工的平均年龄只有二十八岁。", "vi": "Lấy công ty chúng tôi làm ví dụ, tuổi trung bình của nhân viên chỉ có hai mươi tám.", "why": "拿…来说 là khung cố định, không được bỏ 来说."},
+      {"t": "error", "opts": ["我们学校有很多社团，例如书法社和音乐社。", "拿价格来说，网上买的比商店便宜。", "我喜欢吃辣的，比如四川菜和湖南菜。", "像小狐狸聪明的动物不多。"], "a": 3, "fix": "像小狐狸这样聪明的动物不多。", "vi": "Động vật thông minh như cáo nhỏ không nhiều.", "why": "像 + A + 这样 + định ngữ + danh từ; thiếu 这样 thì sai."},
+      {"t": "trans", "vi": "Lấy tôi làm ví dụ, mỗi ngày tôi dành hai tiếng học tiếng Trung.", "parts": ["拿我", "来说，", "我每天", "花两个小时", "学汉语。"], "extra": ["对我", "比如我"], "why": "Đưa bản thân ra làm ví dụ rồi nói chi tiết → 拿我来说."},
+      {"t": "trans", "vi": "Thời tiết như hôm nay là hợp nhất để đi dã ngoại.", "parts": ["像", "今天", "这样的", "天气，", "最适合", "去野餐。"], "extra": ["一样的", "拿"], "why": "像 + ví dụ (今天) + 这样的 + danh từ (天气)."}
+    ]
+  },
+  {
+    "id": "j-wei-er",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "为…而… / 因…而… / 而 (vì… mà, mà, còn)",
+    "pattern": "S + 为(了) + mục đích + 而 + V · S + 因 + nguyên nhân + 而 + V/Adj · Vế 1，而 + vế 2 (tương phản: còn, nhưng) · 不是A，而是B · Adj + 而 + Adj",
+    "explain": "而 là liên từ văn viết, có mấy cách dùng hay gặp. (1) 为(了)…而… = 'vì (mục đích)… mà…': 为梦想而努力. (2) 因…而… = 'vì (nguyên nhân)… mà…': 因大雨而取消, 因美食而出名. Chú ý: 为 là mục đích (điều muốn đạt), 因 là nguyên nhân (điều đã xảy ra). (3) 而 nối hai vế tương phản = 'còn, nhưng': 哥哥喜欢静，而弟弟喜欢闹. (4) 不是A，而是B = 'không phải A mà là B'. (5) Nối hai tính từ: 丰富而有趣. 和 không thay được 而 ở những chỗ này.",
+    "points": [
+      "为(了) + mục đích + 而 + V: 为保护环境而努力.",
+      "因 + nguyên nhân + 而 + V/Adj: 因病而缺席, 因…而出名.",
+      "而 nối vế tương phản: A…，而B….",
+      "不是…，而是…: không bỏ 是 sau 而.",
+      "Adj + 而 + Adj: 简单而实用 (văn viết)."
+    ],
+    "mistakes": [
+      {"wrong": "他为生病而没来上班。", "right": "他因生病而没来上班。", "why": "Bị bệnh là nguyên nhân (đã xảy ra), không phải mục đích → 因…而."},
+      {"wrong": "我不是不想去，而太忙了。", "right": "我不是不想去，而是太忙了。", "why": "Cấu trúc cố định 不是…而是…, không bỏ 是."}
+    ],
+    "examples": [
+      {"zh": "很多年轻人为了更好的工作而来到大城市。", "vi": "Nhiều người trẻ vì công việc tốt hơn mà đến thành phố lớn."},
+      {"zh": "那位歌手因一首歌而出名。", "vi": "Ca sĩ đó nổi tiếng nhờ một bài hát."},
+      {"zh": "北方人爱吃面，而南方人爱吃米饭。", "vi": "Người miền Bắc thích ăn mì, còn người miền Nam thích ăn cơm."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个小镇＿＿温泉＿＿出名。", "opts": ["因…而", "为…而", "对…而", "被…而"], "a": 0, "vi": "Thị trấn nhỏ này nổi tiếng nhờ suối nước nóng.", "why": "Suối nước nóng là nguyên nhân khiến thị trấn nổi tiếng → 因…而出名. 为 chỉ mục đích; 对…而, 被…而 không phải cấu trúc."},
+      {"t": "choose", "q": "我们每个人都要＿＿建设一个更美好的城市＿＿努力。", "opts": ["为…而", "因…而", "从…而", "被…而"], "a": 0, "vi": "Mỗi người chúng ta đều phải nỗ lực vì việc xây dựng một thành phố tốt đẹp hơn.", "why": "'Xây dựng thành phố tốt đẹp hơn' là mục đích muốn đạt → 为…而. 因 chỉ nguyên nhân đã có."},
+      {"t": "choose", "q": "哥哥喜欢安静，＿＿弟弟特别爱热闹。", "opts": ["而", "和", "并且", "所以"], "a": 0, "vi": "Anh trai thích yên tĩnh, còn em trai lại rất thích náo nhiệt.", "why": "Hai vế trái ngược → 而 (còn, trong khi đó). 和 chỉ nối danh từ; 并且 là bổ sung cùng chiều; 所以 là kết quả."},
+      {"t": "choose", "q": "他不是不想来，＿＿是工作太忙了。", "opts": ["而", "和", "就", "还"], "a": 0, "vi": "Anh ấy không phải không muốn đến, mà là công việc bận quá.", "why": "Khung cố định 不是…，而是…. 和是, 就是, 还是 đều không ghép với 不是 để đính chính."},
+      {"t": "order", "parts": ["他们", "为", "保护", "大熊猫", "而", "工作了几十年。"], "vi": "Họ đã làm việc mấy chục năm vì việc bảo vệ gấu trúc.", "why": "为 + mục đích (保护大熊猫) + 而 + động từ; cả cụm đứng sau chủ ngữ."},
+      {"t": "order", "parts": ["这次", "比赛", "因", "大雨", "而", "取消了。"], "vi": "Trận đấu lần này bị hủy vì mưa to.", "why": "因 + nguyên nhân + 而 + động từ, đứng sau chủ ngữ 这次比赛."},
+      {"t": "pos", "q": "{A}他{B}为了{C}家人{D}放弃了自己的爱好。", "word": "而", "a": 3, "vi": "Anh ấy vì gia đình mà từ bỏ sở thích của mình.", "why": "为了 + mục đích (家人) + 而 + động từ (放弃); 而 đứng ngay trước động từ."},
+      {"t": "pos", "q": "城市里{A}生活很方便，{B}农村的空气{C}更{D}新鲜。", "word": "而", "a": 1, "vi": "Ở thành phố cuộc sống tiện lợi, còn không khí ở nông thôn thì trong lành hơn.", "why": "而 nối vế tương phản, đứng đầu vế sau, trước chủ ngữ 农村的空气."},
+      {"t": "error", "opts": ["他为生病而没来上课。", "她为了孩子而辞掉了工作。", "这家店因服务好而受到欢迎。", "这里冬天很冷，而夏天很舒服。"], "a": 0, "fix": "他因生病而没来上课。", "vi": "Cậu ấy vì bị bệnh mà không đến lớp.", "why": "Bị bệnh là nguyên nhân, không phải mục đích → 因…而, không dùng 为…而."},
+      {"t": "error", "opts": ["他为了比赛而每天练习。", "这本书内容丰富而有趣。", "她不是医生，而护士。", "南方多雨，而北方比较干燥。"], "a": 2, "fix": "她不是医生，而是护士。", "vi": "Cô ấy không phải bác sĩ mà là y tá.", "why": "Khung 不是A，而是B: sau 而 phải có 是 khi phía sau là danh từ."},
+      {"t": "trans", "vi": "Rất nhiều du khách đến đây là vì đồ ăn ngon ở đây.", "parts": ["很多游客", "是", "为了", "这里的美食", "而来的。"], "extra": ["而去的。", "对"], "why": "为了 + mục đích + 而来; người đến nơi này nên dùng 来, không dùng 去."},
+      {"t": "trans", "vi": "Chị tôi thích mùa hè, còn tôi thích mùa đông.", "parts": ["姐姐", "喜欢夏天，", "而", "我", "喜欢冬天。"], "extra": ["和", "所以"], "why": "Hai vế trái ngược nối bằng 而; 和 không nối hai vế câu."}
+    ]
+  },
+  {
+    "id": "j-dang-shi",
+    "level": 4,
+    "cat": "Giới từ & trật tự từ",
+    "title": "当…的时候 / 当…时 / 每当… (khi, mỗi khi)",
+    "pattern": "当 + sự việc + 的时候/时，S + V · 每当 + sự việc (+ 的时候)，S + 就/都/总是 + V · 当时 = lúc đó",
+    "explain": "当…的时候 = 'khi…', 当…时 là dạng gọn, văn viết hơn. Chữ 当 đứng đầu, nhưng phía sau BẮT BUỘC có 的时候 hoặc 时 (khác tiếng Việt chỉ cần 'khi'). 每当… = 'mỗi khi…', nói việc lặp lại, vế sau thường có 就, 都, 总是. Đừng nhầm với 当时 = 'lúc đó, khi ấy' (một thời điểm trong quá khứ, đứng một mình, không có vế sự việc đi kèm).",
+    "points": [
+      "当 + sự việc + 的时候/时: không bỏ 的时候/时.",
+      "当…的时候 thường đứng đầu câu, có dấu phẩy.",
+      "每当 + sự việc (+ 的时候), vế sau hay có 就/都/总是.",
+      "当时 = lúc đó (quá khứ), khác 当…时."
+    ],
+    "mistakes": [
+      {"wrong": "当我听到这个消息，我哭了。", "right": "当我听到这个消息的时候，我哭了。", "why": "当 phải đi với 的时候 hoặc 时 ở cuối vế."},
+      {"wrong": "当时我到家，妈妈正在做饭。", "right": "当我到家的时候，妈妈正在做饭。", "why": "当时 = lúc đó; muốn nói 'khi tôi về đến nhà' dùng 当…的时候."}
+    ],
+    "examples": [
+      {"zh": "当我第一次看到大海的时候，激动得说不出话来。", "vi": "Khi lần đầu tiên nhìn thấy biển, tôi xúc động đến mức không nói nên lời."},
+      {"zh": "当飞机起飞时，请关闭手机。", "vi": "Khi máy bay cất cánh, xin hãy tắt điện thoại."},
+      {"zh": "每当我遇到问题，爸爸总是耐心地帮我。", "vi": "Mỗi khi tôi gặp vấn đề, bố luôn kiên nhẫn giúp tôi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿我到车站的时候，火车已经开走了。", "opts": ["当", "从", "对", "每"], "a": 0, "vi": "Khi tôi đến nhà ga thì tàu đã chạy mất rồi.", "why": "当…的时候 = khi…. 从 cần 从…开始/起; 对 không chỉ thời gian; 每 cần 每当 hoặc 每次."},
+      {"t": "choose", "q": "＿＿听到这首歌，我就会想起大学时的朋友。", "opts": ["每当", "当时", "正在", "以后"], "a": 0, "vi": "Mỗi khi nghe bài hát này, tôi lại nhớ đến bạn bè thời đại học.", "why": "Việc lặp lại, vế sau có 就 → 每当. 当时 = lúc đó (không đi với sự việc phía sau); 正在, 以后 không đứng đầu như vậy."},
+      {"t": "choose", "q": "当他走进教室＿＿，大家都站了起来。", "opts": ["时", "后来", "当时", "了"], "a": 0, "vi": "Khi thầy bước vào lớp, mọi người đều đứng dậy.", "why": "当…时 là khung cố định; cuối vế phải có 时 hoặc 的时候."},
+      {"t": "choose", "q": "我刚来中国的时候不会说汉语，＿＿连“你好”都说不好。", "opts": ["当时", "当", "每当", "时"], "a": 0, "vi": "Lúc tôi mới đến Trung Quốc không biết nói tiếng Trung, khi đó đến cả 'xin chào' cũng nói không tốt.", "why": "Chỉ lại thời điểm vừa nhắc trong quá khứ = 'lúc đó' → 当时. 当, 每当 cần vế sự việc + 的时候; 时 không đứng một mình đầu vế."},
+      {"t": "order", "parts": ["当", "我", "难过的", "时候，", "小熊", "总是", "陪着我。"], "vi": "Khi tôi buồn, Gấu nhỏ luôn ở bên tôi.", "why": "当 + sự việc (我难过) + 的时候 đứng đầu câu, sau dấu phẩy là chủ ngữ 小熊 + 总是 + động từ."},
+      {"t": "order", "parts": ["每当", "下雨的", "时候，", "这条路", "就", "特别堵。"], "vi": "Mỗi khi trời mưa, con đường này lại kẹt xe kinh khủng.", "why": "每当…的时候 đứng đầu câu, vế sau dùng 就 sau chủ ngữ 这条路."},
+      {"t": "pos", "q": "当我{A}回到{B}家{C}，妈妈{D}已经做好了晚饭。", "word": "时", "a": 2, "vi": "Khi tôi về đến nhà, mẹ đã nấu xong bữa tối.", "why": "时 đứng cuối vế 当…, ngay trước dấu phẩy: 当我回到家时."},
+      {"t": "pos", "q": "{A}放假{B}的时候，{C}我们{D}都去外婆家。", "word": "每当", "a": 0, "vi": "Mỗi khi được nghỉ, chúng tôi đều về nhà bà ngoại.", "why": "每当 đứng đầu, trước sự việc 放假; vế sau có 都 cho việc lặp lại."},
+      {"t": "error", "opts": ["当我上大学，我开始学习汉语。", "当他知道这个消息时，高兴得跳了起来。", "每当想家的时候，她就给妈妈打电话。", "当时我还不认识他。"], "a": 0, "fix": "当我上大学的时候，我开始学习汉语。", "vi": "Khi tôi vào đại học, tôi bắt đầu học tiếng Trung.", "why": "当 phải đi với 的时候 hoặc 时; tiếng Việt chỉ cần 'khi' nên người Việt hay bỏ."},
+      {"t": "error", "opts": ["当太阳下山时，天空变成了红色。", "每当夜深人静的时候，他就开始写作。", "当时的情况很危险。", "当的时候我到了，会议已经开始了。"], "a": 3, "fix": "当我到的时候，会议已经开始了。", "vi": "Khi tôi đến, cuộc họp đã bắt đầu rồi.", "why": "Sự việc phải nằm GIỮA 当 và 的时候: 当 + 我到 + 的时候."},
+      {"t": "trans", "vi": "Khi tôi gặp khó khăn, bạn bè luôn giúp đỡ tôi.", "parts": ["当我", "遇到困难的", "时候，", "朋友们", "总是", "帮助我。"], "extra": ["当时", "在"], "why": "当 + sự việc + 的时候 đứng đầu câu; 当时 là 'lúc đó', không bọc được sự việc."},
+      {"t": "trans", "vi": "Mỗi khi mùa thu đến, lá cây ở đây đều chuyển sang màu đỏ.", "parts": ["每当", "秋天", "到来的时候，", "这里的树叶", "都会变红。"], "extra": ["每次当", "当时"], "why": "Việc lặp lại hằng năm → 每当…的时候, vế sau có 都."}
+    ]
+  }
+]

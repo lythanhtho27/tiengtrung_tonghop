@@ -1,0 +1,151 @@
+[
+  {
+    "id": "k-dengdao",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Đợi đến khi 等(到)…再/才/就",
+    "pattern": "等(到) + sự việc/thời điểm，(S) + 再 + V (kế hoạch: đợi đến lúc đó mới làm) · 等(到)…，(S) + 才 + V (chuyện đã qua: mãi đến lúc đó mới) · 等(到)…，(S) + 就 + V (đến lúc đó thì sẽ/đã)",
+    "explain": "等 hoặc 等到 + một sự việc nghĩa là “đợi đến khi…”, vế sau cho biết việc gì xảy ra lúc đó. Dùng 再 khi nói kế hoạch, lời khuyên (chưa làm bây giờ, đợi đến lúc đó mới làm): 等雨停了再走. Dùng 才 khi kể chuyện đã qua, nhấn mạnh muộn: 等到十二点他才回来 (sau 才 không có 了). Dùng 就 khi đến lúc đó thì việc kia tự nhiên xảy ra: 等你长大了就明白了. Người Việt hay dịch “khi” thành 当, nhưng 当…的时候 không đi với 再 để nói “đợi đến lúc đó rồi mới”.",
+    "points": [
+      "等/等到 + sự việc, đứng đầu câu hoặc sau chủ ngữ.",
+      "Kế hoạch, lời khuyên → 再: 等…再….",
+      "Chuyện đã qua, muộn → 才, sau 才 không thêm 了.",
+      "Kết quả tự nhiên → 就 (…就…了).",
+      "再/才/就 là phó từ, đứng sau chủ ngữ vế sau."
+    ],
+    "mistakes": [
+      {"wrong": "当你考完试，我们再去旅行。", "right": "等你考完试，我们再去旅行。", "why": "“Đợi đến khi… rồi mới…” dùng 等…再…; 当 không đi với 再 theo kiểu này."},
+      {"wrong": "我等到十点，他才来了。", "right": "我等到十点，他才来。", "why": "才 nhấn mạnh muộn, không dùng cùng 了 ở cuối."}
+    ],
+    "examples": [
+      {"zh": "等吃完饭再看电视吧。", "vi": "Đợi ăn cơm xong rồi hãy xem tivi nhé."},
+      {"zh": "等到所有人都走了，他才离开办公室。", "vi": "Đợi đến khi mọi người đều về hết, anh ấy mới rời văn phòng."},
+      {"zh": "等你到了上海，就给我发个消息。", "vi": "Khi nào bạn đến Thượng Hải thì nhắn cho tôi một tin."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件事等我回来＿＿说吧。", "opts": ["再", "才", "又", "还"], "a": 0, "vi": "Chuyện này đợi tôi về rồi hãy nói nhé.", "why": "Kế hoạch/đề nghị (có 吧): đợi đến lúc đó mới làm → 等…再. 才 dùng cho chuyện đã qua; 又 là lặp lại việc đã xảy ra."},
+      {"t": "choose", "q": "昨天等到十二点，他＿＿回来。", "opts": ["才", "再", "就", "又"], "a": 0, "vi": "Hôm qua đợi đến mười hai giờ anh ấy mới về.", "why": "Chuyện đã qua, nhấn mạnh muộn → 才 (không cần 了). 再 dùng cho kế hoạch; 就 + 回来 ở chuyện đã qua cần 了 và mang nghĩa sớm."},
+      {"t": "choose", "q": "＿＿雨停了，我们再出去散步。", "opts": ["等", "在", "当", "从"], "a": 0, "vi": "Đợi mưa tạnh rồi chúng ta hãy ra ngoài đi dạo.", "why": "“Đợi đến khi… rồi mới…” → 等…再…. 当 phải đi với …的时候 và không mang nghĩa “đợi”; 在/从 là giới từ, không đứng trước cả một sự việc như vậy."},
+      {"t": "choose", "q": "等到春天来了，这里的花＿＿都开了。", "opts": ["就", "再", "才", "还"], "a": 0, "vi": "Đợi đến khi mùa xuân tới, hoa ở đây sẽ nở hết.", "why": "Đến lúc đó thì kết quả tự nhiên xảy ra, cuối câu có 了 → 就…了. 才 không đi với 了; 再 dùng cho việc người ta chủ động hoãn lại."},
+      {"t": "order", "parts": ["等你", "考完试，", "我们", "再", "去旅行吧。"], "alt": ["我们等你考完试，再去旅行吧。"], "vi": "Đợi bạn thi xong rồi chúng ta hãy đi du lịch nhé.", "why": "等 + sự việc ở vế đầu; 再 đứng sau chủ ngữ 我们, trước động từ. 我们 cũng có thể đứng đầu câu, trước 等."},
+      {"t": "order", "parts": ["我", "一直", "等到", "晚上十点", "才吃上", "晚饭。"], "vi": "Tôi đợi mãi đến mười giờ tối mới được ăn cơm tối.", "why": "一直等到 + thời điểm; 才 nhấn mạnh muộn, đứng trước động từ 吃上."},
+      {"t": "pos", "q": "等{A}大家{B}都到了，{C}我们{D}开会。", "word": "再", "a": 3, "vi": "Đợi mọi người đến đủ rồi chúng ta mới họp.", "why": "再 là phó từ, đứng sau chủ ngữ 我们, ngay trước động từ 开会."},
+      {"t": "pos", "q": "{A}天气暖和了，{B}我们{C}再去{D}爬长城吧。", "word": "等", "a": 0, "vi": "Đợi trời ấm lên rồi chúng ta hãy đi leo Vạn Lý Trường Thành nhé.", "why": "等 đứng đầu câu, trước cả sự việc cần đợi (天气暖和了); vế sau dùng 再."},
+      {"t": "error", "opts": ["等你长大了，就明白了。", "等我做完作业再去玩。", "等到他来了，会议才开始。", "我等他到八点，他再来了。"], "a": 3, "fix": "我等他到八点，他才来。", "vi": "Tôi đợi anh ấy đến tám giờ, anh ấy mới đến.", "why": "Chuyện đã qua, nhấn mạnh muộn → 才, không dùng 再 (kế hoạch) và không thêm 了."},
+      {"t": "error", "opts": ["等我有钱了，就买一辆车。", "等你下班以后，我们一起去吃饭吧。", "当你下班了，我们再一起去吃饭吧。", "等到秋天，树叶就黄了。"], "a": 2, "fix": "等你下班了，我们再一起去吃饭吧。", "vi": "Đợi bạn tan làm rồi chúng ta cùng đi ăn nhé.", "why": "“Đợi đến khi… rồi mới…” dùng 等…再…, không dùng 当."},
+      {"t": "trans", "vi": "Đợi trời sáng rồi chúng ta hãy đi.", "parts": ["等", "天亮了，", "我们", "再走。"], "alt": ["我们等天亮了，再走。"], "extra": ["才走。", "当"], "why": "Kế hoạch, đợi đến lúc đó mới làm → 等…再…. 才 dùng cho chuyện đã qua."},
+      {"t": "trans", "vi": "Tôi đợi cả buổi chiều, mãi đến năm giờ anh ấy mới đến.", "parts": ["我", "等了", "一下午，", "直到五点", "他才来。"], "extra": ["他再来。", "他就来了。"], "why": "Chuyện đã qua, đến muộn → 才 (không có 了). 再 dùng cho kế hoạch; 就…了 mang nghĩa đến sớm."}
+    ]
+  },
+  {
+    "id": "k-yi-ye-bu",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phủ định tuyệt đối 一 + lượng từ + 也/都 + 不/没",
+    "pattern": "S + 一 + lượng từ (+ danh từ) + 也/都 + 没 + V (chưa/không hề làm) · S + 一点儿 + 也/都 + 不 + tính từ/động từ · 一 + lượng từ + danh từ + 也/都 + 没有",
+    "explain": "Muốn nói “không… một… nào”, “chẳng… chút nào”, tiếng Trung đặt cụm 一 + lượng từ (+ danh từ) TRƯỚC động từ, rồi đến 也/都 + 不/没: 一个人也没来 (không một ai đến), 一口也没吃 (không ăn một miếng nào), 一点儿也不累 (chẳng mệt chút nào). Người Việt hay giữ trật tự tiếng Việt “không ăn một miếng nào” → 没吃一口, đó là sai. Chọn 没 cho hành động đã (không) xảy ra hoặc kết quả, chọn 不 cho tính từ, ý muốn, thói quen, khả năng (不会, 不认识).",
+    "points": [
+      "一 + lượng từ (+ N) đứng TRƯỚC động từ, sau chủ ngữ.",
+      "Sau đó là 也 hoặc 都, rồi mới đến 不/没.",
+      "Hành động đã qua/kết quả → 没; tính từ, ý muốn, biết/không biết → 不.",
+      "一点儿也不 + tính từ: 一点儿也不贵/不冷."
+    ],
+    "mistakes": [
+      {"wrong": "我没吃一口饭。", "right": "我一口饭也没吃。", "why": "Để nhấn mạnh “không một miếng nào”, đưa 一口饭 lên trước, dùng 也没 + động từ."},
+      {"wrong": "今天一点儿也没冷。", "right": "今天一点儿也不冷。", "why": "冷 là tính từ chỉ trạng thái → phủ định bằng 不."}
+    ],
+    "examples": [
+      {"zh": "下雨了，公园里一个人也没有。", "vi": "Trời mưa, trong công viên không có một ai."},
+      {"zh": "他一句中文也不会说。", "vi": "Anh ấy không biết nói một câu tiếng Trung nào."},
+      {"zh": "这次旅行我一分钱都没花。", "vi": "Chuyến du lịch này tôi không tiêu một đồng nào."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "今天的作业太多了，我一点儿＿＿没休息。", "opts": ["也", "还", "就", "又"], "a": 0, "vi": "Bài tập hôm nay nhiều quá, tôi chẳng nghỉ được chút nào.", "why": "Cấu trúc 一点儿 + 也/都 + 没/不: nhấn mạnh phủ định hoàn toàn."},
+      {"t": "choose", "q": "教室里一个人＿＿没有。", "opts": ["也", "很", "还", "就"], "a": 0, "vi": "Trong lớp học không có một người nào.", "why": "一个人 + 也 + 没有 = không có một ai."},
+      {"t": "choose", "q": "他太紧张了，早饭一口＿＿没吃。", "opts": ["都", "就", "再", "太"], "a": 0, "vi": "Anh ấy căng thẳng quá, bữa sáng không ăn một miếng nào.", "why": "一 + lượng từ + 都/也 + 没 + V. Ở đây dùng 都 (thay cho 也)."},
+      {"t": "choose", "q": "这个星期我一封信也＿＿收到。", "opts": ["没", "不", "别", "还"], "a": 0, "vi": "Tuần này tôi không nhận được một lá thư nào.", "why": "收到 là kết quả của hành động đã (không) xảy ra → phủ định bằng 没, không dùng 不."},
+      {"t": "order", "parts": ["爬了一天山，", "我", "一点儿", "也不", "累。"], "alt": ["我爬了一天山，一点儿也不累。"], "vi": "Leo núi cả ngày mà tôi chẳng mệt chút nào.", "why": "一点儿 + 也不 + tính từ 累. 我 có thể đứng đầu câu hoặc đầu vế sau."},
+      {"t": "order", "parts": ["小兔子", "今天", "一根胡萝卜", "也没", "吃。"], "alt": ["今天小兔子一根胡萝卜也没吃。"], "vi": "Hôm nay chú thỏ con không ăn một củ cà rốt nào.", "why": "一根胡萝卜 đứng trước động từ, sau đó là 也没 + 吃. Trạng ngữ thời gian 今天 đứng đầu câu hoặc sau chủ ngữ."},
+      {"t": "pos", "q": "我{A}一个字{B}没{C}听{D}懂。", "word": "都", "a": 1, "vi": "Tôi không nghe hiểu một chữ nào.", "why": "都 đứng sau cụm 一个字 và trước 没."},
+      {"t": "pos", "q": "{A}这里的{B}东西{C}一点儿{D}不贵。", "word": "也", "a": 3, "vi": "Đồ ở đây chẳng đắt chút nào.", "why": "一点儿 + 也 + 不 + tính từ: 也 đứng giữa 一点儿 và 不."},
+      {"t": "error", "opts": ["他一句话也没说。", "我一点儿也不饿。", "房间里一个人都没有。", "这个房间一点儿也没干净。"], "a": 3, "fix": "这个房间一点儿也不干净。", "vi": "Căn phòng này chẳng sạch sẽ chút nào.", "why": "干净 là tính từ chỉ trạng thái → dùng 不, không dùng 没."},
+      {"t": "error", "opts": ["这道题我一点儿也不会。", "他一分钱也没花。", "我在这里一个朋友也没有。", "我也一个人不认识。"], "a": 3, "fix": "我一个人也不认识。", "vi": "Tôi không quen một ai cả.", "why": "Trật tự đúng: 一 + lượng từ + danh từ + 也 + 不/没 + V. 也 phải đứng sau 一个人."},
+      {"t": "trans", "vi": "Hôm qua tôi không ăn một miếng cơm nào.", "parts": ["昨天", "我", "一口饭", "也没", "吃。"], "alt": ["我昨天一口饭也没吃。"], "extra": ["没吃一口饭。", "也不"], "why": "Đưa 一口饭 lên trước động từ, dùng 也没 cho việc đã không xảy ra; không giữ trật tự tiếng Việt “没吃一口饭”."},
+      {"t": "trans", "vi": "Ông ấy không biết một chữ Hán nào.", "parts": ["他", "一个", "汉字", "也不", "认识。"], "extra": ["不认识一个汉字。", "也没"], "why": "认识 (biết, quen) chỉ trạng thái → 不认识; cụm 一个汉字 đứng trước 也不."}
+    ]
+  },
+  {
+    "id": "k-yushi-jieguo",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Nối kết quả khi kể chuyện 于是 / 因此 / 结果 / 所以",
+    "pattern": "因为…，所以… · (由于)…，因此… · Sự việc，于是 + hành động tiếp theo (đã xảy ra) · Dự định/quá trình，结果 + kết quả (thường ngoài ý muốn)",
+    "explain": "Bốn từ đều đứng đầu vế sau, nhưng khác nhau. 所以 là “nên” phổ biến nhất, đi cặp với 因为, dùng được cho cả chuyện đã qua, lời khuyên, tương lai. 因此 là “vì thế”, trang trọng hơn, hay đi với 由于 hoặc đứng một mình; với 因为 thì cặp chuẩn là 因为…所以…. 于是 là “thế là, bèn”: chỉ dùng KỂ chuyện đã xảy ra, việc sau là hành động người ta làm tiếp theo việc trước; không đi với 因为 và không dùng cho lời khuyên hay tương lai. 结果 là “kết quả là, rốt cuộc”: kết cục của một dự định hay quá trình, thường không như mong muốn.",
+    "points": [
+      "因为 đi với 所以; 由于 hay đi với 因此.",
+      "于是 = thế là/bèn: kể chuyện đã qua, hành động tiếp nối; không đi với 因为.",
+      "Lời khuyên, kế hoạch tương lai → 所以, không dùng 于是/结果.",
+      "结果 = rốt cuộc: kết cục (thường ngoài ý muốn) sau một dự định/quá trình."
+    ],
+    "mistakes": [
+      {"wrong": "因为天气不好，于是我们没去爬山。", "right": "因为天气不好，所以我们没去爬山。", "why": "因为 đi cặp với 所以. 于是 dùng để kể hành động tiếp theo, không đi với 因为."},
+      {"wrong": "明天要考试，于是你今天早点儿睡吧。", "right": "明天要考试，所以你今天早点儿睡吧。", "why": "于是 chỉ dùng kể chuyện đã xảy ra, không dùng cho lời khuyên."}
+    ],
+    "examples": [
+      {"zh": "他看外面天气很好，于是约朋友去公园打球。", "vi": "Anh ấy thấy trời đẹp, bèn hẹn bạn ra công viên chơi bóng."},
+      {"zh": "我本来想早点儿睡，结果看小说看到了两点。", "vi": "Tôi định ngủ sớm, rốt cuộc lại đọc tiểu thuyết đến hai giờ."},
+      {"zh": "这家店的服务非常好，因此回头客很多。", "vi": "Dịch vụ của quán này rất tốt, vì thế khách quay lại rất đông."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "因为昨天晚上没睡好，＿＿今天上课的时候特别困。", "opts": ["所以", "于是", "然而", "而且"], "a": 0, "vi": "Vì tối qua ngủ không ngon nên hôm nay lúc lên lớp buồn ngủ vô cùng.", "why": "Vế trước có 因为 → vế sau dùng 所以. 于是 không đi cặp với 因为; 然而 là “nhưng”."},
+      {"t": "choose", "q": "小熊看到路边有一只受伤的小鸟，＿＿把它带回了家。", "opts": ["于是", "但是", "否则", "何况"], "a": 0, "vi": "Gấu con thấy bên đường có một chú chim bị thương, bèn mang nó về nhà.", "why": "Kể chuyện đã qua: thấy chim bị thương → hành động tiếp theo là mang về → 于是 (thế là, bèn)."},
+      {"t": "choose", "q": "我本来想早点儿到，＿＿路上堵车，迟到了半个小时。", "opts": ["结果", "所以", "于是", "因此"], "a": 0, "vi": "Tôi vốn định đến sớm, ai ngờ đường tắc, rốt cuộc muộn nửa tiếng.", "why": "本来想… (dự định) mà kết cục ngược lại → 结果. Muốn đến sớm không phải nguyên nhân gây tắc đường nên 所以/因此/于是 đều sai."},
+      {"t": "choose", "q": "这次考试很重要，＿＿你一定要好好准备。", "opts": ["所以", "于是", "结果", "然而"], "a": 0, "vi": "Kỳ thi này rất quan trọng, nên bạn nhất định phải chuẩn bị cho tốt.", "why": "Vế sau là lời khuyên cho tương lai → 所以. 于是 và 结果 chỉ dùng kể việc đã xảy ra."},
+      {"t": "order", "parts": ["他", "等了很久", "也没打到车，", "于是", "只好", "走回了家。"], "vi": "Anh ấy đợi rất lâu mà không bắt được xe, thế là đành đi bộ về nhà.", "why": "于是 đứng đầu vế sau, nối hành động tiếp theo trong câu chuyện; 只好 (đành) đứng trước động từ."},
+      {"t": "order", "parts": ["我", "本来想", "给她一个惊喜，", "结果", "她", "早就知道了。"], "vi": "Tôi vốn định tạo bất ngờ cho cô ấy, rốt cuộc cô ấy đã biết từ lâu rồi.", "why": "本来想… nêu dự định; 结果 đứng đầu vế nói kết cục ngoài ý muốn."},
+      {"t": "pos", "q": "因为{A}准备得很充分，{B}这次活动{C}举办得{D}非常成功。", "word": "所以", "a": 1, "vi": "Vì chuẩn bị rất đầy đủ nên lần hoạt động này được tổ chức rất thành công.", "why": "因为…所以…: 所以 là liên từ, đứng đầu vế kết quả, trước chủ ngữ 这次活动."},
+      {"t": "pos", "q": "{A}他发现钱包丢了，{B}马上{C}去{D}找警察。", "word": "于是", "a": 1, "vi": "Anh ấy phát hiện mất ví, bèn lập tức đi tìm cảnh sát.", "why": "于是 đứng đầu vế sau, trước 马上, nối hành động tiếp theo."},
+      {"t": "error", "opts": ["因为下大雨，所以比赛推迟了。", "他没带伞，结果被雨淋湿了。", "因为他生病了，于是没来上课。", "我听说那家店很好吃，于是周末去尝了尝。"], "a": 2, "fix": "因为他生病了，所以没来上课。", "vi": "Vì anh ấy bị ốm nên không đến lớp.", "why": "因为 đi cặp với 所以; 于是 không đi với 因为."},
+      {"t": "error", "opts": ["由于工作太忙，因此他很少回家。", "我们走错了路，结果晚到了一个小时。", "明天可能下雨，于是我们改天再去吧。", "老虎觉得很无聊，于是出门找朋友玩。"], "a": 2, "fix": "明天可能下雨，所以我们改天再去吧。", "vi": "Ngày mai có thể mưa, nên chúng ta để hôm khác hãy đi nhé.", "why": "Đây là đề nghị cho tương lai → 所以. 于是 chỉ dùng kể chuyện đã xảy ra."},
+      {"t": "trans", "vi": "Vì đường tắc nên tôi đến muộn.", "parts": ["因为", "路上", "堵车，", "所以", "我迟到了。"], "extra": ["于是", "结果"], "why": "Có 因为 thì vế sau dùng 所以."},
+      {"t": "trans", "vi": "Cô ấy thấy trời tối rồi, bèn bật đèn lên.", "parts": ["她", "看到", "天黑了，", "于是", "打开了灯。"], "extra": ["因为", "结果"], "why": "Kể hành động tiếp nối (thấy tối → bật đèn) → 于是 (bèn). 结果 dùng cho kết cục ngoài ý muốn."}
+    ]
+  },
+  {
+    "id": "k-raner-keshi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Tương phản 然而 / 可是 / 但是 / 不过 / 却",
+    "pattern": "…，但是/可是/不过/然而 + (S) + … · …，S + 却 + V/Adj · (虽然)…，S + 却 + … · 但是/可是 + S + 却 + …",
+    "explain": "Cả năm từ đều mang nghĩa “nhưng”. 但是 dùng nhiều nhất; 可是 hay dùng khi nói; 不过 nhẹ nhàng hơn, giống “có điều, chỉ là”; 然而 trang trọng, hay gặp trong văn viết, kể chuyện. Bốn từ này là LIÊN TỪ, đứng đầu vế sau, trước chủ ngữ. Riêng 却 là PHÓ TỪ (giống “lại”): đứng SAU chủ ngữ, trước động từ/tính từ (他却没来), không đứng trước chủ ngữ. 却 có thể kết hợp với 但是/可是/虽然 (可是他却…).",
+    "points": [
+      "但是/可是/不过/然而: liên từ, đứng đầu vế sau, trước chủ ngữ.",
+      "却: phó từ, đứng sau chủ ngữ, trước động từ — không nói 却他….",
+      "Có thể dùng 但是/可是 + S + 却 + V để nhấn mạnh.",
+      "不过 nhẹ nhàng (có điều); 然而 trang trọng (văn viết)."
+    ],
+    "mistakes": [
+      {"wrong": "我给他打了三次电话，却他一直没接。", "right": "我给他打了三次电话，他却一直没接。", "why": "却 là phó từ, phải đứng sau chủ ngữ 他, không đứng đầu vế như 但是."},
+      {"wrong": "她很想去，她但是没有时间。", "right": "她很想去，但是没有时间。", "why": "但是 là liên từ, đứng đầu vế sau, không đứng sau chủ ngữ."}
+    ],
+    "examples": [
+      {"zh": "这个城市不大，却有很多好吃的小吃。", "vi": "Thành phố này không lớn, nhưng lại có rất nhiều món ăn vặt ngon."},
+      {"zh": "这件衣服很好看，不过颜色有点儿深。", "vi": "Chiếc áo này rất đẹp, có điều màu hơi đậm."},
+      {"zh": "大家都以为他会生气，然而他只是笑了笑。", "vi": "Mọi người đều tưởng anh ấy sẽ giận, nhưng anh ấy chỉ cười cười."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我们都很着急，他＿＿一点儿也不着急。", "opts": ["却", "但是", "可是", "然而"], "a": 0, "vi": "Chúng tôi đều rất sốt ruột, còn anh ấy lại chẳng sốt ruột chút nào.", "why": "Chỗ trống đứng SAU chủ ngữ 他 → chỉ phó từ 却 đứng được. 但是/可是/然而 là liên từ, phải đứng trước chủ ngữ."},
+      {"t": "choose", "q": "虽然天气很冷，＿＿他还是穿得很少。", "opts": ["但是", "却", "于是", "而且"], "a": 0, "vi": "Tuy trời rất lạnh, nhưng anh ấy vẫn mặc rất ít.", "why": "Chỗ trống đứng trước chủ ngữ 他 → cần liên từ 但是. 却 phải đứng sau chủ ngữ (他却…); 于是/而且 không mang nghĩa tương phản."},
+      {"t": "choose", "q": "这家饭馆的菜很好吃，＿＿价格有点儿贵。", "opts": ["不过", "却", "因此", "况且"], "a": 0, "vi": "Món ăn ở quán này rất ngon, có điều giá hơi đắt.", "why": "Tương phản nhẹ, đứng trước chủ ngữ 价格 → 不过. 却 phải đứng sau chủ ngữ (价格却…); 因此/况且 không phải tương phản."},
+      {"t": "choose", "q": "他以为这次一定能成功。＿＿，事情并没有他想的那么简单。", "opts": ["然而", "却", "于是", "何况"], "a": 0, "vi": "Anh ấy tưởng lần này chắc chắn sẽ thành công. Thế nhưng, sự việc không hề đơn giản như anh ấy nghĩ.", "why": "Đầu câu, kể chuyện, ý ngược với dự đoán → 然而 (trang trọng). 却 không đứng đầu câu; 于是/何况 không mang nghĩa tương phản."},
+      {"t": "order", "parts": ["这道题", "很简单，", "他", "却", "做错了。"], "vi": "Câu này rất dễ, vậy mà anh ấy lại làm sai.", "why": "却 đứng sau chủ ngữ 他, trước động từ 做错."},
+      {"t": "order", "parts": ["虽然", "他很努力，", "可是", "成绩", "还是不太好。"], "vi": "Tuy anh ấy rất cố gắng, nhưng thành tích vẫn không tốt lắm.", "why": "虽然…可是…: 可是 đứng đầu vế sau, trước chủ ngữ 成绩."},
+      {"t": "pos", "q": "{A}朋友们都很高兴，{B}小狐狸{C}一句话也{D}不说。", "word": "却", "a": 2, "vi": "Các bạn đều rất vui, còn cáo nhỏ lại không nói một lời nào.", "why": "却 là phó từ, đứng sau chủ ngữ 小狐狸, trước phần vị ngữ."},
+      {"t": "pos", "q": "这件衣服{A}很漂亮，{B}我{C}觉得{D}有点儿贵。", "word": "但是", "a": 1, "vi": "Chiếc áo này rất đẹp, nhưng tôi thấy hơi đắt.", "why": "但是 là liên từ, đứng đầu vế sau, trước chủ ngữ 我."},
+      {"t": "error", "opts": ["他虽然很累，却没有休息。", "这个地方不大，却很有名。", "虽然下着雨，却比赛照常进行。", "我想帮他，可是不知道怎么帮。"], "a": 2, "fix": "虽然下着雨，比赛却照常进行。", "vi": "Tuy trời đang mưa, trận đấu vẫn diễn ra như thường.", "why": "却 phải đứng sau chủ ngữ 比赛, không đứng trước chủ ngữ."},
+      {"t": "error", "opts": ["我们约好七点见面，可是他却八点才到。", "这件事说起来容易，做起来却很难。", "他很聪明，然而不太努力。", "小猫很想出去玩，它但是不敢出门。"], "a": 3, "fix": "小猫很想出去玩，但是它不敢出门。", "vi": "Mèo con rất muốn ra ngoài chơi, nhưng nó không dám ra khỏi nhà.", "why": "但是 là liên từ, đứng trước chủ ngữ 它; chỉ 却 mới đứng sau chủ ngữ."},
+      {"t": "trans", "vi": "Anh ấy là người Trung Quốc, vậy mà lại không biết dùng đũa.", "parts": ["他", "是中国人，", "却", "不会", "用筷子。"], "extra": ["却他", "所以"], "why": "“Lại” (trái với mong đợi) = 却, đứng sau chủ ngữ, trước động từ."},
+      {"t": "trans", "vi": "Món này trông không đẹp lắm, có điều ăn rất thơm ngon.", "parts": ["这个菜", "看起来", "不太好看，", "不过", "吃起来很香。"], "extra": ["因此", "于是"], "why": "“Có điều” (tương phản nhẹ) = 不过, đứng đầu vế sau."}
+    ]
+  }
+]

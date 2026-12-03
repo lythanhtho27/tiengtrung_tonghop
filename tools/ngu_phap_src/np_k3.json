@@ -1,0 +1,151 @@
+[
+  {
+    "id": "k-liandong",
+    "level": 3,
+    "cat": "Câu đặc biệt",
+    "title": "Câu liên động (去图书馆借书, 坐地铁上班)",
+    "pattern": "S + 去/来 + nơi chốn + V (mục đích) · S + 坐/骑/用 + phương tiện + V · S + 有/没有 + 时间/钱/机会 + V",
+    "explain": "Câu liên động có hai (hoặc hơn) động từ cùng một chủ ngữ, xếp theo thứ tự thời gian hoặc “cách thức → mục đích”: 去图书馆借书 (đi thư viện để mượn sách), 坐地铁上班 (đi làm bằng tàu điện ngầm), 有时间看书 (có thời gian đọc sách), 没钱买 (không có tiền mua). Tiếng Việt nói “đi làm bằng tàu điện” nên người Việt hay đặt phương tiện ra sau, nhưng tiếng Trung luôn đặt phương tiện/cách thức TRƯỚC. 了 thường đặt sau động từ thứ hai (去超市买了水果). Phủ định 有 bằng 没 (没有时间), không dùng 不.",
+    "points": [
+      "Động từ 1 chỉ cách thức/đi đến đâu, động từ 2 chỉ mục đích.",
+      "Phương tiện đứng trước: 坐飞机去上海, không nói 去上海坐飞机.",
+      "了 đặt sau động từ thứ hai: 去书店买了两本书.",
+      "有/没有 + 时间/钱/机会/能力 + V; phủ định là 没(有), không phải 不有."
+    ],
+    "mistakes": [
+      {"wrong": "我去公司坐出租车。", "right": "我坐出租车去公司。", "why": "Phương tiện (坐出租车) đứng trước, nơi đến/mục đích đứng sau. Câu sai thành nghĩa “đến công ty để đi taxi”."},
+      {"wrong": "他不有钱买房子。", "right": "他没有钱买房子。", "why": "有 chỉ phủ định bằng 没: 没有钱 + V."}
+    ],
+    "examples": [
+      {"zh": "下午我要去邮局寄包裹。", "vi": "Chiều nay tôi phải ra bưu điện gửi bưu kiện."},
+      {"zh": "她每天骑自行车去学校。", "vi": "Ngày nào cô ấy cũng đạp xe đến trường."},
+      {"zh": "我没有时间跟你聊天。", "vi": "Tôi không có thời gian nói chuyện với bạn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他每天＿＿地铁上班。", "opts": ["坐", "骑", "用", "走"], "a": 0, "vi": "Ngày nào anh ấy cũng đi làm bằng tàu điện ngầm.", "why": "Phương tiện công cộng dùng 坐 (坐地铁/坐公交车), đặt trước động từ chỉ mục đích 上班. 骑 dùng cho xe đạp, xe máy, ngựa."},
+      {"t": "choose", "q": "我太忙了，＿＿时间去看电影。", "opts": ["没有", "不", "别", "不要"], "a": 0, "vi": "Tôi bận quá, không có thời gian đi xem phim.", "why": "Phủ định của 有 là 没有: 没有时间 + V. Không nói 不时间/不要时间."},
+      {"t": "choose", "q": "他昨天去超市买＿＿很多水果。", "opts": ["了", "在", "着", "的"], "a": 0, "vi": "Hôm qua anh ấy đi siêu thị mua rất nhiều hoa quả.", "why": "Hành động đã hoàn thành, 了 đặt sau động từ thứ hai 买. 着 chỉ trạng thái kéo dài; 在/的 không đứng sau động từ kiểu này."},
+      {"t": "choose", "q": "她＿＿机会去中国留学，非常高兴。", "opts": ["有", "在", "是", "让"], "a": 0, "vi": "Cô ấy có cơ hội đi Trung Quốc du học, vô cùng vui mừng.", "why": "Cấu trúc 有 + 机会 + V (có cơ hội làm gì)."},
+      {"t": "order", "parts": ["我", "打算", "周末", "去商店", "买一双鞋。"], "alt": ["周末我打算去商店买一双鞋。", "我周末打算去商店买一双鞋。"], "vi": "Tôi định cuối tuần đi cửa hàng mua một đôi giày.", "why": "去 + nơi chốn đứng trước, động từ mục đích 买 đứng sau. Thời gian 周末 có thể đứng đầu câu, sau chủ ngữ hoặc sau 打算."},
+      {"t": "order", "parts": ["奶奶", "每天", "坐公共汽车", "去公园", "散步。"], "alt": ["每天奶奶坐公共汽车去公园散步。"], "vi": "Ngày nào bà cũng đi xe buýt ra công viên đi dạo.", "why": "Thứ tự: phương tiện (坐公共汽车) → nơi đến (去公园) → mục đích (散步)."},
+      {"t": "pos", "q": "他{A}去{B}银行{C}取{D}一千块钱。", "word": "了", "a": 3, "vi": "Anh ấy đi ngân hàng rút một nghìn tệ.", "why": "Trong câu liên động, 了 đặt sau động từ thứ hai (取了), trước tân ngữ có số lượng."},
+      {"t": "pos", "q": "我们{A}明天{B}动物园{C}看{D}熊猫。", "word": "去", "a": 1, "vi": "Ngày mai chúng ta đi sở thú xem gấu trúc.", "why": "去 + nơi chốn (动物园) đứng trước động từ mục đích 看."},
+      {"t": "error", "opts": ["他每天骑自行车去公司。", "我坐去学校公共汽车。", "我们去食堂吃饭吧。", "她有时间就去打网球。"], "a": 1, "fix": "我坐公共汽车去学校。", "vi": "Tôi đi học bằng xe buýt.", "why": "Phương tiện phải đứng trước nơi đến: 坐公共汽车 + 去学校. Không chen 去学校 vào giữa 坐 và 公共汽车; cụm phương tiện (坐公共汽车) đứng trọn trước, rồi mới đến 去学校."},
+      {"t": "error", "opts": ["我们一起去超市买点儿水果吧。", "他用电脑写报告。", "我不有时间去看你。", "他有能力做好这件事。"], "a": 2, "fix": "我没有时间去看你。", "vi": "Tôi không có thời gian đi thăm bạn.", "why": "有 không phủ định bằng 不; phải nói 没有时间."},
+      {"t": "trans", "vi": "Tôi đi làm bằng tàu điện ngầm.", "parts": ["我", "坐地铁", "去", "上班。"], "extra": ["用地铁", "在地铁"], "why": "Phương tiện đứng trước động từ: 坐地铁 + 去上班. “Bằng tàu điện” không dịch là 用地铁."},
+      {"t": "trans", "vi": "Ngày mai tôi không có thời gian đi xem phim với bạn.", "parts": ["明天", "我", "没有时间", "陪你", "去看电影。"], "alt": ["我明天没有时间陪你去看电影。"], "extra": ["不有时间"], "why": "没有时间 + V (陪你去看电影); phủ định 有 bằng 没."}
+    ]
+  },
+  {
+    "id": "k-shuangbin",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu hai tân ngữ (给/送/教/告诉/问/借/还 + người + vật)",
+    "pattern": "S + V + người (tân ngữ gián tiếp) + vật/việc (tân ngữ trực tiếp) · V: 给, 送, 教, 告诉, 问, 借(给), 还(给), 递, 交",
+    "explain": "Một số động từ mang được hai tân ngữ: NGƯỜI nhận đứng trước, VẬT/VIỆC đứng sau: 老师教我们汉语, 他告诉我一个消息, 我想问你一个问题. Tiếng Việt hay nói “dạy tiếng Trung cho chúng tôi”, “hỏi một câu hỏi với thầy”, nên người Việt dễ đặt vật trước người — đó là lỗi. 说, 讲, 回答 KHÔNG mang hai tân ngữ (không nói 说我一件事), phải dùng 告诉 hoặc 跟/对…说. 借 và 还 hay đi với 给 (借给我, 还给他) để rõ hướng.",
+    "points": [
+      "Trật tự: V + người + vật: 给我一本书, 教他们唱歌.",
+      "告诉/问 mang hai tân ngữ; 说/讲/回答 thì không.",
+      "借给/还给 + người + vật: chỉ rõ đồ đi về phía ai.",
+      "Tân ngữ người thường là đại từ hoặc danh từ ngắn; vật hay có số lượng (一本, 一个)."
+    ],
+    "mistakes": [
+      {"wrong": "老师教汉语我们。", "right": "老师教我们汉语。", "why": "Người (我们) đứng trước, vật/môn học (汉语) đứng sau."},
+      {"wrong": "他说我一个好消息。", "right": "他告诉我一个好消息。", "why": "说 không mang hai tân ngữ; “nói cho ai biết điều gì” dùng 告诉."}
+    ],
+    "examples": [
+      {"zh": "妈妈给了我一个苹果。", "vi": "Mẹ cho tôi một quả táo."},
+      {"zh": "李老师教我们书法。", "vi": "Thầy Lý dạy chúng tôi thư pháp."},
+      {"zh": "你能借给我一把伞吗？", "vi": "Bạn có thể cho tôi mượn một chiếc ô không?"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "老师＿＿我们一个好消息。", "opts": ["告诉", "说", "讲", "谈"], "a": 0, "vi": "Thầy giáo báo cho chúng tôi một tin vui.", "why": "Chỉ 告诉 mang được hai tân ngữ (người + việc). 说/讲/谈 không mang hai tân ngữ."},
+      {"t": "choose", "q": "王老师教＿＿。", "opts": ["我们汉语", "汉语我们", "对我们汉语"], "a": 0, "vi": "Thầy Vương dạy chúng tôi tiếng Trung.", "why": "教 + người + môn học: 教我们汉语. Không đặt môn học trước người, không thêm 对."},
+      {"t": "choose", "q": "我想＿＿你一个问题，可以吗？", "opts": ["问", "告诉", "说", "回答"], "a": 0, "vi": "Tôi muốn hỏi bạn một câu, được không?", "why": "问 + người + câu hỏi. 回答/说 không mang hai tân ngữ; 告诉 là “báo cho”, không phải “hỏi”."},
+      {"t": "choose", "q": "上个月他借了我五百块钱，今天已经＿＿我了。", "opts": ["还给", "借给", "送", "给还"], "a": 0, "vi": "Tháng trước anh ấy mượn tôi năm trăm tệ, hôm nay đã trả lại cho tôi rồi.", "why": "Trả lại đồ đã mượn → 还给 + người. 借给 là cho mượn; 送 là tặng; 给还 sai trật tự."},
+      {"t": "order", "parts": ["这次失败", "教会了", "我", "一个", "道理。"], "vi": "Lần thất bại này đã dạy cho tôi một bài học.", "why": "教会 + người (我) + điều được dạy (一个道理)."},
+      {"t": "order", "parts": ["请问，", "你能", "借我", "一支笔", "用一下吗？"], "vi": "Xin hỏi, bạn có thể cho tôi mượn một cây bút dùng một chút không?", "why": "借 + người (我) + vật (一支笔); 用一下 là mục đích, đứng sau cùng."},
+      {"t": "pos", "q": "{A}他{B}给了{C}一张{D}电影票。", "word": "我", "a": 2, "vi": "Anh ấy cho tôi một vé xem phim.", "why": "Người nhận (我) đứng ngay sau động từ 给了, trước vật (一张电影票)."},
+      {"t": "pos", "q": "我{A}想{B}问{C}几个{D}问题。", "word": "您", "a": 2, "vi": "Tôi muốn hỏi ông vài câu hỏi.", "why": "问 + người (您) + câu hỏi (几个问题): người đứng ngay sau động từ."},
+      {"t": "error", "opts": ["他告诉我一个秘密。", "我送了她一束花。", "我想问一个问题老师。", "姐姐借给我一本词典。"], "a": 2, "fix": "我想问老师一个问题。", "vi": "Tôi muốn hỏi thầy giáo một câu hỏi.", "why": "Người (老师) đứng trước, câu hỏi (一个问题) đứng sau."},
+      {"t": "error", "opts": ["请把这本书还给图书馆。", "他教我们唱中文歌。", "服务员给了我们一张菜单。", "他告诉了一件重要的事情我。"], "a": 3, "fix": "他告诉了我一件重要的事情。", "vi": "Anh ấy đã nói cho tôi biết một chuyện quan trọng.", "why": "告诉 + người (我) + việc (一件重要的事情); không đặt người ở cuối câu."},
+      {"t": "trans", "vi": "Bố tặng tôi một chiếc đồng hồ.", "parts": ["爸爸", "送了", "我", "一块", "手表。"], "extra": ["对我"], "why": "送 + người + vật: 送了我一块手表. Không dùng 对我."},
+      {"t": "trans", "vi": "Bạn có thể cho tôi biết số điện thoại của cô ấy không?", "parts": ["你", "能", "告诉我", "她的", "电话号码吗？"], "extra": ["说我"], "why": "“Cho ai biết điều gì” = 告诉 + người + việc. 说 không mang hai tân ngữ."}
+    ]
+  },
+  {
+    "id": "k-bei-adv",
+    "level": 5,
+    "cat": "Câu đặc biệt",
+    "title": "Bị động nâng cao: 被…给, 被 không tác nhân, 受到/遭到, bị động ý nghĩa",
+    "pattern": "S + 被 + (tác nhân) + 给 + V + thành phần khác · S + 被 + V… (không nêu tác nhân) · S + 叫/让 + tác nhân (bắt buộc) + V… · S + 受到/遭到 + danh từ (欢迎/批评/反对…) · Vật + V + thành phần khác (bị động ý nghĩa: 作业写完了)",
+    "explain": "Ngoài câu 被 cơ bản, cần nhớ bốn điểm. (1) Khẩu ngữ hay thêm 给 trước động từ: 杯子被他给打碎了, có thể bỏ tác nhân, nhưng 给 phải đứng ngay trước động từ. (2) 被 có thể đứng ngay trước động từ, không cần nêu ai làm (钱包被偷了); còn 叫/让 thì BẮT BUỘC có tác nhân (让人偷了). (3) 受到/遭到 + danh từ dùng thay 被 với từ trừu tượng: 受到 trung tính, đi được với 欢迎, 表扬, 关注, 影响; 遭到 chỉ đi với điều xấu như 批评, 反对, 拒绝, 破坏. (4) Với vật và không có ý “bị hại”, tiếng Trung thường không dùng 被: 作业写完了, 信寄出去了 (bị động ý nghĩa).",
+    "points": [
+      "被 + (tác nhân) + 给 + V: 给 đứng ngay trước động từ.",
+      "被 có thể bỏ tác nhân; 叫/让 thì không.",
+      "受到 + 欢迎/表扬/关注/影响; 遭到 + 批评/反对/拒绝/破坏 (chỉ điều xấu).",
+      "Vật làm chủ ngữ, không có ý bị hại → thường không dùng 被: 作业写完了."
+    ],
+    "mistakes": [
+      {"wrong": "我的手机叫偷走了。", "right": "我的手机叫人偷走了。", "why": "叫/让 trong câu bị động bắt buộc có tác nhân (人, 小偷…). Chỉ 被 mới bỏ được tác nhân."},
+      {"wrong": "她的文章遭到了老师的表扬。", "right": "她的文章受到了老师的表扬。", "why": "遭到 chỉ đi với điều không hay; 表扬 (khen) là điều tốt → dùng 受到."}
+    ],
+    "examples": [
+      {"zh": "我的自行车又被人偷走了。", "vi": "Xe đạp của tôi lại bị người ta lấy trộm rồi."},
+      {"zh": "蛋糕被弟弟给吃光了。", "vi": "Cái bánh bị em trai ăn sạch rồi."},
+      {"zh": "这本书出版以后，受到了年轻人的喜爱。", "vi": "Cuốn sách này sau khi xuất bản đã được giới trẻ yêu thích."},
+      {"zh": "饭做好了，快来吃吧。", "vi": "Cơm nấu xong rồi, mau đến ăn đi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他的作品在比赛中＿＿了很多人的关注。", "opts": ["受到", "遭到", "被", "挨"], "a": 0, "vi": "Tác phẩm của anh ấy được rất nhiều người chú ý trong cuộc thi.", "why": "关注 là điều tốt/trung tính → 受到. 遭到 và 挨 chỉ dùng cho điều xấu; 被 không đi thẳng với 了 + danh từ như vậy."},
+      {"t": "choose", "q": "我的钱包＿＿偷了。", "opts": ["被", "让", "叫", "把"], "a": 0, "vi": "Ví của tôi bị trộm mất rồi.", "why": "Không nêu tác nhân thì chỉ dùng được 被. 让/叫 bắt buộc có tác nhân (让人偷了); 把 là câu chủ động."},
+      {"t": "choose", "q": "杯子被小猫＿＿打碎了。", "opts": ["给", "把", "让", "对"], "a": 0, "vi": "Cái cốc bị mèo con làm vỡ rồi.", "why": "Khẩu ngữ: 被 + tác nhân + 给 + V. 给 đứng ngay trước động từ; không thêm 把/让 vào câu 被."},
+      {"t": "choose", "q": "老虎的计划＿＿了大家的反对。", "opts": ["遭到", "被", "给", "把"], "a": 0, "vi": "Kế hoạch của hổ bị mọi người phản đối.", "why": "遭到 + danh từ chỉ điều xấu (反对). Không nói 被了/给了 + danh từ."},
+      {"t": "order", "parts": ["我的", "手机", "被", "弟弟", "给弄坏了。"], "vi": "Điện thoại của tôi bị em trai làm hỏng rồi.", "why": "被 + tác nhân (弟弟) + 给 + V + bổ ngữ kết quả (弄坏了)."},
+      {"t": "order", "parts": ["你的", "护照", "已经", "办好了，", "明天可以去拿。"], "vi": "Hộ chiếu của bạn đã làm xong rồi, ngày mai có thể đến lấy.", "why": "Bị động ý nghĩa: vật (护照) làm chủ ngữ, không có ý bị hại nên không cần 被."},
+      {"t": "pos", "q": "{A}我的雨伞{B}不知道{C}被{D}拿走了。", "word": "谁", "a": 3, "vi": "Cái ô của tôi không biết bị ai cầm đi rồi.", "why": "Tác nhân (谁) đứng ngay sau 被, trước động từ 拿走."},
+      {"t": "pos", "q": "小鸟的窝{A}被{B}大风{C}吹{D}掉了。", "word": "给", "a": 2, "vi": "Tổ chim bị gió lớn thổi bay mất rồi.", "why": "被 + tác nhân (大风) + 给 + động từ: 给 đứng ngay trước động từ 吹."},
+      {"t": "error", "opts": ["我的电脑被人偷了。", "他的作品受到了专家的好评。", "这个计划遭到了很多人的反对。", "她考了第一名，遭到了老师的表扬。"], "a": 3, "fix": "她考了第一名，受到了老师的表扬。", "vi": "Cô ấy thi đứng thứ nhất, được thầy giáo khen ngợi.", "why": "遭到 chỉ đi với điều xấu; 表扬 là điều tốt → 受到."},
+      {"t": "error", "opts": ["衣服都洗干净了。", "我的自行车让偷走了。", "杯子被他给打碎了。", "房间收拾好了吗？"], "a": 1, "fix": "我的自行车让人偷走了。", "vi": "Xe đạp của tôi bị người ta lấy trộm rồi.", "why": "让 (bị động) bắt buộc có tác nhân; muốn bỏ tác nhân thì dùng 被: 被偷走了."},
+      {"t": "trans", "vi": "Bài tập làm xong rồi, con có thể ra ngoài chơi không?", "parts": ["作业", "写完了，", "我", "可以", "出去玩吗？"], "extra": ["被写完了，"], "why": "Vật (作业) làm chủ ngữ, không có ý bị hại → bị động ý nghĩa, không dùng 被."},
+      {"t": "trans", "vi": "Ví tiền của anh ấy bị trộm mất rồi.", "parts": ["他的", "钱包", "被", "偷走了。"], "extra": ["让", "偷了走。"], "why": "Không nêu ai lấy → dùng 被 + V, không dùng 让 (让 bắt buộc có tác nhân). Bổ ngữ 走 đứng liền sau động từ: 偷走了."}
+    ]
+  },
+  {
+    "id": "k-you-ziju",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu chữ 有 mở rộng (有…那么高, 有两米高, 有人)",
+    "pattern": "A + 有/没有 + B + (这么/那么) + Adj (so sánh: bằng/không bằng) · S + 有 + số lượng + Adj (有两米高, 有十斤重) · 有人 + V… · 有时候/有的时候…",
+    "explain": "有 không chỉ là “có”. (1) So sánh ngang: A 有 B (那么/这么) + tính từ = A (đã) bằng B; dạng phủ định A 没有 B 那么 + tính từ = A không bằng B; không thêm 很/非常 trước tính từ. (2) 有 + số lượng + tính từ đo lường: 有两米高 (cao tới hai mét), 有三十公斤重. (3) Chủ ngữ không xác định (“có người…”) phải mở đầu bằng 有: 有人在敲门, không nói 一个人在敲门 hay 人在敲门. (4) 有时候/有的时候 = đôi khi.",
+    "points": [
+      "A 有 B 这么/那么 + Adj: A bằng B; A 没有 B 那么 + Adj: A không bằng B.",
+      "Không thêm 很/非常 trước tính từ trong câu so sánh với 有.",
+      "有 + số lượng + 高/长/宽/重/大: đo kích thước.",
+      "Người không xác định làm chủ ngữ → 有人 + V."
+    ],
+    "mistakes": [
+      {"wrong": "我没有他很高。", "right": "我没有他那么高。", "why": "So sánh với 有/没有 dùng 这么/那么 trước tính từ, không dùng 很."},
+      {"wrong": "人在外面等你。", "right": "有人在外面等你。", "why": "“Có người” (không xác định) làm chủ ngữ phải dùng 有人."}
+    ],
+    "examples": [
+      {"zh": "这个西瓜有十斤重。", "vi": "Quả dưa hấu này nặng tới mười cân (tức 5 kg)."},
+      {"zh": "妹妹已经有我这么高了。", "vi": "Em gái đã cao bằng tôi rồi."},
+      {"zh": "有人说这家店的包子是全城最好吃的。", "vi": "Có người nói bánh bao của quán này ngon nhất thành phố."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "弟弟已经＿＿爸爸那么高了。", "opts": ["有", "比", "和", "对"], "a": 0, "vi": "Em trai đã cao bằng bố rồi.", "why": "A 有 B 那么 + Adj = A bằng B. 比 không đi với 那么; 和 phải đi với 一样."},
+      {"t": "choose", "q": "这棵树＿＿十米高。", "opts": ["有", "比", "在", "像"], "a": 0, "vi": "Cái cây này cao tới mười mét.", "why": "有 + số lượng + tính từ đo lường (高) = cao tới…."},
+      {"t": "choose", "q": "＿＿在门外叫你的名字，你去看看。", "opts": ["有人", "人", "谁"], "a": 0, "vi": "Có người đang gọi tên bạn ngoài cửa, bạn ra xem đi.", "why": "Người không xác định làm chủ ngữ → 有人. Câu kể (không phải câu hỏi) nên không dùng 谁."},
+      {"t": "choose", "q": "我的成绩＿＿你那么好。", "opts": ["没有", "不", "不是", "比"], "a": 0, "vi": "Thành tích của tôi không tốt bằng bạn.", "why": "Phủ định so sánh: A 没有 B 那么 + Adj. 不/不是 không dùng ở vị trí này; 比 không đi với 那么."},
+      {"t": "order", "parts": ["这条河", "最宽的地方", "有", "一百多米", "宽。"], "vi": "Chỗ rộng nhất của con sông này rộng hơn một trăm mét.", "why": "有 + số lượng (一百多米) + tính từ đo lường (宽)."},
+      {"t": "order", "parts": ["我", "觉得", "上海", "没有北京", "那么冷。"], "vi": "Tôi thấy Thượng Hải không lạnh bằng Bắc Kinh.", "why": "A (上海) 没有 B (北京) 那么 + Adj: A không… bằng B."},
+      {"t": "pos", "q": "我{A}弟弟{B}已经{C}我{D}这么高了。", "word": "有", "a": 2, "vi": "Em trai tôi đã cao bằng tôi rồi.", "why": "A 有 B 这么 + Adj: 有 đứng trước B (我), sau phó từ 已经."},
+      {"t": "pos", "q": "{A}时候{B}我{C}也{D}想回老家看看。", "word": "有", "a": 0, "vi": "Đôi khi tôi cũng muốn về quê thăm một chút.", "why": "有时候 = đôi khi, là một cụm cố định, 有 đứng ngay trước 时候."},
+      {"t": "error", "opts": ["这个箱子有二十公斤重。", "我没有他那么聪明。", "他比我有那么高。", "有人在敲门。"], "a": 2, "fix": "他有我那么高。", "vi": "Anh ấy cao bằng tôi.", "why": "So sánh ngang dùng A 有 B 那么 + Adj; không ghép 比 với 有…那么."},
+      {"t": "error", "opts": ["有人说明天会下雪。", "这座山有两千米高。", "小猫已经有小狗那么大了。", "我的汉语没有你很好。"], "a": 3, "fix": "我的汉语没有你那么好。", "vi": "Tiếng Trung của tôi không giỏi bằng bạn.", "why": "Trong câu 没有…, trước tính từ dùng 那么/这么, không dùng 很."},
+      {"t": "trans", "vi": "Cái bàn này dài tới hai mét.", "parts": ["这张桌子", "有", "两米", "长。"], "extra": ["是", "很"], "why": "Đo kích thước: 有 + số lượng + tính từ (长). Không dùng 是 hay 很."},
+      {"t": "trans", "vi": "Có người nói anh ấy đã về nước rồi.", "parts": ["有人", "说", "他", "已经", "回国了。"], "extra": ["人有"], "why": "“Có người” không xác định làm chủ ngữ → 有人 + V (有 đứng trước 人), không viết 人有 theo kiểu tiếng Việt “người có”."}
+    ]
+  }
+]

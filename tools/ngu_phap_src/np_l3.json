@@ -1,0 +1,160 @@
+[
+  {
+    "id": "l-heshi-shihe",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Phân biệt 合适 / 适合 / 适应 và 满意 / 满足",
+    "pattern": "合适 (tính từ): 很合适、正合适、合适的人 — không mang tân ngữ · 适合 (động từ) + O: 适合你、适合学生 · 适应 + môi trường/cuộc sống/khí hậu: thích nghi · (对…) 满意 (tính từ): hài lòng · 满足 + yêu cầu/nhu cầu: đáp ứng, thỏa mãn",
+    "explain": "合适 và 适合 cùng nghĩa \"hợp\" nhưng khác loại từ. 合适 là tính từ: 这双鞋很合适, không thể nói 合适你. 适合 là động từ, phải có tân ngữ theo sau: 这双鞋适合你, không nói 很适合 rồi dừng. 适应 là thích nghi dần với cái mới: 适应新环境. 满意 là tính từ \"hài lòng\", hay dùng 对…很满意. 满足 là động từ \"đáp ứng, làm thỏa mãn\" đi với 要求、需要、愿望; ngoài ra 很满足 nghĩa là \"mãn nguyện\" với cuộc sống, nhưng hài lòng về một sản phẩm, dịch vụ thì dùng 满意.",
+    "points": [
+      "合适: tính từ, không mang tân ngữ: 大小正合适、找一个合适的时间",
+      "适合 + O: 这个工作适合你",
+      "适应 + cái mới: 适应环境、适应生活",
+      "对…满意: hài lòng về người/việc",
+      "满足 + 要求/需要: đáp ứng; 不满足于… = không bằng lòng dừng lại ở…"
+    ],
+    "mistakes": [
+      {"wrong": "这件衣服很合适你。", "right": "这件衣服很适合你。", "why": "合适 là tính từ, không mang tân ngữ. Có tân ngữ (你) → 适合."},
+      {"wrong": "我们一定满意你们的要求。", "right": "我们一定满足你们的要求。", "why": "Đáp ứng yêu cầu → 满足 + 要求. 满意 là tính từ, không mang tân ngữ kiểu này."},
+      {"wrong": "我还不适合这里的生活。", "right": "我还不适应这里的生活。", "why": "Quá trình quen dần với cuộc sống mới → 适应."}
+    ],
+    "examples": [
+      {"zh": "这双鞋你穿正合适。", "vi": "Đôi giày này bạn đi vừa khít."},
+      {"zh": "这本书很适合初学者。", "vi": "Cuốn sách này rất hợp với người mới học."},
+      {"zh": "我花了半年才适应这里的气候。", "vi": "Tôi mất nửa năm mới thích nghi được với khí hậu ở đây."},
+      {"zh": "妈妈对我的成绩很满意。", "vi": "Mẹ rất hài lòng với thành tích của tôi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这条裙子的颜色很＿＿你。", "opts": ["适合", "合适", "适应", "满意"], "a": 0, "vi": "Màu của chiếc váy này rất hợp với bạn.", "why": "Có tân ngữ (你) theo sau → động từ 适合. 合适 là tính từ, không mang tân ngữ."},
+      {"t": "choose", "q": "这双鞋不大不小，正＿＿。", "opts": ["合适", "适合", "适应", "满足"], "a": 0, "vi": "Đôi giày này không to không nhỏ, vừa khít.", "why": "Đứng cuối câu, không có tân ngữ → tính từ 合适. 适合 phải có tân ngữ theo sau."},
+      {"t": "choose", "q": "我来中国半年了，已经慢慢＿＿了这里的生活。", "opts": ["适应", "适合", "合适", "满足"], "a": 0, "vi": "Tôi đến Trung Quốc nửa năm rồi, đã dần thích nghi với cuộc sống ở đây.", "why": "Quen dần với cuộc sống mới (慢慢…了) → 适应."},
+      {"t": "choose", "q": "我们一定会尽量＿＿顾客的要求。", "opts": ["满足", "满意", "适合", "适应"], "a": 0, "vi": "Chúng tôi nhất định sẽ cố gắng hết sức đáp ứng yêu cầu của khách hàng.", "why": "Đáp ứng yêu cầu → 满足 + 要求. 满意 là tính từ, không mang tân ngữ 要求."},
+      {"t": "order", "parts": ["这份工作", "不太", "适合", "我。"], "vi": "Công việc này không hợp với tôi lắm.", "why": "适合 là động từ, tân ngữ 我 đứng sau; 不太 đứng trước động từ."},
+      {"t": "order", "parts": ["老师", "对", "我的作业", "很满意。"], "vi": "Thầy giáo rất hài lòng với bài tập của tôi.", "why": "Mẫu 对 + đối tượng + 很满意: 满意 là tính từ đứng cuối."},
+      {"t": "pos", "q": "{A}你{B}觉得{C}这个价格{D}吗？", "word": "合适", "a": 3, "vi": "Bạn thấy giá này có hợp lý không?", "why": "合适 là tính từ làm vị ngữ cho 这个价格, đứng cuối câu trước 吗."},
+      {"t": "pos", "q": "{A}小松鼠{B}很快就{C}了{D}新的学校。", "word": "适应", "a": 2, "vi": "Sóc con nhanh chóng thích nghi với trường mới.", "why": "适应 + 了 + môi trường mới; động từ đứng sau 很快就."},
+      {"t": "error", "opts": ["这个工作很合适你。", "她穿红色很合适。", "这本词典适合初学者用。", "我已经适应了北方的冬天。"], "a": 0, "fix": "这个工作很适合你。", "vi": "Công việc này rất hợp với bạn.", "why": "合适 không mang tân ngữ; có tân ngữ (你) thì dùng 适合."},
+      {"t": "error", "opts": ["我对这个房间很满意。", "他从来不满足于现在的成绩。", "这个计划能满意大家的需要。", "我还不太适应早上六点起床。"], "a": 2, "fix": "这个计划能满足大家的需要。", "vi": "Kế hoạch này có thể đáp ứng nhu cầu của mọi người.", "why": "Đáp ứng nhu cầu → 满足 + 需要. 满意 không mang tân ngữ."},
+      {"t": "trans", "vi": "Màu này không hợp với bạn.", "parts": ["这个颜色", "不", "适合", "你。"], "extra": ["合适", "适应"], "why": "Có tân ngữ (你) → 适合 + 你. 合适 là tính từ, không theo sau bởi tân ngữ."},
+      {"t": "trans", "vi": "Tôi rất hài lòng với dịch vụ của khách sạn này.", "parts": ["我", "对这家酒店的服务", "很", "满意。"], "extra": ["满足", "合适"], "why": "Hài lòng về dịch vụ → 对… + 很满意."}
+    ]
+  },
+  {
+    "id": "l-turan-huran",
+    "level": 4,
+    "cat": "Khác",
+    "title": "突然 / 忽然 (tính từ và phó từ) và 一般 / 普通, 平常 / 经常",
+    "pattern": "突然: phó từ (突然下雨了) + tính từ (很突然、太突然了、突然的消息) · 忽然: chỉ là phó từ (忽然下雨了) · 一般: thông thường (一般来说、我一般…) · 普通: tính từ, bình thường (普通人、普通朋友) · 平常: ngày thường (danh từ) / bình thường (tính từ: 很平常) · 经常: phó từ, thường xuyên (经常迟到)",
+    "explain": "突然 và 忽然 đều là \"bỗng nhiên\" khi đứng trước động từ. Nhưng 突然 còn là tính từ: 这件事很突然、太突然了、一个突然的决定; còn 忽然 chỉ là phó từ nên không đứng sau 很、太 hay trước 的. 一般 hay dùng như \"thông thường thì\" (一般来说、我一般七点起床). 普通 là tính từ \"bình thường, phổ thông\": 普通人、普通的学生. 平常 là \"ngày thường\" hoặc tính từ \"bình thường\" (这很平常). 经常 chỉ là phó từ \"thường xuyên\", đứng trước động từ, không làm vị ngữ: không nói 这件事很经常.",
+    "points": [
+      "很突然、太突然了、突然的变化 ✓ — 很忽然、忽然的 ✗",
+      "Trước động từ: 突然/忽然 + V đều được",
+      "一般来说 = nói chung; 普通 + danh từ = bình thường",
+      "平常: ngày thường / bình thường (很平常); 经常: chỉ đứng trước động từ"
+    ],
+    "mistakes": [
+      {"wrong": "这个消息太忽然了。", "right": "这个消息太突然了。", "why": "忽然 chỉ là phó từ, không đứng sau 太/很. Làm vị ngữ dùng 突然."},
+      {"wrong": "这是一件很经常的事。", "right": "这是一件很平常的事。", "why": "经常 là phó từ chỉ tần suất, không làm định ngữ hay đi sau 很. \"Bình thường\" → 平常."},
+      {"wrong": "普通来说，这里夏天很热。", "right": "一般来说，这里夏天很热。", "why": "\"Nói chung, thông thường\" là cụm cố định 一般来说."}
+    ],
+    "examples": [
+      {"zh": "他突然决定辞职，大家都觉得很突然。", "vi": "Anh ấy bỗng quyết định nghỉ việc, mọi người đều thấy rất đột ngột."},
+      {"zh": "我们正在上课，忽然停电了。", "vi": "Chúng tôi đang học thì bỗng mất điện."},
+      {"zh": "他只是一个普通的职员。", "vi": "Anh ấy chỉ là một nhân viên bình thường."},
+      {"zh": "她经常帮助别人。", "vi": "Cô ấy thường xuyên giúp đỡ người khác."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个消息太＿＿了，大家都没想到。", "opts": ["突然", "忽然", "经常"], "a": 0, "vi": "Tin này đột ngột quá, mọi người đều không ngờ tới.", "why": "Sau 太 cần tính từ → 突然. 忽然 chỉ là phó từ."},
+      {"t": "choose", "q": "＿＿来说，女孩子比男孩子更喜欢聊天。", "opts": ["一般", "普通", "经常", "平常"], "a": 0, "vi": "Nói chung, con gái thích tán gẫu hơn con trai.", "why": "Cụm cố định 一般来说 = nói chung."},
+      {"t": "choose", "q": "这种事很＿＿，你别担心。", "opts": ["平常", "经常", "忽然"], "a": 0, "vi": "Chuyện này rất bình thường, bạn đừng lo.", "why": "Sau 很 cần tính từ → 平常. 经常、忽然 là phó từ, không làm vị ngữ."},
+      {"t": "choose", "q": "我们只是＿＿朋友，没有别的关系。", "opts": ["普通", "经常", "忽然", "突然"], "a": 0, "vi": "Chúng tôi chỉ là bạn bè bình thường, không có quan hệ gì khác.", "why": "Bổ nghĩa cho danh từ (朋友) với nghĩa \"bình thường\" → tính từ 普通."},
+      {"t": "order", "parts": ["他", "忽然", "想起", "一件", "重要的事。"], "alt": ["忽然他想起一件重要的事。"], "vi": "Anh ấy bỗng nhớ ra một việc quan trọng.", "why": "Phó từ 忽然 đứng trước động từ (hoặc đầu câu)."},
+      {"t": "order", "parts": ["这只小狐狸", "平常", "很少", "说话。"], "alt": ["平常这只小狐狸很少说话。"], "vi": "Ngày thường con cáo nhỏ này rất ít nói.", "why": "平常 (ngày thường) là từ chỉ thời gian, đứng sau chủ ngữ hoặc đầu câu, trước 很少 + V."},
+      {"t": "pos", "q": "{A}他的{B}决定{C}很{D}，我们都没准备好。", "word": "突然", "a": 3, "vi": "Quyết định của anh ấy rất đột ngột, chúng tôi đều chưa chuẩn bị gì.", "why": "很 + tính từ: 很突然. Chỉ 突然 làm được vị ngữ như vậy."},
+      {"t": "pos", "q": "{A}我们{B}正在{C}聊天，{D}停电了。", "word": "忽然", "a": 3, "vi": "Chúng tôi đang trò chuyện thì bỗng mất điện.", "why": "忽然 là phó từ, đứng trước động từ của vế xảy ra bất ngờ (停电)."},
+      {"t": "error", "opts": ["天忽然下起雨来了。", "这个消息很突然。", "这件事太忽然了。", "他突然站了起来。"], "a": 2, "fix": "这件事太突然了。", "vi": "Việc này đột ngột quá.", "why": "忽然 không đứng sau 太/很; tính từ \"đột ngột\" là 突然."},
+      {"t": "error", "opts": ["他经常去图书馆。", "这是很经常的现象。", "我平常七点起床。", "他只是个普通的学生。"], "a": 1, "fix": "这是很平常的现象。", "vi": "Đây là hiện tượng rất bình thường.", "why": "经常 là phó từ, không đứng sau 很 hay làm định ngữ; \"bình thường\" → 平常."},
+      {"t": "trans", "vi": "Thông thường tôi đi làm lúc tám giờ.", "parts": ["我", "一般", "八点", "上班。"], "alt": ["一般我八点上班。"], "extra": ["普通", "平常的"], "why": "\"Thông thường thì\" → 一般 đứng trước thời gian và động từ. 普通 là tính từ, không đứng trước động từ như vậy."},
+      {"t": "trans", "vi": "Cậu bé bỗng nhiên khóc òa lên.", "parts": ["小男孩", "突然", "哭了", "起来。"], "alt": ["突然小男孩哭了起来。"], "extra": ["很突然", "忽然的"], "why": "Phó từ 突然 đứng trước động từ; 哭了起来 = bắt đầu khóc. Không dùng 很突然 hay 忽然的 trước động từ."}
+    ]
+  },
+  {
+    "id": "l-liangci-chongdie",
+    "level": 4,
+    "cat": "Số từ & lượng từ",
+    "title": "Lượng từ trùng điệp (个个, 天天) và 一天比一天, 一次又一次",
+    "pattern": "Lượng từ/danh từ đơn âm lặp lại (AA) + 都: mỗi…đều (个个都、天天都、人人都、件件都) · 一 + lượng từ + 比 + 一 + lượng từ + tính từ: ngày càng (一天比一天好) · 一 + lượng từ + 又 + 一 + lượng từ + (地) + V: hết lần này đến lần khác",
+    "explain": "Lặp lượng từ hoặc danh từ đơn âm (个个、件件、天天、人人) nghĩa là \"mỗi… đều, không trừ cái nào\", thường làm chủ ngữ hoặc trạng ngữ và đi với 都: 这些苹果个个都很甜. Không thêm 每 (không nói 每天天) và không đặt AA làm tân ngữ sau động từ. 一天比一天 + tính từ nói sự thay đổi tăng dần (ngày càng), sau nó không thêm 很/非常. 一次又一次 + động từ nói việc lặp lại nhiều lần, thường kèm 地: 一次又一次地练习.",
+    "points": [
+      "AA + 都: 个个都、天天都、件件都、人人都 (không thêm 每)",
+      "Chọn đúng lượng từ của danh từ: 衣服 → 件件, 照片 → 张张",
+      "一天比一天/一年比一年 + tính từ (không thêm 很)",
+      "一次又一次(地) + V: lặp lại nhiều lần"
+    ],
+    "mistakes": [
+      {"wrong": "他每天天都去游泳。", "right": "他天天都去游泳。", "why": "天天 đã có nghĩa \"mỗi ngày\", không thêm 每. Có thể nói 每天 hoặc 天天."},
+      {"wrong": "天气一天比一天很冷。", "right": "天气一天比一天冷。", "why": "Mẫu so sánh 比 không dùng 很 trước tính từ."},
+      {"wrong": "我们班的同学都个个很高兴。", "right": "我们班的同学个个都很高兴。", "why": "AA đứng trước 都: 个个都."}
+    ],
+    "examples": [
+      {"zh": "他天天都六点起床。", "vi": "Ngày nào anh ấy cũng dậy lúc sáu giờ."},
+      {"zh": "这几张照片张张都很好看。", "vi": "Mấy tấm ảnh này tấm nào cũng đẹp."},
+      {"zh": "孩子一年比一年高了。", "vi": "Đứa bé mỗi năm một cao hơn."},
+      {"zh": "他一次又一次地失败，可是从来不放弃。", "vi": "Anh ấy thất bại hết lần này đến lần khác, nhưng chưa bao giờ bỏ cuộc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这些苹果＿＿都很甜。", "opts": ["个个", "每个个", "很多个个", "一个"], "a": 0, "vi": "Những quả táo này quả nào cũng rất ngọt.", "why": "AA + 都 = mỗi cái đều. Không thêm 每 hay 很多 trước 个个."},
+      {"t": "choose", "q": "春天来了，天气＿＿暖和了。", "opts": ["一天比一天", "一天又一天", "天天比", "每天比"], "a": 0, "vi": "Mùa xuân đến rồi, thời tiết ngày càng ấm áp.", "why": "Thay đổi tăng dần + tính từ → 一天比一天 + tính từ."},
+      {"t": "choose", "q": "他＿＿地练习，终于成功了。", "opts": ["一次又一次", "一次比一次", "次次比", "每次又"], "a": 0, "vi": "Anh ấy luyện tập hết lần này đến lần khác, cuối cùng đã thành công.", "why": "Lặp lại hành động nhiều lần → 一次又一次(地) + V. 一次比一次 phải theo sau là tính từ."},
+      {"t": "choose", "q": "她买的这几件衣服，＿＿都很漂亮。", "opts": ["件件", "个个", "张张", "本本"], "a": 0, "vi": "Mấy bộ quần áo cô ấy mua, bộ nào cũng đẹp.", "why": "Lượng từ của 衣服 là 件 → lặp thành 件件. 张 dùng cho giấy, ảnh; 本 cho sách."},
+      {"t": "order", "parts": ["他的成绩", "一次", "比一次", "好。"], "vi": "Thành tích của anh ấy lần sau tốt hơn lần trước.", "why": "Mẫu 一次比一次 + tính từ, đứng sau chủ ngữ."},
+      {"t": "order", "parts": ["孩子们", "个个", "都", "很高兴。"], "vi": "Đứa trẻ nào cũng rất vui.", "why": "Chủ ngữ + AA + 都 + vị ngữ: 个个 đứng trước 都."},
+      {"t": "pos", "q": "{A}这里的人{B}个个{C}很{D}热情。", "word": "都", "a": 2, "vi": "Người ở đây ai cũng rất nhiệt tình.", "why": "都 đứng ngay sau 个个, trước 很 + tính từ."},
+      {"t": "pos", "q": "{A}他的身体{B}一天{C}一天{D}好。", "word": "比", "a": 2, "vi": "Sức khỏe của ông ấy ngày một tốt hơn.", "why": "Mẫu 一天比一天 + tính từ: 比 đứng giữa hai cụm 一天."},
+      {"t": "error", "opts": ["这些学生个个都很聪明。", "他每天天都去跑步。", "雨一天比一天大。", "我一次又一次地给他打电话。"], "a": 1, "fix": "他天天都去跑步。", "vi": "Ngày nào anh ấy cũng đi chạy bộ.", "why": "天天 đã là \"mỗi ngày\", không thêm 每 (hoặc nói 每天都去跑步)."},
+      {"t": "error", "opts": ["她一次又一次地鼓励我。", "这些照片张张都很漂亮。", "他的汉语一天比一天很好。", "我们班人人都会游泳。"], "a": 2, "fix": "他的汉语一天比一天好。", "vi": "Tiếng Trung của anh ấy ngày càng giỏi.", "why": "Mẫu 一天比一天 + tính từ không dùng 很."},
+      {"t": "trans", "vi": "Cô ấy ngày càng xinh đẹp.", "parts": ["她", "一天比一天", "漂亮了。"], "extra": ["很", "一天又一天"], "why": "\"Ngày càng\" + tính từ → 一天比一天 + tính từ, không thêm 很. 一天又一天 dùng cho thời gian trôi qua, không đi với tính từ."},
+      {"t": "trans", "vi": "Ai cũng rất thích con mèo này.", "parts": ["人人", "都", "很喜欢", "这只猫。"], "extra": ["每人人", "个人"], "why": "人人都 = ai cũng; không thêm 每 trước 人人."}
+    ]
+  },
+  {
+    "id": "l-suo-zhi-qi",
+    "level": 5,
+    "cat": "Khác",
+    "title": "Từ văn viết HSK 5: 所 + V + 的, 之, 其, 该, 此",
+    "pattern": "(S) + 所 + V + 的 (+ N): cái mà… (我所知道的) · A + 之 + B = A 的 B (văn viết): 三分之一、…之一、之后 · 其 = 他的/它的/他们的 (đứng trước danh từ) · 该 + N = (cái) này/đó vừa nhắc đến: 该公司 · 此 = này: 因此、此外、从此、在此",
+    "explain": "Văn viết và đề HSK 5 hay dùng các từ cổ ngắn gọn. 所 đứng trước động từ, sau chủ ngữ, trong cụm 所 + V + 的: 我所知道的 = những gì tôi biết. 之 tương đương 的 trong các cụm cố định: 三分之一 (một phần ba), 原因之一 (một trong những nguyên nhân). 其 = \"của nó/của họ\", đứng trước danh từ: 这家公司及其产品. 该 = \"(cái) này/đó\" chỉ đối tượng vừa nhắc đến, hay dùng trong tin tức: 该公司、该书. 此 = 这, gặp trong 因此、此外、从此、在此. Các từ này không dùng thay 的/这 trong câu nói thường ngày.",
+    "points": [
+      "所 đứng ngay trước động từ: 我所见过的, không đặt 所 trước chủ ngữ",
+      "之: 几分之几、…之一、之前/之后/之间",
+      "其 + danh từ = 他(们)的/它的 + danh từ",
+      "该 + danh từ = đối tượng vừa nhắc: 该公司、该产品",
+      "此: 因此、此外、从此、此时、在此"
+    ],
+    "mistakes": [
+      {"wrong": "所我知道的就是这些。", "right": "我所知道的就是这些。", "why": "所 đứng sau chủ ngữ, ngay trước động từ: 我所知道的."},
+      {"wrong": "我们之学校很大。", "right": "我们的学校很大。", "why": "之 chỉ dùng trong cụm cố định văn viết (三分之一、…之一), không thay 的 trong câu thường."},
+      {"wrong": "一分之三的学生来自外地。", "right": "三分之一的学生来自外地。", "why": "Phân số đọc mẫu số trước: 三分之一 = 1/3. Người Việt nói \"một phần ba\" nên hay đảo ngược."}
+    ],
+    "examples": [
+      {"zh": "这是我所见过的最美的风景。", "vi": "Đây là phong cảnh đẹp nhất mà tôi từng thấy."},
+      {"zh": "长城是世界上最有名的建筑之一。", "vi": "Trường Thành là một trong những công trình nổi tiếng nhất thế giới."},
+      {"zh": "该公司成立于二〇一〇年。", "vi": "Công ty này được thành lập năm 2010."},
+      {"zh": "他每天坚持跑步，因此身体很好。", "vi": "Ngày nào anh ấy cũng kiên trì chạy bộ, vì thế sức khỏe rất tốt."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这是我到现在为止＿＿听到的最好的消息。", "opts": ["所", "之", "其", "该"], "a": 0, "vi": "Đây là tin tốt nhất mà tôi nghe được cho đến nay.", "why": "所 + V + 的 = cái mà…; 所 đứng ngay trước động từ 听到."},
+      {"t": "choose", "q": "中国是世界上历史最悠久的国家＿＿一。", "opts": ["之", "所", "其", "此"], "a": 0, "vi": "Trung Quốc là một trong những quốc gia có lịch sử lâu đời nhất thế giới.", "why": "\"Một trong những…\" = …之一."},
+      {"t": "choose", "q": "记者昨天访问了一家工厂，＿＿工厂有两千多名工人。", "opts": ["该", "其", "所", "之"], "a": 0, "vi": "Hôm qua phóng viên đến thăm một nhà máy, nhà máy này có hơn hai nghìn công nhân.", "why": "Chỉ lại đối tượng vừa nhắc (nhà máy đó) → 该 + danh từ. 其工厂 = \"nhà máy của nó\", sai nghĩa."},
+      {"t": "choose", "q": "他十年前离开了家乡，从＿＿再也没回来过。", "opts": ["此", "该", "其", "之"], "a": 0, "vi": "Mười năm trước anh ấy rời quê, từ đó không bao giờ quay lại nữa.", "why": "从此 = từ đó (此 = 这). Không nói 从该、从其、从之."},
+      {"t": "order", "parts": ["这", "就是", "我们", "所能做的", "全部。"], "vi": "Đây chính là tất cả những gì chúng tôi có thể làm.", "why": "Chủ ngữ 我们 + 所 + (能) + V + 的 bổ nghĩa cho 全部."},
+      {"t": "order", "parts": ["全班", "三分之二的", "学生", "参加了比赛。"], "vi": "Hai phần ba học sinh cả lớp đã tham gia cuộc thi.", "why": "Phân số: mẫu số 三 + 分之 + tử số 二; cụm 全班三分之二的 bổ nghĩa cho 学生."},
+      {"t": "pos", "q": "{A}这{B}就是{C}我{D}知道的全部情况。", "word": "所", "a": 3, "vi": "Đây chính là toàn bộ tình hình mà tôi biết.", "why": "所 đứng sau chủ ngữ 我, ngay trước động từ 知道."},
+      {"t": "pos", "q": "这家公司很有名，{A}产品{B}受到了{C}年轻人的{D}欢迎。", "word": "其", "a": 0, "vi": "Công ty này rất nổi tiếng, sản phẩm của nó được giới trẻ ưa chuộng.", "why": "其 = 它的, đứng ngay trước danh từ 产品: 其产品 = sản phẩm của công ty đó."},
+      {"t": "error", "opts": ["该公司成立于二〇〇五年。", "这是我所见过的最大的湖。", "他是我最好的朋友之一。", "我们之教室在二楼。"], "a": 3, "fix": "我们的教室在二楼。", "vi": "Lớp học của chúng tôi ở tầng hai.", "why": "之 không thay 的 trong câu thường; chỉ dùng trong cụm cố định văn viết."},
+      {"t": "error", "opts": ["此外，我们还需要一些水。", "该书很受学生欢迎。", "所我知道的就是这些。", "这座山是这里最高的山之一。"], "a": 2, "fix": "我所知道的就是这些。", "vi": "Những gì tôi biết chỉ có vậy.", "why": "所 đứng sau chủ ngữ, ngay trước động từ: 我所知道的."},
+      {"t": "trans", "vi": "Một phần ba số học sinh đến từ nước ngoài.", "parts": ["三分之一的", "学生", "来自", "国外。"], "extra": ["一分之三的", "三分的一"], "why": "Phân số: mẫu số trước, tử số sau: 三分之一 = 1/3, ngược với tiếng Việt."},
+      {"t": "trans", "vi": "Từ đó, anh ấy không bao giờ đi muộn nữa.", "parts": ["从此，", "他", "再也没有", "迟到过。"], "extra": ["从该，", "其"], "why": "\"Từ đó\" trong văn viết = 从此 (此 = 这); 再也没有…过 = không bao giờ … nữa."}
+    ]
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "i-zhi-guang",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "只 / 光 / 仅仅 / 就 (chỉ)",
+    "pattern": "S + 只 + V (+ số lượng) · 只有 + danh từ / chủ ngữ · 光 + danh từ / V + 就… (riêng… đã…) · 仅仅 + V / số lượng (văn viết) · 就 + danh từ / số lượng (khẩu ngữ: chỉ có)",
+    "explain": "Cả bốn từ đều dịch là 'chỉ', nhưng cách dùng khác nhau. 只 là phó từ, phải đứng trước động từ (只吃了一个); muốn nói 'chỉ có ai/cái gì' thì dùng 只有 + danh từ, không đặt 只 trực tiếp trước chủ ngữ. 光 (khẩu ngữ) đứng được ngay trước danh từ, hay đi với 就 để nói 'riêng… đã…' (光门票就很贵). 仅仅 là 'chỉ vẻn vẹn', sắc thái trang trọng, nhấn mạnh số lượng ít. 就 trong khẩu ngữ cũng có nghĩa 'chỉ', đứng được ngay trước danh từ hoặc số lượng (我就一个妹妹).",
+    "points": [
+      "只 + động từ: 我只喝了一杯. Không nói 只我 (phải là 只有我).",
+      "Người Việt hay nói 'chỉ có ăn' → 只有吃: sai, chỉ cần 只吃.",
+      "光 + danh từ + 就…: riêng… đã… (光房租就三千块).",
+      "仅仅: chỉ vẻn vẹn, trang trọng, nhấn mạnh ít (仅仅用了一年).",
+      "就 + danh từ / số lượng (khẩu ngữ): 我就一个妹妹, 就他一个人知道."
+    ],
+    "mistakes": [
+      {"wrong": "只我一个人知道这件事。", "right": "只有我一个人知道这件事。", "why": "只 là phó từ, không đứng thẳng trước chủ ngữ. Muốn nói 'chỉ có tôi' thì dùng 只有我 (hoặc 就我)."},
+      {"wrong": "我只有吃了一个苹果。", "right": "我只吃了一个苹果。", "why": "Tiếng Việt nói 'chỉ có ăn', nhưng tiếng Trung đặt 只 thẳng trước động từ, không thêm 有."},
+      {"wrong": "我只一个哥哥。", "right": "我只有一个哥哥。", "why": "Câu không có động từ thì 只 phải đi với 有; trong khẩu ngữ có thể nói 我就一个哥哥."}
+    ],
+    "examples": [
+      {"zh": "我今天只睡了四个小时，现在特别困。", "vi": "Hôm nay tôi chỉ ngủ bốn tiếng, giờ buồn ngủ lắm."},
+      {"zh": "光这件大衣就花了我两千块。", "vi": "Riêng cái áo khoác này đã tốn của tôi hai nghìn tệ."},
+      {"zh": "他仅仅学了半年汉语，就能跟中国人聊天了。", "vi": "Anh ấy chỉ học tiếng Trung nửa năm đã có thể trò chuyện với người Trung Quốc."},
+      {"zh": "这个秘密就你一个人知道，别说出去。", "vi": "Bí mật này chỉ mình bạn biết, đừng nói ra ngoài."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件事＿＿我们两个人知道，你别告诉别人。", "opts": ["只有", "只", "都", "才"], "a": 0, "vi": "Chuyện này chỉ có hai chúng ta biết, bạn đừng nói với người khác.", "why": "Trước chủ ngữ (我们两个人) phải dùng 只有; 只 là phó từ, chỉ đứng trước động từ. 都, 才 không mang nghĩa 'chỉ có'."},
+      {"t": "choose", "q": "＿＿门票就要三百块，更别说吃饭和住宿了。", "opts": ["光", "只", "才", "都"], "a": 0, "vi": "Riêng vé vào cửa đã mất ba trăm tệ, chưa nói đến ăn uống và chỗ ở.", "why": "光 + danh từ + 就… = 'riêng… đã…'. 只 không đứng thẳng trước danh từ 门票; 才, 都 không hợp nghĩa."},
+      {"t": "choose", "q": "我们家人不多，我＿＿一个妹妹。", "opts": ["就", "只", "光", "都"], "a": 0, "vi": "Nhà tôi không đông người, tôi chỉ có một em gái.", "why": "Câu không có động từ: khẩu ngữ dùng 就 + số lượng (我就一个妹妹). 只 phải là 只有; 光一个妹妹 không tự nhiên; 都 sai nghĩa."},
+      {"t": "choose", "q": "我早上＿＿吃了一个面包，现在饿极了。", "opts": ["只", "只有", "都"], "a": 0, "vi": "Sáng nay tôi chỉ ăn một cái bánh mì, giờ đói lắm rồi.", "why": "'Chỉ ăn' = 只 + động từ, không thêm 有 như tiếng Việt 'chỉ có ăn'. 都 sai nghĩa."},
+      {"t": "order", "parts": ["他", "每天", "只", "睡", "五个小时。"], "alt": ["每天他只睡五个小时。"], "vi": "Mỗi ngày anh ấy chỉ ngủ năm tiếng.", "why": "Trạng ngữ thời gian 每天 đứng sau hoặc trước chủ ngữ; 只 đứng ngay trước động từ 睡."},
+      {"t": "order", "parts": ["光", "这个月的房租", "就", "花了", "我一半的工资。"], "vi": "Riêng tiền thuê nhà tháng này đã tốn một nửa lương của tôi.", "why": "光 + danh từ (这个月的房租) + 就 + động từ: 'riêng… đã…'; 就 đứng ngay trước động từ 花了."},
+      {"t": "pos", "q": "{A}这家店{B}卖{C}早饭，{D}中午不开门。", "word": "只", "a": 1, "vi": "Quán này chỉ bán bữa sáng, buổi trưa không mở cửa.", "why": "只 là phó từ, đứng sau chủ ngữ 这家店, ngay trước động từ 卖; không đặt trước chủ ngữ."},
+      {"t": "pos", "q": "我{A}去过{B}一次{C}北京，{D}不太熟悉那里。", "word": "就", "a": 0, "vi": "Tôi chỉ đi Bắc Kinh một lần, không quen thuộc nơi đó lắm.", "why": "就 (chỉ) là phó từ, đứng trước động từ 去过, nhấn mạnh số lần ít (một lần)."},
+      {"t": "error", "opts": ["我只喝了一杯咖啡。", "只我一个人去过那儿。", "光他一个人就吃了三碗饭。", "这件事就他一个人知道。"], "a": 1, "fix": "只有我一个人去过那儿。", "vi": "Chỉ có mình tôi từng đến đó.", "why": "只 không đứng thẳng trước chủ ngữ; 'chỉ có tôi' = 只有我 (khẩu ngữ: 就我). 光 và 就 thì đứng được trước danh từ."},
+      {"t": "error", "opts": ["我只有一个哥哥。", "他只有看了一遍就记住了。", "我就带了一百块钱。", "这台电脑仅仅用了一年就坏了。"], "a": 1, "fix": "他只看了一遍就记住了。", "vi": "Anh ấy chỉ xem một lần là nhớ rồi.", "why": "'Chỉ xem' = 只 + động từ; 只有 + động từ là dịch kiểu 'chỉ có xem' của tiếng Việt, sai."},
+      {"t": "trans", "vi": "Riêng tiền vé máy bay đã hết năm nghìn tệ.", "parts": ["光", "机票", "就", "花了", "五千块。"], "extra": ["只有", "才"], "why": "'Riêng… đã…' = 光 + danh từ + 就 + động từ. 只有 không đi với 就 theo cách này."},
+      {"t": "trans", "vi": "Tôi chỉ biết nói một chút tiếng Trung.", "parts": ["我", "只", "会说", "一点儿", "汉语。"], "extra": ["只有", "有点儿"], "why": "只 đứng trước động từ năng nguyện 会; 'một chút' + danh từ là 一点儿, không phải 有点儿 (有点儿 đứng trước tính từ)."}
+    ]
+  },
+  {
+    "id": "i-genben-wanquan",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "根本 / 完全 / 从来 (phủ định tuyệt đối)",
+    "pattern": "S + 根本 + 不/没 + V (hoàn toàn không, bác bỏ) · S + 完全 + V/Adj (khẳng định) · S + 完全 + 不/没 + V · S + 从来 + 不 + V (thói quen) · S + 从来 + 没(有) + V + 过 (chưa từng) · 从来都是… · 根本 + danh từ (căn bản, gốc rễ)",
+    "explain": "Ba từ này hay dùng để phủ định mạnh. 根本 = 'hoàn toàn (không), vốn dĩ (không)', gần như chỉ dùng trong câu phủ định, giọng bác bỏ (我根本不认识他); 根本 còn là danh từ/tính từ 'căn bản' (根本原因). 完全 = 'hoàn toàn', dùng được cả câu khẳng định lẫn phủ định (完全同意, 完全不懂). 从来 = 'từ trước tới nay', nói về một khoảng thời gian dài: 从来不 + V (thói quen không bao giờ làm), 从来没 + V + 过 (chưa từng trải qua); khẳng định thì nói 从来都是….",
+    "points": [
+      "根本 + 不/没: hoàn toàn không (bác bỏ); không nói 根本同意.",
+      "完全 dùng cả khẳng định (完全正确) và phủ định (完全不懂).",
+      "从来不 + V: không bao giờ (thói quen); 从来没 + V + 过: chưa từng.",
+      "Không nói 从来不…过: có 过 thì phải dùng 没.",
+      "根本 còn là danh từ: 根本原因 = nguyên nhân gốc rễ."
+    ],
+    "mistakes": [
+      {"wrong": "我从来不去过那个地方。", "right": "我从来没去过那个地方。", "why": "Nói về trải nghiệm (có 过) thì dùng 从来没…过; 从来不 chỉ thói quen, không đi với 过."},
+      {"wrong": "我根本同意你的意见。", "right": "我完全同意你的意见。", "why": "根本 (phó từ) gần như chỉ dùng trong câu phủ định. Khẳng định 'hoàn toàn đồng ý' phải dùng 完全."}
+    ],
+    "examples": [
+      {"zh": "你说的那个人，我根本不认识。", "vi": "Người bạn nói ấy, tôi hoàn toàn không quen."},
+      {"zh": "这个问题我完全明白了，谢谢您。", "vi": "Vấn đề này tôi hoàn toàn hiểu rồi, cảm ơn thầy."},
+      {"zh": "爷爷从来不坐飞机，他说坐火车更舒服。", "vi": "Ông nội chưa bao giờ đi máy bay, ông nói đi tàu hỏa thoải mái hơn."},
+      {"zh": "我从来没见过这么大的雪。", "vi": "Tôi chưa từng thấy tuyết lớn như thế này."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你说得＿＿正确，我没有别的意见。", "opts": ["完全", "根本", "从来"], "a": 0, "vi": "Bạn nói hoàn toàn đúng, tôi không có ý kiến gì khác.", "why": "Câu khẳng định (正确) chỉ dùng 完全. 根本 (phó từ) dùng với phủ định; 从来 nói về thời gian dài, không bổ nghĩa cho 正确 như vậy."},
+      {"t": "choose", "q": "他上班＿＿都是第一个到办公室的。", "opts": ["从来", "根本", "完全"], "a": 0, "vi": "Từ trước tới nay anh ấy đi làm luôn là người đến văn phòng đầu tiên.", "why": "从来都是… = từ trước tới nay luôn là…, nói về thói quen lâu dài. 根本都是, 完全都是 không nói."},
+      {"t": "choose", "q": "这次失败的＿＿原因是我们准备得不够。", "opts": ["根本", "完全", "从来"], "a": 0, "vi": "Nguyên nhân gốc rễ của thất bại lần này là chúng tôi chuẩn bị chưa đủ.", "why": "根本 làm định ngữ trước danh từ: 根本原因 = nguyên nhân căn bản. 完全, 从来 là phó từ, không đứng trước danh từ như vậy."},
+      {"t": "choose", "q": "我从来＿＿吃辣的，一吃就肚子疼。", "opts": ["不", "没", "没有"], "a": 0, "vi": "Tôi xưa nay không bao giờ ăn cay, hễ ăn là đau bụng.", "why": "Thói quen 'không bao giờ làm' = 从来不 + V. 从来没(有) phải đi với 过 (chưa từng)."},
+      {"t": "order", "parts": ["小熊", "从来", "没有", "坐过", "飞机。"], "vi": "Gấu con chưa từng đi máy bay.", "why": "从来没有 + V + 过: chưa từng trải qua; 从来 đứng trước 没有, 过 đứng ngay sau động từ 坐."},
+      {"t": "order", "parts": ["他说的", "根本", "不是", "事实。"], "vi": "Những gì anh ta nói hoàn toàn không phải sự thật.", "why": "根本 đứng trước từ phủ định 不是 để bác bỏ mạnh: 'hoàn toàn không phải'."},
+      {"t": "pos", "q": "他{A}说的{B}话{C}不{D}对。", "word": "根本", "a": 2, "vi": "Lời anh ta nói hoàn toàn không đúng.", "why": "根本 là phó từ, đứng ngay trước 不: 根本不对. Không đặt sau 不 (不根本对 sai)."},
+      {"t": "pos", "q": "奶奶{A}一辈子{B}没{C}离开过{D}这个小镇。", "word": "从来", "a": 1, "vi": "Bà cả đời chưa từng rời khỏi thị trấn nhỏ này.", "why": "从来 đứng trước 没, sau chủ ngữ và trạng ngữ thời gian 一辈子: 从来没…过."},
+      {"t": "error", "opts": ["我从来不去过那家饭店。", "他从来不抽烟。", "这道题你完全做对了。", "我根本不认识他。"], "a": 0, "fix": "我从来没去过那家饭店。", "vi": "Tôi chưa từng đến nhà hàng đó.", "why": "Có 过 (trải nghiệm) thì phải dùng 从来没…过, không dùng 从来不…过."},
+      {"t": "error", "opts": ["你的想法完全正确。", "他从来没生过病。", "我根本同意你的看法。", "这件事我根本不知道。"], "a": 2, "fix": "我完全同意你的看法。", "vi": "Tôi hoàn toàn đồng ý với cách nhìn của bạn.", "why": "根本 (phó từ) dùng trong câu phủ định; khẳng định 'hoàn toàn đồng ý' dùng 完全."},
+      {"t": "trans", "vi": "Tôi hoàn toàn không hiểu anh ấy đang nói gì.", "parts": ["我", "完全", "听不懂", "他在说什么。"], "extra": ["从来", "不完全"], "why": "完全 + phủ định = hoàn toàn không. 不完全 nghĩa là 'không hoàn toàn' (hiểu một phần), khác nghĩa."},
+      {"t": "trans", "vi": "Từ trước tới nay cậu ấy chưa từng đi làm muộn.", "parts": ["他", "上班", "从来", "没", "迟到过。"], "extra": ["不", "过迟到"], "why": "Có 过 (chưa từng) thì dùng 从来没 + V + 过; 过 đứng ngay sau động từ, không đứng trước."}
+    ]
+  },
+  {
+    "id": "i-mashang-ganjin",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "马上 / 立刻 / 赶紧 / 连忙 (ngay, vội)",
+    "pattern": "S + 马上 + V (ngay) · 马上就(要)…了 (sắp, có thể còn khá lâu) · S + 立刻 + V (ngay lập tức, rất gần) · S + 赶紧 + V (mau, nhanh lên; dùng được trong câu khuyên/ra lệnh) · S + 连忙 + V (vội vàng; chỉ kể việc đã xảy ra)",
+    "explain": "Bốn từ đều nói hành động xảy ra nhanh. 马上 = 'ngay, sắp': dùng được cho mệnh lệnh và cho việc sắp xảy ra, kể cả còn vài ngày (马上就要过年了). 立刻 = 'ngay lập tức', thời gian rất ngắn, thường là hành động nối tiếp ngay; không dùng cho việc còn cách khá xa (không nói 立刻就过年了). 赶紧 = 'mau, tranh thủ nhanh', dùng được trong câu khuyên, ra lệnh (你赶紧走吧). 连忙 = 'vội vàng', chỉ dùng để kể lại việc đã xảy ra, KHÔNG dùng trong câu mệnh lệnh hay việc tương lai.",
+    "points": [
+      "马上就要…了: sắp… (khoảng thời gian có thể dài: 马上就要毕业了).",
+      "立刻: ngay lập tức, hành động liền sau; không dùng cho việc còn xa.",
+      "赶紧: dùng được trong câu khuyên / ra lệnh (赶紧去吧).",
+      "连忙: chỉ kể chuyện đã xảy ra; không nói 你连忙去吧."
+    ],
+    "mistakes": [
+      {"wrong": "你连忙给妈妈打个电话吧。", "right": "你赶紧给妈妈打个电话吧。", "why": "连忙 chỉ dùng để kể việc đã xảy ra, không dùng trong câu khuyên / ra lệnh. Dùng 赶紧 hoặc 马上."},
+      {"wrong": "立刻就要过年了。", "right": "马上就要过年了。", "why": "立刻 chỉ khoảng thời gian rất ngắn; nói 'sắp Tết' (còn vài ngày) phải dùng 马上就要…了."}
+    ],
+    "examples": [
+      {"zh": "你等一下，我马上就来。", "vi": "Bạn đợi chút, tôi đến ngay."},
+      {"zh": "一听到这个消息，他立刻给家里打了电话。", "vi": "Vừa nghe tin này, anh ấy lập tức gọi điện về nhà."},
+      {"zh": "外面下雨了，赶紧把窗户关上。", "vi": "Ngoài trời mưa rồi, mau đóng cửa sổ lại."},
+      {"zh": "看到客人进来，服务员连忙走过去打招呼。", "vi": "Thấy khách bước vào, nhân viên phục vụ vội đi tới chào hỏi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "电影＿＿就要开始了，快进去吧。", "opts": ["马上", "连忙", "赶紧"], "a": 0, "vi": "Phim sắp bắt đầu rồi, mau vào đi.", "why": "Việc sắp xảy ra = 马上就要…了. 连忙, 赶紧 chỉ hành động của người, không đi với 就要…了 cho sự việc."},
+      {"t": "choose", "q": "你妈妈生病了，你＿＿回家看看吧！", "opts": ["赶紧", "连忙", "正在"], "a": 0, "vi": "Mẹ bạn ốm rồi, bạn mau về nhà thăm đi!", "why": "Câu khuyên / ra lệnh dùng 赶紧. 连忙 chỉ để kể việc đã xảy ra; 正在 (đang) không hợp với 吧."},
+      {"t": "choose", "q": "看到老奶奶上车，小鹿＿＿站起来给她让座。", "opts": ["连忙", "尽快", "马上就要"], "a": 0, "vi": "Thấy bà cụ lên xe, hươu con vội đứng dậy nhường chỗ cho bà.", "why": "Kể lại hành động vội vàng đã xảy ra → 连忙. 尽快 dùng cho yêu cầu, kế hoạch; 马上就要 cần 了 ở cuối và chỉ việc sắp xảy ra."},
+      {"t": "choose", "q": "＿＿就到春节了，大家都在准备年货。", "opts": ["马上", "立刻", "连忙", "赶紧"], "a": 0, "vi": "Sắp đến Tết rồi, mọi người đều đang sắm đồ Tết.", "why": "Còn vài ngày nữa mới đến Tết → 马上就…了. 立刻 chỉ thời gian rất ngắn; 连忙, 赶紧 chỉ hành động của người."},
+      {"t": "order", "parts": ["听到", "门铃声，", "他", "连忙", "去开门。"], "alt": ["他听到门铃声，连忙去开门。"], "vi": "Nghe tiếng chuông cửa, anh ấy vội đi mở cửa.", "why": "连忙 đứng trước động từ 去开门, kể hành động vội vàng đã xảy ra; chủ ngữ 他 có thể đứng đầu câu."},
+      {"t": "order", "parts": ["我们", "马上", "就要", "毕业了。"], "vi": "Chúng tôi sắp tốt nghiệp rồi.", "why": "马上就要 + V + 了: sắp…; 马上 đứng trước 就要."},
+      {"t": "pos", "q": "一下课，{A}孩子们{B}跑{C}出了{D}教室。", "word": "立刻", "a": 1, "vi": "Vừa tan học, bọn trẻ lập tức chạy ra khỏi lớp.", "why": "立刻 là phó từ, đứng sau chủ ngữ 孩子们, ngay trước động từ 跑."},
+      {"t": "pos", "q": "天要下雨了，{A}我们{B}把{C}衣服{D}收进来吧。", "word": "赶紧", "a": 1, "vi": "Trời sắp mưa rồi, chúng ta mau thu quần áo vào đi.", "why": "赶紧 là phó từ, đứng sau chủ ngữ và trước 把: phó từ luôn đứng trước cụm 把."},
+      {"t": "error", "opts": ["听到哭声，妈妈连忙跑了过去。", "你连忙去医院吧！", "会议马上就要开始了。", "时间不多了，我们赶紧走吧。"], "a": 1, "fix": "你赶紧去医院吧！", "vi": "Bạn mau đi bệnh viện đi!", "why": "连忙 không dùng trong câu khuyên / ra lệnh; dùng 赶紧 (hoặc 马上)."},
+      {"t": "error", "opts": ["他一看见老师，立刻把手机放下了。", "车快开了，你赶紧上车吧。", "马上就十二点了，快睡吧。", "立刻就要放暑假了。"], "a": 3, "fix": "马上就要放暑假了。", "vi": "Sắp nghỉ hè rồi.", "why": "Việc còn cách một khoảng thời gian dùng 马上就要…了; 立刻 chỉ hành động diễn ra ngay lập tức."},
+      {"t": "trans", "vi": "Sắp muộn rồi, chúng ta mau đi thôi.", "parts": ["快迟到了，", "我们", "赶紧", "走吧。"], "extra": ["连忙", "走赶紧"], "why": "Câu thúc giục dùng 赶紧 + V + 吧; 连忙 không dùng trong câu ra lệnh. Phó từ đứng trước động từ."},
+      {"t": "trans", "vi": "Thấy trời mưa, anh ấy vội vàng thu quần áo vào.", "parts": ["看见下雨了，", "他", "连忙", "把衣服", "收了进来。"], "extra": ["被衣服", "尽快"], "why": "Kể hành động vội vàng đã xảy ra → 连忙; xử lý quần áo dùng 把, không dùng 被."}
+    ]
+  },
+  {
+    "id": "i-buduan-jixu",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "不断 / 继续 / 连续 / 陆续",
+    "pattern": "S + 不断(地) + V (không ngừng) · S + 继续 + V / O (tiếp tục) · S + 连续 + số lượng + V / V + số lượng (liên tiếp) · S (số nhiều) + 陆续 + V (lần lượt)",
+    "explain": "不断 = 'không ngừng', chỉ hành động hoặc sự thay đổi kéo dài liên tục (不断提高, 不断地变化), có thể thêm 地. 继续 là động từ = 'tiếp tục' một việc đang làm hoặc vừa tạm dừng (休息一下再继续), có thể mang tân ngữ, không thêm 地. 连续 = 'liên tiếp', thường đi với số lượng: 连续三天, 连续工作十个小时. 陆续 = 'lần lượt, người này nối người kia', chủ ngữ phải là số nhiều (客人们陆续到了); một người thì không dùng 陆续.",
+    "points": [
+      "不断(地) + V: không ngừng (不断提高, 不断努力).",
+      "继续 + V / O: tiếp tục sau khi dừng; là động từ, không nói 继续地.",
+      "连续 + số lượng: liên tiếp N lần / N ngày.",
+      "陆续: lần lượt, chủ ngữ phải số nhiều (同学们陆续来了)."
+    ],
+    "mistakes": [
+      {"wrong": "爸爸陆续回来了。", "right": "孩子们陆续回来了。", "why": "陆续 nghĩa là 'lần lượt (nhiều người/vật)', nên chủ ngữ phải là số nhiều."},
+      {"wrong": "他不断三天没来上课。", "right": "他连续三天没来上课。", "why": "Nói 'liên tiếp N ngày / N lần' dùng 连续 + số lượng; 不断 không đi với số lượng."}
+    ],
+    "examples": [
+      {"zh": "只要不断努力，就一定会进步。", "vi": "Chỉ cần không ngừng cố gắng thì nhất định sẽ tiến bộ."},
+      {"zh": "喝杯水吧，喝完我们继续讨论。", "vi": "Uống cốc nước đi, uống xong chúng ta tiếp tục thảo luận."},
+      {"zh": "这支球队已经连续赢了五场比赛。", "vi": "Đội bóng này đã thắng liên tiếp năm trận."},
+      {"zh": "八点以后，同学们陆续走进了教室。", "vi": "Sau tám giờ, các bạn học sinh lần lượt bước vào lớp."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "客人们＿＿到了，晚会马上就要开始了。", "opts": ["陆续", "连续", "继续", "不断"], "a": 0, "vi": "Khách lần lượt đến rồi, bữa tiệc tối sắp bắt đầu.", "why": "Nhiều người lần lượt đến → 陆续 (chủ ngữ số nhiều 客人们). 连续 cần số lượng; 继续到 không nói; 不断 không đi với kết quả 到了."},
+      {"t": "choose", "q": "他已经＿＿三天没睡好觉了。", "opts": ["连续", "陆续", "继续", "不断"], "a": 0, "vi": "Anh ấy đã liên tiếp ba ngày không ngủ ngon rồi.", "why": "'Liên tiếp + số lượng (三天)' → 连续. 不断, 继续, 陆续 không đi trực tiếp với số lượng như vậy."},
+      {"t": "choose", "q": "大家先休息十分钟，然后＿＿开会。", "opts": ["继续", "连续", "陆续", "不断"], "a": 0, "vi": "Mọi người nghỉ mười phút trước, sau đó tiếp tục họp.", "why": "Dừng một lúc rồi làm tiếp → 继续. 连续 cần số lượng; 陆续 là 'lần lượt'; 不断 là 'không ngừng', mâu thuẫn với việc vừa nghỉ."},
+      {"t": "choose", "q": "这座城市在＿＿地变化着，越来越漂亮了。", "opts": ["不断", "继续", "陆续"], "a": 0, "vi": "Thành phố này đang không ngừng thay đổi, ngày càng đẹp hơn.", "why": "不断地 + V: thay đổi không ngừng. 继续 là động từ, không thêm 地; 陆续 cần chủ ngữ số nhiều (thành phố chỉ có một)."},
+      {"t": "order", "parts": ["雨", "已经", "连续", "下了", "一个星期。"], "vi": "Mưa đã rơi liên tiếp một tuần rồi.", "why": "已经 đứng trước 连续; 连续 + động từ + thời lượng (一个星期)."},
+      {"t": "order", "parts": ["比赛结束后，", "观众们", "陆续", "离开了", "体育馆。"], "vi": "Sau khi trận đấu kết thúc, khán giả lần lượt rời khỏi nhà thi đấu.", "why": "Chủ ngữ số nhiều 观众们 + 陆续 + động từ; trạng ngữ thời gian 比赛结束后 đứng đầu câu."},
+      {"t": "pos", "q": "我们{A}要{B}学习{C}新知识{D}。", "word": "不断", "a": 1, "vi": "Chúng ta phải không ngừng học kiến thức mới.", "why": "不断 là phó từ, đứng sau động từ năng nguyện 要, ngay trước động từ chính 学习."},
+      {"t": "pos", "q": "{A}这个月{B}他{C}迟到了{D}五次。", "word": "连续", "a": 2, "vi": "Tháng này anh ấy đi muộn liên tiếp năm lần.", "why": "连续 là phó từ, đứng sau chủ ngữ 他, trước động từ 迟到了; số lần 五次 đứng sau động từ."},
+      {"t": "error", "opts": ["爸爸陆续回来了。", "他连续工作了十二个小时。", "休息完了，我们继续爬山吧。", "我们的生活水平在不断提高。"], "a": 0, "fix": "孩子们陆续回来了。", "vi": "Bọn trẻ lần lượt trở về.", "why": "陆续 = lần lượt (nhiều người), chủ ngữ phải số nhiều; một người (爸爸) thì không dùng 陆续."},
+      {"t": "error", "opts": ["这几天连续下雨，衣服都干不了。", "我们要不断学习新技术。", "他不断三天没来上课。", "电影结束了，大家陆续走出了电影院。"], "a": 2, "fix": "他连续三天没来上课。", "vi": "Anh ấy liên tiếp ba ngày không đến lớp.", "why": "Đi với số lượng (三天) phải dùng 连续; 不断 chỉ 'không ngừng', không đi với số lượng."},
+      {"t": "trans", "vi": "Chúng ta phải không ngừng nâng cao chất lượng sản phẩm.", "parts": ["我们", "要", "不断", "提高", "产品的质量。"], "extra": ["继续地", "陆续"], "why": "不断 + động từ: không ngừng nâng cao. 继续 là động từ, không thêm 地; 陆续 là 'lần lượt', sai nghĩa."},
+      {"t": "trans", "vi": "Học sinh lần lượt bước vào phòng học.", "parts": ["学生们", "陆续", "走进了", "教室。"], "extra": ["连续", "走了进"], "why": "Nhiều người lần lượt làm gì → chủ ngữ số nhiều + 陆续 + động từ. Bổ ngữ xu hướng: 走进了教室."}
+    ]
+  }
+]

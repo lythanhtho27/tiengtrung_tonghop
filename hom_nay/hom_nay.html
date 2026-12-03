@@ -18,7 +18,7 @@
     <header class="topbar">
         <div class="topbar-inner">
             <a class="back" href="../index.html" title="Về trang chủ">←</a>
-            <div class="brand"><strong>Buổi học hôm nay</strong><small id="brand-date">Ôn tập · Bài mới · Đọc</small></div>
+            <div class="brand"><strong>Buổi học hôm nay</strong><small id="brand-date">Ôn tập · Bài mới · Ngữ pháp · Đọc</small></div>
             <button class="account-btn" data-hoc-account type="button">Đăng nhập</button>
             <button class="ui-voice-btn" data-hoc-voice title="Giọng đọc (chọn giọng, luân phiên, đọc nhập vai)" aria-label="Giọng đọc">🔊</button>
             <button class="ui-theme-toggle" data-ui-theme-toggle title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng / tối"></button>
@@ -92,6 +92,8 @@
                             <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
                             <label class="check"><input type="checkbox" id="opt-story"> Câu ví dụ từ truyện</label>
                             <label class="check"><input type="checkbox" id="opt-grammar"> 📐 Kèm ngữ pháp Boya</label>
+                            <label class="check"><input type="checkbox" id="opt-np-review"> 📐 Kèm câu ngữ pháp HSK đến hạn</label>
+                            <label class="check"><input type="checkbox" id="opt-np-step"> 📐 Bước “Ngữ pháp hôm nay”</label>
                             <label class="check"><input type="checkbox" id="opt-freq-tier"> 📊 Từ HSK 5–6 hiếm chỉ ôn nhận diện</label>
                         </div>
                         <details class="skip-box" id="qt-box">
@@ -118,8 +120,30 @@
                         <div class="lesson-list" id="fresh-list" hidden></div>
                     </div>
                 </li>
-                <li class="step" id="step-read">
+                <li class="step" id="step-gram">
                     <div class="step-num">3</div>
+                    <div class="step-body">
+                        <div class="step-head">
+                            <h2>📐 Ngữ pháp hôm nay</h2>
+                            <span class="tag" id="gram-tag"></span>
+                        </div>
+                        <p class="muted" id="gram-note">Đang tải bài ngữ pháp…</p>
+                        <div class="lesson-list" id="gram-list"></div>
+                        <div class="step-actions">
+                            <a class="btn" id="btn-gram" href="../ngu_phap/ngu_phap.html?today=1&amp;from=hom_nay">🎯 Luyện ngữ pháp</a>
+                            <label class="field-inline">Mục tiêu mỗi ngày
+                                <select id="opt-np-goal">
+                                    <option value="5">5 câu</option>
+                                    <option value="8">8 câu</option>
+                                    <option value="12">12 câu</option>
+                                    <option value="20">20 câu</option>
+                                </select>
+                            </label>
+                        </div>
+                    </div>
+                </li>
+                <li class="step" id="step-read">
+                    <div class="step-num">4</div>
                     <div class="step-body">
                         <div class="step-head">
                             <h2 id="read-h">Đọc 3 bài</h2>
