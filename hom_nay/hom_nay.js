@@ -639,7 +639,7 @@
     // ---------------------------------------------------------------------- Phương án nhiễu cho các dạng chọn
     const hzOnly = t => Array.from(String(t || "")).filter(ch => HAN.test(ch)).join("");
     // Các nghĩa tách theo dấu phẩy / chấm phẩy: hai từ có chung một nghĩa thì không dùng làm phương án nhiễu của nhau (tránh cả hai cùng đúng)
-    const senses = vi => new Set(meaningOnly(vi).toLowerCase().replace(/\(.*?\)|（.*?）/g, "").split(/[,;，；/]/).map(s => s.trim()).filter(Boolean));
+    const senses = vi => new Set(meaningOnly(vi).toLowerCase().replace(/\(.*?\)|（.*?）/g, "").split(/[,;，；/·]/).map(s => s.trim()).filter(Boolean));
     const vTokens = vi => new Set(meaningOnly(vi).toLowerCase().split(/[^\p{L}]+/u).filter(w => w.length > 1));
     const pyPlainStr = py => String(py || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z]/g, "");
     let WPOOL = null;
@@ -658,6 +658,97 @@
         Object.keys(DICT.w).forEach(hz => { const w = DICT.w[hz]; add(hz, w[0], w[2], false); });
         return (WPOOL = list);
     }
+    // ---------------------------------------------------------------------- Từ cùng nghĩa tiếng Việt (哎 / 唉 đều là "thán từ")
+    // Hỏi theo nghĩa mà nghĩa đó có nhiều từ: mặt trước thêm nghĩa chi tiết + câu ví dụ che từ để phân biệt,
+    // trả lời bằng một từ cùng nghĩa khác thì không tính sai mà cho thử lại, mặt sau so sánh các từ cùng nghĩa.
+    const normMean = vi => meaningOnly(vi).toLowerCase().replace(/\(.*?\)|（.*?）/g, "").replace(/\s+/g, " ").replace(/^[\s,;·.]+|[\s,;·.]+$/g, "");
+    let MEAN_IDX = null, LEARNED = null;
+    function meanIndex() {       // khóa nghĩa (cả nghĩa / từng nghĩa) → Map(chữ → {hz, py, vi, lt})
+        if (MEAN_IDX) return MEAN_IDX;
+        MEAN_IDX = new Map();
+        const add = (hz, py, vi, lt) => {
+            hz = hzOnly(hz);
+            if (!hz || hz.length > 4) return;
+            const keys = new Set([normMean(vi)].concat(Array.from(senses(vi))));
+            keys.forEach(k => {
+                if (!k) return;
+                let m = MEAN_IDX.get(k);
+                if (!m) MEAN_IDX.set(k, m = new Map());
+                const o = m.get(hz);
+                if (!o) m.set(hz, { hz, py: py || "", vi: meaningOnly(vi), lt });
+                else if (lt) o.lt = true;
+            });
+        };
+        Object.keys(LT.words).forEach(k => { const w = LT.words[k]; add(w[0], w[1], w[2], true); });
+        Object.keys(DICT.w).forEach(hz => { const w = DICT.w[hz]; add(hz, w[0], w[2], false); });
+        return MEAN_IDX;
+    }
+    function learnedMap() {      // chữ → nhóm thẻ (mọi thẻ đã học, bất kể hạn); làm mới mỗi phiên
+        if (!LEARNED) { LEARNED = new Map(); gatherGroups(Infinity).forEach(x => LEARNED.set(hzOnly(x.hz), x)); }
+        return LEARNED;
+    }
+    // Mọi từ có nghĩa trùng đúng nghĩa đang hỏi; từ đã học trước, rồi từ HSK/Boya, rồi từ điển
+    function twinsOf(g) {
+        if (g._tw) return g._tw;
+        const hz = hzOnly(g.hz), q = normMean(g.vi), m = q && meanIndex().get(q), L = learnedMap();
+        const out = m ? Array.from(m.values()).filter(o => o.hz !== hz).map(o => {
+            const lg = L.get(o.hz);
+            return Object.assign({}, o, { learn: !!lg, grp: lg || null, py: (lg && lg.py) || o.py });
+        }) : [];
+        out.sort((a, b) => (b.learn - a.learn) || (b.lt - a.lt) || a.hz.length - b.hz.length);
+        return (g._tw = out);
+    }
+    // Các từ cùng nghĩa đáng hiện cho người học (đã học hoặc trong giáo trình), tối đa n
+    const twinsShown = (g, n) => twinsOf(g).filter(o => o.learn || o.lt).slice(0, n || 3);
+    // Nghĩa chi tiết trong từ điển, bỏ phần trùng với nghĩa ngắn ("thán từ · này, kìa, ôi" → "này, kìa, ôi")
+    function detailMean(hz, g) {
+        const d = DICT.w[hzOnly(hz)], short = normMean(g ? g.vi : "");
+        if (!d || !d[2]) return "";
+        let t = meaningOnly(d[2]);
+        if (short && t.toLowerCase().indexOf(short + " · ") === 0) t = t.slice(short.length + 3);
+        return normMean(t) === short ? "" : t;
+    }
+    // Câu ví dụ có chứa từ (để che từ ở mặt trước / so sánh ở mặt sau)
+    function exampleOfHz(hz, grp) {
+        const ex = exampleFor(grp || { hz, info: {}, cards: [] });
+        return ex && ex.zh.indexOf(hz) >= 0 ? ex : null;
+    }
+    // Khối phân biệt ở mặt trước (hỏi theo nghĩa): nghĩa chi tiết + câu ví dụ che từ
+    function twinFrontHTML(g, it, opts) {
+        const tw = twinsShown(g, 9);
+        if (!tw.length) return "";
+        const hz = hzOnly(g.hz), det = detailMean(hz, g), ex = exampleOfHz(hz, g);
+        if (it) it.twinEx = ex;
+        const gap = `<span class="gap">${"＿".repeat(Math.max(2, hz.length))}</span>`;
+        return `<div class="fc-twin">
+            <div class="tw-note">👯 “${esc(normMean(g.vi))}” có ${tw.length + 1} từ${tw.some(o => o.learn) ? " bạn đã học" : ""} · dựa vào nghĩa chi tiết và câu để chọn đúng từ</div>
+            ${det ? `<div class="tw-det">${esc(det)}</div>` : ""}
+            ${ex && !(opts && opts.noSent) ? `<div class="tw-sent">${esc(ex.zh).split(esc(hz)).join(gap)}</div>${ex.vi && !(opts && opts.noVi) ? `<div class="fc-q-ctx">${esc(ex.vi)}</div>` : ""}` : ""}
+        </div>`;
+    }
+    // Câu trả lời có phải một từ cùng nghĩa khác không (trả về từ đó)
+    function twinAnswer(g, ans) {
+        const v = String(ans || "").trim();
+        if (!v) return null;
+        const vh = hzOnly(v);
+        for (const o of twinsOf(g)) {
+            if (vh ? vh === o.hz : HocActive.match({ hz: o.hz, py: o.py || "" }, v)) return o;
+        }
+        return null;
+    }
+    // Mặt sau: so sánh với các từ cùng nghĩa
+    function twinBackHTML(g) {
+        const tw = twinsShown(g, 3);
+        if (!tw.length) return "";
+        const row = (o, me) => {
+            const ex = exampleOfHz(o.hz, o.grp || (me ? g : null)), det = detailMean(o.hz, g);
+            return `<li${me ? ' class="me"' : ""}><b class="tw-hz">${zizuHTML(o.hz)}</b> <span class="tw-py">${esc(o.py || "")}</span>${o.learn && !me ? ' <small class="muted">(đã học)</small>' : ""}
+                ${det ? `<div class="tw-m">${esc(det)}</div>` : ""}
+                ${ex ? `<div class="tw-ex"><button class="say" type="button" data-say="${esc(ex.zh)}" title="Nghe câu">🔊</button>${esc(ex.zh).split(esc(o.hz)).join(`<mark>${esc(o.hz)}</mark>`)}${ex.vi ? `<small>${esc(ex.vi)}</small>` : ""}</div>` : ""}</li>`;
+        };
+        return `<div class="tw-head">👯 Cùng nghĩa “${esc(normMean(g.vi))}” — phân biệt:</div><ul>${row({ hz: hzOnly(g.hz), py: g.py }, true)}${tw.map(o => row(o)).join("")}</ul>`;
+    }
+
     // how = "hz": giống mặt chữ / nghĩa gần (chọn chữ, điền câu, ghép chữ) · "py": âm đọc gần (nghe chọn từ)
     function similarWords(g, n, how) {
         const hz = hzOnly(g.hz), len = hz.length, ts = senses(g.vi), tk = vTokens(g.vi);
@@ -771,14 +862,16 @@
             const d = similarWords(g, 1, "hz")[0];
             if (!d) { it.tfTrue = true; it.tfShow = meaningOnly(g.vi); return true; }
             it.tfShow = d.vi;
+            if (normMean(d.vi) === normMean(g.vi)) { it.tfTrue = true; it.tfShow = meaningOnly(g.vi); }
             return true;
         }
         return false;
     }
     function shuffled(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
     function pickOptions(g) {
-        const right = meaningOnly(g.vi), seen = new Set([right]), out = [], n = g.hz.length;
-        const take = list => { for (const x of list) { if (out.length >= 3) return; const v = meaningOnly(x.vi); if (v && x.hz !== g.hz && !seen.has(v)) { seen.add(v); out.push(v); } } };
+        const right = meaningOnly(g.vi), seen = new Set([right]), out = [], n = g.hz.length, rs = senses(g.vi);
+        const clash = v => { for (const s of senses(v)) if (rs.has(s)) return true; return false; };
+        const take = list => { for (const x of list) { if (out.length >= 3) return; const v = meaningOnly(x.vi); if (v && x.hz !== g.hz && !seen.has(v) && !clash(v)) { seen.add(v); out.push(v); } } };
         const near = session.pool || (session.pool = shuffled(session.queue.filter(q => q.g).map(q => ({ hz: q.g.hz, vi: q.g.vi })))
             .concat(shuffled(Object.keys(LT.words)).slice(0, 400).map(k => ({ hz: LT.words[k][0], vi: LT.words[k][2] }))));
         take(shuffled(near.filter(x => x.hz.length === n)));
@@ -796,7 +889,8 @@
         const hint = `<button class="btn btn-sm hint-btn" type="button" data-hint>💡 Gợi ý</button><div class="fc-hintbox" id="fc-hintbox" hidden></div>`;
         const optsHTML = cls => `<div class="q-opts${cls ? " " + cls : ""}">${it.opts.map((o, i) => `<button class="q-opt" type="button" data-opt="${i}"><kbd>${i + 1}</kbd><span>${esc(o.length > 70 ? o.slice(0, 70) + "…" : o)}</span></button>`).join("")}</div>`;
         // câu ví dụ tiếng Việt: giúp biết đang hỏi nghĩa nào (ví dụ "đáng" = 值得 hay 应该) mà không lộ chữ Hán
-        const exv = (q === "mchz" || q === "build") && exampleFor(g), ctx = exv && exv.vi ? `<div class="fc-q-ctx">“${esc(exv.vi)}”</div>` : "";
+        const twf = q === "mchz" || q === "build" || q === "type" ? twinFrontHTML(g, it) : "";
+        const exv = !twf && (q === "mchz" || q === "build") && exampleFor(g), ctx = twf || (exv && exv.vi ? `<div class="fc-q-ctx">“${esc(exv.vi)}”</div>` : "");
         let h = "";
         if (q === "mchz") h = `<div class="fc-q-vi">${vi}</div>${ctx}<div class="fc-q-sub">Từ tiếng Trung nào mang nghĩa này?</div>${optsHTML("q-hz")}${hint}`;
         else if (q === "tone") h = `<div class="fc-hz">${esc(g.hz)}</div><div class="fc-q-sub">Từ này đọc thế nào?</div>${optsHTML("q-py")}${hint}`;
@@ -816,13 +910,14 @@
         } else if (q === "pick") {
             it.opts = pickOptions(g); it.right = meaningOnly(g.vi);
             h = `<div class="fc-hz">${esc(g.hz)}</div><div class="q-opts">${it.opts.map((o, i) => `<button class="q-opt" type="button" data-opt="${i}"><kbd>${i + 1}</kbd><span>${esc(o.length > 70 ? o.slice(0, 70) + "…" : o)}</span></button>`).join("")}</div>`;
-        } else if (q === "type") h = `<div class="fc-q-vi">${vi}</div><div class="fc-q-sub">${n} chữ Hán · từ tiếng Trung là gì?</div>${form}${hint}`;
+        } else if (q === "type") h = `<div class="fc-q-vi">${vi}</div>${twf}<div class="fc-q-sub">${n} chữ Hán · từ tiếng Trung là gì?</div>${form}${hint}`;
         else if (q === "ltype") h = `<button class="say-big" type="button" data-say-word title="Nghe lại" aria-label="Nghe lại">🔊</button>
             <div class="listen-row"><button class="btn btn-sm" type="button" data-say-slow>🐢 Chậm</button><button class="btn btn-sm" type="button" data-mute>🔇 Không nghe được lúc này</button></div>${form}${hint}`;
         else {
             const gap = `<span class="gap">${"＿".repeat(Math.max(2, n))}</span>`;
             h = `<div class="fc-sent">${esc(it.ex.zh).split(esc(g.hz)).join(gap)}</div><div class="fc-q-sub">Từ bị che nghĩa là: <b>${vi}</b></div>${form}${hint}`;
         }
+        h += `<div class="fc-twinbox" id="fc-twinbox" hidden></div>`;
         $("fc-front").className = "fc-front m-q";
         $("fc-front").innerHTML = h;
         $("fc-back").hidden = true;
@@ -873,7 +968,7 @@
     function buildUndo(it) { if (it.bsel && it.bsel.length && it.bsel.length < Array.from(it.right).length) { it.bsel.pop(); renderBuild(it); } }
     function chooseOpt(it, i) {
         const v = it.opts && it.opts[i];
-        if (v !== undefined) answerActive(v === it.right, v);
+        if (v !== undefined && !(it.twinTried || []).includes(v)) answerActive(v === it.right, v);
     }
     // Mức chấm gợi ý: sai → Quên; đúng → Nhớ; đúng mà chậm hoặc dùng gợi ý → Khó.
     // Đúng/Sai dễ đoán trúng (50%) nên đúng cũng chỉ gợi ý tối đa "Khó".
@@ -881,11 +976,30 @@
         const s = session, it = curItem();
         if (!it || !it.q || s.flipped) return;
         if (it.tfTimer) { clearTimeout(it.tfTimer); it.tfTimer = null; }
+        const tw = !ok && it.q !== "tf" && it.q !== "tone" && it.q !== "pick" && (it.twinTried || []).length < 2 && twinAnswer(it.g, typed);
+        if (tw) { twinRetry(it, tw, typed); return; }
         const ms = performance.now() - s.t0, slow = ms > (Q_SLOW[it.q] || 25000);
         it.res = { ok, typed: typed || "", sugg: !ok ? 1 : slow || it.hint ? 2 : 3, why: ok && it.hint ? "có gợi ý" : ok && slow ? "hơi lâu" : "" };
+        if (ok && it.twinTried && it.twinTried.length) { it.res.sugg = Math.min(it.res.sugg, 2); it.res.why = "lần đầu nhầm sang từ cùng nghĩa"; }
         if (ok && it.q === "tf" && it.res.sugg > 2) { it.res.sugg = 2; it.res.why = "câu Đúng/Sai dễ đoán"; }
         s.ansAt = Date.now();
         flip();
+    }
+    function twinRetry(it, o, typed) {
+        it.twinTried = (it.twinTried || []).concat(o.hz, typed);
+        const box = $("fc-twinbox"), g = it.g, hz = hzOnly(g.hz);
+        const ex = it.twinEx !== undefined ? it.twinEx : exampleOfHz(hz, g), shown = !!document.querySelector("#fc-front .tw-sent");
+        const gap = `<span class="gap">${"＿".repeat(Math.max(2, hz.length))}</span>`;
+        if (box) {
+            box.innerHTML = `🤏 <b>${esc(o.hz)}</b> ${esc(o.py || "")} cũng có nghĩa “${esc(normMean(g.vi))}”, nhưng không phải từ đang hỏi. Thử lại nhé!`
+                + (ex && !shown ? `<div class="tw-sent">${esc(ex.zh).split(esc(hz)).join(gap)}</div>${ex.vi ? `<small>${esc(ex.vi)}</small>` : ""}` : "")
+                + (!ex && detailMean(hz, g) ? `<small>Nghĩa chi tiết: ${esc(detailMean(hz, g))}</small>` : "");
+            box.hidden = false;
+        }
+        document.querySelectorAll("#fc-front [data-opt]").forEach(b => { if (it.twinTried.includes(it.opts[+b.dataset.opt])) { b.disabled = true; b.classList.add("q-twin"); } });
+        if (it.q === "build") { it.bsel = []; renderBuild(it); }
+        const inp = $("q-in");
+        if (inp) { inp.value = ""; inp.focus({ preventScroll: true }); }
     }
     function showActiveRes(it) {
         const box = $("fc-res"), r = it && it.res;
@@ -947,6 +1061,7 @@
     }
     function newSession(groups, practice, remainAfter, sents) {
         hardMap = new Map(collectHard().map(g => [g.key, g.forgot]));
+        LEARNED = null;
         sents = sents || [];
         session = {
             queue: mixQueue(groups, sents),
@@ -1014,7 +1129,7 @@
     function frontHTML(g, mode) {
         if (mode === "vi") {
             const n = Array.from(g.hz).filter(ch => HAN.test(ch)).length;
-            return `<div class="fc-q-vi">${esc(meaningOnly(g.vi))}</div>
+            return `<div class="fc-q-vi">${esc(meaningOnly(g.vi))}</div>${twinFrontHTML(g)}
                 <div class="fc-q-sub">${n} chữ Hán · nhớ chữ và pinyin rồi lật thẻ</div>
                 <button class="btn btn-sm hint-btn" type="button" data-hint>💡 Gợi ý</button>
                 <div class="fc-hintbox" id="fc-hintbox" hidden></div>`;
@@ -1108,6 +1223,9 @@
         $("fc-py").textContent = g.py || "";
         $("fc-hv").textContent = g.hv ? g.hv.toUpperCase() : "";
         $("fc-vi").textContent = g.vi || "";
+        const twb = twinBackHTML(g);
+        $("fc-twins").innerHTML = twb;
+        $("fc-twins").hidden = !twb;
         // emoji · ảnh · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js)
         $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
         const ex = it.ex || (it.ex = pickExample(g));
@@ -2014,5 +2132,5 @@
     show("home");
     // test tự động có thể dùng
     window.__HN = { collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
-        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome };
+        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice };
 })();

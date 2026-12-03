@@ -113,7 +113,7 @@ html.ha-lock{overflow:hidden}
 .ha-opt-row{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:16px;font-size:14px}.ha-opt-row select{font:inherit;padding:6px 8px;border-radius:8px;border:1px solid var(--ui-border,#e2e8f0);background:var(--ui-surface,#fff);color:inherit}
 .ha-hz{font-family:var(--ui-font-cn,serif);font-size:clamp(46px,11vw,72px);font-weight:700;line-height:1.2;text-align:center;overflow-wrap:anywhere}
 .ha-py{color:var(--ui-pinyin,#0369a1);font-size:21px;font-weight:500;text-align:center}
-.ha-hv{color:var(--ui-muted,#64748b);font-size:14px;text-align:center}.ha-vi{font-size:20px;font-weight:600;text-align:center;margin:10px 0 4px}
+.ha-hv{color:var(--ui-muted,#64748b);font-size:14px;text-align:center}.ha-vi{font-size:20px;font-weight:600;text-align:center;margin:10px 0 4px}.ha-twin{max-width:520px;margin:6px auto 0;font-size:13px;font-weight:600;text-align:center;color:var(--ui-warning,#b45309)}.ha-twin .hz-s{font-family:"Noto Serif SC",serif;font-size:19px;font-weight:400;color:var(--ui-text,inherit);margin-top:4px}.ha-twin small{display:block;font-weight:400;font-style:italic;color:var(--ui-muted,#64748b)}.ha-gap{color:var(--ui-primary,#2563eb)}
 .ha-ex{font-family:var(--ui-font-cn,serif);font-size:20px;line-height:1.65;margin-top:12px;text-align:center}.ha-ex mark,.ha-box mark,.ha-fb mark{background:var(--ui-highlight,#fde68a);color:inherit;border-radius:4px;padding:0 2px}
 .ha-box{text-align:left;background:var(--ui-bg,#f8fafc);border:1px solid var(--ui-border,#e2e8f0);border-radius:12px;padding:12px 14px;margin-top:14px}.ha-box .z{font-family:var(--ui-font-cn,serif);font-size:19px}.ha-box small{color:var(--ui-text-2,#475569);display:block;margin-top:4px}
 .ha-say{border:0;border-radius:50%;width:34px;height:34px;background:var(--ui-primary-soft,#eef2ff);vertical-align:middle}
@@ -195,9 +195,28 @@ html.ha-lock{overflow:hidden}
     }
 
     // ---------------------------------------------------------------- Đáp án nhiễu
+    // Từ cùng nghĩa tiếng Việt (哎 / 唉 đều là "thán từ"): không làm phương án nhiễu của nhau, gõ nhầm sang thì được thử lại
+    const vSenses = vi => new Set(String(vi || "").toLowerCase().replace(/\(.*?\)|（.*?）/g, "").split(/[,;，；/·]/).map(s => s.trim()).filter(Boolean));
+    const vKey = vi => String(vi || "").toLowerCase().replace(/\(.*?\)|（.*?）/g, "").replace(/\s+/g, " ").trim();
+    function senseClash(a, b) { const s = vSenses(a); for (const x of vSenses(b)) if (s.has(x)) return true; return false; }
+    function twinsOf(w) {
+        const k = vKey(w.vi), hz = han(w.hz), out = [], seen = new Set([hz]);
+        if (!k) return out;
+        const add = (h, py, vi) => { h = han(h); if (h && !seen.has(h) && (vKey(vi) === k || vSenses(vi).has(k))) { seen.add(h); out.push({ hz: h, py: py || "", vi }); } };
+        A.words.concat(A.pool || []).forEach(x => add(x.hz, x.py, x.vi));
+        const D = window.HOC_DICT && window.HOC_DICT.w;
+        if (D) for (const h in D) add(h, D[h][0], D[h][2]);
+        return out;
+    }
+    function twinNote(w) {
+        const tw = twinsOf(w).filter(x => A.words.some(y => han(y.hz) === x.hz) || (A.pool || []).some(y => han(y.hz) === x.hz));
+        if (!tw.length) return "";
+        const h = han(w.hz), ex = w.ex && w.ex.indexOf(h) >= 0 ? esc(w.ex).split(esc(h)).join(`<span class="ha-gap">${"＿".repeat(h.length)}</span>`) : "";
+        return `<div class="ha-twin">👯 “${esc(vKey(w.vi))}” có nhiều từ · nhớ từ dùng trong câu này${ex ? `<div class="hz-s">${ex}</div>${w.exvi ? `<small>${esc(w.exvi)}</small>` : ""}` : ""}</div>`;
+    }
     function distract(w, key) {
         const seen = new Set([w[key]]), out = [];
-        const take = list => shuffle(list).forEach(x => { if (out.length < 3 && x[key] && x.hz !== w.hz && !seen.has(x[key])) { seen.add(x[key]); out.push(x); } });
+        const take = list => shuffle(list).forEach(x => { if (out.length < 3 && x[key] && x.hz !== w.hz && !seen.has(x[key]) && !senseClash(x.vi, w.vi)) { seen.add(x[key]); out.push(x); } });
         const n = han(w.hz).length, all = A.words.concat(A.pool || []);
         take(all.filter(x => han(x.hz).length === n));
         if (out.length < 3) take(all);
@@ -411,10 +430,10 @@ html.ha-lock{overflow:hidden}
         const a = A, r = a.rc;
         if (!r.queue.length) { a.rc = null; r.cfg.onDone(r.res); return; }
         const it = r.queue[0], w = it.w, typing = settings().recall !== "self";
-        r.cfg.progress(r.n); r.open = true; r.hint = 0; r.shown = false;
+        r.cfg.progress(r.n); r.open = true; r.hint = 0; r.shown = false; r.twin = false;
         html(`<div class="ha-tag">${r.cfg.tag}${it.retry ? " · <em>hỏi lại</em>" : ""} · còn ${r.queue.length}</div><div class="ha-card" id="ha-rc">
             <div class="ha-c ha-muted">${it.ask === "listen" ? "Nghe rồi nhớ ra từ" : "Từ tiếng Trung là gì?"}</div>
-            <div class="ha-c" style="padding:16px 0 12px">${it.ask === "listen" ? `<button type="button" class="ha-listen" data-say="${esc(w.hz)}">🔊</button><div class="ha-muted">Bấm để nghe lại</div><button type="button" class="ha-link" data-rc="mute">🔇 Không nghe được lúc này</button>` : `<div class="ha-vi">${esc(w.vi)}</div>`}<div class="ha-muted" id="ha-hint"></div></div>
+            <div class="ha-c" style="padding:16px 0 12px">${it.ask === "listen" ? `<button type="button" class="ha-listen" data-say="${esc(w.hz)}">🔊</button><div class="ha-muted">Bấm để nghe lại</div><button type="button" class="ha-link" data-rc="mute">🔇 Không nghe được lúc này</button>` : `<div class="ha-vi">${esc(w.vi)}</div>${twinNote(w)}`}<div class="ha-muted" id="ha-hint"></div></div>
             ${typing ? `<form class="ha-form" id="ha-form"><input id="ha-in" lang="zh-CN" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chữ Hán hoặc pinyin" aria-label="Gõ chữ Hán hoặc pinyin không dấu"><button class="ha-btn pri">Kiểm tra</button></form>`
                 : `<div class="ha-row"><button type="button" class="ha-btn pri lg" data-rc="show">Xem đáp án</button></div>`}
             <div class="ha-row"><button type="button" class="ha-btn" data-rc="hint">💡 Gợi ý</button><button type="button" class="ha-btn" data-rc="dk">Không nhớ</button></div>
@@ -425,7 +444,19 @@ html.ha-lock{overflow:hidden}
             inp.focus({ preventScroll: true });
             // Enter đang chọn chữ trong bộ gõ thì không nộp bài
             inp.addEventListener("keydown", e => { if (e.key === "Enter" && (e.isComposing || e.keyCode === 229)) e.preventDefault(); });
-            el("ha-form").onsubmit = e => { e.preventDefault(); const v = inp.value.trim(); if (r.open && v) answerRecall(match(w, v), v); };
+            el("ha-form").onsubmit = e => {
+                e.preventDefault();
+                const v = inp.value.trim();
+                if (!r.open || !v) return;
+                const ok = match(w, v), tw = !ok && !r.twin && twinsOf(w).find(x => match(x, v));
+                if (tw) {          // gõ một từ cùng nghĩa khác: không tính sai, cho thử lại
+                    r.twin = true;
+                    el("ha-hint").innerHTML = `🤏 <b>${esc(tw.hz)}</b> ${esc(tw.py)} cũng có nghĩa “${esc(vKey(w.vi))}”, nhưng không phải từ đang hỏi. Thử lại nhé!`;
+                    inp.value = ""; inp.focus({ preventScroll: true });
+                    return;
+                }
+                answerRecall(ok, v);
+            };
         }
         onClick(e => {
             if (e.target.closest('[data-go="next"]')) { recallNext(); return; }

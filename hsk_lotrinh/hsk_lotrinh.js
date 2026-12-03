@@ -931,11 +931,11 @@
         if (!r.queue.length) { s.rc = null; r.cfg.onDone(r.res); return; }
         const it = r.queue[0], w = it.w, typing = S.settings.recall !== "self";
         r.cfg.progress(r.n);
-        r.open = true; r.hint = 0;
+        r.open = true; r.hint = 0; r.twin = false;
         body().innerHTML = `<div class="step-tag">${r.cfg.tag}${it.retry ? " · <em>hỏi lại</em>" : ""} · còn ${r.queue.length}</div>
             <div class="quiz ac-recall">
                 <div class="q-type">${it.ask === "listen" ? "Nghe rồi nhớ ra từ" : "Từ tiếng Trung là gì?"}</div>
-                <div class="q-prompt">${it.ask === "listen" ? `<button class="listen-btn" type="button" data-say="${esc(w.clean)}">🔊</button><div class="q-sub">Bấm để nghe lại</div><button class="pl-link" type="button" data-rc="mute">🔇 Không nghe được lúc này</button>` : `<div class="q-vi">${esc(w.vi)}</div>`}<div class="q-sub" id="rc-hint"></div></div>
+                <div class="q-prompt">${it.ask === "listen" ? `<button class="listen-btn" type="button" data-say="${esc(w.clean)}">🔊</button><div class="q-sub">Bấm để nghe lại</div><button class="pl-link" type="button" data-rc="mute">🔇 Không nghe được lúc này</button>` : `<div class="q-vi">${esc(w.vi)}</div>${twinNoteHTML(w)}`}<div class="q-sub" id="rc-hint"></div></div>
                 ${typing
                     ? `<form class="rc-form" id="rc-form"><input class="input" id="rc-in" lang="zh-CN" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Chữ Hán hoặc pinyin" aria-label="Gõ chữ Hán hoặc pinyin không dấu"><button class="btn btn-primary">Kiểm tra</button></form>`
                     : `<div class="btn-row center"><button class="btn btn-primary btn-lg" type="button" data-rc="show">Xem đáp án</button></div>`}
@@ -951,7 +951,15 @@
             $("rc-form").onsubmit = e => {
                 e.preventDefault();
                 const v = inp.value.trim();
-                if (r.open && v) answerRecall(recallMatch(w, v), v);
+                if (!r.open || !v) return;
+                const ok = recallMatch(w, v), tw = !ok && !r.twin && twinsOf(w).find(x => recallMatch(x, v));
+                if (tw) {          // gõ một từ cùng nghĩa khác: không tính sai, cho thử lại
+                    r.twin = true;
+                    $("rc-hint").innerHTML = `🤏 <b>${esc(tw.clean)}</b> ${esc(tw.py)} cũng có nghĩa “${esc(vKey(w.vi))}”, nhưng không phải từ đang hỏi. Thử lại nhé!`;
+                    inp.value = ""; inp.focus({ preventScroll: true });
+                    return;
+                }
+                answerRecall(ok, v);
             };
         }
         body().onclick = e => {
@@ -1336,10 +1344,34 @@
     }
 
     // ---------- Bộ sinh câu hỏi
+    // ---------- Từ cùng nghĩa tiếng Việt (哎 / 唉 đều là "thán từ"): không làm phương án nhiễu của nhau,
+    // gõ nhầm sang từ cùng nghĩa thì được thử lại (hom_nay.js có bản đầy đủ hơn: twinsOf)
+    const vSenses = vi => new Set(String(vi || "").toLowerCase().replace(/\(.*?\)|（.*?）/g, "").split(/[,;，；/·]/).map(s => s.trim()).filter(Boolean));
+    const vKey = vi => String(vi || "").toLowerCase().replace(/\(.*?\)|（.*?）/g, "").replace(/\s+/g, " ").trim();
+    function senseClash(a, b) { const s = vSenses(a); for (const x of vSenses(b)) if (s.has(x)) return true; return false; }
+    let TWIN_IDX = null;
+    function twinsOf(w) {          // các từ HSK khác có nghĩa trùng đúng nghĩa của w
+        if (!TWIN_IDX) {
+            TWIN_IDX = new Map();
+            WORDS.forEach(x => new Set([vKey(x.vi)].concat(Array.from(vSenses(x.vi)))).forEach(k => {
+                if (!k) return;
+                let a = TWIN_IDX.get(k); if (!a) TWIN_IDX.set(k, a = []);
+                if (!a.some(y => y.clean === x.clean)) a.push(x);
+            }));
+        }
+        return (TWIN_IDX.get(vKey(w.vi)) || []).filter(x => x.clean !== w.clean);
+    }
+    // Dòng phân biệt dưới nghĩa khi nghĩa đó có nhiều từ: câu ví dụ che từ
+    function twinNoteHTML(w) {
+        const tw = twinsOf(w);
+        if (!tw.length) return "";
+        const ex = w.ex && w.ex.indexOf(w.clean) >= 0 ? esc(w.ex).split(esc(w.clean)).join(`<span class="blank">${"＿".repeat(w.clean.length)}</span>`) : "";
+        return `<div class="q-twin">👯 “${esc(vKey(w.vi))}” có ${tw.length + 1} từ · nhớ từ dùng trong câu này${ex ? `<div class="q-cloze sm">${ex}</div>${w.exvi ? `<small>${esc(w.exvi)}</small>` : ""}` : ""}</div>`;
+    }
     function pickDistractors(w, n, pool, key) {
         const seen = new Set([w[key]]);
         const out = [];
-        const tryPool = p => { for (const x of shuffle(p)) { if (out.length >= n) break; if (!seen.has(x[key]) && x.clean !== w.clean) { seen.add(x[key]); out.push(x); } } };
+        const tryPool = p => { for (const x of shuffle(p)) { if (out.length >= n) break; if (!seen.has(x[key]) && x.clean !== w.clean && !senseClash(x.vi, w.vi)) { seen.add(x[key]); out.push(x); } } };
         // ưu tiên từ cùng độ dài chữ Hán, cùng cấp để câu hỏi khó hơn
         tryPool(pool.filter(x => x.clean.length === w.clean.length));
         if (out.length < n) tryPool(pool);
@@ -1380,7 +1412,7 @@
         const q = { w, type, opts, answer: opts.indexOf(w) };
         if (type === "meaning") { q.prompt = `<div class="q-hz" data-say="${esc(w.clean)}">${esc(w.hz)}</div><div class="q-sub">${esc(w.py)}</div>`; q.label = o => esc(o.vi); }
         if (type === "pinyin") { q.prompt = `<div class="q-hz">${esc(w.hz)}</div>`; q.label = o => esc(o.py); }
-        if (type === "hanzi") { q.prompt = `<div class="q-vi">${esc(w.vi)}</div>`; q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`; }
+        if (type === "hanzi") { q.prompt = `<div class="q-vi">${esc(w.vi)}</div>${twinNoteHTML(w)}`; q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`; }
         if (type === "listen") { q.prompt = `<button class="listen-btn" data-say="${esc(w.clean)}">🔊</button><div class="q-sub">Bấm để nghe lại</div>`; q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`; q.say = w.clean; }
         if (type === "cloze") {
             const blank = esc(w.ex).split(esc(w.clean)).join(`<span class="blank">${"＿".repeat(w.clean.length)}</span>`);

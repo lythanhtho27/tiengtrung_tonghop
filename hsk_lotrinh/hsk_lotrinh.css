@@ -662,3 +662,8 @@ kbd {
 .ac-audio { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px 20px; margin-top: 14px; font-size: 14px; }
 .ac-audio label { display: inline-flex; align-items: center; gap: 6px; min-height: 36px; cursor: pointer; }
 .ac-audio input { accent-color: var(--primary); width: 17px; height: 17px; }
+
+/* Nghĩa có nhiều từ (哎 / 唉 đều là "thán từ"): dòng phân biệt dưới nghĩa */
+.q-twin { margin: 6px auto 0; max-width: 520px; font-size: 13px; color: var(--ui-warning); font-weight: 600; text-align: center; }
+.q-twin .q-cloze.sm { font-size: 19px; color: var(--ui-text); font-weight: 400; margin-top: 4px; }
+.q-twin small { display: block; color: var(--ui-muted); font-weight: 400; font-style: italic; }

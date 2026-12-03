@@ -311,6 +311,26 @@ select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--ui-bord
 .rate.sugg.r1 { background: var(--bad-soft); color: var(--bad); } .rate.sugg.r2 { background: var(--warn-soft); color: var(--warn); }
 .rate.sugg.r3 { background: var(--ok-soft); color: var(--ok); } .rate.sugg.r4 { background: var(--ui-primary-soft); color: var(--primary); }
 /* Các dạng chọn (settings.answer = "choose") */
+.fc-twin { display: flex; flex-direction: column; align-items: center; gap: 4px; max-width: 540px; margin: 2px auto 0; }
+.fc-twin .tw-note { font-size: 12.5px; color: var(--ui-warning, #b7791f); font-weight: 600; text-align: center; }
+.fc-twin .tw-det { color: var(--text, inherit); text-align: center; font-size: 14px; }
+.tw-sent { font-family: "Noto Serif SC", serif; font-size: 20px; text-align: center; line-height: 1.6; }
+.fc-twinbox { border-radius: 12px; padding: 8px 12px; background: var(--ui-warning-soft, rgba(214,158,46,.14)); color: var(--text, inherit); font-size: 14px; text-align: center; max-width: 540px; margin: 8px auto 0; }
+.fc-twinbox[hidden] { display: none; }
+.fc-twinbox small { display: block; color: var(--muted); }
+.q-opt.q-twin { opacity: .45; text-decoration: line-through; cursor: not-allowed; }
+.fc-twins { margin: 8px 0; padding: 10px 12px; border-radius: 12px; background: var(--ui-warning-soft, rgba(214,158,46,.12)); text-align: left; }
+.fc-twins[hidden] { display: none; }
+.fc-twins .tw-head { font-weight: 700; font-size: 13.5px; margin-bottom: 4px; }
+.fc-twins ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.fc-twins li { padding-left: 8px; border-left: 3px solid var(--line, #ddd); }
+.fc-twins li.me { border-left-color: var(--ui-primary, #3b82f6); }
+.fc-twins .tw-hz { font-family: "Noto Serif SC", serif; font-size: 20px; }
+.fc-twins .tw-py { color: var(--ui-pinyin, var(--muted)); }
+.fc-twins .tw-m { font-size: 13.5px; }
+.fc-twins .tw-ex { font-family: "Noto Serif SC", serif; font-size: 15px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.fc-twins .tw-ex small { flex-basis: 100%; font-family: inherit; color: var(--muted); font-size: 12.5px; }
+.fc-twins .tw-ex .say { width: 26px; height: 26px; font-size: 13px; }
 .fc-q-ctx { color: var(--muted); font-style: italic; text-align: center; max-width: 520px; line-height: 1.5; }
 .q-opts.q-hz .q-opt span { font-family: var(--cn); font-size: 24px; }
 .q-opts.q-py .q-opt span { color: var(--ui-pinyin); font-size: 19px; font-weight: 600; }
