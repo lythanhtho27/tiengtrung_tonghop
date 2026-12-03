@@ -75,7 +75,7 @@
     // (chép nguyên văn, mỗi trang giữ một bản riêng — sửa ở trang gốc thì nhớ sửa ở đây)
 
     // hsk_lotrinh/hsk_lotrinh.js: schedule() — boya_learning.js dùng bản giống hệt
-    function scheduleHsk(c, rating) {
+    function scheduleHsk(c, rating, preview) {
         const n = Object.assign({}, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -87,14 +87,16 @@
         if (rating === 2) { iv = Math.max(1, Math.round(c.iv * 1.2)); n.ef = Math.max(1.3, n.ef - 0.15); }
         else if (rating === 3) { iv = c.iv < 1 ? 1 : (c.reps <= 1 ? Math.max(3, c.iv + 1) : Math.round(c.iv * c.ef)); }
         else { iv = c.iv < 1 ? 3 : Math.round(Math.max(4, c.iv * c.ef * 1.3)); n.ef = n.ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (c.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (c.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
     // boya_learning/boya_learning.js: schedule() (chép từ hsk_lotrinh)
     const scheduleBoya = scheduleHsk;
     // tuvung/tuvung.js: schedule() (RELEARN_MS = 10 phút)
-    function scheduleTv(c, rating) {
+    function scheduleTv(c, rating, preview) {
         const n = Object.assign({}, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -106,7 +108,9 @@
         if (rating === 2) { iv = Math.max(1, Math.round(c.iv * 1.2)); n.ef = Math.max(1.3, n.ef - 0.15); }
         else if (rating === 3) { iv = c.iv < 1 ? 1 : (c.reps <= 1 ? Math.max(3, c.iv + 1) : Math.round(c.iv * c.ef)); }
         else { iv = c.iv < 1 ? 3 : Math.round(Math.max(4, c.iv * c.ef * 1.3)); n.ef = n.ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (c.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (c.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
@@ -121,7 +125,7 @@
         }
     }
     // word_learning/word_learning.js: scheduleCard()
-    function scheduleWl(c, rating) {
+    function scheduleWl(c, rating, preview) {
         const n = Object.assign({}, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -135,14 +139,16 @@
         if (rating === 2) { iv = Math.max(1, Math.round(civ * 1.2)); n.ef = Math.max(1.3, ef - 0.15); }
         else if (rating === 3) { iv = civ < 1 ? 1 : ((c.reps || 0) <= 1 ? Math.max(3, civ + 1) : Math.round(civ * ef)); }
         else { iv = civ < 1 ? 3 : Math.round(Math.max(4, civ * ef * 1.3)); n.ef = ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (c.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (c.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
     // shared/mywords.js: HocMyWords.schedule()
-    function scheduleMy(c, rating) {
-        if (window.HocMyWords) return HocMyWords.schedule(c, rating);
-        return scheduleHsk(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, c), rating);
+    function scheduleMy(c, rating, preview) {
+        if (window.HocMyWords) return HocMyWords.schedule(c, rating, preview);
+        return scheduleHsk(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, c), rating, preview);
     }
     // Trung bình trượt thời gian nhận diện (giống updateRT() của hsk_lotrinh / tuvung / word_learning)
     function rtMix(c, ms, ok) {
@@ -381,7 +387,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3 }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -584,16 +590,41 @@
     //     ≥ 14: chọn từ điền vào câu truyện / ghép chữ / nghe chọn từ / Đúng–Sai nhanh
     //   settings.answer = "type" (cách cũ): iv < 3 chọn nghĩa · 3–13 gõ từ (1/4 là nghe) · ≥ 14 điền vào câu, gõ từ, nghe, đôi lúc chọn nghĩa
     const QMODES = { pick: "Chọn nghĩa", type: "Nhớ ra từ", ltype: "Nghe ra từ", cloze: "Điền vào câu",
-        mchz: "Chọn từ", build: "Ghép chữ", tone: "Thanh điệu", lchz: "Nghe chọn từ", mcloze: "Chọn từ điền câu", tf: "Đúng hay sai" };
-    const CHOICE_Q = new Set(["pick", "mchz", "tone", "lchz", "mcloze"]);     // trả lời bằng 4 phương án (phím 1–4)
+        mchz: "Chọn từ", build: "Ghép chữ", tone: "Thanh điệu", lchz: "Nghe chọn từ", mcloze: "Chọn từ điền câu", colloc: "Chọn từ đi cặp", tf: "Đúng hay sai" };
+    const CHOICE_Q = new Set(["pick", "mchz", "tone", "lchz", "mcloze", "colloc"]);     // trả lời bằng 4 phương án (phím 1–4)
     const TYPED_Q = new Set(["type", "ltype", "cloze"]);                       // gõ chữ Hán / pinyin
-    const Q_SLOW = { pick: 7000, mchz: 8000, tone: 8000, lchz: 8000, mcloze: 10000, build: 15000, tf: 4000 };
+    const Q_SLOW = { pick: 7000, mchz: 8000, tone: 8000, lchz: 8000, mcloze: 10000, colloc: 9000, build: 15000, tf: 4000 };
     function activeOn() { return S.settings.review !== "flip" && !!window.HocActive; }
+    let HSK_LV_MAP = null;
+    function hskLvOfGroup(g) {
+        for (const c of (g.cards || [])) {
+            if (c.src === "hsk") { const n = parseInt(c.id, 10); if (n) return n; }
+        }
+        if (!HSK_LV_MAP) {
+            HSK_LV_MAP = new Map();
+            Object.keys(LT.words || {}).forEach(id => {
+                const m = /^([1-6])-/.exec(id);
+                if (!m) return;
+                const hz = cleanHz(LT.words[id][0]);
+                const lv = +m[1];
+                if (!HSK_LV_MAP.has(hz) || HSK_LV_MAP.get(hz) > lv) HSK_LV_MAP.set(hz, lv);
+            });
+        }
+        return HSK_LV_MAP.get(cleanHz(g.hz)) || 0;
+    }
     function pickActive(it) {
         const g = it.g, vi = meaningOnly(g.vi);
         if (!vi) return "";
         const iv = Math.max.apply(null, g.cards.map(c => (c.card && c.card.iv) || 0)), reps = Math.max.apply(null, g.cards.map(c => (c.card && c.card.reps) || 0));
         const listen = "speechSynthesis" in window && HocActive.audio().listen, x = Math.random();
+        const lv = hskLvOfGroup(g);
+        if (S.settings.freqTier !== false && window.HocExtra && HocExtra.isRareWord(g.hz, lv)) {
+            it.rare = true;
+            if (iv < 3 || reps <= 1 || it.again) return "pick";
+            const off = new Set(S.settings.qtOff || []);
+            if (S.settings.answer !== "type" && !off.has("tf") && Math.random() < 0.4 && prepChoice(it, "tf")) return "tf";
+            return "pick";
+        }
         if (iv < 3 || reps <= 1 || it.again) return "pick";
         if (S.settings.answer === "type") {
             if (iv < 14) return listen && x < 0.25 ? "ltype" : "type";
@@ -607,10 +638,11 @@
         if (iv < 14) bag.push(["mchz", 4], ["build", 3], ["tone", 3]);
         else {
             it.ex = pickExample(g);
-            if (it.ex && it.ex.zh.indexOf(g.hz) >= 0) bag.push(["mcloze", 35]);
-            bag.push(["build", 25]);
-            if (listen) bag.push(["lchz", 25]);
-            bag.push(["tf", 15]);
+            if (it.ex && it.ex.zh.indexOf(g.hz) >= 0) bag.push(["mcloze", 30]);
+            bag.push(["colloc", 20]);
+            bag.push(["build", 20]);
+            if (listen) bag.push(["lchz", 20]);
+            bag.push(["tf", 10]);
         }
         bag = bag.filter(b => !off.has(b[0]));             // dạng người học đã tắt (settings.qtOff)
         if (!bag.length) return "pick";
@@ -626,7 +658,7 @@
     // Các dạng chọn bật/tắt được (settings.qtOff = danh sách dạng đã tắt)
     const QT_LIST = [
         ["mchz", "Nghĩa → chọn chữ Hán", "3–13 ngày"], ["build", "Ghép chữ", "3 ngày trở lên"], ["tone", "Chọn thanh điệu (pinyin)", "3–13 ngày"],
-        ["mcloze", "Chọn từ điền vào câu truyện", "từ 14 ngày"], ["lchz", "Nghe → chọn từ", "từ 14 ngày, cần bật 🎧"], ["tf", "Đúng / Sai nhanh (6 giây)", "từ 14 ngày"],
+        ["mcloze", "Chọn từ điền vào câu truyện", "từ 14 ngày"], ["colloc", "Chọn từ đi cặp (collocation)", "từ 14 ngày"], ["lchz", "Nghe → chọn từ", "từ 14 ngày, cần bật 🎧"], ["tf", "Đúng / Sai nhanh (6 giây)", "từ 14 ngày"],
     ];
     function renderQt() {
         const off = new Set(S.settings.qtOff || []);
@@ -837,6 +869,15 @@
             it.opts = shuffled([hz].concat(d.map(o => o.hz)));
             return true;
         }
+        if (q === "colloc") {
+            if (!window.HocExtra) return false;
+            const cq = HocExtra.collocQuestion(hz, wordPool());
+            if (!cq) return false;
+            it.colloc = cq;
+            it.right = cq.right;
+            it.opts = cq.opts;
+            return true;
+        }
         if (q === "tone") {
             const t = toneOptions(g);
             if (!t) return false;
@@ -899,6 +940,10 @@
         else if (q === "mcloze") {
             const gap = `<span class="gap">${"＿".repeat(Math.max(2, n))}</span>`;
             h = `<div class="fc-sent">${esc(it.ex.zh).split(esc(g.hz)).join(gap)}</div>${it.ex.vi ? `<div class="fc-q-ctx">${esc(it.ex.vi)}</div>` : ""}${optsHTML("q-hz")}${hint}`;
+        } else if (q === "colloc" && it.colloc) {
+            const gap = `<span class="gap">${"＿".repeat(Math.max(2, n))}</span>`;
+            const ph = esc(it.colloc.prompt).replace(/＿+/g, gap);
+            h = `<div class="fc-sent">${ph}</div><div class="fc-q-ctx">Nghĩa của từ thiếu: <b>${vi}</b></div><div class="fc-q-sub">Chọn từ ghép thành cụm tự nhiên</div>${optsHTML("q-hz")}${hint}`;
         } else if (q === "build") {
             h = `<div class="fc-q-vi">${vi}</div>${ctx}<div class="fc-q-sub">Bấm các chữ theo đúng thứ tự để ghép thành từ</div>
                 <div class="b-slots" id="b-slots"></div><div class="b-tiles" id="b-tiles"></div>
@@ -978,6 +1023,10 @@
         if (it.tfTimer) { clearTimeout(it.tfTimer); it.tfTimer = null; }
         const tw = !ok && it.q !== "tf" && it.q !== "tone" && it.q !== "pick" && (it.twinTried || []).length < 2 && twinAnswer(it.g, typed);
         if (tw) { twinRetry(it, tw, typed); return; }
+        if (!ok && typed && window.HocSRS) {
+            const whz = hzOnly(typed), thz = hzOnly(it.g.hz);
+            if (whz && whz !== thz) HocSRS.recordConfusion(thz, whz);
+        }
         const ms = performance.now() - s.t0, slow = ms > (Q_SLOW[it.q] || 25000);
         it.res = { ok, typed: typed || "", sugg: !ok ? 1 : slow || it.hint ? 2 : 3, why: ok && it.hint ? "có gợi ý" : ok && slow ? "hơi lâu" : "" };
         if (ok && it.twinTried && it.twinTried.length) { it.res.sugg = Math.min(it.res.sugg, 2); it.res.why = "lần đầu nhầm sang từ cùng nghĩa"; }
@@ -1051,21 +1100,28 @@
                 .sort((a, b) => (a.card.due || 0) - (b.card.due || 0));
         } catch (e) { console.warn("Không đọc được Câu của tôi", e); return []; }
     }
-    // Trộn thẻ câu vào giữa thẻ từ (rải đều) để phiên không dồn câu về cuối
-    function mixQueue(groups, sents) {
+    // Trộn thẻ câu + ngữ pháp vào giữa thẻ từ (rải đều) để phiên không dồn về cuối
+    function mixQueue(groups, sents, grams) {
         const q = groups.map(g => ({ g, again: false }));
-        if (!sents.length) return q;
-        const step = Math.max(1, Math.floor((q.length + sents.length) / sents.length));
-        sents.forEach((e, i) => q.splice(Math.min(q.length, i * step + Math.floor(step / 2)), 0, { sent: e, again: false }));
+        const extras = (sents || []).map(e => ({ sent: e, again: false }))
+            .concat((grams || []).map(gr => ({ gram: gr, again: false })));
+        if (!extras.length) return q;
+        const step = Math.max(1, Math.floor((q.length + extras.length) / extras.length));
+        extras.forEach((it, i) => q.splice(Math.min(q.length, i * step + Math.floor(step / 2)), 0, it));
         return q;
     }
-    function newSession(groups, practice, remainAfter, sents) {
+    function gramDueList() {
+        if (S.settings.grammar === false || !window.HocSRS || !window.HOC_EXTRA || !HOC_EXTRA.grammar) return [];
+        try { return HocSRS.grammarDue(HOC_EXTRA.grammar, 3); } catch (e) { return []; }
+    }
+    function newSession(groups, practice, remainAfter, sents, grams) {
         hardMap = new Map(collectHard().map(g => [g.key, g.forgot]));
         LEARNED = null;
         sents = sents || [];
+        grams = grams || [];
         session = {
-            queue: mixQueue(groups, sents),
-            total: groups.length + sents.length, done: 0, rated: 0,
+            queue: mixQueue(groups, sents, grams),
+            total: groups.length + sents.length + grams.length, done: 0, rated: 0,
             stats: { 1: 0, 2: 0, 3: 0, 4: 0 },
             remainAfter: remainAfter || 0,
             practice: !!practice,
@@ -1082,22 +1138,42 @@
     function startReview() {
         const all = collectDue();
         const sAll = sentDue();
-        if (!all.length && !sAll.length) { toast("Không còn thẻ nào đến hạn. Tuyệt vời!"); renderHome(); return; }
+        const gAll = gramDueList();
+        if (!all.length && !sAll.length && !gAll.length) { toast("Không còn thẻ nào đến hạn. Tuyệt vời!"); renderHome(); return; }
         const limit = +S.settings.limit || 0;
-        let groups = all, sents = sAll;
-        if (limit && all.length + sAll.length > limit) {
-            // câu chiếm tối đa ~30% phiên, phần còn thừa của bên này nhường cho bên kia
-            let ns = Math.min(sAll.length, Math.max(1, Math.round(limit * 0.3)));
-            let nw = Math.min(all.length, limit - ns);
-            ns = Math.min(sAll.length, limit - nw);
+        let groups = all, sents = sAll, grams = gAll;
+        if (limit && all.length + sAll.length + gAll.length > limit) {
+            const avail = Math.max(0, limit - grams.length);
+            let ns = Math.min(sAll.length, Math.max(sAll.length ? 1 : 0, Math.round(avail * 0.3)));
+            let nw = Math.min(all.length, avail - ns);
+            ns = Math.min(sAll.length, avail - nw);
             groups = all.slice(0, nw); sents = sAll.slice(0, ns);
         }
-        newSession(groups, false, all.length + sAll.length - groups.length - sents.length, sents);
+        newSession(groups, false, all.length + sAll.length + gAll.length - groups.length - sents.length - grams.length, sents, grams);
     }
     // Luyện riêng từ cứng đầu: bất kể hạn, không ghi vào lịch SRS
     function startPractice() {
         const groups = collectHard();
         if (!groups.length) { toast("Chưa có từ cứng đầu nào."); return; }
+        newSession(groups, true, 0);
+    }
+    function startConfusePractice() {
+        if (!window.HocSRS) return;
+        const pairs = HocSRS.allConfused(2);
+        if (!pairs.length) { toast("Chưa có cặp hay nhầm nào."); return; }
+        const wanted = new Set();
+        pairs.forEach(p => { wanted.add(p.a); wanted.add(p.b); });
+        const all = gatherGroups(Infinity);
+        const byHz = new Map(all.map(g => [hzOnly(g.hz), g]));
+        const groups = [];
+        wanted.forEach(hz => {
+            if (byHz.has(hz)) groups.push(byHz.get(hz));
+            else {
+                const di = dictInfo(hz);
+                if (di.vi) groups.push({ key: hz, hz, cards: [{ src: "my", id: hz, card: { ef: 2.5, iv: 0, reps: 0, lapses: 0 } }], info: {}, py: di.py, vi: di.vi, hv: di.hv, forgot: 0 });
+            }
+        });
+        if (!groups.length) return;
         newSession(groups, true, 0);
     }
     function curItem() { return session && session.queue[0]; }
@@ -1160,6 +1236,7 @@
         $("btn-flip").innerHTML = "Lật thẻ <kbd>Space</kbd>";
         $("btn-flip").classList.add("btn-primary");
         if (it.sent) { renderSentCard(it); return; }
+        if (it.gram) { renderGramCard(it); return; }
         if (!it.mode) {
             it.q = activeOn() ? pickActive(it) : "";
             it.mode = it.q || pickMode(g);
@@ -1172,6 +1249,7 @@
         $("fc-hard").hidden = hc < HARD_MIN;
         $("fc-hard").textContent = "🧠 Cứng đầu";
         $("fc-hard").title = `Đã quên ${hc} lần`;
+        $("fc-rare").hidden = !it.rare;
         if (it.q) { renderActiveFront(it); return; }
         $("fc-front").className = "fc-front m-" + it.mode;
         $("fc-front").innerHTML = frontHTML(g, it.mode);
@@ -1210,6 +1288,21 @@
         box.hidden = false;
     }
     function uniqSrc(g) { return Array.from(new Set(g.cards.map(c => c.src))); }
+    function confuseBackHTML(g) {
+        if (!window.HocSRS) return "";
+        const thz = hzOnly(g.hz);
+        const list = HocSRS.getConfused(thz, 1);
+        if (!list.length) return "";
+        const top = list[0];
+        const di = dictInfo(top.hz);
+        const col = (hz, py, hv, vi, me) => `<div class="cf-col${me ? " me" : ""}">
+            <div><span class="cf-hz">${zizuHTML(hz)}</span><span class="cf-py">${esc(py || "")}</span></div>
+            ${hv ? `<div class="cf-hv">${esc(hv.toUpperCase())}</div>` : ""}
+            ${vi ? `<div class="cf-vi">${esc(meaningOnly(vi) || vi)}</div>` : ""}
+        </div>`;
+        return `<div class="cf-head">🔀 Bạn từng nhầm ${top.n > 1 ? top.n + " lần " : ""}với “${esc(top.hz)}” — đặt cạnh để phân biệt:</div>
+            <div class="cf-grid">${col(thz, g.py, g.hv, g.vi, true)}${col(top.hz, di.py, di.hv, di.vi, false)}</div>`;
+    }
     function flip() {
         const s = session;
         if (!s || s.flipped || !s.queue.length) return;
@@ -1217,6 +1310,7 @@
         s.ms = performance.now() - s.t0;
         const it = s.queue[0], g = it.g;
         if (it.sent) { flipSent(it); showActiveRes(it); return; }
+        if (it.gram) { flipGram(it); showActiveRes(it); return; }
         $("fc-front").className = "fc-front m-back";
         $("fc-front").innerHTML = `<div class="fc-hz">${zizuHTML(g.hz)}</div>
             <button class="say" id="fc-say" type="button" title="Nghe phát âm" aria-label="Nghe phát âm">🔊</button>`;
@@ -1226,9 +1320,14 @@
         const twb = twinBackHTML(g);
         $("fc-twins").innerHTML = twb;
         $("fc-twins").hidden = !twb;
+        const cfb = confuseBackHTML(g);
+        $("fc-confuse").innerHTML = cfb;
+        $("fc-confuse").hidden = !cfb;
+        $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz) : "";
         // emoji · ảnh · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js)
         $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
         const ex = it.ex || (it.ex = pickExample(g));
+        s.curEx = ex || null;
         if (ex) {
             const zh = esc(ex.zh).split(esc(g.hz)).join(`<mark>${esc(g.hz)}</mark>`);
             $("fc-ex").innerHTML = `<button class="say" data-say="${esc(ex.zh)}" title="Nghe câu ví dụ">🔊</button>
@@ -1249,7 +1348,7 @@
         const sched = SOURCES[main.src].schedule;
         const live = freshCard(main) || main.card;
         for (let r = 1; r <= 4; r++) $("iv-" + r).textContent = s.practice ? "luyện thêm"
-            : ivText(sched(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, live), r).iv);
+            : ivText(sched(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, live), r, true).iv);
         // đọc từ rồi đọc câu ví dụ (thẻ Nghe → nghĩa đã đọc từ ở mặt trước nên chỉ đọc câu)
         if (S.settings.speak) speakCard(it.mode === "listen" || it.mode === "ltype" ? "" : g.hz, ex && ex.zh);
     }
@@ -1269,6 +1368,7 @@
         if (!s || !s.flipped || !s.queue.length) return;
         const it = s.queue.shift();
         if (it.sent) { rateSent(it, r); return; }
+        if (it.gram) { rateGram(it, r); return; }
         if (s.practice) {                       // luyện riêng: không ghi gì vào lịch ôn / bộ đếm
             s.rated++;
             if (!it.again) { s.stats[r]++; s.done++; }
@@ -1316,6 +1416,7 @@
         $("fc-src").innerHTML = `<span class="s-sent">${esc(SENT_LABEL)}</span>`;
         $("fc-again").hidden = !it.again;
         $("fc-hard").hidden = true;
+        $("fc-rare").hidden = true;
         $("fc-front").className = "fc-front m-sent";
         $("fc-front").innerHTML = `<div class="fc-sent">${sentClozeHTML(e)}</div>
             ${e.vi ? `<div class="fc-q-sub">Từ bị che nghĩa là: <b>${esc(e.vi)}</b></div>` : `<div class="fc-q-sub">Nhớ lại từ bị che</div>`}
@@ -1358,6 +1459,9 @@
         $("fc-py").textContent = e.py || "";
         $("fc-hv").textContent = e.hv ? String(e.hv).toUpperCase() : "";
         $("fc-vi").textContent = e.vi || "";
+        $("fc-twins").hidden = true;
+        $("fc-confuse").hidden = true;
+        $("fc-extra").innerHTML = "";
         $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(hanOnly(e.target) || e.target) : "";
         const typed = hanOnly(it.typed);
         let res = "";
@@ -1401,12 +1505,106 @@
         save();
         renderCard();
     }
-    // Phát âm phần đang hỏi: thẻ từ → từ; thẻ câu → cả câu (chỉ sau khi lật, vì nghe trước sẽ lộ đáp án)
+    // Phát âm phần đang hỏi: thẻ từ → từ; thẻ câu/ngữ pháp → cả câu (chỉ sau khi lật, vì nghe trước sẽ lộ đáp án)
     function sayCur(slow) {
         const it = curItem();
         if (!it) return;
         if (it.sent) { if (session.flipped) speak(it.sent.zh, slow ? 0.5 : undefined); return; }
+        if (it.gram) { if (session.flipped) speak(it.gram.zh, slow ? 0.5 : undefined); return; }
         speak(it.g.hz, slow ? 0.5 : undefined);
+    }
+
+    // ---------------------------------------------------------------------- Thẻ "📐 Ngữ pháp Boya"
+    function gramClozeHTML(gr) {
+        const zh = String(gr.zh || ""), p1 = gr.parts[0], p2 = gr.parts[1];
+        const i1 = zh.indexOf(p1), i2 = i1 >= 0 ? zh.indexOf(p2, i1 + p1.length) : -1;
+        if (i1 < 0 || i2 < 0) return esc(zh);
+        const g1 = `<span class="gap">${"＿".repeat(Math.max(2, p1.length))}</span>`;
+        const g2 = `<span class="gap">${"＿".repeat(Math.max(2, p2.length))}</span>`;
+        return esc(zh.slice(0, i1)) + g1 + esc(zh.slice(i1 + p1.length, i2)) + g2 + esc(zh.slice(i2 + p2.length));
+    }
+    function gramFullHTML(gr) {
+        const zh = String(gr.zh || ""), p1 = gr.parts[0], p2 = gr.parts[1];
+        const i1 = zh.indexOf(p1), i2 = i1 >= 0 ? zh.indexOf(p2, i1 + p1.length) : -1;
+        if (i1 < 0 || i2 < 0) return esc(zh);
+        return esc(zh.slice(0, i1)) + `<mark>${esc(p1)}</mark>` + esc(zh.slice(i1 + p1.length, i2)) + `<mark>${esc(p2)}</mark>` + esc(zh.slice(i2 + p2.length));
+    }
+    function renderGramCard(it) {
+        const gr = it.gram;
+        it.res = null;
+        const list = (window.HOC_EXTRA && HOC_EXTRA.grammar) || [];
+        const pool = shuffled(list.filter(x => x.pat !== gr.pat));
+        const dist = [];
+        const seenPat = new Set([gr.pat]);
+        for (const x of pool) {
+            if (dist.length >= 3) break;
+            if (!seenPat.has(x.pat)) { seenPat.add(x.pat); dist.push(x.pat); }
+        }
+        it.opts = shuffled([gr.pat].concat(dist));
+        it.right = gr.pat;
+        $("fc-mode").textContent = "📐 Ngữ pháp";
+        $("fc-mode").className = "fc-mode m-gram";
+        $("fc-src").innerHTML = `<span class="s-gram">${esc(gr.book || "Boya")}${gr.lesson ? " · Bài " + gr.lesson : ""}</span>`;
+        $("fc-again").hidden = !it.again;
+        $("fc-hard").hidden = true;
+        $("fc-rare").hidden = true;
+        $("fc-front").className = "fc-front m-q";
+        $("fc-front").innerHTML = `<div class="fc-sent">${gramClozeHTML(gr)}</div>
+            ${gr.vi ? `<div class="fc-q-ctx">“${esc(gr.vi)}”</div>` : ""}
+            <div class="fc-q-sub">Chọn cặp liên từ / cấu trúc phù hợp</div>
+            <div class="q-opts q-hz">${it.opts.map((o, i) => `<button class="q-opt" type="button" data-gopt="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>`;
+        $("fc-back").hidden = true;
+        $("fcard").classList.remove("flipped");
+        $("fc-hint").hidden = true;
+        $("btn-flip").hidden = false;
+        $("btn-flip").innerHTML = "Không nhớ";
+        $("btn-flip").classList.remove("btn-primary");
+        $("rate-row").hidden = true;
+        session.t0 = performance.now();
+        window.scrollTo(0, 0);
+    }
+    function chooseGramOpt(it, idx) {
+        const v = it.opts && it.opts[idx];
+        if (v === undefined || session.flipped) return;
+        const ok = v === it.right;
+        it.res = { ok, typed: v, sugg: ok ? 3 : 1, why: "" };
+        session.ansAt = Date.now();
+        flip();
+    }
+    function flipGram(it) {
+        const gr = it.gram;
+        $("fc-front").className = "fc-front m-sent m-back";
+        $("fc-front").innerHTML = `<div class="fc-sent">${gramFullHTML(gr)}</div>
+            <button class="say" type="button" data-say="${esc(gr.zh)}" title="Nghe cả câu" aria-label="Nghe cả câu">🔊</button>`;
+        $("fc-py").textContent = gr.py || "";
+        $("fc-hv").textContent = "";
+        $("fc-vi").textContent = gr.vi || "";
+        $("fc-twins").hidden = true;
+        $("fc-confuse").hidden = true;
+        $("fc-extra").innerHTML = `<div class="gram-pat">${esc(gr.pat)}</div>`
+            + (gr.label ? `<div class="gram-lbl">${esc(gr.label)}</div>` : "")
+            + (gr.explain ? `<div class="gram-exp">${esc(gr.explain)}</div>` : "");
+        $("fc-vis").innerHTML = "";
+        $("fc-ex").innerHTML = "";
+        $("fc-note").innerHTML = "";
+        $("fc-back").hidden = false;
+        $("fcard").classList.add("flipped");
+        $("btn-flip").hidden = true;
+        $("rate-row").hidden = false;
+        for (let r = 1; r <= 4; r++) $("iv-" + r).textContent = window.HocSRS ? HocSRS.grammarIvLabel(gr.id, r) : "";
+        if (S.settings.speak) speak(gr.zh);
+    }
+    function rateGram(it, r) {
+        const s = session;
+        if (window.HocSRS) HocSRS.rateGrammar(it.gram.id, r);
+        s.rated++;
+        if (!it.again) { s.stats[r]++; s.done++; }
+        if (r === 1) s.queue.push({ gram: it.gram, again: true });
+        const d = today();
+        d.r = (d.r || 0) + 1;
+        if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
+        save();
+        renderCard();
     }
 
     function finishReview(quit) {
@@ -1416,7 +1614,7 @@
         $("practice-note").hidden = true;
         if ("speechSynthesis" in window) speechSynthesis.cancel();
         if (s.practice) { finishPractice(s, quit); return; }
-        const remain = collectDue().concat(sentDue());
+        const remain = collectDue().concat(sentDue(), gramDueList());
         lastDueCount = remain.length;
         if (!quit || !remain.length) { today().steps.review = true; }
         checkDayOk();
@@ -1470,16 +1668,27 @@
 
     // ====================================================================== Ghi chú gợi nhớ (HocNotes)
     // Khung ghi chú: phần tử .note-box[data-hz][data-hard] — hiện ghi chú + Sửa/Xóa, hoặc nút thêm
-    function noteBoxHTML(hz, hard) {
+    function hardAltHTML(hz, inSession) {
+        if (!inSession) return "";
+        const btns = [];
+        if (window.HocVisual && HocVisual.write) btns.push(`<button class="btn btn-sm" type="button" data-alt-write="${esc(hz)}">✍️ Tách bộ / nét viết</button>`);
+        const ex = session && session.curEx;
+        if (ex && ex.zh && ex.zh.indexOf(hz) >= 0 && window.HocSentences && !HocSentences.has(ex.zh, hz)) {
+            btns.push(`<button class="btn btn-sm" type="button" data-alt-sent>✂️ Lưu câu hiện tại để ôn điền từ</button>`);
+        }
+        return btns.length ? `<div class="hard-alt-acts">${btns.join("")}</div>` : "";
+    }
+    function noteBoxHTML(hz, hard, inSession) {
         const t = window.HocNotes ? HocNotes.get(hz) : "";
         if (t) return `<div class="note-show"><span class="note-t">📝 ${esc(t)}</span>
-            <span class="note-acts"><button class="lnk" type="button" data-note-edit>Sửa</button><button class="lnk danger" type="button" data-note-del>Xóa</button></span></div>`;
-        return (hard ? `<div class="note-ask">🧠 Bạn hay quên từ này. Viết một ghi chú gợi nhớ (tách chữ, liên tưởng, câu vui…) để nhớ lâu hơn.</div>` : "")
-            + `<button class="btn btn-sm note-add" type="button" data-note-edit>📝 Ghi chú gợi nhớ</button>`;
+            <span class="note-acts"><button class="lnk" type="button" data-note-edit>Sửa</button><button class="lnk danger" type="button" data-note-del>Xóa</button></span></div>${hard ? hardAltHTML(hz, inSession) : ""}`;
+        return (hard ? `<div class="note-ask">🧠 Bạn hay quên từ này. Viết một ghi chú gợi nhớ (tách chữ, liên tưởng, câu vui…) hoặc đổi góc học:</div>` : "")
+            + `<button class="btn btn-sm note-add" type="button" data-note-edit>📝 Ghi chú gợi nhớ</button>`
+            + (hard ? hardAltHTML(hz, inSession) : "");
     }
     function fillNoteBox(box) {
         if (!window.HocNotes) { box.innerHTML = ""; return; }
-        box.innerHTML = noteBoxHTML(box.dataset.hz, box.dataset.hard === "1");
+        box.innerHTML = noteBoxHTML(box.dataset.hz, box.dataset.hard === "1", box.id === "fc-note");
     }
     function editNote(box) {
         const t = HocNotes.get(box.dataset.hz);
@@ -1514,13 +1723,15 @@
     let hardAll = false;
     function renderHard() {
         const list = collectHard();
-        $("hard-box").hidden = !list.length;
-        if (!list.length) return;
+        const conf = window.HocSRS ? HocSRS.allConfused(2) : [];
+        $("hard-box").hidden = !list.length && !conf.length;
+        if (!list.length && !conf.length) return;
         const noNote = list.filter(g => !(window.HocNotes && HocNotes.get(g.hz))).length;
-        $("hard-title").textContent = `🧠 Từ cứng đầu (${list.length})`;
-        $("hard-note").innerHTML = `Những từ bạn đã quên từ ${HARD_MIN} lần trở lên. `
+        $("hard-title").textContent = list.length ? `🧠 Từ cứng đầu (${list.length})` : "🔀 Cặp hay nhầm của bạn";
+        $("hard-note").innerHTML = list.length ? (`Những từ bạn đã quên từ ${HARD_MIN} lần trở lên. `
             + (noNote ? `<b>${fmt(noNote)}</b> từ chưa có ghi chú gợi nhớ, hãy viết một câu liên tưởng để nhớ lâu hơn. ` : "")
-            + `“Luyện riêng” chỉ để luyện thêm, <b>không thay đổi lịch ôn</b>.`;
+            + `“Luyện riêng” chỉ để luyện thêm, <b>không thay đổi lịch ôn</b>.`) : "Những cặp từ bạn hay chọn nhầm nhau khi ôn tập.";
+        $("btn-hard").hidden = !list.length;
         const shown = hardAll ? list : list.slice(0, HARD_SHOW);
         $("hard-list").innerHTML = shown.map(g => `
             <div class="hard-item">
@@ -1539,6 +1750,15 @@
             </div>`).join("");
         $("hard-more").hidden = list.length <= HARD_SHOW;
         $("hard-more").textContent = hardAll ? "Thu gọn ▲" : `Xem tất cả ${fmt(list.length)} từ ▼`;
+        const cbox = $("confuse-box");
+        if (cbox) {
+            cbox.hidden = !conf.length;
+            if (conf.length) {
+                cbox.innerHTML = `<div class="confuse-head"><h3>🔀 Cặp hay nhầm của bạn (${conf.length})</h3>
+                    <button class="btn btn-sm" id="btn-confuse" type="button">🎯 Luyện cặp hay nhầm</button></div>
+                    <div class="cf-pairs">${conf.slice(0, 12).map(p => `<span class="cf-pair"><b>${zizuHTML(p.a)}</b> ↔ <b>${zizuHTML(p.b)}</b> <small>${p.n}×</small></span>`).join("")}</div>`;
+            } else cbox.innerHTML = "";
+        }
     }
 
     // ====================================================================== Bước 2 & 3 (đọc tiến độ các trang)
@@ -1734,16 +1954,30 @@
             .filter(x => x.due != null && now >= x.due && byId.has(x.id))
             .sort((a, b) => a.due - b.due).slice(0, 3)
             .forEach(x => push("reread", byId.get(x.id), { times: x.n }));
-        // (c) 1–2 bài chưa đọc "vừa sức" (bỏ chương giữa truyện: truyện nên đọc từ chương 1), ưu tiên cấp gần trình độ
+        // (c) bài đọc chưa đọc chứa nhiều từ đang đến hạn (nối đọc truyện -> ôn từ)
+        const cands = D.filter(d => !isDone(d.id) && !used.has(d.id) && !(d.kind === "series" && (d.chapter || 1) > 1));
+        const dueM = window.HocSRS ? HocSRS.dueMap() : null;
+        if (dueM && dueM.size) {
+            let bestRev = null, bestN = 2;
+            cands.forEach(d => {
+                if (pct(d) < 80) return;
+                const toks = String(d.w || "").split(/\s+/).map(t => hanOnly(cleanHz(t))).filter(Boolean);
+                const uniq = new Set();
+                toks.forEach(t => { if (dueM.has(t)) uniq.add(t); });
+                if (uniq.size > bestN) { bestN = uniq.size; bestRev = d; }
+            });
+            if (bestRev) push("review", bestRev, { dueN: bestN });
+        }
+        // (d) 1–2 bài chưa đọc "vừa sức" (bỏ chương giữa truyện: truyện nên đọc từ chương 1), ưu tiên cấp gần trình độ
         const room = Math.max(3, READ_MAX - 1 - out.length);      // chừa 1 chỗ cho bài "thử sức"
         const lv = learnerLevel();
-        const cands = D.filter(d => !isDone(d.id) && !used.has(d.id) && !(d.kind === "series" && (d.chapter || 1) > 1));
+        const cands2 = cands.filter(d => !used.has(d.id));
         const near = d => d.level >= lv - 1;                  // bài cấp quá thấp so với trình độ thì nhàm, chỉ dùng khi thiếu
         const closeness = d => Math.abs(pct(d) - FIT_MID);
-        // (d) chọn trước 1 bài "thử sức": khó hơn một chút (biết 80–89% từ), cấp ≥ trình độ, ưu tiên cấp cao hơn rồi tới truyện
-        const stretch = cands.filter(d => d.level >= lv && pct(d) >= STRETCH_LO && pct(d) <= STRETCH_HI)
+        // (e) chọn trước 1 bài "thử sức": khó hơn một chút (biết 80–89% từ), cấp ≥ trình độ, ưu tiên cấp cao hơn rồi tới truyện
+        const stretch = cands2.filter(d => d.level >= lv && pct(d) >= STRETCH_LO && pct(d) <= STRETCH_HI)
             .sort((a, b) => ((a.level > lv ? 0 : 1) - (b.level > lv ? 0 : 1)) || ((b.kind === "series") - (a.kind === "series")) || (pct(b) - pct(a)))[0];
-        const pool = cands.filter(d => d !== stretch);
+        const pool = cands2.filter(d => d !== stretch);
         // Tầng 1: cấp gần trình độ, biết ≥ 90% từ · Tầng 2: cấp gần trình độ (không cao hơn), biết nhiều từ nhất (≥ 75%)
         // · Tầng 3: cấp thấp hơn nhưng vừa 90–95%
         const t1 = pool.filter(d => near(d) && pct(d) >= FIT_LO).sort((a, b) => closeness(a) - closeness(b));
@@ -1825,17 +2059,18 @@
     function renderHome() {
         const due = collectDue();
         const sdue = sentDue();
-        lastDueCount = due.length + sdue.length;
+        const gdue = gramDueList();
+        lastDueCount = due.length + sdue.length + gdue.length;
         const st = stepState();
         // ghi nhận bước 2/3 vừa xong ở trang khác (bài mới, đọc)
         const d = today();
         let changed = false;
-        if (!due.length && !sdue.length && !d.steps.review && (d.r || 0) > 0) { d.steps.review = true; changed = true; }
+        if (!due.length && !sdue.length && !gdue.length && !d.steps.review && (d.r || 0) > 0) { d.steps.review = true; changed = true; }
         if (st.learn.done && !d.steps.learn) { d.steps.learn = true; changed = true; }
         if (st.read.done && !d.steps.read) { d.steps.read = true; changed = true; }
         if (checkDayOk()) changed = true;
         save();
-        const nDue = due.length + sdue.length;
+        const nDue = due.length + sdue.length + gdue.length;
         const reviewDone = !nDue || !!d.steps.review;
         const flags = [reviewDone, st.learn.done, st.read.done];
         const curStep = flags.indexOf(false);
@@ -1865,17 +2100,18 @@
         let cards = 0;
         due.forEach(g => uniqSrc(g).forEach(src => { bySrc[src] = (bySrc[src] || 0) + 1; }));
         due.forEach(g => { cards += g.cards.length; });
-        const dueTxt = [due.length ? `${fmt(due.length)} từ` : "", sdue.length ? `${fmt(sdue.length)} câu` : ""].filter(Boolean).join(" + ");
+        const dueTxt = [due.length ? `${fmt(due.length)} từ` : "", sdue.length ? `${fmt(sdue.length)} câu` : "", gdue.length ? `${fmt(gdue.length)} ngữ pháp` : ""].filter(Boolean).join(" + ");
         setTag("review-tag", reviewDone, dueTxt || "Không còn thẻ");
         const todayR = d.r || 0;
         const sentTxt = sdue.length ? ` và <b>${fmt(sdue.length)}</b> câu ✂️ đến hạn` : "";
         $("review-note").innerHTML = due.length
-            ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}.`
+            ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}${gdue.length ? `, kèm <b>${fmt(gdue.length)}</b> câu ngữ pháp Boya` : ""}.`
               + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "") + " Từ quá hạn lâu và hay quên được hỏi trước."
-            : sdue.length ? `Có <b>${fmt(sdue.length)}</b> câu ✂️ Câu của tôi đến hạn.` + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "")
+            : (sdue.length || gdue.length) ? `Có ${[sdue.length ? `<b>${fmt(sdue.length)}</b> câu ✂️` : "", gdue.length ? `<b>${fmt(gdue.length)}</b> câu ngữ pháp 📐` : ""].filter(Boolean).join(" và ")} đến hạn.` + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "")
             : todayR ? `Đã ôn ${fmt(todayR)} lượt hôm nay. Không còn thẻ nào đến hạn.` : "Không có thẻ nào đến hạn hôm nay. Hãy sang bước 2.";
         $("review-src").innerHTML = SRC_KEYS.filter(k => bySrc[k]).map(k => `<span class="src-chip">${esc(SRC[k].name)}<b>${fmt(bySrc[k])}</b></span>`).join("")
-            + (sdue.length ? `<span class="src-chip">✂️ ${esc(SENT_LABEL)}<b>${fmt(sdue.length)}</b></span>` : "");
+            + (sdue.length ? `<span class="src-chip">✂️ ${esc(SENT_LABEL)}<b>${fmt(sdue.length)}</b></span>` : "")
+            + (gdue.length ? `<span class="src-chip">📐 Ngữ pháp<b>${fmt(gdue.length)}</b></span>` : "");
         $("btn-review").hidden = !nDue;
         const lim = +S.settings.limit || 0;
         $("btn-review").textContent = reviewDone && nDue ? `🔁 Ôn tiếp (${fmt(nDue)})` : `▶ Bắt đầu ôn${lim && nDue > lim ? ` ${lim} thẻ` : ""}`;
@@ -1892,6 +2128,8 @@
         renderQt();
         if (window.HocActive) { $("opt-recall").value = HocActive.settings().recall; $("opt-listen").checked = !!HocActive.audio().listen; }
         $("opt-story").checked = !!S.settings.storyEx;
+        $("opt-grammar").checked = S.settings.grammar !== false;
+        $("opt-freq-tier").checked = S.settings.freqTier !== false;
         if (nDue) setTimeout(ensureSents, 800);      // nạp sẵn câu ví dụ từ truyện trước khi bắt đầu ôn
         renderSkip();
         renderHard();
@@ -1929,11 +2167,13 @@
         $("read-note").textContent = done
             ? `Hôm nay bạn đã đọc ${fmt(rs.n)} bài, đạt mục tiêu 🎉. Còn hứng thì đọc thêm:`
             : `Hôm nay đã đọc ${fmt(rs.n)}/${rs.goal} bài (đánh dấu “đã đọc” ở cuối bài). Vừa sức = bài ở cấp gần trình độ mà bạn biết nhiều từ nhất (lý tưởng 90–95%); Thử sức = khó hơn một chút (biết 80–89% từ) để luyện lên trình độ cao hơn.`;
-        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", fit: "🎯 Vừa sức", stretch: "💪 Thử sức" };
+        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", review: "🎯 Ôn từ đến hạn", fit: "🎯 Vừa sức", stretch: "💪 Thử sức" };
         $("read-list").innerHTML = sug.map(x => {
             const meta = [`HSK ${x.level}`, KIND_VI[x.kind] || "", x.title_vi,
                 x.type === "next" && x.progress ? `đã đọc ${x.progress}` : "",
-                x.type === "reread" ? `đã đọc ${x.times} lần` : "", `biết ${x.pct}% từ`].filter(Boolean).join(" · ");
+                x.type === "reread" ? `đã đọc ${x.times} lần` : "",
+                x.type === "review" && x.dueN ? `ôn ${x.dueN} từ đến hạn` : "",
+                `biết ${x.pct}% từ`].filter(Boolean).join(" · ");
             return `<a class="lesson rd-${x.type}" href="${esc(x.url)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, x.level || 1))})" data-read-id="${esc(x.id)}">
                 <span><span class="rd-tag">${TAG[x.type]}</span><b class="rd-title">${esc(x.title)}</b><small>${esc(meta)}</small></span>
                 <span class="go">Đọc ▶</span></a>`;
@@ -2005,6 +2245,8 @@
     $("opt-answer").onchange = e => { S.settings.answer = e.target.value; save(); renderHome(); };
     $("opt-listen").onchange = e => HocActive.setAudio("listen", e.target.checked);
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
+    $("opt-grammar").onchange = e => { S.settings.grammar = e.target.checked; save(); renderHome(); };
+    $("opt-freq-tier").onchange = e => { S.settings.freqTier = e.target.checked; save(); };
     $("opt-mode").onchange = e => { S.settings.cardMode = e.target.value; save(); };
     $("opt-read-goal").onchange = e => { S.settings.readGoal = +e.target.value; save(); renderHome(); };
     $("qt-list").onchange = e => {
@@ -2030,6 +2272,9 @@
         const say = e.target.closest("[data-say]");
         if (say) speak(say.dataset.say);
     });
+    if ($("confuse-box")) $("confuse-box").addEventListener("click", e => {
+        if (e.target.closest("#btn-confuse")) startConfusePractice();
+    });
     $("sent-toggle").onclick = () => { S.settings.sentOpen = S.settings.sentOpen === false; save(); renderSentBox(); };
     $("sent-more").onclick = () => { sentAll = !sentAll; renderSentBox(); };
     $("sent-list").addEventListener("click", e => {
@@ -2052,10 +2297,29 @@
     });
     if (window.HocSentences) HocSentences.onChange(() => { if (!$("home").hidden) renderSentBox(); });
     if (window.HocNotes) HocNotes.onChange(() => { if (!$("home").hidden && !document.querySelector("#hard-list textarea")) renderHard(); });
-    $("btn-flip").onclick = () => { const it = curItem(); it && it.q && !it.self ? answerActive(false, "") : flip(); };
+    $("btn-flip").onclick = () => {
+        const it = curItem();
+        if (it && it.gram && !session.flipped) { it.res = { ok: false, typed: "", sugg: 1, why: "" }; flip(); return; }
+        it && it.q && !it.self ? answerActive(false, "") : flip();
+    };
     $("fcard").addEventListener("click", e => {
+        const aw = e.target.closest("[data-alt-write]");
+        if (aw && window.HocVisual && HocVisual.write) { e.stopPropagation(); HocVisual.write(aw.dataset.altWrite, 0); return; }
+        const as = e.target.closest("[data-alt-sent]");
+        if (as && window.HocSentences && session && session.curEx) {
+            e.stopPropagation();
+            const it = curItem(), ex = session.curEx;
+            if (it && it.g && ex.zh && ex.zh.indexOf(it.g.hz) >= 0) {
+                HocSentences.add({ zh: ex.zh, target: it.g.hz, py: it.g.py || "", hv: it.g.hv || "", vi: meaningOnly(it.g.vi) || it.g.vi || "", ctx_vi: ex.vi || "", src: ex.src || "Buổi học hôm nay", url: ex.url ? ex.url.replace(/^\.\.\//, "") : "" });
+                fillNoteBox($("fc-note"));
+                toast("Đã lưu câu vào ✂️ Câu của tôi!");
+            }
+            return;
+        }
         if (e.target.closest(".note-box") || e.target.closest("[data-zizu]")) return;   // ghi chú / Họ chữ tự xử lý
-        const opt = e.target.closest("[data-opt]"), cur = curItem();
+        const gopt = e.target.closest("[data-gopt]"), cur = curItem();
+        if (gopt && cur && cur.gram && !session.flipped) { chooseGramOpt(cur, +gopt.dataset.gopt); return; }
+        const opt = e.target.closest("[data-opt]");
         if (opt && cur && CHOICE_Q.has(cur.q) && !session.flipped) { chooseOpt(cur, +opt.dataset.opt); return; }
         const tf = e.target.closest("[data-tf]");
         if (tf && cur && cur.q === "tf" && !session.flipped) { answerActive((tf.dataset.tf === "1") === cur.tfTrue, tf.dataset.tf === "1" ? "Đúng" : "Sai"); return; }
@@ -2080,7 +2344,7 @@
         const say = e.target.closest("[data-say]");
         if (say) { e.stopPropagation(); speak(say.dataset.say); return; }
         if (e.target.closest("#fc-say")) { e.stopPropagation(); sayCur(); return; }
-        if (cur && cur.q && !cur.self) return;                                          // ôn chủ động: phải trả lời, không lật bằng cách chạm thẻ
+        if (cur && ((cur.q && !cur.self) || cur.gram)) return;                                          // ôn chủ động / ngữ pháp: phải trả lời, không lật bằng cách chạm thẻ
         flip();
     });
     $("rate-row").addEventListener("click", e => { const b = e.target.closest("[data-rate]"); if (b) rate(+b.dataset.rate); });
@@ -2094,7 +2358,9 @@
         const tag = e.target && e.target.tagName;
         if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
         const it0 = curItem(), need = it0 && it0.q && !it0.self && !session.flipped;       // đang chờ trả lời
-        if (need && CHOICE_Q.has(it0.q) && /^[1-4]$/.test(e.key)) {
+        if (it0 && it0.gram && !session.flipped && /^[1-4]$/.test(e.key)) {
+            e.preventDefault(); chooseGramOpt(it0, +e.key - 1);
+        } else if (need && CHOICE_Q.has(it0.q) && /^[1-4]$/.test(e.key)) {
             e.preventDefault(); chooseOpt(it0, +e.key - 1);
         } else if (need && it0.q === "tf" && /^[12]$/.test(e.key)) {
             e.preventDefault(); answerActive((e.key === "1") === it0.tfTrue, e.key === "1" ? "Đúng" : "Sai");

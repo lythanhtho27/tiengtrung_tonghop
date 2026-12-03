@@ -1219,7 +1219,7 @@
         return added;
     }
 
-    function scheduleCard(c, rating) {
+    function scheduleCard(c, rating, preview) {
         const n = Object.assign({}, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -1233,14 +1233,16 @@
         if (rating === 2) { iv = Math.max(1, Math.round(civ * 1.2)); n.ef = Math.max(1.3, ef - 0.15); }
         else if (rating === 3) { iv = civ < 1 ? 1 : ((c.reps || 0) <= 1 ? Math.max(3, civ + 1) : Math.round(civ * ef)); }
         else { iv = civ < 1 ? 3 : Math.round(Math.max(4, civ * ef * 1.3)); n.ef = ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (c.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (c.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY_MS;
         return n;
     }
 
     const NEW_CARD = { ef: 2.5, iv: 0, reps: 0 };
     function srsIvLabel(c, rating) {
-        const n = scheduleCard(c || NEW_CARD, rating);
+        const n = scheduleCard(c || NEW_CARD, rating, true);
         if (n.iv === 0) return '10 phút';
         if (n.iv < 30) return n.iv + ' ngày';
         if (n.iv < 365) return Math.round(n.iv / 30) + ' tháng';

@@ -393,7 +393,7 @@
         return { ef: 2.5, iv: iv || 0, reps: iv ? 1 : 0, lapses: 0, due: due || Date.now(), last: 0 };
     }
     // Tính lần ôn kế tiếp; rating: 1 Quên, 2 Khó, 3 Nhớ, 4 Dễ
-    function schedule(c, rating) {
+    function schedule(c, rating, preview) {
         const n = Object.assign({}, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -405,12 +405,14 @@
         if (rating === 2) { iv = Math.max(1, Math.round(c.iv * 1.2)); n.ef = Math.max(1.3, n.ef - 0.15); }
         else if (rating === 3) { iv = c.iv < 1 ? 1 : (c.reps <= 1 ? Math.max(3, c.iv + 1) : Math.round(c.iv * c.ef)); }
         else { iv = c.iv < 1 ? 3 : Math.round(Math.max(4, c.iv * c.ef * 1.3)); n.ef = n.ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (c.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (c.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
     function ivLabel(c, rating) {
-        const n = schedule(c, rating);
+        const n = schedule(c, rating, true);
         if (n.iv === 0) return "10 phút";
         if (n.iv < 30) return n.iv + " ngày";
         if (n.iv < 365) return Math.round(n.iv / 30) + " tháng";
@@ -1907,6 +1909,7 @@
             ${seenN >= 2 && !inBook && !(c.lw && P.srs[c.lw.id]) ? `<div class="lk-tag" style="background:var(--ui-warning-soft);color:var(--ui-warning)">🔁 Bạn đã tra từ này ${seenN} lần. Thêm vào Từ của tôi để ôn nhé!</div>` : ''}
             <div class="lk-vi">${info.vi ? escapeHtml(info.vi) : `<span class="lk-muted">${noMean}</span>`}</div>
             ${window.HocVisual ? HocVisual.barHTML(info.hz) : ''}
+            ${window.HocExtra ? HocExtra.badgesHTML(info.hz, { compact: true }) : ''}
             ${charsHtml}
             ${alts}
             <div class="lk-actions">
@@ -2623,6 +2626,7 @@
                             <div class="fc-back-meaning">${escapeHtml(cleanMean(w.mean))}</div>
                             ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}</div>` : ''}
                             <div class="fc-vis-row"><button class="rt-btn" id="btnSpeakFc">🔊 Phát âm</button>${window.HocVisual ? HocVisual.barHTML(w.hz, { compact: true }) : ''}</div>
+                            ${window.HocExtra ? HocExtra.badgesHTML(w.hz, { compact: true }) : ''}
                         </div>
                     </div>
                 </div>
@@ -3306,6 +3310,7 @@
                             <div class="fc-back-meaning">${escapeHtml(cleanMean(w.mean))}</div>
                             ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}</div>` : ''}
                             <div class="fc-vis-row"><button class="rt-btn" id="btnSpeakFc">🔊 Phát âm</button>${window.HocVisual ? HocVisual.barHTML(w.hz, { compact: true }) : ''}</div>
+                            ${window.HocExtra ? HocExtra.badgesHTML(w.hz, { compact: true }) : ''}
                         </div>
                     </div>
                 </div>

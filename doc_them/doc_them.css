@@ -529,3 +529,12 @@ a { color: inherit; }
 .w-first a { color: var(--primary); }
 .w-locked { margin-top: 10px; }
 .w-ser.locked .w-ser-b { border-style: dashed; }
+
+/* Nối đọc truyện -> SRS & Top từ hay gặp */
+.doc-srs-box { flex-basis: 100%; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; text-align: left; margin-bottom: 6px; }
+.doc-srs-box[hidden] { display: none; }
+.srs-box-h { font-size: 14px; margin-bottom: 8px; }
+.srs-w-list { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.srs-w-chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--border); background: var(--surface); border-radius: 99px; padding: 4px 10px; cursor: pointer; font-size: 16px; }
+.srs-w-chip input { margin: 0; accent-color: var(--primary); }
+.top-w-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }

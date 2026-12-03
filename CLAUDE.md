@@ -33,17 +33,18 @@ doc_them/             Đọc thêm: 423 bài (truyện dài, bài đọc, hội 
   comic_art.js (chế độ Truyện tranh: khung tranh + bong bóng thoại), comic_data.js (sinh tự động), comics/<series>/*.webp
 thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của mọi trang): tổng quan, dự báo ôn 7/30 ngày, theo tuần, theo cấp, heatmap, tốc độ, từ hay quên
   thong_ke.html/.css/.js
-luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe – viết từ/câu, chép chính tả + nghe hiểu Đúng/Sai với câu truyện, 14 trò chơi; lấy từ đã học ở mọi trang
+luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe – viết từ/câu, chép chính tả + nghe hiểu Đúng/Sai với câu truyện, 15 trò chơi; lấy từ đã học ở mọi trang
   luyen_tap.html/.css/.js, lt_data.js, lt_data_wl.js (sinh tự động), lt_games_data.js (dữ liệu trò chơi viết sẵn)
   games/<id>.js       Mỗi trò chơi một file, tự đăng ký vào window.LT_GAMES (API: games/README.md)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
 shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
+                      srs_util.js (fuzzing ngày ôn, nối đọc→SRS, cặp nhầm cá nhân, ngữ pháp Boya), vocab_extra.js (đa âm, collocation, trái nghĩa, Hán Việt lệch nghĩa, ly hợp, lượng từ, tần suất, ngữ pháp, chùm từ — sinh tự động), extra_ui.js (`HocExtra`),
                       visual.js (emoji · ảnh · nét viết), emoji_map.js (viết tay), hanzi_parts.js (tách bộ, sinh tự động),
                       vocab_img/*.webp + vocab_img_map.js (ảnh minh họa, sinh bởi tools/fetch_vocab_img.py)
 tools/                Script sinh dữ liệu + dữ liệu nguồn
   extract_hsk_vocab.py, extract_vocab.py, word_list_data/HSK1-HSK6_full.xlsx
   hanviet/            Bảng âm Hán Việt theo (chữ, pinyin): hv_1..3.tsv, overrides.tsv (sửa tay), hanviet.py
-  add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py
+  add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
@@ -107,6 +108,13 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   - **Âm thanh** (người dùng không phải lúc nào cũng đeo tai nghe): `hoc_listen_v1` = `{listen, speak}`, theo thiết bị, **không đồng bộ**; `listen` (có câu nghe ở bước tự nhớ lại) dùng chung với `hsk_lotrinh` (`listenOn`/`setListen`; tự phát âm ở đó là `settings.speak`). Công tắc ở màn Lọc nhanh, Cài đặt của `hsk_lotrinh`, và nút "🔇 Không nghe được lúc này" ngay trong câu nghe (tắt cả hai, đổi các câu nghe còn lại thành câu nghĩa).
   - Dùng ở: bước Từ vựng của `boya_learning` (`state.learnMode` `active`|`classic`, `startActiveVocab`; từ học/biết được đánh dấu `lessons[].fc`), khối "N từ chưa học trong bài" của `doc_them` (`renderActive`/`startActive`, lưu vào Từ của tôi, chọn sẵn 10 từ hay gặp nhất), `hom_nay`.
 - **`dict_vi.js`** (khoảng 0,9MB, sinh bởi `tools/build_dict.py`): `HOC_DICT = {m, w: {từ: [pinyin, HÁN VIỆT, nghĩa]}, c: {chữ: [pinyin, HÁN VIỆT]}}`, gộp khoảng 13.000 từ của HSK, Boya và HSK 3.0. Các trang nạp lười file này (`boya_learning` nạp khi mở Bài khóa).
+- **`vocab_extra.js`** (~240KB, sinh bởi `tools/build_vocab_extra.py` từ dữ liệu sách, kho truyện và `tools/vocab_extra_src.json`) & **`extra_ui.js`** (`HocExtra`): bổ trợ từ vựng và ngữ pháp dùng chung:
+  - `poly` (159 chữ đa âm ≥ 2 cách đọc, gắn trong `zizu.js`, `lookup.js`, mặt sau thẻ `hom_nay`/`hsk_lotrinh`/`boya_learning`), `colloc` (1.054 cụm kết hợp từ `lt_games_data.js`, `boya_data.json` và kho truyện), `ant` (209 từ trái nghĩa 2 chiều), `ff` (83 từ Hán Việt lệch nghĩa), `sep` (65 từ ly hợp kèm mẫu đúng/sai), `mw` (123 danh từ có lượng từ đặc biệt), `freq` (tần suất trong kho truyện & Boya), `grammar` (55 khung liên từ Boya + HSK 4–5), `clusters` (18 chùm gốc chữ / hình gần / sắc thái / văn viết–khẩu ngữ).
+  - `HocExtra.badgesHTML(hz, opts)` dựng nhãn + cụm kết hợp bấm nghe TTS (`data-he-say`); `collocQuestion(hz, pool)` dựng câu hỏi ghép cụm; `isRareWord(hz, lv)` phân tầng từ HSK 5–6 ít gặp.
+- **`srs_util.js`** (`HocSRS`): tiện ích SRS dùng chung:
+  - `fuzzIv(iv)` rải hạn ôn ±12% (1–7 ngày) cho `iv ≥ 4`, ưu tiên ngày có ít thẻ đến hạn nhất trên mọi nguồn SRS (được gọi trong `schedule()` của `hom_nay`, `hsk_lotrinh`, `boya_learning`, `word_learning`, `mywords`, `sentences`).
+  - `dueMap()` & `markRememberedFromReading(hzList)`: nối Đọc thêm ngược về SRS (đánh dấu Nhớ hàng loạt các từ đến hạn trong bài mà người học không tra).
+  - Cặp nhầm cá nhân (`hoc_confuse_v1`, được đồng bộ) và SRS nhẹ cho ngữ pháp Boya (`hoc_grammar_v1`, được đồng bộ).
 
 ## Tài khoản & đồng bộ (`shared/sync.js`, Supabase)
 
@@ -173,6 +181,7 @@ Không sửa tay các file dữ liệu sinh tự động. Sửa nguồn rồi ch
 | `tuvung/vocab_data.js` / `.json` | `sach_boya/tc1.html` … `tc4.html` | `python tools/extract_vocab.py` ⚠️ Bản `vocab_data` hiện tại có vài chỗ đã được sửa tay (ví dụ câu ví dụ "精神～"). Chạy lại script sẽ mất các chỗ sửa đó, nên kiểm tra `git diff` trước khi giữ. |
 | Âm Hán Việt: cột 8 của `hsk_vocab_data.js`, trường `han_viet` của `word_learning/json_data/quyen_*` | `tools/hanviet/hv_*.tsv` + `overrides.tsv` (sửa âm sai ở `overrides.tsv`) | `extract_hsk_vocab.py` tự điền khi Excel không có `[..]`. Với HSK 3.0 chạy `python tools/add_hanviet_wl.py` (ghi cả `.json` lẫn `.js`, giữ định dạng; dùng `--force` để ghi đè). |
 | `shared/dict_vi.js` | dữ liệu 3 trang + `tools/hanviet/` | `python tools/build_dict.py` (chạy sau khi đổi dữ liệu hoặc âm Hán Việt) |
+| `shared/vocab_extra.js` | `shared/dict_vi.js`, `lt_data.js`, `lt_games_data.js`, `boya_data.json`, `doc_them_src/*.json`, `tools/vocab_extra_src.json` | `python tools/build_vocab_extra.py` (cần `pypinyin`, `jieba`) |
 | `doc_them/doc_index.js` (~700KB: mục lục mọi bài, mỗi bài có nhóm `g` và danh sách từ `w`; trang Đọc thêm và `hom_nay` dùng), `doc_them/texts/<g>.js` (nội dung bài, 27 file: mỗi bộ truyện `s8.js`, còn lại theo loại-cấp `article-4.js`; trang chỉ nạp file của bài đang mở), `doc_them/doc_exams.js` (đề luyện thi), `doc_them/world_data.js` (từ `world/world.json`) và `doc_them/doc_sents.js` (~2,2MB: 11.172 câu ví dụ cho 5.378 từ, 98% có bản dịch từng câu, `hom_nay` dùng khi ôn) | mọi `tools/doc_them_src/*.json` (`exam*.json` là đề luyện thi) + `recap/*.json` + `world/world.json` | `python tools/build_doc_them.py` (cần `pypinyin`, `jieba`). Script tự tính pinyin từng chữ và danh sách "từ ngoài cấp" (so với HSK 2.0 cộng HSK 3.0 cùng cấp; cụm tách nhầm cho vào `SPLIT_ARTIFACTS`). |
 | `shared/hanzi_parts.js` (~170KB: tách bộ của khoảng 3.300 chữ trong `HOC_DICT`) | `tools/hanzi_parts/dictionary.txt` (Make Me a Hanzi, tự tải nếu thiếu) + `tools/hanviet/` + `tools/hanzi_parts/unihan_vi.tsv` + bảng `RADICALS` (tên bộ thủ biến thể) trong script | `python tools/build_visual.py` (chạy sau `build_dict.py` khi thêm chữ mới) |
 | `shared/vocab_img/*.webp`, `shared/vocab_img_map.js`, trang duyệt `tools/scratch/review_vocab_img.html` | Wikipedia / Wikimedia Commons (cần mạng và `Pillow`) | `python tools/fetch_vocab_img.py --levels 1,2,3` (hoặc `--source boya`, `--words …`); bỏ ảnh sai: `--block từ1,từ2` (xóa ảnh và ghi vào blocklist để không tải lại). ⚠️ Không tải thêm ảnh cho từ trừu tượng (đợt Wikidata HSK 4–6 có 46% ảnh sai/kém). Script tra theo mặt chữ nên hay sai nghĩa (大方 → huyện Đại Phương) hoặc lấy nhầm ảnh khung chủ đề chung của nhiều bài: **phải duyệt bằng mắt mọi ảnh mới tải**. `vocab_img_meta.json` chưa có tác giả/giấy phép ảnh. |
@@ -202,11 +211,13 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Bước 3 · Đọc N bài** (mục tiêu `settings.readGoal` 1/2/3/5, mặc định 3; người dùng thích đọc nhiều): nạp lười `doc_them/doc_index.js`, gợi ý tối đa 8 bài (`READ_MAX`):
   - Đọc tiếp: chương kế của tối đa 3 bộ truyện đang đọc dở;
   - Đọc lại: tối đa 3 bài đến hạn theo quy tắc `rr` (xem mục Đọc thêm);
+  - 🎯 Ôn từ đến hạn: 1 bài chưa đọc biết ≥ 80% chứa nhiều từ đang đến hạn nhất;
   - Vừa sức (≥ 3 bài, mỗi loại bài tối đa 2): tầng 1 cấp ≥ trình độ − 1 và biết ≥ 90% từ trong `w`; tầng 2 cùng khoảng cấp (không cao hơn trình độ), biết ≥ 75%, nhiều nhất trước; tầng 3 cấp thấp hơn nhưng biết 90–95%;
   - 💪 Thử sức (1 bài): cấp ≥ trình độ, biết 80–89%, ưu tiên cấp cao hơn rồi tới truyện.
   - Xong khi số bài đọc xong hôm nay (`readCountToday()`, tính cả đọc lại) ≥ mục tiêu. Banner trang chủ hiện "Đọc n/N bài". Streak được tính khi đọc xong ít nhất 1 bài.
-- **Thẻ "✂️ Câu của tôi"** (`HocSentences.due()`):
-  - Rải xen trong hàng đợi bước 1, không gộp với thẻ từ, chiếm tối đa khoảng 30% khi có giới hạn số thẻ.
+- **Thẻ "✂️ Câu của tôi"** (`HocSentences.due()`) & **"📐 Ngữ pháp Boya"** (`HocSRS.grammarDue`, tối đa 3 thẻ/ngày khi bật `settings.grammar`):
+  - Rải xen trong hàng đợi bước 1, không gộp với thẻ từ. Câu của tôi chiếm tối đa ~30% khi giới hạn số thẻ.
+  - Ngữ pháp Boya hỏi điền cặp liên từ (`1–4` chọn phương án), mặt sau hiện cấu trúc + giải thích + chấm SM-2 lưu vào `hoc_grammar_v1`.
   - Mặt trước là câu đã che từ, có ô gõ thử. Mặt sau là câu đầy đủ kèm `ctx_vi` và link mở lại bài.
   - Trang có khối quản lý "✂️ Câu của tôi (N)".
 - **Tạm ẩn theo cấp HSK** (`settings.skipLv`, ví dụ `[1,2,3]`): thẻ `hsk_lotrinh` của các cấp này không được hỏi ở bước 1, không tính vào số đến hạn ở `hom_nay` và trang chủ (banner + khung "Ôn tập hôm nay"); lịch SRS giữ nguyên. `hsk_lotrinh` cũng đọc cài đặt này (`skipLevels()`, `dueIds()` bỏ cấp ẩn; ghi chú "tạm ẩn N từ · hiện lại" ở kế hoạch học và tab Ôn tập), biểu đồ dự báo 7 ngày cũng bỏ cấp ẩn; nhưng tóm tắt `due` gửi trang chủ vẫn đếm đủ (`dueIds(true)`) vì trang chủ tự trừ phần ẩn.
@@ -222,8 +233,10 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Ba kiểu thẻ** (`settings.cardMode`):
   - Kiểu thẻ: Chữ → nghĩa, Nghĩa → chữ (mặt trước đã bỏ phần Hán Việt viết hoa của nghĩa Boya để không lộ đáp án; nút Gợi ý hiện ghi chú hoặc chữ cái đầu của pinyin), và Nghe → nghĩa.
   - Chế độ Trộn chia 50/30/20; thẻ có `reps ≤ 1` luôn hỏi Chữ → nghĩa. `rt` chỉ đo ở kiểu Chữ → nghĩa.
-- **Mặt sau thẻ:** mỗi chữ có `data-zizu`, kèm khung ghi chú gợi nhớ (`HocNotes`).
-- **Từ cứng đầu:** từ có `max(lapses, wrong) ≥ 4` (lấy giá trị lớn nhất giữa các nguồn, gộp theo chữ Hán) vào khối "🧠 Từ cứng đầu".
+- **Mặt sau thẻ:** mỗi chữ có `data-zizu`, kèm `HocExtra.badgesHTML` (cụm kết hợp, trái nghĩa, đa âm, Hán Việt lệch nghĩa, ly hợp, lượng từ), khối **"🔀 Bạn từng nhầm với…"** (khi `HocSRS.getConfused` có dữ liệu) và khung ghi chú gợi nhớ (`HocNotes`).
+- **Phân tầng tần suất (`settings.freqTier`):** từ HSK 5–6 không xuất hiện trong `HOC_EXTRA.freq` chỉ ôn dạng nhận diện nhẹ (`pick`/`tf`) kèm nhãn `văn viết ít gặp`.
+- **Dạng `colloc` (từ 14 ngày):** chọn từ ghép thành cụm kết hợp tự nhiên (`HocExtra.collocQuestion`), bật/tắt được trong `qtOff`.
+- **Từ cứng đầu & cặp hay nhầm:** từ có `max(lapses, wrong) ≥ 4` (gộp theo chữ Hán) vào khối "🧠 Từ cứng đầu", mặt sau thẻ trong phiên ôn có thêm thanh **"🔄 Đổi góc học"** (mở Nét viết/tách bộ, lưu câu hiện tại vào Câu của tôi). Khi chọn/gõ nhầm sang từ Hán khác (không phải từ cùng nghĩa), `HocSRS.recordConfusion` ghi nhận vào `hoc_confuse_v1`; cặp nhầm ≥ 2 lần hiện ở khối `#confuse-box` kèm nút luyện riêng.
   - Nút "Luyện riêng" mở phiên luyện thêm, **không ghi** vào SRS hay bộ đếm ngày.
   - Thẻ ôn thường của từ cứng đầu có nhãn 🧠.
 - **Giới hạn:** XP/streak của HSK 3.0 (`hsk_wl_gamify_data_v2`) không được cộng khi ôn ở đây. Nếu tab trang gốc đang mở cùng lúc thì tab đó có thể ghi đè lên.
@@ -281,7 +294,8 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Lịch đọc lại** (quy tắc chung, `hom_nay` dùng y hệt):
   - `read[id].rr` là mảng mốc mỗi lần đọc xong, tối đa 1 mốc/ngày, lọc trùng ngày khi đọc. Mốc được ghi khi đánh dấu đã đọc, khi bấm "🔁 Đã đọc lại xong" hoặc khi xong một lượt đọc tính giờ. Bài cũ chưa có `rr` thì coi như `[at]`.
   - Hạn đọc lại: đọc 1 lần → +3 ngày; 2 lần → +7 ngày; từ lần 3 không nhắc nữa. Chỉ nhắc khi bài đang `done`.
-- **Khối "✨ Dành cho bạn"** ở đầu Thư viện gồm: Đọc tiếp, Đọc lại hôm nay, Vừa sức (3 bài chưa đọc biết 90–95% từ, ưu tiên truyện).
+- **Khối "✨ Dành cho bạn"** ở đầu Thư viện gồm: Đọc tiếp, Đọc lại hôm nay, Từ bạn hay tra, 🎯 Đọc ôn từ đến hạn (bài chứa nhiều từ `due`), 🔥 Top từ hay gặp trong truyện chưa học (kèm nút học nhanh bằng `HocActive`), và Vừa sức (3 bài chưa đọc biết 90–95% từ, ưu tiên truyện).
+- **Nối đọc truyện → SRS (`#doc-srs-confirm`):** theo dõi các từ đang đến hạn (`HocSRS.dueMap()`) có trong bài nhưng người học **không bấm tra** (`onLookup`); ở cuối bài hiện checkbox cho phép đánh dấu Nhớ hàng loạt (rating 3 + fuzzing).
 - **"% từ đã biết":** so với chữ Hán của mọi thẻ SRS và "Từ của tôi". Thẻ Boya được đổi id sang chữ Hán qua `luyen_tap/lt_data.js`.
 - **URL:** `?id=h3-02`, `?mine=<id>`, `?boya=tc1_bai1&r=0`.
 - **Key lưu:** `doc_them_v1` = `{settings (… rv, recapOpen, worldAll), mine[], read{id:{done, at, quiz, cpm[]}}}`, được đồng bộ. Tóm tắt ghi qua `HocProgress("doc_them")`. Hàm cho test để lộ ở `window.__DT`.
@@ -304,9 +318,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Chọn câu:** ưu tiên từ đến hạn ôn, hay quên (`lapses`/`wrong`), nhận diện chậm (`rt`) và câu từng sai ở trang này.
 - **Trong phiên:** câu sai được hỏi lại một lần ở cuối phiên; điểm tính theo lần đầu. Dùng gợi ý thì không tính là đúng. Nút "Tôi đúng" dùng khi người học xếp hoặc viết theo cách khác cũng đúng.
 - **Key lưu:** `luyen_tap_v1` = `{settings, items{key:{w,c,t}}, types, days, games}`, được đồng bộ qua `sync.js`. Tóm tắt ghi qua `HocProgress("luyen_tap")`. Trang chủ có link trong mục "Công cụ bổ trợ".
-- **Trò chơi (14 trò, chuyển từ `tuvung`, viết lại theo API mới):** mỗi trò là một file `luyen_tap/games/<id>.js`, tự đăng ký vào `window.LT_GAMES`. Khung (`openGame`/`finishGame` trong `luyen_tap.js`) truyền vào `ctx` gồm: từ đã học theo "Nguồn từ", câu ví dụ, `ctx.data` = `lt_games_data.js`, TTS, các hàm hẹn giờ tự hủy, `finish()`. Khung hiện màn kết quả chuẩn, lưu kỷ lục ở `S.games[id] = {plays, best, last}`. Đặc tả nằm trong `games/README.md`.
+- **Trò chơi (15 trò, chuyển từ `tuvung`, viết lại theo API mới):** mỗi trò là một file `luyen_tap/games/<id>.js`, tự đăng ký vào `window.LT_GAMES`. Khung (`openGame`/`finishGame` trong `luyen_tap.js`) truyền vào `ctx` gồm: từ đã học theo "Nguồn từ", câu ví dụ, `ctx.data` = `lt_games_data.js`, TTS, các hàm hẹn giờ tự hủy, `finish()`. Khung hiện màn kết quả chuẩn, lưu kỷ lục ở `S.games[id] = {plays, best, last}`. Đặc tả nằm trong `games/README.md`.
   - Trò dùng từ đã học: match, tf, scramble, hunter, falling, cloze, boss, wordle, wordsearch, chain (chain thêm `word_chain` khi cần).
-  - Trò dùng dữ liệu Boya viết sẵn (`ownData`): synonyms, antonyms, collocation, radicals.
+  - Trò dùng dữ liệu viết sẵn (`ownData`): synonyms, clusters ("Ôn theo chùm gốc chữ", dùng `HOC_EXTRA.clusters` 18 chùm), antonyms, collocation, radicals.
   - **`synonyms` = "Phân biệt từ dễ nhầm":** dùng `LT_GAMES_DATA.confusables`, gồm 68 nhóm từ dễ nhầm HSK 4–6 (cặp hoặc bộ ba), tự viết.
     - Cấu trúc mỗi nhóm: `{id, level, words:[{hz,py,hv,mean}], explain, items:[{sentence có "＿＿", answer, py, vi, why}]}`.
     - Trò có chọn cấp và số câu; câu sai được hỏi lại; có nút "📖 Xem phân biệt" và chế độ "📚 Xem danh sách" (tìm theo chữ, pinyin hoặc Hán Việt).

@@ -25,7 +25,7 @@
     function keyOf(hz) { return String(hz || "").replace(/\s+/g, "").trim(); }
 
     // SM-2 rút gọn, giống hsk_lotrinh.js: 1 Quên / 2 Khó / 3 Nhớ / 4 Dễ; hạn ôn làm tròn về đầu ngày
-    function schedule(c, rating) {
+    function schedule(c, rating, preview) {
         var n = Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, c);
         n.last = Date.now();
         if (rating === 1) {
@@ -37,12 +37,14 @@
         if (rating === 2) { iv = Math.max(1, Math.round(civ * 1.2)); n.ef = Math.max(1.3, n.ef - 0.15); }
         else if (rating === 3) { iv = civ < 1 ? 1 : (n.reps <= 1 ? Math.max(3, civ + 1) : Math.round(civ * n.ef)); }
         else { iv = civ < 1 ? 3 : Math.round(Math.max(4, civ * n.ef * 1.3)); n.ef = n.ef + 0.15; }
-        n.iv = Math.min(iv, 365); n.reps = (n.reps || 0) + 1;
+        iv = Math.min(iv, 365);
+        if (!preview && window.HocSRS) iv = HocSRS.fuzzIv(iv);
+        n.iv = iv; n.reps = (n.reps || 0) + 1;
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
     function ivLabel(c, rating) {
-        var n = schedule(c, rating);
+        var n = schedule(c, rating, true);
         if (n.iv === 0) return "10 phút";
         if (n.iv < 30) return n.iv + " ngày";
         if (n.iv < 365) return Math.round(n.iv / 30) + " tháng";

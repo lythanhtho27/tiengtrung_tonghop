@@ -89,6 +89,7 @@
         ov.querySelector(".zz-x").onclick = close;
         document.body.appendChild(ov);
         var tasks = [loadScript(base + "dict_vi.js", function () { return !!window.HOC_DICT; }),
+                     loadScript(base + "vocab_extra.js", function () { return !!window.HOC_EXTRA; }),
                      loadScript(base + "../luyen_tap/lt_data.js", function () { return !!window.LT_DATA; })];   // cấp HSK + id thẻ Boya
         Promise.all(tasks).then(function () { if (document.getElementById("zz-ov") === ov) render(ov, ch); });
     }
@@ -101,6 +102,7 @@
         ov.querySelector(".zz-info").innerHTML = "<b>" + esc(c[1] || (single && single[1]) || "") + "</b>" +
             '<span class="py">' + esc(c[0] || (single && single[0]) || "") + "</span>" +
             (single && single[2] ? "<div>" + esc(single[2]) + "</div>" : "") +
+            (window.HOC_EXTRA && HOC_EXTRA.poly && HOC_EXTRA.poly[ch] ? '<div class="zz-note" style="margin-top:6px">⚠️ <b>Đa âm:</b> ' + HOC_EXTRA.poly[ch].map(function (r) { return '<span style="color:var(--ui-pinyin,#0369a1);font-weight:600">' + esc(r[0]) + "</span> (" + esc(r[1].join(", ")) + ")"; }).join(" · ") + "</div>" : "") +
             (window.HocNotes && HocNotes.get(ch) ? '<div class="zz-note">📝 ' + esc(HocNotes.get(ch)) + "</div>" : "");
         var words = Object.keys(D.w).filter(function (w) { return w.length > 1 && w.indexOf(ch) >= 0; });
         var lv = function (w) { return levelMap && levelMap[w] ? levelMap[w] : 9; };

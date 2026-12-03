@@ -91,6 +91,8 @@
                             <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
                             <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
                             <label class="check"><input type="checkbox" id="opt-story"> Câu ví dụ từ truyện</label>
+                            <label class="check"><input type="checkbox" id="opt-grammar"> 📐 Kèm ngữ pháp Boya</label>
+                            <label class="check"><input type="checkbox" id="opt-freq-tier"> 📊 Từ HSK 5–6 hiếm chỉ ôn nhận diện</label>
                         </div>
                         <details class="skip-box" id="qt-box">
                             <summary>🎯 Dạng câu hỏi khi ôn chủ động <span id="qt-sum"></span></summary>
@@ -165,6 +167,7 @@
                 <p class="muted" id="hard-note"></p>
                 <div class="hard-list" id="hard-list"></div>
                 <button class="btn btn-ghost btn-sm" id="hard-more" hidden></button>
+                <div class="confuse-box" id="confuse-box" hidden></div>
             </div>
         </section>
 
@@ -182,6 +185,7 @@
                     <span class="fc-src" id="fc-src"></span>
                     <span class="fc-again" id="fc-again" hidden>Ôn lại</span>
                     <span class="fc-hard" id="fc-hard" hidden></span>
+                    <span class="fc-rare" id="fc-rare" hidden>văn viết ít gặp</span>
                 </div>
                 <div class="fc-front" id="fc-front"></div>
                 <div class="fc-back" id="fc-back" hidden>
@@ -190,6 +194,8 @@
                     <div class="fc-hv" id="fc-hv"></div>
                     <div class="fc-vi" id="fc-vi"></div>
                     <div class="fc-twins" id="fc-twins" hidden></div>
+                    <div class="fc-confuse" id="fc-confuse" hidden></div>
+                    <div class="fc-extra" id="fc-extra"></div>
                     <div class="fc-vis" id="fc-vis"></div>
                     <div class="zz-tip">👆 Chạm chữ để xem họ chữ</div>
                     <div class="note-box" id="fc-note"></div>
@@ -227,6 +233,9 @@
     <div class="toast" id="toast" hidden></div>
 
     <script src="../shared/progress.js"></script>
+    <script src="../shared/srs_util.js"></script>
+    <script src="../shared/vocab_extra.js"></script>
+    <script src="../shared/extra_ui.js"></script>
     <script src="../shared/mywords.js"></script>
     <script src="../shared/sentences.js"></script>
     <script src="../shared/notes.js"></script>

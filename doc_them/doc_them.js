@@ -175,6 +175,10 @@
     // "Từ đang ôn": có thẻ SRS (ở bất kỳ trang nào) mà khoảng ôn còn < REVIEW_IV ngày → tô riêng khi đọc
     var REVIEW_IV = 21;
     var reviewing = null;    // Map từ -> { iv, due } (lấy thẻ "non" nhất nếu từ có ở nhiều nguồn)
+    var dueMap = null;       // Map từ -> nhóm thẻ đang đến hạn (HocSRS.dueMap)
+    var lookedUpInDoc = new Set();
+    var docDueWords = [];
+    var topWordsExpand = false;
     function addKnown(set, raw, card) {
         String(raw || "").split(/[\/、,，;；|\s]+/).forEach(function (p) {
             var w = cleanHz(p).replace(/[^㐀-鿿]/g, "");
@@ -210,6 +214,7 @@
         set.forEach(function (w) { for (var i = 0; i < w.length; i++) chars.add(w[i]); });
         known = set; knownChars = chars; knownVer++;
         knownCache = {};
+        dueMap = window.HocSRS ? HocSRS.dueMap() : new Map();
     }
     // Nạp lt_data.js khi có thẻ Boya (để đổi id thẻ -> chữ Hán), rồi dựng tập từ đã học
     var knownReady = null;
@@ -485,6 +490,8 @@
                 (D.due.length > MAXDUE ? '<span class="fy-more muted small">+' + (D.due.length - MAXDUE) + " bài nữa</span>" : "")
                 : '<span class="muted small">Chưa có bài đến hạn. Bài đã đọc sẽ được nhắc đọc lại sau 3 ngày, rồi 7 ngày.</span>') + "</div></div>";
         rows += lookupRow();
+        rows += reviewReadRow();
+        rows += topStoryWordsRow();
         rows += '<div class="fy-row"><div class="fy-h">🎯 Vừa sức</div><div class="fy-items">' +
             (D.fit == null ? '<span class="muted small">Đang tính % từ đã biết…</span>'
                 : D.fit.length ? D.fit.map(function (it) { return fyBtn(it, it.sub + " · biết " + it.pct + "%"); }).join("")
@@ -894,6 +901,8 @@
         stopAll();
         closeExamView();
         doc = d;
+        lookedUpInDoc = new Set();
+        docDueWords = [];
         myRole = "";
         $("list-view").hidden = true;
         $("reader-view").hidden = false;
@@ -1020,6 +1029,96 @@
         });
         toast(hzs.length > 1 ? "Đã thêm " + hzs.length + " từ vào Từ của tôi." : "Đã thêm “" + hzs[0] + "” vào Từ của tôi.");
         renderForYou();
+    }
+
+    // ---------------------------------------------------------------------- Đọc ôn từ đến hạn & Top từ hay gặp trong truyện
+    function reviewReadRow() {
+        if (!dueMap || !dueMap.size || !known || !HocLookup.ready()) return "";
+        var cands = fitCands();
+        if (cands.some(function (t) { return !segCache["lib:" + t.id]; })) return "";
+        var hits = [];
+        cands.forEach(function (t) {
+            var toks = segCache["lib:" + t.id] || [], uniq = {}, nDue = 0;
+            toks.forEach(function (w) { if (!uniq[w] && dueMap.has(w)) { uniq[w] = true; nDue++; } });
+            if (nDue >= 2) {
+                var pct = knownPct("lib:" + t.id, t.paragraphs);
+                if (pct == null || pct >= 75) hits.push({ t: t, nDue: nDue, pct: pct || 0 });
+            }
+        });
+        if (!hits.length) return "";
+        hits.sort(function (a, b) { return b.nDue - a.nDue || b.pct - a.pct; });
+        return '<div class="fy-row"><div class="fy-h">🎯 Đọc ôn từ đến hạn</div><div class="fy-items">' +
+            hits.slice(0, 3).map(function (h) {
+                var it = itemOf(h.t.id);
+                return fyBtn(it, it.sub + " · ôn " + h.nDue + " từ đến hạn");
+            }).join("") + "</div></div>";
+    }
+
+    var topStoryCache = null, topStoryVer = -1;
+    function topStoryWordsList(limit) {
+        var E = window.HOC_EXTRA && HOC_EXTRA.freq, D = window.HOC_DICT && HOC_DICT.w;
+        if (!E || !D || !known) return [];
+        if (topStoryCache && topStoryVer === knownVer) return topStoryCache.slice(0, limit || 30);
+        var arr = [];
+        Object.keys(E).forEach(function (hz) {
+            if (hz.length < 2 || hz.length > 4 || known.has(hz)) return;
+            var info = D[hz];
+            if (!info || !info[2]) return;
+            arr.push({ hz: hz, py: info[0] || "", hv: info[1] || "", vi: info[2] || "", freq: E[hz] });
+        });
+        arr.sort(function (a, b) { return b.freq - a.freq || a.hz.length - b.hz.length; });
+        topStoryCache = arr.slice(0, 40);
+        topStoryVer = knownVer;
+        return topStoryCache.slice(0, limit || 30);
+    }
+    function topStoryWordsRow() {
+        var list = topStoryWordsList(topWordsExpand ? 30 : 10);
+        if (!list.length) return "";
+        return '<div class="fy-row"><div class="fy-h">🔥 Top từ hay gặp trong truyện (chưa học)</div>' +
+            '<div class="fy-items lk-sug top-w-row">' +
+            list.map(function (w) {
+                return '<span class="lk-sug-w top-w-chip" title="' + esc(w.py + " · " + w.vi) + '"><b class="cn">' + esc(w.hz) + '</b><small>' + esc(String(w.vi).split(/[;,·]/)[0].slice(0, 22)) + "</small><i>×" + w.freq + '</i><button type="button" data-top-add="' + esc(w.hz) + '" title="Thêm vào Từ của tôi">＋</button></span>';
+            }).join("") +
+            '</div><div class="top-w-acts">' +
+            (window.HocActive && window.HocMyWords ? '<button type="button" class="btn btn-sm btn-primary" id="top-learn-go">🧠 Học trước 10 từ hay gặp nhất</button>' : "") +
+            (!topWordsExpand && topStoryWordsList(30).length > 10 ? '<button type="button" class="btn btn-sm" id="top-more">Xem top 30 ▼</button>' : topWordsExpand ? '<button type="button" class="btn btn-sm" id="top-more">Thu gọn ▲</button>' : "") +
+            "</div></div>";
+    }
+    function startTopWordsActive() {
+        var list = topStoryWordsList(20);
+        if (!list.length || !window.HocActive || !window.HocMyWords) return;
+        var words = list.map(function (w) {
+            return { id: w.hz, hz: w.hz, py: w.py, hv: w.hv, vi: w.vi, ex: "", exvi: "" };
+        });
+        var D = HOC_DICT.w, keys = Object.keys(D), pool = [];
+        for (var i = 0; i < 400; i++) { var k = keys[Math.floor(Math.random() * keys.length)]; if (D[k][2] && k.length <= 4) pool.push({ hz: k, vi: D[k][2] }); }
+        function add(id, card) {
+            var w = words.filter(function (x) { return x.id === id; })[0];
+            if (!w || HocMyWords.get(id)) return;
+            HocMyWords.add({ hz: w.hz, py: w.py, hv: w.hv, vi: w.vi, ex: "", exvi: "", src: "Đọc thêm · Top từ hay gặp" });
+            HocMyWords.update(id, { card: card });
+        }
+        var DAYMS = 86400000;
+        HocActive.open({
+            title: "Top từ hay gặp trong truyện", kind: "my", words: words, pool: pool, later: Math.min(10, words.length), doneLabel: "Xong →",
+            related: function (ch, hz) {
+                var out = [];
+                known.forEach(function (x) { if (out.length < 4 && x !== hz && x.length > 1 && x.indexOf(ch) >= 0 && D[x]) out.push({ hz: x, py: D[x][0], vi: D[x][2] }); });
+                return out;
+            },
+            onKnown: function (id, speed) {
+                var iv = HocActive.knownIv(speed);
+                add(id, { ef: 2.5, iv: iv, reps: speed === "fast" ? 3 : 2, lapses: 0, last: Date.now(), due: startOfDay() + iv * DAYMS, kn: 1 });
+            },
+            onLearned: function (id, ok) {
+                add(id, { ef: 2.5, iv: ok ? 1 : 0, reps: ok ? 1 : 0, lapses: 0, last: Date.now(), due: ok ? startOfDay() + DAYMS : Date.now() + 600000 });
+            },
+            onFail: function (id) {
+                var e = HocMyWords.get(id);
+                if (e && e.card) HocMyWords.update(id, { card: Object.assign({}, e.card, { iv: 0, reps: 0, last: Date.now(), due: Date.now() + 600000 }) });
+            },
+            onClose: function () { buildKnown(); renderForYou(); }
+        });
     }
 
     // ---------------------------------------------------------------------- Truyện dài: chuyển chương
@@ -1237,8 +1336,10 @@
         $("doc-body").classList.add("nw-ready");       // pinyin "chỉ từ chưa học" dựa vào .nw nên chỉ bật sau khi đã tô
         var k = $("doc-known");
         if (k) k.textContent = tot ? "🧠 Biết " + Math.round(ok * 100 / tot) + "% từ" : "";
+        docDueWords = Object.keys(rv).filter(function (w) { return dueMap && dueMap.has(w); });
         renderReviewLine(rv);
         renderActive();
+        renderReadSrsBox();
     }
     // Dòng "🔁 Bài này có N từ bạn đang ôn": từ đến hạn hôm nay đứng trước; chạm một từ để nháy mọi chỗ nó xuất hiện
     var RV_SHOW = 16;
@@ -1441,13 +1542,38 @@
         var r = S.read[doc.id] || {}, due = rereadDue(r), k = readCount(doc.id), info = "";
         if (r.done) info = '<div class="rr-info muted small">' + (k >= 2 ? "Đã đọc " + k + " lần" : "Đã đọc 1 lần") +
             (due == null ? (k >= 3 ? " · không cần nhắc đọc lại nữa" : "") : Date.now() >= due ? " · 🔁 nên đọc lại hôm nay" : " · lần đọc lại tiếp: " + fmtDate(due)) + "</div>";
-        $("doc-end").innerHTML = info + (r.done
+        $("doc-end").innerHTML = '<div id="doc-srs-confirm" class="doc-srs-box" hidden></div>' + info + (r.done
             ? (readToday(r) ? "" : '<button class="btn btn-primary" id="btn-reread">🔁 Đã đọc lại xong</button>') +
               '<button class="btn btn-ok" id="btn-unread">✓ Đã đọc · bỏ đánh dấu</button>'
             : '<button class="btn btn-primary" id="btn-read">✓ Đánh dấu đã đọc</button>') +
             '<button class="btn" id="btn-end-back">← Danh sách bài</button>' +
             (doc.series ? '<div class="ser-nav ser-nav-end">' + seriesNavHTML() + "</div>"
                 : nextDoc() ? '<button class="btn" id="btn-next">Bài tiếp →</button>' : "");
+        renderReadSrsBox();
+    }
+    function renderReadSrsBox() {
+        var box = $("doc-srs-confirm");
+        if (!box || !window.HocSRS) return;
+        var liveDue = HocSRS.dueMap();
+        var active = (docDueWords || []).filter(function (w) { return liveDue.has(w); });
+        var unlooked = active.filter(function (w) { return !lookedUpInDoc.has(w); });
+        var looked = active.filter(function (w) { return lookedUpInDoc.has(w); });
+        if (!unlooked.length) {
+            if (looked.length) {
+                box.hidden = false;
+                box.innerHTML = '<div class="muted small">🔁 Bài này có ' + looked.length + " từ đến hạn bạn vừa bấm tra (" + looked.map(esc).join(", ") + ") — giữ nguyên để ôn lại ở Buổi học hôm nay.</div>";
+            } else { box.hidden = true; box.innerHTML = ""; }
+            return;
+        }
+        var D = window.HOC_DICT && HOC_DICT.w;
+        box.hidden = false;
+        box.innerHTML = '<div class="srs-box-h">🎯 <b>' + unlooked.length + " từ đến hạn</b> xuất hiện trong bài mà bạn đọc hiểu luôn (không cần tra):</div>" +
+            '<div class="srs-w-list">' + unlooked.map(function (w) {
+                var tip = D && D[w] ? D[w][0] + " · " + D[w][2] : "";
+                return '<label class="srs-w-chip" title="' + esc(tip) + '"><input type="checkbox" class="srs-w-cb" value="' + esc(w) + '" checked><b class="cn">' + esc(w) + "</b></label>";
+            }).join("") + "</div>" +
+            (looked.length ? '<div class="muted small" style="margin-bottom:8px">Đã tự bỏ qua ' + looked.length + " từ bạn vừa tra (" + looked.map(esc).join(", ") + ").</div>" : "") +
+            '<button class="btn btn-primary btn-sm" id="btn-srs-confirm" type="button">✓ Đánh dấu Nhớ ' + unlooked.length + " từ này</button>";
     }
     function setRead(on) {
         if (on) {
@@ -2357,7 +2483,8 @@
                 return "";
             },
             getUrl: docUrl,
-            onSentence: sentenceSaved
+            onSentence: sentenceSaved,
+            onLookup: function (w) { if (w) { lookedUpInDoc.add(cleanHz(w)); renderReadSrsBox(); } }
         });
 
         // tóm tắt "Chuyện kỳ trước" cũng chạm để tra
@@ -2374,7 +2501,20 @@
         $("lib-foryou").addEventListener("click", function (e) {
             var b = e.target.closest("[data-look-add]");
             if (b) { e.preventDefault(); lookupAdd([b.dataset.lookAdd]); return; }
-            if (e.target.closest("[data-look-all]")) { e.preventDefault(); lookupAdd(lookupSuggest().map(function (x) { return x.hz; })); }
+            if (e.target.closest("[data-look-all]")) { e.preventDefault(); lookupAdd(lookupSuggest().map(function (x) { return x.hz; })); return; }
+            var ta = e.target.closest("[data-top-add]");
+            if (ta) {
+                e.preventDefault();
+                var hz = ta.dataset.topAdd, D = window.HOC_DICT && HOC_DICT.w, info = D && D[hz];
+                if (info && window.HocMyWords && !HocMyWords.has(hz)) {
+                    HocMyWords.add({ hz: hz, py: info[0], hv: info[1], vi: info[2], ex: "", src: "Đọc thêm · Top từ hay gặp" });
+                    toast("Đã thêm “" + hz + "” vào Từ của tôi.");
+                    buildKnown(); renderForYou();
+                }
+                return;
+            }
+            if (e.target.closest("#top-learn-go")) { e.preventDefault(); startTopWordsActive(); return; }
+            if (e.target.closest("#top-more")) { e.preventDefault(); topWordsExpand = !topWordsExpand; renderForYou(); }
         });
         $("doc-beyond").addEventListener("click", function (e) { var b = e.target.closest("[data-bw]"); if (b) toggleBeyond(+b.dataset.bw); });
         $("doc-rv").addEventListener("click", function (e) {
@@ -2434,7 +2574,8 @@
                 return v ? v.textContent : "";
             },
             getUrl: docUrl,
-            onSentence: sentenceSaved
+            onSentence: sentenceSaved,
+            onLookup: function (w) { if (w) { lookedUpInDoc.add(cleanHz(w)); renderReadSrsBox(); } }
         });
         $("doc-quiz").addEventListener("click", function (e) {
             var o = e.target.closest(".q-opt");
@@ -2442,8 +2583,22 @@
             var v = e.target.closest(".q-vi-btn");
             if (v) { var el = document.querySelector('.q[data-q="' + v.dataset.q + '"] .q-vi'); el.hidden = !el.hidden; v.textContent = el.hidden ? "Xem nghĩa câu hỏi" : "Ẩn nghĩa"; }
         });
+        $("doc-end").addEventListener("change", function (e) {
+            if (!e.target.classList.contains("srs-w-cb")) return;
+            var n = document.querySelectorAll("#doc-srs-confirm .srs-w-cb:checked").length;
+            var btn = $("btn-srs-confirm");
+            if (btn) { btn.disabled = !n; btn.textContent = "✓ Đánh dấu Nhớ " + n + " từ này"; }
+        });
         $("doc-end").addEventListener("click", function (e) {
             var b = e.target.closest("button"); if (!b) return;
+            if (b.id === "btn-srs-confirm") {
+                var picked = [].slice.call(document.querySelectorAll("#doc-srs-confirm .srs-w-cb:checked")).map(function (cb) { return cb.value; });
+                if (!picked.length || !window.HocSRS) return;
+                var res = HocSRS.markRememberedFromReading(picked);
+                toast("Đã đánh dấu Nhớ " + res.count + " từ từ việc đọc bài!");
+                buildKnown(); markNew(); renderEnd();
+                return;
+            }
             if (b.id === "btn-read" || b.id === "btn-reread") setRead(true);
             else if (b.id === "btn-unread") setRead(false);
             else if (b.id === "btn-end-back") backToList();

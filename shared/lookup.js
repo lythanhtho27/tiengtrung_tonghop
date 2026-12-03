@@ -243,6 +243,7 @@
             (seenN >= 2 && !known && I.vi ? '<div class="lk-again">🔁 Bạn đã tra từ này ' + seenN + " lần. Thêm vào Từ của tôi để ôn nhé!</div>" : "") +
             (window.HocNotes && HocNotes.get(I.hz) ? '<div class="lk-note">📝 ' + esc(HocNotes.get(I.hz)) + "</div>" : "") +
             (window.HocVisual ? HocVisual.barHTML(I.hz) : "") +       // emoji · ảnh · nét viết (shared/visual.js)
+            (window.HocExtra ? HocExtra.badgesHTML(I.hz, { compact: true }) : "") +
             '<div class="lk-chars">' + I.chars.map(function (x) { return '<div class="lk-ch"' + (window.HocZizu ? ' data-zizu="' + esc(x.c) + '" title="Họ chữ: mọi từ có chữ ' + esc(x.c) + '"' : "") + "><b>" + esc(x.c) + "</b><span>" + esc(x.py) + "</span><i>" + esc(x.hv) + "</i></div>"; }).join("") +
             (window.HocZizu ? '<span class="lk-zz-hint">👆 chạm chữ để xem họ chữ</span>' : "") + "</div>" +
             (c.alts.length > 1 ? '<div class="lk-alts">Cách tách khác: ' + c.alts.map(function (a, k) { return '<button data-k="' + k + '" class="' + (a.word === c.word && a.start === c.start ? "on" : "") + '">' + esc(a.word) + "</button>"; }).join("") + "</div>" : "") +
@@ -286,6 +287,7 @@
         var word = text.slice(start, end), same = cur && cur.word === word && cur.para === para;
         cur = { para: para, text: text, start: start, end: end, word: word, alts: alts, opts: opts, anchor: anchor || para,
             seenN: same ? cur.seenN : window.HocLookups && D() && D().w[word] ? HocLookups.record(word, { src: opts.getSrc ? opts.getSrc() : "", ex: sentenceAround(text, start, end) }) : 0 };
+        if (!same && opts && opts.onLookup && D() && D().w[word]) { try { opts.onLookup(word); } catch (e) {} }
         pop.hidden = false;
         render();
         place();
