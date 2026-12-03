@@ -1,0 +1,142 @@
+[
+  {
+    "id": "d-ji-you",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu song song 既…又 / 又…又 / 一边…一边 / 一方面…另一方面",
+    "pattern": "S + 既 + A + 又/也 + B · S + 又 + Adj/V + 又 + Adj/V · S + 一边 + V1 + 一边 + V2 · 一方面…，另一方面…",
+    "explain": "Bốn cấu trúc đều nối hai ý song song nhưng dùng khác nhau. 又…又 và 既…又 = “vừa… vừa…” cho hai tính chất hoặc trạng thái cùng có (既…又 trang trọng hơn). 一边…一边 = “vừa… vừa…” cho hai hành động diễn ra cùng lúc, nên chỉ đi với động từ, không đi với tính từ. 一方面…另一方面 = “một mặt… mặt khác…”, nối hai mặt của một vấn đề, thường là hai câu dài.",
+    "points": [
+      "又…又 / 既…又: hai tính chất cùng có: 又便宜又好吃, 既聪明又努力.",
+      "一边…一边: hai hành động cùng lúc, chỉ dùng với động từ.",
+      "Sau 又…又 dùng tính từ trơn, không thêm 很: 又高又帅.",
+      "一方面…另一方面 nối hai mặt của một vấn đề, sau 另一方面 hay có 也/又."
+    ],
+    "mistakes": [
+      {"wrong": "这个苹果一边大一边甜。", "right": "这个苹果又大又甜。", "why": "Tiếng Việt nói “vừa to vừa ngọt”, nhưng 一边…一边 chỉ dùng cho hai hành động cùng lúc. Tính chất thì dùng 又…又."},
+      {"wrong": "他又高又很帅。", "right": "他又高又帅。", "why": "Sau 又 trong cặp 又…又 dùng tính từ trơn, không thêm 很."}
+    ],
+    "examples": [
+      {"zh": "这个房间既明亮又干净。", "vi": "Căn phòng này vừa sáng sủa vừa sạch sẽ."},
+      {"zh": "妈妈一边做饭，一边听广播。", "vi": "Mẹ vừa nấu cơm vừa nghe đài."},
+      {"zh": "出国留学一方面可以学习语言，另一方面也可以了解别的文化。", "vi": "Du học một mặt có thể học ngôn ngữ, mặt khác cũng có thể tìm hiểu văn hóa khác."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这家饭店的菜＿＿好吃＿＿便宜。", "opts": ["又…又", "一边…一边", "不是…而是", "虽然…但是"], "a": 0, "vi": "Món ăn của nhà hàng này vừa ngon vừa rẻ.", "why": "Hai tính chất cùng có → 又…又. 一边…一边 chỉ dùng cho hành động; ngon và rẻ không trái nhau nên không dùng 虽然…但是."},
+      {"t": "choose", "q": "我们＿＿走＿＿聊，不知不觉就到了。", "opts": ["一边…一边", "既…又", "不但…而且", "因为…所以"], "a": 0, "vi": "Chúng tôi vừa đi vừa trò chuyện, chẳng mấy chốc đã đến nơi.", "why": "Hai hành động diễn ra cùng lúc → 一边…一边. 既…又 dùng cho tính chất, trạng thái."},
+      {"t": "choose", "q": "这样做＿＿可以节约时间，＿＿可以减少错误。", "opts": ["既…又", "一边…一边", "虽然…但是", "因为…所以"], "a": 0, "vi": "Làm thế này vừa tiết kiệm được thời gian vừa giảm được sai sót.", "why": "Hai lợi ích cùng có → 既…又. Không phải hai hành động cùng lúc nên không dùng 一边…一边."},
+      {"t": "choose", "q": "＿＿，这份工作工资很高；另一方面，压力也很大。", "opts": ["一方面", "一边", "既", "又"], "a": 0, "vi": "Một mặt, công việc này lương rất cao; mặt khác, áp lực cũng rất lớn.", "why": "Đi cặp với 另一方面 là 一方面 (một mặt… mặt khác…)."},
+      {"t": "order", "parts": ["她", "既", "聪明", "又", "漂亮。"], "vi": "Cô ấy vừa thông minh vừa xinh đẹp.", "why": "S + 既 + Adj + 又 + Adj; cả hai tính từ đều không thêm 很."},
+      {"t": "order", "parts": ["孩子们", "在公园里", "一边唱歌，", "一边跳舞。"], "vi": "Bọn trẻ vừa hát vừa nhảy trong công viên.", "why": "Trạng ngữ nơi chốn 在公园里 đứng trước động từ; 一边 + V1，一边 + V2 cho hai hành động cùng lúc."},
+      {"t": "pos", "q": "{A}这个房间{B}干净，又{C}安静{D}。", "word": "又", "a": 1, "vi": "Căn phòng này vừa sạch sẽ vừa yên tĩnh.", "why": "又 thứ nhất đứng sau chủ ngữ 这个房间, ngay trước tính từ 干净: 又干净，又安静."},
+      {"t": "pos", "q": "爷爷{A}喜欢{B}喝茶，{C}一边{D}看报纸。", "word": "一边", "a": 1, "vi": "Ông thích vừa uống trà vừa đọc báo.", "why": "一边 đứng ngay trước động từ thứ nhất 喝茶, tương ứng với 一边 trước 看报纸."},
+      {"t": "error", "opts": ["他一边吃饭，一边看电视。", "这件衣服又便宜又好看。", "我们一方面要努力工作，另一方面也要注意身体。", "这个西瓜一边大一边甜。"], "a": 3, "fix": "这个西瓜又大又甜。", "vi": "Quả dưa hấu này vừa to vừa ngọt.", "why": "大/甜 là tính từ (tính chất), không phải hành động → dùng 又…又, không dùng 一边…一边."},
+      {"t": "trans", "vi": "Cô ấy vừa biết nói tiếng Anh, vừa biết nói tiếng Pháp.", "parts": ["她", "既", "会说英语，", "又", "会说法语。"], "extra": ["一边", "还是"], "why": "Hai khả năng cùng có (không phải hai hành động cùng lúc) → 既…又. 一边 không hợp."}
+    ]
+  },
+  {
+    "id": "d-weile-yimian",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu mục đích 为了 / 以便 / 以免 / 免得 (phân biệt 为了 và 因为)",
+    "pattern": "为了 + mục đích，S + V · S + V…，是为了 + mục đích · S + V…，以便 + điều muốn đạt · S + V…，以免/免得 + điều muốn tránh",
+    "explain": "为了 = “để, nhằm”: đứng đầu câu nêu mục đích, hoặc đứng sau dạng 是为了. 以便 = “để tiện cho, nhằm dễ”: đứng đầu vế SAU, nói điều muốn đạt được. 以免 và 免得 = “để khỏi, kẻo”: đứng đầu vế sau, nói điều muốn tránh (免得 khẩu ngữ hơn). Người Việt hay nhầm 为了 với 因为 vì cả hai đều có thể dịch là “vì”: 为了 nói mục đích (chưa đạt, muốn đạt), còn 因为 nói nguyên nhân (đã có thật).",
+    "points": [
+      "为了 + mục đích (điều muốn đạt); 因为 + nguyên nhân (điều đã có thật).",
+      "为了 đứng đầu câu, hoặc ở vế sau dưới dạng 是为了.",
+      "以便/以免/免得 chỉ đứng đầu vế sau, không đứng đầu câu.",
+      "以便 + điều tốt muốn đạt; 以免/免得 + điều xấu muốn tránh."
+    ],
+    "mistakes": [
+      {"wrong": "为了下雨，比赛推迟了。", "right": "因为下雨，比赛推迟了。", "why": "Mưa là nguyên nhân (đã có thật), không phải mục đích → 因为. Tiếng Việt “vì trời mưa” và “vì muốn đỗ” đều dùng “vì” nên dễ nhầm."},
+      {"wrong": "以免迟到，我们早点儿出发。", "right": "我们早点儿出发，以免迟到。", "why": "以免 chỉ đứng đầu vế sau. Nếu muốn nêu mục đích ở đầu câu thì dùng 为了不迟到，我们早点儿出发。"}
+    ],
+    "examples": [
+      {"zh": "为了照顾生病的妈妈，她辞掉了工作。", "vi": "Để chăm sóc người mẹ bị ốm, cô ấy đã nghỉ việc."},
+      {"zh": "请留下您的电话，以便我们及时通知您。", "vi": "Xin để lại số điện thoại, để chúng tôi tiện thông báo kịp thời cho ông/bà."},
+      {"zh": "把钱包放好，免得丢了。", "vi": "Cất ví cho kỹ, kẻo mất."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿通过考试，他每天学习到很晚。", "opts": ["为了", "因为", "以便", "以免"], "a": 0, "vi": "Để thi đỗ, ngày nào anh ấy cũng học đến khuya.", "why": "Thi đỗ là mục đích (chưa đạt) → 为了. 以便/以免 không đứng đầu câu; 因为 nói nguyên nhân có thật."},
+      {"t": "choose", "q": "请把电话号码写下来，＿＿以后联系。", "opts": ["以便", "以免", "因为", "所以"], "a": 0, "vi": "Hãy ghi số điện thoại lại để sau này tiện liên lạc.", "why": "Điều muốn đạt được (tiện liên lạc), ở đầu vế sau → 以便. 以免 là để tránh điều xấu."},
+      {"t": "choose", "q": "路上小心点儿，＿＿出事。", "opts": ["免得", "以便", "为了", "因为"], "a": 0, "vi": "Đi đường cẩn thận một chút, kẻo xảy ra chuyện.", "why": "“Xảy ra chuyện” là điều muốn tránh → 免得 (kẻo). 以便/为了 là để đạt điều mong muốn."},
+      {"t": "choose", "q": "他＿＿生病了，所以没来上课。", "opts": ["因为", "为了", "以便", "以免"], "a": 0, "vi": "Vì bị ốm nên cậu ấy không đến lớp.", "why": "Bị ốm là nguyên nhân có thật, vế sau có 所以 → 因为, không phải 为了 (mục đích)."},
+      {"t": "order", "parts": ["为了", "学好汉语，", "他", "决定", "去中国留学。"], "alt": ["他为了学好汉语，决定去中国留学。"], "vi": "Để học giỏi tiếng Trung, anh ấy quyết định đi du học Trung Quốc.", "why": "为了 + mục đích đứng đầu câu hoặc sau chủ ngữ 他, trước hành động."},
+      {"t": "order", "parts": ["你", "最好", "多穿点儿衣服，", "以免", "感冒。"], "vi": "Bạn tốt nhất nên mặc thêm áo, kẻo bị cảm.", "why": "以免 + điều muốn tránh, đứng đầu vế sau."},
+      {"t": "pos", "q": "开车时{A}要{B}注意安全，{C}发生{D}交通事故。", "word": "以免", "a": 2, "vi": "Khi lái xe phải chú ý an toàn, để tránh xảy ra tai nạn giao thông.", "why": "以免 đứng đầu vế sau, trước điều muốn tránh 发生交通事故."},
+      {"t": "pos", "q": "{A}他{B}每天早上{C}都去跑步，是{D}减肥。", "word": "为了", "a": 3, "vi": "Sáng nào anh ấy cũng đi chạy bộ, là để giảm cân.", "why": "Mục đích nói ở vế sau thì dùng 是为了 + mục đích."},
+      {"t": "error", "opts": ["为了健康，他每天坚持锻炼。", "我们提前出发，以免堵车。", "为了天气不好，比赛推迟了。", "请把地址写下来，以便查找。"], "a": 2, "fix": "因为天气不好，比赛推迟了。", "vi": "Vì thời tiết xấu nên trận đấu bị hoãn.", "why": "Thời tiết xấu là nguyên nhân (đã có thật), không phải mục đích → 因为."},
+      {"t": "trans", "vi": "Để tiết kiệm tiền, cô ấy rất ít khi ra ngoài ăn.", "parts": ["为了", "省钱，", "她", "很少", "在外面", "吃饭。"], "alt": ["她为了省钱，很少在外面吃饭。"], "extra": ["因为", "以免"], "why": "Tiết kiệm tiền là mục đích → 为了 ở đầu câu. 以免 không đứng đầu câu, 因为 là nguyên nhân."}
+    ]
+  },
+  {
+    "id": "d-yidan-jiran",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "一旦…就 (một khi… thì) và 既然…就 (đã… thì)",
+    "pattern": "一旦 + điều có thể xảy ra，(S) + 就 + kết quả · 既然 + sự thật đã biết，(S) + 就 + kết luận/đề nghị",
+    "explain": "一旦 = “một khi, hễ mà”: nói một tình huống chưa xảy ra nhưng có thể xảy ra, và nếu xảy ra thì kéo theo kết quả (thường nghiêm trọng hoặc khó thay đổi). 既然 = “đã… thì…”: dựa vào một sự thật cả hai bên đều đã biết để đưa ra kết luận hoặc lời khuyên; vế sau hay là 就, 那就, 还…什么 hoặc 吧. Cả hai đều đi với 就, và 就 đứng sau chủ ngữ vế sau.",
+    "points": [
+      "一旦: tình huống chưa xảy ra (giả định), kết quả thường khó đảo ngược.",
+      "既然: sự thật đã có/đã biết → kết luận, đề nghị (吧, 就…吧).",
+      "Có 已经 (sự thật) thì dùng 既然, không dùng 一旦.",
+      "就 đứng sau chủ ngữ vế sau, trước động từ."
+    ],
+    "mistakes": [
+      {"wrong": "一旦你已经来了，就多玩几天吧。", "right": "既然你已经来了，就多玩几天吧。", "why": "“Bạn đã đến rồi” là sự thật đã biết → 既然. 一旦 chỉ dùng cho tình huống chưa xảy ra."},
+      {"wrong": "既然大家都同意，就我们开始吧。", "right": "既然大家都同意，我们就开始吧。", "why": "就 là phó từ, đứng sau chủ ngữ 我们. Muốn có chữ “thì” trước chủ ngữ thì dùng 那: 那我们开始吧。"}
+    ],
+    "examples": [
+      {"zh": "一旦养成了好习惯，就会受益一辈子。", "vi": "Một khi đã hình thành thói quen tốt thì sẽ được lợi cả đời."},
+      {"zh": "既然你不舒服，今天就别去上班了。", "vi": "Bạn đã thấy không khỏe thì hôm nay đừng đi làm nữa."},
+      {"zh": "这种机会一旦错过，就不会再有了。", "vi": "Cơ hội kiểu này một khi đã bỏ lỡ thì sẽ không có lại nữa."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿你已经决定了，我＿＿不再说什么了。", "opts": ["既然…就", "一旦…就", "虽然…但是", "即使…也"], "a": 0, "vi": "Bạn đã quyết định rồi thì tôi không nói gì thêm nữa.", "why": "“Đã quyết định rồi” (có 已经) là sự thật đã biết → 既然…就. 一旦 chỉ dùng cho điều chưa xảy ra."},
+      {"t": "choose", "q": "这种病＿＿发现，就要马上治疗。", "opts": ["一旦", "既然", "虽然", "因为"], "a": 0, "vi": "Bệnh này một khi phát hiện ra thì phải điều trị ngay.", "why": "Phát hiện bệnh là tình huống có thể xảy ra (chưa xảy ra) → 一旦…就. 既然 cần một sự thật đã biết."},
+      {"t": "choose", "q": "既然你身体不舒服，＿＿早点儿回去休息吧。", "opts": ["就", "才", "都", "却"], "a": 0, "vi": "Bạn đã thấy trong người không khỏe thì về nghỉ sớm đi.", "why": "既然 đi với 就 để đưa ra lời khuyên."},
+      {"t": "choose", "q": "＿＿失去了别人的信任，就很难再找回来。", "opts": ["一旦", "只有", "即使", "虽然"], "a": 0, "vi": "Một khi đã mất lòng tin của người khác thì rất khó lấy lại.", "why": "Nói chung về tình huống có thể xảy ra và hậu quả khó đảo ngược → 一旦…就. 只有 đi với 才, 即使 đi với 也, 虽然 đi với 但是."},
+      {"t": "order", "parts": ["你", "既然", "来了，", "就", "多住几天吧。"], "alt": ["既然你来了，就多住几天吧。"], "vi": "Bạn đã đến rồi thì ở thêm mấy ngày đi.", "why": "既然 + sự thật (来了), vế sau 就 + lời đề nghị (吧); 既然 đứng trước hoặc sau chủ ngữ 你."},
+      {"t": "order", "parts": ["一旦", "出现", "问题，", "请", "马上", "告诉我。"], "vi": "Hễ xảy ra vấn đề thì hãy báo ngay cho tôi.", "why": "一旦 + tình huống có thể xảy ra ở vế đầu; vế sau là yêu cầu."},
+      {"t": "pos", "q": "既然{A}大家{B}都同意，{C}我们{D}这么办吧。", "word": "就", "a": 3, "vi": "Mọi người đã đều đồng ý thì chúng ta làm như vậy nhé.", "why": "就 đứng sau chủ ngữ 我们 của vế sau, trước động từ."},
+      {"t": "pos", "q": "{A}养成了{B}坏习惯，{C}就很难{D}改掉。", "word": "一旦", "a": 0, "vi": "Một khi đã nhiễm thói quen xấu thì rất khó bỏ.", "why": "一旦 đứng đầu vế điều kiện, trước động từ 养成."},
+      {"t": "error", "opts": ["既然你喜欢，就买吧。", "一旦错过这次机会，就很难再有了。", "既然下雨了，我们就别出去了。", "一旦你已经到了，就给我打个电话吧。"], "a": 3, "fix": "既然你已经到了，就给我打个电话吧。", "vi": "Bạn đã đến nơi rồi thì gọi cho tôi một cuộc nhé.", "why": "“Đã đến rồi” (已经) là sự thật → 既然. 一旦 không đi với sự thật đã xảy ra."},
+      {"t": "trans", "vi": "Một khi đã hứa với người khác thì nhất định phải làm được.", "parts": ["一旦", "答应了", "别人，", "就", "一定要", "做到。"], "extra": ["虽然", "才"], "why": "“Một khi… thì…” = 一旦…就; 就 đứng trước 一定要. 才 (mới) không hợp."}
+    ]
+  },
+  {
+    "id": "d-yiwen-renzhi",
+    "level": 4,
+    "cat": "Khác",
+    "title": "Đại từ nghi vấn chỉ phiếm (谁都, 什么都不, 想吃什么就吃什么)",
+    "pattern": "谁/什么/哪儿/怎么 + 都/也 + (不/没) + V · 疑问词…，(S) + 就 + 同一疑问词… · 谁 + V，谁 + 就 + V",
+    "explain": "Từ để hỏi (谁, 什么, 哪儿, 怎么…) không phải lúc nào cũng dùng để hỏi. Đi với 都/也, chúng mang nghĩa “bất cứ ai/cái gì/đâu”: 谁都知道 = ai cũng biết, 什么都不吃 = không ăn gì cả, 哪儿也不去 = không đi đâu cả. Hai từ để hỏi giống nhau ở hai vế thì chỉ cùng một người/vật: 你想吃什么就吃什么 = muốn ăn gì thì ăn nấy; 谁先到谁买票 = ai đến trước thì người đó mua vé. Không dùng 他/那个 để thay từ để hỏi thứ hai.",
+    "points": [
+      "Từ để hỏi + 都/也 = bất cứ… (khẳng định) hoặc không… gì cả (phủ định).",
+      "Thứ tự: 什么 + 都/也 + 不/没 + V; không nói 什么不 + V hay 都什么.",
+      "Hai vế lặp cùng từ để hỏi: 想去哪儿就去哪儿, 谁…谁….",
+      "Tân ngữ là từ để hỏi được đưa lên trước động từ: 我什么都不想吃。"
+    ],
+    "mistakes": [
+      {"wrong": "我什么不知道。", "right": "我什么都不知道。", "why": "Tiếng Việt “tôi chẳng biết gì” không cần chữ “cũng”, nhưng tiếng Trung phải có 都/也 sau từ để hỏi: 什么都不…."},
+      {"wrong": "谁先到，他买票。", "right": "谁先到，谁买票。", "why": "Dịch sát “ai đến trước thì người đó mua” dễ dùng 他. Tiếng Trung lặp lại chính từ để hỏi 谁 ở vế sau."}
+    ],
+    "examples": [
+      {"zh": "这件事谁也不知道。", "vi": "Chuyện này không ai biết cả."},
+      {"zh": "周末我哪儿都不想去，只想在家睡觉。", "vi": "Cuối tuần tôi chẳng muốn đi đâu, chỉ muốn ở nhà ngủ."},
+      {"zh": "你喜欢哪个就拿哪个。", "vi": "Bạn thích cái nào thì lấy cái đó."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个周末我很累，哪儿＿＿不想去。", "opts": ["都", "就", "才", "还"], "a": 0, "vi": "Cuối tuần này tôi rất mệt, chẳng muốn đi đâu cả.", "why": "哪儿 + 都/也 + 不 = không… đâu cả."},
+      {"t": "choose", "q": "你想吃什么，＿＿点什么，今天我请客。", "opts": ["就", "都", "也", "还"], "a": 0, "vi": "Bạn muốn ăn gì thì gọi nấy, hôm nay tôi mời.", "why": "Hai vế lặp cùng từ để hỏi 什么…什么 thì nối bằng 就."},
+      {"t": "choose", "q": "＿＿先到，谁就去买票。", "opts": ["谁", "什么", "哪儿", "怎么"], "a": 0, "vi": "Ai đến trước thì người đó đi mua vé.", "why": "Vế sau có 谁 → vế trước lặp lại đúng từ để hỏi 谁, chỉ cùng một người."},
+      {"t": "choose", "q": "他刚来这个城市，＿＿人都不认识。", "opts": ["什么", "谁", "怎么", "哪"], "a": 0, "vi": "Anh ấy mới đến thành phố này, chẳng quen ai cả.", "why": "Đứng trước danh từ 人 phải dùng 什么 (什么人都不认识). 谁 tự nó đã là “ai”, không ghép với 人; muốn dùng 谁 thì nói 谁都不认识."},
+      {"t": "order", "parts": ["我", "今天", "什么", "都", "不想吃。"], "alt": ["今天我什么都不想吃。"], "vi": "Hôm nay tôi chẳng muốn ăn gì cả.", "why": "Tân ngữ 什么 đưa lên trước, theo thứ tự 什么 + 都 + 不 + V; thời gian đứng trước hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["你", "想", "去哪儿，", "我们", "就", "去哪儿。"], "vi": "Bạn muốn đi đâu thì chúng ta đi đó.", "why": "Hai vế lặp cùng từ để hỏi 哪儿, vế sau dùng 就 sau chủ ngữ 我们."},
+      {"t": "pos", "q": "这件事{A}谁{B}不{C}能告诉{D}。", "word": "都", "a": 1, "vi": "Chuyện này không được nói cho ai cả.", "why": "都 đứng ngay sau từ để hỏi 谁 và trước phủ định 不: 谁都不能…."},
+      {"t": "pos", "q": "他{A}生气的时候，{B}什么话{C}不{D}说。", "word": "也", "a": 2, "vi": "Lúc tức giận, anh ấy chẳng nói câu nào cả.", "why": "也 đứng sau cụm từ để hỏi 什么话, trước 不: 什么话也不说."},
+      {"t": "error", "opts": ["谁都喜欢她。", "我哪儿也不想去。", "这个问题我怎么也想不明白。", "这些菜我什么不爱吃。"], "a": 3, "fix": "这些菜我什么都不爱吃。", "vi": "Những món này tôi chẳng thích món nào cả.", "why": "Từ để hỏi mang nghĩa phiếm chỉ phải có 都/也 đi sau: 什么都不…."},
+      {"t": "trans", "vi": "Ai làm xong trước thì người đó được về nhà trước.", "parts": ["谁先做完，", "谁", "就", "可以", "先回家。"], "extra": ["什么", "他"], "why": "“Ai… thì người đó…” = 谁…谁就…: lặp lại 谁, không dùng 他."}
+    ]
+  }
+]

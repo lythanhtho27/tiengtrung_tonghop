@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện ngữ pháp</title>
+    <meta name="description" content="Luyện ngữ pháp tiếng Trung HSK 3–5 cho người Việt: giải thích, lỗi hay gặp, chọn từ điền, sắp xếp câu, chọn vị trí đặt từ, tìm câu sai, dịch ghép câu. Ôn theo lịch.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/theme.css">
+    <script src="../shared/theme.js"></script>
+    <script src="../shared/sync.js"></script>
+    <script src="../shared/tts.js"></script>
+    <link rel="stylesheet" href="ngu_phap.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="back" id="btn-back" href="../index.html" title="Về trang chủ">←</a>
+            <div class="brand"><strong>Luyện ngữ pháp</strong><small id="brand-sub">HSK 3–5 · lỗi người Việt hay gặp</small></div>
+            <button class="account-btn" data-hoc-account type="button">Đăng nhập</button>
+            <button class="ui-voice-btn" data-hoc-voice title="Giọng đọc" aria-label="Giọng đọc">🔊</button>
+            <button class="ui-theme-toggle" data-ui-theme-toggle title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng / tối"></button>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- ============ Trang chính ============ -->
+        <section id="home">
+            <div class="card hero">
+                <div class="hero-txt">
+                    <h1>🎯 Luyện hôm nay</h1>
+                    <p class="muted" id="hero-sub"></p>
+                </div>
+                <div class="hero-act">
+                    <button class="btn btn-primary btn-lg" id="btn-today" type="button">Bắt đầu</button>
+                    <label class="mini">Số câu
+                        <select id="opt-n"><option value="8">8</option><option value="12">12</option><option value="20">20</option><option value="30">30</option></select>
+                    </label>
+                </div>
+                <div class="stats" id="stats"></div>
+            </div>
+
+            <div class="card">
+                <div class="filters">
+                    <div class="chips" id="lv-chips"></div>
+                    <select id="f-cat" aria-label="Nhóm ngữ pháp"></select>
+                    <input id="f-q" type="search" placeholder="Tìm: 把, so sánh, 就…" aria-label="Tìm điểm ngữ pháp">
+                    <label class="check"><input type="checkbox" id="f-weak"> Chỉ điểm yếu</label>
+                </div>
+                <div id="list"></div>
+            </div>
+
+            <div class="card settings">
+                <h2>Cài đặt</h2>
+                <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc câu đúng sau khi trả lời</label>
+                <label class="check"><input type="checkbox" id="opt-py"> Hiện pinyin ở câu ví dụ</label>
+                <p class="muted small">Mỗi điểm ngữ pháp có lịch ôn riêng: làm đúng nhiều thì lâu mới nhắc lại, sai nhiều thì được nhắc sớm. Câu bạn từng sai được ưu tiên hỏi lại.</p>
+            </div>
+        </section>
+
+        <!-- ============ Một điểm ngữ pháp ============ -->
+        <section id="point" hidden></section>
+
+        <!-- ============ Làm bài ============ -->
+        <section id="quiz" hidden>
+            <div class="q-top">
+                <button class="icon-btn" id="q-close" type="button" title="Thoát" aria-label="Thoát">✕</button>
+                <div class="bar"><i id="q-bar"></i></div>
+                <span class="q-count" id="q-count"></span>
+            </div>
+            <div class="card q-card">
+                <div class="q-head">
+                    <span class="q-type" id="q-type"></span>
+                    <button class="q-pt" id="q-pt" type="button" title="Xem lại lý thuyết"></button>
+                </div>
+                <div class="q-theory" id="q-theory" hidden></div>
+                <div id="q-body"></div>
+                <div class="q-fb" id="q-fb" hidden></div>
+                <div class="q-actions" id="q-actions"></div>
+            </div>
+        </section>
+
+        <!-- ============ Kết quả ============ -->
+        <section id="result" hidden></section>
+    </main>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <script src="../shared/progress.js"></script>
+    <script src="../shared/srs_util.js"></script>
+    <script src="np_data.js"></script>
+    <script src="ngu_phap.js"></script>
+</body>
+</html>

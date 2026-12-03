@@ -1,0 +1,154 @@
+[
+  {
+    "id": "c-jiu-cai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "就 và 才 (sớm / muộn)",
+    "pattern": "S + thời gian / số lượng + 就 + V + 了 · S + thời gian / số lượng + 才 + V (không có 了)",
+    "explain": "Cả 就 và 才 đều đứng sau chủ ngữ, trước động từ, nhưng thể hiện cảm nhận ngược nhau. 就 = 'đã… rồi': sớm, nhanh, dễ, ít công sức; câu thường có 了 ở cuối. 才 = 'mới…': muộn, chậm, khó, tốn nhiều công sức; câu với 才 KHÔNG dùng 了. Ngoài ra 才 + số lượng còn có nghĩa 'chỉ mới' (他才十八岁 = anh ấy mới 18 tuổi).",
+    "points": [
+      "就 + V + 了: sớm, nhanh, dễ (tiếng Việt: 'đã… rồi').",
+      "才 + V: muộn, chậm, khó (tiếng Việt: 'mới'); không thêm 了.",
+      "Từ chỉ thời gian / số lần đứng TRƯỚC 就 / 才: 八点就到了, 八点才到.",
+      "才 + số lượng = 'chỉ mới': 他才二十岁.",
+      "马上就…, 一…就… là cách nói cố định."
+    ],
+    "mistakes": [
+      {"wrong": "他十点才来了。", "right": "他十点才来。", "why": "才 nhấn mạnh 'muộn', không đi với 了 ở cuối câu."},
+      {"wrong": "我才八点到学校，早到了。", "right": "我八点就到学校了。", "why": "Muốn nói sớm phải dùng 就…了; thời gian đứng trước 就, không đứng sau."},
+      {"wrong": "他就来，你等一下。", "right": "他马上就来，你等一下。", "why": "'Anh ấy đến ngay' phải có 马上 / 一会儿 trước 就; 就 không đứng một mình mang nghĩa 'ngay'."}
+    ],
+    "examples": [
+      {"zh": "我六点就起床了，他九点才起床。", "vi": "Tôi sáu giờ đã dậy rồi, anh ấy chín giờ mới dậy."},
+      {"zh": "这个问题老师讲了一遍我就明白了。", "vi": "Vấn đề này thầy giảng một lần là tôi hiểu rồi."},
+      {"zh": "我找了半天才找到我的钥匙。", "vi": "Tôi tìm mãi mới thấy chìa khóa."},
+      {"zh": "这件衣服才五十块钱，真便宜。", "vi": "Cái áo này chỉ có năm mươi tệ, rẻ thật."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我等了他一个多小时，他＿＿来。", "opts": ["才", "就", "又", "再"], "a": 0, "vi": "Tôi đợi anh ấy hơn một tiếng, anh ấy mới đến.", "why": "Đợi lâu → đến muộn → dùng 才. Câu không có 了 ở cuối nên cũng không thể dùng 就."},
+      {"t": "choose", "q": "别着急，他马上＿＿到了。", "opts": ["就", "才", "还", "再"], "a": 0, "vi": "Đừng sốt ruột, anh ấy sắp đến ngay rồi.", "why": "马上就…了 là cách nói 'sắp… ngay'. 马上 (ngay) không thể đi với 才 (muộn)."},
+      {"t": "choose", "q": "这道题很简单，我看了一遍＿＿会做了。", "opts": ["就", "才", "再", "还"], "a": 0, "vi": "Bài này rất dễ, tôi xem một lần là biết làm rồi.", "why": "Dễ, ít công sức → 就; câu có 了 ở cuối cũng là dấu hiệu của 就 (才 không đi với 了)."},
+      {"t": "choose", "q": "他＿＿十八岁，还是个高中生。", "opts": ["才", "就", "都"], "a": 0, "vi": "Cậu ấy mới mười tám tuổi, vẫn là học sinh cấp ba.", "why": "才 + số lượng = 'chỉ mới' (cho là ít). 就 không dùng như vậy; 都十八岁 phải có 了 và mang nghĩa 'đã những 18 tuổi rồi', ngược ý câu sau."},
+      {"t": "order", "parts": ["他", "今天早上", "九点", "才", "起床。"], "alt": ["今天早上他九点才起床。"], "vi": "Sáng nay chín giờ anh ấy mới dậy.", "why": "Thời gian 九点 đứng trước 才, 才 đứng trước động từ. Trạng ngữ 今天早上 có thể đứng đầu câu hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["我们", "明天", "一早", "就", "出发。"], "alt": ["明天一早我们就出发。"], "vi": "Sáng sớm mai chúng ta xuất phát luôn.", "why": "明天一早 (sáng sớm mai) là thời gian sớm, đứng trước 就. Khác tiếng Việt 'xuất phát luôn sáng mai', tiếng Trung đặt thời gian trước động từ."},
+      {"t": "pos", "q": "{A}昨天晚上{B}我{C}十二点{D}睡觉。", "word": "才", "a": 3, "vi": "Tối qua mười hai giờ tôi mới đi ngủ.", "why": "才 đứng sau từ chỉ thời gian (十二点) và ngay trước động từ 睡觉."},
+      {"t": "pos", "q": "{A}他{B}五岁{C}会{D}游泳了。", "word": "就", "a": 2, "vi": "Cậu ấy mới năm tuổi đã biết bơi rồi.", "why": "五岁 (sớm) đứng trước 就, 就 đứng trước động từ năng nguyện 会; cuối câu có 了 đi kèm 就."},
+      {"t": "error", "opts": ["他晚上十点才回家。", "这件事我早就知道了。", "电影七点半开始，他八点才到了。", "听你这么说，我就放心了。"], "a": 2, "fix": "电影七点半开始，他八点才到。", "vi": "Phim bắt đầu lúc bảy rưỡi, tám giờ anh ấy mới đến.", "why": "才 (muộn) không đi với 了 ở cuối câu. Người Việt hay thêm 了 vì nghĩ việc đã xảy ra."},
+      {"t": "trans", "vi": "Mười giờ anh ấy mới đến công ty.", "parts": ["他", "十点", "才", "到", "公司。"], "extra": ["就", "了"], "why": "'Mới' (muộn) → 才, đứng sau thời gian 十点; câu với 才 không thêm 了."}
+    ]
+  },
+  {
+    "id": "c-you-zai-hai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "又 / 再 / 还 (lại, nữa, vẫn)",
+    "pattern": "又 + V + 了 (đã lặp lại) · 再 + V (sẽ lặp lại, lời đề nghị) · 还 + V (vẫn còn; 还想 / 还要 + V)",
+    "explain": "Tiếng Việt đều dịch là 'lại', 'nữa' nhưng tiếng Trung chia rõ: 又 dùng cho việc lặp lại ĐÃ xảy ra (他又迟到了) hoặc việc chắc chắn sẽ đến theo quy luật (明天又是星期一了). 再 dùng cho việc lặp lại CHƯA xảy ra: kế hoạch, lời mời, câu mệnh lệnh (请再说一遍). 还 nghĩa là 'vẫn, vẫn còn' (他还在睡觉), hoặc 'còn muốn / còn định' khi đi với 想, 要 (我还想再去一次).",
+    "points": [
+      "又: lặp lại đã xảy ra, thường có 了 (又来了, 又错了).",
+      "又 + 是 / 要 cho việc chắc chắn đến theo lịch: 明天又是周末了.",
+      "再: lặp lại trong tương lai, lời đề nghị: 下次再来, 再说一遍.",
+      "先…再…: làm việc này trước rồi mới làm việc kia.",
+      "还: vẫn, vẫn còn (还没, 还在); 还想 / 还要 + 再 + V."
+    ],
+    "mistakes": [
+      {"wrong": "我昨天再去了一次图书馆。", "right": "我昨天又去了一次图书馆。", "why": "Việc đã xảy ra (昨天, 了) dùng 又, không dùng 再."},
+      {"wrong": "老师，请你又说一遍。", "right": "老师，请你再说一遍。", "why": "Lời đề nghị cho việc chưa xảy ra dùng 再."},
+      {"wrong": "我再想去一次。", "right": "我还想再去一次。", "why": "再 đứng sau động từ năng nguyện: 想再去; muốn nói 'còn muốn' thì dùng 还想."}
+    ],
+    "examples": [
+      {"zh": "他上午来过，下午又来了。", "vi": "Anh ấy đến hồi sáng, buổi chiều lại đến nữa."},
+      {"zh": "今天没时间，我们明天再说吧。", "vi": "Hôm nay không có thời gian, mai mình nói tiếp nhé."},
+      {"zh": "都十一点了，他还在工作。", "vi": "Đã mười một giờ rồi mà anh ấy vẫn đang làm việc."},
+      {"zh": "这个地方太美了，我还想再来。", "vi": "Nơi này đẹp quá, tôi còn muốn đến lần nữa."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个字我昨天写错了，今天＿＿写错了。", "opts": ["又", "再", "都"], "a": 0, "vi": "Chữ này hôm qua tôi viết sai, hôm nay lại viết sai nữa.", "why": "Việc lặp lại đã xảy ra (có 了) → 又. 再 chỉ dùng cho việc chưa xảy ra."},
+      {"t": "choose", "q": "老师，我没听清楚，请您＿＿说一遍。", "opts": ["再", "又", "还"], "a": 0, "vi": "Thưa thầy, em nghe chưa rõ, thầy nói lại một lần nữa được không ạ.", "why": "Lời đề nghị, việc chưa xảy ra → 再. 又 dùng cho việc đã xảy ra."},
+      {"t": "choose", "q": "这家饭馆的菜太好吃了，下个月我们＿＿来吧！", "opts": ["再", "又", "还"], "a": 0, "vi": "Món ăn quán này ngon quá, tháng sau chúng ta lại đến nhé!", "why": "Đề nghị cho tương lai (下个月, 吧) → 再来. Đây là cách nói rất thường gặp: 下次再来."},
+      {"t": "choose", "q": "唉，明天＿＿是星期一了，真不想上班。", "opts": ["又", "再", "还"], "a": 0, "vi": "Haizz, mai lại là thứ Hai rồi, chẳng muốn đi làm chút nào.", "why": "Việc tương lai nhưng chắc chắn đến theo quy luật (lịch tuần) → dùng 又是…了. 再 không đứng trước 是 kiểu này; 还是 lại mang nghĩa 'vẫn là'."},
+      {"t": "order", "parts": ["我", "还想", "再", "看", "一遍。"], "vi": "Tôi còn muốn xem lại một lần nữa.", "why": "还 đứng trước 想 (còn muốn), 再 đứng sau 想 và trước động từ chính 看."},
+      {"t": "order", "parts": ["他", "上个星期", "又", "迟到了", "两次。"], "alt": ["上个星期他又迟到了两次。"], "vi": "Tuần trước anh ấy lại đi muộn hai lần.", "why": "Đã xảy ra (上个星期, 了) → 又; 又 đứng ngay trước động từ, số lần 两次 đứng sau động từ."},
+      {"t": "pos", "q": "{A}你{B}先{C}吃饭，吃完了{D}看电视吧。", "word": "再", "a": 3, "vi": "Con ăn cơm trước đi, ăn xong rồi hẵng xem tivi.", "why": "Cấu trúc 先…再…: 再 đứng trước động từ của việc làm sau (看电视)."},
+      {"t": "pos", "q": "{A}这个问题{B}我{C}没想好，{D}给我一点儿时间吧。", "word": "还", "a": 2, "vi": "Vấn đề này tôi vẫn chưa nghĩ kỹ, cho tôi chút thời gian nhé.", "why": "还没 = vẫn chưa; 还 đứng sau chủ ngữ 我, trước 没."},
+      {"t": "error", "opts": ["他昨天又去了那家书店。", "欢迎你下次再来。", "我上个月再去了一次北京。", "现在还早，再坐一会儿吧。"], "a": 2, "fix": "我上个月又去了一次北京。", "vi": "Tháng trước tôi lại đi Bắc Kinh một lần nữa.", "why": "上个月 + 了 là việc đã xảy ra → phải dùng 又, không dùng 再."},
+      {"t": "trans", "vi": "Muộn quá rồi, ngày mai chúng ta bàn tiếp nhé.", "parts": ["太晚了，", "我们", "明天", "再", "讨论吧。"], "extra": ["又", "还"], "alt": ["太晚了，明天我们再讨论吧。"], "why": "Việc để sang ngày mai (chưa xảy ra) → 再. Tiếng Việt 'lại / tiếp' dễ làm người học chọn nhầm 又."}
+    ]
+  },
+  {
+    "id": "c-dou-ye",
+    "level": 3,
+    "cat": "Phó từ",
+    "title": "都 và 也: vị trí và cách dùng",
+    "pattern": "S + 也 / 都 + V · S + 也都 + V · 每 / 所有 / 无论… + 都 + V",
+    "explain": "都 (đều) và 也 (cũng) là phó từ nên luôn đứng SAU chủ ngữ, TRƯỚC động từ hoặc tính từ, không bao giờ đứng đầu câu hay trước chủ ngữ. 都 tổng kết những thứ đứng TRƯỚC nó, nên hay đi với 每 (mỗi), 所有 (tất cả), 无论 (bất kể), 大家… Khi dùng cả hai thì thứ tự luôn là 也都 ('cũng đều'). Chú ý: 都不 = tất cả đều không; 不都 = không phải tất cả.",
+    "points": [
+      "都 / 也 đứng sau chủ ngữ, trước động từ: 我也去 (không nói 也我去).",
+      "都 tổng kết phần đứng trước: 每天都, 所有人都, 无论…都.",
+      "Cùng lúc: 也都 (cũng đều), không nói 都也.",
+      "都不 = đều không; 不都 = không phải đều.",
+      "'Ngày nào cũng…', 'ai cũng…' trong tiếng Việt → 每天都, 大家都 (dùng 都, không phải 也)."
+    ],
+    "mistakes": [
+      {"wrong": "都我们是学生。", "right": "我们都是学生。", "why": "都 đứng sau chủ ngữ, không đứng đầu câu."},
+      {"wrong": "他们都也去过长城。", "right": "他们也都去过长城。", "why": "Thứ tự cố định là 也都."},
+      {"wrong": "他每天也跑步。", "right": "他每天都跑步。", "why": "Tiếng Việt 'ngày nào cũng' nhưng tiếng Trung 每天 đi với 都."}
+    ],
+    "examples": [
+      {"zh": "我喜欢看电影，我妹妹也喜欢看电影。", "vi": "Tôi thích xem phim, em gái tôi cũng thích xem phim."},
+      {"zh": "我们班的同学都去过上海。", "vi": "Các bạn lớp tôi đều đã đi Thượng Hải."},
+      {"zh": "他们是医生，我们也都是医生。", "vi": "Họ là bác sĩ, chúng tôi cũng đều là bác sĩ."},
+      {"zh": "无论多晚，妈妈都会等我回家。", "vi": "Dù muộn thế nào, mẹ cũng đợi tôi về nhà."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你不去，我＿＿不去。", "opts": ["也", "都", "还"], "a": 0, "vi": "Bạn không đi thì tôi cũng không đi.", "why": "Chủ ngữ chỉ có một người (我) và có ý 'giống bạn' → 也. 都 cần chủ ngữ số nhiều."},
+      {"t": "choose", "q": "我们班每个同学＿＿有一本汉语词典。", "opts": ["都", "才", "再"], "a": 0, "vi": "Mỗi bạn trong lớp tôi đều có một cuốn từ điển tiếng Trung.", "why": "每 + danh từ thường đi với 都 phía sau để tổng kết: 每个…都…"},
+      {"t": "choose", "q": "这些菜我＿＿喜欢，一口也没吃。", "opts": ["都不", "不都", "也都"], "a": 0, "vi": "Mấy món này tôi đều không thích, một miếng cũng không ăn.", "why": "都不 = tất cả đều không (khớp với 一口也没吃). 不都 = không phải tất cả, mâu thuẫn với vế sau."},
+      {"t": "choose", "q": "无论工作多忙，他每天＿＿给妈妈打电话。", "opts": ["都", "才", "再"], "a": 0, "vi": "Dù công việc bận đến đâu, ngày nào anh ấy cũng gọi điện cho mẹ.", "why": "无论… và 每天 đều cần 都 phía sau để tổng kết 'không có ngoại lệ'."},
+      {"t": "order", "parts": ["我们", "也", "都", "喜欢", "这位老师。"], "vi": "Chúng tôi cũng đều thích thầy giáo này.", "why": "Khi dùng cả hai, thứ tự là 也都, đứng sau chủ ngữ và trước động từ."},
+      {"t": "order", "parts": ["这些", "汉字", "我", "都", "认识。"], "alt": ["我这些汉字都认识。"], "vi": "Những chữ Hán này tôi đều biết.", "why": "都 tổng kết 这些汉字 nên 这些汉字 phải đứng TRƯỚC 都 (đưa lên đầu câu hoặc sau chủ ngữ). Không nói 我都认识这些汉字 khi muốn nhấn 'những chữ này'."},
+      {"t": "pos", "q": "{A}他们是老师，{B}我们{C}都{D}是老师。", "word": "也", "a": 2, "vi": "Họ là giáo viên, chúng tôi cũng đều là giáo viên.", "why": "也 đứng sau chủ ngữ 我们 và trước 都 (也都), không đứng trước chủ ngữ."},
+      {"t": "pos", "q": "{A}爸爸{B}妈妈{C}今天{D}不在家。", "word": "都", "a": 3, "vi": "Hôm nay bố mẹ đều không có nhà.", "why": "都 tổng kết 爸爸妈妈, đứng trước phần vị ngữ 不在家; thời gian 今天 đứng trước 都."},
+      {"t": "error", "opts": ["我们都是大学生。", "他会说汉语，也会说英语。", "他们去，也我去。", "大家都同意这个办法。"], "a": 2, "fix": "他们去，我也去。", "vi": "Họ đi thì tôi cũng đi.", "why": "也 là phó từ, phải đứng sau chủ ngữ 我. Tiếng Việt nói 'tôi cũng' nên đúng thứ tự, nhưng người học hay nhầm khi dịch 'cũng vậy'."},
+      {"t": "trans", "vi": "Ngày nào anh ấy cũng dậy rất sớm.", "parts": ["他", "每天", "都", "起得", "很早。"], "extra": ["也", "早起"], "alt": ["每天他都起得很早。"], "why": "'Ngày nào cũng' → 每天都 (không dùng 也). 起得很早 là bổ ngữ trình độ."}
+    ]
+  },
+  {
+    "id": "c-gang-gangcai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "刚 / 刚刚 và 刚才",
+    "pattern": "S + 刚 / 刚刚 + V (+ khoảng thời gian) · 刚才 + S + V / S + 刚才 + V · 刚才的 + N",
+    "explain": "刚 và 刚刚 (vừa mới) là phó từ: chỉ đứng sau chủ ngữ, ngay trước động từ; 刚刚 nhấn mạnh hơn một chút. 'Vừa mới' ở đây là theo cảm nhận, có thể là vài phút hay vài tháng (我刚来一个月). 刚才 (lúc nãy) là danh từ chỉ thời gian: có thể đứng đầu câu, đứng trước 不 / 没, đi với 的 (刚才的事), nhưng chỉ khoảng thời gian rất gần và không đi với khoảng thời gian dài như 一个月.",
+    "points": [
+      "刚 / 刚刚: phó từ, sau chủ ngữ, trước động từ; không đứng đầu câu.",
+      "刚 + V + khoảng thời gian: 刚来三个月 (刚才 không dùng được).",
+      "刚才: danh từ, đứng đầu câu được, đi với 的: 刚才的电话.",
+      "刚才 + 不 / 没: 刚才不是说…? (刚 không đứng trước 不).",
+      "刚…就…: vừa… thì đã…"
+    ],
+    "mistakes": [
+      {"wrong": "刚他走了。", "right": "他刚走。", "why": "刚 là phó từ, phải đứng sau chủ ngữ."},
+      {"wrong": "我刚才来越南两年。", "right": "我刚来越南两年。", "why": "Đi với khoảng thời gian (两年) phải dùng 刚; 刚才 chỉ chỉ lúc nãy."},
+      {"wrong": "刚的事你别生气。", "right": "刚才的事你别生气。", "why": "Chỉ 刚才 (danh từ) mới đi được với 的 để bổ nghĩa cho danh từ."}
+    ],
+    "examples": [
+      {"zh": "我刚下课，正要去吃饭。", "vi": "Tôi vừa tan học, đang định đi ăn."},
+      {"zh": "刚才有人来找你。", "vi": "Lúc nãy có người đến tìm bạn."},
+      {"zh": "他刚刚搬家，还不太习惯。", "vi": "Anh ấy vừa mới chuyển nhà, vẫn chưa quen lắm."},
+      {"zh": "刚才的电话是谁打来的？", "vi": "Cuộc gọi lúc nãy là ai gọi đến vậy?"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿你去哪儿了？我找了你半天。", "opts": ["刚才", "刚", "已经"], "a": 0, "vi": "Lúc nãy bạn đi đâu vậy? Tôi tìm bạn mãi.", "why": "Đứng đầu câu, trước chủ ngữ chỉ có thể là danh từ thời gian 刚才; 刚 là phó từ phải đứng sau chủ ngữ."},
+      {"t": "choose", "q": "我＿＿来中国两个月，汉语说得还不太好。", "opts": ["刚", "刚才", "曾经"], "a": 0, "vi": "Tôi mới sang Trung Quốc được hai tháng, nói tiếng Trung vẫn chưa tốt lắm.", "why": "Có khoảng thời gian 两个月 sau động từ → dùng 刚. 刚才 chỉ 'lúc nãy', không đi với khoảng thời gian; 曾经 nói việc đã qua, không hợp."},
+      {"t": "choose", "q": "＿＿的事情你千万别告诉别人。", "opts": ["刚才", "刚", "才"], "a": 0, "vi": "Chuyện lúc nãy bạn nhất định đừng kể với ai nhé.", "why": "Bổ nghĩa cho danh từ bằng 的 phải dùng danh từ 刚才. Phó từ 刚 không đi với 的."},
+      {"t": "choose", "q": "你＿＿不是说要去银行吗？怎么还在这儿？", "opts": ["刚才", "刚", "就"], "a": 0, "vi": "Lúc nãy chẳng phải bạn nói sẽ đi ngân hàng sao? Sao vẫn còn ở đây?", "why": "Đứng trước 不是 / 不 / 没 phải là 刚才; phó từ 刚 chỉ đứng trước động từ khẳng định."},
+      {"t": "order", "parts": ["他", "刚", "从", "上海", "回来。"], "vi": "Anh ấy vừa từ Thượng Hải về.", "why": "刚 đứng sau chủ ngữ, trước cụm giới từ 从上海 và động từ 回来."},
+      {"t": "order", "parts": ["刚才", "王老师", "给你", "打了", "一个电话。"], "alt": ["王老师刚才给你打了一个电话。"], "vi": "Lúc nãy thầy Vương gọi cho bạn một cuộc điện thoại.", "why": "刚才 là danh từ thời gian nên đứng được ở đầu câu hoặc sau chủ ngữ, nhưng luôn trước cụm 给你."},
+      {"t": "pos", "q": "{A}我{B}到{C}家，{D}电话就响了。", "word": "刚", "a": 1, "vi": "Tôi vừa về đến nhà thì điện thoại reo.", "why": "Cấu trúc 刚…就…: 刚 đứng sau chủ ngữ 我, ngay trước động từ 到."},
+      {"t": "pos", "q": "{A}这件衣服{B}我{C}买{D}的，还没穿过呢。", "word": "刚", "a": 2, "vi": "Cái áo này tôi vừa mới mua, còn chưa mặc lần nào.", "why": "刚 đứng ngay trước động từ 买, sau chủ ngữ 我."},
+      {"t": "error", "opts": ["我刚才去了一趟超市。", "他刚来公司三个月。", "刚才的电影真有意思。", "我刚才认识他一个星期。"], "a": 3, "fix": "我刚认识他一个星期。", "vi": "Tôi mới quen anh ấy được một tuần.", "why": "Có khoảng thời gian 一个星期 → dùng 刚, không dùng 刚才."},
+      {"t": "trans", "vi": "Tôi vừa mới tốt nghiệp, vẫn chưa có kinh nghiệm gì.", "parts": ["我", "刚", "毕业，", "还没有", "什么经验。"], "extra": ["刚才", "毕业了，"], "why": "'Vừa mới' + động từ → 刚 (đứng sau chủ ngữ). 刚 + V thường không thêm 了 ở sau."}
+    ]
+  }
+]

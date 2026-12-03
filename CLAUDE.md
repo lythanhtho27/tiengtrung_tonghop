@@ -36,6 +36,8 @@ thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của m
 luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe – viết từ/câu, chép chính tả + nghe hiểu Đúng/Sai với câu truyện, 15 trò chơi; lấy từ đã học ở mọi trang
   luyen_tap.html/.css/.js, lt_data.js, lt_data_wl.js (sinh tự động), lt_games_data.js (dữ liệu trò chơi viết sẵn)
   games/<id>.js       Mỗi trò chơi một file, tự đăng ký vào window.LT_GAMES (API: games/README.md)
+ngu_phap/             Luyện ngữ pháp HSK 3–5: 64 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + ~640 câu luyện 5 dạng, ôn theo lịch từng điểm
+  ngu_phap.html/.css/.js, np_data.js (sinh tự động từ tools/ngu_phap_src/np_*.json)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
 shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
                       srs_util.js (fuzzing ngày ôn, nối đọc→SRS, cặp nhầm cá nhân, ngữ pháp Boya), vocab_extra.js (đa âm, collocation, trái nghĩa, Hán Việt lệch nghĩa, ly hợp, lượng từ, tần suất, ngữ pháp, chùm từ — sinh tự động), extra_ui.js (`HocExtra`),
@@ -45,6 +47,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   extract_hsk_vocab.py, extract_vocab.py, word_list_data/HSK1-HSK6_full.xlsx
   hanviet/            Bảng âm Hán Việt theo (chữ, pinyin): hv_1..3.tsv, overrides.tsv (sửa tay), hanviet.py
   add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
+  build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) + BRIEF.md (quy cách)
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
@@ -164,7 +167,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
 
 - Chặng hiện tại là chặng đầu tiên chưa hoàn thành.
 - Khung "Ôn tập hôm nay" cộng `due` của mọi trang.
-- Mục "Công cụ bổ trợ": `doc_them`, `luyen_tap`, `thong_ke`, `word_learning`.
+- Mục "Công cụ bổ trợ": `doc_them`, `ngu_phap`, `luyen_tap`, `thong_ke`, `word_learning`.
 - `word_learning` (HSK 3.0) bị ẩn khỏi "Ôn tập hôm nay" và "Công cụ bổ trợ" khi `hsk_wl_srs_v3` chưa có thẻ nào (người dùng chưa học từ nào ở đó); khi ẩn có một dòng nhỏ kèm link "vẫn mở được".
 - `tuvung` và `sach_boya` đã ẩn khỏi trang chủ: nội dung trùng với `boya_learning`, file vẫn giữ và có dải thông báo chuyển trang. Thẻ SRS cũ của `tuvung` (`boya_tv_srs`) vẫn được ôn ở `hom_nay`; dòng "tuvung" trong khung "Ôn tập hôm nay" trỏ tới `hom_nay`.
 - **Link vào trang con:** `hsk_lotrinh.html?level=N`, `boya_learning.html?book=<id>&lesson=N`.
@@ -181,6 +184,7 @@ Không sửa tay các file dữ liệu sinh tự động. Sửa nguồn rồi ch
 | `tuvung/vocab_data.js` / `.json` | `sach_boya/tc1.html` … `tc4.html` | `python tools/extract_vocab.py` ⚠️ Bản `vocab_data` hiện tại có vài chỗ đã được sửa tay (ví dụ câu ví dụ "精神～"). Chạy lại script sẽ mất các chỗ sửa đó, nên kiểm tra `git diff` trước khi giữ. |
 | Âm Hán Việt: cột 8 của `hsk_vocab_data.js`, trường `han_viet` của `word_learning/json_data/quyen_*` | `tools/hanviet/hv_*.tsv` + `overrides.tsv` (sửa âm sai ở `overrides.tsv`) | `extract_hsk_vocab.py` tự điền khi Excel không có `[..]`. Với HSK 3.0 chạy `python tools/add_hanviet_wl.py` (ghi cả `.json` lẫn `.js`, giữ định dạng; dùng `--force` để ghi đè). |
 | `shared/dict_vi.js` | dữ liệu 3 trang + `tools/hanviet/` | `python tools/build_dict.py` (chạy sau khi đổi dữ liệu hoặc âm Hán Việt) |
+| `ngu_phap/np_data.js` | `tools/ngu_phap_src/np_*.json` (viết tay theo `BRIEF.md`) | `python -X utf8 tools/build_ngu_phap.py` (cần `pypinyin`, `jieba`; tự kiểm tra định dạng, đủ dạng bài, đáp án hợp lệ, câu trùng; `--check FILE` chỉ kiểm tra). Tự tính `full` (câu đúng) và pinyin. |
 | `shared/vocab_extra.js` | `shared/dict_vi.js`, `lt_data.js`, `lt_games_data.js`, `boya_data.json`, `doc_them_src/*.json`, `tools/vocab_extra_src.json` | `python tools/build_vocab_extra.py` (cần `pypinyin`, `jieba`) |
 | `doc_them/doc_index.js` (~700KB: mục lục mọi bài, mỗi bài có nhóm `g` và danh sách từ `w`; trang Đọc thêm và `hom_nay` dùng), `doc_them/texts/<g>.js` (nội dung bài, 27 file: mỗi bộ truyện `s8.js`, còn lại theo loại-cấp `article-4.js`; trang chỉ nạp file của bài đang mở), `doc_them/doc_exams.js` (đề luyện thi), `doc_them/world_data.js` (từ `world/world.json`) và `doc_them/doc_sents.js` (~2,2MB: 11.172 câu ví dụ cho 5.378 từ, 98% có bản dịch từng câu, `hom_nay` dùng khi ôn) | mọi `tools/doc_them_src/*.json` (`exam*.json` là đề luyện thi) + `recap/*.json` + `world/world.json` | `python tools/build_doc_them.py` (cần `pypinyin`, `jieba`). Script tự tính pinyin từng chữ và danh sách "từ ngoài cấp" (so với HSK 2.0 cộng HSK 3.0 cùng cấp; cụm tách nhầm cho vào `SPLIT_ARTIFACTS`). |
 | `shared/hanzi_parts.js` (~170KB: tách bộ của khoảng 3.300 chữ trong `HOC_DICT`) | `tools/hanzi_parts/dictionary.txt` (Make Me a Hanzi, tự tải nếu thiếu) + `tools/hanviet/` + `tools/hanzi_parts/unihan_vi.tsv` + bảng `RADICALS` (tên bộ thủ biến thể) trong script | `python tools/build_visual.py` (chạy sau `build_dict.py` khi thêm chữ mới) |
@@ -327,6 +331,16 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
     - Muốn thêm nhóm thì sửa thẳng `lt_games_data.js`; file này viết tay, không sinh tự động.
   - Trò chơi không ghi vào SRS. Thêm trò mới: tạo file theo README rồi thêm thẻ `<script>` vào `luyen_tap.html`.
 - **Test:** `window.__LT` để lộ `buildPool`, `sentencesFor`, `buildItems`, `startSession`, `openGame`, `gameList`, `state`, `session`.
+
+## Luyện ngữ pháp (`ngu_phap/`)
+
+- Người dùng tự thấy "chưa giỏi ngữ pháp" và muốn nhiều bài tập (12/2026). Trang độc lập, link ở mục "Công cụ bổ trợ" của trang chủ (huy hiệu = số điểm đến hạn).
+- **Dữ liệu** `NP_DATA = {cats, points[]}`; mỗi điểm `{id, level, cat, title, pattern (ngăn bằng " · "), explain, points[], mistakes[{wrong,right,why}], examples[{zh,vi,py}], ex[]}`; 9 nhóm trong `CATS` của `build_ngu_phap.py`.
+- **5 dạng bài** (mỗi bài có `vi`, `why`, `full`, `py`): `choose` (1 hoặc 2 chỗ trống `＿＿`, phương án cặp dạng `A…B`), `order` (mảnh theo đúng thứ tự, `alt` = câu đúng khác), `pos` (`{A}{B}{C}{D}` + `word`), `error` (chọn câu sai, `fix`), `trans` (dịch Việt → Trung bằng mảnh, `extra` = mảnh nhiễu). Mỗi điểm ≥ 3 choose, ≥ 2 order, ≥ 2 pos, ≥ 1 error, ≥ 1 trans.
+- **Trang:** danh sách theo nhóm (lọc cấp/nhóm/tìm/chỉ điểm yếu, trạng thái Mới/Đến hạn/Cần luyện/Đang học/Đã vững), trang một điểm (cấu trúc, giải thích, lỗi hay mắc, ví dụ có 🔊, làm lại câu đã sai), "🎯 Luyện hôm nay" (`buildToday`: điểm đến hạn → điểm yếu → 1–2 điểm mới theo cấp đang lọc → điểm đúng ít; mỗi điểm 2–4 câu, câu đang sai/chưa làm trước; điểm mới mở sẵn lý thuyết ở câu đầu). Câu sai hỏi lại cuối buổi, điểm tính lần đầu. Phím 1–4 / A–D, Enter, Backspace.
+- **Lịch ôn theo điểm** (`applyResults`, cả khi thoát giữa chừng): tỉ lệ đúng ≥ 90% → Nhớ (đúng hết ≥ 4 câu → Dễ), ≥ 70% → Khó, < 70% → Quên; điểm chưa đến hạn mà làm tốt thì không đẩy lịch. `schedule()` SM-2 rút gọn + `HocSRS.fuzzIv`.
+- **Key** `ngu_phap_v1` = `{settings{speak, py, n, lv, cat, weak}, pts{id: thẻ + n, ok}, items{"id:hash(full)": {t, c, w, at}}, days}` (đồng bộ). Tóm tắt `HocProgress("ngu_phap")` (`due` = số điểm đến hạn). URL `?p=<id>`, `?today=1`. Test: `window.__NP`.
+- **Thêm điểm/bài:** viết theo `tools/ngu_phap_src/BRIEF.md` (file mới `np_*.json`, mỗi file 4 điểm), chạy `--check` rồi build.
 
 ## Lộ trình từ vựng HSK (`hsk_lotrinh/`)
 

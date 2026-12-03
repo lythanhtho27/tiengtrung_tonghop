@@ -372,6 +372,8 @@
         const TOOLS = [
             { key: "doc_them", ic: "📖", name: "Đọc thêm: truyện, bài đọc, hội thoại, thành ngữ, luyện thi", url: "doc_them/doc_them.html",
               desc: "423 bài: 18 bộ truyện dài (220 chương, có 13 bộ truyện furry trinh thám, tình cảm, phiêu lưu), 123 bài đọc HSK 1–6 (có 28 truyện ngắn furry), 30 hội thoại, 50 thành ngữ có điển tích, 14 đề luyện đọc HSK 4–5. Dán bài bất kỳ để đọc có pinyin, chạm chữ tra Hán Việt." },
+            { key: "ngu_phap", ic: "📐", name: "Luyện ngữ pháp HSK 3–5", url: "ngu_phap/ngu_phap.html", dueTitle: "Điểm ngữ pháp đến hạn ôn",
+              desc: "64 điểm ngữ pháp hay nhầm (了/过/着, bổ ngữ, 把/被, so sánh, giới từ, phó từ 就/才/又/再, câu phức…): giải thích tiếng Việt, lỗi người Việt hay mắc, và khoảng 640 câu luyện giống đề HSK: chọn từ điền, sắp xếp câu, chọn vị trí đặt từ, tìm câu sai, dịch ghép câu. Ôn theo lịch." },
             { key: "luyen_tap", ic: "✍️", name: "Luyện tập & trò chơi", url: "luyen_tap/luyen_tap.html",
               desc: "Sắp xếp câu, nghe – viết và 14 trò chơi (ghép thẻ, đúng/sai, từ rơi, wordle chữ Hán…) bằng chính các từ bạn đã học ở mọi trang, ưu tiên từ hay quên." },
             { key: "word_learning", ic: "📚", name: "Giáo trình từ vựng HSK 3.0", url: "word_learning/word_learning.html",
@@ -383,7 +385,7 @@
             const d = P[t.key] ? P[t.key].due || 0 : 0;
             return `<a class="card tool" href="${t.url}"><span class="tool-ic">${t.ic}</span>
                 <span><h3>${t.name}</h3><p>${t.desc}</p></span>
-                ${d ? `<span class="due-badge" title="Từ đến hạn ôn">${fmt(d)}</span>` : ""}</a>`;
+                ${d ? `<span class="due-badge" title="${t.dueTitle || "Từ đến hạn ôn"}">${fmt(d)}</span>` : ""}</a>`;
         }).join("") + (WL_CARDS ? "" : `<p class="muted" style="grid-column:1/-1;font-size:13px;margin:4px 2px">Giáo trình HSK 3.0 đang ẩn vì bạn chưa học từ nào ở đó · <a href="word_learning/word_learning.html" style="color:var(--ui-primary)">vẫn mở được</a></p>`);
     })();
     </script>

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "d-yinwei-suoyi",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu nhân quả 因为…所以 / 由于…因此 / 之所以…是因为",
+    "pattern": "因为 + nguyên nhân，所以 + kết quả · 由于 + nguyên nhân，(因此) + kết quả · S + 之所以 + kết quả，是因为 + nguyên nhân",
+    "explain": "Ba cặp đều nói quan hệ nguyên nhân – kết quả, giống “vì… nên…” trong tiếng Việt. 因为…所以 dùng nhiều nhất, cả khi nói lẫn viết; 由于…因此 trang trọng hơn, hay gặp trong văn viết, tin tức. Tiếng Trung thường nói nguyên nhân trước, kết quả sau. Muốn nói kết quả trước rồi mới giải thích lý do thì dùng 之所以…是因为 (“sở dĩ… là vì…”).",
+    "points": [
+      "因为/由于 đứng đầu vế nguyên nhân; 所以/因此 đứng đầu vế kết quả (trước chủ ngữ).",
+      "由于 hay đi với 因此, mang sắc thái văn viết.",
+      "之所以 nằm ở vế đầu (kết quả), vế sau bắt buộc là 是因为, không phải 所以.",
+      "Có thể bỏ một trong hai từ của cặp: 因为下雨，比赛取消了。"
+    ],
+    "mistakes": [
+      {"wrong": "他之所以没来，所以他生病了。", "right": "他之所以没来，是因为他生病了。", "why": "之所以 nói kết quả trước nên vế sau phải là 是因为 (lý do), dùng 所以 là đảo ngược quan hệ."},
+      {"wrong": "我没去上课因为我病了。", "right": "我之所以没去上课，是因为我病了。", "why": "Tiếng Việt quen nói “kết quả + vì + lý do”. Tiếng Trung thường nói lý do trước (因为我病了，所以没去上课); muốn nói kết quả trước thì dùng 之所以…是因为."}
+    ],
+    "examples": [
+      {"zh": "因为路上堵车，所以我来晚了。", "vi": "Vì kẹt xe nên tôi đến muộn."},
+      {"zh": "由于准备得很充分，因此他们的表演非常成功。", "vi": "Do chuẩn bị rất kỹ nên buổi biểu diễn của họ rất thành công."},
+      {"zh": "他之所以受欢迎，是因为他总是愿意帮助别人。", "vi": "Sở dĩ anh ấy được yêu mến là vì anh ấy luôn sẵn lòng giúp người khác."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿今天下大雨，＿＿比赛推迟了。", "opts": ["因为…所以", "虽然…但是", "如果…就", "即使…也"], "a": 0, "vi": "Vì hôm nay mưa to nên trận đấu bị hoãn.", "why": "Mưa to là nguyên nhân, hoãn trận đấu là kết quả → 因为…所以. Không có ý trái ngược nên không dùng 虽然…但是."},
+      {"t": "choose", "q": "他之所以迟到，＿＿路上堵车了。", "opts": ["是因为", "所以", "因此", "由于"], "a": 0, "vi": "Sở dĩ anh ấy đến muộn là vì đường bị tắc.", "why": "Vế đầu có 之所以 (nói kết quả) thì vế sau nói lý do bằng 是因为."},
+      {"t": "choose", "q": "由于天气原因，航班取消了，＿＿我们只好改坐火车。", "opts": ["因此", "因为", "由于", "虽然"], "a": 0, "vi": "Do thời tiết, chuyến bay bị hủy, vì vậy chúng tôi đành chuyển sang đi tàu hỏa.", "why": "Vế cuối là kết quả → dùng 因此 (vì vậy). 因为/由于 dẫn nguyên nhân, không dẫn kết quả."},
+      {"t": "choose", "q": "我＿＿选择这家公司，是因为这里的同事都很友好。", "opts": ["之所以", "因为", "由于", "因此"], "a": 0, "vi": "Sở dĩ tôi chọn công ty này là vì đồng nghiệp ở đây đều rất thân thiện.", "why": "Vế sau là 是因为 → vế trước phải dùng 之所以, đặt sau chủ ngữ 我."},
+      {"t": "order", "parts": ["他", "因为", "感冒了，", "所以", "没来上课。"], "alt": ["因为他感冒了，所以没来上课。"], "vi": "Vì bị cảm nên cậu ấy không đến lớp.", "why": "Hai vế cùng chủ ngữ 他 nên 因为 đứng trước hoặc sau chủ ngữ đều được; 所以 đứng đầu vế kết quả."},
+      {"t": "order", "parts": ["我们之所以", "选择", "这家酒店，", "是因为", "它离机场很近。"], "vi": "Sở dĩ chúng tôi chọn khách sạn này là vì nó gần sân bay.", "why": "之所以 + kết quả ở vế đầu, 是因为 + lý do ở vế sau."},
+      {"t": "pos", "q": "因为路上堵车，{A}我们{B}到的时候{C}电影已经{D}开始了。", "word": "所以", "a": 0, "vi": "Vì đường tắc nên lúc chúng tôi đến phim đã bắt đầu rồi.", "why": "所以 là liên từ, đứng đầu vế kết quả, trước chủ ngữ 我们 — giống “nên” trong tiếng Việt."},
+      {"t": "pos", "q": "{A}这家饭店的菜又便宜又好吃，{B}每天{C}都有很多客人{D}来吃饭。", "word": "因此", "a": 1, "vi": "Món ăn của nhà hàng này vừa rẻ vừa ngon, vì vậy ngày nào cũng có rất nhiều khách đến ăn.", "why": "因此 dẫn kết quả nên đứng đầu vế sau, trước 每天. Đặt ở đầu câu thì thành “vì vậy món ăn rẻ và ngon”, sai quan hệ."},
+      {"t": "error", "opts": ["因为下雨，所以我们没去公园。", "由于时间不够，因此会议提前结束了。", "他之所以生气，所以你没告诉他。", "因为太忙，他忘了给妈妈打电话。"], "a": 2, "fix": "他之所以生气，是因为你没告诉他。", "vi": "Sở dĩ anh ấy giận là vì bạn không nói cho anh ấy biết.", "why": "之所以 phải đi với 是因为, không đi với 所以."},
+      {"t": "trans", "vi": "Sở dĩ tôi học tiếng Trung là vì tôi thích văn hóa Trung Quốc.", "parts": ["我之所以", "学汉语，", "是因为", "我喜欢", "中国文化。"], "extra": ["所以", "因为"], "why": "“Sở dĩ… là vì…” = 之所以…是因为; vế sau cần có 是, chỉ dùng 因为 là chưa đủ."}
+    ]
+  },
+  {
+    "id": "d-suiran-danshi",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu nhượng bộ 虽然…但是 / 尽管…还是/却",
+    "pattern": "虽然 + sự thật，但是/可是 + ý trái ngược · 尽管 + sự thật，(S) + 还是/却 + V",
+    "explain": "Dùng khi vế sau trái với điều ta chờ đợi từ vế trước, giống “tuy… nhưng…”, “mặc dù… nhưng…”. Vế trước là sự thật đã có. 尽管 nghĩa như 虽然 nhưng nhấn mạnh hơn, hay đi với 还是 hoặc 却. Lưu ý 但是/可是 là liên từ, đứng đầu vế sau (trước chủ ngữ); còn 却 và 还是 là phó từ, phải đứng sau chủ ngữ, trước động từ.",
+    "points": [
+      "虽然/尽管 đứng trước hoặc sau chủ ngữ của vế đầu (cùng chủ ngữ thì đứng sau cũng được).",
+      "但是/可是 đứng đầu vế sau, trước chủ ngữ.",
+      "却/还是 đứng sau chủ ngữ, trước động từ: 他却…, 不能说 却他….",
+      "尽管 (mặc dù) khác 不管 (bất kể): sau 尽管 là sự thật, không dùng câu hỏi như 怎么/什么."
+    ],
+    "mistakes": [
+      {"wrong": "他虽然很累，却他还在工作。", "right": "他虽然很累，却还在工作。", "why": "却 là phó từ, đứng sau chủ ngữ và trước động từ, không đứng đầu vế như 但是."},
+      {"wrong": "尽管你怎么说，我也不去。", "right": "不管你怎么说，我也不去。", "why": "Tiếng Việt “dù” dịch được cả 尽管 lẫn 不管. Có từ để hỏi (怎么, 什么, 谁…) thì phải dùng 不管/无论 (bất kể); 尽管 chỉ đi với sự thật."}
+    ],
+    "examples": [
+      {"zh": "虽然这个地方很远，但是风景非常美。", "vi": "Tuy nơi này rất xa nhưng phong cảnh rất đẹp."},
+      {"zh": "尽管医生让他多休息，他还是每天去公司。", "vi": "Mặc dù bác sĩ bảo anh ấy nghỉ ngơi nhiều, anh ấy vẫn ngày nào cũng đến công ty."},
+      {"zh": "大家都很高兴，她却一句话也不说。", "vi": "Mọi người đều rất vui, cô ấy lại chẳng nói một lời."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿这件衣服很漂亮，＿＿太贵了，我没买。", "opts": ["虽然…但是", "因为…所以", "如果…就", "不但…而且"], "a": 0, "vi": "Tuy chiếc áo này rất đẹp nhưng đắt quá, tôi không mua.", "why": "“Đẹp” và “đắt quá nên không mua” trái chiều nhau → dùng cặp nhượng bộ 虽然…但是."},
+      {"t": "choose", "q": "尽管外面下着大雨，他＿＿准时到了。", "opts": ["还是", "就", "才", "都"], "a": 0, "vi": "Mặc dù ngoài trời đang mưa to, anh ấy vẫn đến đúng giờ.", "why": "尽管 hay đi với 还是 (vẫn). 才 nghĩa là “muộn mới”, mâu thuẫn với 准时."},
+      {"t": "choose", "q": "虽然她学汉语只有一年，＿＿说得非常流利。", "opts": ["但是", "所以", "而且", "因此"], "a": 0, "vi": "Tuy cô ấy mới học tiếng Trung một năm nhưng nói rất lưu loát.", "why": "Học ít mà nói giỏi là ý trái ngược → 但是. 所以/因此 là kết quả, 而且 là thêm ý."},
+      {"t": "choose", "q": "我给他打了好几次电话，他＿＿一直没接。", "opts": ["却", "但是", "而且", "所以"], "a": 0, "vi": "Tôi gọi cho anh ấy mấy lần liền, anh ấy lại cứ không nghe máy.", "why": "Chỗ trống nằm sau chủ ngữ 他 → chỉ phó từ 却 đứng được. 但是/所以/而且 phải đứng trước chủ ngữ."},
+      {"t": "order", "parts": ["虽然", "他", "工作很忙，", "但是", "每天都", "坚持跑步。"], "alt": ["他虽然工作很忙，但是每天都坚持跑步。"], "vi": "Tuy công việc rất bận nhưng ngày nào anh ấy cũng kiên trì chạy bộ.", "why": "Hai vế cùng chủ ngữ 他 nên 虽然 đứng trước hay sau 他 đều được; 但是 đứng đầu vế sau."},
+      {"t": "order", "parts": ["尽管", "大家", "都反对，", "他", "却", "没有改变主意。"], "vi": "Mặc dù mọi người đều phản đối, anh ấy lại không thay đổi ý định.", "why": "Hai vế khác chủ ngữ (大家/他) nên 尽管 đứng đầu câu; 却 đứng sau chủ ngữ 他."},
+      {"t": "pos", "q": "{A}弟弟{B}比我小三岁，{C}个子{D}比我高。", "word": "却", "a": 3, "vi": "Em trai nhỏ hơn tôi ba tuổi, vậy mà lại cao hơn tôi.", "why": "却 là phó từ, đứng sau chủ ngữ của vế sau (个子) và trước vị ngữ 比我高."},
+      {"t": "pos", "q": "虽然这道题{A}很难，{B}他{C}想了一会儿{D}就做出来了。", "word": "但是", "a": 1, "vi": "Tuy bài này rất khó nhưng cậu ấy nghĩ một lúc là làm ra.", "why": "但是 là liên từ, đứng đầu vế sau, trước chủ ngữ 他 (khác với 却 đứng sau chủ ngữ)."},
+      {"t": "error", "opts": ["虽然天气很冷，但是他还是去游泳了。", "尽管他很努力，可是成绩还是不好。", "他虽然很累，却他还在工作。", "虽然我很想去，但是我没有时间。"], "a": 2, "fix": "他虽然很累，却还在工作。", "vi": "Anh ấy tuy rất mệt nhưng vẫn đang làm việc.", "why": "却 không đứng trước chủ ngữ; nó đứng sau chủ ngữ, trước động từ. Ở đây bỏ chủ ngữ lặp lại: 却还在工作."},
+      {"t": "trans", "vi": "Mặc dù chị ấy rất bận nhưng vẫn đến dự đám cưới của tôi.", "parts": ["她", "虽然", "很忙，", "但是", "还是", "来参加了", "我的婚礼。"], "alt": ["虽然她很忙，但是还是来参加了我的婚礼。"], "extra": ["所以", "因为"], "why": "“Mặc dù… nhưng vẫn…” = 虽然…但是…还是…. 还是 (vẫn) là phó từ, đứng trước động từ 来."}
+    ]
+  },
+  {
+    "id": "d-ruguo-jiu",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu giả thiết 如果/要是/假如…就 · 万一",
+    "pattern": "如果/要是/假如 + giả thiết，S + 就 + V · 万一 + điều không mong muốn，(S) + 就/怎么办",
+    "explain": "如果, 要是, 假如 đều là “nếu”; 要是 khẩu ngữ hơn, 假如 hơi văn viết. Vế sau thường có 就 (thì). Chú ý: 就 là phó từ nên đứng sau chủ ngữ của vế sau, không đứng trước chủ ngữ như chữ “thì” trong tiếng Việt. 万一 nghĩa là “lỡ như, nhỡ”: giả thiết một việc khó xảy ra và thường là việc không mong muốn.",
+    "points": [
+      "如果/要是/假如 đứng đầu câu hoặc sau chủ ngữ của vế đầu.",
+      "就 đứng sau chủ ngữ vế sau: 我们就去, không nói 就我们去.",
+      "万一 dùng cho chuyện không mong muốn, ít khả năng xảy ra (mất đồ, trễ xe, mưa…).",
+      "万一…呢？ = “lỡ… thì sao?”"
+    ],
+    "mistakes": [
+      {"wrong": "如果你有时间，就你来我家吧。", "right": "如果你有时间，你就来我家吧。", "why": "“Thì bạn đến…” trong tiếng Việt có “thì” đứng trước chủ ngữ, nhưng 就 là phó từ, phải đứng sau chủ ngữ 你."},
+      {"wrong": "万一我中了大奖，我就买房子。", "right": "要是我中了大奖，我就买房子。", "why": "万一 dùng cho chuyện không mong muốn (lỡ như). Chuyện tốt chỉ là giả thiết bình thường thì dùng 如果/要是."}
+    ],
+    "examples": [
+      {"zh": "要是明天不下雨，我们就去公园野餐。", "vi": "Nếu mai không mưa thì chúng ta đi công viên picnic."},
+      {"zh": "假如你是我，你会怎么做？", "vi": "Giả sử bạn là tôi, bạn sẽ làm thế nào?"},
+      {"zh": "多带一件外套吧，万一晚上降温呢？", "vi": "Mang thêm một cái áo khoác đi, lỡ tối trời trở lạnh thì sao?"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "如果明天下雨，我们＿＿不去爬山了。", "opts": ["就", "才", "却", "还"], "a": 0, "vi": "Nếu mai mưa thì chúng ta không đi leo núi nữa.", "why": "Câu giả thiết 如果… thì vế sau dùng 就 (thì), đặt sau chủ ngữ 我们."},
+      {"t": "choose", "q": "＿＿你有时间，＿＿来我家吃饭吧。", "opts": ["要是…就", "虽然…但是", "因为…所以", "即使…也"], "a": 0, "vi": "Nếu bạn có thời gian thì đến nhà tôi ăn cơm nhé.", "why": "“Có thời gian” là giả thiết → 要是…就. Câu mời (吧) không dùng 所以; 即使…也 là “dù… cũng”, sai nghĩa."},
+      {"t": "choose", "q": "带把伞吧，＿＿下雨就麻烦了。", "opts": ["万一", "因为", "虽然", "不管"], "a": 0, "vi": "Mang ô theo đi, lỡ mưa thì phiền lắm.", "why": "Mưa là chuyện không mong muốn, chưa chắc xảy ra → 万一 (lỡ như)."},
+      {"t": "choose", "q": "如果你早点儿出发，＿＿赶上火车了。", "opts": ["就能", "能就", "都能", "却能"], "a": 0, "vi": "Nếu bạn xuất phát sớm hơn một chút thì đã kịp tàu rồi.", "why": "就 đứng trước động từ năng nguyện 能: 就能 + V. 能就 sai trật tự."},
+      {"t": "order", "parts": ["如果", "你", "有什么问题，", "就", "给我", "打电话吧。"], "alt": ["你如果有什么问题，就给我打电话吧。"], "vi": "Nếu bạn có vấn đề gì thì gọi điện cho tôi nhé.", "why": "如果 đứng trước hoặc sau chủ ngữ 你; vế sau cùng chủ ngữ nên lược chủ ngữ, 就 đứng đầu vị ngữ."},
+      {"t": "order", "parts": ["万一", "他", "不同意，", "我们", "怎么办？"], "alt": ["他万一不同意，我们怎么办？"], "vi": "Lỡ anh ấy không đồng ý thì chúng ta làm sao?", "why": "万一 + chuyện không mong muốn; vế sau hỏi 怎么办 (làm thế nào)."},
+      {"t": "pos", "q": "要是{A}明天{B}天气好，{C}我们{D}去海边玩儿。", "word": "就", "a": 3, "vi": "Nếu ngày mai trời đẹp thì chúng ta đi biển chơi.", "why": "就 đứng sau chủ ngữ của vế sau (我们), trước động từ 去. Người Việt hay đặt nó trước chủ ngữ như chữ “thì”."},
+      {"t": "pos", "q": "你最好{A}先{B}给他{C}打个电话，{D}他不在家呢？", "word": "万一", "a": 3, "vi": "Tốt nhất bạn gọi điện cho anh ấy trước, lỡ anh ấy không có nhà thì sao?", "why": "万一…呢？ = “lỡ… thì sao?”, 万一 đứng đầu vế giả thiết, trước chủ ngữ 他."},
+      {"t": "error", "opts": ["如果你累了，就休息一会儿吧。", "要是明天下雨，我们就在家看电影。", "如果你不去，就我也不去。", "假如我有很多钱，我就去环游世界。"], "a": 2, "fix": "如果你不去，那我也不去。", "vi": "Nếu bạn không đi thì tôi cũng không đi.", "why": "就 không đứng trước chủ ngữ 我. Muốn có chữ “thì” ở đầu vế sau, dùng liên từ 那 (那我也不去)."},
+      {"t": "trans", "vi": "Nếu bạn gặp anh ấy thì bảo anh ấy gọi điện cho tôi.", "parts": ["如果", "你", "见到他，", "就", "让他", "给我打电话。"], "alt": ["你如果见到他，就让他给我打电话。"], "extra": ["才", "他就"], "why": "Giả thiết 如果…就; 就 đứng đầu vị ngữ của vế sau (chủ ngữ 你 được lược), không dùng 才."}
+    ]
+  },
+  {
+    "id": "d-jishi-ye",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu nhượng bộ giả thiết 即使/哪怕…也",
+    "pattern": "即使/哪怕 + giả thiết (thường là cực đoan)，S + 也 + V",
+    "explain": "即使 và 哪怕 nghĩa là “dù cho, cho dù, kể cả khi”: đưa ra một giả thiết (thường là trường hợp xấu nhất, cực đoan nhất) và khẳng định kết quả vẫn không đổi. 哪怕 khẩu ngữ hơn. Vế sau dùng 也, đứng sau chủ ngữ. Khác với 虽然 (nói sự thật đã có), 即使/哪怕 chủ yếu nói chuyện giả định, chưa xảy ra.",
+    "points": [
+      "Đi với 也, không đi với 但是: 即使…也….",
+      "也 đứng sau chủ ngữ vế sau, trước động từ.",
+      "Sự thật đã xảy ra → 虽然…但是; giả định → 即使/哪怕…也.",
+      "Hay đi với 再 + tính từ: 即使再忙，也要…(dù bận mấy cũng…)."
+    ],
+    "mistakes": [
+      {"wrong": "即使明天下雨，但是我们要去。", "right": "即使明天下雨，我们也要去。", "why": "即使 đi với 也, không đi với 但是 (但是 là cặp của 虽然)."},
+      {"wrong": "即使下雨，也我们要去。", "right": "即使下雨，我们也要去。", "why": "也 là phó từ, đứng sau chủ ngữ 我们, không đứng đầu vế như “cũng” bị dịch sát."}
+    ],
+    "examples": [
+      {"zh": "即使失败了，我也不后悔。", "vi": "Dù có thất bại, tôi cũng không hối hận."},
+      {"zh": "哪怕只有一个人支持我，我也要坚持下去。", "vi": "Cho dù chỉ có một người ủng hộ tôi, tôi cũng sẽ kiên trì đến cùng."},
+      {"zh": "即使工作再累，她也会给孩子讲故事。", "vi": "Dù công việc mệt đến mấy, cô ấy cũng kể chuyện cho con nghe."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "即使明天下大雨，比赛＿＿会照常进行。", "opts": ["也", "就", "才", "却"], "a": 0, "vi": "Cho dù mai mưa to, trận đấu cũng sẽ diễn ra như thường.", "why": "即使 luôn đi với 也: giả thiết xấu nhưng kết quả không đổi."},
+      {"t": "choose", "q": "＿＿再忙，你＿＿要按时吃饭。", "opts": ["哪怕…也", "因为…所以", "只要…就", "虽然…但是"], "a": 0, "vi": "Dù bận đến mấy, bạn cũng phải ăn cơm đúng giờ.", "why": "“再忙” là giả định ở mức cực đoan → 哪怕…也. 虽然 nói sự thật, không đi với 再 + tính từ kiểu này."},
+      {"t": "choose", "q": "＿＿明天考试不及格，我也不会放弃。", "opts": ["即使", "虽然", "因为", "只要"], "a": 0, "vi": "Cho dù ngày mai thi trượt, tôi cũng sẽ không bỏ cuộc.", "why": "Thi trượt ngày mai là chuyện chưa xảy ra (giả định) và vế sau có 也 → 即使. 虽然 chỉ dùng cho sự thật."},
+      {"t": "choose", "q": "他昨天＿＿发烧了，但是还是来上班了。", "opts": ["虽然", "即使", "哪怕", "只要"], "a": 0, "vi": "Hôm qua tuy anh ấy bị sốt nhưng vẫn đi làm.", "why": "Sốt hôm qua là sự thật và vế sau có 但是 → 虽然. 即使/哪怕 đi với 也, không đi với 但是."},
+      {"t": "order", "parts": ["即使", "你", "不说，", "我", "也", "知道。"], "alt": ["你即使不说，我也知道。"], "vi": "Dù bạn không nói, tôi cũng biết.", "why": "即使 đứng đầu câu (hoặc sau chủ ngữ 你); 也 đứng sau chủ ngữ 我 của vế sau."},
+      {"t": "order", "parts": ["哪怕", "只有", "一点儿希望，", "我们", "也要", "试一试。"], "vi": "Cho dù chỉ còn một chút hy vọng, chúng ta cũng phải thử.", "why": "哪怕 + giả thiết cực đoan (只有一点儿希望); vế sau chủ ngữ + 也要 + V."},
+      {"t": "pos", "q": "即使{A}父母{B}不同意，{C}我{D}要和她结婚。", "word": "也", "a": 3, "vi": "Dù bố mẹ không đồng ý, tôi cũng sẽ cưới cô ấy.", "why": "也 đứng sau chủ ngữ 我, trước động từ năng nguyện 要."},
+      {"t": "pos", "q": "{A}他跪下来{B}求我，{C}我{D}也不会原谅他。", "word": "哪怕", "a": 0, "vi": "Cho dù anh ta quỳ xuống van xin tôi, tôi cũng sẽ không tha thứ cho anh ta.", "why": "哪怕 dẫn vế giả thiết nên đứng đầu vế đầu, trước chủ ngữ 他; nó không chen vào giữa cụm động từ."},
+      {"t": "error", "opts": ["即使明天下雪，我们也要去。", "哪怕只有十分钟，我也想见你一面。", "即使你说得对，也应该注意说话的态度。", "即使他很累，但是他还在工作。"], "a": 3, "fix": "虽然他很累，但是他还在工作。", "vi": "Tuy anh ấy rất mệt nhưng anh ấy vẫn đang làm việc.", "why": "即使 không đi với 但是. Đây là sự thật đang diễn ra nên dùng 虽然…但是."},
+      {"t": "trans", "vi": "Dù khó khăn lớn đến mấy, chúng ta cũng không được bỏ cuộc.", "parts": ["即使", "困难", "再大，", "我们", "也", "不能放弃。"], "extra": ["就", "虽然"], "why": "“Dù… đến mấy… cũng” = 即使 + 再 + tính từ… 也…. 虽然 không đi với 再 và 也 như vậy."}
+    ]
+  }
+]

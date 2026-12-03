@@ -1,0 +1,148 @@
+[
+  {
+    "id": "b-ba-basic",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu chữ 把 cơ bản",
+    "pattern": "S + 把 + O (xác định) + V + thành phần khác · thành phần khác: bổ ngữ (完/好/干净…), 了, 一下, động từ lặp (擦一擦)",
+    "explain": "Câu chữ 把 dùng khi muốn nói chủ ngữ \"xử lý\" một sự vật cụ thể và làm nó thay đổi ra sao: đóng cửa lại, ăn hết cơm, giặt sạch áo. Tân ngữ được kéo lên trước động từ nhờ 把, nên tiếng Việt \"đóng cửa lại\" thành 把门关上. Tân ngữ phải là thứ người nghe đã biết (这本书, 我的手机, 作业…), không phải \"một cái nào đó\". Quan trọng nhất: sau động từ KHÔNG được để trơn, phải có kết quả, 了, 一下… cho biết việc xử lý ra sao.",
+    "points": [
+      "Tân ngữ sau 把 là vật xác định: 这/那…, của ai đó, hoặc đã nhắc tới.",
+      "Động từ không đứng một mình ở cuối: thêm bổ ngữ (完、好、干净、坏…), 了, 一下 hoặc lặp động từ.",
+      "Trật tự: chủ ngữ + (phó từ) + 把 + tân ngữ + động từ + thành phần khác.",
+      "Động từ phải có tác động thật lên tân ngữ (làm, ăn, giặt, đóng…)."
+    ],
+    "mistakes": [
+      {"wrong": "我把作业做。", "right": "我把作业做完了。", "why": "Câu 把 không kết thúc bằng động từ trơn; cần cho biết kết quả (完) hoặc ít nhất có 了."},
+      {"wrong": "请关上门把。", "right": "请把门关上。", "why": "把 + tân ngữ phải đứng TRƯỚC động từ, không đặt cuối câu theo trật tự tiếng Việt."},
+      {"wrong": "我把一本书看完了。", "right": "我把那本书看完了。", "why": "Tân ngữ của 把 thường là vật xác định (那本书), không phải \"một cuốn nào đó\"."}
+    ],
+    "examples": [
+      {"zh": "请把门关上。", "vi": "Hãy đóng cửa lại."},
+      {"zh": "我把衣服洗干净了。", "vi": "Tôi giặt sạch quần áo rồi."},
+      {"zh": "你把这个字写一下。", "vi": "Bạn viết thử chữ này xem."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你＿＿这些水果洗一下，我们马上就吃。", "opts": ["把", "被", "让", "对"], "a": 0, "vi": "Bạn rửa chỗ hoa quả này một chút, chúng ta ăn ngay.", "why": "Người nói bảo người nghe xử lý (rửa) hoa quả → 把 + tân ngữ + 洗一下. 被 là bị động, nghĩa ngược lại."},
+      {"t": "choose", "q": "你先把作业＿＿，再去玩儿。", "opts": ["写", "写完", "完写"], "a": 1, "vi": "Con làm xong bài tập trước rồi hãy đi chơi.", "why": "Sau động từ trong câu 把 phải có thành phần khác; 写完 = viết xong (bổ ngữ kết quả đứng SAU động từ)."},
+      {"t": "choose", "q": "弟弟＿＿我的电脑弄坏了，我很生气。", "opts": ["把", "被", "让"], "a": 0, "vi": "Em trai làm hỏng máy tính của tôi, tôi rất tức.", "why": "Em trai (chủ ngữ) là người làm hỏng máy tính → 把. Nếu dùng 被 thì em trai bị máy tính làm hỏng, vô lý."},
+      {"t": "choose", "q": "桌子太脏了，你把它＿＿吧。", "opts": ["擦", "擦一擦", "擦过", "擦着"], "a": 1, "vi": "Bàn bẩn quá, bạn lau một chút đi.", "why": "Động từ lặp lại (擦一擦) cũng là \"thành phần khác\"; 擦 trơn thì thiếu, 擦过/擦着 sai nghĩa."},
+      {"t": "order", "parts": ["妈妈", "已经", "把", "晚饭", "做好了。"], "vi": "Mẹ đã nấu xong bữa tối rồi.", "why": "Phó từ 已经 đứng trước 把; 把 + 晚饭 + 做好了 (động từ + kết quả)."},
+      {"t": "order", "parts": ["请你", "把", "空调", "关一下。"], "vi": "Bạn tắt điều hòa giúp một chút.", "why": "把 + tân ngữ (空调) + động từ + 一下. Tiếng Việt nói \"tắt điều hòa\" nhưng tiếng Trung đưa 空调 lên trước động từ."},
+      {"t": "pos", "q": "{A}他{B}昨天{C}车{D}开回家了。", "word": "把", "a": 2, "vi": "Hôm qua anh ấy lái xe về nhà rồi.", "why": "Trạng ngữ thời gian 昨天 đứng trước 把; 把 đứng ngay trước tân ngữ 车."},
+      {"t": "pos", "q": "{A}小狗{B}把我的新鞋{C}咬{D}了。", "word": "坏", "a": 3, "vi": "Con chó con cắn hỏng đôi giày mới của tôi rồi.", "why": "Bổ ngữ kết quả 坏 đứng ngay sau động từ 咬 → 咬坏了, đúng như tiếng Việt \"cắn hỏng\"."},
+      {"t": "error", "opts": ["我把窗户打开了。", "你把这件事告诉他吧。", "我把那个电影看。", "她把头发剪短了。"], "a": 2, "fix": "我把那个电影看完了。", "vi": "Tôi xem xong bộ phim đó rồi.", "why": "Câu 把 không thể kết thúc bằng động từ trơn 看; thêm bổ ngữ 完 (và 了)."},
+      {"t": "trans", "vi": "Anh ấy uống hết cốc sữa đó rồi.", "parts": ["他", "把", "那杯牛奶", "喝完了。"], "extra": ["被", "完喝了。"], "why": "Tân ngữ xác định 那杯牛奶 đứng sau 把; kết quả 完 đứng SAU động từ 喝, không đứng trước."}
+    ]
+  },
+  {
+    "id": "b-ba-adv",
+    "level": 5,
+    "cat": "Câu đặc biệt",
+    "title": "Câu chữ 把 nâng cao",
+    "pattern": "S + 把 + O + V在/到/给/成 + X · S + 没/不/别 + 把 + O + V… · S + 能/想/应该 + 把 + O + V…",
+    "explain": "Khi muốn nói vật được đặt ở đâu (放在), đưa tới đâu (送到), giao cho ai (交给), biến thành gì (翻译成), tiếng Trung gần như bắt buộc dùng 把: 把书放在桌子上, không nói 放书在桌子上. Phủ định (没、不、别) và động từ năng nguyện (能、想、要、应该) luôn đứng TRƯỚC 把, không chen giữa tân ngữ và động từ. Một số động từ không có tác động xử lý nên không dùng với 把: 是、有、在、知道、认识、喜欢、觉得、同意、来、去….",
+    "points": [
+      "V在 + nơi chốn, V到 + nơi chốn, V给 + người, V成 + kết quả mới: thường phải dùng 把.",
+      "没/不/别 + 把…: 我没把钥匙带来 (không nói 我把钥匙没带来).",
+      "能/想/要/应该 + 把…: 你能把门打开吗？",
+      "Không dùng 把 với động từ cảm nhận, nhận biết, tồn tại: 知道、认识、喜欢、有、是…"
+    ],
+    "mistakes": [
+      {"wrong": "我放书在桌子上了。", "right": "我把书放在桌子上了。", "why": "Tiếng Việt \"để sách lên bàn\"; tiếng Trung khi có V在 + nơi chốn thì dùng 把 đưa tân ngữ lên trước."},
+      {"wrong": "我把钥匙没带来。", "right": "我没把钥匙带来。", "why": "Từ phủ định 没 đứng trước 把, không đứng trước động từ."},
+      {"wrong": "我把他认识了。", "right": "我认识他了。", "why": "认识 không tác động làm tân ngữ thay đổi, nên không dùng trong câu 把."}
+    ],
+    "examples": [
+      {"zh": "请把这本书交给王老师。", "vi": "Hãy giao cuốn sách này cho thầy Vương."},
+      {"zh": "他没把这件事告诉妻子。", "vi": "Anh ấy không kể chuyện này cho vợ."},
+      {"zh": "你能把这篇文章翻译成越南语吗？", "vi": "Bạn có thể dịch bài này sang tiếng Việt không?"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "请把这句话翻译＿＿中文。", "opts": ["成", "在", "到", "给"], "a": 0, "vi": "Hãy dịch câu này sang tiếng Trung.", "why": "Biến thành một thứ khác (ngôn ngữ khác) → V成. 翻译成中文 = dịch thành tiếng Trung."},
+      {"t": "choose", "q": "他把钱包忘＿＿出租车上了。", "opts": ["给", "成", "在", "到"], "a": 2, "vi": "Anh ấy để quên ví trên taxi rồi.", "why": "Vật nằm lại ở một nơi → V在 + nơi chốn: 忘在出租车上."},
+      {"t": "choose", "q": "你应该把真实情况＿＿父母。", "opts": ["知道", "告诉", "认识", "明白"], "a": 1, "vi": "Bạn nên nói tình hình thật cho bố mẹ biết.", "why": "告诉 là hành động tác động (nói cho ai) nên dùng được với 把; 知道/认识/明白 là nhận biết, không dùng với 把."},
+      {"t": "order", "parts": ["你", "千万别", "把", "这件事", "告诉别人。"], "vi": "Bạn tuyệt đối đừng kể chuyện này cho người khác.", "why": "别 (phủ định) đứng trước 把; 把 + 这件事 + 告诉 + người nghe."},
+      {"t": "order", "parts": ["我们", "应该", "把", "垃圾", "扔到垃圾桶里。"], "vi": "Chúng ta nên vứt rác vào thùng rác.", "why": "Động từ năng nguyện 应该 đứng trước 把; V到 + nơi chốn (扔到垃圾桶里) đi kèm câu 把."},
+      {"t": "pos", "q": "{A}他{B}把{C}护照{D}带来，所以没上飞机。", "word": "没", "a": 1, "vi": "Anh ấy không mang hộ chiếu theo nên không lên được máy bay.", "why": "Phủ định 没 đứng trước 把 cả cụm: 没把护照带来. Người Việt hay đặt \"không\" sát động từ (把护照没带来) là sai."},
+      {"t": "pos", "q": "{A}你{B}把{C}这些资料{D}整理好吗？", "word": "能", "a": 1, "vi": "Bạn có thể sắp xếp xong chỗ tài liệu này không?", "why": "Động từ năng nguyện 能 đứng trước 把, giống phó từ phủ định."},
+      {"t": "error", "opts": ["我把他的名字忘了。", "她把房间布置得很漂亮。", "我把这个消息知道了。", "他把车停在了门口。"], "a": 2, "fix": "我知道这个消息了。", "vi": "Tôi biết tin này rồi.", "why": "知道 là động từ nhận biết, không làm tân ngữ thay đổi → không dùng 把."},
+      {"t": "error", "opts": ["我没把钥匙带出来。", "你不要把窗户关上。", "他把作业没写完。", "我想把这张照片寄给奶奶。"], "a": 2, "fix": "他没把作业写完。", "vi": "Cậu ấy chưa làm xong bài tập.", "why": "没 phải đứng trước 把, không chen giữa tân ngữ và động từ."},
+      {"t": "trans", "vi": "Tôi muốn đổi đô la Mỹ sang nhân dân tệ.", "parts": ["我", "想", "把美元", "换成", "人民币。"], "extra": ["换在", "被美元"], "why": "想 đứng trước 把; đổi thành thứ khác dùng V成 (换成), không dùng 换在."}
+    ]
+  },
+  {
+    "id": "b-bei",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu bị động 被/叫/让",
+    "pattern": "S (người/vật chịu tác động) + 被 + (tác nhân) + V + thành phần khác · S + 叫/让 + tác nhân (bắt buộc) + V + thành phần khác",
+    "explain": "Câu bị động nói chủ ngữ chịu tác động của người khác, thường là việc không mong muốn (bị mất, bị phê bình, bị làm hỏng). 被 có thể bỏ tác nhân (我的自行车被偷了), còn 叫 và 让 (khẩu ngữ) bắt buộc có tác nhân (让小偷偷了). Giống câu 把, sau động từ cần thành phần khác (了, bổ ngữ…), phủ định và năng nguyện đặt trước 被. Lưu ý: chữ \"bị\" trong tiếng Việt không phải lúc nào cũng là 被: \"bị cảm\", \"bị ốm\" chỉ là 感冒、生病.",
+    "points": [
+      "被 + (tác nhân) + V: tác nhân có thể bỏ. 叫/让 + tác nhân + V: không được bỏ tác nhân.",
+      "Thường mang sắc thái bất lợi; 叫/让 dùng nhiều trong văn nói.",
+      "Sau động từ cần 了/bổ ngữ: 被老师批评了, 被风吹开了.",
+      "没/不/别, 能/会… đứng trước 被: 没被发现.",
+      "\"Bị ốm, bị cảm, bị muộn\" không dùng 被."
+    ],
+    "mistakes": [
+      {"wrong": "我被感冒了。", "right": "我感冒了。", "why": "\"Bị cảm\" trong tiếng Việt không phải bị động; 感冒 tự nó đã là \"bị cảm\"."},
+      {"wrong": "我的钱包让偷了。", "right": "我的钱包让小偷偷了。", "why": "叫/让 bắt buộc có tác nhân phía sau; chỉ 被 mới được bỏ tác nhân."},
+      {"wrong": "他被老师批评。", "right": "他被老师批评了。", "why": "Câu bị động thường không kết thúc bằng động từ trơn; cần 了 hoặc bổ ngữ."}
+    ],
+    "examples": [
+      {"zh": "我的自行车被偷了。", "vi": "Xe đạp của tôi bị trộm rồi."},
+      {"zh": "衣服让雨淋湿了。", "vi": "Quần áo bị mưa làm ướt rồi."},
+      {"zh": "这件事没被别人知道。", "vi": "Chuyện này không bị người khác biết."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "糟糕，我的雨伞＿＿拿走了！", "opts": ["被", "叫", "让", "把"], "a": 0, "vi": "Hỏng rồi, ô của tôi bị lấy mất rồi!", "why": "Ở đây không có tác nhân sau chỗ trống; chỉ 被 được bỏ tác nhân, còn 叫/让 bắt buộc có người làm."},
+      {"t": "choose", "q": "我的钱包＿＿小偷偷走了。", "opts": ["把", "使", "让", "对"], "a": 2, "vi": "Ví của tôi bị kẻ trộm lấy mất rồi.", "why": "让 + tác nhân (小偷) + V là câu bị động khẩu ngữ. 把 thì nghĩa ngược (ví lấy trộm kẻ trộm); 使 là gây khiến, không dùng ở đây."},
+      {"t": "choose", "q": "那本书还＿＿被借走，你快去图书馆吧。", "opts": ["没", "不", "别"], "a": 0, "vi": "Cuốn sách đó vẫn chưa bị mượn mất, bạn mau đến thư viện đi.", "why": "Việc chưa xảy ra → 没 (还没), đặt trước 被."},
+      {"t": "order", "parts": ["窗户", "被", "大风", "吹开了。"], "vi": "Cửa sổ bị gió lớn thổi bật ra.", "why": "Vật chịu tác động (窗户) đứng đầu; 被 + tác nhân (大风) + V + kết quả (吹开了)."},
+      {"t": "order", "parts": ["我的", "蛋糕", "让", "小猫", "吃了一半。"], "vi": "Cái bánh của tôi bị con mèo ăn mất một nửa.", "why": "让 dùng làm bị động thì phải có tác nhân ngay sau (小猫); sau động từ có thành phần khác (了一半)."},
+      {"t": "pos", "q": "{A}我的手机{B}昨天{C}弟弟{D}摔坏了。", "word": "被", "a": 2, "vi": "Hôm qua điện thoại của tôi bị em trai làm rơi hỏng.", "why": "Trạng ngữ thời gian 昨天 đứng trước 被; 被 đứng ngay trước tác nhân 弟弟."},
+      {"t": "pos", "q": "{A}那封信{B}被{C}风{D}吹走，还在桌子上。", "word": "没", "a": 1, "vi": "Lá thư đó không bị gió thổi bay, vẫn còn trên bàn.", "why": "Phủ định 没 đứng trước 被, không đặt trước động từ."},
+      {"t": "error", "opts": ["我的自行车被偷了。", "我的书叫弄丢了。", "他被老师批评了一顿。", "杯子被弟弟打破了。"], "a": 1, "fix": "我的书叫妹妹弄丢了。", "vi": "Sách của tôi bị em gái làm mất rồi.", "why": "叫 làm bị động bắt buộc có tác nhân; không có tác nhân thì phải dùng 被."},
+      {"t": "error", "opts": ["他的建议被经理接受了。", "我昨天被感冒了，没去上课。", "门被风吹开了。", "他让雨淋湿了。"], "a": 1, "fix": "我昨天感冒了，没去上课。", "vi": "Hôm qua tôi bị cảm, không đi học.", "why": "\"Bị cảm\" không phải bị động; dịch chữ \"bị\" thành 被 là lỗi rất hay gặp của người Việt."},
+      {"t": "trans", "vi": "Cái ô của tôi bị người khác cầm nhầm rồi.", "parts": ["我的雨伞", "被", "别人", "拿错了。"], "extra": ["把", "错拿了。"], "why": "Vật chịu tác động đứng đầu + 被 + tác nhân; bổ ngữ 错 đứng SAU động từ: 拿错 (cầm nhầm)."}
+    ]
+  },
+  {
+    "id": "b-jianyu",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu kiêm ngữ 使/让/叫/令 và 请/派/要求",
+    "pattern": "A + 使/让/叫/令 + B + V/tính từ (A khiến B…) · A + 请/派/要求 + B + V (A mời/cử/yêu cầu B làm gì)",
+    "explain": "Câu kiêm ngữ có hai động từ, trong đó tân ngữ của động từ thứ nhất đồng thời là chủ ngữ của động từ thứ hai: 老师让我们读课文 (\"我们\" vừa bị \"bảo\" vừa là người \"đọc\"). Nhóm 使/令 nghĩa là \"khiến, làm cho\", thường đi với cảm xúc, trạng thái (使人高兴, 令人感动); 让/叫 vừa là \"khiến\" vừa là \"bảo\". Nhóm 请 (mời, nhờ), 派 (cử, phái), 要求 (yêu cầu) chỉ người ra lệnh hay đề nghị. Phủ định đặt trước động từ thứ nhất: 妈妈不让我玩手机.",
+    "points": [
+      "使/令: khiến (thường với cảm xúc/trạng thái); văn viết. 令人 + tính từ là cụm cố định: 令人感动.",
+      "让/叫: khẩu ngữ, vừa \"khiến\" vừa \"bảo, cho phép\".",
+      "请 = mời/nhờ; 派 = cấp trên cử đi; 要求 = yêu cầu.",
+      "Không/chưa đặt trước động từ thứ nhất: 公司没派他去.",
+      "使/令 không dùng cho mệnh lệnh cụ thể (không nói 我使他买书)."
+    ],
+    "mistakes": [
+      {"wrong": "这个消息使高兴大家。", "right": "这个消息使大家很高兴。", "why": "Người chịu tác động (大家) đứng ngay sau 使, rồi mới đến trạng thái; không theo trật tự \"làm vui mọi người\" của tiếng Việt."},
+      {"wrong": "我使他帮我买一本书。", "right": "我请他帮我买一本书。", "why": "使/令 chỉ \"gây ra\" cảm xúc, trạng thái; nhờ ai làm việc cụ thể dùng 请/让."},
+      {"wrong": "我派朋友来我家吃饭。", "right": "我请朋友来我家吃饭。", "why": "派 là cấp trên cử người đi làm nhiệm vụ; mời bạn bè dùng 请."}
+    ],
+    "examples": [
+      {"zh": "他的话使我很感动。", "vi": "Lời anh ấy khiến tôi rất cảm động."},
+      {"zh": "老师让我们每天读课文。", "vi": "Thầy giáo bảo chúng tôi mỗi ngày đọc bài khóa."},
+      {"zh": "公司派小李去上海工作。", "vi": "Công ty cử Tiểu Lý đi Thượng Hải làm việc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个好消息＿＿大家都非常高兴。", "opts": ["使", "把", "被", "对"], "a": 0, "vi": "Tin vui này khiến mọi người đều rất vui.", "why": "\"Khiến ai thế nào\" → 使 + người + trạng thái. 把/被 cần động từ xử lý, 对 là giới từ \"đối với\"."},
+      {"t": "choose", "q": "经理＿＿我明天去上海出差。", "opts": ["使", "令", "派", "被"], "a": 2, "vi": "Giám đốc cử tôi ngày mai đi công tác Thượng Hải.", "why": "Cấp trên cử người đi làm nhiệm vụ → 派. 使/令 chỉ gây ra cảm xúc, trạng thái, không dùng cho mệnh lệnh."},
+      {"t": "choose", "q": "这位老人的故事真＿＿人感动。", "opts": ["请", "令", "派", "被"], "a": 1, "vi": "Câu chuyện của cụ già này thật khiến người ta cảm động.", "why": "令人 + tính từ cảm xúc là cụm cố định: 令人感动、令人失望."},
+      {"t": "choose", "q": "周末我想＿＿几个朋友来家里吃饭。", "opts": ["使", "请", "令", "派"], "a": 1, "vi": "Cuối tuần tôi muốn mời vài người bạn đến nhà ăn cơm.", "why": "Mời ai làm gì → 请 + người + V. 派 là cấp trên cử đi, không dùng với bạn bè."},
+      {"t": "order", "parts": ["她的笑声", "让", "大家", "忘记了", "烦恼。"], "vi": "Tiếng cười của cô ấy khiến mọi người quên đi phiền muộn.", "why": "A + 让 + B + V: 大家 vừa là tân ngữ của 让 vừa là chủ ngữ của 忘记."},
+      {"t": "order", "parts": ["公司", "要求", "员工", "九点以前", "到办公室。"], "vi": "Công ty yêu cầu nhân viên có mặt ở văn phòng trước chín giờ.", "why": "要求 + người + việc cần làm; trạng ngữ thời gian 九点以前 đứng trước động từ 到."},
+      {"t": "pos", "q": "{A}公司{B}派{C}他{D}去北京，派的是小王。", "word": "没", "a": 1, "vi": "Công ty không cử anh ấy đi Bắc Kinh, người được cử là Tiểu Vương.", "why": "Phủ định đặt trước động từ thứ nhất (派): 没派他去."},
+      {"t": "pos", "q": "{A}这件事{B}使{C}他{D}很难过。", "word": "感到", "a": 3, "vi": "Chuyện này khiến anh ấy cảm thấy rất buồn.", "why": "Sau 使 + người là động từ/trạng thái thứ hai: 使他感到很难过."},
+      {"t": "error", "opts": ["这个结果让大家很失望。", "他的经历令我很感动。", "妈妈不让我晚上出去。", "我使他帮我买一本书。"], "a": 3, "fix": "我请他帮我买一本书。", "vi": "Tôi nhờ anh ấy mua giúp tôi một cuốn sách.", "why": "使 chỉ gây ra cảm xúc, trạng thái; nhờ người khác làm việc cụ thể phải dùng 请 (hoặc 让)."},
+      {"t": "trans", "vi": "Câu chuyện này khiến tôi nhớ đến bà nội.", "parts": ["这个故事", "使我", "想起了", "奶奶。"], "extra": ["我使", "被我"], "why": "Chủ thể gây ra (这个故事) + 使 + người chịu ảnh hưởng (我) + 想起."}
+    ]
+  }
+]

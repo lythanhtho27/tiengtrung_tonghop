@@ -1,0 +1,152 @@
+[
+  {
+    "id": "a-le",
+    "level": 3,
+    "cat": "Trợ từ & thời thể",
+    "title": "了 động thái (hoàn thành) và 了 cuối câu (thay đổi)",
+    "pattern": "S + V + 了 + (số lượng) + O · Câu + 了 (tình huống thay đổi, = \"rồi\") · Phủ định: 没(有) + V (bỏ 了)",
+    "explain": "了 đứng ngay sau động từ (了 động thái) cho biết hành động đã xảy ra, đã hoàn thành; tân ngữ sau nó thường có số lượng hoặc định ngữ: 我买了三本书. 了 đứng cuối câu (了 ngữ khí) cho biết tình huống đã thay đổi, có điều mới xuất hiện, gần với \"rồi\" trong tiếng Việt: 下雨了 (mưa rồi), 我二十岁了. Lưu ý 了 không phải dấu thì quá khứ: thói quen lặp lại trong quá khứ không dùng 了, và câu phủ định bằng 没 thì bỏ 了.",
+    "points": [
+      "V + 了 + số lượng/định ngữ + O: 喝了两杯茶、看了一部好电影",
+      "V了 + tân ngữ trơn (我吃了饭) nghe như chưa nói hết: thêm vế sau (吃了饭就走) hoặc chuyển 了 ra cuối câu (我吃饭了)",
+      "了 cuối câu = \"rồi\", báo thay đổi: 天黑了、他是大学生了",
+      "不 + V + 了 = không… nữa: 我不喝咖啡了",
+      "Phủ định việc đã xảy ra: 没(有) + V, không kèm 了; hỏi \"…chưa?\": …了吗？/ …了没有？"
+    ],
+    "mistakes": [
+      {"wrong": "我昨天没去学校了。", "right": "我昨天没去学校。", "why": "Đã phủ định bằng 没 thì bỏ 了. Tiếng Việt nói \"hôm qua tôi đã không đi\", nhưng tiếng Trung không ghép 没 với 了."},
+      {"wrong": "以前我每天都去游泳了。", "right": "以前我每天都去游泳。", "why": "Việc lặp lại thành thói quen trong quá khứ không dùng 了. 了 không phải dấu \"đã\" của thì quá khứ."},
+      {"wrong": "我吃了饭。", "right": "我吃了一碗饭。", "why": "V了 + tân ngữ trơn nghe như câu bị cắt ngang. Thêm số lượng (一碗), thêm vế sau (吃了饭就走), hoặc nói 我吃饭了。"}
+    ],
+    "examples": [
+      {"zh": "我买了三本书。", "vi": "Tôi đã mua ba quyển sách."},
+      {"zh": "春天来了，天气暖和了。", "vi": "Mùa xuân đến rồi, trời ấm lên rồi."},
+      {"zh": "我不喝咖啡了。", "vi": "Tôi không uống cà phê nữa."},
+      {"zh": "我昨天没去超市。", "vi": "Hôm qua tôi không đi siêu thị."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "天黑＿＿，快回家吧。", "opts": ["了", "着", "过", "的"], "a": 0, "vi": "Trời tối rồi, mau về nhà đi.", "why": "Trời chuyển từ sáng sang tối là tình huống thay đổi → 了 cuối câu, giống \"rồi\" trong tiếng Việt."},
+      {"t": "choose", "q": "我今天上午喝＿＿三杯咖啡。", "opts": ["了", "着", "在", "得"], "a": 0, "vi": "Sáng nay tôi đã uống ba cốc cà phê.", "why": "Hành động đã hoàn thành, tân ngữ có số lượng (三杯) → V + 了 + số lượng + O."},
+      {"t": "choose", "q": "我现在＿＿喜欢吃辣的了。", "opts": ["不", "没", "别"], "a": 0, "vi": "Bây giờ tôi không còn thích ăn cay nữa.", "why": "不 + V + 了 = \"không… nữa\" (thay đổi so với trước). 没 phủ định việc đã xảy ra, không đi với 了 cuối câu; 别 là lời cấm/khuyên."},
+      {"t": "choose", "q": "你吃饭＿＿吗？——还没吃呢。", "opts": ["了", "过", "着"], "a": 0, "vi": "Bạn ăn cơm chưa? — Vẫn chưa ăn.", "why": "Hỏi việc đã xảy ra chưa: …了吗？ Trả lời phủ định dùng 还没 + V + 呢, không có 了."},
+      {"t": "order", "parts": ["我", "已经", "吃了", "两碗", "米饭。"], "vi": "Tôi đã ăn hai bát cơm rồi.", "why": "了 đứng ngay sau động từ 吃, sau đó mới đến số lượng + tân ngữ (两碗米饭). Phó từ 已经 đứng trước động từ."},
+      {"t": "order", "parts": ["我", "下了课", "就", "去", "找你。"], "alt": ["下了课我就去找你。"], "vi": "Tan học xong tôi sẽ đi tìm bạn.", "why": "V了 + O + 就 + V2: làm xong việc thứ nhất thì làm việc thứ hai. Ở đây 了 chỉ \"xong\", dùng được cả cho việc tương lai."},
+      {"t": "pos", "q": "{A}我{B}买{C}一件新{D}衣服。", "word": "了", "a": 2, "vi": "Tôi đã mua một chiếc áo mới.", "why": "了 động thái đứng ngay sau động từ 买, trước cụm số lượng + tân ngữ (一件新衣服)."},
+      {"t": "pos", "q": "{A}他{B}不{C}抽烟{D}。", "word": "了", "a": 3, "vi": "Anh ấy không hút thuốc nữa (đã bỏ thuốc).", "why": "不 + V + O + 了: 了 ở cuối câu báo thay đổi \"không… nữa\". Không chen 了 vào giữa 不 và động từ."},
+      {"t": "error", "opts": ["我昨天没去上课了。", "他昨天没来上班。", "他已经走了。", "春天来了，花都开了。"], "a": 0, "fix": "我昨天没去上课。", "vi": "Hôm qua tôi không đi học.", "why": "Câu phủ định bằng 没 không dùng 了. Người Việt hay dịch \"đã không\" thành 没…了."},
+      {"t": "trans", "vi": "Bây giờ tôi không còn sợ chó nữa.", "parts": ["我", "现在", "不怕", "狗", "了。"], "alt": ["现在我不怕狗了。"], "extra": ["没", "还"], "why": "\"Không… nữa\" = 不 + V + 了 (了 cuối câu). Không dùng 没 vì đây không phải phủ định việc đã xảy ra."}
+    ]
+  },
+  {
+    "id": "a-guo",
+    "level": 3,
+    "cat": "Trợ từ & thời thể",
+    "title": "过 – đã từng (kinh nghiệm)",
+    "pattern": "S + V + 过 + O · Phủ định: S + 没(有) + V + 过 + O · 从来没(有) + V + 过 · Hỏi: V过…吗？/ V过…没有？",
+    "explain": "过 đứng sau động từ để nói một việc đã từng xảy ra (ít nhất một lần) trong quá khứ, nhấn mạnh kinh nghiệm, giống \"đã từng\" trong tiếng Việt: 我去过北京. Phủ định là 没(有) + V + 过 = \"chưa từng\", và khác với 了, câu phủ định vẫn giữ 过. 过 đứng ngay sau động từ, trước tân ngữ; số lần (一次、两遍) đứng sau 过.",
+    "points": [
+      "V + 过 = đã từng: 吃过烤鸭、见过他",
+      "Phủ định giữ 过: 没去过 (còn với 了 thì bỏ: 没去)",
+      "从来没(有)…过 = chưa bao giờ",
+      "过 ngay sau động từ, trước tân ngữ: 去过中国 (không nói 去中国过)",
+      "Số lần sau 过: 去过两次、看过三遍"
+    ],
+    "mistakes": [
+      {"wrong": "我没有去中国过。", "right": "我没有去过中国。", "why": "过 gắn ngay sau động từ, trước tân ngữ. Người Việt hay để \"bao giờ/từng\" ở cuối câu theo kiểu \"chưa đi Trung Quốc bao giờ\"."},
+      {"wrong": "我曾经没去过长城。", "right": "我从来没去过长城。", "why": "曾经 (đã từng) chỉ dùng cho câu khẳng định. \"Chưa từng\" nói 从来没(有)…过 hoặc 没(有)…过."}
+    ],
+    "examples": [
+      {"zh": "我吃过北京烤鸭。", "vi": "Tôi từng ăn vịt quay Bắc Kinh."},
+      {"zh": "她没学过日语。", "vi": "Cô ấy chưa từng học tiếng Nhật."},
+      {"zh": "你见过熊猫吗？", "vi": "Bạn đã từng thấy gấu trúc chưa?"},
+      {"zh": "这本书我看过两遍。", "vi": "Quyển sách này tôi đã đọc hai lần."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我小时候学＿＿两年钢琴，现在都忘了。", "opts": ["过", "着", "在"], "a": 0, "vi": "Hồi nhỏ tôi từng học piano hai năm, giờ quên hết rồi.", "why": "Kể lại kinh nghiệm trong quá khứ (nay không còn) → V + 过. 着 chỉ trạng thái đang kéo dài, không hợp."},
+      {"t": "choose", "q": "我从来＿＿吃过这么好吃的菜。", "opts": ["没", "不", "别", "还"], "a": 0, "vi": "Tôi chưa bao giờ ăn món nào ngon như thế này.", "why": "Phủ định của V过 là 没(有)…过; 从来没…过 = chưa bao giờ. 不 không đi với 过."},
+      {"t": "choose", "q": "我们以前见＿＿面，你还记得我吗？", "opts": ["过", "了", "着"], "a": 0, "vi": "Trước đây chúng ta từng gặp nhau, bạn còn nhớ tôi không?", "why": "以前 + nhắc lại một lần gặp đã qua (kinh nghiệm) → 过. 了 dùng cho một việc cụ thể vừa hoàn thành, không hợp với \"trước đây… còn nhớ không\"."},
+      {"t": "order", "parts": ["我", "从来", "没", "坐过", "飞机。"], "vi": "Tôi chưa bao giờ đi máy bay.", "why": "Trật tự: 从来没 + V过 + O. 过 gắn ngay sau động từ 坐."},
+      {"t": "order", "parts": ["我", "去过", "这个城市", "三次。"], "alt": ["这个城市我去过三次。"], "vi": "Tôi đã đến thành phố này ba lần.", "why": "Số lần (三次) đứng sau 过; tân ngữ có thể đưa lên đầu câu làm chủ đề: 这个城市我去过三次."},
+      {"t": "order", "parts": ["我", "以前", "在北京", "住过", "两年。"], "alt": ["以前我在北京住过两年。"], "vi": "Trước đây tôi từng sống ở Bắc Kinh hai năm.", "why": "Nơi chốn 在北京 đứng trước động từ (khác tiếng Việt \"sống ở Bắc Kinh\"); thời lượng 两年 đứng sau V过."},
+      {"t": "pos", "q": "{A}你{B}看{C}这部电影{D}吗？", "word": "过", "a": 2, "vi": "Bạn đã từng xem bộ phim này chưa?", "why": "过 đứng ngay sau động từ 看, trước tân ngữ 这部电影."},
+      {"t": "pos", "q": "{A}我{B}没{C}听说{D}这个人。", "word": "过", "a": 3, "vi": "Tôi chưa từng nghe nói đến người này.", "why": "听说 là một động từ, 过 đứng sau cả động từ đó: 没听说过 + O. Câu phủ định vẫn giữ 过."},
+      {"t": "error", "opts": ["我去过两次上海。", "他从来没迟到过。", "我没有见他过。", "你学过游泳吗？"], "a": 2, "fix": "我没有见过他。", "vi": "Tôi chưa từng gặp anh ấy.", "why": "过 phải đứng ngay sau động từ 见, trước tân ngữ 他; không đặt ở cuối câu như \"bao giờ\" trong tiếng Việt."},
+      {"t": "trans", "vi": "Tôi chưa từng nghe bài hát này.", "parts": ["我", "没", "听过", "这首歌。"], "extra": ["了", "不"], "why": "\"Chưa từng\" = 没 + V过. Không dùng 不 với 过, cũng không thêm 了."}
+    ]
+  },
+  {
+    "id": "a-zhe",
+    "level": 4,
+    "cat": "Trợ từ & thời thể",
+    "title": "着 – trạng thái kéo dài, cách thức",
+    "pattern": "V + 着 (trạng thái đang duy trì) · V1 + 着 + (O) + V2 (làm V2 theo cách V1) · V着V着 + chuyện khác xảy ra · Phủ định: 没(有) + V + 着",
+    "explain": "着 đứng sau động từ để nói một trạng thái đang được giữ nguyên: 门开着 (cửa đang mở), 他穿着红衣服 (anh ấy mặc áo đỏ). Khác với 正在 (nhấn hành động đang diễn ra), 着 nhấn trạng thái còn đó. Trong cấu trúc V1着 + V2, V1 là cách thức hay tư thế khi làm V2: 笑着说 (cười mà nói), 站着吃 (đứng ăn). V着V着 nghĩa là \"đang… thì bỗng…\".",
+    "points": [
+      "V + 着 = trạng thái duy trì: 灯亮着、他戴着眼镜",
+      "V1着 + V2: V1 là cách thức, đặt trước: 走着去、躺着看书",
+      "V着V着 + 就/突然…: đang làm thì bỗng…: 听着听着就睡着了",
+      "着 không đi với 了, và gắn ngay sau động từ (走着, không phải 走路着)"
+    ],
+    "mistakes": [
+      {"wrong": "门开着了。", "right": "门开着。", "why": "着 chỉ trạng thái đang kéo dài, không kết hợp với 了 (hoàn thành/thay đổi)."},
+      {"wrong": "我们走路着去学校。", "right": "我们走着去学校。", "why": "着 gắn ngay sau động từ 走, không gắn sau cả cụm 走路."},
+      {"wrong": "他吃饭站着。", "right": "他站着吃饭。", "why": "Phần chỉ tư thế/cách thức (站着) đứng trước hành động chính. Tiếng Việt nói \"ăn đứng\" nên người Việt hay đặt ngược."}
+    ],
+    "examples": [
+      {"zh": "门开着，请进。", "vi": "Cửa đang mở, mời vào."},
+      {"zh": "他笑着对我说：“没关系。”", "vi": "Anh ấy cười và nói với tôi: \"Không sao.\""},
+      {"zh": "孩子们唱着歌走进教室。", "vi": "Bọn trẻ vừa hát vừa đi vào lớp."},
+      {"zh": "她看着看着就睡着了。", "vi": "Cô ấy xem mãi rồi ngủ thiếp đi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "窗户开＿＿，有点儿冷。", "opts": ["着", "过", "得", "在"], "a": 0, "vi": "Cửa sổ đang mở, hơi lạnh.", "why": "Cửa sổ ở trạng thái mở và vẫn đang như vậy → V + 着."},
+      {"t": "choose", "q": "他喜欢躺＿＿看书。", "opts": ["着", "了", "过"], "a": 0, "vi": "Anh ấy thích nằm đọc sách.", "why": "V1着 + V2: 躺着 là tư thế khi đọc sách. 了/过 không dùng để chỉ cách thức."},
+      {"t": "choose", "q": "她听＿＿听＿＿就睡着了。", "opts": ["着…着", "了…了", "过…过"], "a": 0, "vi": "Cô ấy nghe mãi nghe mãi rồi ngủ thiếp đi.", "why": "V着V着 + 就… = đang làm việc đó thì chuyện khác xảy ra. Chỉ 着 dùng được trong cấu trúc này."},
+      {"t": "order", "parts": ["老师", "拿着", "一本书", "走进了", "教室。"], "vi": "Thầy giáo cầm một quyển sách đi vào lớp.", "why": "拿着一本书 (cầm sách) là trạng thái kèm theo, đứng trước hành động chính 走进了教室."},
+      {"t": "order", "parts": ["我们", "走着", "去", "公园", "吧。"], "vi": "Chúng ta đi bộ đến công viên nhé.", "why": "走着 chỉ cách đi, đặt trước 去 + nơi chốn. Không nói 去公园走着."},
+      {"t": "order", "parts": ["别", "躺着", "看手机，", "对眼睛", "不好。"], "vi": "Đừng nằm xem điện thoại, không tốt cho mắt.", "why": "躺着 (tư thế) đứng trước 看手机 (hành động chính); 对 + N + 不好 = không tốt cho…"},
+      {"t": "pos", "q": "{A}他{B}穿{C}一件{D}白衬衫。", "word": "着", "a": 2, "vi": "Anh ấy mặc một chiếc áo sơ mi trắng.", "why": "着 gắn ngay sau động từ 穿, trước cụm tân ngữ (一件白衬衫)."},
+      {"t": "pos", "q": "{A}妈妈{B}笑{C}说{D}：“你回来了！”", "word": "着", "a": 2, "vi": "Mẹ cười và nói: \"Con về rồi à!\"", "why": "笑着说: 笑着 là cách thức của hành động 说, nên 着 đứng sau 笑."},
+      {"t": "error", "opts": ["桌子上放着一杯茶。", "他看着窗外，不说话。", "灯一直开着了。", "我们骑着自行车去上班。"], "a": 2, "fix": "灯一直开着。", "vi": "Đèn bật suốt.", "why": "着 diễn tả trạng thái kéo dài, không đi cùng 了."},
+      {"t": "trans", "vi": "Cô ấy đứng đợi chúng tôi.", "parts": ["她", "站着", "等", "我们。"], "extra": ["了", "站在"], "why": "\"Đứng đợi\" = 站着 (tư thế) + 等 (hành động chính). 站在 cần nơi chốn theo sau, không dùng ở đây."}
+    ]
+  },
+  {
+    "id": "a-zhengzai-kuaiyao",
+    "level": 3,
+    "cat": "Trợ từ & thời thể",
+    "title": "正在/在/正…呢 (đang) và 快要/就要/快…了 (sắp)",
+    "pattern": "S + 正在/在/正 + V + (O) + (呢) · S + V + O + 呢 · S + 快(要)/要 + V/Adj + 了 · Thời gian cụ thể + 就要 + V + 了",
+    "explain": "\"Đang\" dùng 正在, 在 hoặc 正 trước động từ, cuối câu thường thêm 呢: 他正在开会呢. 正 nhấn đúng thời điểm đó, thường cần 呢 hoặc 着 đi kèm. \"Sắp\" dùng 快要/快/要/就要 + V + 了, và bắt buộc có 了 ở cuối câu. Khi câu có thời gian cụ thể (明天、下个月、八点) chỉ dùng 就要…了, không dùng 快要/快.",
+    "points": [
+      "正在/在/正 + V (+ 呢) = đang; đang thì đi với 呢, không đi với 了",
+      "正 thường không đứng một mình: 他正吃饭呢 / 正下着雨",
+      "快要/快/要/就要 + V + 了 = sắp; nhớ 了 ở cuối",
+      "Có thời gian cụ thể → chỉ dùng 就要…了: 明天就要考试了",
+      "Có 马上 thì dùng 马上就要…了"
+    ],
+    "mistakes": [
+      {"wrong": "明天快要考试了。", "right": "明天就要考试了。", "why": "Câu có thời gian cụ thể (明天) chỉ dùng 就要…了, không dùng 快要."},
+      {"wrong": "我正在吃饭了。", "right": "我正在吃饭呢。", "why": "\"Đang\" kết hợp với 呢. 了 báo hoàn thành/thay đổi, không ghép với 正在."},
+      {"wrong": "他快要来。", "right": "他快要来了。", "why": "快要/就要 bắt buộc có 了 cuối câu. Tiếng Việt \"sắp đến\" không cần thêm gì ở cuối nên người Việt hay quên 了."}
+    ],
+    "examples": [
+      {"zh": "他正在开会呢。", "vi": "Anh ấy đang họp."},
+      {"zh": "外面下雨呢。", "vi": "Bên ngoài đang mưa."},
+      {"zh": "火车快要开了。", "vi": "Tàu sắp chạy rồi."},
+      {"zh": "下个星期我们就要放假了。", "vi": "Tuần sau chúng tôi được nghỉ rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "别给他打电话，他＿＿开会呢。", "opts": ["正在", "快要", "已经", "刚才"], "a": 0, "vi": "Đừng gọi điện cho anh ấy, anh ấy đang họp.", "why": "Cuối câu có 呢, nghĩa là \"đang\" → 正在 + V + 呢. 快要 cần 了, 已经/刚才 nói việc đã xảy ra."},
+      {"t": "choose", "q": "电影七点开始，现在六点五十，＿＿开始了。", "opts": ["快要", "正在", "已经"], "a": 0, "vi": "Phim bắt đầu lúc bảy giờ, bây giờ là sáu giờ năm mươi, sắp bắt đầu rồi.", "why": "Còn 10 phút nữa mới bắt đầu → \"sắp\" = 快要…了. 已经 mâu thuẫn với giờ giấc, 正在 không đi với 了."},
+      {"t": "choose", "q": "我下个月＿＿回国了。", "opts": ["就要", "快要", "正在", "刚"], "a": 0, "vi": "Tháng sau tôi về nước rồi.", "why": "Có thời gian cụ thể (下个月) → dùng 就要…了, không dùng 快要."},
+      {"t": "choose", "q": "我们＿＿吃饭＿＿，你也一起来吧。", "opts": ["正在…呢", "快要…呢", "正在…了", "已经…呢"], "a": 0, "vi": "Chúng tôi đang ăn cơm, bạn cũng đến ăn cùng đi.", "why": "\"Đang\" = 正在…呢. 快要 phải đi với 了; 正在 không đi với 了; 已经 không đi với 呢."},
+      {"t": "order", "parts": ["飞机", "马上", "就要", "起飞", "了。"], "vi": "Máy bay sắp cất cánh ngay bây giờ.", "why": "马上就要 + V + 了 = sắp… ngay. 了 ở cuối câu là bắt buộc."},
+      {"t": "order", "parts": ["我", "到的时候，", "他", "正在", "做饭呢。"], "vi": "Lúc tôi đến, anh ấy đang nấu cơm.", "why": "\"…的时候\" làm trạng ngữ thời gian đứng đầu; vế sau dùng 正在 + V + 呢 chỉ việc đang diễn ra vào lúc đó."},
+      {"t": "pos", "q": "{A}天{B}快{C}黑{D}了，我们回家吧。", "word": "要", "a": 2, "vi": "Trời sắp tối rồi, chúng ta về nhà thôi.", "why": "快要 là một cụm: 快 + 要, đứng trước tính từ/động từ: 天快要黑了."},
+      {"t": "pos", "q": "{A}妈妈{B}在{C}厨房{D}做饭呢。", "word": "正", "a": 1, "vi": "Mẹ đang nấu cơm trong bếp.", "why": "正 đứng trước cụm giới từ 在厨房: 正 + 在 + nơi chốn + V + 呢. (Ở đây 在 là \"ở\", 正 mang nghĩa \"đang\".)"},
+      {"t": "error", "opts": ["比赛快要结束了。", "他正在看电视呢。", "下个星期快要考试了。", "外面正下着雪呢。"], "a": 2, "fix": "下个星期就要考试了。", "vi": "Tuần sau là thi rồi.", "why": "Có thời gian cụ thể (下个星期) thì chỉ dùng 就要…了."},
+      {"t": "trans", "vi": "Lúc tôi gọi điện, anh ấy đang tắm.", "parts": ["我打电话的时候，", "他", "正在", "洗澡呢。"], "extra": ["快要", "洗澡了。"], "why": "\"Đang\" = 正在 + V + 呢; trạng ngữ thời gian \"…的时候\" đặt đầu câu."}
+    ]
+  }
+]

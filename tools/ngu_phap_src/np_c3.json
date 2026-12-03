@@ -1,0 +1,147 @@
+[
+  {
+    "id": "c-juran-guoran",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "居然 / 竟然 (không ngờ) và 果然 (quả nhiên)",
+    "pattern": "S + 居然 / 竟然 + V (trái với dự đoán) · S + 果然 + V (đúng như dự đoán)",
+    "explain": "居然 và 竟然 có nghĩa gần như giống nhau: 'không ngờ lại…, thế mà lại…', dùng khi sự việc xảy ra TRÁI với điều mình nghĩ, mang sắc thái ngạc nhiên; 竟然 hơi trang trọng hơn. 果然 thì ngược lại: 'quả nhiên, đúng như dự đoán', dùng khi sự việc xảy ra ĐÚNG như điều đã nói hoặc đã đoán trước đó. Cả ba đều là phó từ, thường đứng sau chủ ngữ, trước động từ.",
+    "points": [
+      "居然 = 竟然: trái với dự đoán, ngạc nhiên ('không ngờ', 'thế mà').",
+      "果然: đúng như dự đoán ('quả nhiên', 'đúng là').",
+      "Dấu hiệu của 居然 / 竟然: 没想到, 以为…; dấu hiệu của 果然: 说…, 猜…, 听说….",
+      "Đứng sau chủ ngữ, trước động từ: 他居然忘了, 他果然来了."
+    ],
+    "mistakes": [
+      {"wrong": "天气预报说今天有雨，今天居然下雨了。", "right": "天气预报说今天有雨，今天果然下雨了。", "why": "Đúng như dự báo → 果然; 居然 dùng khi trái với dự đoán."},
+      {"wrong": "没想到他果然不认识我。", "right": "没想到他竟然不认识我。", "why": "没想到 (không ngờ) là dấu hiệu của 竟然 / 居然, mâu thuẫn với 果然."}
+    ],
+    "examples": [
+      {"zh": "他才学了半年汉语，居然能看懂中文报纸了。", "vi": "Anh ấy mới học tiếng Trung nửa năm mà đã đọc hiểu được báo tiếng Trung."},
+      {"zh": "这么重要的会议，他竟然忘了。", "vi": "Cuộc họp quan trọng như vậy mà anh ấy lại quên mất."},
+      {"zh": "听说这部电影很好看，我看了以后，果然不错。", "vi": "Nghe nói bộ phim này rất hay, tôi xem rồi, quả nhiên không tệ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "天气预报说下午有雨，下午＿＿下雨了。", "opts": ["果然", "居然", "曾经"], "a": 0, "vi": "Dự báo thời tiết nói chiều có mưa, chiều quả nhiên mưa.", "why": "Sự việc đúng như dự báo → 果然. 居然 chỉ dùng khi trái với điều đã nghĩ."},
+      {"t": "choose", "q": "这么简单的问题，他＿＿不会回答。", "opts": ["居然", "果然", "往往"], "a": 0, "vi": "Câu hỏi đơn giản như vậy mà anh ấy lại không trả lời được.", "why": "Đáng lẽ phải trả lời được, kết quả trái với mong đợi → 居然 (ngạc nhiên)."},
+      {"t": "choose", "q": "我以为他不会来，没想到他＿＿来了。", "opts": ["竟然", "果然", "曾经"], "a": 0, "vi": "Tôi tưởng anh ấy sẽ không đến, không ngờ anh ấy lại đến.", "why": "以为…没想到… → trái với dự đoán → 竟然. 果然 mâu thuẫn với 没想到."},
+      {"t": "choose", "q": "大家都说这家店的烤鸭好吃，我尝了尝，＿＿很好吃。", "opts": ["果然", "竟然", "往往"], "a": 0, "vi": "Mọi người đều nói vịt quay quán này ngon, tôi nếm thử, quả nhiên rất ngon.", "why": "Đúng như mọi người nói → 果然. 竟然 sẽ có nghĩa 'không ngờ', trái với lời mọi người."},
+      {"t": "order", "parts": ["他", "居然", "把", "我的生日", "忘了。"], "vi": "Anh ấy thế mà lại quên sinh nhật tôi.", "why": "居然 đứng sau chủ ngữ và trước cụm 把, giống các phó từ khác."},
+      {"t": "order", "parts": ["大家都说他聪明，", "他", "果然", "考了", "第一名。"], "vi": "Mọi người đều nói cậu ấy thông minh, quả nhiên cậu ấy đứng thứ nhất.", "why": "Đúng như lời mọi người nói → 果然, đứng sau chủ ngữ 他, trước động từ 考."},
+      {"t": "pos", "q": "一个八岁的孩子{A}能{B}说{C}五种{D}语言！", "word": "居然", "a": 0, "vi": "Một đứa trẻ tám tuổi thế mà nói được năm thứ tiếng!", "why": "居然 đứng sau chủ ngữ (一个八岁的孩子), trước động từ năng nguyện 能."},
+      {"t": "pos", "q": "{A}我{B}猜他会迟到，他{C}又{D}迟到了。", "word": "果然", "a": 2, "vi": "Tôi đoán anh ấy sẽ đến muộn, quả nhiên anh ấy lại đến muộn.", "why": "Đúng như điều đã đoán (猜) → 果然; đứng sau chủ ngữ 他 và trước phó từ 又."},
+      {"t": "error", "opts": ["没想到他居然是我的老乡。", "天气预报说有雨，果然下雨了。", "他果然没来，太让人意外了。", "这么贵的手机，他竟然买了三个。"], "a": 2, "fix": "他竟然没来，太让人意外了。", "vi": "Không ngờ anh ấy lại không đến, thật bất ngờ.", "why": "太让人意外了 (thật bất ngờ) cho thấy trái với dự đoán → phải dùng 竟然 / 居然, không dùng 果然."},
+      {"t": "trans", "vi": "Không ngờ anh ấy lại là người như vậy.", "parts": ["没想到", "他", "竟然", "是", "这样的人。"], "extra": ["果然"], "why": "'Không ngờ… lại…' → 没想到 + 竟然. 果然 là 'đúng như dự đoán', ngược nghĩa."}
+    ]
+  },
+  {
+    "id": "c-jihu-chadianr",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "几乎 / 差点儿 / 差不多",
+    "pattern": "几乎 + 所有 / 每 / 没有… (gần như) · 差点儿 + V (suýt nữa) · 差不多 + số lượng / làm vị ngữ (khoảng, gần giống)",
+    "explain": "几乎 (gần như) nói mức độ gần đạt đến toàn bộ: 几乎每天, 几乎所有人, 几乎没有. 差点儿 (suýt nữa) nói một việc gần xảy ra nhưng cuối cùng không xảy ra: 我差点儿迟到 (không muộn). 差不多 nói con số ước chừng (差不多十点, 差不多两个小时) và còn là tính từ 'gần giống nhau, tạm được', làm được vị ngữ hoặc bổ ngữ (两件衣服差不多, 写得差不多了); 几乎 và 差点儿 thì không làm vị ngữ được.",
+    "points": [
+      "几乎: gần như toàn bộ (几乎所有, 几乎每, 几乎没有).",
+      "差点儿: suýt nữa (việc không xảy ra): 差点儿摔倒, 差点儿忘了.",
+      "差不多 + số: khoảng chừng; 差不多 đứng một mình làm vị ngữ: 两个人差不多.",
+      "几乎, 差点儿 là phó từ, phải có động từ / tính từ theo sau.",
+      "Tiếng Việt 'gần như', 'suýt', 'khoảng' tương ứng khá rõ: 几乎, 差点儿, 差不多."
+    ],
+    "mistakes": [
+      {"wrong": "这两个字几乎。", "right": "这两个字差不多。", "why": "几乎 là phó từ, không làm vị ngữ; 'gần giống nhau' dùng 差不多."},
+      {"wrong": "我差不多摔倒了。", "right": "我差点儿摔倒了。", "why": "'Suýt ngã' (việc không xảy ra) dùng 差点儿."},
+      {"wrong": "我们班差点儿所有人都去了。", "right": "我们班几乎所有人都去了。", "why": "'Gần như tất cả' dùng 几乎, không dùng 差点儿."}
+    ],
+    "examples": [
+      {"zh": "他几乎每天都去图书馆。", "vi": "Gần như ngày nào anh ấy cũng đến thư viện."},
+      {"zh": "下楼的时候我差点儿摔倒。", "vi": "Lúc xuống cầu thang tôi suýt ngã."},
+      {"zh": "从这儿到机场差不多要一个小时。", "vi": "Từ đây đến sân bay mất khoảng một tiếng."},
+      {"zh": "作业写得差不多了，休息一下吧。", "vi": "Bài tập làm gần xong rồi, nghỉ một chút đi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这两件衣服颜色＿＿，我不知道买哪件好。", "opts": ["差不多", "几乎", "差点儿"], "a": 0, "vi": "Hai cái áo này màu gần giống nhau, tôi không biết mua cái nào.", "why": "Chỗ trống làm vị ngữ (颜色 + ?) nên phải là tính từ 差不多. 几乎, 差点儿 là phó từ, không đứng cuối như vậy."},
+      {"t": "choose", "q": "今天早上路上堵车，我＿＿迟到。", "opts": ["差点儿", "差不多", "大概"], "a": 0, "vi": "Sáng nay đường tắc, tôi suýt đến muộn.", "why": "Việc gần xảy ra nhưng không xảy ra → 差点儿 (suýt nữa)."},
+      {"t": "choose", "q": "我们班＿＿每个人都去过长城。", "opts": ["几乎", "差点儿", "大约"], "a": 0, "vi": "Lớp tôi gần như ai cũng đã đến Vạn Lý Trường Thành.", "why": "'Gần như tất cả' → 几乎 + 每个人. 大约 chỉ đi với con số; 差点儿 là 'suýt'."},
+      {"t": "choose", "q": "现在＿＿十二点了，我们去吃午饭吧。", "opts": ["差不多", "差点儿", "一点儿"], "a": 0, "vi": "Bây giờ khoảng mười hai giờ rồi, chúng ta đi ăn trưa thôi.", "why": "Ước chừng giờ giấc, con số → 差不多. 差点儿 (suýt nữa) cần đi với sự việc suýt xảy ra; 一点儿 chỉ lượng ít, không đứng trước con số giờ."},
+      {"t": "order", "parts": ["他", "差点儿", "没", "赶上", "火车。"], "vi": "Anh ấy suýt nữa thì không kịp tàu (cuối cùng vẫn kịp).", "why": "差点儿 đứng sau chủ ngữ, trước 没 + động từ. Với việc mình không mong (lỡ tàu), 差点儿没赶上 = may mà vẫn kịp."},
+      {"t": "order", "parts": ["这个周末", "我", "几乎", "没", "出门。"], "alt": ["我这个周末几乎没出门。"], "vi": "Cuối tuần này tôi gần như không ra khỏi nhà.", "why": "几乎没 = gần như không; 几乎 đứng trước 没, sau chủ ngữ."},
+      {"t": "pos", "q": "{A}上楼的时候，{B}奶奶{C}摔{D}倒了。", "word": "差点儿", "a": 2, "vi": "Lúc lên cầu thang, bà suýt bị ngã.", "why": "差点儿 là phó từ, đứng sau chủ ngữ 奶奶, ngay trước động từ 摔; không chen giữa động từ và bổ ngữ 倒."},
+      {"t": "pos", "q": "{A}这次考试{B}很难，{C}没有人{D}及格。", "word": "几乎", "a": 2, "vi": "Kỳ thi lần này rất khó, gần như không ai qua.", "why": "几乎没有人 = gần như không ai; 几乎 đứng trước 没有人. 几乎 không đứng trước 很难 (không phải 'gần như khó')."},
+      {"t": "error", "opts": ["今天差不多三十度。", "我差点儿忘了你的生日。", "我和我哥哥长得几乎。", "他几乎每天都加班。"], "a": 2, "fix": "我和我哥哥长得差不多。", "vi": "Tôi và anh trai trông gần giống nhau.", "why": "几乎 là phó từ, không làm bổ ngữ sau 得; 'giống nhau' dùng tính từ 差不多."},
+      {"t": "trans", "vi": "Suýt nữa tôi quên mang hộ chiếu.", "parts": ["我", "差点儿", "忘了", "带", "护照。"], "extra": ["差不多"], "why": "'Suýt nữa' → 差点儿, đứng sau chủ ngữ, trước động từ 忘. 差不多 là 'khoảng, gần giống'."}
+    ]
+  },
+  {
+    "id": "c-faner-shenzhi",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "反而 (ngược lại) và 甚至 (thậm chí)",
+    "pattern": "(不但) 不 / 没…，S + 反而 + V · …，甚至 (+ 连) + N + 都 / 也 + V",
+    "explain": "反而 (ngược lại, trái lại) dùng khi kết quả đi NGƯỢC với điều đáng lẽ xảy ra: 吃了药，病反而更重了 (uống thuốc, đáng lẽ đỡ, ngược lại nặng hơn); hay gặp trong khung 不但不 / 没…，反而…. 反而 là phó từ nên đứng sau chủ ngữ của vế sau. 甚至 (thậm chí) nêu một ví dụ cực điểm, cùng chiều với ý trước và mạnh hơn; 甚至 đứng được trước chủ ngữ hoặc danh từ, hay đi với 连…都 / 也.",
+    "points": [
+      "反而: kết quả trái với dự đoán / mong đợi (ngược chiều).",
+      "Khung cố định: 不但不…，反而…; không dùng 而且 trong khung này.",
+      "反而 đứng sau chủ ngữ: 他反而笑了 (không nói 反而他笑了).",
+      "甚至: ví dụ cực điểm, cùng chiều, mạnh hơn: 甚至连…都….",
+      "甚至 đứng được trước chủ ngữ: 甚至小孩子都知道."
+    ],
+    "mistakes": [
+      {"wrong": "我以为他会生气，反而他笑了。", "right": "我以为他会生气，他反而笑了。", "why": "反而 là phó từ, đứng sau chủ ngữ 他."},
+      {"wrong": "雨不但没停，而且越下越大了。", "right": "雨不但没停，反而越下越大了。", "why": "Vế trước phủ định (不但没…) thì vế sau dùng 反而 để chỉ kết quả ngược lại."}
+    ],
+    "examples": [
+      {"zh": "我想帮忙，没想到反而给他添了麻烦。", "vi": "Tôi muốn giúp, không ngờ ngược lại còn gây phiền cho anh ấy."},
+      {"zh": "他不但没有生气，反而向我道歉了。", "vi": "Anh ấy không những không giận mà ngược lại còn xin lỗi tôi."},
+      {"zh": "他工作太忙，甚至周末也要加班。", "vi": "Anh ấy bận việc quá, thậm chí cuối tuần cũng phải tăng ca."},
+      {"zh": "这件事甚至连他妈妈都不知道。", "vi": "Chuyện này thậm chí ngay cả mẹ anh ấy cũng không biết."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "雨不但没停，＿＿越下越大了。", "opts": ["反而", "甚至", "终于"], "a": 0, "vi": "Mưa không những không tạnh mà ngược lại càng lúc càng to.", "why": "Đáng lẽ tạnh nhưng kết quả ngược lại → 反而 (khung 不但没…，反而…)."},
+      {"t": "choose", "q": "他忙得＿＿连吃饭的时间都没有。", "opts": ["甚至", "反而", "果然"], "a": 0, "vi": "Anh ấy bận đến mức thậm chí không có cả thời gian ăn cơm.", "why": "Nêu ví dụ cực điểm cho mức độ bận → 甚至 + 连…都…."},
+      {"t": "choose", "q": "本来想早点儿到，没想到走错了路，＿＿晚到了半个小时。", "opts": ["反而", "甚至", "果然"], "a": 0, "vi": "Vốn định đến sớm một chút, không ngờ đi nhầm đường, ngược lại còn đến muộn nửa tiếng.", "why": "Muốn sớm nhưng kết quả ngược lại (muộn) → 反而. 甚至 cần một ý cùng chiều mạnh dần; 果然 mâu thuẫn với 没想到."},
+      {"t": "choose", "q": "这首歌非常流行，＿＿小孩子都会唱。", "opts": ["甚至", "反而", "果然"], "a": 0, "vi": "Bài hát này rất thịnh hành, thậm chí trẻ con cũng biết hát.", "why": "Ví dụ cực điểm cùng chiều với 非常流行 → 甚至; 甚至 đứng được trước chủ ngữ 小孩子."},
+      {"t": "order", "parts": ["他", "不但", "不生气，", "反而", "笑了。"], "vi": "Anh ấy không những không giận mà ngược lại còn cười.", "why": "Khung 不但不…，反而…; chủ ngữ chung 他 đứng đầu câu, 反而 đứng trước động từ của vế sau."},
+      {"t": "order", "parts": ["他", "甚至", "连", "自己的名字", "都写错了。"], "vi": "Anh ấy thậm chí viết sai cả tên của chính mình.", "why": "甚至 + 连 + danh từ + 都 + V: nêu ví dụ cực điểm."},
+      {"t": "pos", "q": "风停了以后，{A}天气{B}不但没有变暖，{C}比昨天{D}更冷了。", "word": "反而", "a": 2, "vi": "Gió ngừng rồi, thời tiết không những không ấm lên mà ngược lại còn lạnh hơn hôm qua.", "why": "反而 mở đầu phần vị ngữ của vế sau, đứng trước cụm so sánh 比昨天."},
+      {"t": "pos", "q": "这件事{A}他的好朋友不知道，{B}他的父母也{C}不{D}知道。", "word": "甚至", "a": 1, "vi": "Chuyện này bạn thân anh ấy không biết, thậm chí bố mẹ anh ấy cũng không biết.", "why": "甚至 đứng trước danh từ cực điểm (他的父母), sau đó là 也 + 不知道."},
+      {"t": "error", "opts": ["他不但没有生气，反而笑了。", "我以为他会很高兴，反而他很生气。", "这个问题甚至老师也回答不了。", "吃了药，病反而更重了。"], "a": 1, "fix": "我以为他会很高兴，他反而很生气。", "vi": "Tôi tưởng anh ấy sẽ rất vui, ngược lại anh ấy rất tức giận.", "why": "反而 là phó từ, không đứng trước chủ ngữ; phải nói 他反而…. Tiếng Việt 'ngược lại anh ấy…' đặt trước chủ ngữ nên người Việt hay sai chỗ này."},
+      {"t": "trans", "vi": "Anh ấy không những không giúp tôi mà ngược lại còn cười nhạo tôi.", "parts": ["他", "不但不", "帮我，", "反而", "笑话我。"], "extra": ["而且", "甚至"], "why": "Vế trước phủ định, vế sau ngược chiều → 不但不…，反而…. Dùng 而且 là lỗi hay gặp vì tiếng Việt nói 'mà còn'."}
+    ]
+  },
+  {
+    "id": "c-nanguai-yuanlai",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "难怪 / 怪不得 (thảo nào) và 原来 (hóa ra, vốn)",
+    "pattern": "原来 + nguyên nhân (hóa ra…)，难怪 / 怪不得 + hiện tượng (thảo nào…) · 原来的 + N (… ban đầu)",
+    "explain": "难怪 và 怪不得 nghĩa như nhau: 'thảo nào, chẳng trách', dùng khi đã biết nguyên nhân nên không còn thấy lạ về một HIỆN TƯỢNG; thường đứng đầu vế câu, trước chủ ngữ. 原来 có hai nghĩa: (1) 'hóa ra', giới thiệu sự thật / NGUYÊN NHÂN vừa phát hiện; (2) 'vốn, ban đầu, trước đây' (原来的计划, 他原来住在这儿). Khung hay gặp: 原来 + nguyên nhân，难怪 + hiện tượng (hoặc đảo lại).",
+    "points": [
+      "难怪 = 怪不得: thảo nào + hiện tượng (điều trước đó thấy lạ).",
+      "原来 (hóa ra) + nguyên nhân / sự thật vừa biết.",
+      "原来 (vốn, ban đầu): 原来的计划, 我原来不喜欢吃辣.",
+      "难怪 / 原来 thường đứng đầu vế câu, trước chủ ngữ."
+    ],
+    "mistakes": [
+      {"wrong": "难怪他生病了，他今天没来。", "right": "原来他生病了，难怪他今天没来。", "why": "Bị ốm là nguyên nhân → 原来; không đến là hiện tượng → 难怪."},
+      {"wrong": "这是我们难怪的计划。", "right": "这是我们原来的计划。", "why": "'Kế hoạch ban đầu' dùng 原来的; 难怪 không bổ nghĩa cho danh từ."}
+    ],
+    "examples": [
+      {"zh": "原来你们是同学，难怪这么熟。", "vi": "Hóa ra các bạn là bạn học, thảo nào thân thế."},
+      {"zh": "怪不得这么热，原来空调坏了。", "vi": "Thảo nào nóng thế, hóa ra điều hòa hỏng rồi."},
+      {"zh": "我原来住在河内，后来搬到了胡志明市。", "vi": "Tôi vốn sống ở Hà Nội, sau đó chuyển vào Thành phố Hồ Chí Minh."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "下雪了！＿＿这么冷。", "opts": ["难怪", "原来", "果然"], "a": 0, "vi": "Tuyết rơi rồi! Thảo nào lạnh thế.", "why": "Biết nguyên nhân (下雪) nên hết thấy lạ về hiện tượng 这么冷 → 难怪. 原来 phải đi với nguyên nhân, không đi với hiện tượng."},
+      {"t": "choose", "q": "我说他怎么没来上课，＿＿他生病了。", "opts": ["原来", "难怪", "终于"], "a": 0, "vi": "Tôi cứ thắc mắc sao anh ấy không đi học, hóa ra anh ấy bị ốm.", "why": "生病 là nguyên nhân / sự thật vừa phát hiện → 原来 (hóa ra). 难怪 phải đi với hiện tượng."},
+      {"t": "choose", "q": "这是我们＿＿的计划，后来改了。", "opts": ["原来", "难怪", "果然"], "a": 0, "vi": "Đây là kế hoạch ban đầu của chúng tôi, về sau đã thay đổi.", "why": "原来的 + danh từ = … ban đầu, … trước đây. 难怪, 果然 không đi với 的 để bổ nghĩa cho danh từ."},
+      {"t": "choose", "q": "他在中国住了十年，＿＿汉语说得这么好。", "opts": ["怪不得", "原来", "竟然"], "a": 0, "vi": "Anh ấy sống ở Trung Quốc mười năm, thảo nào nói tiếng Trung giỏi thế.", "why": "Vế trước là nguyên nhân, vế sau là hiện tượng → 怪不得. 竟然 (không ngờ) mâu thuẫn vì sống mười năm thì nói giỏi là bình thường."},
+      {"t": "order", "parts": ["原来", "你", "就是", "新来的", "老师。"], "alt": ["你原来就是新来的老师。"], "vi": "Hóa ra thầy chính là thầy giáo mới đến.", "why": "原来 (hóa ra) thường đứng đầu câu; cũng đứng được sau chủ ngữ."},
+      {"t": "order", "parts": ["难怪", "他", "今天", "这么", "高兴。"], "alt": ["难怪今天他这么高兴。"], "vi": "Thảo nào hôm nay anh ấy vui thế.", "why": "难怪 đứng đầu câu, trước chủ ngữ; theo sau là hiện tượng 这么高兴."},
+      {"t": "pos", "q": "{A}我{B}还是喜欢{C}的{D}那个设计。", "word": "原来", "a": 2, "vi": "Tôi vẫn thích bản thiết kế ban đầu hơn.", "why": "原来的 + danh từ = … ban đầu; 原来 đứng ngay trước 的."},
+      {"t": "pos", "q": "{A}外面下大雨了，{B}这么{C}冷{D}。", "word": "怪不得", "a": 1, "vi": "Ngoài trời mưa to rồi, thảo nào lạnh thế.", "why": "怪不得 đứng đầu vế nói hiện tượng (这么冷), sau vế nói nguyên nhân (外面下大雨了)."},
+      {"t": "error", "opts": ["原来是你啊，我还以为是谁呢。", "难怪他不来，原来他出差了。", "他原来的手机丢了。", "难怪他生病了，他今天没来上课。"], "a": 3, "fix": "原来他生病了，难怪他今天没来上课。", "vi": "Hóa ra anh ấy bị ốm, thảo nào hôm nay không đi học.", "why": "生病 là nguyên nhân nên dùng 原来; 没来上课 là hiện tượng nên đi với 难怪. Câu sai đã đặt ngược."},
+      {"t": "trans", "vi": "Thảo nào cô ấy nói tiếng Trung giỏi thế, hóa ra mẹ cô ấy là người Trung Quốc.", "parts": ["难怪", "她汉语", "说得这么好，", "原来", "她妈妈是中国人。"], "extra": ["果然", "居然"], "why": "Hiện tượng đi với 难怪 (thảo nào), nguyên nhân vừa biết đi với 原来 (hóa ra)."}
+    ]
+  }
+]

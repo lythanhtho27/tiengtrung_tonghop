@@ -1,0 +1,142 @@
+[
+  {
+    "id": "d-wulun-dou",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu điều kiện bất kể 无论/不管…都/也",
+    "pattern": "无论/不管 + từ để hỏi / A还是B / V不V，S + 都/也 + V",
+    "explain": "无论 và 不管 nghĩa là “bất kể, dù… thế nào”: trong mọi điều kiện, kết quả vẫn như nhau. 不管 khẩu ngữ hơn, 无论 trang trọng hơn. Điểm quan trọng: sau 无论/不管 không phải là một sự thật đơn giản mà phải là một “câu hỏi” chứa nhiều khả năng: có từ để hỏi (什么, 谁, 怎么, 多…), dạng A还是B, hoặc V不V. Vế sau dùng 都 hoặc 也, đứng sau chủ ngữ.",
+    "points": [
+      "Sau 无论/不管: từ để hỏi (什么/谁/哪儿/怎么样/多+tính từ), A还是B, hoặc V不V / Adj不Adj.",
+      "Không nói 无论天气很冷; phải nói 无论天气多冷 / 无论天气冷不冷.",
+      "Vế sau dùng 都/也, đứng sau chủ ngữ.",
+      "Một sự thật cụ thể (tuy… nhưng…) thì dùng 虽然/尽管, không dùng 无论."
+    ],
+    "mistakes": [
+      {"wrong": "无论天气很冷，他都去游泳。", "right": "无论天气多冷，他都去游泳。", "why": "Sau 无论 phải là dạng có nhiều khả năng (多冷, 冷不冷), không phải một câu khẳng định như 很冷. Nếu là sự thật thì nói 虽然天气很冷，他还是去游泳。"},
+      {"wrong": "不管下雨，我们也去。", "right": "不管下不下雨，我们都去。", "why": "Tiếng Việt “dù mưa chúng tôi cũng đi” nói được, nhưng 不管 cần dạng lựa chọn 下不下雨. Muốn giữ “下雨” thì dùng 即使下雨，我们也去。"}
+    ],
+    "examples": [
+      {"zh": "无论遇到什么事，你都可以来找我。", "vi": "Bất kể gặp chuyện gì, bạn đều có thể đến tìm tôi."},
+      {"zh": "不管是春天还是秋天，这里的风景都很美。", "vi": "Bất kể là mùa xuân hay mùa thu, phong cảnh ở đây đều rất đẹp."},
+      {"zh": "不管他来不来，会议都按时开始。", "vi": "Dù anh ấy có đến hay không, cuộc họp vẫn bắt đầu đúng giờ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "无论天气怎么样，他每天＿＿坚持跑步。", "opts": ["都", "就", "才", "却"], "a": 0, "vi": "Bất kể thời tiết thế nào, ngày nào anh ấy cũng kiên trì chạy bộ.", "why": "无论 đi với 都 (hoặc 也): mọi trường hợp đều như nhau."},
+      {"t": "choose", "q": "＿＿你去不去，我都要去。", "opts": ["不管", "虽然", "即使", "如果"], "a": 0, "vi": "Bất kể bạn có đi hay không, tôi đều sẽ đi.", "why": "Dạng V不V (去不去) chỉ đi được với 不管/无论. 即使/如果/虽然 không đi với dạng lựa chọn này."},
+      {"t": "choose", "q": "无论＿＿，我都会支持你。", "opts": ["你做什么决定", "你做了这个决定", "你的决定很好"], "a": 0, "vi": "Bất kể bạn quyết định gì, tôi đều sẽ ủng hộ bạn.", "why": "Sau 无论 phải có từ để hỏi (什么) chỉ mọi khả năng; câu khẳng định như 你做了这个决定 không dùng được."},
+      {"t": "choose", "q": "不管工作＿＿忙，他都会抽时间陪家人。", "opts": ["多么", "非常", "很", "太"], "a": 0, "vi": "Bất kể công việc bận đến mức nào, anh ấy đều dành thời gian ở bên gia đình.", "why": "不管 + 多(么) + tính từ = “dù… đến mức nào”. 很/非常/太 biến nó thành câu khẳng định, sai với 不管."},
+      {"t": "order", "parts": ["不管", "遇到", "什么困难，", "我们", "都要", "坚持下去。"], "vi": "Bất kể gặp khó khăn gì, chúng ta đều phải kiên trì đến cùng.", "why": "不管 + từ để hỏi (什么困难) ở vế đầu; vế sau chủ ngữ + 都要 + V."},
+      {"t": "order", "parts": ["无论", "是大人", "还是孩子，", "都很喜欢", "这部电影。"], "vi": "Bất kể là người lớn hay trẻ con, đều rất thích bộ phim này.", "why": "无论 + A还是B (dạng lựa chọn); vế sau dùng 都 gom cả hai."},
+      {"t": "pos", "q": "不管{A}你{B}什么时候来，{C}我们{D}欢迎。", "word": "都", "a": 3, "vi": "Bất kể bạn đến lúc nào, chúng tôi đều hoan nghênh.", "why": "都 là phó từ, đứng sau chủ ngữ 我们, trước động từ 欢迎."},
+      {"t": "pos", "q": "{A}结果怎么样，我们{B}都{C}应该{D}接受。", "word": "无论", "a": 0, "vi": "Bất kể kết quả thế nào, chúng ta đều nên chấp nhận.", "why": "无论 đứng đầu vế điều kiện, trước 结果怎么样 (có từ để hỏi 怎么样)."},
+      {"t": "error", "opts": ["无论多晚，他都会给我打电话。", "不管刮风还是下雨，他都来上班。", "无论天气很冷，他都去游泳。", "不管你同意不同意，我都要试一试。"], "a": 2, "fix": "无论天气多冷，他都去游泳。", "vi": "Bất kể trời lạnh đến đâu, anh ấy đều đi bơi.", "why": "Sau 无论 không dùng câu khẳng định 天气很冷; phải là 多冷 hoặc 冷不冷."},
+      {"t": "trans", "vi": "Bất kể ai đến, bạn cũng đừng mở cửa.", "parts": ["不管", "谁", "来，", "你", "都", "别开门。"], "extra": ["虽然", "就"], "why": "不管 + 谁 (từ để hỏi) = bất kể ai; vế sau 都 đứng sau chủ ngữ 你."}
+    ]
+  },
+  {
+    "id": "d-zhiyao-zhiyou",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "只要…就 (chỉ cần… là) và 只有…才 (chỉ có… mới)",
+    "pattern": "只要 + điều kiện đủ，S + 就 + V · 只有 + điều kiện duy nhất，S + 才 + V",
+    "explain": "只要…就 = “chỉ cần… là…”: điều kiện dễ, có nó là đủ để có kết quả (còn cách khác cũng được). 只有…才 = “chỉ có… mới…”: điều kiện bắt buộc, duy nhất, thiếu nó thì không có kết quả. Hai cặp không được trộn: 只要 luôn đi với 就, 只有 luôn đi với 才. 就 và 才 đều là phó từ, đứng sau chủ ngữ của vế sau.",
+    "points": [
+      "只要…就: điều kiện đủ, giọng nhẹ nhàng, dễ dàng.",
+      "只有…才: điều kiện bắt buộc, duy nhất.",
+      "Không trộn: 只要…才 ✗, 只有…就 ✗.",
+      "只有 có thể đứng trước danh từ làm chủ ngữ: 只有他才知道。"
+    ],
+    "mistakes": [
+      {"wrong": "只有多练习，就能说好汉语。", "right": "只有多练习，才能说好汉语。", "why": "只有 bắt buộc đi với 才 (“chỉ có… mới…”). Nếu muốn dùng 就 thì đổi thành 只要多练习，就能说好汉语。"},
+      {"wrong": "只要你努力，就你能成功。", "right": "只要你努力，你就能成功。", "why": "就 đứng sau chủ ngữ 你, không đứng trước như chữ “là/thì” trong tiếng Việt."}
+    ],
+    "examples": [
+      {"zh": "只要有网络，我就能在家工作。", "vi": "Chỉ cần có mạng là tôi có thể làm việc ở nhà."},
+      {"zh": "只有经理签字，这份合同才有效。", "vi": "Chỉ có giám đốc ký thì hợp đồng này mới có hiệu lực."},
+      {"zh": "只要你需要，我随时都可以来。", "vi": "Chỉ cần bạn cần, lúc nào tôi cũng có thể đến."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "只要你努力，＿＿一定能学好汉语。", "opts": ["就", "才", "都", "却"], "a": 0, "vi": "Chỉ cần bạn cố gắng là nhất định sẽ học giỏi tiếng Trung.", "why": "只要 đi với 就. 才 chỉ đi với 只有."},
+      {"t": "choose", "q": "只有多练习，＿＿能说得流利。", "opts": ["才", "就", "都", "也"], "a": 0, "vi": "Chỉ có luyện tập nhiều mới nói được lưu loát.", "why": "只有 (điều kiện duy nhất) đi với 才 (mới)."},
+      {"t": "choose", "q": "＿＿有护照，＿＿能出国。", "opts": ["只有…才", "只要…才", "只有…就", "虽然…但是"], "a": 0, "vi": "Chỉ có hộ chiếu mới xuất cảnh được.", "why": "Hộ chiếu là điều kiện bắt buộc → 只有…才. 只要…才 và 只有…就 là trộn sai cặp."},
+      {"t": "choose", "q": "这种药很有效，＿＿吃一次，感冒就好了。", "opts": ["只要", "只有", "不管", "即使"], "a": 0, "vi": "Thuốc này rất hiệu quả, chỉ cần uống một lần là khỏi cảm.", "why": "Vế sau có 就 và ý “dễ dàng, chỉ cần” → 只要. 只有 phải đi với 才."},
+      {"t": "order", "parts": ["只要", "你", "喜欢，", "就", "拿去吧。"], "alt": ["你只要喜欢，就拿去吧。"], "vi": "Chỉ cần bạn thích thì cứ lấy đi.", "why": "只要 đứng trước hoặc sau chủ ngữ 你; 就 đứng đầu vị ngữ vế sau."},
+      {"t": "order", "parts": ["只有", "通过", "考试，", "才能", "拿到", "毕业证。"], "vi": "Chỉ có qua được kỳ thi mới nhận được bằng tốt nghiệp.", "why": "只有 + điều kiện bắt buộc, vế sau 才能 + V."},
+      {"t": "pos", "q": "只有{A}你{B}亲自去，{C}问题{D}能解决。", "word": "才", "a": 3, "vi": "Chỉ có bạn tự đi thì vấn đề mới giải quyết được.", "why": "才 đứng sau chủ ngữ vế sau (问题), trước động từ năng nguyện 能."},
+      {"t": "pos", "q": "只要{A}按时{B}吃药，{C}你的病{D}会好的。", "word": "就", "a": 3, "vi": "Chỉ cần uống thuốc đúng giờ là bệnh của bạn sẽ khỏi.", "why": "就 đứng sau chủ ngữ 你的病, trước 会. Không đặt 就 trước chủ ngữ."},
+      {"t": "error", "opts": ["只要你愿意，我就教你。", "只有努力学习，才能取得好成绩。", "只要天气好，我们就去公园。", "只有你来，我就高兴。"], "a": 3, "fix": "只要你来，我就高兴。", "vi": "Chỉ cần bạn đến là tôi vui rồi.", "why": "只有 không đi với 就. Ý “chỉ cần” → 只要…就."},
+      {"t": "trans", "vi": "Chỉ có thầy giáo mới trả lời được câu hỏi này.", "parts": ["只有", "老师", "才能", "回答", "这个问题。"], "extra": ["就能", "只要"], "why": "只有 có thể đứng trước danh từ (老师) làm chủ ngữ; “mới” = 才, không dùng 就."}
+    ]
+  },
+  {
+    "id": "d-chufei",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu điều kiện duy nhất 除非…否则/不然 · 除非…才",
+    "pattern": "除非 + A，否则/不然 + (S) + không B · 除非 + A，S + 才 + B",
+    "explain": "除非 nghĩa là “trừ phi, trừ khi”: A là điều kiện duy nhất. Có hai cách nói: 除非 A，否则 (không) B = “trừ khi A, nếu không thì (sẽ không) B”; 除非 A，才 B = “phải A thì mới B” (giống 只有…才). 否则 và 不然 (nếu không thì) là liên từ, đứng đầu vế sau; 不然 khẩu ngữ hơn và cũng dùng một mình: 快走吧，不然要迟到了. Lưu ý logic: vế sau 否则 thường là phủ định hoặc kết quả xấu.",
+    "points": [
+      "除非A，否则/不然 + kết quả xấu/phủ định: 除非你去，否则他不会来。",
+      "除非A，才B: nghĩa như 只有A，才B.",
+      "否则/不然 đứng đầu vế sau (trước chủ ngữ); 才 đứng sau chủ ngữ.",
+      "Không dùng 除非…就."
+    ],
+    "mistakes": [
+      {"wrong": "除非你来，我就去。", "right": "除非你来，否则我不去。", "why": "除非 không đi với 就. Muốn nói “chỉ cần bạn đến là tôi đi” thì dùng 只要你来，我就去。"},
+      {"wrong": "除非你努力，否则你会成功。", "right": "除非你努力，否则你不会成功。", "why": "否则 = “nếu không (làm A) thì…”, nên vế sau là kết quả khi không có A: không thành công. Dịch “trừ khi” sát nghĩa dễ làm ngược logic."}
+    ],
+    "examples": [
+      {"zh": "除非你亲眼看见，否则不要随便相信别人的话。", "vi": "Trừ khi tận mắt nhìn thấy, nếu không thì đừng tùy tiện tin lời người khác."},
+      {"zh": "除非有重要的事，他才会请假。", "vi": "Phải có việc quan trọng anh ấy mới xin nghỉ."},
+      {"zh": "你最好穿厚一点儿，不然会感冒的。", "vi": "Tốt nhất bạn mặc dày một chút, không thì sẽ bị cảm đấy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "除非你亲自去请他，＿＿他不会来的。", "opts": ["否则", "所以", "而且", "但是"], "a": 0, "vi": "Trừ khi bạn đích thân đi mời anh ấy, nếu không anh ấy sẽ không đến đâu.", "why": "除非 A，否则 (không) B. 所以/而且/但是 không phải cặp của 除非."},
+      {"t": "choose", "q": "除非下大雨，＿＿比赛不会取消。", "opts": ["否则", "就", "才", "也"], "a": 0, "vi": "Trừ khi mưa to, nếu không trận đấu sẽ không bị hủy.", "why": "Vế sau là phủ định và đứng trước chủ ngữ 比赛 → liên từ 否则. 才/就/也 là phó từ, không đứng trước chủ ngữ."},
+      {"t": "choose", "q": "除非你答应我的条件，我＿＿帮你。", "opts": ["才", "就", "也", "都"], "a": 0, "vi": "Bạn phải đồng ý điều kiện của tôi thì tôi mới giúp bạn.", "why": "Vế sau khẳng định, sau chủ ngữ 我 → 除非…才 (= 只有…才). Không dùng 除非…就."},
+      {"t": "choose", "q": "你得马上出发，＿＿就赶不上飞机了。", "opts": ["不然", "除非", "只要", "虽然"], "a": 0, "vi": "Bạn phải xuất phát ngay, không thì sẽ lỡ máy bay.", "why": "不然 = “nếu không thì”, nói hậu quả khi không làm việc ở vế trước; dùng được một mình, không cần 除非."},
+      {"t": "order", "parts": ["除非", "他", "向我道歉，", "否则", "我", "不会原谅他。"], "alt": ["他除非向我道歉，否则我不会原谅他。"], "vi": "Trừ khi anh ta xin lỗi tôi, nếu không tôi sẽ không tha thứ cho anh ta.", "why": "除非 + điều kiện duy nhất; 否则 đứng đầu vế sau, trước chủ ngữ 我."},
+      {"t": "order", "parts": ["除非", "你", "每天练习，", "才能", "通过", "这次考试。"], "alt": ["你除非每天练习，才能通过这次考试。"], "vi": "Bạn phải luyện tập mỗi ngày thì mới qua được kỳ thi này.", "why": "除非…才: nghĩa như 只有…才; vế sau cùng chủ ngữ nên lược, 才能 đứng đầu vị ngữ."},
+      {"t": "pos", "q": "除非{A}你{B}早点儿睡觉，{C}明天{D}你会起不来的。", "word": "否则", "a": 2, "vi": "Trừ khi bạn đi ngủ sớm, nếu không mai bạn sẽ không dậy nổi đâu.", "why": "否则 là liên từ, đứng đầu vế sau, trước cả trạng ngữ thời gian 明天 và chủ ngữ."},
+      {"t": "pos", "q": "除非{A}经理{B}同意，{C}我们{D}能请假。", "word": "才", "a": 3, "vi": "Phải giám đốc đồng ý thì chúng tôi mới được xin nghỉ.", "why": "才 là phó từ, đứng sau chủ ngữ 我们, trước 能."},
+      {"t": "error", "opts": ["除非你去，否则我不去。", "除非有特别的原因，他才会迟到。", "除非你告诉我真话，否则我就帮你。", "我得走了，不然要迟到了。"], "a": 2, "fix": "除非你告诉我真话，否则我不会帮你。", "vi": "Trừ khi bạn nói thật với tôi, nếu không tôi sẽ không giúp bạn.", "why": "Vế 否则 là kết quả khi KHÔNG có điều kiện (không nói thật) → phải là 不会帮你, và không dùng 就."},
+      {"t": "trans", "vi": "Trừ khi trời mưa, còn không thì ngày mai chúng tôi đi leo núi.", "parts": ["除非", "下雨，", "否则", "我们", "明天", "去爬山。"], "alt": ["除非下雨，否则明天我们去爬山。"], "extra": ["才", "就"], "why": "除非 A，否则 B: B là việc sẽ làm nếu A không xảy ra. Thời gian 明天 đứng trước hoặc sau chủ ngữ đều được."}
+    ]
+  },
+  {
+    "id": "d-budan-erqie",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu tăng tiến 不但…而且 / 不仅…还/也 / 不但不…反而",
+    "pattern": "S + 不但/不仅 + A，而且/还/也 + B · 不但 + S1 + A，S2 + 也 + B · S + 不但不/没 + A，反而 + B",
+    "explain": "不但…而且 và 不仅…还/也 = “không những… mà còn…”, vế sau nói thêm một ý mạnh hơn. Vị trí của 不但/不仅 rất quan trọng: hai vế cùng chủ ngữ thì 不但 đứng SAU chủ ngữ; hai vế khác chủ ngữ thì 不但 đứng TRƯỚC chủ ngữ thứ nhất. 不但不/没…反而 = “không những không… mà ngược lại còn…”: kết quả trái với điều người ta mong đợi.",
+    "points": [
+      "Cùng chủ ngữ: 他不但会唱歌，而且会跳舞。",
+      "Khác chủ ngữ: 不但我喜欢，我妈妈也喜欢。",
+      "还/也 là phó từ, đứng sau chủ ngữ; 而且 là liên từ, đứng đầu vế sau.",
+      "不但不/没 + A，反而 + B: kết quả ngược với mong đợi."
+    ],
+    "mistakes": [
+      {"wrong": "不但他会说汉语，而且会说英语。", "right": "他不但会说汉语，而且会说英语。", "why": "Hai vế cùng chủ ngữ 他 thì 不但 đứng sau chủ ngữ."},
+      {"wrong": "这本书不但很有意思，但是很便宜。", "right": "这本书不但很有意思，而且很便宜。", "why": "“Không những… mà còn…”: chữ “mà” ở đây là thêm ý, phải dùng 而且, không phải 但是 (nhưng)."}
+    ],
+    "examples": [
+      {"zh": "这家店的衣服不但质量好，而且价格也不贵。", "vi": "Quần áo cửa hàng này không những chất lượng tốt mà giá cũng không đắt."},
+      {"zh": "不但学生喜欢这位老师，家长也很信任她。", "vi": "Không những học sinh thích cô giáo này mà phụ huynh cũng rất tin tưởng cô."},
+      {"zh": "吃了药以后，他的病不但没好，反而更重了。", "vi": "Uống thuốc xong, bệnh của anh ấy không những không khỏi mà còn nặng hơn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "她＿＿会唱歌，＿＿会跳舞。", "opts": ["不但…而且", "虽然…但是", "因为…所以", "只要…就"], "a": 0, "vi": "Cô ấy không những biết hát mà còn biết nhảy.", "why": "Hai khả năng cộng thêm vào nhau → 不但…而且. Không có ý trái ngược hay nhân quả."},
+      {"t": "choose", "q": "这个办法不但没有解决问题，＿＿让问题更严重了。", "opts": ["反而", "所以", "但是", "因此"], "a": 0, "vi": "Cách này không những không giải quyết được vấn đề mà ngược lại còn làm nó nghiêm trọng hơn.", "why": "不但没有… + kết quả trái mong đợi → 反而 (ngược lại)."},
+      {"t": "choose", "q": "＿＿我喜欢这部电影，我的朋友们＿＿很喜欢。", "opts": ["不但…也", "虽然…也", "因为…也", "即使…也"], "a": 0, "vi": "Không những tôi thích bộ phim này mà các bạn tôi cũng rất thích.", "why": "Hai chủ ngữ khác nhau (我/朋友们) cùng thích → 不但 đứng trước chủ ngữ thứ nhất, vế sau dùng 也."},
+      {"t": "choose", "q": "＿＿，而且价格也很便宜。", "opts": ["这家饭店不但菜很好吃", "不但这家饭店菜很好吃", "这家饭店菜很好吃不但"], "a": 0, "vi": "Nhà hàng này không những đồ ăn ngon mà giá cũng rất rẻ.", "why": "Cả câu nói về cùng một chủ đề 这家饭店 → 不但 đứng sau chủ ngữ đó."},
+      {"t": "order", "parts": ["他", "不但", "会说汉语，", "而且", "说得", "很流利。"], "vi": "Anh ấy không những biết nói tiếng Trung mà còn nói rất lưu loát.", "why": "Cùng chủ ngữ 他 → 不但 đứng sau 他; 而且 đứng đầu vế sau."},
+      {"t": "order", "parts": ["不仅", "学生们", "喜欢他，", "老师们", "也", "很喜欢他。"], "vi": "Không chỉ học sinh thích anh ấy, các thầy cô cũng rất thích anh ấy.", "why": "Hai chủ ngữ khác nhau → 不仅 đứng trước chủ ngữ thứ nhất; 也 đứng sau chủ ngữ thứ hai."},
+      {"t": "pos", "q": "{A}小王{B}学习好，{C}而且{D}很喜欢帮助同学。", "word": "不但", "a": 1, "vi": "Tiểu Vương không những học giỏi mà còn rất thích giúp đỡ bạn học.", "why": "Hai vế cùng chủ ngữ 小王 → 不但 đứng sau chủ ngữ, trước vị ngữ 学习好."},
+      {"t": "pos", "q": "雨不但没停，{A}下得{B}更大{C}了{D}。", "word": "反而", "a": 0, "vi": "Mưa không những không tạnh mà ngược lại còn to hơn.", "why": "反而 đứng đầu vị ngữ vế sau, trước động từ 下得."},
+      {"t": "error", "opts": ["他不但聪明，而且很努力。", "不但他会开车，而且会修车。", "这里不仅风景美，空气也很好。", "不但我去过长城，我哥哥也去过。"], "a": 1, "fix": "他不但会开车，而且会修车。", "vi": "Anh ấy không những biết lái xe mà còn biết sửa xe.", "why": "Cùng một chủ ngữ 他 → 不但 phải đứng sau 他. Câu cuối khác chủ ngữ nên 不但 đứng trước 我 là đúng."},
+      {"t": "trans", "vi": "Cậu ấy không những không giận mà ngược lại còn cười.", "parts": ["他", "不但", "没生气，", "反而", "笑了。"], "extra": ["而且", "所以"], "why": "Kết quả trái với điều người ta nghĩ (tưởng sẽ giận) → 不但没…反而…, không dùng 而且."}
+    ]
+  }
+]

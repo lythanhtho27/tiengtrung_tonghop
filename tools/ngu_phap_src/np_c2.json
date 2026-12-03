@@ -1,0 +1,154 @@
+[
+  {
+    "id": "c-changchang-wangwang",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "常常 / 经常 và 往往",
+    "pattern": "S + 常常 / 经常 + V (mọi thì, cả lời khuyên) · (điều kiện) + S + 往往 + V (quy luật đã thấy)",
+    "explain": "常常 và 经常 (thường, hay) chỉ tần suất, dùng cho quá khứ, hiện tại lẫn tương lai, kể cả lời khuyên, mong muốn (你要经常锻炼). 往往 cũng dịch là 'thường' nhưng mang nghĩa 'theo quy luật thì hay…': rút ra từ kinh nghiệm, thường đi kèm một điều kiện hoặc tình huống (人紧张的时候往往会说错话). Vì vậy 往往 KHÔNG dùng cho tương lai, mong muốn hay lời khuyên. Phủ định của 常常 là 不常 (ít khi).",
+    "points": [
+      "常常 / 经常: tần suất, dùng được cho tương lai và lời khuyên (要经常…, 欢迎常来).",
+      "往往: quy luật rút ra từ kinh nghiệm, thường có điều kiện đi kèm (…的时候, 一到…).",
+      "Không nói 要往往…, 以后会往往….",
+      "Phủ định: 不常 / 不经常 (ít khi); không nói 不往往.",
+      "Tiếng Việt chỉ có một chữ 'thường', nên hãy hỏi: đây là lời khuyên / tương lai (→ 经常) hay nhận xét quy luật (→ 往往)?"
+    ],
+    "mistakes": [
+      {"wrong": "你要往往运动。", "right": "你要经常运动。", "why": "Lời khuyên, việc cần làm từ nay về sau không dùng 往往."},
+      {"wrong": "我不常常看电视。", "right": "我不常看电视。", "why": "Phủ định thường dùng 不常 (hoặc 不经常), ít nói 不常常."},
+      {"wrong": "以后我会往往来看你。", "right": "以后我会常常来看你。", "why": "往往 không dùng cho tương lai."}
+    ],
+    "examples": [
+      {"zh": "我周末经常和朋友一起打篮球。", "vi": "Cuối tuần tôi thường chơi bóng rổ với bạn bè."},
+      {"zh": "冬天的时候，北方往往很干燥。", "vi": "Mùa đông, miền Bắc thường rất hanh khô."},
+      {"zh": "欢迎你常常来玩儿。", "vi": "Hoan nghênh bạn thường xuyên đến chơi."},
+      {"zh": "第一次做的事情往往没有想的那么容易。", "vi": "Việc làm lần đầu thường không dễ như mình nghĩ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "欢迎你以后＿＿来我家玩儿。", "opts": ["常常", "往往", "曾经"], "a": 0, "vi": "Hoan nghênh bạn sau này thường xuyên đến nhà tôi chơi.", "why": "Lời mời cho tương lai → 常常. 往往 chỉ dùng để nhận xét quy luật, không dùng cho tương lai hay lời mời."},
+      {"t": "choose", "q": "我希望你＿＿给我写信。", "opts": ["经常", "往往", "曾经"], "a": 0, "vi": "Tôi mong bạn thường xuyên viết thư cho tôi.", "why": "Mong muốn (希望) là việc trong tương lai → 经常. 往往 không đi với mong muốn."},
+      {"t": "choose", "q": "我＿＿去电影院，一般在家看电影。", "opts": ["不常", "不往往", "没常常"], "a": 0, "vi": "Tôi ít khi đi rạp chiếu phim, thường xem phim ở nhà.", "why": "Phủ định của 常常 là 不常 (ít khi). 往往 không có dạng phủ định 不往往."},
+      {"t": "choose", "q": "人在紧张的时候，＿＿会说错话。", "opts": ["往往", "曾经", "刚刚", "终于"], "a": 0, "vi": "Khi căng thẳng, người ta thường hay nói sai.", "why": "Có điều kiện (在紧张的时候) và là nhận xét quy luật chung → 往往 rất hợp."},
+      {"t": "order", "parts": ["他", "周末", "常常", "去", "爬山。"], "alt": ["周末他常常去爬山。", "他常常周末去爬山。"], "vi": "Cuối tuần anh ấy thường đi leo núi.", "why": "常常 đứng sau chủ ngữ, trước động từ; từ chỉ thời gian 周末 có thể đứng đầu câu, sau chủ ngữ hoặc sau 常常."},
+      {"t": "order", "parts": ["年轻人", "往往", "不太", "注意", "身体。"], "vi": "Người trẻ thường không mấy chú ý đến sức khỏe.", "why": "Đây là nhận xét quy luật về một nhóm người → 往往, đứng trước phần phủ định 不太."},
+      {"t": "pos", "q": "{A}以后{B}我{C}来{D}看你。", "word": "经常", "a": 2, "vi": "Sau này tôi sẽ thường xuyên đến thăm bạn.", "why": "经常 là phó từ, đứng sau chủ ngữ 我, ngay trước động từ 来. Nói về tương lai nên dùng 经常, không dùng 往往."},
+      {"t": "pos", "q": "{A}每次考试前，{B}他{C}紧张得{D}睡不着觉。", "word": "往往", "a": 2, "vi": "Mỗi lần trước khi thi, anh ấy thường căng thẳng đến mất ngủ.", "why": "往往 đứng sau chủ ngữ 他, trước vị ngữ; điều kiện 每次考试前 đứng trước."},
+      {"t": "error", "opts": ["我经常在这家店买东西。", "你以后要往往给家里打电话。", "人老了，往往容易想起过去的事。", "他常常一个人去旅行。"], "a": 1, "fix": "你以后要经常给家里打电话。", "vi": "Sau này con phải thường xuyên gọi điện về nhà.", "why": "Lời dặn cho tương lai (以后要…) dùng 经常 / 常常, không dùng 往往."},
+      {"t": "trans", "vi": "Sau này con phải thường xuyên tập thể dục.", "parts": ["你", "以后", "要", "经常", "锻炼身体。"], "extra": ["往往"], "alt": ["以后你要经常锻炼身体。"], "why": "Lời khuyên cho tương lai → 经常. 'Thường' trong câu này không phải nhận xét quy luật nên không dùng 往往."}
+    ]
+  },
+  {
+    "id": "c-yijing-cengjing",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "已经 và 曾经",
+    "pattern": "S + 已经 + V + 了 (đã, bây giờ vẫn vậy) · S + 曾经 + V + 过 (từng, nay đã khác)",
+    "explain": "已经 (đã… rồi) cho biết việc đã xảy ra hoặc đã đạt đến, và kết quả vẫn còn liên quan đến hiện tại; câu thường có 了 (他已经走了 → bây giờ không còn ở đây). 曾经 (từng, đã từng) nói về một trải nghiệm trong quá khứ, nay đã kết thúc; câu thường có 过 (我曾经在北京住过 → bây giờ không ở đó nữa). Phủ định của 曾经 là 没(有)…过, không nói 没曾经.",
+    "points": [
+      "已经…了: đã xảy ra, trạng thái còn đến bây giờ.",
+      "曾经…过: từng trải qua, bây giờ đã khác.",
+      "已经 + khoảng thời gian + 了: 我们认识已经十年了.",
+      "Phủ định của 曾经: 没(有)…过 / 从来没…过.",
+      "Tiếng Việt 'đã' có thể là cả hai: hỏi xem bây giờ còn như thế không."
+    ],
+    "mistakes": [
+      {"wrong": "我没曾经去过日本。", "right": "我没去过日本。", "why": "曾经 không đi với 没 / 不; phủ định trải nghiệm dùng 没…过."},
+      {"wrong": "我曾经吃饭了，不饿。", "right": "我已经吃饭了，不饿。", "why": "Kết quả liên quan đến bây giờ (không đói) → 已经…了."},
+      {"wrong": "他已经是我的老师，现在退休了。", "right": "他曾经是我的老师，现在退休了。", "why": "Bây giờ không còn đúng nữa → 曾经."}
+    ],
+    "examples": [
+      {"zh": "我已经吃过饭了，你们吃吧。", "vi": "Tôi ăn rồi, các bạn ăn đi."},
+      {"zh": "我曾经在一家银行工作过。", "vi": "Tôi từng làm việc ở một ngân hàng."},
+      {"zh": "天已经亮了，快起床吧。", "vi": "Trời sáng rồi, dậy nhanh lên."},
+      {"zh": "这里曾经是一个小村子。", "vi": "Nơi này từng là một ngôi làng nhỏ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "快走吧，电影＿＿开始了。", "opts": ["已经", "曾经", "往往"], "a": 0, "vi": "Đi nhanh lên, phim bắt đầu rồi.", "why": "Việc đã xảy ra và ảnh hưởng đến bây giờ (phải đi nhanh) → 已经…了."},
+      {"t": "choose", "q": "他＿＿是一名老师，后来当了作家。", "opts": ["曾经", "已经", "刚才"], "a": 0, "vi": "Anh ấy từng là giáo viên, về sau trở thành nhà văn.", "why": "Trước kia là giáo viên, bây giờ không còn → 曾经."},
+      {"t": "choose", "q": "我＿＿在北京住过两年，现在住在上海。", "opts": ["曾经", "刚", "已经"], "a": 0, "vi": "Tôi từng sống ở Bắc Kinh hai năm, bây giờ sống ở Thượng Hải.", "why": "Trải nghiệm đã kết thúc (现在住在上海) và có 过 → 曾经."},
+      {"t": "choose", "q": "我们认识＿＿十年了。", "opts": ["已经", "曾经", "刚"], "a": 0, "vi": "Chúng tôi quen nhau đã mười năm rồi.", "why": "已经 + khoảng thời gian + 了: thời gian kéo dài đến bây giờ. 曾经 không đứng trước khoảng thời gian như vậy."},
+      {"t": "order", "parts": ["这本小说", "我", "已经", "看完了。"], "alt": ["我这本小说已经看完了。"], "vi": "Cuốn tiểu thuyết này tôi đã đọc xong rồi.", "why": "已经 đứng ngay trước động từ 看完; tân ngữ 这本小说 được đưa lên đầu câu làm chủ đề."},
+      {"t": "order", "parts": ["他", "曾经", "在", "那家公司", "工作过。"], "vi": "Anh ấy từng làm việc ở công ty đó.", "why": "曾经 đứng trước cụm giới từ 在那家公司; động từ có 过 chỉ trải nghiệm."},
+      {"t": "pos", "q": "{A}天{B}黑{C}了，{D}我们回家吧。", "word": "已经", "a": 1, "vi": "Trời tối rồi, chúng ta về nhà thôi.", "why": "已经 đứng sau chủ ngữ 天, trước tính từ 黑; cuối có 了."},
+      {"t": "pos", "q": "{A}小时候{B}我{C}学{D}过两年钢琴。", "word": "曾经", "a": 2, "vi": "Hồi nhỏ tôi từng học piano hai năm.", "why": "曾经 đứng sau chủ ngữ 我, trước động từ 学; 学过 chỉ trải nghiệm đã qua."},
+      {"t": "error", "opts": ["他已经回国了。", "我曾经去过西藏。", "这件事我没曾经听说过。", "饭已经做好了，快来吃吧。"], "a": 2, "fix": "这件事我没听说过。", "vi": "Chuyện này tôi chưa từng nghe nói.", "why": "曾经 không có dạng phủ định 没曾经; chỉ cần 没…过."},
+      {"t": "trans", "vi": "Tôi từng sống ở Hà Nội ba năm.", "parts": ["我", "曾经", "在河内", "住过", "三年。"], "extra": ["已经", "住在"], "why": "'Từng' = trải nghiệm đã kết thúc → 曾经…过. Khoảng thời gian 三年 đứng sau động từ."}
+    ]
+  },
+  {
+    "id": "c-yizhi-yixiang",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "一直 / 一向 / 总是 / 始终",
+    "pattern": "一直 + V (liên tục, không ngắt; cả hướng đi, tương lai) · 一向 + Adj / V (xưa nay vốn vậy) · 总是 + V (lần nào cũng) · 始终 + V (từ đầu đến cuối không đổi)",
+    "explain": "Cả bốn từ đều có thể dịch là 'luôn luôn' nhưng khác nhau: 一直 là liên tục không gián đoạn trong một khoảng thời gian (雨一直下到晚上), dùng được cho tương lai (我会一直等你) và cho hướng đi (一直往前走). 一向 là 'xưa nay vốn vậy', nói thói quen, tính cách từ trước đến giờ (他一向很准时), không dùng cho một khoảng thời gian cụ thể hay tương lai. 总是 là 'lần nào cũng', việc lặp đi lặp lại, hay mang ý phàn nàn. 始终 là 'từ đầu đến cuối' một sự việc, nhấn mạnh không thay đổi, hay đi với 没 / 不.",
+    "points": [
+      "Chỉ hướng đi: chỉ dùng 一直 (一直往前走).",
+      "一直: liên tục trong một khoảng thời gian cụ thể; dùng được cho tương lai.",
+      "一向: tính cách, thói quen xưa nay; không đi với khoảng thời gian ngắn, không dùng cho tương lai.",
+      "总是: lần nào cũng, đi với 每次; hay mang ý phàn nàn.",
+      "始终: từ đầu đến cuối một quá trình không đổi, hay đi với 没 / 不."
+    ],
+    "mistakes": [
+      {"wrong": "你一向往前走就到了。", "right": "你一直往前走就到了。", "why": "Chỉ 一直 dùng để chỉ hướng đi thẳng."},
+      {"wrong": "这几天一向下雨。", "right": "这几天一直下雨。", "why": "一向 nói thói quen xưa nay, không dùng cho một khoảng thời gian ngắn cụ thể như 这几天."},
+      {"wrong": "我以后会一向支持你。", "right": "我以后会一直支持你。", "why": "一向 không dùng cho tương lai."}
+    ],
+    "examples": [
+      {"zh": "我从早上一直忙到现在，还没吃饭。", "vi": "Tôi bận liên tục từ sáng đến giờ, vẫn chưa ăn cơm."},
+      {"zh": "他一向很准时，今天怎么还没来？", "vi": "Anh ấy xưa nay rất đúng giờ, sao hôm nay vẫn chưa đến?"},
+      {"zh": "你怎么总是忘带作业？", "vi": "Sao lần nào em cũng quên mang bài tập vậy?"},
+      {"zh": "比赛中他始终保持冷静。", "vi": "Trong suốt trận đấu anh ấy luôn giữ bình tĩnh."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "从这儿＿＿往前走，就能看到地铁站。", "opts": ["一直", "一向", "始终", "总是"], "a": 0, "vi": "Từ đây đi thẳng về phía trước là thấy ga tàu điện ngầm.", "why": "Chỉ hướng đi thẳng chỉ có thể dùng 一直; ba từ còn lại chỉ nói về thời gian."},
+      {"t": "choose", "q": "我会＿＿等你，直到你回来。", "opts": ["一直", "一向", "总是"], "a": 0, "vi": "Anh sẽ luôn đợi em, cho đến khi em trở về.", "why": "Liên tục trong tương lai → 一直. 一向 chỉ nói xưa nay (không dùng cho tương lai); 总是 là lặp lại nhiều lần, không hợp với 'đợi liên tục'."},
+      {"t": "choose", "q": "他每次约会＿＿迟到，女朋友很不高兴。", "opts": ["总是", "始终", "一向"], "a": 0, "vi": "Lần hẹn hò nào anh ấy cũng đến muộn, bạn gái rất không vui.", "why": "每次 (mỗi lần) + việc lặp lại, có ý phàn nàn → 总是. 始终 nói một quá trình liền mạch; 一向 nói tính cách, không đi với 每次."},
+      {"t": "choose", "q": "讨论了两个小时，他＿＿没说一句话。", "opts": ["始终", "一向", "总是"], "a": 0, "vi": "Thảo luận suốt hai tiếng, từ đầu đến cuối anh ấy không nói một câu nào.", "why": "Trong suốt một sự việc cụ thể, từ đầu đến cuối không thay đổi → 始终 (+ 没). 一向 nói thói quen xưa nay, 总是 nói nhiều lần."},
+      {"t": "order", "parts": ["雨", "从早上", "一直", "下到了", "晚上。"], "vi": "Mưa liên tục từ sáng đến tối.", "why": "从…一直 V 到…: liên tục từ mốc này đến mốc kia → 一直, đứng sau cụm 从早上."},
+      {"t": "order", "parts": ["他", "对人", "一向", "非常", "热情。"], "alt": ["他一向对人非常热情。"], "vi": "Anh ấy xưa nay đối xử với mọi người rất nhiệt tình.", "why": "Tính cách xưa nay → 一向; có thể đứng trước hoặc sau cụm giới từ 对人, nhưng luôn sau chủ ngữ."},
+      {"t": "pos", "q": "{A}这几年{B}我{C}在{D}学习汉语。", "word": "一直", "a": 2, "vi": "Mấy năm nay tôi vẫn luôn học tiếng Trung.", "why": "一直 đứng sau chủ ngữ 我, trước 在 + động từ. Khoảng thời gian cụ thể 这几年 → 一直, không dùng 一向."},
+      {"t": "pos", "q": "{A}不管别人怎么说，{B}他{C}相信{D}自己是对的。", "word": "始终", "a": 2, "vi": "Bất kể người khác nói gì, anh ấy trước sau vẫn tin mình đúng.", "why": "始终 đứng sau chủ ngữ 他, ngay trước động từ 相信, nhấn mạnh không thay đổi."},
+      {"t": "error", "opts": ["他一向很准时。", "我会一直支持你的。", "你一直往前走就到了。", "这几天他一向在发烧。"], "a": 3, "fix": "这几天他一直在发烧。", "vi": "Mấy ngày nay anh ấy cứ bị sốt suốt.", "why": "Một khoảng thời gian ngắn cụ thể (这几天) → 一直. 一向 chỉ dùng cho thói quen, tính cách xưa nay."},
+      {"t": "trans", "vi": "Anh ấy lúc nào cũng quên mang chìa khóa.", "parts": ["他", "总是", "忘", "带", "钥匙。"], "extra": ["一向", "始终"], "why": "Việc lặp đi lặp lại, có ý phàn nàn → 总是. 一向 nói tính cách xưa nay, 始终 nói một quá trình liền mạch, đều không hợp với 'lần nào cũng quên'."}
+    ]
+  },
+  {
+    "id": "c-daodi-zhongyu",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "到底 / 究竟 (rốt cuộc) và 终于 (cuối cùng thì)",
+    "pattern": "S + 到底 / 究竟 + V + từ để hỏi / V不V? · 到底 + 谁 / 什么… + V? · S + 终于 + V + 了",
+    "explain": "Tiếng Việt 'cuối cùng' có hai nghĩa, tiếng Trung dùng hai từ khác nhau. 到底 / 究竟 (rốt cuộc) dùng trong CÂU HỎI để truy hỏi cho rõ, đi với từ để hỏi (什么, 谁, 怎么…) hoặc dạng V不V; không dùng với câu hỏi 吗. 究竟 trang trọng hơn 到底. 终于 (cuối cùng thì, rốt cuộc đã) dùng trong CÂU KỂ, nói kết quả mong đợi đã đến sau một thời gian chờ đợi hoặc cố gắng, thường có 了.",
+    "points": [
+      "到底 / 究竟: câu hỏi có từ để hỏi hoặc V不V; không đi với 吗.",
+      "Đứng sau chủ ngữ; nếu chủ ngữ là từ để hỏi (谁…) thì đứng đầu câu: 到底谁去？",
+      "终于 + V + 了: câu kể, kết quả sau chờ đợi / cố gắng.",
+      "终于 không dùng trong câu hỏi.",
+      "'Rốt cuộc là…?' → 到底; 'cuối cùng cũng…' → 终于."
+    ],
+    "mistakes": [
+      {"wrong": "你到底去吗？", "right": "你到底去不去？", "why": "到底 / 究竟 không đi với câu hỏi 吗; dùng dạng V不V hoặc từ để hỏi."},
+      {"wrong": "你终于想说什么？", "right": "你到底想说什么？", "why": "Câu hỏi truy vấn dùng 到底; 终于 chỉ dùng trong câu kể."},
+      {"wrong": "等了很久，车究竟来了。", "right": "等了很久，车终于来了。", "why": "'Cuối cùng cũng đến' (câu kể) → 终于."}
+    ],
+    "examples": [
+      {"zh": "你到底喜欢哪一个？", "vi": "Rốt cuộc bạn thích cái nào?"},
+      {"zh": "他究竟为什么没来？", "vi": "Rốt cuộc tại sao anh ấy không đến?"},
+      {"zh": "我终于明白了老师的意思。", "vi": "Cuối cùng tôi cũng hiểu ý thầy."},
+      {"zh": "下了一个星期的雨，今天终于晴了。", "vi": "Mưa cả tuần, hôm nay cuối cùng cũng nắng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你＿＿去不去？快点儿决定吧！", "opts": ["到底", "终于", "已经"], "a": 0, "vi": "Rốt cuộc bạn có đi không? Quyết định nhanh lên!", "why": "Câu hỏi dạng V不V có ý truy hỏi → 到底. 终于 chỉ dùng trong câu kể."},
+      {"t": "choose", "q": "经过三年的努力，他＿＿考上了大学。", "opts": ["终于", "究竟", "曾经"], "a": 0, "vi": "Sau ba năm cố gắng, cuối cùng anh ấy cũng đỗ đại học.", "why": "Câu kể, kết quả đến sau thời gian cố gắng → 终于…了. 究竟 chỉ dùng trong câu hỏi."},
+      {"t": "choose", "q": "这＿＿是怎么回事？", "opts": ["究竟", "终于", "总是"], "a": 0, "vi": "Rốt cuộc chuyện này là thế nào?", "why": "Câu hỏi với 怎么回事, muốn truy hỏi cho rõ → 究竟."},
+      {"t": "choose", "q": "＿＿谁拿走了我的词典？", "opts": ["到底", "终于", "曾经"], "a": 0, "vi": "Rốt cuộc ai đã lấy từ điển của tôi?", "why": "Chủ ngữ là từ để hỏi 谁 nên 到底 đứng đầu câu, trước 谁. 终于, 曾经 không dùng trong câu hỏi kiểu này."},
+      {"t": "order", "parts": ["你", "到底", "想", "说", "什么？"], "vi": "Rốt cuộc bạn muốn nói gì?", "why": "到底 đứng sau chủ ngữ, trước động từ năng nguyện 想; câu có từ để hỏi 什么."},
+      {"t": "order", "parts": ["找了半天，", "我们", "终于", "找到了", "那家饭馆。"], "vi": "Tìm mãi, cuối cùng chúng tôi cũng tìm thấy quán ăn đó.", "why": "终于 đứng sau chủ ngữ, trước động từ; kết quả 找到了 đến sau thời gian tìm kiếm."},
+      {"t": "pos", "q": "你{A}想{B}买{C}什么{D}？", "word": "到底", "a": 0, "vi": "Rốt cuộc bạn muốn mua gì?", "why": "到底 đứng sau chủ ngữ và trước động từ năng nguyện 想, không chen giữa 想 và 买."},
+      {"t": "pos", "q": "{A}考完试，{B}我{C}可以{D}好好睡一觉了。", "word": "终于", "a": 2, "vi": "Thi xong rồi, cuối cùng tôi cũng có thể ngủ một giấc thật ngon.", "why": "终于 đứng sau chủ ngữ 我, trước động từ năng nguyện 可以; cuối câu có 了."},
+      {"t": "error", "opts": ["你到底是哪国人？", "他终于同意了我的看法。", "你究竟去吗？", "下了一个星期的雪，今天终于停了。"], "a": 2, "fix": "你究竟去不去？", "vi": "Rốt cuộc bạn có đi không?", "why": "究竟 / 到底 không dùng với câu hỏi 吗; phải đổi thành 去不去."},
+      {"t": "trans", "vi": "Rốt cuộc chuyện này là lỗi của ai?", "parts": ["这件事", "到底", "是", "谁的", "错？"], "extra": ["终于", "吗"], "why": "Câu hỏi truy vấn 'rốt cuộc' → 到底 + từ để hỏi 谁; không thêm 吗, không dùng 终于."}
+    ]
+  }
+]

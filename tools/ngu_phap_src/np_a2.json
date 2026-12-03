@@ -1,0 +1,152 @@
+[
+  {
+    "id": "a-shi-de",
+    "level": 4,
+    "cat": "Câu đặc biệt",
+    "title": "Câu 是…的 nhấn mạnh thời gian, nơi chốn, cách thức",
+    "pattern": "S + (是) + thời gian/nơi chốn/cách thức/người làm + V + 的 · S + 是 + … + V + 的 + O (tân ngữ danh từ) · S + 是 + … + V + O(đại từ) + 的 · Phủ định: S + 不是 + … + V + 的",
+    "explain": "Dùng khi việc đã xảy ra rồi (người nghe đã biết), người nói muốn nhấn mạnh chi tiết của việc đó: lúc nào, ở đâu, bằng cách nào, với ai, ai làm. 是 đặt ngay trước phần cần nhấn mạnh, 的 đặt cuối câu (hoặc trước tân ngữ danh từ). Câu khẳng định có thể lược 是, câu phủ định phải là 不是…的. Câu 是…的 không dùng 了.",
+    "points": [
+      "Chỉ dùng cho việc đã xảy ra, để nhấn mạnh chi tiết chứ không nhấn mạnh hành động",
+      "是 đứng ngay trước phần nhấn mạnh; khẳng định có thể bỏ 是",
+      "Tân ngữ danh từ thường đứng sau 的: 我是昨天买的票",
+      "Tân ngữ đại từ đứng trước 的: 我是在车站见到他的",
+      "Phủ định: 不是…的 (không bỏ 是); không dùng 了"
+    ],
+    "mistakes": [
+      {"wrong": "我是坐飞机来了。", "right": "我是坐飞机来的。", "why": "Câu 是…的 kết thúc bằng 的, không dùng 了. Người Việt nghĩ \"đã đến\" nên hay thêm 了."},
+      {"wrong": "我不坐火车来的。", "right": "我不是坐火车来的。", "why": "Phủ định của câu 是…的 là 不是…的; câu phủ định không được lược 是."},
+      {"wrong": "你什么时候来了中国？", "right": "你是什么时候来中国的？", "why": "Hỏi chi tiết (lúc nào, ở đâu, thế nào) của việc đã xảy ra thì dùng 是…的, không dùng 了."}
+    ],
+    "examples": [
+      {"zh": "我是去年九月来北京的。", "vi": "Tôi đến Bắc Kinh vào tháng chín năm ngoái."},
+      {"zh": "你是怎么来的？——我是骑车来的。", "vi": "Bạn đến bằng gì? — Tôi đạp xe đến."},
+      {"zh": "这本书是在图书馆借的。", "vi": "Quyển sách này mượn ở thư viện."},
+      {"zh": "这个蛋糕是我妈妈做的。", "vi": "Cái bánh này là mẹ tôi làm."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我是跟朋友一起去旅行＿＿。", "opts": ["的", "了", "过", "着"], "a": 0, "vi": "Tôi đi du lịch cùng bạn bè.", "why": "Đã có 是 nhấn mạnh \"đi cùng ai\" → cuối câu phải là 的, không phải 了."},
+      {"t": "choose", "q": "你＿＿在哪儿学的汉语？", "opts": ["是", "在", "有", "就"], "a": 0, "vi": "Bạn học tiếng Trung ở đâu?", "why": "Hỏi nơi chốn của việc đã xảy ra → 是 + nơi chốn + V + 的 + O. 是 đứng trước phần được hỏi (在哪儿)."},
+      {"t": "choose", "q": "他不＿＿坐地铁来的，是开车来的。", "opts": ["是", "在", "有", "了"], "a": 0, "vi": "Anh ấy không đến bằng tàu điện ngầm, mà lái xe đến.", "why": "Phủ định câu 是…的 phải giữ 是: 不是 + cách thức + V + 的."},
+      {"t": "choose", "q": "我是昨天＿＿。", "opts": ["买的票", "买票了", "买了票的"], "a": 0, "vi": "Tôi mua vé hôm qua.", "why": "Tân ngữ là danh từ (票) thường đứng sau 的: V + 的 + O. Câu 是…的 không dùng 了."},
+      {"t": "order", "parts": ["你", "是", "什么时候", "到", "上海的？"], "vi": "Bạn đến Thượng Hải lúc nào?", "why": "是 đứng ngay trước phần được hỏi (什么时候), 的 ở cuối câu."},
+      {"t": "order", "parts": ["这些照片", "是", "我", "在海边", "拍的。"], "alt": ["这些照片我是在海边拍的。"], "vi": "Những bức ảnh này là tôi chụp ở bờ biển.", "why": "是 đứng trước phần nhấn mạnh: 是我… nhấn mạnh người chụp, 我是在海边… nhấn mạnh nơi chụp. Nơi chốn 在海边 luôn đứng trước động từ."},
+      {"t": "pos", "q": "我是{A}在车站{B}见到{C}他{D}。", "word": "的", "a": 3, "vi": "Tôi gặp anh ấy ở nhà ga.", "why": "Tân ngữ là đại từ (他) thì 的 đứng sau tân ngữ, ở cuối câu: 见到他的."},
+      {"t": "pos", "q": "{A}这{B}张画儿{C}我弟弟{D}画的。", "word": "是", "a": 2, "vi": "Bức tranh này là em trai tôi vẽ.", "why": "Nhấn mạnh người làm → 是 đứng ngay trước người đó (我弟弟), 的 ở cuối."},
+      {"t": "error", "opts": ["他是坐出租车来的。", "我们是在网上认识的。", "你是什么时候回来了？", "这个菜是我做的。"], "a": 2, "fix": "你是什么时候回来的？", "vi": "Bạn về lúc nào?", "why": "Đã dùng 是 để hỏi thời gian thì kết thúc bằng 的, không dùng 了."},
+      {"t": "trans", "vi": "Tôi không phải đến một mình.", "parts": ["我", "不是", "一个人", "来的。"], "extra": ["没", "来了。"], "why": "Phủ định chi tiết của việc đã xảy ra: 不是 + chi tiết + V + 的. Không dùng 没 hay 了."}
+    ]
+  },
+  {
+    "id": "a-de-de-de",
+    "level": 4,
+    "cat": "Trợ từ & thời thể",
+    "title": "Phân biệt 的 / 地 / 得",
+    "pattern": "Định ngữ + 的 + danh từ · Trạng ngữ + 地 + động từ · Động từ/tính từ + 得 + bổ ngữ",
+    "explain": "Ba chữ đều đọc \"de\" nhưng việc khác nhau. 的 nối phần bổ nghĩa với danh từ đứng sau: 我的书、漂亮的衣服. 地 nối trạng ngữ (thường là tính từ hai âm tiết hoặc từ láy) với động từ đứng sau: 认真地学习、慢慢地走. 得 đứng sau động từ/tính từ để nối với bổ ngữ chỉ mức độ, kết quả: 跑得很快、累得不想动. Mẹo nhớ: sau 的 là danh từ, sau 地 là động từ, trước 得 là động từ/tính từ.",
+    "points": [
+      "的 + danh từ: 新买的手机、很有意思的故事",
+      "地 + động từ: 高兴地说、慢慢地走 (phần trước 地 mô tả cách làm)",
+      "Động từ/tính từ + 得 + bổ ngữ: 说得很好、高兴得跳起来",
+      "Mẹo: nhìn từ ngay sau chữ \"de\": danh từ → 的, động từ → 地; nhìn từ ngay trước: động từ/tính từ → 得"
+    ],
+    "mistakes": [
+      {"wrong": "他认真的学习汉语。", "right": "他认真地学习汉语。", "why": "Sau chữ \"de\" là động từ 学习, phần trước mô tả cách học → dùng 地."},
+      {"wrong": "她跑的很快。", "right": "她跑得很快。", "why": "Nối động từ 跑 với bổ ngữ mức độ 很快 → dùng 得."},
+      {"wrong": "这是一个很有意思地故事。", "right": "这是一个很有意思的故事。", "why": "Sau chữ \"de\" là danh từ 故事 → dùng 的."}
+    ],
+    "examples": [
+      {"zh": "这是我新买的手机。", "vi": "Đây là chiếc điện thoại tôi mới mua."},
+      {"zh": "孩子们高兴地跑了过来。", "vi": "Bọn trẻ vui vẻ chạy lại."},
+      {"zh": "他汉语说得很流利。", "vi": "Anh ấy nói tiếng Trung rất lưu loát."},
+      {"zh": "我累得不想说话。", "vi": "Tôi mệt đến mức không muốn nói chuyện."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他每天都很努力＿＿学习。", "opts": ["地", "的", "得"], "a": 0, "vi": "Ngày nào anh ấy cũng học hành rất chăm chỉ.", "why": "很努力 mô tả cách học, đứng trước động từ 学习 → 地."},
+      {"t": "choose", "q": "你今天来＿＿真早！", "opts": ["得", "的", "地"], "a": 0, "vi": "Hôm nay bạn đến sớm thật!", "why": "Động từ 来 + bổ ngữ mức độ 真早 → 得."},
+      {"t": "choose", "q": "这是妈妈给我买＿＿生日礼物。", "opts": ["的", "地", "得"], "a": 0, "vi": "Đây là món quà sinh nhật mẹ mua cho tôi.", "why": "Cụm 妈妈给我买 bổ nghĩa cho danh từ 生日礼物 → 的."},
+      {"t": "choose", "q": "她慢慢＿＿走进来，脸红＿＿像苹果一样。", "opts": ["地…得", "的…地", "得…的", "地…的"], "a": 0, "vi": "Cô ấy chầm chậm bước vào, mặt đỏ như quả táo.", "why": "慢慢 + động từ 走 → 地; tính từ 红 + bổ ngữ 像苹果一样 → 得."},
+      {"t": "order", "parts": ["我弟弟", "篮球", "打得", "非常", "好。"], "alt": ["篮球我弟弟打得非常好。"], "vi": "Em trai tôi chơi bóng rổ rất giỏi.", "why": "Có tân ngữ thì đưa tân ngữ lên trước (篮球), rồi V + 得 + bổ ngữ: 打得非常好."},
+      {"t": "order", "parts": ["老师", "耐心地", "回答了", "我的", "问题。"], "vi": "Thầy giáo kiên nhẫn trả lời câu hỏi của tôi.", "why": "耐心地 mô tả cách trả lời, đứng trước động từ; 我的 + danh từ 问题."},
+      {"t": "pos", "q": "{A}他{B}唱{C}很{D}好听。", "word": "得", "a": 2, "vi": "Anh ấy hát rất hay.", "why": "得 đứng ngay sau động từ 唱, nối với bổ ngữ 很好听."},
+      {"t": "pos", "q": "这是{A}我{B}昨天{C}借{D}书。", "word": "的", "a": 3, "vi": "Đây là quyển sách tôi mượn hôm qua.", "why": "Cả cụm 我昨天借 bổ nghĩa cho danh từ 书 → 的 đứng ngay trước 书."},
+      {"t": "error", "opts": ["她开心地笑了。", "这件衣服洗得很干净。", "我们要认真的完成作业。", "他是我最好的朋友。"], "a": 2, "fix": "我们要认真地完成作业。", "vi": "Chúng ta phải hoàn thành bài tập một cách nghiêm túc.", "why": "认真 mô tả cách làm, sau đó là động từ 完成 → phải dùng 地."},
+      {"t": "trans", "vi": "Hôm nay tôi dậy rất muộn.", "parts": ["我", "今天", "起得", "很晚。"], "alt": ["今天我起得很晚。"], "extra": ["起的", "起很晚。"], "why": "\"Dậy rất muộn\" = V + 得 + bổ ngữ (起得很晚). Không nói 起很晚 theo trật tự tiếng Việt, cũng không dùng 的."}
+    ]
+  },
+  {
+    "id": "a-bu-jieguo",
+    "level": 4,
+    "cat": "Bổ ngữ",
+    "title": "Bổ ngữ kết quả (完/好/到/见/懂/错/住/光/掉)",
+    "pattern": "V + kết quả + (了) + (O) · Phủ định: 没(有) + V + kết quả",
+    "explain": "Bổ ngữ kết quả đứng ngay sau động từ, cho biết hành động dẫn tới kết quả gì, giống \"làm xong, nghe thấy, viết sai\" trong tiếng Việt. Khác tiếng Việt, tiếng Trung thường bắt buộc có bổ ngữ khi muốn nói đã đạt kết quả: 我找了 (đã tìm, chưa chắc thấy) khác 我找到了 (tìm thấy rồi). Phủ định dùng 没 + V + kết quả (没听懂), không dùng 不.",
+    "points": [
+      "完 xong; 好 xong xuôi, đâu vào đấy (准备好、坐好)",
+      "到 đạt được mục đích (找到、买到); 见 cảm nhận được (看见、听见); 懂 hiểu (听懂、看懂)",
+      "错 sai (写错、走错); 住 giữ chặt, cố định (记住、站住)",
+      "光 hết sạch (吃光、花光); 掉 mất đi, bỏ đi (扔掉、忘掉)",
+      "Phủ định: 没 + V + C; 了 và tân ngữ đứng sau bổ ngữ: 做完了作业"
+    ],
+    "mistakes": [
+      {"wrong": "老师说的话我不听懂。", "right": "老师说的话我没听懂。", "why": "Phủ định bổ ngữ kết quả dùng 没. Muốn nói \"không thể hiểu\" thì dùng bổ ngữ khả năng: 听不懂."},
+      {"wrong": "我找了半天，终于找了钥匙。", "right": "我找了半天，终于找到了钥匙。", "why": "找 chỉ là hành động tìm; \"tìm thấy\" phải thêm bổ ngữ 到."},
+      {"wrong": "我昨天看他在图书馆。", "right": "我昨天在图书馆看见他了。", "why": "看 là \"nhìn, xem\"; \"thấy\" phải là 看见. Nơi chốn 在图书馆 đặt trước động từ, không đặt cuối câu như tiếng Việt."}
+    ],
+    "examples": [
+      {"zh": "我做完作业了。", "vi": "Tôi làm xong bài tập rồi."},
+      {"zh": "你听见了吗？外面有人敲门。", "vi": "Bạn có nghe thấy không? Bên ngoài có người gõ cửa."},
+      {"zh": "我写错了一个字。", "vi": "Tôi viết sai một chữ."},
+      {"zh": "钱都花光了。", "vi": "Tiền tiêu hết sạch rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我找了半天，终于找＿＿了我的手机。", "opts": ["到", "完", "懂", "错"], "a": 0, "vi": "Tôi tìm mãi, cuối cùng cũng tìm thấy điện thoại.", "why": "\"Tìm thấy\" = 找到: 到 chỉ hành động đạt được mục đích."},
+      {"t": "choose", "q": "老师说的是上海话，我一句也没听＿＿。", "opts": ["懂", "完", "错", "住"], "a": 0, "vi": "Thầy nói tiếng Thượng Hải, tôi không hiểu câu nào cả.", "why": "Nghe được nhưng không hiểu nội dung → 没听懂. 懂 = hiểu."},
+      {"t": "choose", "q": "这些生词你都记＿＿了吗？", "opts": ["住", "见", "掉", "光"], "a": 0, "vi": "Những từ mới này bạn nhớ hết chưa?", "why": "记住 = ghi nhớ chắc, không quên. 住 chỉ kết quả \"giữ chặt, cố định\"."},
+      {"t": "choose", "q": "冰箱里的水果都被孩子们吃＿＿了。", "opts": ["光", "懂", "见", "住"], "a": 0, "vi": "Hoa quả trong tủ lạnh bị bọn trẻ ăn sạch rồi.", "why": "吃光 = ăn hết sạch. 光 chỉ kết quả \"không còn gì\"."},
+      {"t": "order", "parts": ["我", "已经", "把", "作业", "做完了。"], "vi": "Tôi đã làm xong bài tập rồi.", "why": "Bổ ngữ kết quả 完 đứng ngay sau động từ 做, 了 đứng sau bổ ngữ."},
+      {"t": "order", "parts": ["你", "看见", "我的", "眼镜", "了吗？"], "vi": "Bạn có thấy kính của tôi không?", "why": "\"Thấy\" = 看见 (động từ + bổ ngữ 见), tân ngữ đứng sau, 了吗 ở cuối câu hỏi."},
+      {"t": "pos", "q": "{A}我{B}没{C}买{D}那本书。", "word": "到", "a": 3, "vi": "Tôi không mua được quyển sách đó.", "why": "买到 = mua được; bổ ngữ 到 đứng ngay sau động từ 买, trước tân ngữ."},
+      {"t": "pos", "q": "{A}请{B}把这些旧报纸{C}扔{D}吧。", "word": "掉", "a": 3, "vi": "Hãy vứt những tờ báo cũ này đi.", "why": "扔掉 = vứt bỏ đi; 掉 chỉ kết quả \"mất đi, rời khỏi\", đứng ngay sau 扔."},
+      {"t": "error", "opts": ["我听见有人叫我。", "他终于找到工作了。", "这本小说我不看完。", "钱包里的钱都花光了。"], "a": 2, "fix": "这本小说我没看完。", "vi": "Cuốn tiểu thuyết này tôi chưa đọc xong.", "why": "Phủ định bổ ngữ kết quả dùng 没 + V + C, không dùng 不."},
+      {"t": "trans", "vi": "Tôi nhớ được số điện thoại của bạn rồi.", "parts": ["我", "记住", "你的", "电话号码了。"], "extra": ["记了", "没"], "why": "\"Nhớ được, nhớ chắc\" = 记住 (động từ + bổ ngữ kết quả 住); 了 đặt cuối câu."}
+    ]
+  },
+  {
+    "id": "a-bu-quxiang",
+    "level": 4,
+    "cat": "Bổ ngữ",
+    "title": "Bổ ngữ xu hướng đơn và kép (来/去, 上来/下去/进来/出去/回来…)",
+    "pattern": "V + 来/去 · V + 上/下/进/出/回/过/起 + 来/去 · Nơi chốn: V + (上/进/回…) + nơi chốn + 来/去 · Vật: V + O + 来/去 hoặc V + 来/去 + O",
+    "explain": "Bổ ngữ xu hướng cho biết hướng di chuyển của hành động. 来 = hướng về phía người nói, 去 = rời xa người nói. Bổ ngữ kép ghép 上/下/进/出/回/过/起 với 来/去: 走上来 (đi lên về phía tôi), 跑出去 (chạy ra ngoài, xa tôi). Quan trọng nhất: tân ngữ chỉ nơi chốn phải đứng TRƯỚC 来/去: 回家去、走进教室来, không nói 回去家. Tân ngữ chỉ vật đứng trước hoặc sau 来/去 đều được: 带来一本书 / 带一本书来.",
+    "points": [
+      "来 = về phía người nói; 去 = rời xa người nói (xác định người nói đang ở đâu)",
+      "Kép: 上来/上去、下来/下去、进来/进去、出来/出去、回来/回去、过来/过去、起来",
+      "Nơi chốn chen giữa: 进 + 教室 + 来、回 + 宿舍 + 去",
+      "Vật: 拿来一本书 / 拿一本书来 đều đúng"
+    ],
+    "mistakes": [
+      {"wrong": "他回去家了。", "right": "他回家去了。", "why": "Tân ngữ nơi chốn (家) phải đứng trước 来/去. Tiếng Việt nói \"về nhà rồi\" nên người Việt hay để 去 ngay sau 回."},
+      {"wrong": "老师走进来教室了。", "right": "老师走进教室来了。", "why": "Với bổ ngữ kép, nơi chốn chen giữa: 走进 + 教室 + 来."},
+      {"wrong": "你上去吧，我在楼上等你。", "right": "你上来吧，我在楼上等你。", "why": "Người nói ở trên lầu, người kia đi lên về phía người nói → 上来."}
+    ],
+    "examples": [
+      {"zh": "外面冷，快进来吧。", "vi": "Ngoài trời lạnh, mau vào đây đi."},
+      {"zh": "他从楼上跑下来了。", "vi": "Anh ấy từ trên lầu chạy xuống."},
+      {"zh": "我给你带来了一件礼物。", "vi": "Tôi mang đến cho bạn một món quà."},
+      {"zh": "她走进教室去了。", "vi": "Cô ấy đi vào lớp học rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我在楼下等你，你快下＿＿吧。", "opts": ["来", "去", "到"], "a": 0, "vi": "Tôi đợi bạn ở dưới lầu, bạn mau xuống đi.", "why": "Người nói ở dưới, người kia đi xuống về phía người nói → 下来."},
+      {"t": "choose", "q": "你什么时候回＿＿？爸爸妈妈在家都很想你。", "opts": ["来", "去", "到"], "a": 0, "vi": "Khi nào con về? Bố mẹ ở nhà đều rất nhớ con.", "why": "Người nói đang ở nhà, mong người kia trở về phía mình → 回来. 回到 phải có nơi chốn theo sau."},
+      {"t": "choose", "q": "他从书包里拿＿＿一本词典。", "opts": ["出", "进", "回", "上"], "a": 0, "vi": "Anh ấy lấy ra một quyển từ điển từ trong cặp sách.", "why": "从…里 + V + 出 = lấy từ trong ra ngoài."},
+      {"t": "choose", "q": "小猫爬＿＿树＿＿了，下不来了。", "opts": ["上…去", "上…来", "下…去", "进…来"], "a": 0, "vi": "Mèo con trèo lên cây rồi, không xuống được nữa.", "why": "Người nói ở dưới đất, mèo trèo lên xa người nói → 爬上树去. Nơi chốn 树 chen giữa 上 và 去."},
+      {"t": "order", "parts": ["他", "跑", "进", "教室", "来了。"], "vi": "Anh ấy chạy vào lớp học.", "why": "Nơi chốn 教室 chen giữa 进 và 来: 跑进教室来."},
+      {"t": "order", "parts": ["妈妈", "给我", "寄来了", "一些", "水果。"], "vi": "Mẹ gửi đến cho tôi một ít hoa quả.", "why": "Tân ngữ chỉ vật (水果) có thể đứng sau 来: 寄来了 + O. 给我 đứng trước động từ."},
+      {"t": "pos", "q": "{A}他{B}回{C}宿舍{D}了。", "word": "去", "a": 3, "vi": "Anh ấy về ký túc xá rồi.", "why": "Nơi chốn 宿舍 phải đứng trước 去: 回宿舍去. Không nói 回去宿舍."},
+      {"t": "pos", "q": "{A}请{B}把书{C}带{D}教室来。", "word": "进", "a": 3, "vi": "Hãy mang sách vào lớp.", "why": "带进教室来: động từ 带 + 进 + nơi chốn + 来."},
+      {"t": "error", "opts": ["你快上来吧。", "他走出教室去了。", "我明天回去中国。", "她给我带回来一些茶。"], "a": 2, "fix": "我明天回中国去。", "vi": "Ngày mai tôi về Trung Quốc.", "why": "Tân ngữ nơi chốn (中国) đứng trước 去: 回中国去 (hoặc nói 回中国)."},
+      {"t": "trans", "vi": "Anh ấy chạy về nhà rồi.", "parts": ["他", "跑回", "家", "去了。"], "extra": ["回去", "去家"], "why": "Nơi chốn 家 đứng giữa 跑回 và 去: 跑回家去了. Không đặt 去 ngay sau 回 như tiếng Việt."}
+    ]
+  }
+]

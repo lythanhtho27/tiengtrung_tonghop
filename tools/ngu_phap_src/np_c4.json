@@ -1,0 +1,152 @@
+[
+  {
+    "id": "c-kongpa-yexu",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "Phỏng đoán: 恐怕 / 也许 / 大概 / 好像 / 似乎",
+    "pattern": "恐怕 + (điều không mong muốn) · 也许 / 大概 + V · 大概 + số / 大概的 + N · 好像 / 似乎 + V · 好像…一样 / 似的",
+    "explain": "Năm từ đều dùng để đoán, nhưng sắc thái khác nhau. 恐怕 (e rằng, sợ là) đoán kèm lo lắng, thường là điều KHÔNG mong muốn; cũng dùng để từ chối lịch sự (恐怕不行). 也许 (có lẽ) là không chắc, có thể thế này hoặc thế khác. 大概 (chắc là, khoảng) đoán khá chắc; còn đi với số (大概三十个人) và làm định ngữ (大概的意思 = ý chính). 好像 (hình như, có vẻ) đoán dựa trên cảm giác; còn dùng để so sánh: 好像…一样 / 似的 (giống như). 似乎 nghĩa như 好像 nhưng trang trọng hơn, ít dùng trong so sánh.",
+    "points": [
+      "恐怕: đoán điều không mong muốn (e rằng); không dùng cho tin vui.",
+      "也许: có lẽ, không chắc chắn.",
+      "大概: chắc là; + số lượng (khoảng); 大概的 + danh từ (ý đại khái).",
+      "好像: hình như; 好像…一样 / 似的 = giống như (so sánh).",
+      "似乎 ≈ 好像, văn viết trang trọng hơn."
+    ],
+    "mistakes": [
+      {"wrong": "明天恐怕是晴天，我们可以去爬山了！", "right": "明天大概是晴天，我们可以去爬山了！", "why": "Tin vui, điều mong muốn không dùng 恐怕 (恐怕 = e rằng, kèm lo lắng)."},
+      {"wrong": "他跑得好像风。", "right": "他跑得好像风一样快。", "why": "So sánh bằng 好像 thường có 一样 / 似的 ở sau."},
+      {"wrong": "我只听懂了好像的意思。", "right": "我只听懂了大概的意思。", "why": "Chỉ 大概 mới làm định ngữ với 的 (大概的意思 = ý chung)."}
+    ],
+    "examples": [
+      {"zh": "天这么阴，恐怕要下雨了。", "vi": "Trời âm u thế này, e là sắp mưa rồi."},
+      {"zh": "他也许在图书馆，你去那儿找找吧。", "vi": "Có lẽ anh ấy ở thư viện, bạn đến đó tìm thử xem."},
+      {"zh": "从这儿到学校大概要二十分钟。", "vi": "Từ đây đến trường chắc mất khoảng hai mươi phút."},
+      {"zh": "他似乎有什么心事。", "vi": "Anh ấy dường như có tâm sự gì đó."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他说得太快了，我只听懂了＿＿的意思。", "opts": ["大概", "也许", "恐怕"], "a": 0, "vi": "Anh ấy nói nhanh quá, tôi chỉ hiểu được ý đại khái.", "why": "大概 làm định ngữ được: 大概的意思 = ý chính, ý đại khái. 也许, 恐怕 chỉ là phó từ, không đi với 的 như vậy."},
+      {"t": "choose", "q": "她笑起来＿＿一朵花一样。", "opts": ["好像", "大概", "恐怕"], "a": 0, "vi": "Cô ấy cười lên trông như một bông hoa.", "why": "So sánh 'giống như' dùng khung 好像…一样. 大概, 恐怕 chỉ dùng để đoán."},
+      {"t": "choose", "q": "已经十点了，他＿＿不会来了。", "opts": ["恐怕", "果然", "终于"], "a": 0, "vi": "Đã mười giờ rồi, e là anh ấy không đến nữa.", "why": "Đoán một điều không mong muốn (anh ấy không đến) → 恐怕. 果然 cần có dự đoán từ trước; 终于 là 'cuối cùng cũng'."},
+      {"t": "choose", "q": "他说话的样子，＿＿什么都知道似的。", "opts": ["好像", "大概", "恐怕"], "a": 0, "vi": "Cái kiểu anh ta nói chuyện cứ như là cái gì cũng biết.", "why": "Khung 好像…似的 = cứ như là. 大概, 恐怕 không đi với 似的."},
+      {"t": "order", "parts": ["他", "好像", "不太", "喜欢", "这个礼物。"], "alt": ["好像他不太喜欢这个礼物。"], "vi": "Hình như anh ấy không thích món quà này lắm.", "why": "好像 thường đứng sau chủ ngữ, trước phần phủ định 不太; trong khẩu ngữ cũng đứng được đầu câu."},
+      {"t": "order", "parts": ["这件事", "恐怕", "没有", "那么", "简单。"], "alt": ["恐怕这件事没有那么简单。"], "vi": "Chuyện này e là không đơn giản như vậy.", "why": "Đoán theo hướng đáng lo → 恐怕; 恐怕 đứng được sau chủ ngữ hoặc đầu câu."},
+      {"t": "pos", "q": "{A}他{B}看起来{C}有{D}三十岁。", "word": "大概", "a": 2, "vi": "Anh ấy trông chắc khoảng ba mươi tuổi.", "why": "大概 đứng trước 有 + số lượng để ước chừng; không chen giữa 有 và con số."},
+      {"t": "pos", "q": "我{A}在哪儿{B}见过{C}你{D}。", "word": "好像", "a": 0, "vi": "Hình như tôi đã gặp bạn ở đâu đó rồi.", "why": "好像 là phó từ, đứng sau chủ ngữ 我 và trước cụm 在哪儿 + động từ."},
+      {"t": "error", "opts": ["我好像在哪儿见过他。", "这次来的人大概有五十个。", "明天恐怕是个好天气，太好了！", "已经这么晚了，他也许不来了。"], "a": 2, "fix": "明天大概是个好天气，太好了！", "vi": "Ngày mai chắc là trời đẹp, tuyệt quá!", "why": "Tin vui (太好了) không dùng 恐怕, vì 恐怕 là 'e rằng', đoán kèm lo lắng. Người Việt hay dịch mọi chữ 'chắc là' thành 恐怕."},
+      {"t": "trans", "vi": "Cô ấy cười trông như một đứa trẻ.", "parts": ["她", "笑起来", "好像", "一个孩子", "一样。"], "extra": ["恐怕", "大概"], "why": "So sánh 'trông như' → 好像…一样. 恐怕, 大概 chỉ dùng để đoán, không dùng để so sánh."}
+    ]
+  },
+  {
+    "id": "c-youqi-gewai",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "尤其 / 特别 / 格外",
+    "pattern": "(nói chung)，尤其是 + N / S + 尤其 + Adj · 特别 + Adj (rất) / 很特别 (đặc biệt) · 格外 + Adj (hơn hẳn bình thường)",
+    "explain": "尤其 (nhất là, đặc biệt là) dùng để chọn ra một phần nổi bật trong một nhóm đã nói trước đó: 我喜欢水果，尤其是西瓜. Khi đứng trước danh từ / chủ ngữ thì dùng 尤其是. 特别 vừa là phó từ 'rất, cực kỳ' (特别冷), vừa làm được 尤其是 (特别是), vừa là tính từ 'đặc biệt, khác thường' (这个人很特别). 格外 (hơn hẳn mọi khi) so với bình thường, chỉ đứng trước tính từ / động từ, không đi với 是, không làm tính từ, mang màu văn viết.",
+    "points": [
+      "尤其是 + danh từ: nhất là… (cần có một nhóm nói trước).",
+      "特别: rất (特别好吃); đặc biệt (tính từ: 很特别).",
+      "格外 + tính từ: hơn hẳn mọi khi (雨后空气格外新鲜).",
+      "Không nói 格外是, 很格外, 很尤其.",
+      "Tiếng Việt 'đặc biệt' khi là tính từ → 特别 (hoặc 特殊), không dùng 尤其 / 格外."
+    ],
+    "mistakes": [
+      {"wrong": "他的想法很尤其。", "right": "他的想法很特别。", "why": "尤其 là phó từ, không làm tính từ sau 很; 'đặc biệt' (tính từ) là 特别."},
+      {"wrong": "我喜欢运动，格外是足球。", "right": "我喜欢运动，尤其是足球。", "why": "格外 không đi với 是 và không đứng trước danh từ; chọn ra một phần trong nhóm dùng 尤其是."}
+    ],
+    "examples": [
+      {"zh": "我们班的同学都很努力，尤其是小林。", "vi": "Các bạn lớp tôi đều rất chăm, nhất là Tiểu Lâm."},
+      {"zh": "今天特别热，我们别出去了。", "vi": "Hôm nay nóng cực kỳ, chúng ta đừng ra ngoài nữa."},
+      {"zh": "过年的时候，家里显得格外热闹。", "vi": "Dịp Tết, trong nhà nhộn nhịp hơn hẳn mọi khi."},
+      {"zh": "这件礼物对我来说很特别。", "vi": "Món quà này đối với tôi rất đặc biệt."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个人很＿＿，我从来没见过这样的人。", "opts": ["特别", "尤其", "格外"], "a": 0, "vi": "Người này rất đặc biệt, tôi chưa từng gặp ai như vậy.", "why": "Sau 很 cần một tính từ → 特别 (đặc biệt, khác thường). 尤其, 格外 chỉ là phó từ."},
+      {"t": "choose", "q": "我喜欢运动，＿＿是游泳。", "opts": ["尤其", "格外", "非常"], "a": 0, "vi": "Tôi thích thể thao, nhất là bơi lội.", "why": "Chọn ra một phần nổi bật trong nhóm (运动) → 尤其是. 格外, 非常 không đi với 是 kiểu này."},
+      {"t": "choose", "q": "下了一场雨，空气显得＿＿新鲜。", "opts": ["格外", "尤其是", "特殊"], "a": 0, "vi": "Sau cơn mưa, không khí trở nên trong lành hơn hẳn.", "why": "So với bình thường thì trong lành hơn hẳn → 格外 + tính từ. 尤其是 phải đi với danh từ; 特殊 là tính từ, không bổ nghĩa cho tính từ khác."},
+      {"t": "choose", "q": "这道菜＿＿好吃，你快尝尝。", "opts": ["特别", "尤其是", "特殊"], "a": 0, "vi": "Món này ngon cực kỳ, bạn nếm thử đi.", "why": "Phó từ chỉ mức độ 'rất' đứng trước tính từ → 特别. 尤其是 cần có một nhóm để so; 特殊 là tính từ."},
+      {"t": "order", "parts": ["北京的", "冬天", "很冷，", "尤其是", "晚上。"], "vi": "Mùa đông ở Bắc Kinh rất lạnh, nhất là buổi tối.", "why": "Vế trước nói chung (冬天很冷), vế sau dùng 尤其是 để chọn ra phần nổi bật nhất."},
+      {"t": "order", "parts": ["今天的", "月亮", "显得", "格外", "明亮。"], "vi": "Trăng hôm nay sáng hơn hẳn mọi khi.", "why": "格外 đứng ngay trước tính từ 明亮, so với bình thường."},
+      {"t": "pos", "q": "{A}节日里，{B}街上{C}热闹{D}。", "word": "格外", "a": 2, "vi": "Ngày lễ, đường phố nhộn nhịp hơn hẳn.", "why": "格外 là phó từ, đứng ngay trước tính từ 热闹."},
+      {"t": "pos", "q": "我们班同学的汉语都不错，{A}安娜，{B}说得{C}跟{D}中国人一样。", "word": "尤其是", "a": 0, "vi": "Tiếng Trung của các bạn lớp tôi đều khá, nhất là Anna, nói giống hệt người Trung Quốc.", "why": "尤其是 đứng trước danh từ (安娜) để chọn ra người nổi bật nhất trong nhóm đã nói ở vế trước."},
+      {"t": "error", "opts": ["我很喜欢中国菜，尤其是四川菜。", "她穿上这件衣服显得格外漂亮。", "他的想法很格外。", "今天特别冷，多穿点儿衣服。"], "a": 2, "fix": "他的想法很特别。", "vi": "Suy nghĩ của anh ấy rất đặc biệt.", "why": "格外 là phó từ, không làm vị ngữ sau 很. 'Đặc biệt' (tính từ) phải dùng 特别."},
+      {"t": "trans", "vi": "Tôi thích động vật, nhất là mèo.", "parts": ["我", "喜欢", "动物，", "尤其是", "猫。"], "extra": ["格外", "特殊"], "why": "Chọn ra một phần trong nhóm (动物) → 尤其是 + danh từ. 格外 không đứng trước danh từ."}
+    ]
+  },
+  {
+    "id": "c-budebu-zhihao",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "不得不 / 只好 / 只能",
+    "pattern": "S + 不得不 + V (buộc phải) · (lý do)，S + 只好 + V (đành phải) · S + 只能 + V (chỉ có thể, chỉ được)",
+    "explain": "不得不 (buộc phải, không thể không) nhấn mạnh bị hoàn cảnh ép, rất miễn cưỡng. 只好 (đành phải) nói về lựa chọn duy nhất còn lại SAU KHI một tình huống đã xảy ra; thường đứng ở vế sau, sau một lý do; không dùng để ra lệnh, dặn dò người khác hay nói quy định. 只能 (chỉ có thể, chỉ được) nói giới hạn về khả năng, số lượng hoặc quy định: 这个房间只能住两个人. Trong câu 'đành phải' về việc đã xảy ra, cả ba thường đều dùng được; khác biệt rõ nhất là quy định và giới hạn số lượng chỉ dùng 只能.",
+    "points": [
+      "不得不 + V: buộc phải (bị ép, miễn cưỡng).",
+      "只好 + V: đành phải, sau khi có lý do / sự việc đã xảy ra.",
+      "只能 + V: chỉ có thể / chỉ được (khả năng, số lượng, quy định).",
+      "Quy định, sức chứa: chỉ dùng 只能 (每次只能借五本).",
+      "Đừng nhầm 只好 với 只要 (chỉ cần) và 只是 (chỉ là)."
+    ],
+    "mistakes": [
+      {"wrong": "这个停车场只好停两个小时。", "right": "这个停车场只能停两个小时。", "why": "Quy định, giới hạn → 只能; 只好 chỉ nói lựa chọn bất đắc dĩ sau một sự việc."},
+      {"wrong": "下雨了，我们只要在家看电视。", "right": "下雨了，我们只好在家看电视。", "why": "'Đành phải' là 只好; 只要 nghĩa là 'chỉ cần'."},
+      {"wrong": "我得不不去。", "right": "我不得不去。", "why": "Thứ tự cố định là 不得不."}
+    ],
+    "examples": [
+      {"zh": "因为生病，他不得不放弃这次比赛。", "vi": "Vì bị ốm, anh ấy buộc phải bỏ cuộc thi lần này."},
+      {"zh": "没有票了，我们只好下次再来。", "vi": "Hết vé rồi, chúng tôi đành lần sau lại đến."},
+      {"zh": "这种药一天只能吃两次。", "vi": "Loại thuốc này một ngày chỉ được uống hai lần."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个房间不大，＿＿住两个人。", "opts": ["只能", "只好", "不得不"], "a": 0, "vi": "Phòng này không lớn, chỉ ở được hai người.", "why": "Giới hạn sức chứa → 只能. 只好, 不得不 nói chuyện bị ép phải làm, không nói khả năng / giới hạn."},
+      {"t": "choose", "q": "最后一班车已经走了，我们＿＿打车回家。", "opts": ["只好", "只要", "只是"], "a": 0, "vi": "Chuyến xe cuối đi mất rồi, chúng tôi đành bắt taxi về nhà.", "why": "Sau một sự việc đã xảy ra, lựa chọn bất đắc dĩ → 只好. 只要 = chỉ cần, 只是 = chỉ là."},
+      {"t": "choose", "q": "为了赶上早上六点的飞机，他＿＿四点就起床。", "opts": ["不得不", "不一定", "差点儿"], "a": 0, "vi": "Để kịp chuyến bay sáu giờ sáng, anh ấy buộc phải dậy từ bốn giờ.", "why": "Bị hoàn cảnh ép phải làm → 不得不. 不一定 = chưa chắc; 差点儿 = suýt."},
+      {"t": "choose", "q": "在图书馆里，大家＿＿小声说话。", "opts": ["只能", "只好", "只要"], "a": 0, "vi": "Trong thư viện, mọi người chỉ được nói nhỏ.", "why": "Quy định nơi công cộng → 只能. 只好 không dùng để nêu quy định hay yêu cầu người khác; 只要 = chỉ cần, cần vế sau 就."},
+      {"t": "order", "parts": ["我", "不得不", "放弃", "这次", "机会。"], "vi": "Tôi buộc phải từ bỏ cơ hội lần này.", "why": "不得不 đứng sau chủ ngữ, trước động từ 放弃."},
+      {"t": "order", "parts": ["商店", "关门了，", "我们", "只好", "回家了。"], "vi": "Cửa hàng đóng cửa rồi, chúng tôi đành về nhà.", "why": "Vế trước nêu lý do (đã xảy ra), vế sau dùng 只好 sau chủ ngữ 我们."},
+      {"t": "pos", "q": "{A}图书馆的书每次{B}借{C}五本{D}。", "word": "只能", "a": 1, "vi": "Sách thư viện mỗi lần chỉ được mượn năm cuốn.", "why": "Quy định về số lượng → 只能, đứng trước động từ 借; không đặt giữa động từ và số lượng."},
+      {"t": "pos", "q": "{A}因为工作太忙，{B}他{C}取消了{D}这次旅行。", "word": "不得不", "a": 2, "vi": "Vì công việc quá bận, anh ấy buộc phải hủy chuyến du lịch này.", "why": "不得不 là phó từ, đứng sau chủ ngữ 他, trước động từ 取消."},
+      {"t": "error", "opts": ["雨太大了，我们只好在家看电视。", "他不得不承认自己错了。", "这个停车场每辆车只好停两个小时。", "我的手机坏了，只能用你的打电话。"], "a": 2, "fix": "这个停车场每辆车只能停两个小时。", "vi": "Bãi đỗ xe này mỗi xe chỉ được đỗ hai tiếng.", "why": "Quy định, giới hạn thời gian → 只能. 只好 chỉ nói lựa chọn bất đắc dĩ sau một sự việc."},
+      {"t": "trans", "vi": "Xe buýt hỏng rồi, chúng tôi đành phải đi bộ về.", "parts": ["公共汽车", "坏了，", "我们", "只好", "走回去。"], "extra": ["只要", "只是"], "why": "'Đành phải' sau một sự việc đã xảy ra → 只好. Đừng nhầm với 只要 (chỉ cần), 只是 (chỉ là)."}
+    ]
+  },
+  {
+    "id": "c-qianwan-yiding",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "千万 / 一定 / 必须 / 务必 (dặn dò, bắt buộc)",
+    "pattern": "千万 + 要 / 别 / 不要 + V (dặn dò) · 一定 (+ 要) + V (nhất định) · 必须 + V (phải) ↔ 不用 / 不必 · 请务必 + V (nhất thiết)",
+    "explain": "千万 (nhất định, ngàn vạn lần) chỉ dùng để DẶN DÒ, khuyên nhủ người khác, thường đi với 别 / 不要 / 要; không dùng trong câu kể (không nói 他千万来了). 一定 vừa dùng để dặn (你一定要来), vừa dùng trong câu kể, hứa hẹn, phỏng đoán chắc chắn (他一定会来, 我明天一定去). 必须 (phải, bắt buộc) nói nghĩa vụ; phủ định là 不用 / 不必 (không cần), không nói 不必须. 务必 (nhất thiết phải) là lời yêu cầu trang trọng, thường gặp trong thông báo: 请务必准时参加.",
+    "points": [
+      "千万: chỉ dặn dò / khuyên; 千万别…, 千万要….",
+      "一定: dặn dò + câu kể, lời hứa, phỏng đoán chắc chắn.",
+      "必须 phủ định → 不用 / 不必 (không cần); không nói 不必须.",
+      "务必: yêu cầu trang trọng (thông báo, lời nhờ lịch sự).",
+      "Cấm đoán thì dùng 千万别 / 一定不要 / 不能 / 不许."
+    ],
+    "mistakes": [
+      {"wrong": "他说明天千万来。", "right": "他说明天一定来。", "why": "Lời hứa, câu kể dùng 一定; 千万 chỉ dùng để dặn dò người nghe."},
+      {"wrong": "明天你不必须来上班。", "right": "明天你不用来上班。", "why": "Phủ định của 必须 là 不用 / 不必."},
+      {"wrong": "你千万忘了带护照。", "right": "你千万别忘了带护照。", "why": "Dặn 'đừng quên' phải có 别 / 不要 sau 千万; thiếu 别 thì nghĩa ngược hẳn."}
+    ],
+    "examples": [
+      {"zh": "外面很冷，你千万别感冒了。", "vi": "Ngoài trời lạnh lắm, con nhớ đừng để bị cảm nhé."},
+      {"zh": "放心吧，我一定按时完成。", "vi": "Yên tâm đi, tôi nhất định hoàn thành đúng hạn."},
+      {"zh": "参加考试必须带身份证。", "vi": "Đi thi phải mang chứng minh thư."},
+      {"zh": "请您务必在周五以前回复。", "vi": "Kính mong ông nhất thiết trả lời trước thứ Sáu."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他昨天说今天＿＿来，可是到现在还没来。", "opts": ["一定", "千万", "务必"], "a": 0, "vi": "Hôm qua anh ấy nói hôm nay nhất định đến, vậy mà đến giờ vẫn chưa thấy.", "why": "Lời hứa của chính người nói (câu kể) → 一定. 千万, 务必 chỉ dùng để dặn dò / yêu cầu người khác."},
+      {"t": "choose", "q": "明天的会很重要，请大家＿＿准时参加。", "opts": ["务必", "千万别", "难怪"], "a": 0, "vi": "Cuộc họp ngày mai rất quan trọng, đề nghị mọi người nhất thiết tham gia đúng giờ.", "why": "Yêu cầu trang trọng, khẳng định → 请务必. 千万别 là lời cấm (đừng), ngược nghĩa."},
+      {"t": "choose", "q": "这是我们俩的秘密，你＿＿告诉别人。", "opts": ["千万别", "千万", "不必须"], "a": 0, "vi": "Đây là bí mật của hai chúng ta, cậu nhất định đừng nói với ai.", "why": "Dặn dò không được làm → 千万别 + V. Chỉ có 千万 thì thành 'nhất định phải nói', mâu thuẫn với 秘密; 不必须 là cách nói sai."},
+      {"t": "choose", "q": "明天是周末，你＿＿来公司了。", "opts": ["不用", "不必须", "千万"], "a": 0, "vi": "Mai là cuối tuần, bạn không cần đến công ty đâu.", "why": "'Không cần' (phủ định của 必须) → 不用 / 不必. Không có cách nói 不必须."},
+      {"t": "order", "parts": ["出门的时候", "千万", "别", "忘了", "带钥匙。"], "vi": "Lúc ra khỏi nhà nhớ đừng quên mang chìa khóa.", "why": "Dặn dò: 千万 + 别 + V. 千万 đứng trước 别, không nói 别千万."},
+      {"t": "order", "parts": ["学生", "上课的时候", "必须", "关掉", "手机。"], "alt": ["上课的时候学生必须关掉手机。"], "vi": "Học sinh phải tắt điện thoại trong giờ học.", "why": "Quy định bắt buộc → 必须, đứng ngay trước động từ 关掉; trạng ngữ thời gian đứng trước 必须."},
+      {"t": "pos", "q": "{A}你{B}去{C}那个地方{D}，太危险了。", "word": "千万别", "a": 1, "vi": "Cậu tuyệt đối đừng đến chỗ đó, nguy hiểm lắm.", "why": "千万别 đứng sau chủ ngữ 你, trước động từ 去."},
+      {"t": "pos", "q": "{A}明天的考试{B}你{C}要{D}带上身份证。", "word": "务必", "a": 2, "vi": "Kỳ thi ngày mai bạn nhất thiết phải mang theo chứng minh thư.", "why": "务必 là phó từ, đứng sau chủ ngữ 你, trước 要 + động từ (务必要 = nhất thiết phải)."},
+      {"t": "error", "opts": ["你千万别生气。", "他说他明天千万来。", "明天你一定要早点儿到。", "这个问题你不必担心。"], "a": 1, "fix": "他说他明天一定来。", "vi": "Anh ấy nói mai anh ấy nhất định đến.", "why": "Lời hứa, câu kể dùng 一定; 千万 chỉ dùng để dặn dò người nghe. Tiếng Việt 'nhất định' dùng chung cho cả hai nên người Việt hay nhầm."},
+      {"t": "trans", "vi": "Ngày mai cậu nhất định phải đến đấy.", "parts": ["你", "明天", "一定", "要", "来啊。"], "extra": ["不必", "千万来"], "alt": ["明天你一定要来啊。"], "why": "'Nhất định phải' → 一定要 + V. 不必 là 'không cần' (ngược nghĩa); 千万 phải đi với 要 / 别, không đứng trơn trước động từ."}
+    ]
+  }
+]
