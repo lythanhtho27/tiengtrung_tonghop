@@ -1,0 +1,158 @@
+[
+  {
+    "id": "m-zenme-weishenme",
+    "level": 3,
+    "cat": "Câu hỏi",
+    "title": "怎么 / 为什么 / 怎么样 / 怎样",
+    "pattern": "怎么 + V (làm thế nào) · S + 怎么 + 不/没/这么… (sao lại…, ngạc nhiên) · 为什么 + … (tại sao, hỏi lý do) · S + 怎么样？/ V得 + 怎么样？(thế nào) · …，怎么样？(đề nghị) · 怎样 + V (= 怎么, văn viết)",
+    "explain": "怎么 đứng trước động từ để hỏi CÁCH làm (这个字怎么读？); khi đứng trước 不/没/这么… thì hỏi lý do kèm ngạc nhiên 'sao lại…' (你怎么没来？). 为什么 hỏi lý do một cách trung tính, muốn biết nguyên nhân. 怎么样 hỏi TÌNH TRẠNG, đánh giá, thường đứng cuối câu làm vị ngữ hoặc bổ ngữ (这本书怎么样？写得怎么样？), hoặc đặt sau một lời đề nghị để hỏi ý kiến (我们去吧，怎么样？). 怎样 nghĩa như 怎么 / 怎么样 nhưng trang trọng hơn, hay dùng trong văn viết (怎样学好汉语).",
+    "points": [
+      "Hỏi cách làm: 怎么 + V (怎么走, 怎么用).",
+      "Hỏi lý do: 为什么 (trung tính) / 怎么 (ngạc nhiên, sao lại).",
+      "Hỏi tình trạng, đánh giá: … 怎么样？ đứng cuối câu.",
+      "Đề nghị + 怎么样？ = '…, được không?'.",
+      "Không nói 你觉得怎么这个电影 — 怎么样 phải đứng cuối: 你觉得这个电影怎么样？"
+    ],
+    "mistakes": [
+      {"wrong": "你觉得怎么这本书？", "right": "你觉得这本书怎么样？", "why": "Hỏi đánh giá dùng 怎么样 và đặt ở cuối câu, sau đối tượng được hỏi. Người Việt hay dịch 'bạn thấy thế nào cuốn này' nên đặt sai chỗ."},
+      {"wrong": "我不知道这个词什么用。", "right": "我不知道这个词怎么用。", "why": "Hỏi cách dùng (làm thế nào) là 怎么 + V; 什么 là 'cái gì', không đứng trước động từ để hỏi cách thức."}
+    ],
+    "examples": [
+      {"zh": "请问，去邮局怎么走？", "vi": "Xin hỏi, đi bưu điện đi thế nào?"},
+      {"zh": "你怎么还没吃饭？都两点了。", "vi": "Sao bạn vẫn chưa ăn cơm? Hai giờ rồi đấy."},
+      {"zh": "明天我们去海边玩儿，怎么样？", "vi": "Mai chúng ta đi biển chơi, thế nào?"},
+      {"zh": "这本书讲的是怎样提高记忆力。", "vi": "Cuốn sách này nói về cách nâng cao trí nhớ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个字＿＿读？我忘了。", "opts": ["怎么", "为什么", "什么", "哪儿"], "a": 0, "vi": "Chữ này đọc thế nào? Tôi quên rồi.", "why": "Hỏi cách làm (đọc thế nào) = 怎么 + V. 为什么 hỏi lý do; 什么, 哪儿 không đứng trước động từ để hỏi cách thức."},
+      {"t": "choose", "q": "你昨天＿＿没来上课？", "opts": ["为什么", "怎么样", "什么", "怎样"], "a": 0, "vi": "Hôm qua tại sao bạn không đến lớp?", "why": "Hỏi lý do → 为什么. 怎么样, 怎样 hỏi tình trạng / cách thức; 什么 là 'cái gì'."},
+      {"t": "choose", "q": "我们周末去爬山，＿＿？", "opts": ["怎么样", "怎么", "为什么", "什么"], "a": 0, "vi": "Cuối tuần chúng ta đi leo núi, thế nào?", "why": "Đưa ra đề nghị rồi hỏi ý kiến: …，怎么样？. 怎么, 为什么, 什么 không đứng một mình sau lời đề nghị."},
+      {"t": "choose", "q": "你觉得这本小说写得＿＿？", "opts": ["怎么样", "怎么", "为什么", "多少"], "a": 0, "vi": "Bạn thấy cuốn tiểu thuyết này viết thế nào?", "why": "Sau V + 得 hỏi mức độ, đánh giá → 怎么样. 怎么 phải đứng trước động từ; 为什么, 多少 sai nghĩa."},
+      {"t": "order", "parts": ["你", "是", "怎么", "来", "学校的？"], "vi": "Bạn đến trường bằng cách nào?", "why": "Hỏi cách thức của việc đã xảy ra: 是 + 怎么 + V + 的. 怎么 đứng ngay trước động từ 来."},
+      {"t": "order", "parts": ["你", "为什么", "不", "喜欢", "吃鱼？"], "alt": ["为什么你不喜欢吃鱼？"], "vi": "Tại sao bạn không thích ăn cá?", "why": "为什么 đứng sau hoặc trước chủ ngữ, nhưng luôn trước cụm phủ định 不喜欢."},
+      {"t": "pos", "q": "我等了你一晚上，你{A}没{B}给我{C}打电话{D}？", "word": "怎么", "a": 0, "vi": "Tôi đợi bạn cả buổi tối, sao bạn không gọi điện cho tôi?", "why": "怎么 (sao lại) đứng trước từ phủ định 没, thể hiện ngạc nhiên, trách móc."},
+      {"t": "pos", "q": "这次{A}旅行{B}你{C}觉得{D}？", "word": "怎么样", "a": 3, "vi": "Chuyến du lịch lần này bạn thấy thế nào?", "why": "怎么样 hỏi đánh giá, đứng ở cuối câu, sau 觉得."},
+      {"t": "error", "opts": ["你怎么还没睡？", "他为什么要辞职？", "你觉得怎么这个电影？", "你最近身体怎么样？"], "a": 2, "fix": "你觉得这个电影怎么样？", "vi": "Bạn thấy bộ phim này thế nào?", "why": "Hỏi đánh giá dùng 怎么样 đặt cuối câu; 怎么 không đứng trước danh từ để hỏi đánh giá."},
+      {"t": "error", "opts": ["请问去火车站怎么走？", "你为什么总是迟到？", "我不知道这个词什么用。", "我们应该怎样提高口语水平？"], "a": 2, "fix": "我不知道这个词怎么用。", "vi": "Tôi không biết từ này dùng thế nào.", "why": "Hỏi cách dùng = 怎么 + V. 什么 là 'cái gì', không thay được 怎么."},
+      {"t": "trans", "vi": "Bạn có biết món này làm thế nào không?", "parts": ["你", "知道", "这个菜", "怎么做", "吗？"], "extra": ["做怎么", "什么做"], "why": "Hỏi cách làm: 怎么 đứng trước động từ (怎么做). Câu hỏi 'có biết… không' nên vẫn dùng 吗 ở cuối."},
+      {"t": "trans", "vi": "Tại sao hôm nay cậu không vui?", "parts": ["你", "今天", "为什么", "不高兴？"], "alt": ["今天你为什么不高兴？"], "extra": ["怎么样", "高兴不？"], "why": "Hỏi lý do → 为什么, đứng sau chủ ngữ / thời gian, trước 不高兴. 怎么样 hỏi tình trạng, không hỏi lý do."}
+    ]
+  },
+  {
+    "id": "m-duo-ji",
+    "level": 3,
+    "cat": "Câu hỏi",
+    "title": "几 / 多少 / 多 + tính từ / 多么 / 多久",
+    "pattern": "几 + lượng từ + danh từ (số nhỏ, thường < 10) · 多少 (+ lượng từ) + danh từ (số bất kỳ) · (有) + 多 + 高/大/远/长/重…？ · 多么 + Adj + 啊！(biết bao, cảm thán) · 多久 / 多长时间 (bao lâu)",
+    "explain": "几 hỏi số lượng mà người hỏi đoán là nhỏ (thường dưới 10), và bắt buộc có lượng từ (几个人, 几本书). 多少 hỏi số lượng bất kỳ, lượng từ có thể bỏ (多少学生, 多少钱). 多 + tính từ một âm tiết (高, 大, 远, 长, 重) dùng để hỏi mức độ: 'cao bao nhiêu, xa bao nhiêu', thường có 有 phía trước (有多远). 多么 dùng trong câu cảm thán 'biết bao, thật là' (多么美啊！), không dùng để hỏi. 多久 hỏi khoảng thời gian 'bao lâu', bằng 多长时间.",
+    "points": [
+      "几 + lượng từ: số nhỏ (几个, 几岁 cho trẻ em); không nói 几学生.",
+      "多少: số bất kỳ, có thể bỏ lượng từ (多少钱, 多少人).",
+      "多 + Adj: hỏi mức độ (多高, 多远, 多大); không nói 多少重.",
+      "多么 + Adj + 啊！: cảm thán, không dùng để hỏi.",
+      "多久 = 多长时间: bao lâu."
+    ],
+    "mistakes": [
+      {"wrong": "你们班有几学生？", "right": "你们班有几个学生？", "why": "几 luôn cần lượng từ phía sau (几个学生). Nếu dùng 多少 thì có thể bỏ lượng từ: 多少学生."},
+      {"wrong": "这个箱子有多少重？", "right": "这个箱子有多重？", "why": "Hỏi mức độ của tính từ (nặng bao nhiêu) dùng 多 + tính từ; 多少 dùng hỏi số lượng của danh từ."}
+    ],
+    "examples": [
+      {"zh": "你女儿今年几岁了？", "vi": "Con gái anh năm nay mấy tuổi rồi?"},
+      {"zh": "这个图书馆有多少本书？", "vi": "Thư viện này có bao nhiêu cuốn sách?"},
+      {"zh": "你的新家离公司有多远？", "vi": "Nhà mới của bạn cách công ty bao xa?"},
+      {"zh": "能和你们一起工作，我多么幸运啊！", "vi": "Được làm việc cùng các bạn, tôi thật may mắn biết bao!"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你家有＿＿口人？", "opts": ["几", "多", "多么", "怎么"], "a": 0, "vi": "Nhà bạn có mấy người?", "why": "Hỏi số lượng nhỏ, có lượng từ 口 → 几. 多 phải đi với tính từ; 多么 dùng cảm thán; 怎么 hỏi cách thức."},
+      {"t": "choose", "q": "你们学校有＿＿学生？", "opts": ["多少", "几", "多么", "多"], "a": 0, "vi": "Trường bạn có bao nhiêu học sinh?", "why": "Số lượng lớn, không có lượng từ → 多少. 几 bắt buộc có lượng từ (几个); 多么, 多 không hỏi số lượng của danh từ."},
+      {"t": "choose", "q": "从这儿到机场有＿＿远？", "opts": ["多", "多少", "几", "多么"], "a": 0, "vi": "Từ đây đến sân bay xa bao nhiêu?", "why": "Hỏi mức độ của tính từ 远 → (有) + 多 + 远. 多少, 几 hỏi số lượng; 多么 chỉ dùng cảm thán."},
+      {"t": "choose", "q": "这里的风景＿＿美啊！", "opts": ["多么", "多少", "几", "怎么"], "a": 0, "vi": "Phong cảnh ở đây đẹp biết bao!", "why": "Câu cảm thán '… biết bao' = 多么 + tính từ + 啊！. 多少, 几 hỏi số lượng; 怎么 không dùng cảm thán kiểu này."},
+      {"t": "order", "parts": ["你", "学", "汉语", "学了", "多久了？"], "vi": "Bạn học tiếng Trung được bao lâu rồi?", "why": "Hỏi thời lượng: V + O + V + 了 + 多久 + 了？ Lặp động từ 学 để đặt thời lượng sau động từ."},
+      {"t": "order", "parts": ["你", "今年", "多大", "了？"], "alt": ["今年你多大了？"], "vi": "Năm nay bạn bao nhiêu tuổi rồi?", "why": "Hỏi tuổi người lớn / bạn bè dùng 多大; trạng ngữ 今年 đứng trước hoặc sau chủ ngữ."},
+      {"t": "pos", "q": "你{A}每天{B}睡{C}个{D}小时？", "word": "几", "a": 2, "vi": "Mỗi ngày bạn ngủ mấy tiếng?", "why": "几 đứng ngay trước lượng từ 个: 几个小时."},
+      {"t": "pos", "q": "这条{A}河{B}有{C}深{D}？", "word": "多", "a": 2, "vi": "Con sông này sâu bao nhiêu?", "why": "Hỏi mức độ: 有 + 多 + tính từ; 多 đứng ngay trước 深."},
+      {"t": "error", "opts": ["你买了几本书？", "这件衣服多少钱？", "你家离学校有多远？", "你们班有几学生？"], "a": 3, "fix": "你们班有几个学生？", "vi": "Lớp bạn có mấy học sinh?", "why": "几 phải có lượng từ đi sau (几个学生)."},
+      {"t": "error", "opts": ["你等了多久了？", "这个孩子多么可爱啊！", "这个箱子有多少重？", "你一个月花多少钱？"], "a": 2, "fix": "这个箱子有多重？", "vi": "Cái thùng này nặng bao nhiêu?", "why": "Hỏi mức độ của tính từ 重 dùng 多 + tính từ, không dùng 多少."},
+      {"t": "trans", "vi": "Từ đây đến ga tàu mất bao lâu?", "parts": ["从这儿", "到火车站", "要", "多长时间？"], "extra": ["几时间", "多么"], "why": "Hỏi thời lượng = 多长时间 (= 多久). 几 cần lượng từ, không nói 几时间; 多么 chỉ dùng cảm thán."},
+      {"t": "trans", "vi": "Bộ phim này hay biết bao!", "parts": ["这部电影", "多么", "好看", "啊！"], "extra": ["多少", "几"], "why": "Cảm thán '… biết bao' = 多么 + tính từ + 啊！. 多少, 几 là từ hỏi số lượng."}
+    ]
+  },
+  {
+    "id": "m-yuqici",
+    "level": 4,
+    "cat": "Trợ từ & thời thể",
+    "title": "Ngữ khí từ 呢 / 吧 / 啊 / 嘛 / 呀",
+    "pattern": "Danh từ + 呢？(còn… thì sao?) · Câu có từ để hỏi + 呢？(dịu giọng) · (正)在 + V + 呢 (đang) · … + 吧 (đề nghị: 走吧; đoán: 你是…吧？) · Adj/câu cảm thán + 啊 (sau a/e/i/o/ü thường đọc thành 呀) · … + 嘛 (hiển nhiên mà, vốn là thế)",
+    "explain": "Ngữ khí từ đứng cuối câu, thêm thái độ cho câu. 呢: hỏi lại 'còn… thì sao' (你呢？), làm mềm câu hỏi có từ để hỏi (他在哪儿呢？), hoặc nói việc đang diễn ra (他在睡觉呢). 吧: đề nghị, rủ (我们走吧) hoặc đoán và muốn xác nhận (你是新来的吧？). 啊: cảm thán, nhắc nhở (真漂亮啊！); sau âm a, e, i, o, ü hay biến thành 呀 (快来呀！). 嘛: nói điều hiển nhiên, 'vốn là thế mà' (他还是孩子嘛). Lưu ý: câu hỏi có/không dùng 吗; không dùng 呢 cho câu hỏi có/không, và không dùng hai ngữ khí từ hỏi cùng lúc.",
+    "points": [
+      "呢: 你呢？ · câu hỏi có từ để hỏi + 呢 · 在 + V + 呢 (đang).",
+      "Câu hỏi có/không dùng 吗, không dùng 呢 (你是学生吗？).",
+      "吧: đề nghị (走吧) / đoán (你是…吧？).",
+      "啊 / 呀: cảm thán (多好啊！快来呀！).",
+      "嘛: điều hiển nhiên (他是老师嘛)."
+    ],
+    "mistakes": [
+      {"wrong": "你是学生呢？", "right": "你是学生吗？", "why": "Câu hỏi có/không (trả lời 是 / 不是) dùng 吗. 呢 chỉ đi với câu có từ để hỏi hoặc '… thì sao?'."},
+      {"wrong": "你吃饭了吗呢？", "right": "你吃饭了吗？", "why": "Mỗi câu hỏi chỉ dùng một ngữ khí từ hỏi; không chồng 吗 và 呢."}
+    ],
+    "examples": [
+      {"zh": "我喜欢喝茶，你呢？", "vi": "Tôi thích uống trà, còn bạn?"},
+      {"zh": "外面冷，你多穿件衣服吧。", "vi": "Bên ngoài lạnh, bạn mặc thêm áo đi."},
+      {"zh": "你看，那儿的花开得多漂亮啊！", "vi": "Bạn xem, hoa ở đó nở đẹp biết bao!"},
+      {"zh": "别怪他了，他第一次做嘛。", "vi": "Đừng trách cậu ấy nữa, cậu ấy làm lần đầu mà."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我最近挺好的，你＿＿？", "opts": ["呢", "吗", "吧", "嘛"], "a": 0, "vi": "Dạo này tôi khá ổn, còn bạn?", "why": "Hỏi lại 'còn… thì sao?' = danh từ / đại từ + 呢. 吗 cần cả câu hỏi có/không; 吧, 嘛 không dùng như vậy."},
+      {"t": "choose", "q": "我没见过你，你是新来的同学＿＿？", "opts": ["吧", "呢", "嘛", "了"], "a": 0, "vi": "Tôi chưa gặp bạn, chắc bạn là bạn học mới đến nhỉ?", "why": "Đoán và muốn xác nhận → 吧. Câu hỏi có/không không dùng 呢; 嘛 là 'hiển nhiên', 了 không dùng để hỏi."},
+      {"t": "choose", "q": "别给他打电话，他正在睡觉＿＿。", "opts": ["呢", "吗", "了", "过"], "a": 0, "vi": "Đừng gọi điện cho anh ấy, anh ấy đang ngủ.", "why": "正在 + V + 呢: việc đang diễn ra. 吗 dùng để hỏi; 了, 过 mâu thuẫn với 正在."},
+      {"t": "choose", "q": "今天的天气多好＿＿！我们出去走走吧。", "opts": ["啊", "吗", "呢", "吧"], "a": 0, "vi": "Thời tiết hôm nay đẹp biết bao! Chúng ta ra ngoài đi dạo đi.", "why": "Câu cảm thán 多 + tính từ + 啊！. 吗, 呢 dùng để hỏi; 吧 là đề nghị / đoán, không đi với 多好."},
+      {"t": "order", "parts": ["明天", "我们", "一起", "去公园吧。"], "alt": ["我们明天一起去公园吧。"], "vi": "Ngày mai chúng ta cùng đi công viên đi.", "why": "Lời rủ, đề nghị: 吧 ở cuối câu. 明天 đứng trước hoặc sau chủ ngữ 我们."},
+      {"t": "order", "parts": ["我的", "那本", "词典", "到底在哪儿呢？"], "vi": "Cuốn từ điển của tôi rốt cuộc ở đâu nhỉ?", "why": "Câu có từ để hỏi (哪儿) có thể thêm 呢 ở cuối cho mềm giọng; 到底 hay đi cùng."},
+      {"t": "pos", "q": "{A}外面{B}下着雨{C}，{D}带把伞吧。", "word": "呢", "a": 2, "vi": "Bên ngoài đang mưa đấy, mang ô theo đi.", "why": "V + 着 + O + 呢: nói tình trạng đang diễn ra; 呢 đứng cuối vế câu, sau 下着雨."},
+      {"t": "pos", "q": "我们{A}休息{B}一会儿{C}，{D}太累了。", "word": "吧", "a": 2, "vi": "Chúng ta nghỉ một lát đi, mệt quá rồi.", "why": "Lời đề nghị: 吧 đứng cuối vế câu đề nghị, sau 休息一会儿."},
+      {"t": "error", "opts": ["你在干什么呢？", "你是学生呢？", "我们走吧。", "这里的风景真美啊！"], "a": 1, "fix": "你是学生吗？", "vi": "Bạn là học sinh à?", "why": "Câu hỏi có/không dùng 吗; 呢 không dùng cho loại câu hỏi này."},
+      {"t": "error", "opts": ["他是你哥哥吧？", "我的书呢？", "你吃饭了吗呢？", "他还小嘛，你别生他的气。"], "a": 2, "fix": "你吃饭了吗？", "vi": "Bạn ăn cơm chưa?", "why": "Một câu hỏi chỉ dùng một ngữ khí từ hỏi; bỏ 呢."},
+      {"t": "trans", "vi": "Chắc anh ấy không đến nữa đâu nhỉ.", "parts": ["他", "大概", "不会", "来了吧。"], "extra": ["来了吗。", "来了呢。"], "why": "Đoán và mong người nghe xác nhận → 吧 ở cuối, thường đi với 大概. 吗 dùng hỏi có/không, không đi với 大概 để đoán."},
+      {"t": "trans", "vi": "Ôi, món này cay thật!", "parts": ["哎呀，", "这个菜", "真辣", "啊！"], "extra": ["吗！", "吧！"], "why": "Cảm thán dùng 啊 ở cuối câu. 吗 dùng để hỏi; 吧 dùng để đề nghị hoặc đoán."}
+    ]
+  },
+  {
+    "id": "m-zaiye",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "再也不 / 再也没(有) / 永远不",
+    "pattern": "S + 再也不 + V (+ 了) (từ nay sẽ không bao giờ… nữa) · S + 再也没(有) + V (+ 过) (từ đó đã không còn… nữa) · S + 永远 + 不 / 不会 + V (mãi mãi không) · S + 永远 + V (mãi mãi)",
+    "explain": "再也 + phủ định nghĩa là 'không bao giờ… nữa', luôn ngụ ý TRƯỚC ĐÓ có một sự việc làm thay đổi. 再也不 nói về tương lai hoặc quyết tâm: 'từ nay sẽ không… nữa' (我再也不喝酒了). 再也没(有) nói về quá khứ: 'từ lúc đó đến giờ không còn… nữa', hay đi với 过 (毕业以后再也没见过他). Thứ tự luôn là 再也 + 不/没, và 了 đặt ở cuối câu chứ không sau động từ. 永远 = 'mãi mãi', không cần sự việc trước đó, dùng được cả khẳng định (永远记得) lẫn phủ định (永远不会忘记).",
+    "points": [
+      "再也不 + V + 了: từ nay không bao giờ… nữa (tương lai, quyết tâm).",
+      "再也没 + V + 过: từ đó không còn… nữa (quá khứ).",
+      "Có 过 thì dùng 再也没, không dùng 再也不.",
+      "了 đặt cuối câu: 我再也不吃这种药了 (không nói 不吃了这种药).",
+      "永远: mãi mãi, dùng cả khẳng định và phủ định."
+    ],
+    "mistakes": [
+      {"wrong": "我毕业以后再也不见过他。", "right": "我毕业以后再也没见过他。", "why": "Nói chuyện đã qua (có 过) phải dùng 再也没…过; 再也不 dùng cho quyết tâm, tương lai."},
+      {"wrong": "我再也不吃了这种药。", "right": "我再也不吃这种药了。", "why": "Với 再也不, 了 (thay đổi tình huống) đặt ở cuối câu, sau tân ngữ."}
+    ],
+    "examples": [
+      {"zh": "这次太丢人了，我再也不在别人面前唱歌了。", "vi": "Lần này xấu hổ quá, từ nay tôi không bao giờ hát trước mặt người khác nữa."},
+      {"zh": "那次吵架以后，他们再也没说过话。", "vi": "Sau lần cãi nhau đó, họ không còn nói chuyện với nhau nữa."},
+      {"zh": "我永远不会忘记第一次来中国的那一天。", "vi": "Tôi mãi mãi không quên ngày đầu tiên đến Trung Quốc."},
+      {"zh": "不管发生什么，你永远是我最好的朋友。", "vi": "Dù có chuyện gì xảy ra, bạn mãi mãi là người bạn tốt nhất của tôi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "大学毕业以后，我＿＿见过他。", "opts": ["再也没", "再也不", "永远不", "又没"], "a": 0, "vi": "Sau khi tốt nghiệp đại học, tôi không còn gặp lại anh ấy nữa.", "why": "Chuyện đã qua, có 过 → 再也没 + V + 过. 再也不, 永远不 không đi với 过; 又没 là 'lại không', sai nghĩa."},
+      {"t": "choose", "q": "这次我上了大当，以后＿＿相信他了。", "opts": ["再也不", "再也没", "也再没", "又不"], "a": 0, "vi": "Lần này tôi bị lừa một vố to, từ nay không bao giờ tin anh ta nữa.", "why": "Quyết tâm về sau (以后…了) → 再也不. 再也没 nói quá khứ; thứ tự đúng là 再也, không phải 也再; 又不 sai nghĩa."},
+      {"t": "choose", "q": "你帮了我这么大的忙，我会＿＿记得的。", "opts": ["永远", "再也", "从来", "已经"], "a": 0, "vi": "Bạn đã giúp tôi một việc lớn như vậy, tôi sẽ mãi mãi ghi nhớ.", "why": "Câu khẳng định 'mãi mãi nhớ' → 永远. 再也 phải đi với phủ định; 从来 không dùng cho tương lai với 会; 已经 mâu thuẫn với 会."},
+      {"t": "choose", "q": "自从那次生病以后，爷爷就＿＿抽过烟。", "opts": ["再也没", "再也不", "永远", "又"], "a": 0, "vi": "Từ sau lần bị ốm đó, ông nội không còn hút thuốc nữa.", "why": "Từ một mốc trong quá khứ đến nay, có 过 → 再也没…过. 再也不 không đi với 过; 永远, 又 + 抽过烟 sai nghĩa."},
+      {"t": "order", "parts": ["从今天起，", "我", "再也不", "喝", "可乐了。"], "alt": ["我从今天起，再也不喝可乐了。"], "vi": "Từ hôm nay trở đi, tôi sẽ không bao giờ uống cola nữa.", "why": "Quyết tâm cho tương lai: 再也不 + V + O + 了. Mốc thời gian 从今天起 đứng đầu câu hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["搬家以后，", "我们", "再也", "没有", "见过面。"], "alt": ["我们搬家以后，再也没有见过面。"], "vi": "Sau khi chuyển nhà, chúng tôi không còn gặp mặt nhau nữa.", "why": "Quá khứ: 再也没有 + V + 过; 再也 đứng trước 没有. 见过面 là động từ ly hợp, 过 chen giữa 见 và 面."},
+      {"t": "pos", "q": "那只小猫{A}走了以后，{B}就{C}没{D}回来过。", "word": "再也", "a": 2, "vi": "Con mèo nhỏ đó sau khi đi thì không bao giờ quay lại nữa.", "why": "再也 đứng ngay trước 没, sau 就: 就再也没…过."},
+      {"t": "pos", "q": "我{A}不{B}想{C}吃{D}这家的饭了。", "word": "再也", "a": 0, "vi": "Tôi không bao giờ muốn ăn cơm quán này nữa.", "why": "再也 luôn đứng trước từ phủ định 不: 再也不想…了."},
+      {"t": "error", "opts": ["他再也不来了。", "我永远不会离开你。", "我毕业以后再也不见过他。", "她再也没给我打过电话。"], "a": 2, "fix": "我毕业以后再也没见过他。", "vi": "Sau khi tốt nghiệp, tôi không còn gặp anh ấy nữa.", "why": "Có 过 (trải nghiệm trong quá khứ) thì dùng 再也没, không dùng 再也不."},
+      {"t": "error", "opts": ["我永远忘不了那个夏天。", "他走了以后，再也没有消息。", "我再也不吃了这种药。", "我再也不跟你玩了！"], "a": 2, "fix": "我再也不吃这种药了。", "vi": "Tôi không bao giờ uống loại thuốc này nữa.", "why": "Với 再也不, 了 đặt ở cuối câu (sau tân ngữ 这种药), không đặt ngay sau động từ."},
+      {"t": "trans", "vi": "Từ đó về sau anh ấy không bao giờ đi muộn nữa.", "parts": ["从那以后，", "他", "再也没", "迟到过。"], "alt": ["他从那以后，再也没迟到过。"], "extra": ["再也不", "过迟到。"], "why": "Từ mốc quá khứ đến nay + 过 → 再也没 + V + 过. 过 đứng ngay sau động từ 迟到."},
+      {"t": "trans", "vi": "Tôi sẽ mãi mãi không quên bạn.", "parts": ["我", "永远", "不会", "忘记你。"], "extra": ["曾经", "再也没"], "why": "'Mãi mãi không' = 永远 + 不会 + V. 曾经 là 'đã từng' (quá khứ); 再也没 nói quá khứ, không đi với 不会."}
+    ]
+  }
+]

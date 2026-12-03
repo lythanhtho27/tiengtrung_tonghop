@@ -1,0 +1,157 @@
+[
+  {
+    "id": "m-qishi-queshi",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "其实 / 实际上 / 确实 / 的确",
+    "pattern": "(S) + 其实 / 实际上 + … (thực ra: trái với vẻ ngoài, điều người ta nghĩ) · S + 确实 / 的确 + V/Adj (đúng là, quả thật: xác nhận) · 很 + 确实 / 确实的 + danh từ (确实 còn là tính từ: chắc chắn, đáng tin)",
+    "explain": "Hai nhóm này người Việt hay dịch lẫn vì đều có chữ 'thật'. 其实 và 实际上 = 'thực ra': dùng khi sự thật KHÁC với vẻ bề ngoài hoặc với điều người khác nghĩ (看起来很难，其实很简单); 实际上 hơi trang trọng hơn. 确实 và 的确 = 'đúng là, quả thật': dùng để XÁC NHẬN điều người khác nói hoặc điều mình đã đoán là đúng (你说得对，这儿确实很安静). Ngoài ra 确实 còn là tính từ 'chắc chắn, xác thực' (消息很确实, 确实的消息), còn 的确 chỉ là phó từ, không đứng sau 很 hay trước 的 + danh từ.",
+    "points": [
+      "其实 / 实际上: thực ra (trái với vẻ ngoài, trái với điều người ta tưởng).",
+      "确实 / 的确: đúng là, quả thật (xác nhận, đồng ý).",
+      "Có ý 'trái ngược' → 其实; có ý 'xác nhận' → 确实 / 的确.",
+      "确实 còn là tính từ: 这个消息很确实; 的确 thì không (không nói 很的确).",
+      "其实 đứng được trước hoặc sau chủ ngữ; 确实 / 的确 thường đứng sau chủ ngữ, trước động từ / tính từ."
+    ],
+    "mistakes": [
+      {"wrong": "大家都说这家店的面好吃，我吃了以后觉得其实很好吃。", "right": "大家都说这家店的面好吃，我吃了以后觉得确实很好吃。", "why": "Mình xác nhận điều mọi người nói là đúng → dùng 确实 / 的确. 其实 chỉ dùng khi sự thật trái với điều người ta nghĩ."},
+      {"wrong": "这个消息很的确。", "right": "这个消息很确实。", "why": "的确 chỉ là phó từ. Muốn nói 'tin này chắc chắn' (tính từ) phải dùng 确实."}
+    ],
+    "examples": [
+      {"zh": "他看上去很严肃，其实特别爱开玩笑。", "vi": "Anh ấy trông rất nghiêm túc, thực ra cực kỳ thích đùa."},
+      {"zh": "这种方法听起来简单，实际上很难做到。", "vi": "Cách này nghe thì đơn giản, trên thực tế rất khó làm được."},
+      {"zh": "你说得没错，这里的空气确实比城里好。", "vi": "Bạn nói không sai, không khí ở đây đúng là tốt hơn trong thành phố."},
+      {"zh": "这次比赛的的确确很精彩。", "vi": "Trận đấu lần này quả thật rất hay."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "大家都以为小狐狸是北方人，＿＿他是在南方长大的。", "opts": ["其实", "确实", "的确", "果然"], "a": 0, "vi": "Mọi người đều tưởng cáo con là người miền Bắc, thực ra cậu ấy lớn lên ở miền Nam.", "why": "Sự thật trái với điều mọi người tưởng (以为) → 其实. 确实 / 的确 dùng để xác nhận; 果然 là 'quả nhiên (đúng như dự đoán)', đều sai nghĩa."},
+      {"t": "choose", "q": "这个消息很＿＿，是校长亲口告诉我的。", "opts": ["确实", "的确", "其实", "实际上"], "a": 0, "vi": "Tin này rất chắc chắn, là hiệu trưởng đích thân nói với tôi.", "why": "Sau 很 cần một tính từ: 确实 vừa là phó từ vừa là tính từ 'chắc chắn'. 的确, 其实, 实际上 chỉ là phó từ, không đứng sau 很."},
+      {"t": "choose", "q": "他看起来只有三十岁，＿＿已经快五十了。", "opts": ["实际上", "确实", "的确", "当然"], "a": 0, "vi": "Anh ấy trông chỉ khoảng ba mươi tuổi, trên thực tế đã gần năm mươi rồi.", "why": "Vẻ ngoài (看起来) khác với sự thật → 实际上 (= 其实). 确实, 的确 là xác nhận; 当然 'đương nhiên' không hợp."},
+      {"t": "choose", "q": "甲：听说这次考试特别难，是真的吗？乙：＿＿很难，我有好几道题都没做完。", "opts": ["的确", "竟然", "难道", "何必"], "a": 0, "vi": "A: Nghe nói kỳ thi lần này đặc biệt khó, có thật không? B: Đúng là rất khó, tôi có mấy câu làm không xong.", "why": "B xác nhận điều A nghe được → 的确 'đúng là'. 竟然 'không ngờ', 难道 (câu hỏi tu từ), 何必 'cần gì phải' đều sai nghĩa."},
+      {"t": "order", "parts": ["这件事", "其实", "并不像", "你想的", "那么简单。"], "alt": ["其实这件事并不像你想的那么简单。"], "vi": "Chuyện này thực ra không đơn giản như bạn nghĩ.", "why": "其实 đứng sau hoặc trước chủ ngữ 这件事; 并不像…那么… là 'không… như…'. Ý trái với điều người nghe nghĩ → 其实."},
+      {"t": "order", "parts": ["他的", "汉语水平", "的确", "提高了", "不少。"], "vi": "Trình độ tiếng Trung của anh ấy đúng là đã nâng cao không ít.", "why": "的确 là phó từ, đứng sau chủ ngữ 他的汉语水平, trước động từ 提高了."},
+      {"t": "pos", "q": "小熊{A}做的{B}蛋糕{C}很{D}好吃。", "word": "的确", "a": 2, "vi": "Bánh gấu con làm đúng là rất ngon.", "why": "的确 đứng sau cả chủ ngữ 小熊做的蛋糕, trước 很好吃. Không chen vào giữa chủ ngữ, cũng không đặt giữa 很 và tính từ."},
+      {"t": "pos", "q": "你们都以为我很想去，我{A}一点儿{B}也{C}不{D}想去。", "word": "其实", "a": 0, "vi": "Các bạn đều tưởng tôi rất muốn đi, thực ra tôi chẳng muốn đi chút nào.", "why": "Ý trái với điều mọi người tưởng → 其实, đứng ngay sau chủ ngữ 我, trước cả cụm 一点儿也不…."},
+      {"t": "error", "opts": ["他的确是个好老师。", "这是一条的确的消息。", "我们确实需要多休息。", "其实我早就知道了。"], "a": 1, "fix": "这是一条确实的消息。", "vi": "Đây là một tin chắc chắn.", "why": "的确 chỉ là phó từ, không làm định ngữ trước 的 + danh từ. Tính từ 'chắc chắn' là 确实."},
+      {"t": "error", "opts": ["他看起来很凶，其实人很好。", "你说得对，这件事确实是我错了。", "大家都说这家店好吃，我尝了尝，其实很好吃。", "大家以为他还在公司，实际上他早就离开了。"], "a": 2, "fix": "大家都说这家店好吃，我尝了尝，确实很好吃。", "vi": "Mọi người đều nói quán này ngon, tôi nếm thử, đúng là rất ngon.", "why": "Nếm thử thấy đúng như mọi người nói → xác nhận, dùng 确实. 其实 chỉ dùng khi sự thật trái với điều đã nói."},
+      {"t": "trans", "vi": "Trông anh ấy rất nghiêm khắc, thực ra con người rất tốt.", "parts": ["他", "看起来", "很严厉，", "其实", "人很好。"], "extra": ["确实", "的确"], "why": "Vẻ ngoài (看起来) trái với thực tế → 其实. 确实 / 的确 là xác nhận, không mang ý trái ngược."},
+      {"t": "trans", "vi": "Món này đúng là hơi mặn thật.", "parts": ["这道菜", "的确", "有点儿", "咸。"], "extra": ["一点儿", "很的确"], "why": "'Đúng là' (xác nhận) → 的确, đứng trước 有点儿 + tính từ. 'Hơi + tính từ' là 有点儿咸, không phải 一点儿咸; không nói 很的确."}
+    ]
+  },
+  {
+    "id": "m-hai-shang",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "还 chỉ mức độ: 还不错 / 比…还… / 还…呢",
+    "pattern": "S + 还 + 不错 / 可以 / 行 / 好 (tạm được, khá) · A + 比 + B + 还 + Adj (A còn… hơn cả B) · S + 还 + 是 / danh từ … + 呢，… (còn là… cơ mà, sao lại…) · 还没 + V + 呢 (vẫn chưa)",
+    "explain": "Ngoài nghĩa 'vẫn, còn', 还 còn chỉ mức độ. (1) 还 + tính từ tích cực = 'cũng được, tạm, khá' — mức độ vừa phải, không cao (还可以, 还不错), nên không đi với 极了, 非常. (2) Trong câu so sánh, A 比 B 还 + tính từ = 'A còn… hơn cả B', ngụ ý B vốn đã rất… rồi; giống 更, và trong câu 比 KHÔNG dùng 很, 非常, 太. (3) 还 + danh từ/是… + 呢 dùng để trách hoặc mỉa: 'còn là… cơ mà' (你还大学生呢，这都不会？).",
+    "points": [
+      "还 + 可以 / 不错 / 行: tạm được, khá; không nói 还好看极了.",
+      "A 比 B 还 + Adj: còn hơn cả (B đã… rồi). Trong câu 比 không dùng 很 / 非常 / 太.",
+      "还 + danh từ / 是… + 呢: 'còn là… cơ mà' (trách, mỉa).",
+      "还没 + V + 呢: vẫn chưa…."
+    ],
+    "mistakes": [
+      {"wrong": "今天比昨天很热。", "right": "今天比昨天还热。", "why": "Câu so sánh 比 không dùng 很 (người Việt hay dịch 'nóng hơn rất'). Muốn nhấn mạnh dùng 还 / 更 trước tính từ, hoặc 得多 sau tính từ."},
+      {"wrong": "这家饭馆的菜还好吃极了。", "right": "这家饭馆的菜还不错。", "why": "还 (mức độ) nghĩa là 'tạm, khá', mâu thuẫn với 极了 (cực kỳ). Muốn khen mạnh thì bỏ 还: 好吃极了."}
+    ],
+    "examples": [
+      {"zh": "这个电影还行，不过我更喜欢上一部。", "vi": "Phim này cũng tạm được, nhưng tôi thích phần trước hơn."},
+      {"zh": "这只小猫比那只大狗还胆大。", "vi": "Con mèo nhỏ này còn bạo dạn hơn cả con chó to kia."},
+      {"zh": "你还哥哥呢，怎么跟妹妹抢东西吃？", "vi": "Con còn là anh cơ mà, sao lại tranh đồ ăn với em gái?"},
+      {"zh": "作业我还没写完呢，不能出去玩。", "vi": "Bài tập con vẫn chưa làm xong, không thể ra ngoài chơi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "甲：你最近工作怎么样？乙：＿＿可以，就是有点儿忙。", "opts": ["还", "更", "再", "太"], "a": 0, "vi": "A: Dạo này công việc của bạn thế nào? B: Cũng được, chỉ là hơi bận.", "why": "还可以 = tạm được, mức độ vừa phải. 更可以, 再可以 không nói; 太 cần 了 và nghĩa 'quá', không hợp."},
+      {"t": "choose", "q": "今天比昨天＿＿冷，你多穿点儿衣服吧。", "opts": ["还", "很", "非常", "太"], "a": 0, "vi": "Hôm nay còn lạnh hơn hôm qua, bạn mặc thêm áo đi.", "why": "Trong câu 比, trước tính từ chỉ dùng 还 / 更. 很, 非常, 太 không được dùng trong câu so sánh 比."},
+      {"t": "choose", "q": "你＿＿是老师呢，连这个字都不认识？", "opts": ["还", "又", "再", "更"], "a": 0, "vi": "Anh còn là giáo viên cơ mà, đến chữ này mà cũng không biết?", "why": "还 + 是… + 呢 = 'còn là… cơ mà' (trách móc). 又, 再, 更 không có cách dùng này."},
+      {"t": "choose", "q": "我以为他已经很胖了，没想到他弟弟比他＿＿胖。", "opts": ["还", "很", "最", "不"], "a": 0, "vi": "Tôi tưởng anh ấy đã béo lắm rồi, không ngờ em trai anh ấy còn béo hơn cả anh ấy.", "why": "B (他) vốn đã béo, A còn béo hơn → 比…还 + Adj. 很 không dùng trong câu 比; 最 không đi với 比; phủ định phải là 没有 / 不比, không phải 比他不胖."},
+      {"t": "order", "parts": ["这个房间", "比", "我家的厨房", "还", "小。"], "vi": "Căn phòng này còn nhỏ hơn cả bếp nhà tôi.", "why": "A + 比 + B + 还 + tính từ: 还 đứng ngay trước tính từ 小, sau B."},
+      {"t": "order", "parts": ["我的", "汉语", "说得", "还", "可以。"], "vi": "Tiếng Trung tôi nói cũng tạm được.", "why": "Bổ ngữ trình độ: V + 得 + 还可以. 还 chỉ mức độ vừa phải, đứng trước 可以."},
+      {"t": "pos", "q": "这件{A}衣服{B}质量{C}不错，{D}就是颜色我不太喜欢。", "word": "还", "a": 2, "vi": "Chất lượng cái áo này cũng khá, chỉ là màu thì tôi không thích lắm.", "why": "还 (mức độ) đứng ngay trước tính từ 不错, sau chủ ngữ 质量."},
+      {"t": "pos", "q": "你{A}别{B}走，{C}早{D}呢，再坐一会儿吧。", "word": "还", "a": 2, "vi": "Bạn đừng đi, còn sớm mà, ngồi thêm chút nữa đi.", "why": "还 + tính từ + 呢: 还早呢 = 'còn sớm mà'. 还 đứng trước tính từ 早."},
+      {"t": "error", "opts": ["我觉得这家店比那家还贵。", "这个月比上个月很忙。", "这道题还可以，不太难。", "你还是大学生呢，怎么连这个都不懂？"], "a": 1, "fix": "这个月比上个月还忙。", "vi": "Tháng này còn bận hơn tháng trước.", "why": "Câu so sánh 比 không dùng 很; nhấn mạnh thì dùng 还 / 更 trước tính từ."},
+      {"t": "error", "opts": ["他做的菜还不错，你尝尝。", "这部电影还好看极了。", "我的成绩还行，没有想象的那么差。", "弟弟比哥哥还高。"], "a": 1, "fix": "这部电影好看极了。", "vi": "Bộ phim này hay cực kỳ.", "why": "还 + tính từ chỉ mức độ vừa phải ('tạm, khá'), mâu thuẫn với 极了. Khen mạnh thì bỏ 还."},
+      {"t": "trans", "vi": "Em gái tôi còn cao hơn cả tôi.", "parts": ["我妹妹", "比我", "还", "高。"], "extra": ["很", "非常"], "why": "'Còn… hơn cả' = 比 + B + 还 + tính từ. Không dùng 很, 非常 trong câu 比."},
+      {"t": "trans", "vi": "Phòng này cũng tạm được, chỉ là hơi nhỏ.", "parts": ["这个房间", "还可以，", "就是", "有点儿小。"], "extra": ["一点儿小。", "更可以，"], "why": "'Tạm được' = 还可以. 'Hơi + tính từ' là 有点儿 + tính từ, không phải 一点儿小."}
+    ]
+  },
+  {
+    "id": "m-ke-qiangdiao",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "可 nhấn mạnh: 可…了 / 可别 / 可要 / 可不是",
+    "pattern": "S + 可 + Adj/V tâm lý + 了 (… lắm, … thật đấy) · S + 可 + 别 / 不要 + V (đừng có mà…, nhắc nhở) · S + 可 + 要 / 得 + V (nhất định phải…) · 可不是(嘛)！(đúng thế còn gì!)",
+    "explain": "Trong khẩu ngữ, 可 là phó từ tăng ngữ khí, khác hẳn với 可是 (nhưng), 可能 (có thể), 可以 (được phép). (1) 可 + tính từ + 了 = '… lắm, … thật đấy', dùng khi kể / khoe với người nghe (他做的菜可好吃了); không thêm 很 nữa. (2) 可别 / 可不要 + V = 'đừng có mà…', nhắc nhở thân mật nhưng mạnh. (3) 可要 / 可得 + V = 'nhất định phải…'. (4) 可不是(嘛) = 'đúng thế còn gì', dùng để đồng ý hoàn toàn với người nói trước.",
+    "points": [
+      "可 + Adj + 了: … lắm (可热了, 可好玩了); không nói 可很热了.",
+      "可别 + V: đừng có mà… (可别忘了).",
+      "可要 + V: nhất định phải… (你可要小心).",
+      "可不是(嘛): đúng thế còn gì (đồng ý).",
+      "Đừng nhầm với 可是 (nhưng), 可能 (có thể), 可以 (được)."
+    ],
+    "mistakes": [
+      {"wrong": "这个汉字可很难写了。", "right": "这个汉字可难写了。", "why": "可 đã là phó từ chỉ mức độ, không thêm 很 nữa: 可 + tính từ + 了."},
+      {"wrong": "你可别不要迟到。", "right": "你可别迟到。", "why": "别 đã là 'đừng', thêm 不要 thành phủ định hai lần, nghĩa ngược lại. 可别 + V là đủ."}
+    ],
+    "examples": [
+      {"zh": "山上的风景可美了，下次带你去。", "vi": "Phong cảnh trên núi đẹp lắm, lần sau dẫn bạn đi."},
+      {"zh": "这件事你可别告诉别人。", "vi": "Chuyện này bạn đừng có nói với người khác đấy."},
+      {"zh": "明天的面试很重要，你可要早点儿起床。", "vi": "Buổi phỏng vấn ngày mai rất quan trọng, bạn nhất định phải dậy sớm đấy."},
+      {"zh": "甲：这几天真热啊！乙：可不是嘛，晚上都睡不好。", "vi": "A: Mấy hôm nay nóng thật! B: Đúng thế còn gì, buổi tối ngủ cũng không ngon."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "明天考试，你＿＿别迟到啊！", "opts": ["可", "又", "再", "才"], "a": 0, "vi": "Mai thi, bạn đừng có đến muộn đấy!", "why": "可别 + V = 'đừng có mà…', nhắc nhở mạnh. 又别, 再别, 才别 không nói."},
+      {"t": "choose", "q": "甲：今天真热啊！乙：＿＿，都三十八度了。", "opts": ["可不是", "可是", "不可", "可能"], "a": 0, "vi": "A: Hôm nay nóng thật! B: Đúng thế còn gì, ba mươi tám độ rồi.", "why": "Đồng ý hoàn toàn với người nói trước → 可不是. 可是 'nhưng', 可能 'có thể', 不可 'không được' đều sai nghĩa."},
+      {"t": "choose", "q": "外面雨很大，你开车＿＿小心点儿。", "opts": ["可要", "可能", "可是", "可以"], "a": 0, "vi": "Ngoài trời mưa to lắm, bạn lái xe nhất định phải cẩn thận đấy.", "why": "可要 + V = 'nhất định phải…' (dặn dò). 可能 'có thể', 可是 'nhưng', 可以 'được phép' đều không hợp với lời dặn."},
+      {"t": "choose", "q": "这家的饺子＿＿好吃了！你一定要尝尝。", "opts": ["可", "比较", "非常", "有点儿"], "a": 0, "vi": "Sủi cảo quán này ngon lắm! Bạn nhất định phải nếm thử.", "why": "Mẫu cảm thán '… lắm' là 可 + tính từ + 了. 比较, 非常 không đi với 了 ở cuối kiểu câu cảm thán này; 有点儿 mang ý chê, sai nghĩa."},
+      {"t": "order", "parts": ["这次比赛", "你", "可要", "好好儿", "准备啊。"], "alt": ["你这次比赛可要好好儿准备啊。"], "vi": "Cuộc thi lần này bạn nhất định phải chuẩn bị thật tốt đấy.", "why": "可要 đứng trước động từ (好好儿准备); chủ đề 这次比赛 có thể đứng trước hoặc sau chủ ngữ 你."},
+      {"t": "order", "parts": ["他", "做的", "红烧肉", "可", "香了！"], "vi": "Món thịt kho tàu anh ấy nấu thơm lắm!", "why": "Chủ ngữ 他做的红烧肉 + 可 + tính từ + 了."},
+      {"t": "pos", "q": "这个{A}周末{B}你{C}别{D}再加班了。", "word": "可", "a": 2, "vi": "Cuối tuần này bạn đừng có tăng ca nữa đấy.", "why": "可 đứng sau chủ ngữ 你, ngay trước 别: 可别 + V."},
+      {"t": "pos", "q": "小兔子{A}做的{B}面包{C}好吃{D}了！", "word": "可", "a": 2, "vi": "Bánh mì thỏ con làm ngon lắm!", "why": "可 + tính từ + 了: 可 đứng ngay trước tính từ 好吃, sau toàn bộ chủ ngữ."},
+      {"t": "error", "opts": ["爷爷可喜欢钓鱼了。", "这个汉字可很难写了。", "你出门可要带伞啊。", "可不是嘛，这里的冬天真冷。"], "a": 1, "fix": "这个汉字可难写了。", "vi": "Chữ Hán này khó viết lắm.", "why": "可 đã chỉ mức độ, không dùng thêm 很: 可 + tính từ + 了."},
+      {"t": "error", "opts": ["你可别生气啊。", "你可别不要迟到。", "他唱歌可好听了。", "明天你可得早点儿来。"], "a": 1, "fix": "你可别迟到。", "vi": "Bạn đừng có đến muộn đấy.", "why": "别 = 不要, dùng cả hai thành phủ định kép, nghĩa ngược lại. Chỉ cần 可别 + V."},
+      {"t": "trans", "vi": "Bạn nhất định phải giữ gìn sức khỏe đấy!", "parts": ["你", "可要", "注意", "身体啊！"], "extra": ["可是", "可能"], "why": "Lời dặn 'nhất định phải' = 可要 + V. 可是 là 'nhưng', 可能 là 'có thể'."},
+      {"t": "trans", "vi": "Mẹ tôi nấu ăn ngon lắm!", "parts": ["我妈妈", "做的菜", "可", "好吃了！"], "extra": ["可是", "很可"], "why": "'… lắm' khi kể với người khác = 可 + tính từ + 了; không thêm 很."}
+    ]
+  },
+  {
+    "id": "m-jiu-cai-qiangdiao",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "就 / 才 nhấn mạnh ngữ khí (就是他, 我才不去呢)",
+    "pattern": "就 + 是 / 在 + … (chính là, ngay ở) · S + 就 + 要 / 不 + V (cứ, nhất định — bướng) · S + 才 + 不 + V + 呢 (… mới không thèm…) · 这 + 才 + 对 / 是… (thế mới đúng, đây mới là…) · S + 才 + 是 + … (… mới là…)",
+    "explain": "Ngoài nghĩa thời gian (sớm/muộn), 就 và 才 còn dùng để nhấn mạnh. 就 khẳng định chắc chắn: 就是他 'chính là anh ta', 就在这儿 'ngay ở đây', hoặc thể hiện ý bướng 'cứ': 我就不信 'tôi cứ không tin đấy'. 才 nhấn mạnh sự đối lập: '… mới là…' (你才是笨蛋), 这才对 'thế mới đúng (còn trước đó thì không)'; 才 + 不 + V + 呢 = 'mới không thèm…', phải có 呢 ở cuối, không dùng 了. Vị trí: 就 / 才 là phó từ, đứng sau chủ ngữ, trước động từ.",
+    "points": [
+      "就是 / 就在: chính là, ngay ở (khẳng định).",
+      "就 + 要 / 不…: cứ (bướng): 我就要这个, 我就不信.",
+      "才 + 不 + V + 呢: mới không thèm… (phải có 呢, không dùng 了).",
+      "这才对 / 你才是…: thế mới đúng, bạn mới là… (đối lập).",
+      "就 / 才 đứng sau chủ ngữ: 这儿就是…, không nói 就这儿是…."
+    ],
+    "mistakes": [
+      {"wrong": "我才不去了！", "right": "我才不去呢！", "why": "Mẫu '… mới không thèm' là 才 + 不 + V + 呢; cuối câu dùng 呢, không dùng 了."},
+      {"wrong": "就这儿是我们的学校。", "right": "这儿就是我们的学校。", "why": "就 là phó từ, đứng sau chủ ngữ 这儿, trước 是. Người Việt hay dịch 'chính đây là…' nên đặt sai vị trí."}
+    ],
+    "examples": [
+      {"zh": "你要找的那个人就是我。", "vi": "Người bạn muốn tìm chính là tôi."},
+      {"zh": "他们都说我做不到，我就不信！", "vi": "Họ đều nói tôi không làm được, tôi cứ không tin đấy!"},
+      {"zh": "这么无聊的电影，我才不看呢。", "vi": "Phim chán như vậy, tôi mới không thèm xem."},
+      {"zh": "先洗手再吃饭，这才是好孩子。", "vi": "Rửa tay trước rồi mới ăn cơm, thế mới là con ngoan."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你要找的书＿＿在桌子上，你没看见吗？", "opts": ["就", "才", "又", "再"], "a": 0, "vi": "Cuốn sách bạn tìm ở ngay trên bàn kia, bạn không thấy à?", "why": "就在 = 'ngay ở', khẳng định chắc chắn. 才在, 又在, 再在 không hợp nghĩa."},
+      {"t": "choose", "q": "下这么大的雨，我＿＿不去呢！", "opts": ["才", "都", "再", "又"], "a": 0, "vi": "Mưa to thế này, tôi mới không thèm đi!", "why": "才 + 不 + V + 呢 = 'mới không thèm…'. 都, 再, 又 không đi với 呢 theo mẫu này."},
+      {"t": "choose", "q": "甲：我错了，下次一定早点儿来。乙：这＿＿对嘛！", "opts": ["才", "还", "再", "又"], "a": 0, "vi": "A: Tớ sai rồi, lần sau nhất định đến sớm. B: Thế mới đúng chứ!", "why": "这才对 = 'thế mới đúng' (trước đó thì không đúng). 这还对, 这再对, 这又对 không nói."},
+      {"t": "choose", "q": "妈妈不让我养猫，可我＿＿要养！", "opts": ["就", "再", "又", "才"], "a": 0, "vi": "Mẹ không cho tôi nuôi mèo, nhưng tôi cứ muốn nuôi!", "why": "就 + 要 = 'cứ muốn' (ý bướng). 才要 không dùng cho ý bướng; 再要, 又要 là 'lại muốn', sai nghĩa."},
+      {"t": "order", "parts": ["我", "说的", "就是", "这家", "咖啡馆。"], "vi": "Cái tôi nói chính là quán cà phê này.", "why": "Chủ ngữ 我说的 + 就是 + danh từ: 'chính là'."},
+      {"t": "order", "parts": ["说我胆小？", "你", "才是", "真正的", "胆小鬼呢！"], "vi": "Nói tôi nhát gan á? Cậu mới là kẻ nhát gan thật sự đấy!", "why": "S + 才是 + … + 呢: '… mới là…', nhấn mạnh đối lập. 才 đứng sau chủ ngữ 你."},
+      {"t": "pos", "q": "{A}我{B}要{C}这件红色的{D}，别的都不要。", "word": "就", "a": 1, "vi": "Tôi cứ muốn cái màu đỏ này, cái khác đều không cần.", "why": "就 đứng sau chủ ngữ 我, trước động từ năng nguyện 要: 我就要… = 'tôi cứ muốn…'."},
+      {"t": "pos", "q": "这样{A}做{B}对{C}嘛，{D}你早该这么做了。", "word": "才", "a": 1, "vi": "Làm như vậy mới đúng chứ, lẽ ra bạn phải làm thế từ sớm.", "why": "才 + 对 = 'mới đúng'; 才 đứng trước tính từ 对, sau cụm chủ ngữ 这样做."},
+      {"t": "error", "opts": ["他就是我常说的那个朋友。", "我才不去了！", "这才是好办法。", "我就不信我学不会！"], "a": 1, "fix": "我才不去呢！", "vi": "Tôi mới không thèm đi!", "why": "才 + 不 + V + 呢: cuối câu dùng 呢, không dùng 了."},
+      {"t": "error", "opts": ["我就不信我学不会。", "就这儿是我们的学校。", "他说的那个人就是你。", "你才是这里最聪明的人。"], "a": 1, "fix": "这儿就是我们的学校。", "vi": "Đây chính là trường của chúng tôi.", "why": "就 là phó từ, phải đứng sau chủ ngữ 这儿, trước 是."},
+      {"t": "trans", "vi": "Người tôi muốn tìm chính là cô ấy.", "parts": ["我", "要找的人", "就是", "她。"], "extra": ["才是", "是就"], "why": "'Chính là' = 就是. 才是 mang ý đối lập ('mới là'), ở đây không có ý đó; 就 luôn đứng trước 是."},
+      {"t": "trans", "vi": "Tôi mới không thèm ăn món này đâu!", "parts": ["我", "才", "不吃", "这个菜呢！"], "extra": ["不才", "这个菜了！"], "why": "才 + 不 + V + 呢: 才 đứng trước 不, cuối câu dùng 呢 chứ không dùng 了."}
+    ]
+  }
+]

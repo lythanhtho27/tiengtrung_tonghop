@@ -1,0 +1,151 @@
+[
+  {
+    "id": "n-zhuyao-guanjian",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "Nêu trọng điểm: 主要是 / 关键是 / 问题是 / 重要的是",
+    "pattern": "…，主要是 + (因为) + lý do chính · …，关键是 + yếu tố quyết định · (ý tích cực)，问题是 + khó khăn · (…不重要)，重要的是 + điều quan trọng",
+    "explain": "Bốn cụm này đứng đầu một vế để nhấn vào ý chính, nhưng mỗi cụm có vai trò riêng. 主要是 giải thích nguyên nhân/nội dung chính (他迟到主要是因为堵车). 关键是 nêu yếu tố quyết định thành bại (学外语关键是多练). 问题是 nêu khó khăn, trở ngại, thường sau một ý tích cực, mang nghĩa “nhưng vấn đề là” (这个办法很好，问题是太贵). 重要的是 nêu điều đáng coi trọng nhất, hay đi sau “… không quan trọng” (输赢不重要，重要的是…). Nhớ có 的 trong 重要的是.",
+    "points": [
+      "主要是 (因为)…: lý do/nội dung chính.",
+      "关键是…: yếu tố quyết định.",
+      "问题是…: khó khăn, trở ngại (“nhưng vấn đề là”).",
+      "重要的是…: điều quan trọng nhất; không bỏ 的."
+    ],
+    "mistakes": [
+      {"wrong": "这个工作很好，问题是我很喜欢。", "right": "这个工作很好，问题是工资太低。", "why": "问题是 phải nêu một khó khăn, trở ngại, không nêu điều tích cực."},
+      {"wrong": "考得好不好不要紧，重要是你学到了东西。", "right": "考得好不好不要紧，重要的是你学到了东西。", "why": "Cụm cố định là 重要的是, không bỏ 的."}
+    ],
+    "examples": [
+      {"zh": "这次没成功，主要是准备得不够。", "vi": "Lần này không thành công chủ yếu là do chuẩn bị chưa đủ."},
+      {"zh": "这件衣服好看是好看，问题是太贵了。", "vi": "Chiếc áo này đẹp thì đẹp thật, nhưng vấn đề là đắt quá."},
+      {"zh": "钱不是最重要的，重要的是全家人都健康。", "vi": "Tiền không phải điều quan trọng nhất, quan trọng là cả nhà đều khỏe mạnh."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这个计划听起来不错，＿＿我们没有那么多钱。", "opts": ["问题是", "重要的是", "主要是", "比如说"], "a": 0, "vi": "Kế hoạch này nghe có vẻ hay, nhưng vấn đề là chúng ta không có nhiều tiền như vậy.", "why": "Sau một ý tích cực, nêu trở ngại → 问题是 (nhưng vấn đề là). 主要是/重要的是 không mang nghĩa chuyển ý “nhưng”."},
+      {"t": "choose", "q": "他这次考得不好，＿＿因为考试前生病了。", "opts": ["主要是", "然后是", "重要的是", "关键"], "a": 0, "vi": "Lần này anh ấy thi không tốt chủ yếu là vì bị ốm trước kỳ thi.", "why": "Giải thích nguyên nhân chính → 主要是 (因为)…. 关键 thiếu 是 và không đi với 因为."},
+      {"t": "choose", "q": "比赛输赢不重要，＿＿大家都尽力了。", "opts": ["重要的是", "问题是", "主要的", "关键地"], "a": 0, "vi": "Thắng thua trong trận đấu không quan trọng, quan trọng là mọi người đều đã cố hết sức.", "why": "“…不重要，重要的是…” là cách nói đối lập cố định. 问题是 nêu khó khăn, sai nghĩa."},
+      {"t": "choose", "q": "学外语没有什么秘诀，＿＿要每天坚持。", "opts": ["关键是", "问题是", "比如", "原来是"], "a": 0, "vi": "Học ngoại ngữ chẳng có bí quyết gì, mấu chốt là phải kiên trì mỗi ngày.", "why": "Nêu yếu tố quyết định → 关键是. 问题是 nêu khó khăn; 原来是 là “hóa ra”."},
+      {"t": "order", "parts": ["这家店", "生意好，", "主要是", "因为", "价格便宜。"], "vi": "Cửa hàng này buôn bán tốt chủ yếu là vì giá rẻ.", "why": "Kết quả nêu trước, vế sau 主要是因为 + lý do chính."},
+      {"t": "order", "parts": ["我也想", "去旅行，", "问题是", "公司", "不让请假。"], "vi": "Tôi cũng muốn đi du lịch, nhưng vấn đề là công ty không cho nghỉ phép.", "why": "Mong muốn trước, 问题是 + trở ngại ở vế sau."},
+      {"t": "pos", "q": "减肥其实不难，{A}你{B}能不能{C}管住嘴{D}。", "word": "关键是", "a": 0, "vi": "Giảm cân thật ra không khó, mấu chốt là bạn có kiềm chế được miệng ăn hay không.", "why": "关键是 đứng đầu vế, trước cả mệnh đề (你能不能管住嘴)."},
+      {"t": "pos", "q": "钱多钱少{A}没关系，{B}你{C}自己{D}喜不喜欢这份工作。", "word": "重要的是", "a": 1, "vi": "Tiền nhiều hay ít không sao, quan trọng là bản thân bạn có thích công việc này không.", "why": "重要的是 đứng đầu vế sau, trước mệnh đề “你自己喜不喜欢…”."},
+      {"t": "error", "opts": ["这个办法好是好，问题是太花时间了。", "不管做什么，重要是要有耐心。", "他迟到主要是因为起晚了。", "能不能成功，关键是看你自己。"], "a": 1, "fix": "不管做什么，重要的是要有耐心。", "vi": "Dù làm gì, điều quan trọng là phải có kiên nhẫn.", "why": "Cụm cố định là 重要的是, không bỏ 的."},
+      {"t": "error", "opts": ["我不去，主要是没时间。", "这个房子又大又便宜，问题是我很喜欢。", "孩子成绩好不好不重要，重要的是身体健康。", "想学好汉语，关键是多说多练。"], "a": 1, "fix": "这个房子又大又便宜，问题是离公司太远。", "vi": "Căn nhà này vừa rộng vừa rẻ, nhưng vấn đề là xa công ty quá.", "why": "问题是 phải nêu một trở ngại; “我很喜欢” là ý tích cực, không phải vấn đề."},
+      {"t": "trans", "vi": "Tôi không mua chiếc điện thoại đó chủ yếu là vì pin không tốt.", "parts": ["我没买", "那部手机，", "主要是", "因为", "电池不好。"], "extra": ["重要的", "关键地"], "why": "Giải thích lý do chính → 主要是因为…. “重要的”, “关键地” không phải cụm cố định đứng đầu vế."},
+      {"t": "trans", "vi": "Thất bại không đáng sợ, điều quan trọng là phải học được điều gì đó từ thất bại.", "parts": ["失败", "并不可怕，", "重要的是", "要从失败中", "学到东西。"], "extra": ["问题是", "重要是"], "why": "“Điều quan trọng là” = 重要的是 (có 的). 问题是 nêu khó khăn, sai nghĩa."}
+    ]
+  },
+  {
+    "id": "n-shuobuding",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "Biết đâu, không chừng: 说不定 / 没准儿 / 指不定",
+    "pattern": "说不定/没准儿 + (S) + V… · S + 说不定/没准儿 + V… · 指不定 + 会/要 + V…(呢) · (việc gì) + 还说不定 (chưa chắc, chưa nói trước được)",
+    "explain": "Ba cụm đều nghĩa là “biết đâu, có lẽ, không chừng”, đoán một khả năng khá cao. 说不定 dùng nhiều nhất, cả nói lẫn viết; đứng đầu câu hoặc sau chủ ngữ; còn làm vị ngữ: 这事还说不定 (chưa nói trước được). 没准儿 là khẩu ngữ, dùng giống 说不定. 指不定 là khẩu ngữ miền Bắc, thường đi với 会/要 và 呢, hay dùng khi lo lắng hoặc đoán điều khó lường (指不定会出什么事呢). Đây là câu khẳng định phỏng đoán: không thêm 吗, không đi cùng 一定 (chắc chắn). Đừng nhầm với 不一定 (chưa chắc, nghiêng về không).",
+    "points": [
+      "说不定/没准儿 đứng đầu câu hoặc sau chủ ngữ: 说不定他已经走了.",
+      "Câu phỏng đoán, có thể kết thúc bằng 呢, không thêm 吗.",
+      "Không dùng cùng 一定/肯定.",
+      "指不定 (khẩu ngữ) hay đi với 会…呢, giọng lo lắng.",
+      "还说不定 = chưa chắc, chưa biết được."
+    ],
+    "mistakes": [
+      {"wrong": "说不定他一定忘了。", "right": "说不定他忘了。", "why": "说不定 là phỏng đoán, mâu thuẫn với 一定 (chắc chắn)."},
+      {"wrong": "没准儿明天会下雪吗？", "right": "没准儿明天会下雪。", "why": "没准儿/说不定 dùng trong câu kể phỏng đoán, không thêm 吗."}
+    ],
+    "examples": [
+      {"zh": "你去问问小李，说不定他知道。", "vi": "Bạn đi hỏi Tiểu Lý xem, biết đâu cậu ấy biết."},
+      {"zh": "别着急，他没准儿是路上堵车了。", "vi": "Đừng sốt ruột, không chừng anh ấy bị tắc đường."},
+      {"zh": "这么冷的天，他穿那么少，指不定会感冒呢。", "vi": "Trời lạnh thế này mà anh ấy mặc ít vậy, không chừng sẽ bị cảm đấy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你再给他打个电话吧，＿＿他已经到家了。", "opts": ["说不定", "不一定", "一定不", "不得不"], "a": 0, "vi": "Bạn gọi lại cho anh ấy đi, biết đâu anh ấy đã về đến nhà rồi.", "why": "Phỏng đoán một khả năng → 说不定. 不一定 là “chưa chắc” (nghiêng về không), 不得不 là “buộc phải”."},
+      {"t": "choose", "q": "天这么阴，＿＿一会儿就要下雨了。", "opts": ["没准儿", "肯定不", "不见得", "难道"], "a": 0, "vi": "Trời âm u thế này, không chừng lát nữa sẽ mưa.", "why": "Đoán khả năng cao → 没准儿. 不见得 là “chưa chắc”, 难道 dùng trong câu hỏi tu từ có 吗."},
+      {"t": "choose", "q": "他那个人特别粗心，钥匙＿＿又忘在哪儿了呢。", "opts": ["指不定", "不一定", "必须", "不得不"], "a": 0, "vi": "Anh ta đặc biệt cẩu thả, không chừng chìa khóa lại để quên ở đâu rồi.", "why": "Đoán điều không hay, giọng than phiền, cuối câu có 呢 → 指不定. 必须/不得不 chỉ sự bắt buộc."},
+      {"t": "choose", "q": "明天去不去还＿＿，要看天气。", "opts": ["说不定", "肯定", "一定", "不得不"], "a": 0, "vi": "Ngày mai có đi hay không còn chưa biết được, phải xem thời tiết.", "why": "还说不定 làm vị ngữ = chưa nói trước được. “还肯定/还一定” không đứng một mình làm vị ngữ như vậy."},
+      {"t": "order", "parts": ["说不定", "他", "早就", "知道", "这件事了。"], "alt": ["他说不定早就知道这件事了。"], "vi": "Biết đâu anh ấy đã biết chuyện này từ lâu rồi.", "why": "说不定 đứng đầu câu hoặc sau chủ ngữ 他, trước phó từ 早就."},
+      {"t": "order", "parts": ["这么晚了，", "商店", "没准儿", "已经", "关门了。"], "alt": ["这么晚了，没准儿商店已经关门了。"], "vi": "Muộn thế này rồi, không chừng cửa hàng đã đóng cửa.", "why": "没准儿 đứng sau chủ ngữ 商店 hoặc trước nó; luôn đứng trước 已经 + động từ."},
+      {"t": "pos", "q": "{A}别扔，{B}留着吧，{C}以后还用得{D}着呢。", "word": "说不定", "a": 2, "vi": "Đừng vứt, giữ lại đi, biết đâu sau này còn dùng đến.", "why": "说不定 đứng đầu vế phỏng đoán (以后还用得着). Không đặt trước câu mệnh lệnh 别扔/留着吧."},
+      {"t": "pos", "q": "孩子一个人{A}跑出去了，{B}外面{C}这么乱，{D}会出什么事呢！", "word": "指不定", "a": 3, "vi": "Đứa trẻ chạy ra ngoài một mình rồi, bên ngoài loạn như vậy, không chừng sẽ xảy ra chuyện gì!", "why": "指不定 + 会 + V…呢: phỏng đoán điều đáng lo; đứng ngay trước 会."},
+      {"t": "error", "opts": ["说不定明天就放晴了。", "他说不定一定会来。", "没准儿他忘了今天开会。", "这事还说不定呢。"], "a": 1, "fix": "他说不定会来。", "vi": "Biết đâu anh ấy sẽ đến.", "why": "说不定 là phỏng đoán, không dùng cùng 一定 (chắc chắn)."},
+      {"t": "error", "opts": ["别急，没准儿车马上就来了。", "说不定他已经走了吗？", "这么大的雨，比赛指不定得取消。", "你问问小熊，说不定它知道。"], "a": 1, "fix": "说不定他已经走了。", "vi": "Biết đâu anh ấy đã đi rồi.", "why": "说不定 dùng trong câu kể phỏng đoán, không thêm 吗."},
+      {"t": "trans", "vi": "Biết đâu chúng ta có thể gặp anh ấy ở đó.", "parts": ["说不定", "我们", "能在那儿", "遇到他。"], "alt": ["我们说不定能在那儿遇到他。"], "extra": ["一定", "不一定"], "why": "“Biết đâu” = 说不定. 一定 là chắc chắn, 不一定 là chưa chắc, đều sai nghĩa."},
+      {"t": "trans", "vi": "Mang theo ô đi, không chừng chiều nay sẽ mưa đấy.", "parts": ["带上伞吧，", "没准儿", "下午", "会下雨呢。"], "alt": ["带上伞吧，下午没准儿会下雨呢。"], "extra": ["肯定不", "不得不"], "why": "“Không chừng” = 没准儿, đứng trước hoặc sau trạng ngữ thời gian 下午, trước 会."}
+    ]
+  },
+  {
+    "id": "n-gai-le",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "Đến lúc 该…了 / nên 该 / đáng lẽ 本该",
+    "pattern": "(S) + 该 + V + 了 (đến lúc phải… rồi) · 该 + người + 了 (đến lượt ai) · S + (不)该 + V (nên/không nên) · S + 本该 + V…(的)，可是… (đáng lẽ ra)",
+    "explain": "该 có mấy cách dùng gần nhau. (1) 该…了: “đến lúc… rồi”, cuối câu có 了: 该吃饭了, 我该走了. 该 + người + 了 = “đến lượt ai rồi”: 该你了 (không nói 你该了). (2) 该 = 应该 (nên): 你该早点儿告诉我; phủ định là 不该 (không nên, thường là trách việc đã làm), không nói 没该. (3) 本该 = “đáng lẽ ra”: việc lẽ ra phải xảy ra nhưng thực tế không xảy ra, vế sau thường có 可是/却, cuối vế hay có 的: 他本该昨天到的，可是….",
+    "points": [
+      "该 + V + 了 = đến lúc làm gì rồi.",
+      "Đến lượt ai: 该 + người + 了 (该你了), 该 đứng trước người.",
+      "不该 = không nên (trách việc đã làm); không nói 没该.",
+      "本该…(的)，可是/却…: đáng lẽ… nhưng thực tế không như vậy."
+    ],
+    "mistakes": [
+      {"wrong": "我唱完了，现在你该了。", "right": "我唱完了，现在该你了。", "why": "“Đến lượt bạn” là 该你了, 该 đứng trước người."},
+      {"wrong": "我没该骗你。", "right": "我不该骗你。", "why": "Phủ định của 该 (nên) là 不该, không dùng 没."}
+    ],
+    "examples": [
+      {"zh": "都七点半了，该起床了！", "vi": "Bảy rưỡi rồi, dậy thôi!"},
+      {"zh": "你不该在图书馆里大声说话。", "vi": "Bạn không nên nói to trong thư viện."},
+      {"zh": "这封信本该上个月寄到的，可是现在才到。", "vi": "Lá thư này đáng lẽ phải đến từ tháng trước, vậy mà giờ mới tới."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "已经十一点了，孩子们＿＿睡觉了。", "opts": ["该", "会", "敢", "肯"], "a": 0, "vi": "Đã mười một giờ rồi, bọn trẻ phải đi ngủ thôi.", "why": "“Đến lúc… rồi” = 该 + V + 了. 会 (biết), 敢 (dám), 肯 (chịu) sai nghĩa."},
+      {"t": "choose", "q": "这件事是你不对，你不＿＿对他发脾气。", "opts": ["该", "会", "肯", "必须"], "a": 0, "vi": "Chuyện này là bạn sai, bạn không nên nổi nóng với anh ấy.", "why": "Trách việc làm không đúng → 不该 (không nên). 不必须 không phải cách nói đúng; 不会/不肯 sai nghĩa."},
+      {"t": "choose", "q": "他＿＿昨天就出发的，可是因为天气不好，推迟到了今天。", "opts": ["本该", "必须", "曾经", "已经"], "a": 0, "vi": "Đáng lẽ anh ấy đã xuất phát từ hôm qua, nhưng vì thời tiết xấu nên hoãn đến hôm nay.", "why": "Việc lẽ ra xảy ra nhưng thực tế không xảy ra, có 的 và 可是 → 本该. 已经/曾经 nói việc đã thật sự xảy ra, mâu thuẫn với vế sau."},
+      {"t": "choose", "q": "好了，我已经唱完了，下面＿＿你了。", "opts": ["该", "应该", "会", "要"], "a": 0, "vi": "Được rồi, tôi hát xong rồi, tiếp theo đến lượt bạn.", "why": "“Đến lượt ai” = 该 + người + 了. Không nói 应该你了."},
+      {"t": "order", "parts": ["已经", "八点半了，", "我们", "该出发了。"], "vi": "Đã tám rưỡi rồi, chúng ta phải xuất phát thôi.", "why": "Nêu thời gian trước, rồi S + 该 + V + 了 (đến lúc làm gì)."},
+      {"t": "order", "parts": ["这些话", "你", "本该", "早点儿", "告诉我的。"], "alt": ["你这些话本该早点儿告诉我的。"], "vi": "Những lời này đáng lẽ bạn phải nói với tôi sớm hơn.", "why": "本该 đứng sau chủ ngữ, trước trạng ngữ 早点儿; cuối câu có 的 nhấn mạnh việc lẽ ra phải làm."},
+      {"t": "pos", "q": "孩子都{A}十岁了，{B}你{C}让他{D}自己做点儿家务了。", "word": "该", "a": 2, "vi": "Con đã mười tuổi rồi, bạn nên để nó tự làm chút việc nhà rồi.", "why": "该…了: 该 đứng sau chủ ngữ 你, trước cả cụm động từ 让他…."},
+      {"t": "pos", "q": "{A}这件事{B}由我{C}负责，可是我{D}忘了。", "word": "本该", "a": 1, "vi": "Việc này đáng lẽ do tôi phụ trách, nhưng tôi lại quên mất.", "why": "本该 đứng sau chủ ngữ 这件事, trước giới từ 由."},
+      {"t": "error", "opts": ["太晚了，我们该走了。", "下一个你该了。", "你不该一个人去那么远的地方。", "这份报告本该上周交的。"], "a": 1, "fix": "下一个该你了。", "vi": "Người tiếp theo đến lượt bạn rồi.", "why": "“Đến lượt bạn” = 该你了, 该 đứng trước người."},
+      {"t": "error", "opts": ["我昨天没该那样说他。", "饭做好了，该吃饭了。", "你早该来看看爷爷了。", "他本该成为一名医生，后来却当了作家。"], "a": 0, "fix": "我昨天不该那样说他。", "vi": "Hôm qua tôi không nên nói anh ấy như vậy.", "why": "Phủ định của 该 là 不该, không dùng 没该."},
+      {"t": "trans", "vi": "Đến lượt bạn rồi, mau lên sân khấu đi!", "parts": ["该你了，", "快", "上台", "吧！"], "extra": ["你该了，", "应该你"], "why": "“Đến lượt bạn” = 该你了; không nói 你该了 hay 应该你."},
+      {"t": "trans", "vi": "Đáng lẽ tôi phải nghe lời mẹ, mang theo một chiếc áo khoác.", "parts": ["我", "本该", "听妈妈的话，", "带件", "外套的。"], "extra": ["本来该了", "必须"], "why": "“Đáng lẽ (nhưng đã không làm)” = 本该…的. 必须 là “bắt buộc”, không mang ý tiếc nuối."}
+    ]
+  },
+  {
+    "id": "n-wei-suo",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "Bị động văn viết: 为…所 + V / 被…所 + V",
+    "pattern": "A + 为 + B + 所 + V (văn viết) · A + 被 + B + 所 + V · 不为人所知 (không ai biết)",
+    "explain": "Đây là câu bị động trang trọng, hay gặp trong sách báo, đề đọc HSK 5–6: A 为/被 B 所 V = A được/bị B V. 为 ở đây đọc wéi, nghĩa như 被. Sau 所 là động từ (thường hai chữ: 喜爱, 感动, 吸引, 接受, 重视), KHÔNG có tân ngữ, KHÔNG có bổ ngữ và không có 了 theo sau. Với 被 thì có thể bỏ 所 (被他感动), còn 为 thì đi kèm 所 thành khung 为…所. Đừng nhầm với 把 (chủ động) hay 为了 (để, vì).",
+    "points": [
+      "A + 为/被 + B + 所 + V: A được/bị B….",
+      "Sau 所 là động từ trơn (thường 2 chữ), không tân ngữ, không bổ ngữ, không 了.",
+      "为 trong khung này = 被; khác 为了 (để).",
+      "Cụm hay gặp: 为人所知, 为大家所喜爱, 被…所吸引/感动."
+    ],
+    "mistakes": [
+      {"wrong": "我们都被他的话所感动了。", "right": "我们都被他的话所感动。", "why": "Sau 所 + V không thêm 了 (văn viết trang trọng)."},
+      {"wrong": "这本书为了年轻人所喜爱。", "right": "这本书为年轻人所喜爱。", "why": "Khung bị động là 为…所, không phải 为了 (để)."}
+    ],
+    "examples": [
+      {"zh": "这首歌一直为年轻人所喜爱。", "vi": "Bài hát này luôn được giới trẻ yêu thích."},
+      {"zh": "我们都被眼前的美景所吸引。", "vi": "Chúng tôi đều bị cảnh đẹp trước mắt thu hút."},
+      {"zh": "这段历史至今仍不为人所知。", "vi": "Đoạn lịch sử này đến nay vẫn không ai biết đến."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这部电影上映二十年了，一直＿＿观众所喜爱。", "opts": ["为", "把", "让", "对"], "a": 0, "vi": "Bộ phim này đã công chiếu hai mươi năm, vẫn luôn được khán giả yêu thích.", "why": "Khung bị động văn viết 为…所 + V. 把 là câu chủ động; 让…所 không thành khung."},
+      {"t": "choose", "q": "我们都被她的故事＿＿感动。", "opts": ["所", "了", "得", "地"], "a": 0, "vi": "Chúng tôi đều bị câu chuyện của cô ấy làm cảm động.", "why": "被 + B + 所 + V: 所 đứng ngay trước động từ 感动."},
+      {"t": "choose", "q": "这位老画家的作品早已为人们所＿＿。", "opts": ["熟悉", "熟悉了", "熟悉他", "很熟悉"], "a": 0, "vi": "Tác phẩm của vị họa sĩ già này từ lâu đã được mọi người quen thuộc.", "why": "Sau 所 là động từ trơn: không 了, không tân ngữ, không phó từ chen giữa."},
+      {"t": "choose", "q": "他是个坚强的人，从来不＿＿困难所吓倒。", "opts": ["为", "把", "对", "向"], "a": 0, "vi": "Anh ấy là người kiên cường, chưa bao giờ bị khó khăn làm cho chùn bước.", "why": "Bị động văn viết: 为 + B + 所 + V. 把/对/向 không tạo khung bị động với 所."},
+      {"t": "order", "parts": ["这种传统", "早已", "为", "大多数人", "所接受。"], "vi": "Truyền thống này từ lâu đã được đa số mọi người chấp nhận.", "why": "A + 早已 + 为 + B + 所 + V: phó từ 早已 đứng trước 为."},
+      {"t": "order", "parts": ["她", "深深地", "被", "这首歌的歌词", "所打动。"], "vi": "Cô ấy bị lời bài hát này làm xúc động sâu sắc.", "why": "Trạng ngữ 深深地 đứng trước 被; 所 + V ở cuối câu."},
+      {"t": "pos", "q": "{A}这座古城{B}的美丽{C}早已{D}世界所知。", "word": "为", "a": 3, "vi": "Vẻ đẹp của cổ thành này từ lâu đã được thế giới biết đến.", "why": "为 đứng ngay trước người thực hiện (世界), sau phó từ 早已: 早已为世界所知."},
+      {"t": "pos", "q": "{A}我们不应该被{B}一时的失败{C}打倒{D}。", "word": "所", "a": 2, "vi": "Chúng ta không nên bị thất bại nhất thời đánh gục.", "why": "所 đứng ngay trước động từ 打倒, sau tác nhân 一时的失败."},
+      {"t": "error", "opts": ["这个问题已经为大家所重视。", "他被这个故事所感动哭了。", "这种观点不为多数人所接受。", "我被他的热情所感动。"], "a": 1, "fix": "他被这个故事感动哭了。", "vi": "Cậu ấy cảm động đến phát khóc vì câu chuyện này.", "why": "Sau 所 chỉ dùng động từ trơn, không mang bổ ngữ (哭); có bổ ngữ thì bỏ 所."},
+      {"t": "error", "opts": ["游客们都把这里的风景所吸引。", "他的建议最终为公司所采用。", "她的努力终于被大家所认可。", "这件事至今还不为人所知。"], "a": 0, "fix": "游客们都被这里的风景所吸引。", "vi": "Du khách đều bị phong cảnh nơi đây thu hút.", "why": "Bị động phải dùng 被/为…所; 把 là câu chủ động, không đi với 所."},
+      {"t": "trans", "vi": "Bộ tiểu thuyết này được độc giả trẻ yêu thích.", "parts": ["这部小说", "为", "年轻读者", "所喜爱。"], "extra": ["把", "所喜爱了。"], "why": "为 + B + 所 + V; sau 所喜爱 không thêm 了. 把 là câu chủ động."},
+      {"t": "trans", "vi": "Chúng tôi đều bị tinh thần của ông cụ làm cảm động.", "parts": ["我们", "都", "被", "老人的精神", "所感动。"], "extra": ["为了", "所感动了他。"], "why": "被 + B + 所 + V; sau 所 + V không có tân ngữ hay 了. 为了 là “để/vì”, không phải bị động."}
+    ]
+  }
+]

@@ -13,26 +13,237 @@
       "Thời gian luôn trước nơi chốn: 明天在学校见."
     ],
     "mistakes": [
-      {"wrong": "我吃饭在家。", "right": "我在家吃饭。", "why": "Tiếng Việt \"ăn cơm ở nhà\", nhưng tiếng Trung đặt 在家 trước động từ 吃饭."},
-      {"wrong": "我工作在一家银行。", "right": "我在一家银行工作。", "why": "Nơi làm việc là trạng ngữ nơi chốn, đứng trước 工作."},
-      {"wrong": "我去中国在去年九月。", "right": "我去年九月去中国。", "why": "Thời gian đứng trước động từ (hoặc đầu câu), không để cuối câu như tiếng Việt."}
+      {
+        "wrong": "我吃饭在家。",
+        "right": "我在家吃饭。",
+        "why": "Tiếng Việt \"ăn cơm ở nhà\", nhưng tiếng Trung đặt 在家 trước động từ 吃饭."
+      },
+      {
+        "wrong": "我工作在一家银行。",
+        "right": "我在一家银行工作。",
+        "why": "Nơi làm việc là trạng ngữ nơi chốn, đứng trước 工作."
+      },
+      {
+        "wrong": "我去中国在去年九月。",
+        "right": "我去年九月去中国。",
+        "why": "Thời gian đứng trước động từ (hoặc đầu câu), không để cuối câu như tiếng Việt."
+      }
     ],
     "examples": [
-      {"zh": "我们明天在学校门口见。", "vi": "Ngày mai chúng ta gặp nhau ở cổng trường."},
-      {"zh": "他每天坐地铁上班。", "vi": "Ngày nào anh ấy cũng đi tàu điện ngầm đi làm."},
-      {"zh": "上个周末我在家看了一部电影。", "vi": "Cuối tuần trước tôi ở nhà xem một bộ phim."}
+      {
+        "zh": "我们明天在学校门口见。",
+        "vi": "Ngày mai chúng ta gặp nhau ở cổng trường."
+      },
+      {
+        "zh": "他每天坐地铁上班。",
+        "vi": "Ngày nào anh ấy cũng đi tàu điện ngầm đi làm."
+      },
+      {
+        "zh": "上个周末我在家看了一部电影。",
+        "vi": "Cuối tuần trước tôi ở nhà xem một bộ phim."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我每天早上都＿＿。", "opts": ["在公园跑步", "跑步在公园", "公园跑步在"], "a": 0, "vi": "Sáng nào tôi cũng chạy bộ ở công viên.", "why": "在 + nơi chốn đứng trước động từ: 在公园跑步. 跑步在公园 là dịch theo trật tự tiếng Việt."},
-      {"t": "choose", "q": "我们＿＿见面吧。", "opts": ["在咖啡馆明天下午", "明天下午在咖啡馆", "明天下午咖啡馆在"], "a": 1, "vi": "Chiều mai chúng ta gặp nhau ở quán cà phê nhé.", "why": "Thời gian đứng trước nơi chốn, cả hai đứng trước động từ: 明天下午在咖啡馆见面."},
-      {"t": "choose", "q": "你别打电话了，妈妈正在＿＿。", "opts": ["做饭在厨房里", "厨房里做饭", "做饭厨房里"], "a": 1, "vi": "Đừng gọi điện nữa, mẹ đang nấu cơm trong bếp.", "why": "正在 + nơi chốn + động từ: 正在厨房里做饭; nơi chốn không đứng sau động từ."},
-      {"t": "order", "parts": ["我", "每天晚上", "在图书馆", "看书。"], "alt": ["每天晚上我在图书馆看书。"], "vi": "Tối nào tôi cũng đọc sách ở thư viện.", "why": "Thời gian → nơi chốn → động từ. Thời gian có thể đứng đầu câu hoặc sau chủ ngữ."},
-      {"t": "order", "parts": ["他们", "上个月", "在上海", "举行了", "婚礼。"], "alt": ["上个月他们在上海举行了婚礼。"], "vi": "Tháng trước họ tổ chức đám cưới ở Thượng Hải.", "why": "Thời gian (上个月) trước nơi chốn (在上海), cả hai trước động từ 举行."},
-      {"t": "pos", "q": "我们下午{A}见面{B}，{C}别迟到{D}。", "word": "在学校门口", "a": 0, "vi": "Chiều nay chúng ta gặp nhau ở cổng trường, đừng đến muộn.", "why": "Nơi chốn (在学校门口) đứng TRƯỚC động từ 见面, không đặt sau như tiếng Việt \"gặp nhau ở cổng trường\"."},
-      {"t": "pos", "q": "我周末{A}吃饭{B}，因为{C}外面太贵了{D}。", "word": "在家", "a": 0, "vi": "Cuối tuần tôi ăn cơm ở nhà, vì bên ngoài đắt quá.", "why": "在家 là trạng ngữ nơi chốn: đứng trước động từ 吃饭. Nói 吃饭在家 theo kiểu tiếng Việt \"ăn cơm ở nhà\" là sai."},
-      {"t": "error", "opts": ["我在一家医院工作。", "他每天早上在公园打太极拳。", "我们吃饭在食堂吧。", "她明天去北京出差。"], "a": 2, "fix": "我们在食堂吃饭吧。", "vi": "Chúng ta ăn cơm ở căng tin đi.", "why": "在食堂 phải đứng trước động từ 吃饭; đặt sau là lỗi theo trật tự tiếng Việt."},
-      {"t": "error", "opts": ["他认真地听老师讲课。", "我昨天在超市买了很多水果。", "你学汉语多长时间了？", "我来中国在去年九月。"], "a": 3, "fix": "我去年九月来中国。", "vi": "Tôi đến Trung Quốc vào tháng Chín năm ngoái.", "why": "Thời điểm xảy ra hành động đứng trước động từ, không để cuối câu."},
-      {"t": "trans", "vi": "Tối nay chúng tôi ăn cơm ở nhà hàng.", "parts": ["我们", "今天晚上", "在饭馆", "吃饭。"], "alt": ["今天晚上我们在饭馆吃饭。"], "extra": ["吃饭在饭馆。", "在今天晚上"], "why": "Thời gian + nơi chốn + động từ; không dịch \"ăn cơm ở nhà hàng\" thành 吃饭在饭馆, và trước thời gian không thêm 在."}
+      {
+        "t": "choose",
+        "q": "我每天早上都＿＿。",
+        "opts": [
+          "在公园跑步",
+          "跑步在公园",
+          "公园跑步在"
+        ],
+        "a": 0,
+        "vi": "Sáng nào tôi cũng chạy bộ ở công viên.",
+        "why": "在 + nơi chốn đứng trước động từ: 在公园跑步. 跑步在公园 là dịch theo trật tự tiếng Việt."
+      },
+      {
+        "t": "choose",
+        "q": "我们＿＿见面吧。",
+        "opts": [
+          "在咖啡馆明天下午",
+          "明天下午在咖啡馆",
+          "明天下午咖啡馆在"
+        ],
+        "a": 1,
+        "vi": "Chiều mai chúng ta gặp nhau ở quán cà phê nhé.",
+        "why": "Thời gian đứng trước nơi chốn, cả hai đứng trước động từ: 明天下午在咖啡馆见面."
+      },
+      {
+        "t": "choose",
+        "q": "你别打电话了，妈妈正在＿＿。",
+        "opts": [
+          "做饭在厨房里",
+          "厨房里做饭",
+          "做饭厨房里"
+        ],
+        "a": 1,
+        "vi": "Đừng gọi điện nữa, mẹ đang nấu cơm trong bếp.",
+        "why": "正在 + nơi chốn + động từ: 正在厨房里做饭; nơi chốn không đứng sau động từ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "每天晚上",
+          "在图书馆",
+          "看书。"
+        ],
+        "alt": [
+          "每天晚上我在图书馆看书。"
+        ],
+        "vi": "Tối nào tôi cũng đọc sách ở thư viện.",
+        "why": "Thời gian → nơi chốn → động từ. Thời gian có thể đứng đầu câu hoặc sau chủ ngữ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他们",
+          "上个月",
+          "在上海",
+          "举行了",
+          "婚礼。"
+        ],
+        "alt": [
+          "上个月他们在上海举行了婚礼。"
+        ],
+        "vi": "Tháng trước họ tổ chức đám cưới ở Thượng Hải.",
+        "why": "Thời gian (上个月) trước nơi chốn (在上海), cả hai trước động từ 举行."
+      },
+      {
+        "t": "pos",
+        "q": "我们下午{A}见面{B}，{C}别迟到{D}。",
+        "word": "在学校门口",
+        "a": 0,
+        "vi": "Chiều nay chúng ta gặp nhau ở cổng trường, đừng đến muộn.",
+        "why": "Nơi chốn (在学校门口) đứng TRƯỚC động từ 见面, không đặt sau như tiếng Việt \"gặp nhau ở cổng trường\"."
+      },
+      {
+        "t": "pos",
+        "q": "我周末{A}吃饭{B}，因为{C}外面太贵了{D}。",
+        "word": "在家",
+        "a": 0,
+        "vi": "Cuối tuần tôi ăn cơm ở nhà, vì bên ngoài đắt quá.",
+        "why": "在家 là trạng ngữ nơi chốn: đứng trước động từ 吃饭. Nói 吃饭在家 theo kiểu tiếng Việt \"ăn cơm ở nhà\" là sai."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我在一家医院工作。",
+          "他每天早上在公园打太极拳。",
+          "我们吃饭在食堂吧。",
+          "她明天去北京出差。"
+        ],
+        "a": 2,
+        "fix": "我们在食堂吃饭吧。",
+        "vi": "Chúng ta ăn cơm ở căng tin đi.",
+        "why": "在食堂 phải đứng trước động từ 吃饭; đặt sau là lỗi theo trật tự tiếng Việt."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他认真地听老师讲课。",
+          "我昨天在超市买了很多水果。",
+          "你学汉语多长时间了？",
+          "我来中国在去年九月。"
+        ],
+        "a": 3,
+        "fix": "我去年九月来中国。",
+        "vi": "Tôi đến Trung Quốc vào tháng Chín năm ngoái.",
+        "why": "Thời điểm xảy ra hành động đứng trước động từ, không để cuối câu."
+      },
+      {
+        "t": "trans",
+        "vi": "Tối nay chúng tôi ăn cơm ở nhà hàng.",
+        "parts": [
+          "我们",
+          "今天晚上",
+          "在饭馆",
+          "吃饭。"
+        ],
+        "alt": [
+          "今天晚上我们在饭馆吃饭。"
+        ],
+        "extra": [
+          "吃饭在饭馆。",
+          "在今天晚上"
+        ],
+        "why": "Thời gian + nơi chốn + động từ; không dịch \"ăn cơm ở nhà hàng\" thành 吃饭在饭馆, và trước thời gian không thêm 在."
+      },
+      {
+        "t": "choose",
+        "q": "你们＿＿上课吗？",
+        "opts": [
+          "每天都在这个教室",
+          "在这个教室每天都",
+          "每天在都这个教室"
+        ],
+        "a": 0,
+        "vi": "Các bạn ngày nào cũng học ở phòng này à?",
+        "why": "Trật tự: thời gian (每天) + phó từ (都) + 在 + nơi chốn + động từ."
+      },
+      {
+        "t": "choose",
+        "q": "我们＿＿去北京旅行。",
+        "opts": [
+          "明年",
+          "在明年",
+          "明年在"
+        ],
+        "a": 0,
+        "vi": "Sang năm chúng tôi đi du lịch Bắc Kinh.",
+        "why": "Từ chỉ thời gian đứng trước động từ, không cần 在 phía trước như \"vào năm sau\" của tiếng Việt."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "每天",
+          "骑自行车",
+          "去公司",
+          "上班。"
+        ],
+        "alt": [
+          "每天他骑自行车去公司上班。"
+        ],
+        "vi": "Ngày nào anh ấy cũng đi xe đạp đến công ty làm việc.",
+        "why": "Thời gian + cách thức (骑自行车) + 去 + nơi + mục đích. Thời gian có thể đứng đầu câu."
+      },
+      {
+        "t": "pos",
+        "q": "我{A}在{B}网上{C}买{D}了一本书。",
+        "word": "昨天",
+        "a": 0,
+        "vi": "Hôm qua tôi mua một cuốn sách trên mạng.",
+        "why": "Thời gian đứng trước nơi chốn: S + 昨天 + 在网上 + V."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "她每天晚上在家做饭。",
+          "我们一起去吃饭吧。",
+          "我学习汉语在河内。",
+          "他明天坐飞机去上海。"
+        ],
+        "a": 2,
+        "fix": "我在河内学习汉语。",
+        "vi": "Tôi học tiếng Trung ở Hà Nội.",
+        "why": "Nơi chốn (在 + nơi) đứng trước động từ. Người Việt hay đặt \"ở Hà Nội\" ở cuối câu, nhưng tiếng Trung không như vậy."
+      },
+      {
+        "t": "trans",
+        "vi": "Bố tôi làm việc ở ngân hàng.",
+        "parts": [
+          "我爸爸",
+          "在",
+          "银行",
+          "工作。"
+        ],
+        "extra": [
+          "工作在",
+          "银行工作在"
+        ],
+        "why": "在 + nơi chốn đứng trước động từ 工作, khác tiếng Việt \"làm việc ở…\"."
+      }
     ]
   },
   {
@@ -50,26 +261,230 @@
       "Mệnh đề làm định ngữ luôn có 的: 我刚买的手机."
     ],
     "mistakes": [
-      {"wrong": "我想买手机一个新的。", "right": "我想买一个新手机。", "why": "Tiếng Việt \"một cái điện thoại mới\"; tiếng Trung đặt số lượng từ và tính từ trước danh từ."},
-      {"wrong": "这是一件很贵衣服。", "right": "这是一件很贵的衣服。", "why": "Tính từ có 很 làm định ngữ thì phải thêm 的."},
-      {"wrong": "书我昨天买的很有意思。", "right": "我昨天买的书很有意思。", "why": "Mệnh đề \"tôi mua hôm qua\" là định ngữ nên đứng trước 书, không đứng sau như tiếng Việt."}
+      {
+        "wrong": "我想买手机一个新的。",
+        "right": "我想买一个新手机。",
+        "why": "Tiếng Việt \"một cái điện thoại mới\"; tiếng Trung đặt số lượng từ và tính từ trước danh từ."
+      },
+      {
+        "wrong": "这是一件很贵衣服。",
+        "right": "这是一件很贵的衣服。",
+        "why": "Tính từ có 很 làm định ngữ thì phải thêm 的."
+      },
+      {
+        "wrong": "书我昨天买的很有意思。",
+        "right": "我昨天买的书很有意思。",
+        "why": "Mệnh đề \"tôi mua hôm qua\" là định ngữ nên đứng trước 书, không đứng sau như tiếng Việt."
+      }
     ],
     "examples": [
-      {"zh": "我昨天买的那本书很有意思。", "vi": "Cuốn sách tôi mua hôm qua rất hay."},
-      {"zh": "她穿着一件红毛衣。", "vi": "Cô ấy mặc một chiếc áo len đỏ."},
-      {"zh": "这是一个非常安静的小城市。", "vi": "Đây là một thành phố nhỏ rất yên tĩnh."}
+      {
+        "zh": "我昨天买的那本书很有意思。",
+        "vi": "Cuốn sách tôi mua hôm qua rất hay."
+      },
+      {
+        "zh": "她穿着一件红毛衣。",
+        "vi": "Cô ấy mặc một chiếc áo len đỏ."
+      },
+      {
+        "zh": "这是一个非常安静的小城市。",
+        "vi": "Đây là một thành phố nhỏ rất yên tĩnh."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我在商店里买了＿＿。", "opts": ["一件红衣服", "红一件衣服", "一件衣服红"], "a": 0, "vi": "Tôi mua một chiếc áo đỏ ở cửa hàng.", "why": "Số + lượng từ đứng trước tính từ, tính từ đứng trước danh từ: 一件红衣服."},
-      {"t": "choose", "q": "她是一个＿＿女孩，大家都喜欢她。", "opts": ["很可爱", "很可爱的", "可爱很"], "a": 1, "vi": "Cô ấy là một cô gái rất đáng yêu, mọi người đều thích cô ấy.", "why": "Tính từ có 很 làm định ngữ thì phải có 的: 很可爱的女孩."},
-      {"t": "choose", "q": "你看见我＿＿了吗？", "opts": ["那把蓝色的雨伞", "那把雨伞蓝色的", "蓝色那把的雨伞"], "a": 0, "vi": "Bạn có thấy cái ô màu xanh của tôi không?", "why": "这/那 + lượng từ → tính từ + 的 → danh từ. Tính từ không đứng sau danh từ như tiếng Việt."},
-      {"t": "order", "parts": ["我", "昨天", "借的", "那本小说", "很有意思。"], "alt": ["昨天我借的那本小说很有意思。"], "vi": "Cuốn tiểu thuyết tôi mượn hôm qua rất hay.", "why": "Mệnh đề 我昨天借的 đứng trước 那本小说; 昨天 có thể đứng đầu câu."},
-      {"t": "order", "parts": ["桌子上", "放着", "两本", "很厚的", "词典。"], "vi": "Trên bàn có đặt hai cuốn từ điển rất dày.", "why": "Số lượng từ (两本) trước cụm tính từ có 的 (很厚的), rồi mới đến danh từ."},
-      {"t": "pos", "q": "{A}我买了{B}新{C}自行车{D}。", "word": "一辆", "a": 1, "vi": "Tôi mua một chiếc xe đạp mới.", "why": "Số lượng từ đứng trước tính từ: 一辆新自行车, không nói 新一辆自行车."},
-      {"t": "pos", "q": "{A}妈妈{B}做{C}菜{D}特别好吃。", "word": "的", "a": 2, "vi": "Món ăn mẹ nấu đặc biệt ngon.", "why": "Mệnh đề 妈妈做 làm định ngữ cho 菜, cần 的 nối vào: 妈妈做的菜."},
-      {"t": "error", "opts": ["我有一个好朋友。", "这是一件很贵衣服。", "他买了两斤新鲜的苹果。", "我喜欢那个穿白衬衫的男孩。"], "a": 1, "fix": "这是一件很贵的衣服。", "vi": "Đây là một bộ quần áo rất đắt.", "why": "很贵 là cụm tính từ, làm định ngữ phải thêm 的."},
-      {"t": "error", "opts": ["她穿着一条漂亮的裙子。", "我妈妈做的饺子特别好吃。", "我想买手机一个新的。", "这是我刚认识的朋友。"], "a": 2, "fix": "我想买一个新手机。", "vi": "Tôi muốn mua một cái điện thoại mới.", "why": "Số lượng từ và tính từ đứng trước danh từ: 一个新手机."},
-      {"t": "trans", "vi": "Cuốn từ điển thầy giáo tặng tôi rất hữu ích.", "parts": ["老师", "送给我的", "那本词典", "很有用。"], "extra": ["词典那本", "的老师"], "why": "Mệnh đề \"thầy giáo tặng tôi\" + 的 đứng trước 那本词典; không đặt sau danh từ như tiếng Việt."}
+      {
+        "t": "choose",
+        "q": "我在商店里买了＿＿。",
+        "opts": [
+          "一件红衣服",
+          "红一件衣服",
+          "一件衣服红"
+        ],
+        "a": 0,
+        "vi": "Tôi mua một chiếc áo đỏ ở cửa hàng.",
+        "why": "Số + lượng từ đứng trước tính từ, tính từ đứng trước danh từ: 一件红衣服."
+      },
+      {
+        "t": "choose",
+        "q": "她是一个＿＿女孩，大家都喜欢她。",
+        "opts": [
+          "很可爱",
+          "很可爱的",
+          "可爱很"
+        ],
+        "a": 1,
+        "vi": "Cô ấy là một cô gái rất đáng yêu, mọi người đều thích cô ấy.",
+        "why": "Tính từ có 很 làm định ngữ thì phải có 的: 很可爱的女孩."
+      },
+      {
+        "t": "choose",
+        "q": "你看见我＿＿了吗？",
+        "opts": [
+          "那把蓝色的雨伞",
+          "那把雨伞蓝色的",
+          "蓝色那把的雨伞"
+        ],
+        "a": 0,
+        "vi": "Bạn có thấy cái ô màu xanh của tôi không?",
+        "why": "这/那 + lượng từ → tính từ + 的 → danh từ. Tính từ không đứng sau danh từ như tiếng Việt."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "昨天",
+          "借的",
+          "那本小说",
+          "很有意思。"
+        ],
+        "alt": [
+          "昨天我借的那本小说很有意思。"
+        ],
+        "vi": "Cuốn tiểu thuyết tôi mượn hôm qua rất hay.",
+        "why": "Mệnh đề 我昨天借的 đứng trước 那本小说; 昨天 có thể đứng đầu câu."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "桌子上",
+          "放着",
+          "两本",
+          "很厚的",
+          "词典。"
+        ],
+        "vi": "Trên bàn có đặt hai cuốn từ điển rất dày.",
+        "why": "Số lượng từ (两本) trước cụm tính từ có 的 (很厚的), rồi mới đến danh từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我买了{B}新{C}自行车{D}。",
+        "word": "一辆",
+        "a": 1,
+        "vi": "Tôi mua một chiếc xe đạp mới.",
+        "why": "Số lượng từ đứng trước tính từ: 一辆新自行车, không nói 新一辆自行车."
+      },
+      {
+        "t": "pos",
+        "q": "{A}妈妈{B}做{C}菜{D}特别好吃。",
+        "word": "的",
+        "a": 2,
+        "vi": "Món ăn mẹ nấu đặc biệt ngon.",
+        "why": "Mệnh đề 妈妈做 làm định ngữ cho 菜, cần 的 nối vào: 妈妈做的菜."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我有一个好朋友。",
+          "这是一件很贵衣服。",
+          "他买了两斤新鲜的苹果。",
+          "我喜欢那个穿白衬衫的男孩。"
+        ],
+        "a": 1,
+        "fix": "这是一件很贵的衣服。",
+        "vi": "Đây là một bộ quần áo rất đắt.",
+        "why": "很贵 là cụm tính từ, làm định ngữ phải thêm 的."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "她穿着一条漂亮的裙子。",
+          "我妈妈做的饺子特别好吃。",
+          "我想买手机一个新的。",
+          "这是我刚认识的朋友。"
+        ],
+        "a": 2,
+        "fix": "我想买一个新手机。",
+        "vi": "Tôi muốn mua một cái điện thoại mới.",
+        "why": "Số lượng từ và tính từ đứng trước danh từ: 一个新手机."
+      },
+      {
+        "t": "trans",
+        "vi": "Cuốn từ điển thầy giáo tặng tôi rất hữu ích.",
+        "parts": [
+          "老师",
+          "送给我的",
+          "那本词典",
+          "很有用。"
+        ],
+        "extra": [
+          "词典那本",
+          "的老师"
+        ],
+        "why": "Mệnh đề \"thầy giáo tặng tôi\" + 的 đứng trước 那本词典; không đặt sau danh từ như tiếng Việt."
+      },
+      {
+        "t": "choose",
+        "q": "这是我＿＿。",
+        "opts": [
+          "最喜欢的一本书",
+          "一本最喜欢的书",
+          "最喜欢一本的书"
+        ],
+        "a": 0,
+        "vi": "Đây là cuốn sách tôi thích nhất.",
+        "why": "Định ngữ mệnh đề (我最喜欢的) đứng trước số + lượng từ: 我最喜欢的一本书."
+      },
+      {
+        "t": "choose",
+        "q": "那位＿＿老师是我们的班主任。",
+        "opts": [
+          "戴眼镜的",
+          "戴眼镜",
+          "眼镜戴的"
+        ],
+        "a": 0,
+        "vi": "Thầy giáo đeo kính kia là giáo viên chủ nhiệm của chúng tôi.",
+        "why": "Cụm động từ làm định ngữ phải có 的: 戴眼镜的老师. Định ngữ đứng trước danh từ, khác tiếng Việt \"thầy giáo đeo kính\"."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "是",
+          "我们公司",
+          "最年轻的",
+          "一位",
+          "经理。"
+        ],
+        "vi": "Anh ấy là vị giám đốc trẻ nhất của công ty chúng tôi.",
+        "why": "Sở thuộc (我们公司) + định ngữ có 的 (最年轻的) + số + lượng từ + danh từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我{B}昨天{C}看{D}那部电影很好看。",
+        "word": "的",
+        "a": 3,
+        "vi": "Bộ phim tôi xem hôm qua rất hay.",
+        "why": "Mệnh đề 我昨天看 làm định ngữ cho 那部电影 → thêm 的 trước 那部: 我昨天看的那部电影."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "这是一家很有名的饭馆。",
+          "我认识了一个新朋友。",
+          "他是一个很聪明的人。",
+          "我买了一本有意思书。"
+        ],
+        "a": 3,
+        "fix": "我买了一本有意思的书。",
+        "vi": "Tôi mua một cuốn sách hay.",
+        "why": "Tính từ hai âm tiết hoặc cụm tính từ (有意思) làm định ngữ cần 的. Chỉ tính từ một âm tiết (新、好) mới bỏ 的."
+      },
+      {
+        "t": "trans",
+        "vi": "Đây là chiếc váy mẹ mua cho tôi.",
+        "parts": [
+          "这是",
+          "妈妈",
+          "给我买的",
+          "裙子。"
+        ],
+        "extra": [
+          "裙子的",
+          "买给的"
+        ],
+        "why": "Mệnh đề làm định ngữ đứng TRƯỚC danh từ, có 的: 妈妈给我买的裙子. Tiếng Việt đặt sau danh từ."
+      }
     ]
   },
   {
@@ -86,26 +501,236 @@
       "Câu hỏi lựa chọn dùng 还是; câu kể dùng 或者."
     ],
     "mistakes": [
-      {"wrong": "你去不去吗？", "right": "你去不去？", "why": "Câu chính phản đã là câu hỏi, không thêm 吗."},
-      {"wrong": "你喝茶或者喝咖啡？", "right": "你喝茶还是喝咖啡？", "why": "Hỏi chọn một trong hai dùng 还是; 或者 dùng trong câu kể."},
-      {"wrong": "你吃饭吗？", "right": "你吃饭了吗？", "why": "Muốn hỏi \"ăn cơm chưa?\" thì phải có 了. \"Đã … chưa?\" cần 了吗 (hoặc 了没有); 你吃饭吗 là \"bạn có ăn cơm không\"."}
+      {
+        "wrong": "你去不去吗？",
+        "right": "你去不去？",
+        "why": "Câu chính phản đã là câu hỏi, không thêm 吗."
+      },
+      {
+        "wrong": "你喝茶或者喝咖啡？",
+        "right": "你喝茶还是喝咖啡？",
+        "why": "Hỏi chọn một trong hai dùng 还是; 或者 dùng trong câu kể."
+      },
+      {
+        "wrong": "你吃饭吗？",
+        "right": "你吃饭了吗？",
+        "why": "Muốn hỏi \"ăn cơm chưa?\" thì phải có 了. \"Đã … chưa?\" cần 了吗 (hoặc 了没有); 你吃饭吗 là \"bạn có ăn cơm không\"."
+      }
     ],
     "examples": [
-      {"zh": "我是越南人，你呢？", "vi": "Tôi là người Việt Nam, còn bạn?"},
-      {"zh": "这件衣服好看不好看？", "vi": "Cái áo này có đẹp không?"},
-      {"zh": "我们坐地铁或者打车都可以。", "vi": "Chúng ta đi tàu điện ngầm hoặc đi taxi đều được."}
+      {
+        "zh": "我是越南人，你呢？",
+        "vi": "Tôi là người Việt Nam, còn bạn?"
+      },
+      {
+        "zh": "这件衣服好看不好看？",
+        "vi": "Cái áo này có đẹp không?"
+      },
+      {
+        "zh": "我们坐地铁或者打车都可以。",
+        "vi": "Chúng ta đi tàu điện ngầm hoặc đi taxi đều được."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我已经吃过了，你＿＿？", "opts": ["呢", "吗", "吧"], "a": 0, "vi": "Tôi ăn rồi, còn bạn?", "why": "Hỏi lại \"còn bạn thì sao\" sau một đại từ → 呢."},
-      {"t": "choose", "q": "你想喝咖啡＿＿喝茶？", "opts": ["还是", "或者", "和"], "a": 0, "vi": "Bạn muốn uống cà phê hay uống trà?", "why": "Câu hỏi chọn A hay B → 还是. 或者 chỉ dùng trong câu kể, 和 không nối hai động từ."},
-      {"t": "choose", "q": "周末我常常在家看书＿＿看电影。", "opts": ["还是", "或者", "和"], "a": 1, "vi": "Cuối tuần tôi thường ở nhà đọc sách hoặc xem phim.", "why": "Đây là câu kể (không hỏi) → 或者. 还是 dùng cho câu hỏi lựa chọn."},
-      {"t": "order", "parts": ["你", "明天", "去不去", "上班？"], "alt": ["明天你去不去上班？"], "vi": "Ngày mai bạn có đi làm không?", "why": "Chính phản 去不去 thay cho 吗; thời gian có thể đứng đầu câu hoặc sau chủ ngữ."},
-      {"t": "order", "parts": ["你", "想", "坐飞机", "还是", "坐火车？"], "alt": ["你想坐火车还是坐飞机？"], "vi": "Bạn muốn đi máy bay hay đi tàu hỏa?", "why": "A 还是 B là câu hỏi lựa chọn; hai lựa chọn đổi chỗ cho nhau vẫn đúng."},
-      {"t": "pos", "q": "{A}你{B}昨天{C}去{D}去超市？", "word": "没", "a": 3, "vi": "Hôm qua bạn có đi siêu thị không?", "why": "Hỏi việc đã xảy ra dạng chính phản: V没V → 去没去."},
-      {"t": "pos", "q": "{A}你{B}觉得这个办法{C}好{D}？", "word": "不好", "a": 3, "vi": "Bạn thấy cách này có được không?", "why": "Dạng chính phản Adj不Adj: 好不好, không cần 吗."},
-      {"t": "error", "opts": ["你是中国人吗？", "你去不去吗？", "你喝茶还是喝咖啡？", "我的手机呢？"], "a": 1, "fix": "你去不去？", "vi": "Bạn có đi không?", "why": "Câu chính phản (去不去) đã là câu hỏi, thêm 吗 là thừa."},
-      {"t": "error", "opts": ["我们坐地铁或者坐公交车都可以。", "你想吃米饭或者面条？", "你是新来的同学吧？", "这件衣服好不好看？"], "a": 1, "fix": "你想吃米饭还是面条？", "vi": "Bạn muốn ăn cơm hay mì?", "why": "Câu hỏi lựa chọn dùng 还是, không dùng 或者."},
-      {"t": "trans", "vi": "Bạn ăn sáng chưa?", "parts": ["你", "吃早饭", "了", "吗？"], "extra": ["吃了没", "呢？"], "why": "\"Đã … chưa?\" = V + 了吗. Không có 了 thì thành \"bạn có ăn sáng không\"."}
+      {
+        "t": "choose",
+        "q": "我已经吃过了，你＿＿？",
+        "opts": [
+          "呢",
+          "吗",
+          "吧"
+        ],
+        "a": 0,
+        "vi": "Tôi ăn rồi, còn bạn?",
+        "why": "Hỏi lại \"còn bạn thì sao\" sau một đại từ → 呢."
+      },
+      {
+        "t": "choose",
+        "q": "你想喝咖啡＿＿喝茶？",
+        "opts": [
+          "还是",
+          "或者",
+          "和"
+        ],
+        "a": 0,
+        "vi": "Bạn muốn uống cà phê hay uống trà?",
+        "why": "Câu hỏi chọn A hay B → 还是. 或者 chỉ dùng trong câu kể, 和 không nối hai động từ."
+      },
+      {
+        "t": "choose",
+        "q": "周末我常常在家看书＿＿看电影。",
+        "opts": [
+          "还是",
+          "或者",
+          "和"
+        ],
+        "a": 1,
+        "vi": "Cuối tuần tôi thường ở nhà đọc sách hoặc xem phim.",
+        "why": "Đây là câu kể (không hỏi) → 或者. 还是 dùng cho câu hỏi lựa chọn."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "明天",
+          "去不去",
+          "上班？"
+        ],
+        "alt": [
+          "明天你去不去上班？"
+        ],
+        "vi": "Ngày mai bạn có đi làm không?",
+        "why": "Chính phản 去不去 thay cho 吗; thời gian có thể đứng đầu câu hoặc sau chủ ngữ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "想",
+          "坐飞机",
+          "还是",
+          "坐火车？"
+        ],
+        "alt": [
+          "你想坐火车还是坐飞机？"
+        ],
+        "vi": "Bạn muốn đi máy bay hay đi tàu hỏa?",
+        "why": "A 还是 B là câu hỏi lựa chọn; hai lựa chọn đổi chỗ cho nhau vẫn đúng."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}昨天{C}去{D}去超市？",
+        "word": "没",
+        "a": 3,
+        "vi": "Hôm qua bạn có đi siêu thị không?",
+        "why": "Hỏi việc đã xảy ra dạng chính phản: V没V → 去没去."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}觉得这个办法{C}好{D}？",
+        "word": "不好",
+        "a": 3,
+        "vi": "Bạn thấy cách này có được không?",
+        "why": "Dạng chính phản Adj不Adj: 好不好, không cần 吗."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "你是中国人吗？",
+          "你去不去吗？",
+          "你喝茶还是喝咖啡？",
+          "我的手机呢？"
+        ],
+        "a": 1,
+        "fix": "你去不去？",
+        "vi": "Bạn có đi không?",
+        "why": "Câu chính phản (去不去) đã là câu hỏi, thêm 吗 là thừa."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我们坐地铁或者坐公交车都可以。",
+          "你想吃米饭或者面条？",
+          "你是新来的同学吧？",
+          "这件衣服好不好看？"
+        ],
+        "a": 1,
+        "fix": "你想吃米饭还是面条？",
+        "vi": "Bạn muốn ăn cơm hay mì?",
+        "why": "Câu hỏi lựa chọn dùng 还是, không dùng 或者."
+      },
+      {
+        "t": "trans",
+        "vi": "Bạn ăn sáng chưa?",
+        "parts": [
+          "你",
+          "吃早饭",
+          "了",
+          "吗？"
+        ],
+        "extra": [
+          "吃了没",
+          "呢？"
+        ],
+        "why": "\"Đã … chưa?\" = V + 了吗. Không có 了 thì thành \"bạn có ăn sáng không\"."
+      },
+      {
+        "t": "choose",
+        "q": "你明天去哪儿＿＿？",
+        "opts": [
+          "呢",
+          "吗",
+          "吧"
+        ],
+        "a": 0,
+        "vi": "Ngày mai bạn đi đâu thế?",
+        "why": "Câu đã có từ để hỏi (哪儿) thì không dùng 吗; có thể thêm 呢 cho mềm. 吧 dùng khi đoán hoặc đề nghị."
+      },
+      {
+        "t": "choose",
+        "q": "你明天＿＿空？",
+        "opts": [
+          "有没有",
+          "有不有",
+          "没有有"
+        ],
+        "a": 0,
+        "vi": "Ngày mai bạn có rảnh không?",
+        "why": "Câu chính phản của 有 là 有没有, không phải 有不有."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你们",
+          "是",
+          "坐飞机",
+          "来的",
+          "还是",
+          "坐火车来的？"
+        ],
+        "alt": [
+          "你们是坐火车来的还是坐飞机来的？"
+        ],
+        "vi": "Các bạn đến bằng máy bay hay bằng tàu hỏa?",
+        "why": "Câu hỏi lựa chọn: A + 还是 + B. Hai vế có thể đổi chỗ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}去{C}过{D}长城？",
+        "word": "有没有",
+        "a": 1,
+        "vi": "Bạn đã từng đi Vạn Lý Trường Thành chưa?",
+        "why": "有没有 + V过 là cách hỏi chính phản cho việc đã xảy ra; đứng ngay trước động từ, sau chủ ngữ."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "你明天来不来？",
+          "这是你的书吗？",
+          "你去哪儿吗？",
+          "你累不累？"
+        ],
+        "a": 2,
+        "fix": "你去哪儿？",
+        "vi": "Bạn đi đâu?",
+        "why": "Câu có từ để hỏi (哪儿、什么、谁…) không thêm 吗 ở cuối."
+      },
+      {
+        "t": "trans",
+        "vi": "Bạn muốn đi hôm nay hay ngày mai?",
+        "parts": [
+          "你",
+          "想",
+          "今天去",
+          "还是",
+          "明天去？"
+        ],
+        "extra": [
+          "或者",
+          "吗？"
+        ],
+        "why": "Câu hỏi lựa chọn dùng 还是; 或者 chỉ dùng trong câu kể. Câu có 还是 không thêm 吗."
+      }
     ]
   },
   {
@@ -123,26 +748,244 @@
       "哪儿…呢: đâu có … (phủ định mạnh). Không trộn 吗/呢 lẫn nhau."
     ],
     "mistakes": [
-      {"wrong": "难道你不知道呢？", "right": "难道你不知道吗？", "why": "难道 đi với 吗 ở cuối câu, không đi với 呢."},
-      {"wrong": "你何必生气吗？", "right": "你何必生气呢？", "why": "何必 đi với 呢."},
-      {"wrong": "你怎么能这样做吗？", "right": "你怎么能这样做呢？", "why": "怎么能 đã là từ để hỏi nên câu kết thúc bằng 呢, không dùng 吗."}
+      {
+        "wrong": "难道你不知道呢？",
+        "right": "难道你不知道吗？",
+        "why": "难道 đi với 吗 ở cuối câu, không đi với 呢."
+      },
+      {
+        "wrong": "你何必生气吗？",
+        "right": "你何必生气呢？",
+        "why": "何必 đi với 呢."
+      },
+      {
+        "wrong": "你怎么能这样做吗？",
+        "right": "你怎么能这样做呢？",
+        "why": "怎么能 đã là từ để hỏi nên câu kết thúc bằng 呢, không dùng 吗."
+      }
     ],
     "examples": [
-      {"zh": "难道你忘了今天是我的生日吗？", "vi": "Lẽ nào anh quên hôm nay là sinh nhật em sao?"},
-      {"zh": "你不是说要来吗？怎么没来？", "vi": "Chẳng phải bạn nói sẽ đến sao? Sao lại không đến?"},
-      {"zh": "坐地铁就行了，何必打车呢？", "vi": "Đi tàu điện ngầm là được rồi, cần gì phải đi taxi?"}
+      {
+        "zh": "难道你忘了今天是我的生日吗？",
+        "vi": "Lẽ nào anh quên hôm nay là sinh nhật em sao?"
+      },
+      {
+        "zh": "你不是说要来吗？怎么没来？",
+        "vi": "Chẳng phải bạn nói sẽ đến sao? Sao lại không đến?"
+      },
+      {
+        "zh": "坐地铁就行了，何必打车呢？",
+        "vi": "Đi tàu điện ngầm là được rồi, cần gì phải đi taxi?"
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "这么简单的问题，你＿＿不知道吗？", "opts": ["难道", "何必", "怎么能", "哪儿"], "a": 0, "vi": "Câu hỏi đơn giản như vậy, lẽ nào bạn không biết?", "why": "Cuối câu là 吗 → dùng 难道…吗. 何必/怎么能/哪儿 đi với 呢."},
-      {"t": "choose", "q": "他已经向你道歉了，你＿＿还生气呢？", "opts": ["难道", "何必", "不是"], "a": 1, "vi": "Anh ấy đã xin lỗi bạn rồi, bạn cần gì phải còn giận nữa?", "why": "Khuyên đừng làm việc không cần thiết → 何必…呢. 难道/不是 đi với 吗."},
-      {"t": "choose", "q": "我们＿＿说好了今天去吗？你怎么又不去了？", "opts": ["何必", "难道", "不是"], "a": 2, "vi": "Chẳng phải chúng ta đã hẹn hôm nay đi sao? Sao bạn lại không đi nữa?", "why": "Nhắc lại điều cả hai đều biết → 不是…吗. 难道 sẽ thành \"lẽ nào đã hẹn\", ngụ ý chưa hẹn, mâu thuẫn với câu sau."},
-      {"t": "choose", "q": "我又不认识他，我＿＿知道他住在哪儿呢？", "opts": ["哪儿", "难道", "何必", "不是"], "a": 0, "vi": "Tôi có quen anh ta đâu, tôi đâu có biết anh ta sống ở đâu?", "why": "哪儿 + V + 呢 = phủ định mạnh \"đâu có …\". 难道/不是 cần 吗, 何必 là \"cần gì phải\", sai nghĩa."},
-      {"t": "order", "parts": ["你", "怎么能", "这样", "跟妈妈", "说话呢？"], "alt": ["你怎么能跟妈妈这样说话呢？"], "vi": "Sao con có thể nói chuyện với mẹ như thế?", "why": "怎么能 + V + 呢 thể hiện trách móc; 这样 và 跟妈妈 đều đứng trước động từ, đổi chỗ cho nhau được."},
-      {"t": "order", "parts": ["难道", "你", "忘了", "我们的约定", "吗？"], "alt": ["你难道忘了我们的约定吗？"], "vi": "Lẽ nào bạn quên lời hẹn của chúng ta rồi?", "why": "难道 đứng đầu câu hoặc sau chủ ngữ, cuối câu là 吗."},
-      {"t": "pos", "q": "{A}你难道{B}不知道{C}明天放假{D}？", "word": "吗", "a": 3, "vi": "Lẽ nào bạn không biết ngày mai được nghỉ?", "why": "吗 đứng cuối câu, tạo thành khung 难道…吗."},
-      {"t": "pos", "q": "{A}这点小事{B}你{C}这么着急{D}呢？", "word": "何必", "a": 2, "vi": "Chuyện nhỏ thế này, bạn cần gì phải sốt ruột như vậy?", "why": "何必 đứng sau chủ ngữ, ngay trước phần vị ngữ (这么着急), cuối câu là 呢."},
-      {"t": "error", "opts": ["难道你不认识他吗？", "你何必为这点儿小事生气呢？", "他不是已经走了吗？", "难道你不知道这件事呢？"], "a": 3, "fix": "难道你不知道这件事吗？", "vi": "Lẽ nào bạn không biết chuyện này?", "why": "难道 phải đi với 吗 ở cuối câu, không dùng 呢."},
-      {"t": "trans", "vi": "Chẳng phải bạn đã đi Bắc Kinh rồi sao?", "parts": ["你", "不是", "已经去过", "北京了", "吗？"], "extra": ["呢？", "何必"], "why": "\"Chẳng phải … sao\" = 不是…吗; cuối câu là 吗, không phải 呢."}
+      {
+        "t": "choose",
+        "q": "这么简单的问题，你＿＿不知道吗？",
+        "opts": [
+          "难道",
+          "何必",
+          "怎么能",
+          "哪儿"
+        ],
+        "a": 0,
+        "vi": "Câu hỏi đơn giản như vậy, lẽ nào bạn không biết?",
+        "why": "Cuối câu là 吗 → dùng 难道…吗. 何必/怎么能/哪儿 đi với 呢."
+      },
+      {
+        "t": "choose",
+        "q": "他已经向你道歉了，你＿＿还生气呢？",
+        "opts": [
+          "难道",
+          "何必",
+          "不是"
+        ],
+        "a": 1,
+        "vi": "Anh ấy đã xin lỗi bạn rồi, bạn cần gì phải còn giận nữa?",
+        "why": "Khuyên đừng làm việc không cần thiết → 何必…呢. 难道/不是 đi với 吗."
+      },
+      {
+        "t": "choose",
+        "q": "我们＿＿说好了今天去吗？你怎么又不去了？",
+        "opts": [
+          "何必",
+          "难道",
+          "不是"
+        ],
+        "a": 2,
+        "vi": "Chẳng phải chúng ta đã hẹn hôm nay đi sao? Sao bạn lại không đi nữa?",
+        "why": "Nhắc lại điều cả hai đều biết → 不是…吗. 难道 sẽ thành \"lẽ nào đã hẹn\", ngụ ý chưa hẹn, mâu thuẫn với câu sau."
+      },
+      {
+        "t": "choose",
+        "q": "我又不认识他，我＿＿知道他住在哪儿呢？",
+        "opts": [
+          "哪儿",
+          "难道",
+          "何必",
+          "不是"
+        ],
+        "a": 0,
+        "vi": "Tôi có quen anh ta đâu, tôi đâu có biết anh ta sống ở đâu?",
+        "why": "哪儿 + V + 呢 = phủ định mạnh \"đâu có …\". 难道/不是 cần 吗, 何必 là \"cần gì phải\", sai nghĩa."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "怎么能",
+          "这样",
+          "跟妈妈",
+          "说话呢？"
+        ],
+        "alt": [
+          "你怎么能跟妈妈这样说话呢？"
+        ],
+        "vi": "Sao con có thể nói chuyện với mẹ như thế?",
+        "why": "怎么能 + V + 呢 thể hiện trách móc; 这样 và 跟妈妈 đều đứng trước động từ, đổi chỗ cho nhau được."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "难道",
+          "你",
+          "忘了",
+          "我们的约定",
+          "吗？"
+        ],
+        "alt": [
+          "你难道忘了我们的约定吗？"
+        ],
+        "vi": "Lẽ nào bạn quên lời hẹn của chúng ta rồi?",
+        "why": "难道 đứng đầu câu hoặc sau chủ ngữ, cuối câu là 吗."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你难道{B}不知道{C}明天放假{D}？",
+        "word": "吗",
+        "a": 3,
+        "vi": "Lẽ nào bạn không biết ngày mai được nghỉ?",
+        "why": "吗 đứng cuối câu, tạo thành khung 难道…吗."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这点小事{B}你{C}这么着急{D}呢？",
+        "word": "何必",
+        "a": 2,
+        "vi": "Chuyện nhỏ thế này, bạn cần gì phải sốt ruột như vậy?",
+        "why": "何必 đứng sau chủ ngữ, ngay trước phần vị ngữ (这么着急), cuối câu là 呢."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "难道你不认识他吗？",
+          "你何必为这点儿小事生气呢？",
+          "他不是已经走了吗？",
+          "难道你不知道这件事呢？"
+        ],
+        "a": 3,
+        "fix": "难道你不知道这件事吗？",
+        "vi": "Lẽ nào bạn không biết chuyện này?",
+        "why": "难道 phải đi với 吗 ở cuối câu, không dùng 呢."
+      },
+      {
+        "t": "trans",
+        "vi": "Chẳng phải bạn đã đi Bắc Kinh rồi sao?",
+        "parts": [
+          "你",
+          "不是",
+          "已经去过",
+          "北京了",
+          "吗？"
+        ],
+        "extra": [
+          "呢？",
+          "何必"
+        ],
+        "why": "\"Chẳng phải … sao\" = 不是…吗; cuối câu là 吗, không phải 呢."
+      },
+      {
+        "t": "choose",
+        "q": "他是你的好朋友，你＿＿不相信他呢？",
+        "opts": [
+          "怎么能",
+          "难道",
+          "何必",
+          "不是"
+        ],
+        "a": 0,
+        "vi": "Anh ấy là bạn thân của bạn, sao bạn có thể không tin anh ấy chứ?",
+        "why": "怎么能…呢 = sao có thể… (trách). 难道 phải đi với 吗; 何必 là \"cần gì phải\", sai nghĩa."
+      },
+      {
+        "t": "choose",
+        "q": "我这么忙，＿＿有时间去旅行呢？",
+        "opts": [
+          "哪儿",
+          "难道",
+          "何必",
+          "不是"
+        ],
+        "a": 0,
+        "vi": "Tôi bận thế này, lấy đâu ra thời gian đi du lịch chứ?",
+        "why": "哪儿 + V + 呢 = … đâu mà (phủ định mạnh): 哪儿有时间 = làm gì có thời gian."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "何必",
+          "为了",
+          "这点儿小事",
+          "跟他",
+          "吵架呢？"
+        ],
+        "alt": [
+          "你何必跟他为了这点儿小事吵架呢？"
+        ],
+        "vi": "Bạn cần gì phải cãi nhau với anh ấy vì chuyện nhỏ này chứ?",
+        "why": "何必 + V + 呢 = cần gì phải. 何必 đứng sau chủ ngữ, trước cụm giới từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}一个人{C}去那么远的地方{D}呢？",
+        "word": "怎么能",
+        "a": 1,
+        "vi": "Sao bạn có thể đi một mình đến nơi xa như vậy chứ?",
+        "why": "怎么能 đứng sau chủ ngữ, trước phần hành động; cuối câu là 呢."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "你何必这么客气呢？",
+          "难道他没告诉你吗？",
+          "我哪儿知道他在想什么呢？",
+          "你怎么能不告诉我吗？"
+        ],
+        "a": 3,
+        "fix": "你怎么能不告诉我呢？",
+        "vi": "Sao bạn có thể không nói cho tôi biết chứ?",
+        "why": "怎么能 đã là từ để hỏi, cuối câu dùng 呢, không dùng 吗."
+      },
+      {
+        "t": "trans",
+        "vi": "Lẽ nào bạn không muốn gặp cô ấy sao?",
+        "parts": [
+          "难道",
+          "你",
+          "不想",
+          "见她",
+          "吗？"
+        ],
+        "extra": [
+          "呢？",
+          "何必"
+        ],
+        "alt": [
+          "你难道不想见她吗？"
+        ],
+        "why": "难道…吗 là cặp cố định. Đổi 吗 thành 呢 là sai."
+      }
     ]
   }
 ]

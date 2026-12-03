@@ -1,0 +1,152 @@
+[
+  {
+    "id": "n-geng-hai",
+    "level": 4,
+    "cat": "So sánh",
+    "title": "更 / 还 / 更加 trong câu so sánh",
+    "pattern": "A + 比 + B + 更/还 + Adj · A + 比 + B + 更加 + Adj (văn viết, hay đi với tính từ 2 chữ) · A + 比 + B + Adj + 一点儿/多了/得多",
+    "explain": "Trong câu so sánh với 比, KHÔNG dùng 很, 非常, 太, 真 trước tính từ, dù tiếng Việt hay nói “cao hơn rất nhiều”, “đắt hơn quá”. Muốn nhấn mạnh thì dùng 更 (càng, hơn nữa) hoặc 还 (còn… hơn) đặt ngay trước tính từ; muốn nói mức chênh lệch thì đặt 一点儿/多了/得多 SAU tính từ. 更 và 还 đều ngầm hiểu B vốn đã khá Adj rồi, A còn hơn thế; 还 mang giọng ngạc nhiên, cường điệu hơn. 更加 nghĩa như 更 nhưng trang trọng hơn, thường đi với tính từ hai chữ (更加努力, 更加自信). 更 cũng dùng được khi không có 比: 我喜欢看书，更喜欢看电影.",
+    "points": [
+      "比 + B + 更/还 + Adj; không dùng 很/非常/太/真.",
+      "Mức chênh lệch đặt sau tính từ: 高一点儿, 高多了, 高得多.",
+      "还 có giọng cường điệu, ngạc nhiên: 他比运动员还快!",
+      "更加 trang trọng hơn 更, hay đi với tính từ/động từ hai chữ.",
+      "Không có 比 vẫn dùng 更: A 很好，B 更好."
+    ],
+    "mistakes": [
+      {"wrong": "他比我很高。", "right": "他比我更高。", "why": "Câu có 比 không dùng 很; dùng 更/还 trước tính từ hoặc 多了/一点儿 sau tính từ."},
+      {"wrong": "这个房间比那个非常大。", "right": "这个房间比那个大得多。", "why": "“Lớn hơn rất nhiều” = 大得多/大多了, đặt sau tính từ; không dùng 非常."}
+    ],
+    "examples": [
+      {"zh": "妹妹已经很漂亮了，姐姐比她更漂亮。", "vi": "Em gái đã đẹp rồi, chị gái còn đẹp hơn."},
+      {"zh": "这只小猫比狗还凶！", "vi": "Con mèo nhỏ này còn dữ hơn cả chó!"},
+      {"zh": "经过这件事，我们的关系变得更加亲密了。", "vi": "Trải qua chuyện này, quan hệ của chúng tôi càng thân thiết hơn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "今天比昨天＿＿冷，你多穿件衣服吧。", "opts": ["更", "很", "非常", "太"], "a": 0, "vi": "Hôm nay còn lạnh hơn hôm qua, bạn mặc thêm áo đi.", "why": "Trong câu có 比, trước tính từ chỉ dùng 更/还; 很, 非常, 太 không đứng sau 比 + B."},
+      {"t": "choose", "q": "弟弟已经一米八了，可是哥哥比他＿＿高。", "opts": ["还", "很", "最", "太"], "a": 0, "vi": "Em trai đã cao một mét tám rồi, vậy mà anh trai còn cao hơn nó.", "why": "B (em trai) vốn đã cao, A còn hơn nữa → 比 + B + 还 + Adj. 最 là “nhất”, không dùng trong câu 比."},
+      {"t": "choose", "q": "赢了这场比赛以后，小熊变得＿＿自信了。", "opts": ["更加", "越", "最", "比"], "a": 0, "vi": "Sau khi thắng trận đấu này, chú gấu nhỏ trở nên tự tin hơn.", "why": "So với trước (không có 比) vẫn dùng 更/更加 + tính từ hai chữ. 越 phải đi thành cặp 越…越; 比 cần có đối tượng so sánh."},
+      {"t": "choose", "q": "我喜欢看书，＿＿喜欢看电影。", "opts": ["更", "比", "越", "多"], "a": 0, "vi": "Tôi thích đọc sách, càng thích xem phim hơn.", "why": "Không có 比 mà vẫn so sánh hai sở thích → 更 + động từ: 更喜欢. 越 phải đi thành cặp; 比 cần đối tượng so sánh."},
+      {"t": "order", "parts": ["今年的", "冬天", "比", "去年", "还冷。"], "vi": "Mùa đông năm nay còn lạnh hơn năm ngoái.", "why": "A + 比 + B + 还 + Adj: 还 đặt ngay trước tính từ 冷."},
+      {"t": "order", "parts": ["新来的同事", "说汉语", "说得", "比我", "更流利。"], "alt": ["新来的同事说汉语比我说得更流利。"], "vi": "Đồng nghiệp mới đến nói tiếng Trung lưu loát hơn tôi.", "why": "Câu có bổ ngữ trình độ: 比我 đặt trước 说得 hoặc ngay trước 更流利; 更 luôn đứng ngay trước tính từ."},
+      {"t": "pos", "q": "{A}我觉得{B}这本小说{C}比那本{D}有意思。", "word": "更", "a": 3, "vi": "Tôi thấy cuốn tiểu thuyết này thú vị hơn cuốn kia.", "why": "更 đứng sau 比 + B, ngay trước tính từ 有意思."},
+      {"t": "pos", "q": "{A}熊猫{B}比我想象的{C}可爱{D}。", "word": "还", "a": 2, "vi": "Gấu trúc còn đáng yêu hơn tôi tưởng tượng.", "why": "比 + B + 还 + Adj: 还 đứng ngay trước tính từ 可爱, không đứng trước 比."},
+      {"t": "error", "opts": ["这家饭馆的菜比那家更好吃。", "我的房间比他的很干净。", "她比去年瘦了一点儿。", "哥哥比我还喜欢运动。"], "a": 1, "fix": "我的房间比他的更干净。", "vi": "Phòng của tôi sạch hơn phòng của anh ấy.", "why": "Sau 比 + B không dùng 很; thay bằng 更 hoặc nói 干净多了."},
+      {"t": "error", "opts": ["今天的风比昨天更大。", "这里的冬天比北京太冷了。", "坐高铁比坐飞机还方便。", "他汉语说得比我好得多。"], "a": 1, "fix": "这里的冬天比北京还冷。", "vi": "Mùa đông ở đây còn lạnh hơn Bắc Kinh.", "why": "太…了 không dùng trong câu 比; muốn nhấn mạnh dùng 还 hoặc 更."},
+      {"t": "trans", "vi": "Bài kiểm tra lần này còn khó hơn lần trước.", "parts": ["这次考试", "比", "上次", "还难。"], "extra": ["很难。", "最"], "why": "“Còn… hơn” = 比 + B + 还 + Adj; không nói 比上次很难."},
+      {"t": "trans", "vi": "Từ khi chuyển về nông thôn, sức khỏe của ông nội càng tốt hơn.", "parts": ["搬到农村以后，", "爷爷的身体", "变得", "更加", "健康了。"], "extra": ["最", "越"], "why": "So với trước kia (không có 比) dùng 更加 + tính từ hai chữ; 越 phải đi thành cặp 越…越."}
+    ]
+  },
+  {
+    "id": "n-dengyu",
+    "level": 5,
+    "cat": "So sánh",
+    "title": "Bằng / tương đương / giống như: 等于 / 相当于 / 好比",
+    "pattern": "A + 等于 + B (bằng đúng; “tức là”) · A + 不等于 + B (không có nghĩa là) · A + 相当于 + B (tương đương, xấp xỉ) · A + (就)好比 + B (+ 一样) (ví von)",
+    "explain": "Ba từ đều dịch là “bằng/như” nhưng khác nhau. 等于 là bằng đúng (一加一等于二) hoặc “tức là, chẳng khác gì” (这样做等于放弃); dạng phủ định 不等于 rất hay gặp: “không có nghĩa là”. 相当于 là tương đương, xấp xỉ về số lượng, mức độ, giá trị (một tháng lương tương đương ba tháng của tôi). 好比 dùng để ví von, so sánh hình ảnh hai thứ khác loại (人生好比一场旅行), hay đi với 就 và 一样 ở cuối. Đừng nhầm 相当于 (động từ, có tân ngữ) với 相当 (phó từ “khá”: 相当好).",
+    "points": [
+      "等于: bằng chính xác, hoặc “tức là/chẳng khác gì”; 不等于 = không có nghĩa là.",
+      "相当于: tương đương, xấp xỉ (số lượng, mức độ, giá trị).",
+      "好比: ví von hình ảnh; hay dùng 就好比…(一样).",
+      "相当 + Adj = khá…; 相当于 + danh từ = tương đương với…."
+    ],
+    "mistakes": [
+      {"wrong": "朋友等于一本书一样。", "right": "朋友就好比一本书一样。", "why": "So sánh ví von hai thứ khác loại, có 一样 ở cuối → dùng 好比, không dùng 等于."},
+      {"wrong": "这个菜相当于好吃。", "right": "这个菜相当好吃。", "why": "“Khá ngon” dùng phó từ 相当 + tính từ; 相当于 phải có tân ngữ là danh từ."}
+    ],
+    "examples": [
+      {"zh": "一公斤等于两斤。", "vi": "Một ki-lô-gam bằng hai cân (Trung Quốc)."},
+      {"zh": "他一个月的收入相当于普通人一年的收入。", "vi": "Thu nhập một tháng của anh ấy tương đương thu nhập một năm của người bình thường."},
+      {"zh": "书就好比一位不说话的老师。", "vi": "Sách giống như một người thầy không biết nói."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "三加五＿＿八。", "opts": ["等于", "相当于", "好比", "像"], "a": 0, "vi": "Ba cộng năm bằng tám.", "why": "Phép tính bằng chính xác → 等于. 相当于 chỉ xấp xỉ, 好比/像 dùng để ví von."},
+      {"t": "choose", "q": "这个小镇的面积只＿＿北京的一个区。", "opts": ["相当于", "好比", "相当", "比如"], "a": 0, "vi": "Diện tích thị trấn nhỏ này chỉ tương đương một quận của Bắc Kinh.", "why": "So sánh xấp xỉ về kích thước → 相当于 + danh từ. 相当 là phó từ “khá”, không mang tân ngữ; 好比 dùng cho ví von."},
+      {"t": "choose", "q": "交朋友就＿＿种花一样，需要时间和耐心。", "opts": ["好比", "等于", "相当于", "相当"], "a": 0, "vi": "Kết bạn cũng giống như trồng hoa, cần thời gian và sự kiên nhẫn.", "why": "Ví von hai việc khác loại, có 一样 ở cuối → 就好比…一样. 等于/相当于 không đi với 一样."},
+      {"t": "choose", "q": "他不说话，不＿＿他没有意见。", "opts": ["等于", "好比", "相当于", "比如"], "a": 0, "vi": "Anh ấy không nói gì không có nghĩa là anh ấy không có ý kiến.", "why": "不等于 = “không có nghĩa là”. 不好比, 不相当于 không dùng với nghĩa này."},
+      {"t": "order", "parts": ["这台机器", "一个小时", "做的事", "相当于", "五个工人", "干一天。"], "vi": "Việc cái máy này làm trong một giờ tương đương năm công nhân làm cả ngày.", "why": "A (这台机器一个小时做的事) + 相当于 + B (五个工人干一天): so sánh xấp xỉ khối lượng công việc."},
+      {"t": "order", "parts": ["老师", "对学生来说", "就好比", "一盏", "明灯。"], "alt": ["对学生来说老师就好比一盏明灯。"], "vi": "Đối với học sinh, thầy cô giống như một ngọn đèn sáng.", "why": "Ví von: A + 就好比 + B. 对学生来说 có thể đứng sau chủ ngữ hoặc đầu câu."},
+      {"t": "pos", "q": "{A}你{B}这样做{C}就{D}放弃了这次机会。", "word": "等于", "a": 3, "vi": "Bạn làm như vậy chẳng khác gì từ bỏ cơ hội lần này.", "why": "就等于 = “tức là, chẳng khác gì”; 等于 đứng sau 就, trước phần được coi là tương đương."},
+      {"t": "pos", "q": "我们公司的{A}年假{B}只有五天，{C}只{D}别人的一半。", "word": "相当于", "a": 3, "vi": "Nghỉ phép năm của công ty chúng tôi chỉ có năm ngày, chỉ bằng khoảng một nửa nơi khác.", "why": "只 + 相当于 + danh từ: “chỉ tương đương với”. 相当于 là động từ, đứng sau phó từ 只."},
+      {"t": "error", "opts": ["一斤等于五百克。", "有钱不等于幸福。", "这部电影相当于有意思。", "他一个月的工资相当于我三个月的。"], "a": 2, "fix": "这部电影相当有意思。", "vi": "Bộ phim này khá thú vị.", "why": "Trước tính từ dùng phó từ 相当 (khá); 相当于 phải có tân ngữ là danh từ."},
+      {"t": "error", "opts": ["六乘以二等于十二。", "朋友等于一面镜子一样。", "这个价格相当于去年的两倍。", "这家咖啡馆就好比我的第二个家。"], "a": 1, "fix": "朋友就好比一面镜子一样。", "vi": "Bạn bè giống như một tấm gương.", "why": "Ví von có 一样 ở cuối → dùng 好比; 等于 không đi với 一样."},
+      {"t": "trans", "vi": "Một năm của chó tương đương khoảng bảy năm của người.", "parts": ["狗的一年", "大约", "相当于", "人的", "七年。"], "extra": ["相当", "一样。"], "why": "So sánh xấp xỉ → 相当于 + danh từ. 相当 (khá) không mang tân ngữ."},
+      {"t": "trans", "vi": "Biết rồi mà không làm thì cũng chẳng khác gì không biết.", "parts": ["知道了", "却不去做，", "就等于", "不知道。"], "extra": ["比如", "像"], "why": "“Chẳng khác gì, tức là” → 就等于. 比如 là “ví dụ”, không dùng để so sánh."}
+    ]
+  },
+  {
+    "id": "n-buzhi",
+    "level": 5,
+    "cat": "Khác",
+    "title": "Không chỉ 不只 và vượt quá 不止",
+    "pattern": "S + 不只 + V/Adj，还/也/而且 + … (không chỉ… mà còn) · 不止 + số lượng (hơn, không dừng ở) · 不止 + phạm vi (不止我一个人)",
+    "explain": "Hai từ đọc giống nhau (bùzhǐ) nhưng khác chữ. 不只 (只 = chỉ) là liên từ “không chỉ”, giống 不但/不仅, nối hai vế và đi với 还/也/而且 ở vế sau; khi hai vế cùng chủ ngữ, 不只 đứng SAU chủ ngữ. 不止 (止 = dừng) nghĩa là “không dừng ở, vượt quá”, đứng trước con số: 不止一次 (hơn một lần), 不止三百人 (hơn ba trăm người), 他不止五十岁 (ông ấy hơn năm mươi tuổi). Mẹo nhớ: thấy con số → 不止; nối hai vế “không chỉ… mà còn…” → 不只.",
+    "points": [
+      "不只 = 不但/不仅: S + 不只…，还/也/而且….",
+      "Cùng chủ ngữ thì 不只 đứng sau chủ ngữ.",
+      "不止 + số lượng: vượt quá con số đó (不止一次, 不止三年).",
+      "不止 cũng dùng cho phạm vi: 不止我一个人这么想."
+    ],
+    "mistakes": [
+      {"wrong": "他不只会说英语，就会说法语。", "right": "他不只会说英语，还会说法语。", "why": "不只 đi với 还/也/而且, không đi với 就."},
+      {"wrong": "不只她会弹钢琴，而且弹得很好。", "right": "她不只会弹钢琴，而且弹得很好。", "why": "Hai vế cùng chủ ngữ 她 thì 不只 đứng sau chủ ngữ."}
+    ],
+    "examples": [
+      {"zh": "这家店不只东西便宜，服务也很好。", "vi": "Cửa hàng này không chỉ đồ rẻ mà phục vụ cũng rất tốt."},
+      {"zh": "这个问题我已经说过不止一次了。", "vi": "Vấn đề này tôi đã nói không chỉ một lần rồi."},
+      {"zh": "他看起来不止四十岁。", "vi": "Trông anh ấy hơn bốn mươi tuổi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "小熊为了这次比赛，已经练习了＿＿一百次。", "opts": ["不止", "只要", "不但", "只好"], "a": 0, "vi": "Để chuẩn bị cho cuộc thi này, chú gấu nhỏ đã luyện tập hơn một trăm lần rồi.", "why": "Trước con số, nghĩa “vượt quá” → 不止. 不但 là liên từ nối hai vế, không đứng trước số lượng."},
+      {"t": "choose", "q": "这本书不只内容有意思，图片＿＿很漂亮。", "opts": ["也", "就", "才", "却"], "a": 0, "vi": "Cuốn sách này không chỉ nội dung thú vị mà tranh ảnh cũng rất đẹp.", "why": "不只 đi với 也/还/而且 ở vế sau. 就/才/却 không tạo thành cặp với 不只."},
+      {"t": "choose", "q": "他＿＿是我的老师，还是我最好的朋友。", "opts": ["不只", "不过", "只是", "只有"], "a": 0, "vi": "Anh ấy không chỉ là thầy tôi mà còn là người bạn thân nhất của tôi.", "why": "Vế sau có 还 → vế trước dùng 不只 (không chỉ). 只是 (chỉ là) mâu thuẫn với 还是 ở vế sau."},
+      {"t": "choose", "q": "看样子，这位老人＿＿七十岁了。", "opts": ["不止", "不仅", "不但", "只要"], "a": 0, "vi": "Nhìn bộ dạng thì cụ già này đã hơn bảy mươi tuổi rồi.", "why": "Trước con số tuổi → 不止 (vượt quá). 不仅/不但 nối hai vế câu, không đứng trước con số."},
+      {"t": "order", "parts": ["这个问题", "不只", "影响", "我们班，", "也影响", "整个学校。"], "vi": "Vấn đề này không chỉ ảnh hưởng đến lớp chúng tôi mà còn ảnh hưởng cả trường.", "why": "Chủ ngữ + 不只 + V…，也 + V…: 不只 đứng sau chủ ngữ chung 这个问题."},
+      {"t": "order", "parts": ["参加", "这次活动的", "人", "不止", "三百个。"], "vi": "Số người tham gia hoạt động lần này hơn ba trăm người.", "why": "不止 đứng ngay trước con số 三百个, nghĩa là vượt quá con số đó."},
+      {"t": "pos", "q": "{A}他{B}会做饭，{C}还{D}会做蛋糕。", "word": "不只", "a": 1, "vi": "Anh ấy không chỉ biết nấu cơm mà còn biết làm bánh ngọt.", "why": "Hai vế cùng chủ ngữ 他 → 不只 đứng sau chủ ngữ, trước động từ năng nguyện 会."},
+      {"t": "pos", "q": "我给他打的电话{A}已经{B}三次了{C}，他{D}一次也没接。", "word": "不止", "a": 1, "vi": "Tôi đã gọi cho anh ấy hơn ba lần rồi mà anh ấy không bắt máy lần nào.", "why": "不止 đứng ngay trước con số 三次; 已经 là phó từ đứng trước 不止."},
+      {"t": "error", "opts": ["他不只会唱歌，还会跳舞。", "这个城市我来了不止一次。", "她不只聪明，就很努力。", "这次旅行花了不止一万块。"], "a": 2, "fix": "她不只聪明，还很努力。", "vi": "Cô ấy không chỉ thông minh mà còn rất chăm chỉ.", "why": "不只 đi với 还/也/而且, không đi với 就."},
+      {"t": "error", "opts": ["他学汉语不止三年了。", "不只学生，老师也来了。", "不只他会做饭，而且做得很好吃。", "这家店的面包不只好吃，而且便宜。"], "a": 2, "fix": "他不只会做饭，而且做得很好吃。", "vi": "Anh ấy không chỉ biết nấu ăn mà còn nấu rất ngon.", "why": "Hai vế cùng chủ ngữ 他 → 不只 phải đứng sau chủ ngữ, không đứng đầu câu."},
+      {"t": "trans", "vi": "Đi du lịch không chỉ có thể thư giãn mà còn học được nhiều điều.", "parts": ["旅行", "不只", "可以放松，", "还能", "学到很多东西。"], "extra": ["却能", "只是"], "why": "“Không chỉ… mà còn…” = 不只…，还…. 只是 (chỉ là) và 却 (lại) không ghép cặp với 不只."},
+      {"t": "trans", "vi": "Tôi đợi bạn hơn một tiếng đồng hồ rồi đấy.", "parts": ["我", "等你", "已经", "不止", "一个小时了。"], "alt": ["我已经等你不止一个小时了。"], "extra": ["多", "只有"], "why": "“Hơn + con số” = 不止 + số lượng; 不止 đứng ngay trước 一个小时."}
+    ]
+  },
+  {
+    "id": "n-v-bude",
+    "level": 5,
+    "cat": "Khác",
+    "title": "舍不得 / 恨不得 / 巴不得 / 免不了 / 少不了",
+    "pattern": "舍不得 + V/N (không nỡ) · 恨不得 + V (chỉ hận không thể, mong đến mức muốn ngay) · 巴不得 + V/mệnh đề (mong mỏi) · 免不了 + V (khó tránh khỏi) · 少不了 + N/V (không thể thiếu, chắc chắn có)",
+    "explain": "Đây là những cụm cố định dạng “V + 不得/不了”, phải học nghĩa cả cụm. 舍不得: không nỡ (bỏ, tiêu, rời xa), đứng một mình được (我真舍不得). 恨不得: mong mãnh liệt đến mức “chỉ hận không thể”, thường là điều không làm được ngay, nói cường điệu (恨不得马上飞回家); không đứng một mình. 巴不得: rất mong, mong mãi một việc có thể xảy ra (巴不得早点儿放假). 免不了: khó tránh khỏi, thường là điều không mong muốn (免不了出错). 少不了: không thể thiếu (过年少不了饺子) hoặc chắc chắn sẽ có.",
+    "points": [
+      "舍不得 = không nỡ; 舍不得 + V/N, có thể đứng một mình.",
+      "恨不得 = mong đến mức muốn làm ngay (cường điệu), luôn có động từ theo sau.",
+      "巴不得 = mong mỏi điều có thể xảy ra.",
+      "免不了 + V: khó tránh (thường là chuyện không hay).",
+      "少不了 + N/V: không thể thiếu, chắc chắn có."
+    ],
+    "mistakes": [
+      {"wrong": "毕业了，要离开同学们，我真恨不得。", "right": "毕业了，要离开同学们，我真舍不得。", "why": "“Không nỡ” là 舍不得 (đứng một mình được); 恨不得 phải có động từ theo sau và có nghĩa “mong muốn”."},
+      {"wrong": "他很节约，恨不得买新衣服。", "right": "他很节约，舍不得买新衣服。", "why": "Tiết kiệm nên “không nỡ mua” → 舍不得; 恨不得 là “rất muốn”, ngược nghĩa."}
+    ],
+    "examples": [
+      {"zh": "这只小狗太可爱了，我舍不得把它送人。", "vi": "Con chó nhỏ này đáng yêu quá, tôi không nỡ đem cho người khác."},
+      {"zh": "考完试，大家都恨不得睡上三天三夜。", "vi": "Thi xong, ai cũng chỉ mong được ngủ ba ngày ba đêm."},
+      {"zh": "刚学开车，免不了有点儿紧张。", "vi": "Mới học lái xe, khó tránh khỏi hơi căng thẳng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件衣服是奶奶送给我的，我一直＿＿穿。", "opts": ["舍不得", "恨不得", "巴不得", "免不了"], "a": 0, "vi": "Chiếc áo này là bà tặng tôi, tôi vẫn luôn không nỡ mặc.", "why": "Quý món đồ nên không nỡ dùng → 舍不得. 恨不得/巴不得 là “rất mong”, ngược nghĩa."},
+      {"t": "choose", "q": "听说妈妈病了，他＿＿马上飞回家。", "opts": ["恨不得", "舍不得", "免不了", "少不了"], "a": 0, "vi": "Nghe tin mẹ ốm, anh ấy chỉ hận không thể bay ngay về nhà.", "why": "Mong mãnh liệt một việc không làm được ngay (bay về tức khắc), nói cường điệu → 恨不得."},
+      {"t": "choose", "q": "第一次做这种工作，＿＿会出一些错，别太担心。", "opts": ["免不了", "舍不得", "恨不得", "巴不得"], "a": 0, "vi": "Lần đầu làm công việc này, khó tránh khỏi mắc vài lỗi, đừng lo quá.", "why": "Điều không mong muốn nhưng khó tránh → 免不了. 巴不得 là “rất mong”, không ai mong mắc lỗi."},
+      {"t": "choose", "q": "中国人过春节，＿＿饺子和鞭炮。", "opts": ["少不了", "免不了", "舍不得", "巴不得"], "a": 0, "vi": "Người Trung Quốc ăn Tết thì không thể thiếu sủi cảo và pháo.", "why": "“Không thể thiếu” + danh từ → 少不了. 免不了 dùng cho việc khó tránh (thường không hay), theo sau là động từ."},
+      {"t": "order", "parts": ["孩子们", "巴不得", "天天", "都放假，", "这样就不用上学了。"], "vi": "Bọn trẻ chỉ mong ngày nào cũng được nghỉ, như vậy khỏi phải đi học.", "why": "巴不得 + mệnh đề điều mong muốn (天天都放假); vế sau giải thích lý do."},
+      {"t": "order", "parts": ["她", "舍不得", "离开", "生活了", "二十年的", "小镇。"], "vi": "Cô ấy không nỡ rời xa thị trấn nhỏ đã sống hai mươi năm.", "why": "舍不得 + động từ (离开) + tân ngữ; định ngữ 生活了二十年的 đứng trước 小镇."},
+      {"t": "pos", "q": "{A}看到那么多好吃的，小狐狸{B}把{C}所有的蛋糕{D}一口吃完。", "word": "恨不得", "a": 1, "vi": "Thấy nhiều đồ ngon như vậy, chú cáo nhỏ chỉ hận không thể ăn hết sạch chỗ bánh trong một miếng.", "why": "恨不得 đứng sau chủ ngữ, trước cả cụm 把 + tân ngữ + động từ (điều mong muốn cường điệu)."},
+      {"t": "pos", "q": "两个人一起{A}生活，{B}会{C}有{D}一些矛盾。", "word": "免不了", "a": 1, "vi": "Hai người sống chung, khó tránh khỏi có vài mâu thuẫn.", "why": "免不了 đứng trước 会 + động từ: 免不了会有…; không chen giữa 会 và 有."},
+      {"t": "error", "opts": ["要离开家乡了，我真恨不得。", "他舍不得扔掉旧衣服。", "生活中免不了遇到困难。", "我恨不得马上告诉大家这个好消息。"], "a": 0, "fix": "要离开家乡了，我真舍不得。", "vi": "Sắp rời quê rồi, tôi thật không nỡ.", "why": "Cảm giác “không nỡ” → 舍不得 (đứng một mình được). 恨不得 phải có động từ theo sau."},
+      {"t": "error", "opts": ["她巴不得马上放假。", "第一次上台，免不了有点儿紧张。", "他恨不得花钱，所以存了很多钱。", "这顿饭少不了一瓶好酒。"], "a": 2, "fix": "他舍不得花钱，所以存了很多钱。", "vi": "Anh ấy không nỡ tiêu tiền nên để dành được nhiều tiền.", "why": "Để dành được nhiều tiền vì “không nỡ tiêu” → 舍不得. 恨不得花钱 là “rất muốn tiêu tiền”, mâu thuẫn với vế sau."},
+      {"t": "trans", "vi": "Em trai tôi chỉ mong ngày mai trời mưa, như vậy sẽ không phải đi học.", "parts": ["我弟弟", "巴不得", "明天下雨，", "这样就", "不用上学了。"], "extra": ["舍不得", "免不了"], "why": "Mong một việc có thể xảy ra → 巴不得. 舍不得 (không nỡ) và 免不了 (khó tránh) sai nghĩa."},
+      {"t": "trans", "vi": "Thường xuyên đi công tác thì khó tránh khỏi cảm thấy mệt.", "parts": ["经常", "出差的话，", "免不了", "会觉得", "很累。"], "extra": ["舍不得", "巴不得"], "why": "Điều không mong muốn nhưng khó tránh → 免不了. 巴不得 là “rất mong”, không ai mong bị mệt."}
+    ]
+  }
+]

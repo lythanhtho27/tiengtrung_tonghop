@@ -1,0 +1,150 @@
+[
+  {
+    "id": "n-fanshi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Hễ là… đều: 凡是…都",
+    "pattern": "凡是 + danh ngữ/cụm có 的，(S) + 都 + … · 凡是 + phạm vi，S + 都 + V",
+    "explain": "凡是 nghĩa là “hễ là, phàm là, tất cả những gì/ai…”, dùng để khoanh một phạm vi rồi khẳng định mọi thứ trong phạm vi đó đều như nhau. 凡是 đứng ĐẦU câu, trước cụm danh từ (thường có 的: 凡是去过的人, 凡是他写的书), và vế sau bắt buộc có 都 (đứng sau chủ ngữ nếu có). Người Việt hay quên 都 vì tiếng Việt “ai đã đến đây cũng thích” không cần từ này, hoặc đặt 凡是 vào giữa câu sau chủ đề. Văn viết có thể nói tắt là 凡.",
+    "points": [
+      "凡是 đứng đầu câu, trước cụm danh từ chỉ phạm vi.",
+      "Vế sau phải có 都: 凡是…，(S) 都….",
+      "Phạm vi thường là cụm có 的: 凡是看过的人, 凡是有用的东西.",
+      "Không đặt 凡是 sau chủ đề hoặc ngay trước 都."
+    ],
+    "mistakes": [
+      {"wrong": "凡是来参加晚会的人，可以免费吃饭。", "right": "凡是来参加晚会的人，都可以免费吃饭。", "why": "凡是 luôn đi với 都 ở vế sau."},
+      {"wrong": "他的朋友，凡是都很热情。", "right": "凡是他的朋友，都很热情。", "why": "凡是 đứng trước cụm danh từ chỉ phạm vi, không đứng ngay trước 都."}
+    ],
+    "examples": [
+      {"zh": "凡是认识她的人，都说她很善良。", "vi": "Hễ ai quen cô ấy đều nói cô ấy rất tốt bụng."},
+      {"zh": "凡是不懂的地方，你都可以问我。", "vi": "Hễ chỗ nào không hiểu, bạn đều có thể hỏi tôi."},
+      {"zh": "凡是年满十八岁的人，都可以考驾照。", "vi": "Hễ ai đủ mười tám tuổi đều có thể thi bằng lái xe."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "凡是参加比赛的同学，＿＿可以得到一份礼物。", "opts": ["都", "就", "才", "却"], "a": 0, "vi": "Hễ học sinh nào tham gia cuộc thi đều có thể nhận được một món quà.", "why": "凡是 luôn đi với 都 ở vế sau, khẳng định mọi người trong phạm vi đều như nhau."},
+      {"t": "choose", "q": "＿＿去过那家餐厅的人，都说那里的菜很好吃。", "opts": ["凡是", "因为", "虽然", "如果"], "a": 0, "vi": "Hễ ai đã đến nhà hàng đó đều nói món ở đó rất ngon.", "why": "Khoanh phạm vi (người đã đến nhà hàng) + 都 → 凡是. 因为/虽然/如果 đứng trước mệnh đề, không đứng trước cụm danh từ có 的 như vậy."},
+      {"t": "choose", "q": "凡是她喜欢的东西，她＿＿想办法买到。", "opts": ["都会", "才会", "又会", "却会"], "a": 0, "vi": "Hễ thứ gì cô ấy thích, cô ấy đều sẽ tìm cách mua bằng được.", "why": "Vế sau của 凡是 dùng 都, đặt sau chủ ngữ 她: 她都会…."},
+      {"t": "choose", "q": "＿＿和这件事有关的材料，＿＿要交给警察。", "opts": ["凡是…都", "只有…才", "虽然…但", "即使…也"], "a": 0, "vi": "Hễ tài liệu nào liên quan đến việc này đều phải giao cho cảnh sát.", "why": "Tất cả tài liệu trong phạm vi “liên quan đến việc này” → 凡是…都. 只有…才 nói điều kiện duy nhất, sai nghĩa."},
+      {"t": "order", "parts": ["凡是", "看过", "这部电影的人", "都", "被感动了。"], "vi": "Hễ ai đã xem bộ phim này đều cảm động.", "why": "凡是 + cụm danh từ (看过这部电影的人) + 都 + vị ngữ."},
+      {"t": "order", "parts": ["凡是", "对身体", "有好处的", "运动，", "爷爷都愿意试试。"], "vi": "Hễ môn thể thao nào có lợi cho sức khỏe, ông nội đều sẵn lòng thử.", "why": "凡是 + định ngữ (对身体有好处的) + 运动; vế sau chủ ngữ 爷爷 + 都."},
+      {"t": "pos", "q": "{A}来过这个小镇的游客{B}，{C}都{D}说这里很美。", "word": "凡是", "a": 0, "vi": "Hễ du khách nào đã đến thị trấn nhỏ này đều nói nơi đây rất đẹp.", "why": "凡是 đứng đầu câu, trước cụm danh từ chỉ phạm vi (来过这个小镇的游客)."},
+      {"t": "pos", "q": "凡是{A}老师{B}布置的作业，他{C}认真{D}完成。", "word": "都", "a": 2, "vi": "Hễ bài tập nào thầy giao, cậu ấy đều hoàn thành nghiêm túc.", "why": "都 đứng sau chủ ngữ 他 của vế sau, trước trạng ngữ 认真."},
+      {"t": "error", "opts": ["凡是去过西安的人，都说那里的美食很多。", "凡是他写的书，我都看过。", "凡是参加会议的人，要准时到。", "凡是小猫喜欢的玩具，它都不让别人碰。"], "a": 2, "fix": "凡是参加会议的人，都要准时到。", "vi": "Hễ ai tham dự hội nghị đều phải đến đúng giờ.", "why": "Vế sau của 凡是 bắt buộc có 都."},
+      {"t": "error", "opts": ["凡是答对的同学，都能得到一本书。", "这家店的东西，凡是都很便宜。", "凡是认识他的人，都觉得他很幽默。", "凡是重要的事，他都写在本子上。"], "a": 1, "fix": "凡是这家店的东西，都很便宜。", "vi": "Hễ đồ của cửa hàng này đều rất rẻ.", "why": "凡是 phải đứng trước cụm danh từ chỉ phạm vi, không đứng ngay trước 都."},
+      {"t": "trans", "vi": "Hễ ai từng giúp đỡ tôi, tôi đều sẽ không quên.", "parts": ["凡是", "帮助过", "我的人，", "我都", "不会忘记。"], "extra": ["只有", "我就"], "why": "“Hễ ai… đều…” = 凡是…，S + 都…. 只有…才 nói điều kiện duy nhất; 就 không đi với 凡是."},
+      {"t": "trans", "vi": "Hễ là sách liên quan đến lịch sử, anh ấy đều thích đọc.", "parts": ["凡是", "和历史", "有关的书，", "他", "都喜欢看。"], "extra": ["每", "他才"], "why": "凡是 + cụm danh từ có 的 + chủ ngữ + 都. 每 không đứng trước cụm “和…有关的书” như vậy; 才 sai cặp."}
+    ]
+  },
+  {
+    "id": "n-yaobu",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Hay là… 要不 / Hoặc là… hoặc là… 要不…要不…",
+    "pattern": "(Tình huống)，要不 + (S) + V + 吧？ (hay là…, đề nghị) · S + 要不 + V1，要不 + V2 (hoặc là… hoặc là…)",
+    "explain": "要不 có hai cách dùng hay gặp trong khẩu ngữ. (1) Đứng đầu vế để đưa ra một đề nghị nhẹ nhàng, giống tiếng Việt “hay là…”: 下雨了，要不我们打车吧？ cuối câu hay có 吧. (2) 要不…要不… nghĩa là “hoặc là… hoặc là…”, giống 要么…要么…, liệt kê hai khả năng; hai 要不 phải đi thành cặp, không ghép với 或者. Đừng nhầm 要不 (hay là) với 要是 (nếu): 要是 cần vế kết quả, không dùng để đề nghị. Ngoài ra 要不 còn có nghĩa “nếu không thì” (= 要不然, 否则).",
+    "points": [
+      "Đề nghị: 要不 + (S) + V + 吧 = “hay là… nhé”.",
+      "要不 đề nghị thường đứng đầu vế, sau khi nêu tình huống.",
+      "要不…要不… = 要么…要么…, phải đi thành cặp.",
+      "Không dùng 要是 (nếu) để đề nghị."
+    ],
+    "mistakes": [
+      {"wrong": "太累了，要是我们休息一下吧。", "right": "太累了，要不我们休息一下吧。", "why": "Đề nghị “hay là…” dùng 要不; 要是 là “nếu”, cần có vế kết quả."},
+      {"wrong": "晚饭他要不吃面条，或者吃米饭。", "right": "晚饭他要不吃面条，要不吃米饭。", "why": "要不…要不… đi thành cặp, không ghép với 或者."}
+    ],
+    "examples": [
+      {"zh": "电影票卖完了，要不我们去逛街吧。", "vi": "Vé xem phim bán hết rồi, hay là chúng ta đi dạo phố nhé."},
+      {"zh": "他下班后要不去健身，要不去游泳。", "vi": "Sau giờ làm anh ấy hoặc là đi tập gym, hoặc là đi bơi."},
+      {"zh": "你快点儿走吧，要不就赶不上车了。", "vi": "Bạn đi nhanh lên, nếu không thì không kịp xe đâu."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "外面下雨了，＿＿我们打车去吧？", "opts": ["要不", "要是", "可是", "因为"], "a": 0, "vi": "Bên ngoài mưa rồi, hay là chúng ta bắt taxi đi nhé?", "why": "Đưa ra đề nghị “hay là… nhé” → 要不…吧. 要是 là “nếu”, cần vế kết quả, không dùng để đề nghị."},
+      {"t": "choose", "q": "周末他＿＿去图书馆，要不去健身房，很少在家。", "opts": ["要不", "要是", "不但", "只要"], "a": 0, "vi": "Cuối tuần anh ấy hoặc là đến thư viện, hoặc là đến phòng gym, ít khi ở nhà.", "why": "Vế sau có 要不 → vế trước cũng là 要不: 要不…要不… = hoặc là… hoặc là…."},
+      {"t": "choose", "q": "小王：我今天太累了，不想做饭。小李：＿＿我们叫外卖吧？", "opts": ["要不", "不过", "而且", "于是"], "a": 0, "vi": "Tiểu Vương: Hôm nay mình mệt quá, không muốn nấu cơm. Tiểu Lý: Hay là mình gọi đồ ăn ngoài nhé?", "why": "Đáp lại bằng một đề nghị → 要不…吧. 不过 (nhưng), 而且 (hơn nữa), 于是 (thế là) không dùng để đề nghị."},
+      {"t": "choose", "q": "你＿＿今天来，＿＿明天来，后天我就出差了。", "opts": ["要不…要不", "还是…还是", "又…又", "一边…一边"], "a": 0, "vi": "Bạn hoặc là đến hôm nay, hoặc là đến ngày mai, ngày kia tôi đi công tác rồi.", "why": "Chỉ có hai khả năng để chọn → 要不…要不…. 还是…还是 không dùng trong câu kể; 又…又 là “vừa… vừa”."},
+      {"t": "order", "parts": ["时间", "不早了，", "要不", "我们", "先回去吧？"], "vi": "Muộn rồi, hay là chúng ta về trước nhé?", "why": "Nêu tình huống trước (时间不早了), rồi 要不 đứng đầu vế đề nghị, trước chủ ngữ 我们."},
+      {"t": "order", "parts": ["他每天晚饭后", "要不散步，", "要不", "看一会儿书。"], "vi": "Mỗi ngày sau bữa tối, anh ấy hoặc là đi dạo, hoặc là đọc sách một lúc.", "why": "要不 + V1，要不 + V2: mỗi 要不 đứng trước một lựa chọn."},
+      {"t": "pos", "q": "这个问题太难了，{A}去{B}问问{C}老师{D}吧？", "word": "要不", "a": 0, "vi": "Câu hỏi này khó quá, hay là đi hỏi thầy giáo nhé?", "why": "要不 (hay là) đứng đầu vế đề nghị, trước động từ 去."},
+      {"t": "pos", "q": "周末我要不在家睡觉，{A}去{B}爬山{C}，很少{D}出远门。", "word": "要不", "a": 0, "vi": "Cuối tuần tôi hoặc là ở nhà ngủ, hoặc là đi leo núi, ít khi đi xa.", "why": "要不…要不… đi thành cặp: 要不 thứ hai đứng trước lựa chọn thứ hai (去爬山)."},
+      {"t": "error", "opts": ["太晚了，要不你今天住我家吧。", "要是我们去看电影吧。", "他要不在办公室，要不在会议室。", "饭菜凉了，要不热一下再吃？"], "a": 1, "fix": "要不我们去看电影吧。", "vi": "Hay là chúng ta đi xem phim nhé.", "why": "Đề nghị “hay là… nhé” dùng 要不; 要是 (nếu) cần vế kết quả."},
+      {"t": "error", "opts": ["你要不坐地铁，要不打车，开车肯定会堵。", "他周末要不看电影，或者去逛街。", "要不我们明天再讨论吧。", "这么晚了，要不别回去了。"], "a": 1, "fix": "他周末要不看电影，要不去逛街。", "vi": "Cuối tuần anh ấy hoặc là xem phim, hoặc là đi dạo phố.", "why": "要不…要不… phải đi thành cặp; không ghép 要不 với 或者."},
+      {"t": "trans", "vi": "Hay là chúng ta đi tàu cao tốc nhé, nhanh hơn xe khách nhiều.", "parts": ["要不", "我们", "坐高铁吧，", "比坐大巴", "快多了。"], "extra": ["要是", "很快多了。"], "why": "“Hay là… nhé” = 要不…吧. Câu so sánh 比 không dùng 很: 快多了."},
+      {"t": "trans", "vi": "Tối nay hoặc là cậu nấu cơm, hoặc là tớ nấu, đừng gọi đồ ăn ngoài nữa.", "parts": ["今晚", "要不你做饭，", "要不", "我做，", "别再叫外卖了。"], "alt": ["要不你做饭，要不我做，今晚别再叫外卖了。"], "extra": ["还是", "或者是"], "why": "“Hoặc là… hoặc là…” = 要不…要不…, hai 要不 đi thành cặp, không ghép với 或者/还是."}
+    ]
+  },
+  {
+    "id": "n-yaoshi-haole",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu ước: 要是…就好了 / 如果…该多好啊 / 早知道…就…",
+    "pattern": "要是 + điều ước + 就好了 · 如果 + điều ước，该多好啊 · 早知道 + sự thật (biết muộn)，(S) + 就 + V/不 V + 了",
+    "explain": "Ba mẫu câu dùng để nói ước muốn, tiếc nuối. 要是…就好了: “giá mà… thì tốt biết mấy”, điều ước thường trái với hiện tại hoặc khó xảy ra; 就好了 đứng cuối câu, không thiếu 就. 如果…，该多好啊: nghĩa giống, giọng cảm thán mạnh hơn (该 = thì sẽ). 早知道…，就…了: “biết trước… thì đã…”, nói về việc ĐÃ xảy ra mà mình hối tiếc; vế sau bắt buộc có 就, cuối câu thường có 了 (早知道会下雨，我就带伞了 = thực tế tôi không mang ô).",
+    "points": [
+      "要是/如果 + điều ước + 就好了 (cuối câu).",
+      "如果…，该多好啊！: ước ao, giọng cảm thán.",
+      "早知道…，S + 就 + V + 了: hối tiếc chuyện đã qua; vế sau đã KHÔNG xảy ra thật.",
+      "Vế sau 早知道 không thiếu 就: 我就不来了."
+    ],
+    "mistakes": [
+      {"wrong": "要是我会开车好了。", "right": "要是我会开车就好了。", "why": "Mẫu câu ước là 要是…就好了, không bỏ 就."},
+      {"wrong": "早知道这么远，我不走路来了。", "right": "早知道这么远，我就不走路来了。", "why": "Vế sau của 早知道 phải có 就: 就 + 不 + V + 了."}
+    ],
+    "examples": [
+      {"zh": "要是现在是暑假就好了！", "vi": "Giá mà bây giờ là kỳ nghỉ hè thì tốt biết mấy!"},
+      {"zh": "如果爸爸也能来，该多好啊！", "vi": "Nếu bố cũng đến được thì hay biết mấy!"},
+      {"zh": "早知道会下雨，我就带伞了。", "vi": "Biết trước trời mưa thì tôi đã mang ô rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "要是我会说法语＿＿！", "opts": ["就好了", "就好的", "太好", "多好了"], "a": 0, "vi": "Giá mà tôi biết nói tiếng Pháp thì tốt biết mấy!", "why": "Câu ước: 要是…就好了, 就好了 đứng cuối câu. “就好的”, “太好”, “多好了” đều không phải cách nói đúng."},
+      {"t": "choose", "q": "如果明天不用上班，＿＿啊！", "opts": ["该多好", "就多好", "很好", "太好的"], "a": 0, "vi": "Nếu ngày mai không phải đi làm thì hay biết mấy!", "why": "Mẫu cảm thán ước ao: 如果…，该多好啊！ Không nói 就多好啊 hay 太好的啊."},
+      {"t": "choose", "q": "＿＿今天会下雪，我就多穿点儿衣服了。", "opts": ["早知道", "虽然", "即使", "不管"], "a": 0, "vi": "Biết trước hôm nay có tuyết thì tôi đã mặc thêm áo rồi.", "why": "Hối tiếc chuyện đã qua, vế sau 就…了 → 早知道. 虽然/即使/不管 không đi với 就…了 kiểu này."},
+      {"t": "choose", "q": "早知道这部电影这么无聊，我＿＿来看了。", "opts": ["就不", "才不", "还不", "也不"], "a": 0, "vi": "Biết trước bộ phim này chán như vậy thì tôi đã không đến xem.", "why": "Vế sau của 早知道 dùng 就; phủ định là 就不 + V + 了."},
+      {"t": "order", "parts": ["要是", "我", "也有", "一个这样的", "哥哥", "就好了！"], "alt": ["我要是也有一个这样的哥哥就好了！"], "vi": "Giá mà tôi cũng có một người anh như thế thì tốt biết mấy!", "why": "要是 + điều ước + 就好了; 要是 đứng đầu câu hoặc sau chủ ngữ 我."},
+      {"t": "order", "parts": ["早知道", "路上", "这么堵，", "我们", "就坐地铁了。"], "vi": "Biết trước đường tắc thế này thì chúng ta đã đi tàu điện ngầm rồi.", "why": "早知道 + sự thật biết muộn，S + 就 + V + 了 (thực tế đã không đi tàu điện)."},
+      {"t": "pos", "q": "要是{A}每天{B}都能{C}睡到自然醒{D}！", "word": "就好了", "a": 3, "vi": "Giá mà ngày nào cũng được ngủ đến khi tự tỉnh thì tốt biết mấy!", "why": "就好了 đứng ở cuối câu ước, sau toàn bộ điều ước."},
+      {"t": "pos", "q": "早知道{A}你也{B}去，{C}我{D}跟你一起走了。", "word": "就", "a": 3, "vi": "Biết trước bạn cũng đi thì tôi đã đi cùng bạn rồi.", "why": "就 là phó từ, đứng sau chủ ngữ 我, trước động từ của vế kết quả."},
+      {"t": "error", "opts": ["要是你在这儿就好了。", "如果能去海边度假，该多好啊！", "要是我有一只小狗好了。", "早知道你喜欢吃鱼，我就多买点儿了。"], "a": 2, "fix": "要是我有一只小狗就好了。", "vi": "Giá mà tôi có một chú chó nhỏ thì tốt biết mấy.", "why": "Câu ước 要是…就好了 không bỏ 就."},
+      {"t": "error", "opts": ["早知道考试这么简单，我就不紧张了。", "早知道他不来，我不等他了。", "要是能早点儿下班就好了。", "如果你能来参加我的生日会，该多好啊！"], "a": 1, "fix": "早知道他不来，我就不等他了。", "vi": "Biết trước anh ấy không đến thì tôi đã không đợi anh ấy.", "why": "Vế sau của 早知道 phải có 就: 我就不等他了."},
+      {"t": "trans", "vi": "Nếu ngày nào cũng là cuối tuần thì hay biết mấy!", "parts": ["如果", "每天", "都是", "周末，", "该多好啊！"], "extra": ["很好啊！", "应该多好！"], "why": "Ước ao giọng cảm thán: 如果…，该多好啊！ Không dùng 很好 hay 应该."},
+      {"t": "trans", "vi": "Biết trước bạn đã về rồi thì tôi đã không gọi điện cho bạn.", "parts": ["早知道", "你", "已经回来了，", "我", "就不给你", "打电话了。"], "extra": ["虽然", "没给你"], "why": "Hối tiếc chuyện đã qua: 早知道…，S + 就不 + V + 了. 虽然 (tuy) sai nghĩa."}
+    ]
+  },
+  {
+    "id": "n-zaishuo",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "…再说 (để sau hãy tính) / 先…再说 / 再说 (vả lại)",
+    "pattern": "(Việc) + 等/以后… + 再说 (gác lại, tính sau) · (S) + 先 + V + 再说 (làm việc này trước đã, rồi tính) · Lý do 1，再说 + lý do 2 (vả lại)",
+    "explain": "再说 có hai nghĩa. (1) Đặt ở CUỐI câu: “để sau hãy tính, tính sau”. 这件事以后再说 = chuyện này để sau hẵng bàn; 先吃饭再说 = cứ ăn cơm đã rồi tính. Thời gian/điều kiện đứng TRƯỚC 再说, không đặt sau như tiếng Việt “tính sau”. (2) Đặt ở ĐẦU vế sau như liên từ: “vả lại, hơn nữa”, dùng để thêm một lý do: 太贵了，再说我也不需要. Lưu ý 先 trong 先…再说 là phó từ, đứng sau chủ ngữ.",
+    "points": [
+      "Cuối câu: (等…/以后) + 再说 = để sau hãy tính.",
+      "先 + V + 再说: làm việc trước mắt đã, chuyện khác tính sau.",
+      "Đầu vế sau: 再说 = vả lại (thêm lý do), giống 而且/况且.",
+      "Không nói 再说以后; thời gian đứng trước 再说."
+    ],
+    "mistakes": [
+      {"wrong": "买房子的事再说以后吧。", "right": "买房子的事以后再说吧。", "why": "Thời gian 以后 đứng trước 再说: 以后再说."},
+      {"wrong": "先你休息一下再说。", "right": "你先休息一下再说。", "why": "先 là phó từ, đứng sau chủ ngữ 你."}
+    ],
+    "examples": [
+      {"zh": "这个问题我们下次开会再说吧。", "vi": "Vấn đề này để lần họp sau chúng ta bàn tiếp nhé."},
+      {"zh": "先别着急，把情况了解清楚再说。", "vi": "Đừng vội, cứ tìm hiểu rõ tình hình đã rồi tính."},
+      {"zh": "我不想去，外面太冷了，再说我还有作业没写完。", "vi": "Tôi không muốn đi, bên ngoài lạnh quá, vả lại tôi còn bài tập chưa làm xong."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件事现在没法决定，等老板回来＿＿吧。", "opts": ["再说", "才说", "又说", "还说"], "a": 0, "vi": "Việc này bây giờ chưa quyết được, đợi sếp về rồi hãy tính.", "why": "等… + 再说 ở cuối câu = để đến lúc đó hãy tính. 又说/还说 là “lại nói/còn nói”, sai nghĩa."},
+      {"t": "choose", "q": "我不想去那家店，太远了，＿＿那里的菜也不好吃。", "opts": ["再说", "所以", "然后", "于是"], "a": 0, "vi": "Tôi không muốn đến quán đó, xa quá, vả lại đồ ăn ở đó cũng không ngon.", "why": "Thêm một lý do nữa → 再说 (vả lại) ở đầu vế sau. 所以/于是 chỉ kết quả, 然后 chỉ trình tự."},
+      {"t": "choose", "q": "别着急，先把饭吃了＿＿。", "opts": ["再说", "就说", "又说", "才说"], "a": 0, "vi": "Đừng vội, cứ ăn cơm đã rồi tính.", "why": "先 + V + 再说: làm việc trước mắt đã, chuyện khác tính sau."},
+      {"t": "choose", "q": "小熊：这个周末去爬山吧？小兔：天气预报说周末有雨，＿＿下周＿＿吧。", "opts": ["等…再说", "虽然…但是", "因为…所以", "一…就"], "a": 0, "vi": "Gấu nhỏ: Cuối tuần này đi leo núi nhé? Thỏ nhỏ: Dự báo thời tiết nói cuối tuần có mưa, đợi tuần sau rồi tính nhé.", "why": "Gác việc lại đến một thời điểm sau → 等 + thời gian + 再说."},
+      {"t": "order", "parts": ["这个问题", "我们", "明天", "开会的时候", "再说吧。"], "alt": ["这个问题明天开会的时候我们再说吧。"], "vi": "Vấn đề này để mai họp chúng ta bàn sau nhé.", "why": "Thời gian (明天开会的时候) đứng trước 再说; 再说 ở cuối câu."},
+      {"t": "order", "parts": ["你", "先", "去医院", "看看病", "再说。"], "vi": "Bạn cứ đi bệnh viện khám bệnh đã rồi tính.", "why": "S + 先 + V + 再说: 先 đứng sau chủ ngữ 你, 再说 ở cuối câu."},
+      {"t": "pos", "q": "{A}我不想买这件衣服，太贵了，{B}我{C}已经有{D}很多件了。", "word": "再说", "a": 1, "vi": "Tôi không muốn mua chiếc áo này, đắt quá, vả lại tôi đã có rất nhiều cái rồi.", "why": "再说 (vả lại) đứng đầu vế bổ sung lý do, trước chủ ngữ 我."},
+      {"t": "pos", "q": "{A}别管那么多了，{B}先{C}把病治好{D}。", "word": "再说", "a": 3, "vi": "Đừng lo nhiều thế, cứ chữa khỏi bệnh đã rồi tính.", "why": "先 + V + 再说: 再说 đứng cuối câu, sau việc cần làm trước."},
+      {"t": "error", "opts": ["工作的事等你毕业了再说。", "这件事再说以后吧。", "先找个地方住下来再说。", "这里离公司太远，再说房租也贵。"], "a": 1, "fix": "这件事以后再说吧。", "vi": "Chuyện này để sau hãy tính nhé.", "why": "Thời gian đứng trước 再说: 以后再说, không nói 再说以后."},
+      {"t": "error", "opts": ["先你冷静一下再说。", "等天晴了再说吧。", "我没时间，再说我对这个也不感兴趣。", "先把手续办好再说。"], "a": 0, "fix": "你先冷静一下再说。", "vi": "Bạn cứ bình tĩnh lại đã rồi tính.", "why": "先 là phó từ, phải đứng sau chủ ngữ 你."},
+      {"t": "trans", "vi": "Chuyện kết hôn để sau hãy tính, bây giờ tôi muốn tập trung làm việc.", "parts": ["结婚的事", "以后再说，", "现在我想", "专心工作。"], "extra": ["再说以后，", "才说"], "why": "“Để sau hãy tính” = 以后再说; thời gian đứng trước 再说."},
+      {"t": "trans", "vi": "Đi bộ đến đó tốn thời gian quá, vả lại trời cũng sắp mưa rồi, bắt taxi thôi.", "parts": ["走过去", "太花时间了，", "再说", "天也快下雨了，", "打车吧。"], "extra": ["然后", "以后再说"], "why": "“Vả lại” thêm lý do → 再说 ở đầu vế. 然后 chỉ trình tự thời gian, sai nghĩa."}
+    ]
+  }
+]

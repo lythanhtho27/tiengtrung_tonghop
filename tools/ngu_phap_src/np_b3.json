@@ -14,26 +14,234 @@
       "对…来说 / 对于…来说 = đối với … mà nói."
     ],
     "mistakes": [
-      {"wrong": "我很感兴趣中国文化。", "right": "我对中国文化很感兴趣。", "why": "Tiếng Việt \"tôi rất hứng thú với văn hóa Trung Quốc\"; tiếng Trung phải đưa 对 + đối tượng lên trước 感兴趣."},
-      {"wrong": "我关于这个问题有一个想法。", "right": "关于这个问题，我有一个想法。", "why": "Cụm 关于 không đứng sau chủ ngữ; đưa lên đầu câu (hoặc dùng 我对这个问题…)."},
-      {"wrong": "他对于我笑了笑。", "right": "他对我笑了笑。", "why": "Hành động hướng thẳng tới người chỉ dùng 对, không dùng 对于."}
+      {
+        "wrong": "我很感兴趣中国文化。",
+        "right": "我对中国文化很感兴趣。",
+        "why": "Tiếng Việt \"tôi rất hứng thú với văn hóa Trung Quốc\"; tiếng Trung phải đưa 对 + đối tượng lên trước 感兴趣."
+      },
+      {
+        "wrong": "我关于这个问题有一个想法。",
+        "right": "关于这个问题，我有一个想法。",
+        "why": "Cụm 关于 không đứng sau chủ ngữ; đưa lên đầu câu (hoặc dùng 我对这个问题…)."
+      },
+      {
+        "wrong": "他对于我笑了笑。",
+        "right": "他对我笑了笑。",
+        "why": "Hành động hướng thẳng tới người chỉ dùng 对, không dùng 对于."
+      }
     ],
     "examples": [
-      {"zh": "她对每个顾客都很热情。", "vi": "Cô ấy nhiệt tình với mọi khách hàng."},
-      {"zh": "对于这个计划，大家的意见不一样。", "vi": "Đối với kế hoạch này, ý kiến mọi người không giống nhau."},
-      {"zh": "关于明天的考试，老师说了几点要求。", "vi": "Về bài thi ngày mai, thầy giáo đã nói vài yêu cầu."}
+      {
+        "zh": "她对每个顾客都很热情。",
+        "vi": "Cô ấy nhiệt tình với mọi khách hàng."
+      },
+      {
+        "zh": "对于这个计划，大家的意见不一样。",
+        "vi": "Đối với kế hoạch này, ý kiến mọi người không giống nhau."
+      },
+      {
+        "zh": "关于明天的考试，老师说了几点要求。",
+        "vi": "Về bài thi ngày mai, thầy giáo đã nói vài yêu cầu."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我＿＿中国书法很感兴趣，想去报个班。", "opts": ["对", "关于", "向", "给"], "a": 0, "vi": "Tôi rất hứng thú với thư pháp Trung Quốc, muốn đi đăng ký một lớp.", "why": "对 + đối tượng + 感兴趣 là cụm cố định. 关于 không đứng sau chủ ngữ."},
-      {"t": "choose", "q": "他看见我，就＿＿我笑了笑。", "opts": ["对", "对于", "关于"], "a": 0, "vi": "Anh ấy thấy tôi liền cười với tôi.", "why": "Hành động (cười) hướng tới người → 对. 对于 chỉ dùng cho vấn đề, sự việc."},
-      {"t": "choose", "q": "我在图书馆借了一本＿＿中国历史的书。", "opts": ["对", "关于", "对于", "向"], "a": 1, "vi": "Tôi mượn ở thư viện một cuốn sách về lịch sử Trung Quốc.", "why": "\"Sách về …\" = 关于…的书; chỉ 关于 làm định ngữ chỉ nội dung như vậy."},
-      {"t": "choose", "q": "＿＿我来说，学汉语最难的是声调。", "opts": ["关于", "向", "对", "给"], "a": 2, "vi": "Đối với tôi mà nói, khó nhất khi học tiếng Trung là thanh điệu.", "why": "\"Đối với ai mà nói\" = 对…来说 (hoặc 对于…来说); không dùng 关于."},
-      {"t": "order", "parts": ["这家店的", "服务员", "对顾客", "非常", "热情。"], "vi": "Nhân viên phục vụ của quán này rất nhiệt tình với khách.", "why": "对 + đối tượng đứng trước phó từ mức độ và tính từ: 对顾客非常热情."},
-      {"t": "order", "parts": ["关于", "这次旅行的", "安排，", "我想", "听听大家的意见。"], "vi": "Về việc sắp xếp chuyến du lịch này, tôi muốn nghe ý kiến của mọi người.", "why": "Cụm 关于 + chủ đề đứng đầu câu, có dấu phẩy, rồi mới đến chủ ngữ 我."},
-      {"t": "pos", "q": "{A}我们{B}这个问题{C}还有{D}不同的看法。", "word": "对", "a": 1, "vi": "Chúng tôi vẫn còn có cách nhìn khác về vấn đề này.", "why": "对 + đối tượng đứng sau chủ ngữ, trước động từ: 我们对这个问题还有不同的看法."},
-      {"t": "pos", "q": "{A}他{B}写了{C}一篇{D}环境保护的文章。", "word": "关于", "a": 3, "vi": "Anh ấy viết một bài văn về bảo vệ môi trường.", "why": "关于…的 làm định ngữ, đứng sau số lượng từ (一篇), trước danh từ 文章."},
-      {"t": "error", "opts": ["我对足球不太感兴趣。", "我关于这件事没有意见。", "关于这件事，我们明天再说。", "她对我一直很好。"], "a": 1, "fix": "我对这件事没有意见。", "vi": "Tôi không có ý kiến gì về việc này.", "why": "关于 không đứng sau chủ ngữ; sau chủ ngữ dùng 对 (hoặc đưa 关于这件事 lên đầu câu)."},
-      {"t": "trans", "vi": "Cô giáo rất kiên nhẫn với học sinh.", "parts": ["老师", "对学生", "很有", "耐心。"], "extra": ["关于学生", "耐心对学生"], "why": "Thái độ với người → 对 + người, đặt trước 很有耐心, không đặt cuối câu như tiếng Việt \"với học sinh\"."}
+      {
+        "t": "choose",
+        "q": "我＿＿中国书法很感兴趣，想去报个班。",
+        "opts": [
+          "对",
+          "关于",
+          "向",
+          "给"
+        ],
+        "a": 0,
+        "vi": "Tôi rất hứng thú với thư pháp Trung Quốc, muốn đi đăng ký một lớp.",
+        "why": "对 + đối tượng + 感兴趣 là cụm cố định. 关于 không đứng sau chủ ngữ."
+      },
+      {
+        "t": "choose",
+        "q": "他看见我，就＿＿我笑了笑。",
+        "opts": [
+          "对",
+          "对于",
+          "关于"
+        ],
+        "a": 0,
+        "vi": "Anh ấy thấy tôi liền cười với tôi.",
+        "why": "Hành động (cười) hướng tới người → 对. 对于 chỉ dùng cho vấn đề, sự việc."
+      },
+      {
+        "t": "choose",
+        "q": "我在图书馆借了一本＿＿中国历史的书。",
+        "opts": [
+          "对",
+          "关于",
+          "对于",
+          "向"
+        ],
+        "a": 1,
+        "vi": "Tôi mượn ở thư viện một cuốn sách về lịch sử Trung Quốc.",
+        "why": "\"Sách về …\" = 关于…的书; chỉ 关于 làm định ngữ chỉ nội dung như vậy."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿我来说，学汉语最难的是声调。",
+        "opts": [
+          "关于",
+          "向",
+          "对",
+          "给"
+        ],
+        "a": 2,
+        "vi": "Đối với tôi mà nói, khó nhất khi học tiếng Trung là thanh điệu.",
+        "why": "\"Đối với ai mà nói\" = 对…来说 (hoặc 对于…来说); không dùng 关于."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "这家店的",
+          "服务员",
+          "对顾客",
+          "非常",
+          "热情。"
+        ],
+        "vi": "Nhân viên phục vụ của quán này rất nhiệt tình với khách.",
+        "why": "对 + đối tượng đứng trước phó từ mức độ và tính từ: 对顾客非常热情."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "关于",
+          "这次旅行的",
+          "安排，",
+          "我想",
+          "听听大家的意见。"
+        ],
+        "vi": "Về việc sắp xếp chuyến du lịch này, tôi muốn nghe ý kiến của mọi người.",
+        "why": "Cụm 关于 + chủ đề đứng đầu câu, có dấu phẩy, rồi mới đến chủ ngữ 我."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我们{B}这个问题{C}还有{D}不同的看法。",
+        "word": "对",
+        "a": 1,
+        "vi": "Chúng tôi vẫn còn có cách nhìn khác về vấn đề này.",
+        "why": "对 + đối tượng đứng sau chủ ngữ, trước động từ: 我们对这个问题还有不同的看法."
+      },
+      {
+        "t": "pos",
+        "q": "{A}他{B}写了{C}一篇{D}环境保护的文章。",
+        "word": "关于",
+        "a": 3,
+        "vi": "Anh ấy viết một bài văn về bảo vệ môi trường.",
+        "why": "关于…的 làm định ngữ, đứng sau số lượng từ (一篇), trước danh từ 文章."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我对足球不太感兴趣。",
+          "我关于这件事没有意见。",
+          "关于这件事，我们明天再说。",
+          "她对我一直很好。"
+        ],
+        "a": 1,
+        "fix": "我对这件事没有意见。",
+        "vi": "Tôi không có ý kiến gì về việc này.",
+        "why": "关于 không đứng sau chủ ngữ; sau chủ ngữ dùng 对 (hoặc đưa 关于这件事 lên đầu câu)."
+      },
+      {
+        "t": "trans",
+        "vi": "Cô giáo rất kiên nhẫn với học sinh.",
+        "parts": [
+          "老师",
+          "对学生",
+          "很有",
+          "耐心。"
+        ],
+        "extra": [
+          "关于学生",
+          "耐心对学生"
+        ],
+        "why": "Thái độ với người → 对 + người, đặt trước 很有耐心, không đặt cuối câu như tiếng Việt \"với học sinh\"."
+      },
+      {
+        "t": "choose",
+        "q": "他＿＿我的帮助表示感谢。",
+        "opts": [
+          "对",
+          "关于",
+          "给",
+          "向"
+        ],
+        "a": 0,
+        "vi": "Anh ấy bày tỏ lòng cảm ơn đối với sự giúp đỡ của tôi.",
+        "why": "对 + đối tượng + 表示感谢 (bày tỏ cảm ơn đối với…). 关于 chỉ chủ đề nội dung; 向 đi với người, không đi với \"sự giúp đỡ\"."
+      },
+      {
+        "t": "choose",
+        "q": "这种药＿＿感冒很有效果。",
+        "opts": [
+          "对",
+          "关于",
+          "给",
+          "向"
+        ],
+        "a": 0,
+        "vi": "Loại thuốc này rất hiệu quả đối với cảm cúm.",
+        "why": "对 + vật + tính từ/động từ: có tác dụng đối với. 关于 không đứng trong vị ngữ kiểu này."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "对",
+          "这里的",
+          "生活",
+          "已经",
+          "习惯了。"
+        ],
+        "alt": [
+          "我已经对这里的生活习惯了。"
+        ],
+        "vi": "Tôi đã quen với cuộc sống ở đây rồi.",
+        "why": "对 + đối tượng đứng trước động từ. Phó từ 已经 có thể đứng trước 对 hoặc trước 习惯."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这个{B}电影{C}孩子们来说{D}有点儿难懂。",
+        "word": "对",
+        "a": 2,
+        "vi": "Bộ phim này đối với trẻ con thì hơi khó hiểu.",
+        "why": "Cấu trúc 对 + người + 来说 = đối với ai mà nói. Không dùng 关于 trong cụm này."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "关于这件事，我不太清楚。",
+          "他对工作很认真。",
+          "这本书是对中国文化的。",
+          "对于这个问题，你怎么看？"
+        ],
+        "a": 2,
+        "fix": "这本书是关于中国文化的。",
+        "vi": "Cuốn sách này là về văn hóa Trung Quốc.",
+        "why": "Nói nội dung, chủ đề (sách về cái gì) → 关于. 对 chỉ đối tượng của thái độ, hành động."
+      },
+      {
+        "t": "trans",
+        "vi": "Hút thuốc có hại cho sức khỏe.",
+        "parts": [
+          "抽烟",
+          "对",
+          "身体",
+          "不好。"
+        ],
+        "extra": [
+          "关于",
+          "给"
+        ],
+        "why": "A + 对 + B + 不好 = A có hại cho B. Tiếng Việt nói \"cho\" nhưng tiếng Trung không dùng 给 ở đây."
+      }
     ]
   },
   {
@@ -51,26 +259,228 @@
       "Cụm giới từ đứng TRƯỚC động từ: 往前走, không nói 走往前."
     ],
     "mistakes": [
-      {"wrong": "你走往前，就能看到。", "right": "你往前走，就能看到。", "why": "Tiếng Việt \"đi về phía trước\", nhưng tiếng Trung đặt 往前 trước động từ 走."},
-      {"wrong": "我们应该往他学习。", "right": "我们应该向他学习。", "why": "往 chỉ đi với phương hướng, nơi chốn; với người và việc trừu tượng dùng 向."},
-      {"wrong": "我想朝你借一本书。", "right": "我想向你借一本书。", "why": "朝 chỉ hướng cơ thể; \"mượn ai\" là việc trừu tượng nên dùng 向 (hoặc 跟)."}
+      {
+        "wrong": "你走往前，就能看到。",
+        "right": "你往前走，就能看到。",
+        "why": "Tiếng Việt \"đi về phía trước\", nhưng tiếng Trung đặt 往前 trước động từ 走."
+      },
+      {
+        "wrong": "我们应该往他学习。",
+        "right": "我们应该向他学习。",
+        "why": "往 chỉ đi với phương hướng, nơi chốn; với người và việc trừu tượng dùng 向."
+      },
+      {
+        "wrong": "我想朝你借一本书。",
+        "right": "我想向你借一本书。",
+        "why": "朝 chỉ hướng cơ thể; \"mượn ai\" là việc trừu tượng nên dùng 向 (hoặc 跟)."
+      }
     ],
     "examples": [
-      {"zh": "一直往前走，就到地铁站了。", "vi": "Cứ đi thẳng về phía trước là đến ga tàu điện ngầm."},
-      {"zh": "我们要向他学习。", "vi": "Chúng ta phải học tập anh ấy."},
-      {"zh": "我家的窗户朝南，冬天很暖和。", "vi": "Cửa sổ nhà tôi hướng nam, mùa đông rất ấm."}
+      {
+        "zh": "一直往前走，就到地铁站了。",
+        "vi": "Cứ đi thẳng về phía trước là đến ga tàu điện ngầm."
+      },
+      {
+        "zh": "我们要向他学习。",
+        "vi": "Chúng ta phải học tập anh ấy."
+      },
+      {
+        "zh": "我家的窗户朝南，冬天很暖和。",
+        "vi": "Cửa sổ nhà tôi hướng nam, mùa đông rất ấm."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "他工作很认真，我们都应该＿＿他学习。", "opts": ["向", "往", "朝"], "a": 0, "vi": "Anh ấy làm việc rất chăm chỉ, chúng ta đều nên học tập anh ấy.", "why": "\"Học tập ai\" là việc trừu tượng hướng về người → chỉ dùng 向."},
-      {"t": "choose", "q": "这趟火车开＿＿上海，明天早上到。", "opts": ["朝", "往", "对", "给"], "a": 1, "vi": "Chuyến tàu này chạy đi Thượng Hải, sáng mai đến.", "why": "Đứng sau động từ chỉ nơi đến dùng 往 (开往、飞往); 朝 không đặt sau động từ."},
-      {"t": "choose", "q": "她站在门口，＿＿我挥了挥手。", "opts": ["往", "对于", "朝"], "a": 2, "vi": "Cô ấy đứng ở cửa vẫy tay với tôi.", "why": "Động tác cơ thể hướng về người → 朝 (hoặc 向); 往 không đi với người."},
-      {"t": "choose", "q": "我的词典忘带了，想＿＿你借一下。", "opts": ["向", "往", "朝", "对"], "a": 0, "vi": "Tôi quên mang từ điển, muốn mượn bạn một chút.", "why": "\"Mượn ai\" → 向 + người + 借. 往/朝 không dùng với việc trừu tượng như mượn."},
-      {"t": "order", "parts": ["出了地铁站", "一直", "往东", "走。"], "vi": "Ra khỏi ga tàu điện ngầm thì cứ đi thẳng về phía đông.", "why": "往 + phương hướng đứng trước động từ 走; 一直 đứng trước cụm giới từ."},
-      {"t": "order", "parts": ["我们", "向", "老师", "表示", "感谢。"], "vi": "Chúng tôi bày tỏ lòng biết ơn với thầy giáo.", "why": "向 + người + 表示感谢: việc trừu tượng hướng tới người dùng 向."},
-      {"t": "pos", "q": "{A}这条路{B}通{C}机场{D}。", "word": "往", "a": 2, "vi": "Con đường này dẫn tới sân bay.", "why": "通往 + nơi chốn: 往 đứng sau động từ 通, trước nơi đến."},
-      {"t": "pos", "q": "{A}我{B}要{C}他{D}道歉，是我错了。", "word": "向", "a": 2, "vi": "Tôi phải xin lỗi anh ấy, là tôi sai.", "why": "Động từ năng nguyện 要 đứng trước cụm giới từ; 向 + người + 道歉."},
-      {"t": "error", "opts": ["我们都应该向他学习。", "一直往前走就到了。", "他朝我笑了笑。", "我想朝你借点儿钱。"], "a": 3, "fix": "我想向你借点儿钱。", "vi": "Tôi muốn vay bạn ít tiền.", "why": "朝 chỉ hướng cơ thể; vay mượn của ai là việc trừu tượng, phải dùng 向 (hoặc 跟)."},
-      {"t": "trans", "vi": "Con mèo nhỏ chạy về phía tôi.", "parts": ["小猫", "朝我", "跑了", "过来。"], "extra": ["跑朝我", "往我"], "why": "朝 + người đứng trước động từ; 往 không đi với người, và 朝 không đặt sau động từ."}
+      {
+        "t": "choose",
+        "q": "他工作很认真，我们都应该＿＿他学习。",
+        "opts": [
+          "向",
+          "往",
+          "朝"
+        ],
+        "a": 0,
+        "vi": "Anh ấy làm việc rất chăm chỉ, chúng ta đều nên học tập anh ấy.",
+        "why": "\"Học tập ai\" là việc trừu tượng hướng về người → chỉ dùng 向."
+      },
+      {
+        "t": "choose",
+        "q": "这趟火车开＿＿上海，明天早上到。",
+        "opts": [
+          "朝",
+          "往",
+          "对",
+          "给"
+        ],
+        "a": 1,
+        "vi": "Chuyến tàu này chạy đi Thượng Hải, sáng mai đến.",
+        "why": "Đứng sau động từ chỉ nơi đến dùng 往 (开往、飞往); 朝 không đặt sau động từ."
+      },
+      {
+        "t": "choose",
+        "q": "她站在门口，＿＿我挥了挥手。",
+        "opts": [
+          "往",
+          "对于",
+          "朝"
+        ],
+        "a": 2,
+        "vi": "Cô ấy đứng ở cửa vẫy tay với tôi.",
+        "why": "Động tác cơ thể hướng về người → 朝 (hoặc 向); 往 không đi với người."
+      },
+      {
+        "t": "choose",
+        "q": "我的词典忘带了，想＿＿你借一下。",
+        "opts": [
+          "向",
+          "往",
+          "朝",
+          "对"
+        ],
+        "a": 0,
+        "vi": "Tôi quên mang từ điển, muốn mượn bạn một chút.",
+        "why": "\"Mượn ai\" → 向 + người + 借. 往/朝 không dùng với việc trừu tượng như mượn."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "出了地铁站",
+          "一直",
+          "往东",
+          "走。"
+        ],
+        "vi": "Ra khỏi ga tàu điện ngầm thì cứ đi thẳng về phía đông.",
+        "why": "往 + phương hướng đứng trước động từ 走; 一直 đứng trước cụm giới từ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我们",
+          "向",
+          "老师",
+          "表示",
+          "感谢。"
+        ],
+        "vi": "Chúng tôi bày tỏ lòng biết ơn với thầy giáo.",
+        "why": "向 + người + 表示感谢: việc trừu tượng hướng tới người dùng 向."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这条路{B}通{C}机场{D}。",
+        "word": "往",
+        "a": 2,
+        "vi": "Con đường này dẫn tới sân bay.",
+        "why": "通往 + nơi chốn: 往 đứng sau động từ 通, trước nơi đến."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我{B}要{C}他{D}道歉，是我错了。",
+        "word": "向",
+        "a": 2,
+        "vi": "Tôi phải xin lỗi anh ấy, là tôi sai.",
+        "why": "Động từ năng nguyện 要 đứng trước cụm giới từ; 向 + người + 道歉."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我们都应该向他学习。",
+          "一直往前走就到了。",
+          "他朝我笑了笑。",
+          "我想朝你借点儿钱。"
+        ],
+        "a": 3,
+        "fix": "我想向你借点儿钱。",
+        "vi": "Tôi muốn vay bạn ít tiền.",
+        "why": "朝 chỉ hướng cơ thể; vay mượn của ai là việc trừu tượng, phải dùng 向 (hoặc 跟)."
+      },
+      {
+        "t": "trans",
+        "vi": "Con mèo nhỏ chạy về phía tôi.",
+        "parts": [
+          "小猫",
+          "朝我",
+          "跑了",
+          "过来。"
+        ],
+        "extra": [
+          "跑朝我",
+          "往我"
+        ],
+        "why": "朝 + người đứng trước động từ; 往 không đi với người, và 朝 không đặt sau động từ."
+      },
+      {
+        "t": "choose",
+        "q": "他＿＿我提了很多问题。",
+        "opts": [
+          "向",
+          "往",
+          "朝",
+          "对于"
+        ],
+        "a": 0,
+        "vi": "Anh ấy hỏi tôi rất nhiều câu hỏi.",
+        "why": "Hành động trừu tượng hướng tới người (提问题、借、学习) → 向 + người. 往 chỉ hướng di chuyển, 朝 dùng cho động tác cơ thể."
+      },
+      {
+        "t": "choose",
+        "q": "小鸟＿＿天上飞去。",
+        "opts": [
+          "向",
+          "对",
+          "给",
+          "对于"
+        ],
+        "a": 0,
+        "vi": "Chú chim nhỏ bay về phía trời cao.",
+        "why": "Hướng di chuyển → 向/往 + nơi chốn + V. 对/给/对于 không chỉ phương hướng."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "那只小熊",
+          "朝",
+          "我们",
+          "挥了挥",
+          "手。"
+        ],
+        "vi": "Chú gấu con vẫy vẫy tay về phía chúng tôi.",
+        "why": "朝 + người + động tác cơ thể (挥手、笑、点头). Cụm 朝我们 đứng trước động từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我{B}向{C}您{D}请教一个问题。",
+        "word": "想",
+        "a": 1,
+        "vi": "Tôi muốn thỉnh giáo ngài một vấn đề.",
+        "why": "Động từ năng nguyện (想) đứng trước cụm giới từ 向您, không đứng sau."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "这趟车开往北京。",
+          "你往右边走一点儿。",
+          "他往我笑了一下。",
+          "她朝门口走去。"
+        ],
+        "a": 2,
+        "fix": "他朝我笑了一下。",
+        "vi": "Anh ấy cười với tôi một cái.",
+        "why": "往 chỉ hướng di chuyển đến nơi chốn, không đi với người. Động tác cơ thể hướng về người dùng 朝 (hoặc 对)."
+      },
+      {
+        "t": "trans",
+        "vi": "Đi thẳng về phía trước hai trăm mét là đến.",
+        "parts": [
+          "往前",
+          "走",
+          "两百米",
+          "就到了。"
+        ],
+        "extra": [
+          "走往前",
+          "对前"
+        ],
+        "why": "往 + phương hướng đứng TRƯỚC động từ: 往前走. Khác tiếng Việt \"đi về phía trước\"."
+      }
     ]
   },
   {
@@ -88,26 +498,237 @@
       "Cụm giới từ đứng trước động từ/tính từ."
     ],
     "mistakes": [
-      {"wrong": "我家从学校很近。", "right": "我家离学校很近。", "why": "Nói khoảng cách (gần/xa) dùng 离, không dùng 从."},
-      {"wrong": "自从明天开始，我每天跑步。", "right": "从明天开始，我每天跑步。", "why": "自从 chỉ dùng cho mốc trong quá khứ; tương lai dùng 从."},
-      {"wrong": "这件事从他负责。", "right": "这件事由他负责。", "why": "\"Do ai phụ trách\" dùng 由."}
+      {
+        "wrong": "我家从学校很近。",
+        "right": "我家离学校很近。",
+        "why": "Nói khoảng cách (gần/xa) dùng 离, không dùng 从."
+      },
+      {
+        "wrong": "自从明天开始，我每天跑步。",
+        "right": "从明天开始，我每天跑步。",
+        "why": "自从 chỉ dùng cho mốc trong quá khứ; tương lai dùng 从."
+      },
+      {
+        "wrong": "这件事从他负责。",
+        "right": "这件事由他负责。",
+        "why": "\"Do ai phụ trách\" dùng 由."
+      }
     ],
     "examples": [
-      {"zh": "我从八点到十二点都有课。", "vi": "Tôi có tiết học từ tám giờ đến mười hai giờ."},
-      {"zh": "现在离春节只有两个星期了。", "vi": "Bây giờ cách Tết chỉ còn hai tuần."},
-      {"zh": "自从有了孩子，她就很少出去玩儿了。", "vi": "Từ khi có con, cô ấy rất ít đi chơi."}
+      {
+        "zh": "我从八点到十二点都有课。",
+        "vi": "Tôi có tiết học từ tám giờ đến mười hai giờ."
+      },
+      {
+        "zh": "现在离春节只有两个星期了。",
+        "vi": "Bây giờ cách Tết chỉ còn hai tuần."
+      },
+      {
+        "zh": "自从有了孩子，她就很少出去玩儿了。",
+        "vi": "Từ khi có con, cô ấy rất ít đi chơi."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我家＿＿公司不远，走路十分钟就到了。", "opts": ["离", "从", "自从", "由"], "a": 0, "vi": "Nhà tôi cách công ty không xa, đi bộ mười phút là tới.", "why": "Khoảng cách xa/gần giữa hai nơi → A离B + 远/近."},
-      {"t": "choose", "q": "＿＿去年来到北京，我已经交了很多朋友。", "opts": ["离", "由", "自从"], "a": 2, "vi": "Từ khi đến Bắc Kinh năm ngoái, tôi đã kết bạn được với nhiều người.", "why": "Mốc trong quá khứ + tình hình thay đổi đến nay → 自从."},
-      {"t": "choose", "q": "这次会议＿＿王经理负责，有问题可以问他。", "opts": ["从", "离", "由", "自从"], "a": 2, "vi": "Cuộc họp lần này do giám đốc Vương phụ trách, có vấn đề gì có thể hỏi ông ấy.", "why": "\"Do ai phụ trách\" → 由 + người + 负责."},
-      {"t": "choose", "q": "＿＿下个月开始，我每天早上去跑步。", "opts": ["自从", "从", "离", "由"], "a": 1, "vi": "Bắt đầu từ tháng sau, mỗi sáng tôi sẽ đi chạy bộ.", "why": "Mốc trong tương lai → 从…开始; 自从 chỉ dùng cho quá khứ."},
-      {"t": "order", "parts": ["离", "期末考试", "只有", "一个星期了。"], "vi": "Chỉ còn một tuần nữa là đến kỳ thi cuối kỳ.", "why": "离 + mốc thời gian + 还有/只有 + khoảng thời gian còn lại."},
-      {"t": "order", "parts": ["我们", "从", "下周一", "开始", "放假。"], "alt": ["从下周一开始我们放假。"], "vi": "Chúng tôi được nghỉ bắt đầu từ thứ Hai tuần sau.", "why": "从…开始 chỉ mốc bắt đầu; cụm thời gian này có thể đứng sau chủ ngữ hoặc đầu câu."},
-      {"t": "pos", "q": "{A}他{B}每天{C}早上八点{D}工作到晚上六点。", "word": "从", "a": 2, "vi": "Mỗi ngày anh ấy làm việc từ tám giờ sáng đến sáu giờ tối.", "why": "从 đứng ngay trước mốc bắt đầu (早上八点), tạo thành 从…到…."},
-      {"t": "pos", "q": "{A}这个班{B}二十个学生{C}组成，{D}大部分是越南人。", "word": "由", "a": 1, "vi": "Lớp này gồm hai mươi học sinh, phần lớn là người Việt Nam.", "why": "由 + thành phần + 组成 = gồm có, cấu thành từ."},
-      {"t": "error", "opts": ["我家离公司很近。", "自从明天开始，我要早点儿睡觉。", "这件事由我来处理。", "他是从北京来的。"], "a": 1, "fix": "从明天开始，我要早点儿睡觉。", "vi": "Bắt đầu từ ngày mai, tôi sẽ ngủ sớm hơn.", "why": "明天 là tương lai nên dùng 从, không dùng 自从."},
-      {"t": "trans", "vi": "Từ khi quen cô ấy, anh ấy vui vẻ hơn nhiều.", "parts": ["自从", "认识了她，", "他", "开心多了。"], "alt": ["他自从认识了她，开心多了。"], "extra": ["离", "由"], "why": "Mốc quá khứ (认识了她) + thay đổi đến nay → 自从; 自从 có thể đứng đầu câu hoặc sau chủ ngữ."}
+      {
+        "t": "choose",
+        "q": "我家＿＿公司不远，走路十分钟就到了。",
+        "opts": [
+          "离",
+          "从",
+          "自从",
+          "由"
+        ],
+        "a": 0,
+        "vi": "Nhà tôi cách công ty không xa, đi bộ mười phút là tới.",
+        "why": "Khoảng cách xa/gần giữa hai nơi → A离B + 远/近."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿去年来到北京，我已经交了很多朋友。",
+        "opts": [
+          "离",
+          "由",
+          "自从"
+        ],
+        "a": 2,
+        "vi": "Từ khi đến Bắc Kinh năm ngoái, tôi đã kết bạn được với nhiều người.",
+        "why": "Mốc trong quá khứ + tình hình thay đổi đến nay → 自从."
+      },
+      {
+        "t": "choose",
+        "q": "这次会议＿＿王经理负责，有问题可以问他。",
+        "opts": [
+          "从",
+          "离",
+          "由",
+          "自从"
+        ],
+        "a": 2,
+        "vi": "Cuộc họp lần này do giám đốc Vương phụ trách, có vấn đề gì có thể hỏi ông ấy.",
+        "why": "\"Do ai phụ trách\" → 由 + người + 负责."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿下个月开始，我每天早上去跑步。",
+        "opts": [
+          "自从",
+          "从",
+          "离",
+          "由"
+        ],
+        "a": 1,
+        "vi": "Bắt đầu từ tháng sau, mỗi sáng tôi sẽ đi chạy bộ.",
+        "why": "Mốc trong tương lai → 从…开始; 自从 chỉ dùng cho quá khứ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "离",
+          "期末考试",
+          "只有",
+          "一个星期了。"
+        ],
+        "vi": "Chỉ còn một tuần nữa là đến kỳ thi cuối kỳ.",
+        "why": "离 + mốc thời gian + 还有/只有 + khoảng thời gian còn lại."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我们",
+          "从",
+          "下周一",
+          "开始",
+          "放假。"
+        ],
+        "alt": [
+          "从下周一开始我们放假。"
+        ],
+        "vi": "Chúng tôi được nghỉ bắt đầu từ thứ Hai tuần sau.",
+        "why": "从…开始 chỉ mốc bắt đầu; cụm thời gian này có thể đứng sau chủ ngữ hoặc đầu câu."
+      },
+      {
+        "t": "pos",
+        "q": "{A}他{B}每天{C}早上八点{D}工作到晚上六点。",
+        "word": "从",
+        "a": 2,
+        "vi": "Mỗi ngày anh ấy làm việc từ tám giờ sáng đến sáu giờ tối.",
+        "why": "从 đứng ngay trước mốc bắt đầu (早上八点), tạo thành 从…到…."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这个班{B}二十个学生{C}组成，{D}大部分是越南人。",
+        "word": "由",
+        "a": 1,
+        "vi": "Lớp này gồm hai mươi học sinh, phần lớn là người Việt Nam.",
+        "why": "由 + thành phần + 组成 = gồm có, cấu thành từ."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我家离公司很近。",
+          "自从明天开始，我要早点儿睡觉。",
+          "这件事由我来处理。",
+          "他是从北京来的。"
+        ],
+        "a": 1,
+        "fix": "从明天开始，我要早点儿睡觉。",
+        "vi": "Bắt đầu từ ngày mai, tôi sẽ ngủ sớm hơn.",
+        "why": "明天 là tương lai nên dùng 从, không dùng 自从."
+      },
+      {
+        "t": "trans",
+        "vi": "Từ khi quen cô ấy, anh ấy vui vẻ hơn nhiều.",
+        "parts": [
+          "自从",
+          "认识了她，",
+          "他",
+          "开心多了。"
+        ],
+        "alt": [
+          "他自从认识了她，开心多了。"
+        ],
+        "extra": [
+          "离",
+          "由"
+        ],
+        "why": "Mốc quá khứ (认识了她) + thay đổi đến nay → 自从; 自从 có thể đứng đầu câu hoặc sau chủ ngữ."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿这儿到火车站要坐多长时间的车？",
+        "opts": [
+          "从",
+          "离",
+          "自从",
+          "由"
+        ],
+        "a": 0,
+        "vi": "Từ đây đến ga tàu phải đi xe bao lâu?",
+        "why": "Điểm bắt đầu trong cặp 从…到…. 离 chỉ khoảng cách giữa hai điểm, không đi với 到; 自从 chỉ dùng cho thời gian trong quá khứ."
+      },
+      {
+        "t": "choose",
+        "q": "这个问题＿＿你来回答。",
+        "opts": [
+          "由",
+          "从",
+          "离",
+          "自从"
+        ],
+        "a": 0,
+        "vi": "Câu hỏi này do bạn trả lời.",
+        "why": "由 + người + V = do ai làm, ai chịu trách nhiệm."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "从",
+          "我家",
+          "到",
+          "学校",
+          "要走",
+          "二十分钟。"
+        ],
+        "vi": "Từ nhà tôi đến trường phải đi bộ hai mươi phút.",
+        "why": "从 A 到 B + 要 + thời gian: nói quãng đường từ đâu đến đâu."
+      },
+      {
+        "t": "pos",
+        "q": "{A}机场{B}市中心{C}有{D}三十公里。",
+        "word": "离",
+        "a": 1,
+        "vi": "Sân bay cách trung tâm thành phố ba mươi cây số.",
+        "why": "A + 离 + B + 有 + khoảng cách. 离 đứng giữa hai địa điểm."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "离开学还有一个星期。",
+          "自从他走了以后，我很想他。",
+          "这个队由十个人组成。",
+          "我家从学校很远。"
+        ],
+        "a": 3,
+        "fix": "我家离学校很远。",
+        "vi": "Nhà tôi cách trường rất xa.",
+        "why": "Nói khoảng cách xa/gần giữa hai nơi → 离. 从 chỉ điểm xuất phát của hành động."
+      },
+      {
+        "t": "trans",
+        "vi": "Kể từ khi tốt nghiệp đại học, chúng tôi không gặp lại nhau nữa.",
+        "parts": [
+          "自从",
+          "大学毕业以后，",
+          "我们",
+          "就",
+          "再也没见过面。"
+        ],
+        "extra": [
+          "离",
+          "从来"
+        ],
+        "why": "自从 + mốc trong quá khứ (以后) cho tới nay. 离 không dùng cho mốc quá khứ."
+      }
     ]
   },
   {
@@ -124,26 +745,227 @@
       "Cụm 给/替/为 đứng TRƯỚC động từ, sau chủ ngữ và động từ năng nguyện."
     ],
     "mistakes": [
-      {"wrong": "我介绍给你一个朋友。", "right": "我给你介绍一个朋友。", "why": "\"Giới thiệu cho bạn một người bạn\": 给你 đứng trước động từ 介绍."},
-      {"wrong": "我很高兴为你。", "right": "我真为你高兴。", "why": "Tiếng Việt \"mừng cho bạn\"; tiếng Trung đặt 为你 trước tính từ 高兴."},
-      {"wrong": "你帮我请假给老师吧。", "right": "你替我向老师请假吧。", "why": "Xin nghỉ thay ai dùng 替; người được xin phép đi với 向, cả hai đều đứng trước động từ."}
+      {
+        "wrong": "我介绍给你一个朋友。",
+        "right": "我给你介绍一个朋友。",
+        "why": "\"Giới thiệu cho bạn một người bạn\": 给你 đứng trước động từ 介绍."
+      },
+      {
+        "wrong": "我很高兴为你。",
+        "right": "我真为你高兴。",
+        "why": "Tiếng Việt \"mừng cho bạn\"; tiếng Trung đặt 为你 trước tính từ 高兴."
+      },
+      {
+        "wrong": "你帮我请假给老师吧。",
+        "right": "你替我向老师请假吧。",
+        "why": "Xin nghỉ thay ai dùng 替; người được xin phép đi với 向, cả hai đều đứng trước động từ."
+      }
     ],
     "examples": [
-      {"zh": "到了以后给我打个电话。", "vi": "Đến nơi rồi thì gọi điện cho tôi nhé."},
-      {"zh": "我今天去不了，你替我去吧。", "vi": "Hôm nay tôi không đi được, bạn đi thay tôi nhé."},
-      {"zh": "大家都为他担心。", "vi": "Mọi người đều lo lắng cho anh ấy."}
+      {
+        "zh": "到了以后给我打个电话。",
+        "vi": "Đến nơi rồi thì gọi điện cho tôi nhé."
+      },
+      {
+        "zh": "我今天去不了，你替我去吧。",
+        "vi": "Hôm nay tôi không đi được, bạn đi thay tôi nhé."
+      },
+      {
+        "zh": "大家都为他担心。",
+        "vi": "Mọi người đều lo lắng cho anh ấy."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "听说你考上了大学，我真＿＿你高兴！", "opts": ["为", "给", "对"], "a": 0, "vi": "Nghe nói bạn đỗ đại học, mình thật mừng cho bạn!", "why": "Cảm xúc dành cho ai → 为 + người + 高兴/担心."},
-      {"t": "choose", "q": "我今天不舒服，你能＿＿我去开会吗？", "opts": ["向", "替", "对"], "a": 1, "vi": "Hôm nay tôi không khỏe, bạn có thể đi họp thay tôi không?", "why": "Làm thay ai việc người đó lẽ ra phải làm → 替."},
-      {"t": "choose", "q": "下个月是妈妈的生日，我想＿＿她买一件礼物。", "opts": ["替", "向", "给", "对"], "a": 2, "vi": "Tháng sau là sinh nhật mẹ, tôi muốn mua cho mẹ một món quà.", "why": "Mẹ là người nhận quà → 给. 替她买 là mua thay mẹ, 向她买 là mua của mẹ, đều sai nghĩa."},
-      {"t": "choose", "q": "他每天这么努力地工作，都是＿＿了家人。", "opts": ["给", "为", "替", "对"], "a": 1, "vi": "Anh ấy làm việc chăm chỉ như vậy mỗi ngày đều là vì gia đình.", "why": "Chỉ mục đích \"vì ai, vì cái gì\" → 为了."},
-      {"t": "order", "parts": ["我", "给你", "介绍", "一个", "新朋友。"], "vi": "Tôi giới thiệu với bạn một người bạn mới.", "why": "给 + người đứng trước động từ 介绍; không nói 介绍给你一个朋友."},
-      {"t": "order", "parts": ["请", "替我", "向他", "问好。"], "vi": "Hãy gửi lời hỏi thăm anh ấy giúp tôi.", "why": "替我 (thay tôi) và 向他 (tới anh ấy) đều đứng trước động từ 问好."},
-      {"t": "pos", "q": "{A}我{B}晚上{C}你{D}打电话。", "word": "给", "a": 2, "vi": "Tối tôi gọi điện cho bạn.", "why": "给 + người nhận đứng trước động từ: 给你打电话. Tiếng Việt \"gọi cho bạn\" để \"cho bạn\" sau động từ."},
-      {"t": "pos", "q": "{A}老师{B}我们{C}准备了{D}很多练习题。", "word": "为", "a": 1, "vi": "Thầy giáo đã chuẩn bị cho chúng tôi rất nhiều bài tập.", "why": "为 + người được hưởng đứng trước động từ 准备."},
-      {"t": "error", "opts": ["我来给你介绍一下。", "妈妈为我做了一桌好菜。", "我介绍给你一个朋友。", "请替我谢谢他。"], "a": 2, "fix": "我给你介绍一个朋友。", "vi": "Tôi giới thiệu cho bạn một người bạn.", "why": "Với 介绍, người nhận đi với 给 và đứng trước động từ: 给你介绍."},
-      {"t": "trans", "vi": "Chị gái viết cho tôi một lá thư.", "parts": ["姐姐", "给我", "写了", "一封信。"], "extra": ["替我", "信一封"], "why": "Tôi là người nhận thư → 给我 đứng trước động từ 写. 替我写 là viết thay tôi, sai nghĩa."}
+      {
+        "t": "choose",
+        "q": "听说你考上了大学，我真＿＿你高兴！",
+        "opts": [
+          "为",
+          "给",
+          "对"
+        ],
+        "a": 0,
+        "vi": "Nghe nói bạn đỗ đại học, mình thật mừng cho bạn!",
+        "why": "Cảm xúc dành cho ai → 为 + người + 高兴/担心."
+      },
+      {
+        "t": "choose",
+        "q": "我今天不舒服，你能＿＿我去开会吗？",
+        "opts": [
+          "向",
+          "替",
+          "对"
+        ],
+        "a": 1,
+        "vi": "Hôm nay tôi không khỏe, bạn có thể đi họp thay tôi không?",
+        "why": "Làm thay ai việc người đó lẽ ra phải làm → 替."
+      },
+      {
+        "t": "choose",
+        "q": "下个月是妈妈的生日，我想＿＿她买一件礼物。",
+        "opts": [
+          "替",
+          "向",
+          "给",
+          "对"
+        ],
+        "a": 2,
+        "vi": "Tháng sau là sinh nhật mẹ, tôi muốn mua cho mẹ một món quà.",
+        "why": "Mẹ là người nhận quà → 给. 替她买 là mua thay mẹ, 向她买 là mua của mẹ, đều sai nghĩa."
+      },
+      {
+        "t": "choose",
+        "q": "他每天这么努力地工作，都是＿＿了家人。",
+        "opts": [
+          "给",
+          "为",
+          "替",
+          "对"
+        ],
+        "a": 1,
+        "vi": "Anh ấy làm việc chăm chỉ như vậy mỗi ngày đều là vì gia đình.",
+        "why": "Chỉ mục đích \"vì ai, vì cái gì\" → 为了."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "给你",
+          "介绍",
+          "一个",
+          "新朋友。"
+        ],
+        "vi": "Tôi giới thiệu với bạn một người bạn mới.",
+        "why": "给 + người đứng trước động từ 介绍; không nói 介绍给你一个朋友."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "请",
+          "替我",
+          "向他",
+          "问好。"
+        ],
+        "vi": "Hãy gửi lời hỏi thăm anh ấy giúp tôi.",
+        "why": "替我 (thay tôi) và 向他 (tới anh ấy) đều đứng trước động từ 问好."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我{B}晚上{C}你{D}打电话。",
+        "word": "给",
+        "a": 2,
+        "vi": "Tối tôi gọi điện cho bạn.",
+        "why": "给 + người nhận đứng trước động từ: 给你打电话. Tiếng Việt \"gọi cho bạn\" để \"cho bạn\" sau động từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}老师{B}我们{C}准备了{D}很多练习题。",
+        "word": "为",
+        "a": 1,
+        "vi": "Thầy giáo đã chuẩn bị cho chúng tôi rất nhiều bài tập.",
+        "why": "为 + người được hưởng đứng trước động từ 准备."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我来给你介绍一下。",
+          "妈妈为我做了一桌好菜。",
+          "我介绍给你一个朋友。",
+          "请替我谢谢他。"
+        ],
+        "a": 2,
+        "fix": "我给你介绍一个朋友。",
+        "vi": "Tôi giới thiệu cho bạn một người bạn.",
+        "why": "Với 介绍, người nhận đi với 给 và đứng trước động từ: 给你介绍."
+      },
+      {
+        "t": "trans",
+        "vi": "Chị gái viết cho tôi một lá thư.",
+        "parts": [
+          "姐姐",
+          "给我",
+          "写了",
+          "一封信。"
+        ],
+        "extra": [
+          "替我",
+          "信一封"
+        ],
+        "why": "Tôi là người nhận thư → 给我 đứng trước động từ 写. 替我写 là viết thay tôi, sai nghĩa."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿了学好汉语，他每天都看中文电视。",
+        "opts": [
+          "为",
+          "给",
+          "替"
+        ],
+        "a": 0,
+        "vi": "Để học giỏi tiếng Trung, ngày nào anh ấy cũng xem truyền hình tiếng Trung.",
+        "why": "为了 + mục đích = để, nhằm. 给了/替了 không có nghĩa này."
+      },
+      {
+        "t": "choose",
+        "q": "你帮我＿＿他打个电话，就说我今天不去了。",
+        "opts": [
+          "给",
+          "替",
+          "为"
+        ],
+        "a": 0,
+        "vi": "Bạn giúp tôi gọi điện cho anh ấy, nói là hôm nay tôi không đi.",
+        "why": "Người nhận cuộc gọi → 给 + người + 打电话. 替他 là làm thay anh ấy, 为他 là vì anh ấy, đều sai nghĩa."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "同学们",
+          "都",
+          "为",
+          "他",
+          "感到",
+          "骄傲。"
+        ],
+        "vi": "Các bạn học đều cảm thấy tự hào vì anh ấy.",
+        "why": "为 + người + cảm xúc (高兴、担心、骄傲) = vui/lo/tự hào vì ai."
+      },
+      {
+        "t": "pos",
+        "q": "{A}他{B}生病了，{C}我{D}他去上课。",
+        "word": "替",
+        "a": 3,
+        "vi": "Anh ấy bị ốm, tôi đi học thay anh ấy.",
+        "why": "替 + người + V = làm thay ai. Cụm 替他 đứng trước động từ 去."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我给妈妈打了一个电话。",
+          "你替我向老师请个假吧。",
+          "大家都为他高兴。",
+          "他送了给我一本书。"
+        ],
+        "a": 3,
+        "fix": "他送给我一本书。",
+        "vi": "Anh ấy tặng tôi một cuốn sách.",
+        "why": "送给 là một cụm động từ, 了 đặt sau cả cụm (送给了我) hoặc bỏ đi; không chen 了 vào giữa 送 và 给."
+      },
+      {
+        "t": "trans",
+        "vi": "Đừng lo cho tôi.",
+        "parts": [
+          "你",
+          "别",
+          "为我",
+          "担心。"
+        ],
+        "extra": [
+          "给我",
+          "担心我为"
+        ],
+        "why": "Lo lắng vì ai → 为 + người + 担心. Tiếng Việt nói \"lo cho\" nhưng không dùng 给 ở đây."
+      }
     ]
   }
 ]

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "m-guolai-guoqu",
+    "level": 5,
+    "cat": "Bổ ngữ",
+    "title": "Nghĩa mở rộng của 过来 / 过去 (醒过来, 昏过去, 说不过去)",
+    "pattern": "V + 过来: trở lại trạng thái bình thường, đúng (醒过来, 活过来, 改过来, 明白过来) · V + 得/不 + 过来: xoay xở kịp, làm xuể (忙不过来, 看不过来) · V + 过去: mất trạng thái bình thường (昏过去, 晕过去, 睡过去) · 说得过去 / 说不过去: chấp nhận được / không chấp nhận được · 混过去, 骗过去: cho qua, lừa cho qua",
+    "explain": "Ngoài nghĩa hướng (đi lại gần / đi ra xa), 过来 và 过去 còn có nghĩa trừu tượng ngược nhau. V + 过来 = trở về trạng thái bình thường, tích cực: tỉnh lại (醒过来), sửa cho đúng (改过来), hiểu ra (明白过来); dạng khả năng 忙得过来 / 忙不过来 = làm xuể / làm không xuể (vì quá nhiều). V + 过去 = rời khỏi trạng thái bình thường: ngất đi (昏过去, 晕过去), ngủ thiếp đi; hoặc 'cho qua': 混过去 (lấp liếm cho qua). 说得过去 = tạm chấp nhận được, 说不过去 = không thể chấp nhận, không hợp lý.",
+    "points": [
+      "过来 = trở lại bình thường / đúng: 醒过来, 改过来, 明白过来.",
+      "过去 = mất trạng thái bình thường: 昏过去, 晕过去.",
+      "忙不过来 / 看不过来: nhiều quá, làm (xem) không xuể.",
+      "说不过去: không chấp nhận được, khó coi; 说得过去: tạm được.",
+      "Người Việt hay nhầm 'ngất đi' thành 昏过来: tỉnh là 过来, ngất là 过去."
+    ],
+    "mistakes": [
+      {"wrong": "她听到这个消息，一下子昏过来了。", "right": "她听到这个消息，一下子昏过去了。", "why": "Mất ý thức (rời trạng thái bình thường) → V + 过去. 过来 là tỉnh lại, trở về bình thường."},
+      {"wrong": "老师说的错字，我都改过去了。", "right": "老师说的错字，我都改过来了。", "why": "Sửa cái sai cho đúng (về trạng thái đúng) → 改过来."}
+    ],
+    "examples": [
+      {"zh": "睡了一觉，他终于从疲劳中缓过来了。", "vi": "Ngủ một giấc, cuối cùng anh ấy cũng hồi lại sau mệt mỏi."},
+      {"zh": "过了好久，我才明白过来他是在开玩笑。", "vi": "Mãi một lúc lâu, tôi mới hiểu ra anh ấy đang đùa."},
+      {"zh": "天气太热，有个老人在路边晕过去了。", "vi": "Trời nóng quá, có một cụ già ngất đi bên đường."},
+      {"zh": "这个价格还说得过去，我们就买吧。", "vi": "Giá này cũng tạm chấp nhận được, chúng ta mua đi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他昏迷了两天，今天早上终于醒＿＿了。", "opts": ["过来", "过去", "起来", "下去"], "a": 0, "vi": "Anh ấy hôn mê hai ngày, sáng nay cuối cùng đã tỉnh lại.", "why": "Tỉnh lại, trở về trạng thái bình thường → 醒过来. 过去 là mất trạng thái bình thường; 醒起来, 醒下去 không nói."},
+      {"t": "choose", "q": "听到这个坏消息，奶奶一下子晕＿＿了。", "opts": ["过去", "过来", "起来", "出来"], "a": 0, "vi": "Nghe tin xấu này, bà nội lập tức ngất đi.", "why": "Mất ý thức → 晕过去. 晕过来 ngược nghĩa; 晕起来, 晕出来 không nói."},
+      {"t": "choose", "q": "这篇作文里的错别字，你都要改＿＿。", "opts": ["过来", "过去", "上来", "下来"], "a": 0, "vi": "Những chữ sai trong bài văn này, em đều phải sửa lại cho đúng.", "why": "Sửa cái sai thành đúng → 改过来. 改过去, 改上来, 改下来 không mang nghĩa này."},
+      {"t": "choose", "q": "好朋友结婚你都不去，这实在说不＿＿。", "opts": ["过去", "过来", "起来", "出来"], "a": 0, "vi": "Bạn thân cưới mà bạn cũng không đi, thật sự không thể chấp nhận được.", "why": "说不过去 = không hợp lý, không chấp nhận được. 说不过来 không có nghĩa này; 说不起来 không nói; 说不出来 là 'không nói ra được', sai nghĩa."},
+      {"t": "order", "parts": ["这么多客人，", "我们", "根本", "忙不过来。"], "vi": "Nhiều khách như thế này, chúng tôi hoàn toàn làm không xuể.", "why": "V + 不过来: quá nhiều, làm không xuể. 根本 đứng trước dạng phủ định 忙不过来."},
+      {"t": "order", "parts": ["过了好一会儿，", "他", "才", "明白", "过来。"], "alt": ["他过了好一会儿，才明白过来。"], "vi": "Mãi một lúc lâu sau, anh ấy mới hiểu ra.", "why": "明白过来 = hiểu ra (từ chỗ không hiểu trở về trạng thái tỉnh táo). 才 đứng trước động từ 明白."},
+      {"t": "pos", "q": "这个{A}坏习惯{B}他{C}一直改不{D}。", "word": "过来", "a": 3, "vi": "Thói quen xấu này anh ấy mãi không sửa được.", "why": "Dạng khả năng V + 不 + 过来: 改不过来 = không sửa lại được. 过来 đứng sau 不."},
+      {"t": "pos", "q": "他{A}想{B}把这件事{C}混{D}，可是大家都看出来了。", "word": "过去", "a": 3, "vi": "Anh ta muốn lấp liếm cho qua chuyện này, nhưng mọi người đều nhận ra rồi.", "why": "混过去 = lấp liếm cho qua; 过去 là bổ ngữ, đứng ngay sau động từ 混."},
+      {"t": "error", "opts": ["他终于醒过来了。", "孩子太多，老师一个人管不过来。", "病人突然昏过来了。", "你这样做，在道理上说不过去。"], "a": 2, "fix": "病人突然昏过去了。", "vi": "Bệnh nhân đột nhiên ngất đi.", "why": "Mất ý thức → 昏过去. 过来 là tỉnh lại, nghĩa ngược."},
+      {"t": "error", "opts": ["她吓得差点儿晕过去。", "工作这么多，你一个人忙得过来吗？", "我把作业里的错误都改过去了。", "被救上来以后，小狗慢慢活过来了。"], "a": 2, "fix": "我把作业里的错误都改过来了。", "vi": "Tôi đã sửa lại hết các lỗi trong bài tập rồi.", "why": "Sửa sai thành đúng (về trạng thái đúng) → 改过来, không phải 改过去."},
+      {"t": "trans", "vi": "Sách nhiều quá, tôi đọc không xuể.", "parts": ["书", "太多了，", "我", "看不过来。"], "extra": ["看不过去。", "看过不来。"], "why": "Quá nhiều, làm không xuể → V + 不过来. 看不过去 là 'chướng mắt, không chịu được', khác nghĩa; 不 phải chen giữa V và 过来."},
+      {"t": "trans", "vi": "Đến bây giờ anh ấy vẫn chưa tỉnh lại.", "parts": ["他", "到现在", "还没", "醒过来。"], "alt": ["到现在他还没醒过来。"], "extra": ["醒过去。", "还不"], "why": "Tỉnh lại → 醒过来. Chưa xảy ra → 还没 + V, không dùng 还不."}
+    ]
+  },
+  {
+    "id": "m-bi-deduo",
+    "level": 4,
+    "cat": "So sánh",
+    "title": "比 + tính từ + 得多 / 多了 / 一点儿 / số lượng",
+    "pattern": "A + 比 + B + Adj + 得多 / 多了 (hơn nhiều) · A + 比 + B + Adj + 一点儿 / 一些 (hơn một chút) · A + 比 + B + Adj + số lượng (高三厘米, 大两岁) · A + 比 + B + V得 + Adj + 得多 · Không dùng 很 / 非常 / 太 / 有点儿 trong câu 比",
+    "explain": "Câu 比 nói A hơn B. Muốn nói hơn BAO NHIÊU thì đặt phần mức độ SAU tính từ: hơn nhiều là 得多 hoặc 多了; hơn một chút là 一点儿 / 一些; hơn một con số cụ thể thì đặt số lượng sau tính từ (他比我高五厘米). Người Việt hay nói 'cao hơn rất nhiều' rồi dịch thành 比我很高 — sai, vì trong câu 比 không dùng 很, 非常, 太 trước tính từ; cũng không dùng 有点儿 (有点儿 mang ý chê và không chỉ sự so sánh).",
+    "points": [
+      "Hơn nhiều: Adj + 得多 / 多了 (贵得多, 贵多了).",
+      "Hơn một chút: Adj + 一点儿 / 一些 (không phải 有点儿).",
+      "Hơn bao nhiêu: Adj + số lượng (大三岁, 贵十块钱).",
+      "Không dùng 很 / 非常 / 太 trong câu 比.",
+      "Có bổ ngữ trình độ: A 比 B + V得 + Adj + 得多, hoặc A + V得 + 比 B + Adj + 得多."
+    ],
+    "mistakes": [
+      {"wrong": "他比我很高。", "right": "他比我高得多。", "why": "Câu 比 không dùng 很. 'Cao hơn nhiều' = 高得多 / 高多了, phần mức độ đặt sau tính từ."},
+      {"wrong": "妹妹比我有点儿胖。", "right": "妹妹比我胖一点儿。", "why": "'Hơn một chút' trong câu 比 là tính từ + 一点儿; 有点儿 đứng trước tính từ và không dùng trong câu so sánh."}
+    ],
+    "examples": [
+      {"zh": "坐高铁比坐飞机方便多了。", "vi": "Đi tàu cao tốc tiện hơn đi máy bay nhiều."},
+      {"zh": "这次的题比上次简单一些。", "vi": "Đề lần này dễ hơn lần trước một chút."},
+      {"zh": "小熊比小狐狸重二十公斤。", "vi": "Gấu con nặng hơn cáo con hai mươi cân."},
+      {"zh": "她说汉语说得比我流利得多。", "vi": "Cô ấy nói tiếng Trung lưu loát hơn tôi nhiều."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我比我姐姐矮＿＿，大家都以为我是妹妹。", "opts": ["得多", "很", "非常", "太"], "a": 0, "vi": "Tôi thấp hơn chị gái tôi nhiều, mọi người đều tưởng tôi là em.", "why": "Mức độ 'hơn nhiều' đặt sau tính từ: 矮得多. 很, 非常, 太 không dùng trong câu 比 (và cũng không đứng sau tính từ)."},
+      {"t": "choose", "q": "今天比昨天冷＿＿，你多穿件毛衣吧。", "opts": ["多了", "很了", "极多", "太多"], "a": 0, "vi": "Hôm nay lạnh hơn hôm qua nhiều, bạn mặc thêm áo len đi.", "why": "Adj + 多了 = hơn nhiều. 很了, 极多 không nói; 太多 là 'quá nhiều', không làm bổ ngữ so sánh."},
+      {"t": "choose", "q": "这条裤子比那条长＿＿，你试试那条吧。", "opts": ["两厘米", "很两厘米", "两厘米得多", "得两厘米"], "a": 0, "vi": "Cái quần này dài hơn cái kia hai xăng-ti-mét, bạn thử cái kia đi.", "why": "Hơn một con số cụ thể: Adj + số lượng (长两厘米). Không thêm 很 hay 得多 vào sau số lượng."},
+      {"t": "choose", "q": "这个房间比那个大＿＿，可以多放一张桌子。", "opts": ["一点儿", "有点儿", "很", "太"], "a": 0, "vi": "Phòng này rộng hơn phòng kia một chút, có thể đặt thêm một cái bàn.", "why": "'Hơn một chút' = Adj + 一点儿. 有点儿 đứng trước tính từ, mang ý chê; 很, 太 không dùng trong câu 比."},
+      {"t": "order", "parts": ["新买的电脑", "比", "旧的", "快", "多了。"], "vi": "Máy tính mới mua nhanh hơn cái cũ nhiều.", "why": "A + 比 + B + Adj + 多了: 多了 đứng sau tính từ 快."},
+      {"t": "order", "parts": ["他", "跑得", "比我", "快", "得多。"], "alt": ["他比我跑得快得多。"], "vi": "Anh ấy chạy nhanh hơn tôi nhiều.", "why": "Có bổ ngữ trình độ: 比我 có thể đứng trước 跑得 hoặc sau 跑得; 得多 luôn đứng sau tính từ 快."},
+      {"t": "pos", "q": "北京的冬天{A}比{B}上海{C}冷{D}。", "word": "得多", "a": 3, "vi": "Mùa đông Bắc Kinh lạnh hơn Thượng Hải nhiều.", "why": "得多 là bổ ngữ mức độ, đứng ngay sau tính từ 冷."},
+      {"t": "pos", "q": "小狗{A}比{B}小猫{C}重{D}，抱起来很累。", "word": "三公斤", "a": 3, "vi": "Chó con nặng hơn mèo con ba cân, bế lên rất mệt.", "why": "Số lượng chênh lệch đứng sau tính từ: 重三公斤, không đặt trước 比 hay trước tính từ."},
+      {"t": "error", "opts": ["今天比昨天暖和一点儿。", "这本书比那本贵十块钱。", "他比我很高。", "我的房间比你的大多了。"], "a": 2, "fix": "他比我高得多。", "vi": "Anh ấy cao hơn tôi nhiều.", "why": "Câu 比 không dùng 很; nói 'hơn nhiều' bằng 得多 / 多了 sau tính từ."},
+      {"t": "error", "opts": ["火车比汽车快得多。", "妹妹比我有点儿胖。", "他的汉语比我好一些。", "这条路比那条近两公里。"], "a": 1, "fix": "妹妹比我胖一点儿。", "vi": "Em gái béo hơn tôi một chút.", "why": "'Hơn một chút' = tính từ + 一点儿; 有点儿 không dùng trong câu 比."},
+      {"t": "trans", "vi": "Mùa hè ở đây nóng hơn quê tôi nhiều.", "parts": ["这里的夏天", "比我老家", "热", "多了。"], "extra": ["很", "非常"], "why": "'Hơn nhiều' = Adj + 多了. Không dùng 很, 非常 trong câu 比."},
+      {"t": "trans", "vi": "Anh trai tôi cao hơn tôi mười xăng-ti-mét.", "parts": ["我哥哥", "比我", "高", "十厘米。"], "extra": ["很", "十厘米高。"], "why": "Số lượng chênh lệch đứng sau tính từ: 高十厘米, không nói 十厘米高 trong câu 比."}
+    ]
+  },
+  {
+    "id": "m-shi-qiangdiao",
+    "level": 5,
+    "cat": "Câu đặc biệt",
+    "title": "是 nhấn mạnh xác nhận (他是来过, 这本书是不错)",
+    "pattern": "S + 是 + V/Adj (đọc nhấn, = đúng là, quả là) · S + 是 + V + 过 / 了 … (đúng là đã…) · S + 是 + Adj/V，不过 / 可是 / 就是 + … (đúng là… nhưng…) · S + 是 + 不/没 + V (đúng là không…)",
+    "explain": "Bình thường trước tính từ không dùng 是 (他很高, không nói 他是很高). Nhưng khi 是 được đọc NHẤN, nó mang nghĩa 'đúng là, quả thật là': dùng để xác nhận một điều người khác vừa nói hoặc nghi ngờ (他是来过，我亲眼看见的), hoặc để thừa nhận một ý rồi chuyển sang ý ngược lại: 是 + …，不过/可是… = 'đúng là… nhưng…' (这本书是不错，不过太长了). 是 đứng sau chủ ngữ, trước cả cụm vị ngữ (kể cả 不/没). Mẫu lặp 'A是A' (好是好) là một dạng riêng, xem điểm 'A是A，就是…'.",
+    "points": [
+      "是 (nhấn) + vị ngữ = đúng là, quả thật (xác nhận).",
+      "是…，不过/可是/就是…: thừa nhận rồi chuyển ý.",
+      "是 đứng sau chủ ngữ, trước động từ / tính từ / 不 / 没.",
+      "Sau 是… thừa nhận thường là ý ngược lại (不过, 可是), không dùng 所以."
+    ],
+    "mistakes": [
+      {"wrong": "他来是过这里。", "right": "他是来过这里。", "why": "是 nhấn mạnh đứng trước cả cụm động từ (来过), không chen giữa động từ và 过."},
+      {"wrong": "这本书是有意思，所以我不想看了。", "right": "这本书是有意思，不过太长了，我不想看了。", "why": "是… dùng để thừa nhận rồi chuyển sang ý NGƯỢC LẠI, nên đi với 不过 / 可是, không đi với 所以."}
+    ],
+    "examples": [
+      {"zh": "甲：你真的吃过蛇肉吗？乙：我是吃过，味道有点儿像鸡肉。", "vi": "A: Bạn thật sự từng ăn thịt rắn à? B: Tôi đúng là có ăn rồi, vị hơi giống thịt gà."},
+      {"zh": "这个手机是贵，可是用起来真方便。", "vi": "Chiếc điện thoại này đúng là đắt, nhưng dùng thật sự tiện."},
+      {"zh": "我是不太懂电脑，你别笑我。", "vi": "Tôi đúng là không rành máy tính lắm, bạn đừng cười tôi."},
+      {"zh": "他的办法是有点儿麻烦，不过效果很好。", "vi": "Cách của anh ấy đúng là hơi phiền, nhưng hiệu quả rất tốt."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这家饭馆的菜＿＿好吃，不过太贵了。", "opts": ["是", "就", "才", "又"], "a": 0, "vi": "Đồ ăn quán này đúng là ngon, nhưng đắt quá.", "why": "Thừa nhận một ý rồi chuyển sang ý ngược lại: 是 + Adj，不过…. 就好吃, 才好吃, 又好吃 (thiếu vế 又…) không hợp với 不过."},
+      {"t": "choose", "q": "甲：你真的给他打电话了吗？乙：我＿＿打了，可是他没接。", "opts": ["是", "正", "着", "过"], "a": 0, "vi": "A: Bạn thật sự đã gọi cho anh ấy à? B: Tôi đúng là đã gọi, nhưng anh ấy không nghe máy.", "why": "Xác nhận điều đối phương nghi ngờ → 是 + V + 了. 正 không đi với 了 hoàn thành; 着, 过 không đứng trước động từ."},
+      {"t": "choose", "q": "你说得＿＿有道理，不过我还是想再考虑考虑。", "opts": ["是", "就", "才", "又"], "a": 0, "vi": "Bạn nói đúng là có lý, nhưng tôi vẫn muốn suy nghĩ thêm.", "why": "是 + 有道理，不过… = thừa nhận rồi chuyển ý. 就有道理, 才有道理, 又有道理 không đi với 不过 như vậy."},
+      {"t": "choose", "q": "这本书是不错，＿＿有点儿太长了。", "opts": ["不过", "所以", "而且", "因为"], "a": 0, "vi": "Cuốn sách này đúng là hay, nhưng hơi dài quá.", "why": "Sau 是… thừa nhận phải là ý ngược lại → 不过. 所以 (kết quả), 而且 (thêm ý cùng chiều), 因为 (lý do) đều sai logic."},
+      {"t": "order", "parts": ["这个地方", "是", "有点儿远，", "不过", "风景很美。"], "vi": "Nơi này đúng là hơi xa, nhưng phong cảnh rất đẹp.", "why": "S + 是 + vị ngữ (thừa nhận) + 不过 + ý ngược lại. 是 đứng sau chủ ngữ, trước 有点儿远."},
+      {"t": "order", "parts": ["我", "是", "说过", "这句话，", "但不是那个意思。"], "vi": "Tôi đúng là đã nói câu đó, nhưng không phải ý đó.", "why": "是 + V + 过: đúng là đã…; 是 đứng ngay sau chủ ngữ, trước động từ 说过."},
+      {"t": "pos", "q": "我{A}没{B}考虑{C}到{D}这一点，对不起。", "word": "是", "a": 0, "vi": "Tôi đúng là đã không nghĩ tới điểm này, xin lỗi.", "why": "是 nhấn mạnh đứng trước cả cụm phủ định (是没考虑到), không chen giữa 没 và động từ."},
+      {"t": "pos", "q": "他{A}聪明{B}，可是{C}不{D}努力。", "word": "是", "a": 0, "vi": "Anh ấy đúng là thông minh, nhưng không chăm chỉ.", "why": "S + 是 + Adj，可是…: 是 đứng sau chủ ngữ, trước tính từ 聪明."},
+      {"t": "error", "opts": ["他来是过这里。", "这部电影是不错，就是有点儿长。", "这件事我是知道的。", "我是不太会做饭，你别笑我。"], "a": 0, "fix": "他是来过这里。", "vi": "Anh ấy đúng là đã từng đến đây.", "why": "是 nhấn mạnh đứng trước cả cụm động từ 来过, không chen giữa động từ và 过."},
+      {"t": "error", "opts": ["他是来过，可是很快就走了。", "这孩子是聪明，就是太懒了。", "这本书是有意思，所以我不想看了。", "这个办法是麻烦一点儿，不过很有用。"], "a": 2, "fix": "这本书是有意思，不过我没时间看。", "vi": "Cuốn sách này đúng là thú vị, nhưng tôi không có thời gian đọc.", "why": "是… (thừa nhận) phải nối với ý ngược lại bằng 不过 / 可是; dùng 所以 thì mâu thuẫn logic."},
+      {"t": "trans", "vi": "Đúng là tôi có gặp anh ấy, nhưng không nói chuyện với anh ấy.", "parts": ["我", "是", "见过他，", "不过", "没跟他说话。"], "extra": ["所以", "过见"], "why": "是 + V + 过 = đúng là đã…; chuyển ý ngược lại dùng 不过, không dùng 所以."},
+      {"t": "trans", "vi": "Tôi đúng là có hứa với anh ấy, nhưng sau đó quên mất.", "parts": ["我", "是", "答应过他，", "可是", "后来忘了。"], "extra": ["所以", "答应是"], "why": "是 đứng trước động từ 答应过 để xác nhận; thừa nhận rồi chuyển ý dùng 可是."}
+    ]
+  },
+  {
+    "id": "m-yao-duoyi",
+    "level": 4,
+    "cat": "Động từ năng nguyện",
+    "title": "要 nhiều nghĩa: muốn / cần / sắp / phải; 不要 = 别",
+    "pattern": "要 + danh từ / V (muốn: 我要一杯茶, 我要去) · 要 + thời gian / tiền (cần, mất: 要两个小时) · (快 / 就) + 要 + V + 了 (sắp) · 要 + V (phải, nên: 你要多喝水) · 不要 + V = 别 + V (đừng) · không muốn → 不想 · không cần → 不用",
+    "explain": "要 có nhiều nghĩa, phải dựa vào ngữ cảnh. (1) Muốn: 我要喝水. (2) Cần, mất (thời gian, tiền): 去机场要一个小时. (3) Sắp: 要 / 快要 / 就要 + V + 了, cuối câu bắt buộc có 了; khi có từ chỉ thời gian cụ thể (明天, 下个月) thì dùng 就要…了, không dùng 快要…了. (4) Phải, nên: 你要早点儿睡. Phủ định thì khác nhau theo nghĩa: 不要 + V = 别 'đừng'; 'không muốn' là 不想; 'không cần' là 不用.",
+    "points": [
+      "要 = muốn / cần (mất) / sắp / phải — xem ngữ cảnh.",
+      "Sắp: (快/就) 要 + V + 了, cuối câu phải có 了.",
+      "Có thời gian cụ thể → 就要…了 (明天就要考试了), không dùng 快要.",
+      "不要 + V = 别 + V (đừng).",
+      "Không muốn → 不想; không cần → 不用."
+    ],
+    "mistakes": [
+      {"wrong": "明天快要考试了。", "right": "明天就要考试了。", "why": "Có từ chỉ thời gian cụ thể (明天) thì dùng 就要…了; 快要…了 không đi với thời gian cụ thể."},
+      {"wrong": "火车快要开。", "right": "火车快要开了。", "why": "Mẫu 'sắp' (快要 / 就要 / 要…了) bắt buộc có 了 ở cuối câu."}
+    ],
+    "examples": [
+      {"zh": "服务员，我要一碗牛肉面。", "vi": "Phục vụ ơi, tôi muốn một bát mì bò."},
+      {"zh": "坐火车去上海要五个小时。", "vi": "Đi tàu hỏa đến Thượng Hải mất năm tiếng."},
+      {"zh": "快走吧，电影马上就要开始了。", "vi": "Đi nhanh lên, phim sắp bắt đầu rồi."},
+      {"zh": "上课的时候不要玩手机。", "vi": "Trong giờ học đừng chơi điện thoại."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "天这么黑，＿＿下雨了，快回家吧。", "opts": ["要", "会", "想", "能"], "a": 0, "vi": "Trời tối thế này, sắp mưa rồi, mau về nhà đi.", "why": "Sắp xảy ra: 要 + V + 了. 会…了, 想…了, 能…了 không mang nghĩa 'sắp'."},
+      {"t": "choose", "q": "下个星期我们就＿＿放假了。", "opts": ["要", "想", "会", "在"], "a": 0, "vi": "Tuần sau chúng tôi sắp được nghỉ rồi.", "why": "Có thời gian cụ thể (下个星期) + 'sắp' → 就要…了. 想, 会, 在 không tạo nghĩa 'sắp' với 就…了."},
+      {"t": "choose", "q": "从这儿到机场＿＿两个小时，我们早点儿出发吧。", "opts": ["要", "想", "会", "该"], "a": 0, "vi": "Từ đây đến sân bay mất hai tiếng, chúng ta xuất phát sớm chút đi.", "why": "要 + thời gian = cần, mất (bao lâu). 想, 会, 该 không đứng trực tiếp trước khoảng thời gian."},
+      {"t": "choose", "q": "你嗓子疼，＿＿吃辣的。", "opts": ["不要", "没", "不了", "没有"], "a": 0, "vi": "Bạn đau họng, đừng ăn đồ cay.", "why": "Khuyên ngăn 'đừng' = 不要 (= 别). 没 / 没有 phủ định việc đã xảy ra; 不了 chỉ đứng sau động từ (吃不了), không đứng trước."},
+      {"t": "order", "parts": ["明天", "就要", "考试了，", "你", "怎么还在玩？"], "alt": ["你明天就要考试了，怎么还在玩？"], "vi": "Mai thi rồi, sao bạn vẫn còn chơi?", "why": "Thời gian cụ thể 明天 + 就要…了 (sắp). 你 có thể đứng đầu câu hoặc ở vế sau."},
+      {"t": "order", "parts": ["你", "以后", "要", "早点儿", "睡觉。"], "alt": ["以后你要早点儿睡觉。"], "vi": "Sau này bạn phải ngủ sớm một chút.", "why": "要 (phải, nên) đứng trước cụm động từ 早点儿睡觉; 以后 đứng trước hoặc sau chủ ngữ."},
+      {"t": "pos", "q": "明天{A}我们{B}考试{C}了{D}。", "word": "就要", "a": 1, "vi": "Ngày mai chúng tôi thi rồi.", "why": "就要 đứng sau chủ ngữ 我们, trước động từ 考试; cuối câu có 了."},
+      {"t": "pos", "q": "你{A}生病了，{B}多{C}喝{D}水。", "word": "要", "a": 1, "vi": "Bạn bị ốm rồi, phải uống nhiều nước.", "why": "要 (phải, nên) đứng trước cả cụm 多喝水; 多 đứng trước động từ 喝."},
+      {"t": "error", "opts": ["火车快要开了。", "我要买一本词典。", "明天快要考试了。", "做完这些工作要三天。"], "a": 2, "fix": "明天就要考试了。", "vi": "Ngày mai sắp thi rồi.", "why": "Có thời gian cụ thể (明天) thì dùng 就要…了, không dùng 快要…了."},
+      {"t": "error", "opts": ["上课的时候不要说话。", "你要不要一起去？", "他快要毕业。", "飞机就要起飞了。"], "a": 2, "fix": "他快要毕业了。", "vi": "Anh ấy sắp tốt nghiệp rồi.", "why": "Mẫu 'sắp' 快要…了 bắt buộc có 了 ở cuối câu."},
+      {"t": "trans", "vi": "Trời sắp mưa rồi, chúng ta mau về nhà thôi.", "parts": ["天", "要", "下雨了，", "我们", "快回家吧。"], "extra": ["会", "了下雨，"], "why": "'Sắp' = 要 + V + 了; 了 đứng cuối vế câu (下雨了), không đứng trước động từ. 会 không mang nghĩa 'sắp'."},
+      {"t": "trans", "vi": "Trong thư viện đừng nói to.", "parts": ["在图书馆里", "不要", "大声", "说话。"], "extra": ["不用", "说话大声。"], "why": "'Đừng' = 不要 (= 别); 不用 là 'không cần'. Trạng ngữ 大声 đứng trước động từ 说话."}
+    ]
+  }
+]

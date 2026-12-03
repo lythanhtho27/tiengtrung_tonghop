@@ -13,26 +13,232 @@
       "Không dùng 很/非常/太/真 trong câu 比."
     ],
     "mistakes": [
-      {"wrong": "今天比昨天很冷。", "right": "今天比昨天冷多了。", "why": "Câu 比 không dùng 很; muốn nói \"hơn nhiều\" thì thêm 多了 hoặc 得多 sau tính từ."},
-      {"wrong": "我高比他。", "right": "我比他高。", "why": "Tiếng Việt \"tôi cao hơn anh ấy\", nhưng tiếng Trung là 比 + B rồi mới đến tính từ."},
-      {"wrong": "他比我三岁大。", "right": "他比我大三岁。", "why": "Số lượng chênh lệch đứng SAU tính từ: 大三岁."}
+      {
+        "wrong": "今天比昨天很冷。",
+        "right": "今天比昨天冷多了。",
+        "why": "Câu 比 không dùng 很; muốn nói \"hơn nhiều\" thì thêm 多了 hoặc 得多 sau tính từ."
+      },
+      {
+        "wrong": "我高比他。",
+        "right": "我比他高。",
+        "why": "Tiếng Việt \"tôi cao hơn anh ấy\", nhưng tiếng Trung là 比 + B rồi mới đến tính từ."
+      },
+      {
+        "wrong": "他比我三岁大。",
+        "right": "他比我大三岁。",
+        "why": "Số lượng chênh lệch đứng SAU tính từ: 大三岁."
+      }
     ],
     "examples": [
-      {"zh": "这件衣服比那件便宜。", "vi": "Cái áo này rẻ hơn cái kia."},
-      {"zh": "他的汉语比我好得多。", "vi": "Tiếng Trung của anh ấy giỏi hơn tôi nhiều."},
-      {"zh": "今天比昨天还热。", "vi": "Hôm nay còn nóng hơn hôm qua."}
+      {
+        "zh": "这件衣服比那件便宜。",
+        "vi": "Cái áo này rẻ hơn cái kia."
+      },
+      {
+        "zh": "他的汉语比我好得多。",
+        "vi": "Tiếng Trung của anh ấy giỏi hơn tôi nhiều."
+      },
+      {
+        "zh": "今天比昨天还热。",
+        "vi": "Hôm nay còn nóng hơn hôm qua."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "今天比昨天＿＿，你多穿件衣服吧。", "opts": ["冷一点儿", "很冷", "非常冷", "真冷"], "a": 0, "vi": "Hôm nay lạnh hơn hôm qua một chút, bạn mặc thêm áo đi.", "why": "Trong câu 比 không dùng 很/非常/真; mức độ \"một chút\" đặt sau tính từ: 冷一点儿."},
-      {"t": "choose", "q": "哥哥比我高＿＿。", "opts": ["很", "太", "十厘米", "非常"], "a": 2, "vi": "Anh trai cao hơn tôi mười phân.", "why": "Số lượng chênh lệch đứng sau tính từ (高十厘米); 很/太/非常 không dùng trong câu 比."},
-      {"t": "choose", "q": "这件衣服很贵，可是那件比这件＿＿贵。", "opts": ["更", "很", "非常", "太"], "a": 0, "vi": "Cái áo này đắt, nhưng cái kia còn đắt hơn cái này.", "why": "Muốn nói \"còn … hơn\" trong câu 比 thì dùng 更 (hoặc 还) trước tính từ."},
-      {"t": "choose", "q": "他跑得比我快＿＿了。", "opts": ["很", "多", "非常", "太"], "a": 1, "vi": "Anh ấy chạy nhanh hơn tôi nhiều.", "why": "Tính từ + 多了 = hơn nhiều; đây là cách nói mức độ trong câu 比."},
-      {"t": "order", "parts": ["我的", "房间", "比你的", "大一点儿。"], "vi": "Phòng của tôi rộng hơn phòng bạn một chút.", "why": "A (我的房间) + 比 + B (你的) + tính từ + 一点儿."},
-      {"t": "order", "parts": ["坐地铁", "比", "坐公交车", "快得多。"], "vi": "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều.", "why": "A và B có thể là cụm động từ; 得多 đứng sau tính từ để nói \"hơn nhiều\"."},
-      {"t": "pos", "q": "{A}这家饭馆的菜{B}比那家{C}好吃{D}。", "word": "得多", "a": 3, "vi": "Món ăn của quán này ngon hơn quán kia nhiều.", "why": "得多 luôn đứng ngay sau tính từ (好吃得多), không đứng trước."},
-      {"t": "pos", "q": "{A}今天{B}比昨天{C}暖和{D}。", "word": "一点儿", "a": 3, "vi": "Hôm nay ấm hơn hôm qua một chút.", "why": "一点儿 chỉ mức độ chênh lệch nên đứng sau tính từ: 暖和一点儿. Đặt trước tính từ (一点儿暖和) là lỗi dịch theo tiếng Việt \"hơi ấm\"."},
-      {"t": "error", "opts": ["他比我高。", "今天比昨天很热。", "我的汉语比他好一点儿。", "这本书比那本更有意思。"], "a": 1, "fix": "今天比昨天热多了。", "vi": "Hôm nay nóng hơn hôm qua nhiều.", "why": "Câu 比 không dùng 很; thay bằng 多了/得多 sau tính từ."},
-      {"t": "trans", "vi": "Em gái tôi nhỏ hơn tôi ba tuổi.", "parts": ["我妹妹", "比我", "小", "三岁。"], "extra": ["很", "三岁小"], "why": "A 比 B + tính từ + số lượng: 小三岁. Không thêm 很, không đưa số tuổi lên trước tính từ."}
+      {
+        "t": "choose",
+        "q": "今天比昨天＿＿，你多穿件衣服吧。",
+        "opts": [
+          "冷一点儿",
+          "很冷",
+          "非常冷",
+          "真冷"
+        ],
+        "a": 0,
+        "vi": "Hôm nay lạnh hơn hôm qua một chút, bạn mặc thêm áo đi.",
+        "why": "Trong câu 比 không dùng 很/非常/真; mức độ \"một chút\" đặt sau tính từ: 冷一点儿."
+      },
+      {
+        "t": "choose",
+        "q": "哥哥比我高＿＿。",
+        "opts": [
+          "很",
+          "太",
+          "十厘米",
+          "非常"
+        ],
+        "a": 2,
+        "vi": "Anh trai cao hơn tôi mười phân.",
+        "why": "Số lượng chênh lệch đứng sau tính từ (高十厘米); 很/太/非常 không dùng trong câu 比."
+      },
+      {
+        "t": "choose",
+        "q": "这件衣服很贵，可是那件比这件＿＿贵。",
+        "opts": [
+          "更",
+          "很",
+          "非常",
+          "太"
+        ],
+        "a": 0,
+        "vi": "Cái áo này đắt, nhưng cái kia còn đắt hơn cái này.",
+        "why": "Muốn nói \"còn … hơn\" trong câu 比 thì dùng 更 (hoặc 还) trước tính từ."
+      },
+      {
+        "t": "choose",
+        "q": "他跑得比我快＿＿了。",
+        "opts": [
+          "很",
+          "多",
+          "非常",
+          "太"
+        ],
+        "a": 1,
+        "vi": "Anh ấy chạy nhanh hơn tôi nhiều.",
+        "why": "Tính từ + 多了 = hơn nhiều; đây là cách nói mức độ trong câu 比."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我的",
+          "房间",
+          "比你的",
+          "大一点儿。"
+        ],
+        "vi": "Phòng của tôi rộng hơn phòng bạn một chút.",
+        "why": "A (我的房间) + 比 + B (你的) + tính từ + 一点儿."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "坐地铁",
+          "比",
+          "坐公交车",
+          "快得多。"
+        ],
+        "vi": "Đi tàu điện ngầm nhanh hơn đi xe buýt nhiều.",
+        "why": "A và B có thể là cụm động từ; 得多 đứng sau tính từ để nói \"hơn nhiều\"."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这家饭馆的菜{B}比那家{C}好吃{D}。",
+        "word": "得多",
+        "a": 3,
+        "vi": "Món ăn của quán này ngon hơn quán kia nhiều.",
+        "why": "得多 luôn đứng ngay sau tính từ (好吃得多), không đứng trước."
+      },
+      {
+        "t": "pos",
+        "q": "{A}今天{B}比昨天{C}暖和{D}。",
+        "word": "一点儿",
+        "a": 3,
+        "vi": "Hôm nay ấm hơn hôm qua một chút.",
+        "why": "一点儿 chỉ mức độ chênh lệch nên đứng sau tính từ: 暖和一点儿. Đặt trước tính từ (一点儿暖和) là lỗi dịch theo tiếng Việt \"hơi ấm\"."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他比我高。",
+          "今天比昨天很热。",
+          "我的汉语比他好一点儿。",
+          "这本书比那本更有意思。"
+        ],
+        "a": 1,
+        "fix": "今天比昨天热多了。",
+        "vi": "Hôm nay nóng hơn hôm qua nhiều.",
+        "why": "Câu 比 không dùng 很; thay bằng 多了/得多 sau tính từ."
+      },
+      {
+        "t": "trans",
+        "vi": "Em gái tôi nhỏ hơn tôi ba tuổi.",
+        "parts": [
+          "我妹妹",
+          "比我",
+          "小",
+          "三岁。"
+        ],
+        "extra": [
+          "很",
+          "三岁小"
+        ],
+        "why": "A 比 B + tính từ + số lượng: 小三岁. Không thêm 很, không đưa số tuổi lên trước tính từ."
+      },
+      {
+        "t": "choose",
+        "q": "他比我＿＿来了半个小时。",
+        "opts": [
+          "早",
+          "很早",
+          "更早一点"
+        ],
+        "a": 0,
+        "vi": "Anh ấy đến sớm hơn tôi nửa tiếng.",
+        "why": "So sánh có số lượng cụ thể: A + 比 + B + 早/晚 + V + số lượng. Không dùng 很; 更…一点 không đi cùng số lượng."
+      },
+      {
+        "t": "choose",
+        "q": "这次考试比上次难＿＿。",
+        "opts": [
+          "多了",
+          "非常",
+          "太",
+          "很"
+        ],
+        "a": 0,
+        "vi": "Kỳ thi lần này khó hơn lần trước nhiều.",
+        "why": "Câu 比 không dùng 很/非常/太; muốn nói \"hơn nhiều\" thì thêm 多了/得多 sau tính từ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "比",
+          "我",
+          "唱得",
+          "好听。"
+        ],
+        "alt": [
+          "他唱得比我好听。"
+        ],
+        "vi": "Anh ấy hát hay hơn tôi.",
+        "why": "Có bổ ngữ trình độ: 比 + B đứng trước động từ hoặc sau 得 đều được (他比我唱得好听 / 他唱得比我好听)."
+      },
+      {
+        "t": "pos",
+        "q": "{A}今天{B}比{C}昨天{D}冷，多穿点儿吧。",
+        "word": "还",
+        "a": 3,
+        "vi": "Hôm nay còn lạnh hơn hôm qua, mặc thêm áo đi.",
+        "why": "Trong câu 比, 还/更 đứng ngay trước tính từ: 比昨天还冷. Không dùng 很."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他比我跑得快。",
+          "我比他高一点儿。",
+          "今天比昨天热多了。",
+          "这个比那个非常便宜。"
+        ],
+        "a": 3,
+        "fix": "这个比那个便宜多了。",
+        "vi": "Cái này rẻ hơn cái kia nhiều.",
+        "why": "Câu so sánh 比 không dùng 非常/很. Muốn nhấn mạnh dùng 多了/得多 sau tính từ."
+      },
+      {
+        "t": "trans",
+        "vi": "Cái điện thoại này đắt hơn cái kia hai trăm tệ.",
+        "parts": [
+          "这个手机",
+          "比",
+          "那个",
+          "贵",
+          "两百块。"
+        ],
+        "extra": [
+          "很贵",
+          "两百块贵"
+        ],
+        "why": "Số lượng chênh lệch đứng SAU tính từ: 贵两百块. Không dùng 很 trong câu 比."
+      }
     ]
   },
   {
@@ -49,26 +255,233 @@
       "Không dùng 很 sau 没有 B; 不比 không đi với 那么."
     ],
     "mistakes": [
-      {"wrong": "他的汉语没有我很好。", "right": "他的汉语没有我好。", "why": "Câu so sánh không dùng 很; có thể nói 没有我那么好."},
-      {"wrong": "今天不比昨天那么冷。", "right": "今天没有昨天那么冷。", "why": "\"Không lạnh bằng\" dùng 没有…那么; 不比 không đi với 那么."},
-      {"wrong": "我的汉语没有他。", "right": "我的汉语不如他。", "why": "没有 B phải có tính từ phía sau (没有他好); muốn dừng sau B thì dùng 不如."}
+      {
+        "wrong": "他的汉语没有我很好。",
+        "right": "他的汉语没有我好。",
+        "why": "Câu so sánh không dùng 很; có thể nói 没有我那么好."
+      },
+      {
+        "wrong": "今天不比昨天那么冷。",
+        "right": "今天没有昨天那么冷。",
+        "why": "\"Không lạnh bằng\" dùng 没有…那么; 不比 không đi với 那么."
+      },
+      {
+        "wrong": "我的汉语没有他。",
+        "right": "我的汉语不如他。",
+        "why": "没有 B phải có tính từ phía sau (没有他好); muốn dừng sau B thì dùng 不如."
+      }
     ],
     "examples": [
-      {"zh": "这个城市没有上海那么热闹。", "vi": "Thành phố này không náo nhiệt bằng Thượng Hải."},
-      {"zh": "论做饭，我不如妈妈。", "vi": "Nói về nấu ăn thì tôi không bằng mẹ."},
-      {"zh": "她不比你差，你别看不起她。", "vi": "Cô ấy không kém bạn đâu, bạn đừng coi thường cô ấy."}
+      {
+        "zh": "这个城市没有上海那么热闹。",
+        "vi": "Thành phố này không náo nhiệt bằng Thượng Hải."
+      },
+      {
+        "zh": "论做饭，我不如妈妈。",
+        "vi": "Nói về nấu ăn thì tôi không bằng mẹ."
+      },
+      {
+        "zh": "她不比你差，你别看不起她。",
+        "vi": "Cô ấy không kém bạn đâu, bạn đừng coi thường cô ấy."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "北京的冬天＿＿哈尔滨那么冷。", "opts": ["没有", "不比", "不", "比"], "a": 0, "vi": "Mùa đông Bắc Kinh không lạnh bằng Cáp Nhĩ Tân.", "why": "Có 那么 → dùng A没有B那么 + tính từ. 不比 và 比 không đi với 那么."},
-      {"t": "choose", "q": "我的口语＿＿他，我还得多练习。", "opts": ["没有", "不比", "不如", "比"], "a": 2, "vi": "Khẩu ngữ của tôi không bằng anh ấy, tôi còn phải luyện nhiều.", "why": "Sau B không có tính từ → chỉ 不如 đứng một mình được. 没有他 thiếu tính từ, 不比 là \"không hơn\" nên không hợp với câu sau."},
-      {"t": "choose", "q": "—他比你聪明吧？—他＿＿我聪明，我们俩差不多。", "opts": ["不比", "没有", "不如"], "a": 0, "vi": "– Cậu ấy thông minh hơn cậu nhỉ? – Cậu ấy không thông minh hơn tớ, hai đứa tớ xấp xỉ nhau.", "why": "不比 dùng để bác bỏ \"hơn\", ngụ ý bằng nhau (差不多). 没有/不如 nghĩa là cậu ấy kém hơn, mâu thuẫn với câu sau."},
-      {"t": "order", "parts": ["我", "跑得", "没有", "他", "那么快。"], "alt": ["我没有他跑得那么快。"], "vi": "Tôi chạy không nhanh bằng anh ấy.", "why": "Có hai cách: 我跑得没有他那么快 hoặc 我没有他跑得那么快; tính từ luôn đứng cuối sau 那么."},
-      {"t": "order", "parts": ["这家店的", "咖啡", "不如", "那家的", "好喝。"], "vi": "Cà phê quán này không ngon bằng quán kia.", "why": "A + 不如 + B + tính từ; 那家的 = 那家的咖啡 (bỏ danh từ lặp)."},
-      {"t": "pos", "q": "{A}弟弟{B}哥哥{C}那么{D}高。", "word": "没有", "a": 1, "vi": "Em trai không cao bằng anh trai.", "why": "没有 đứng giữa A và B: A没有B那么 + tính từ."},
-      {"t": "pos", "q": "{A}坐火车{B}坐飞机{C}快，{D}但是便宜多了。", "word": "不如", "a": 1, "vi": "Đi tàu hỏa không nhanh bằng đi máy bay, nhưng rẻ hơn nhiều.", "why": "不如 đứng giữa hai vế được so sánh: 坐火车不如坐飞机快."},
-      {"t": "error", "opts": ["他没有我高。", "我的房间没有你的那么大。", "今天不比昨天那么冷。", "我唱歌不如她唱得好。"], "a": 2, "fix": "今天没有昨天那么冷。", "vi": "Hôm nay không lạnh bằng hôm qua.", "why": "Ý \"không … bằng\" dùng 没有…那么; 不比 chỉ dùng để bác bỏ và không đi với 那么."},
-      {"t": "error", "opts": ["这个苹果没有那个甜。", "他的汉语没有我很好。", "我做饭不如妈妈做得好吃。", "这里的东西不比城里贵。"], "a": 1, "fix": "他的汉语没有我好。", "vi": "Tiếng Trung của anh ấy không giỏi bằng tôi.", "why": "Câu so sánh (kể cả 没有) không dùng 很 trước tính từ."},
-      {"t": "trans", "vi": "Phòng này không sáng bằng phòng kia.", "parts": ["这个房间", "没有", "那个房间", "那么亮。"], "extra": ["不比", "很亮。"], "why": "\"Không … bằng\" = 没有 B 那么 + tính từ; không dùng 不比, không thêm 很."}
+      {
+        "t": "choose",
+        "q": "北京的冬天＿＿哈尔滨那么冷。",
+        "opts": [
+          "没有",
+          "不比",
+          "不",
+          "比"
+        ],
+        "a": 0,
+        "vi": "Mùa đông Bắc Kinh không lạnh bằng Cáp Nhĩ Tân.",
+        "why": "Có 那么 → dùng A没有B那么 + tính từ. 不比 và 比 không đi với 那么."
+      },
+      {
+        "t": "choose",
+        "q": "我的口语＿＿他，我还得多练习。",
+        "opts": [
+          "没有",
+          "不比",
+          "不如",
+          "比"
+        ],
+        "a": 2,
+        "vi": "Khẩu ngữ của tôi không bằng anh ấy, tôi còn phải luyện nhiều.",
+        "why": "Sau B không có tính từ → chỉ 不如 đứng một mình được. 没有他 thiếu tính từ, 不比 là \"không hơn\" nên không hợp với câu sau."
+      },
+      {
+        "t": "choose",
+        "q": "—他比你聪明吧？—他＿＿我聪明，我们俩差不多。",
+        "opts": [
+          "不比",
+          "没有",
+          "不如"
+        ],
+        "a": 0,
+        "vi": "– Cậu ấy thông minh hơn cậu nhỉ? – Cậu ấy không thông minh hơn tớ, hai đứa tớ xấp xỉ nhau.",
+        "why": "不比 dùng để bác bỏ \"hơn\", ngụ ý bằng nhau (差不多). 没有/不如 nghĩa là cậu ấy kém hơn, mâu thuẫn với câu sau."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "跑得",
+          "没有",
+          "他",
+          "那么快。"
+        ],
+        "alt": [
+          "我没有他跑得那么快。"
+        ],
+        "vi": "Tôi chạy không nhanh bằng anh ấy.",
+        "why": "Có hai cách: 我跑得没有他那么快 hoặc 我没有他跑得那么快; tính từ luôn đứng cuối sau 那么."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "这家店的",
+          "咖啡",
+          "不如",
+          "那家的",
+          "好喝。"
+        ],
+        "vi": "Cà phê quán này không ngon bằng quán kia.",
+        "why": "A + 不如 + B + tính từ; 那家的 = 那家的咖啡 (bỏ danh từ lặp)."
+      },
+      {
+        "t": "pos",
+        "q": "{A}弟弟{B}哥哥{C}那么{D}高。",
+        "word": "没有",
+        "a": 1,
+        "vi": "Em trai không cao bằng anh trai.",
+        "why": "没有 đứng giữa A và B: A没有B那么 + tính từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}坐火车{B}坐飞机{C}快，{D}但是便宜多了。",
+        "word": "不如",
+        "a": 1,
+        "vi": "Đi tàu hỏa không nhanh bằng đi máy bay, nhưng rẻ hơn nhiều.",
+        "why": "不如 đứng giữa hai vế được so sánh: 坐火车不如坐飞机快."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他没有我高。",
+          "我的房间没有你的那么大。",
+          "今天不比昨天那么冷。",
+          "我唱歌不如她唱得好。"
+        ],
+        "a": 2,
+        "fix": "今天没有昨天那么冷。",
+        "vi": "Hôm nay không lạnh bằng hôm qua.",
+        "why": "Ý \"không … bằng\" dùng 没有…那么; 不比 chỉ dùng để bác bỏ và không đi với 那么."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "这个苹果没有那个甜。",
+          "他的汉语没有我很好。",
+          "我做饭不如妈妈做得好吃。",
+          "这里的东西不比城里贵。"
+        ],
+        "a": 1,
+        "fix": "他的汉语没有我好。",
+        "vi": "Tiếng Trung của anh ấy không giỏi bằng tôi.",
+        "why": "Câu so sánh (kể cả 没有) không dùng 很 trước tính từ."
+      },
+      {
+        "t": "trans",
+        "vi": "Phòng này không sáng bằng phòng kia.",
+        "parts": [
+          "这个房间",
+          "没有",
+          "那个房间",
+          "那么亮。"
+        ],
+        "extra": [
+          "不比",
+          "很亮。"
+        ],
+        "why": "\"Không … bằng\" = 没有 B 那么 + tính từ; không dùng 不比, không thêm 很."
+      },
+      {
+        "t": "choose",
+        "q": "这次考得＿＿上次那么好，我有点儿失望。",
+        "opts": [
+          "没有",
+          "比",
+          "不",
+          "很"
+        ],
+        "a": 0,
+        "vi": "Lần này thi không tốt bằng lần trước, tôi hơi thất vọng.",
+        "why": "Kém hơn: A + 没有 + B + 那么 + tính từ. 比 không đi với 那么; 不 không đứng trực tiếp trước B."
+      },
+      {
+        "t": "choose",
+        "q": "这个办法＿＿那个，我们还是用那个吧。",
+        "opts": [
+          "不如",
+          "没有",
+          "不比"
+        ],
+        "a": 0,
+        "vi": "Cách này không bằng cách kia, chúng ta vẫn nên dùng cách kia.",
+        "why": "不如 có thể đứng một mình không cần tính từ (A不如B). 没有/不比 thường phải có tính từ theo sau."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "说汉语",
+          "没有",
+          "你",
+          "说得",
+          "流利。"
+        ],
+        "vi": "Anh ấy nói tiếng Trung không lưu loát bằng bạn.",
+        "why": "A + V + O + 没有 + B + V得 + tính từ. 没有 + B đứng trước phần V得."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这件{B}衣服{C}那件{D}好看。",
+        "word": "不如",
+        "a": 2,
+        "vi": "Chiếc áo này không đẹp bằng chiếc kia.",
+        "why": "A + 不如 + B + tính từ: 不如 đứng giữa hai thứ được so sánh."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我没有哥哥那么高。",
+          "这里的冬天不如北方冷。",
+          "他不如我很聪明。",
+          "这个电影没有那个有意思。"
+        ],
+        "a": 2,
+        "fix": "他不如我聪明。",
+        "vi": "Anh ấy không thông minh bằng tôi.",
+        "why": "Câu so sánh (cả 不如/没有) không dùng 很 trước tính từ."
+      },
+      {
+        "t": "trans",
+        "vi": "Đi xe buýt không nhanh bằng đi tàu điện ngầm.",
+        "parts": [
+          "坐公交车",
+          "没有",
+          "坐地铁",
+          "快。"
+        ],
+        "extra": [
+          "比",
+          "很快。"
+        ],
+        "why": "\"A không… bằng B\" → A + 没有 + B + tính từ. Không dùng 很 trong câu so sánh."
+      }
     ]
   },
   {
@@ -86,26 +499,232 @@
       "差不多 = xấp xỉ: 这两件衣服差不多大."
     ],
     "mistakes": [
-      {"wrong": "他跟他哥哥一样很高。", "right": "他跟他哥哥一样高。", "why": "Sau 一样 dùng tính từ trơn, không thêm 很."},
-      {"wrong": "我的意见跟你没有一样。", "right": "我的意见跟你不一样。", "why": "Phủ định của 一样 là 不一样."},
-      {"wrong": "他一样高跟他爸爸。", "right": "他跟他爸爸一样高。", "why": "跟 + B đứng trước 一样 và tính từ, không đặt cuối câu như \"cao bằng bố\" trong tiếng Việt."}
+      {
+        "wrong": "他跟他哥哥一样很高。",
+        "right": "他跟他哥哥一样高。",
+        "why": "Sau 一样 dùng tính từ trơn, không thêm 很."
+      },
+      {
+        "wrong": "我的意见跟你没有一样。",
+        "right": "我的意见跟你不一样。",
+        "why": "Phủ định của 一样 là 不一样."
+      },
+      {
+        "wrong": "他一样高跟他爸爸。",
+        "right": "他跟他爸爸一样高。",
+        "why": "跟 + B đứng trước 一样 và tính từ, không đặt cuối câu như \"cao bằng bố\" trong tiếng Việt."
+      }
     ],
     "examples": [
-      {"zh": "我的生日跟你的一样，都是五月。", "vi": "Sinh nhật tôi giống bạn, đều vào tháng Năm."},
-      {"zh": "她的眼睛像星星一样亮。", "vi": "Mắt cô ấy sáng như sao."},
-      {"zh": "与去年相比，今年的收入提高了不少。", "vi": "So với năm ngoái, thu nhập năm nay tăng khá nhiều."}
+      {
+        "zh": "我的生日跟你的一样，都是五月。",
+        "vi": "Sinh nhật tôi giống bạn, đều vào tháng Năm."
+      },
+      {
+        "zh": "她的眼睛像星星一样亮。",
+        "vi": "Mắt cô ấy sáng như sao."
+      },
+      {
+        "zh": "与去年相比，今年的收入提高了不少。",
+        "vi": "So với năm ngoái, thu nhập năm nay tăng khá nhiều."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我的想法跟你＿＿，我也觉得应该早点儿出发。", "opts": ["一样", "像", "比", "相比"], "a": 0, "vi": "Suy nghĩ của tôi giống bạn, tôi cũng thấy nên xuất phát sớm.", "why": "跟 + B + 一样 = giống B. 像 phải đi với 一样 phía sau (像…一样), 比/相比 không đứng cuối như vậy."},
-      {"t": "choose", "q": "她笑起来＿＿一朵花一样。", "opts": ["比", "像", "对", "把"], "a": 1, "vi": "Cô ấy cười lên trông như một đóa hoa.", "why": "Ví von \"như …\" dùng 像…一样."},
-      {"t": "choose", "q": "与去年＿＿，今年来旅游的人多了很多。", "opts": ["相比", "一样", "差不多", "不一样"], "a": 0, "vi": "So với năm ngoái, năm nay người đến du lịch đông hơn nhiều.", "why": "与…相比 = so với …, đứng đầu câu; vế sau mới nói kết quả so sánh."},
-      {"t": "choose", "q": "这两个字的写法＿＿，你别写错了。", "opts": ["不一样", "没有一样", "不像"], "a": 0, "vi": "Cách viết hai chữ này khác nhau, bạn đừng viết sai.", "why": "Phủ định của 一样 là 不一样; 没有一样 sai, 不像 cần có B phía sau."},
-      {"t": "order", "parts": ["他", "跟", "他爸爸", "一样", "高。"], "alt": ["他爸爸跟他一样高。"], "vi": "Anh ấy cao bằng bố.", "why": "A 跟 B 一样 + tính từ; đổi chỗ A và B nghĩa vẫn vậy."},
-      {"t": "order", "parts": ["这里的", "天气", "跟", "我的家乡", "差不多。"], "vi": "Thời tiết ở đây xấp xỉ quê tôi.", "why": "A 跟 B 差不多 = A và B gần như nhau; 差不多 đứng cuối."},
-      {"t": "pos", "q": "{A}这个孩子{B}说话{C}大人{D}一样。", "word": "像", "a": 2, "vi": "Đứa trẻ này nói năng như người lớn.", "why": "像 + đối tượng ví von + 一样: 像大人一样."},
-      {"t": "pos", "q": "{A}十年前{B}相比，{C}这个城市{D}变化很大。", "word": "与", "a": 0, "vi": "So với mười năm trước, thành phố này thay đổi rất nhiều.", "why": "与 đứng trước mốc so sánh: 与十年前相比."},
-      {"t": "error", "opts": ["我的爱好跟他一样。", "这件衣服跟那件差不多大。", "他跟他哥哥一样很高。", "她唱歌像小鸟一样好听。"], "a": 2, "fix": "他跟他哥哥一样高。", "vi": "Anh ấy cao bằng anh trai mình.", "why": "Sau 一样 chỉ dùng tính từ trơn, không thêm 很."},
-      {"t": "trans", "vi": "Cô ấy nói tiếng Trung giỏi y như người Trung Quốc.", "parts": ["她的汉语", "说得", "跟中国人", "一样", "好。"], "extra": ["很好。", "比中国人"], "why": "跟 B 一样 + tính từ (好), không thêm 很; \"y như\" là ngang bằng nên không dùng 比."}
+      {
+        "t": "choose",
+        "q": "我的想法跟你＿＿，我也觉得应该早点儿出发。",
+        "opts": [
+          "一样",
+          "像",
+          "比",
+          "相比"
+        ],
+        "a": 0,
+        "vi": "Suy nghĩ của tôi giống bạn, tôi cũng thấy nên xuất phát sớm.",
+        "why": "跟 + B + 一样 = giống B. 像 phải đi với 一样 phía sau (像…一样), 比/相比 không đứng cuối như vậy."
+      },
+      {
+        "t": "choose",
+        "q": "她笑起来＿＿一朵花一样。",
+        "opts": [
+          "比",
+          "像",
+          "对",
+          "把"
+        ],
+        "a": 1,
+        "vi": "Cô ấy cười lên trông như một đóa hoa.",
+        "why": "Ví von \"như …\" dùng 像…一样."
+      },
+      {
+        "t": "choose",
+        "q": "与去年＿＿，今年来旅游的人多了很多。",
+        "opts": [
+          "相比",
+          "一样",
+          "差不多",
+          "不一样"
+        ],
+        "a": 0,
+        "vi": "So với năm ngoái, năm nay người đến du lịch đông hơn nhiều.",
+        "why": "与…相比 = so với …, đứng đầu câu; vế sau mới nói kết quả so sánh."
+      },
+      {
+        "t": "choose",
+        "q": "这两个字的写法＿＿，你别写错了。",
+        "opts": [
+          "不一样",
+          "没有一样",
+          "不像"
+        ],
+        "a": 0,
+        "vi": "Cách viết hai chữ này khác nhau, bạn đừng viết sai.",
+        "why": "Phủ định của 一样 là 不一样; 没有一样 sai, 不像 cần có B phía sau."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "跟",
+          "他爸爸",
+          "一样",
+          "高。"
+        ],
+        "alt": [
+          "他爸爸跟他一样高。"
+        ],
+        "vi": "Anh ấy cao bằng bố.",
+        "why": "A 跟 B 一样 + tính từ; đổi chỗ A và B nghĩa vẫn vậy."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "这里的",
+          "天气",
+          "跟",
+          "我的家乡",
+          "差不多。"
+        ],
+        "vi": "Thời tiết ở đây xấp xỉ quê tôi.",
+        "why": "A 跟 B 差不多 = A và B gần như nhau; 差不多 đứng cuối."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这个孩子{B}说话{C}大人{D}一样。",
+        "word": "像",
+        "a": 2,
+        "vi": "Đứa trẻ này nói năng như người lớn.",
+        "why": "像 + đối tượng ví von + 一样: 像大人一样."
+      },
+      {
+        "t": "pos",
+        "q": "{A}十年前{B}相比，{C}这个城市{D}变化很大。",
+        "word": "与",
+        "a": 0,
+        "vi": "So với mười năm trước, thành phố này thay đổi rất nhiều.",
+        "why": "与 đứng trước mốc so sánh: 与十年前相比."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我的爱好跟他一样。",
+          "这件衣服跟那件差不多大。",
+          "他跟他哥哥一样很高。",
+          "她唱歌像小鸟一样好听。"
+        ],
+        "a": 2,
+        "fix": "他跟他哥哥一样高。",
+        "vi": "Anh ấy cao bằng anh trai mình.",
+        "why": "Sau 一样 chỉ dùng tính từ trơn, không thêm 很."
+      },
+      {
+        "t": "trans",
+        "vi": "Cô ấy nói tiếng Trung giỏi y như người Trung Quốc.",
+        "parts": [
+          "她的汉语",
+          "说得",
+          "跟中国人",
+          "一样",
+          "好。"
+        ],
+        "extra": [
+          "很好。",
+          "比中国人"
+        ],
+        "why": "跟 B 一样 + tính từ (好), không thêm 很; \"y như\" là ngang bằng nên không dùng 比."
+      },
+      {
+        "t": "choose",
+        "q": "这个孩子长得＿＿他爸爸。",
+        "opts": [
+          "像",
+          "跟",
+          "比"
+        ],
+        "a": 0,
+        "vi": "Đứa bé này trông giống bố nó.",
+        "why": "像 + B có thể đứng một mình nghĩa là \"giống B\". 跟 phải có 一样 phía sau; 比 cần tính từ."
+      },
+      {
+        "t": "choose",
+        "q": "两个人的年龄＿＿，都是二十五岁左右。",
+        "opts": [
+          "差不多",
+          "相比",
+          "不如"
+        ],
+        "a": 0,
+        "vi": "Tuổi của hai người xấp xỉ nhau, đều khoảng 25.",
+        "why": "差不多 = gần như nhau, không khác mấy. 相比 phải có 与/跟 + B; 不如 là kém hơn, trái nghĩa."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我的",
+          "手机",
+          "跟你的",
+          "是",
+          "一样的。"
+        ],
+        "vi": "Điện thoại của tôi giống của bạn.",
+        "why": "A + 跟 + B + 是一样的: 一样 làm vị ngữ, thêm 是…的 để nhấn mạnh."
+      },
+      {
+        "t": "pos",
+        "q": "{A}她{B}跟{C}妈妈{D}爱唱歌。",
+        "word": "一样",
+        "a": 3,
+        "vi": "Cô ấy cũng thích hát giống mẹ.",
+        "why": "A + 跟 + B + 一样 + V/tính từ: 一样 đứng sau B, trước phần được so sánh."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我的看法跟你差不多。",
+          "这个房间跟那个一样大。",
+          "我的手机一样你的。",
+          "与去年相比，今年冷多了。"
+        ],
+        "a": 2,
+        "fix": "我的手机跟你的一样。",
+        "vi": "Điện thoại của tôi giống của bạn.",
+        "why": "一样 không đứng trước B như \"giống B\" trong tiếng Việt; phải dùng 跟/和 + B + 一样."
+      },
+      {
+        "t": "trans",
+        "vi": "Tính cách của tôi không giống chị gái tôi.",
+        "parts": [
+          "我的性格",
+          "跟",
+          "我姐姐",
+          "不一样。"
+        ],
+        "extra": [
+          "一样不。",
+          "比"
+        ],
+        "why": "Phủ định của 跟…一样 là 跟…不一样: 不 đứng trước 一样."
+      }
     ]
   },
   {
@@ -122,26 +741,231 @@
       "Không dùng 很/非常/更 sau 越."
     ],
     "mistakes": [
-      {"wrong": "他的汉语越来越很好。", "right": "他的汉语越来越好。", "why": "越来越 đã chỉ mức độ, không thêm 很."},
-      {"wrong": "越天气越冷。", "right": "天气越来越冷。", "why": "越 đứng sau chủ ngữ, trước tính từ; \"ngày càng\" dùng 越来越."},
-      {"wrong": "我越想更生气。", "right": "我越想越生气。", "why": "\"Càng … càng\" phải lặp 越 ở cả hai vế, không dùng 更 ở vế sau."}
+      {
+        "wrong": "他的汉语越来越很好。",
+        "right": "他的汉语越来越好。",
+        "why": "越来越 đã chỉ mức độ, không thêm 很."
+      },
+      {
+        "wrong": "越天气越冷。",
+        "right": "天气越来越冷。",
+        "why": "越 đứng sau chủ ngữ, trước tính từ; \"ngày càng\" dùng 越来越."
+      },
+      {
+        "wrong": "我越想更生气。",
+        "right": "我越想越生气。",
+        "why": "\"Càng … càng\" phải lặp 越 ở cả hai vế, không dùng 更 ở vế sau."
+      }
     ],
     "examples": [
-      {"zh": "天气越来越热了。", "vi": "Thời tiết ngày càng nóng."},
-      {"zh": "这首歌我越听越喜欢。", "vi": "Bài hát này tôi càng nghe càng thích."},
-      {"zh": "东西越便宜，买的人越多。", "vi": "Đồ càng rẻ thì người mua càng đông."}
+      {
+        "zh": "天气越来越热了。",
+        "vi": "Thời tiết ngày càng nóng."
+      },
+      {
+        "zh": "这首歌我越听越喜欢。",
+        "vi": "Bài hát này tôi càng nghe càng thích."
+      },
+      {
+        "zh": "东西越便宜，买的人越多。",
+        "vi": "Đồ càng rẻ thì người mua càng đông."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "雨越下越＿＿，我们等一会儿再走吧。", "opts": ["大", "很大", "非常大", "更大"], "a": 0, "vi": "Mưa càng lúc càng to, chúng ta đợi một lát rồi đi.", "why": "Sau 越 dùng tính từ trơn; không thêm 很/非常/更."},
-      {"t": "choose", "q": "在中国住了两年，他的汉语说得越来越＿＿了。", "opts": ["流利", "很流利", "非常流利", "更流利"], "a": 0, "vi": "Sống ở Trung Quốc hai năm, anh ấy nói tiếng Trung ngày càng lưu loát.", "why": "越来越 + tính từ trơn; 越来越 đã có nghĩa \"ngày càng\", không thêm từ chỉ mức độ."},
-      {"t": "choose", "q": "＿＿接近考试，我＿＿紧张。", "opts": ["越…越", "越来…越", "又…又", "越…很"], "a": 0, "vi": "Càng gần ngày thi tôi càng căng thẳng.", "why": "\"Càng … càng\" là 越…越, lặp 越 ở cả hai vế. 越来越 chỉ dùng liền một cụm."},
-      {"t": "choose", "q": "这件事我越想＿＿生气。", "opts": ["越", "越来越", "更", "就"], "a": 0, "vi": "Chuyện này tôi càng nghĩ càng tức.", "why": "Vế trước có 越 thì vế sau cũng phải là 越 (越想越生气)."},
-      {"t": "order", "parts": ["这本小说", "我", "越看", "越喜欢。"], "alt": ["我越看这本小说越喜欢。"], "vi": "Cuốn tiểu thuyết này tôi càng đọc càng thích.", "why": "越 + V + 越 + V/tính từ; tân ngữ có thể đưa lên đầu câu hoặc đặt sau động từ thứ nhất."},
-      {"t": "order", "parts": ["来这里", "旅游的人", "越来越", "多了。"], "vi": "Người đến đây du lịch ngày càng đông.", "why": "Chủ ngữ (来这里旅游的人) + 越来越 + tính từ + 了."},
-      {"t": "pos", "q": "{A}孩子们{B}玩儿得{C}开心{D}。", "word": "越来越", "a": 2, "vi": "Bọn trẻ chơi ngày càng vui.", "why": "越来越 đứng ngay trước tính từ: 玩儿得越来越开心."},
-      {"t": "pos", "q": "{A}你{B}练习得越多，{C}说得{D}流利。", "word": "越", "a": 3, "vi": "Bạn luyện tập càng nhiều thì nói càng lưu loát.", "why": "Vế sau cũng cần 越 đứng ngay trước tính từ: 说得越流利."},
-      {"t": "error", "opts": ["天气越来越暖和了。", "他越跑越快。", "她越长越很漂亮。", "这个问题我越想越明白。"], "a": 2, "fix": "她越长越漂亮。", "vi": "Cô bé càng lớn càng xinh.", "why": "Sau 越 không dùng 很; tính từ đứng trơn."},
-      {"t": "trans", "vi": "Tôi càng học tiếng Trung càng thấy thú vị.", "parts": ["我", "越学汉语", "越觉得", "有意思。"], "extra": ["很有意思。", "越来越"], "why": "Càng … càng = 越…越; sau 越 không thêm 很. 越来越 là \"ngày càng\", không chen động từ vào giữa."}
+      {
+        "t": "choose",
+        "q": "雨越下越＿＿，我们等一会儿再走吧。",
+        "opts": [
+          "大",
+          "很大",
+          "非常大",
+          "更大"
+        ],
+        "a": 0,
+        "vi": "Mưa càng lúc càng to, chúng ta đợi một lát rồi đi.",
+        "why": "Sau 越 dùng tính từ trơn; không thêm 很/非常/更."
+      },
+      {
+        "t": "choose",
+        "q": "在中国住了两年，他的汉语说得越来越＿＿了。",
+        "opts": [
+          "流利",
+          "很流利",
+          "非常流利",
+          "更流利"
+        ],
+        "a": 0,
+        "vi": "Sống ở Trung Quốc hai năm, anh ấy nói tiếng Trung ngày càng lưu loát.",
+        "why": "越来越 + tính từ trơn; 越来越 đã có nghĩa \"ngày càng\", không thêm từ chỉ mức độ."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿接近考试，我＿＿紧张。",
+        "opts": [
+          "越…越",
+          "越来…越",
+          "又…又",
+          "越…很"
+        ],
+        "a": 0,
+        "vi": "Càng gần ngày thi tôi càng căng thẳng.",
+        "why": "\"Càng … càng\" là 越…越, lặp 越 ở cả hai vế. 越来越 chỉ dùng liền một cụm."
+      },
+      {
+        "t": "choose",
+        "q": "这件事我越想＿＿生气。",
+        "opts": [
+          "越",
+          "越来越",
+          "更",
+          "就"
+        ],
+        "a": 0,
+        "vi": "Chuyện này tôi càng nghĩ càng tức.",
+        "why": "Vế trước có 越 thì vế sau cũng phải là 越 (越想越生气)."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "这本小说",
+          "我",
+          "越看",
+          "越喜欢。"
+        ],
+        "alt": [
+          "我越看这本小说越喜欢。"
+        ],
+        "vi": "Cuốn tiểu thuyết này tôi càng đọc càng thích.",
+        "why": "越 + V + 越 + V/tính từ; tân ngữ có thể đưa lên đầu câu hoặc đặt sau động từ thứ nhất."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "来这里",
+          "旅游的人",
+          "越来越",
+          "多了。"
+        ],
+        "vi": "Người đến đây du lịch ngày càng đông.",
+        "why": "Chủ ngữ (来这里旅游的人) + 越来越 + tính từ + 了."
+      },
+      {
+        "t": "pos",
+        "q": "{A}孩子们{B}玩儿得{C}开心{D}。",
+        "word": "越来越",
+        "a": 2,
+        "vi": "Bọn trẻ chơi ngày càng vui.",
+        "why": "越来越 đứng ngay trước tính từ: 玩儿得越来越开心."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}练习得越多，{C}说得{D}流利。",
+        "word": "越",
+        "a": 3,
+        "vi": "Bạn luyện tập càng nhiều thì nói càng lưu loát.",
+        "why": "Vế sau cũng cần 越 đứng ngay trước tính từ: 说得越流利."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "天气越来越暖和了。",
+          "他越跑越快。",
+          "她越长越很漂亮。",
+          "这个问题我越想越明白。"
+        ],
+        "a": 2,
+        "fix": "她越长越漂亮。",
+        "vi": "Cô bé càng lớn càng xinh.",
+        "why": "Sau 越 không dùng 很; tính từ đứng trơn."
+      },
+      {
+        "t": "trans",
+        "vi": "Tôi càng học tiếng Trung càng thấy thú vị.",
+        "parts": [
+          "我",
+          "越学汉语",
+          "越觉得",
+          "有意思。"
+        ],
+        "extra": [
+          "很有意思。",
+          "越来越"
+        ],
+        "why": "Càng … càng = 越…越; sau 越 không thêm 很. 越来越 là \"ngày càng\", không chen động từ vào giữa."
+      },
+      {
+        "t": "choose",
+        "q": "你＿＿着急，就越容易出错。",
+        "opts": [
+          "越",
+          "更",
+          "越来越",
+          "就"
+        ],
+        "a": 0,
+        "vi": "Bạn càng sốt ruột thì càng dễ mắc lỗi.",
+        "why": "Cặp 越 A，越 B (càng A càng B). Vế sau có 越 thì vế trước cũng phải là 越."
+      },
+      {
+        "t": "choose",
+        "q": "这孩子越长越＿＿他爸爸了。",
+        "opts": [
+          "像",
+          "很像",
+          "跟",
+          "比"
+        ],
+        "a": 0,
+        "vi": "Đứa bé này càng lớn càng giống bố.",
+        "why": "Sau 越 không dùng 很 (越很像 sai). 越 + 像 + B; 跟/比 không đứng một mình như vậy."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "外面的",
+          "雨",
+          "下得",
+          "越来越",
+          "大了。"
+        ],
+        "vi": "Mưa bên ngoài càng lúc càng to.",
+        "why": "V得 + 越来越 + tính từ: 越来越 đứng sau 得, trước tính từ."
+      },
+      {
+        "t": "pos",
+        "q": "{A}他{B}越{C}说{D}激动。",
+        "word": "越",
+        "a": 3,
+        "vi": "Anh ấy càng nói càng kích động.",
+        "why": "Cấu trúc 越 V 越 tính từ: 越 thứ hai đứng trước 激动."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "这本书越看越有意思。",
+          "我越来越喜欢这个城市了。",
+          "天气越来越很冷了。",
+          "工作越来越不容易找了。"
+        ],
+        "a": 2,
+        "fix": "天气越来越冷了。",
+        "vi": "Thời tiết ngày càng lạnh.",
+        "why": "越来越 đã chứa nghĩa mức độ, không thêm 很/非常 trước tính từ."
+      },
+      {
+        "t": "trans",
+        "vi": "Ông ấy càng già càng khỏe.",
+        "parts": [
+          "他",
+          "越老",
+          "越健康。"
+        ],
+        "extra": [
+          "越来越",
+          "很健康。"
+        ],
+        "why": "Càng A càng B → 越 A 越 B. Không dùng 很 sau 越."
+      }
     ]
   }
 ]

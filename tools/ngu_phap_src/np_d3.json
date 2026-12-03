@@ -13,25 +13,235 @@
       "Hai vế phải cùng loại: 不是老师，而是学生；不是看书，就是听音乐。"
     ],
     "mistakes": [
-      {"wrong": "他不是医生，但是老师。", "right": "他不是医生，而是老师。", "why": "“Không phải… mà là…”: chữ “mà” ở đây dịch là 而是, không phải 但是 (nhưng)."},
-      {"wrong": "他周末不是睡觉，而是玩游戏，从来不出门。", "right": "他周末不是睡觉，就是玩游戏，从来不出门。", "why": "Kể hai việc luân phiên lặp lại (lúc thì… lúc thì…) → 不是…就是; 而是 dùng để sửa hiểu lầm."}
+      {
+        "wrong": "他不是医生，但是老师。",
+        "right": "他不是医生，而是老师。",
+        "why": "“Không phải… mà là…”: chữ “mà” ở đây dịch là 而是, không phải 但是 (nhưng)."
+      },
+      {
+        "wrong": "他周末不是睡觉，而是玩游戏，从来不出门。",
+        "right": "他周末不是睡觉，就是玩游戏，从来不出门。",
+        "why": "Kể hai việc luân phiên lặp lại (lúc thì… lúc thì…) → 不是…就是; 而是 dùng để sửa hiểu lầm."
+      }
     ],
     "examples": [
-      {"zh": "我不是不喜欢这份工作，而是觉得压力太大。", "vi": "Không phải tôi không thích công việc này, mà là thấy áp lực quá lớn."},
-      {"zh": "最近他不是加班，就是出差，很少在家。", "vi": "Dạo này anh ấy không tăng ca thì đi công tác, rất ít khi ở nhà."},
-      {"zh": "成功不是靠运气，而是靠努力。", "vi": "Thành công không phải nhờ may mắn mà là nhờ nỗ lực."}
+      {
+        "zh": "我不是不喜欢这份工作，而是觉得压力太大。",
+        "vi": "Không phải tôi không thích công việc này, mà là thấy áp lực quá lớn."
+      },
+      {
+        "zh": "最近他不是加班，就是出差，很少在家。",
+        "vi": "Dạo này anh ấy không tăng ca thì đi công tác, rất ít khi ở nhà."
+      },
+      {
+        "zh": "成功不是靠运气，而是靠努力。",
+        "vi": "Thành công không phải nhờ may mắn mà là nhờ nỗ lực."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "他不是不想来，＿＿太忙了，没有时间。", "opts": ["而是", "还是", "所以", "或者"], "a": 0, "vi": "Không phải anh ấy không muốn đến, mà là bận quá, không có thời gian.", "why": "Phủ định lý do sai (不想来), khẳng định lý do thật (太忙了) → 不是…而是."},
-      {"t": "choose", "q": "这本书不是小王的，＿＿小李的，只有他们俩喜欢看这种书。", "opts": ["就是", "而是", "还是", "或者"], "a": 0, "vi": "Cuốn sách này không phải của Tiểu Vương thì là của Tiểu Lý, chỉ có hai người họ thích đọc loại sách này.", "why": "Người nói đoán chắc là một trong hai người → 不是…就是. 而是 sẽ khẳng định chắc chắn là của Tiểu Lý, không khớp với “chỉ có hai người họ”."},
-      {"t": "choose", "q": "我说这些不是想批评你，＿＿想帮助你。", "opts": ["而是", "就是", "还是", "或者"], "a": 0, "vi": "Tôi nói những điều này không phải muốn phê bình bạn, mà là muốn giúp bạn.", "why": "Phủ định ý “phê bình”, khẳng định ý “giúp đỡ” → 而是. 就是 nghĩa “hoặc… hoặc…”, không hợp."},
-      {"t": "choose", "q": "她不是我姐姐，＿＿我妈妈的朋友。", "opts": ["而是", "还是", "可是", "或者"], "a": 0, "vi": "Cô ấy không phải chị tôi, mà là bạn của mẹ tôi.", "why": "Sửa hiểu lầm (tưởng là chị) → 不是…而是. 可是 = nhưng, không dùng cho “không phải… mà là…”."},
-      {"t": "order", "parts": ["我", "不是", "不想去，", "而是", "没有时间。"], "alt": ["不是我不想去，而是没有时间。"], "vi": "Tôi không phải không muốn đi, mà là không có thời gian.", "why": "不是…而是 nối hai lý do; 不是 đứng trước hoặc sau chủ ngữ 我 đều được."},
-      {"t": "order", "parts": ["他", "每天", "不是", "加班，", "就是", "出差。"], "alt": ["每天他不是加班，就是出差。"], "vi": "Ngày nào anh ấy cũng không tăng ca thì đi công tác.", "why": "Kể việc lặp lại luân phiên → 不是…就是; trạng ngữ 每天 đứng trước hoặc sau chủ ngữ."},
-      {"t": "pos", "q": "我{A}不是{B}不喜欢你，{C}我们{D}真的不合适。", "word": "而是", "a": 2, "vi": "Không phải anh không thích em, mà là chúng ta thật sự không hợp nhau.", "why": "而是 là liên từ, đứng đầu vế sau, trước chủ ngữ 我们."},
-      {"t": "pos", "q": "这几天{A}不是刮风，{B}下雨，{C}没有一天是{D}晴天。", "word": "就是", "a": 1, "vi": "Mấy hôm nay không gió thì mưa, chẳng có ngày nào nắng.", "why": "就是 đứng ở vế thứ hai của cặp, ngay trước 下雨: 不是刮风，就是下雨."},
-      {"t": "error", "opts": ["他不是老师，而是学生。", "周末我不是看书，就是听音乐。", "他不是医生，但是老师。", "这不是我的错，而是他的错。"], "a": 2, "fix": "他不是医生，而是老师。", "vi": "Anh ấy không phải bác sĩ mà là giáo viên.", "why": "“Không phải… mà là…” = 不是…而是; 但是 (nhưng) không dùng trong cấu trúc này."},
-      {"t": "trans", "vi": "Không phải tôi không muốn nói, mà là tôi không biết.", "parts": ["不是我", "不想说，", "而是", "我不知道。"], "extra": ["但是", "还是"], "why": "Phủ định lý do sai rồi đưa lý do thật → 不是…而是. Chữ “mà” không dịch thành 但是."}
+      {
+        "t": "choose",
+        "q": "他不是不想来，＿＿太忙了，没有时间。",
+        "opts": [
+          "而是",
+          "还是",
+          "所以",
+          "或者"
+        ],
+        "a": 0,
+        "vi": "Không phải anh ấy không muốn đến, mà là bận quá, không có thời gian.",
+        "why": "Phủ định lý do sai (不想来), khẳng định lý do thật (太忙了) → 不是…而是."
+      },
+      {
+        "t": "choose",
+        "q": "这本书不是小王的，＿＿小李的，只有他们俩喜欢看这种书。",
+        "opts": [
+          "就是",
+          "而是",
+          "还是",
+          "或者"
+        ],
+        "a": 0,
+        "vi": "Cuốn sách này không phải của Tiểu Vương thì là của Tiểu Lý, chỉ có hai người họ thích đọc loại sách này.",
+        "why": "Người nói đoán chắc là một trong hai người → 不是…就是. 而是 sẽ khẳng định chắc chắn là của Tiểu Lý, không khớp với “chỉ có hai người họ”."
+      },
+      {
+        "t": "choose",
+        "q": "我说这些不是想批评你，＿＿想帮助你。",
+        "opts": [
+          "而是",
+          "就是",
+          "还是",
+          "或者"
+        ],
+        "a": 0,
+        "vi": "Tôi nói những điều này không phải muốn phê bình bạn, mà là muốn giúp bạn.",
+        "why": "Phủ định ý “phê bình”, khẳng định ý “giúp đỡ” → 而是. 就是 nghĩa “hoặc… hoặc…”, không hợp."
+      },
+      {
+        "t": "choose",
+        "q": "她不是我姐姐，＿＿我妈妈的朋友。",
+        "opts": [
+          "而是",
+          "还是",
+          "可是",
+          "或者"
+        ],
+        "a": 0,
+        "vi": "Cô ấy không phải chị tôi, mà là bạn của mẹ tôi.",
+        "why": "Sửa hiểu lầm (tưởng là chị) → 不是…而是. 可是 = nhưng, không dùng cho “không phải… mà là…”."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "不是",
+          "不想去，",
+          "而是",
+          "没有时间。"
+        ],
+        "alt": [
+          "不是我不想去，而是没有时间。"
+        ],
+        "vi": "Tôi không phải không muốn đi, mà là không có thời gian.",
+        "why": "不是…而是 nối hai lý do; 不是 đứng trước hoặc sau chủ ngữ 我 đều được."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "每天",
+          "不是",
+          "加班，",
+          "就是",
+          "出差。"
+        ],
+        "alt": [
+          "每天他不是加班，就是出差。"
+        ],
+        "vi": "Ngày nào anh ấy cũng không tăng ca thì đi công tác.",
+        "why": "Kể việc lặp lại luân phiên → 不是…就是; trạng ngữ 每天 đứng trước hoặc sau chủ ngữ."
+      },
+      {
+        "t": "pos",
+        "q": "我{A}不是{B}不喜欢你，{C}我们{D}真的不合适。",
+        "word": "而是",
+        "a": 2,
+        "vi": "Không phải anh không thích em, mà là chúng ta thật sự không hợp nhau.",
+        "why": "而是 là liên từ, đứng đầu vế sau, trước chủ ngữ 我们."
+      },
+      {
+        "t": "pos",
+        "q": "这几天{A}不是刮风，{B}下雨，{C}没有一天是{D}晴天。",
+        "word": "就是",
+        "a": 1,
+        "vi": "Mấy hôm nay không gió thì mưa, chẳng có ngày nào nắng.",
+        "why": "就是 đứng ở vế thứ hai của cặp, ngay trước 下雨: 不是刮风，就是下雨."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他不是老师，而是学生。",
+          "周末我不是看书，就是听音乐。",
+          "他不是医生，但是老师。",
+          "这不是我的错，而是他的错。"
+        ],
+        "a": 2,
+        "fix": "他不是医生，而是老师。",
+        "vi": "Anh ấy không phải bác sĩ mà là giáo viên.",
+        "why": "“Không phải… mà là…” = 不是…而是; 但是 (nhưng) không dùng trong cấu trúc này."
+      },
+      {
+        "t": "trans",
+        "vi": "Không phải tôi không muốn nói, mà là tôi không biết.",
+        "parts": [
+          "不是我",
+          "不想说，",
+          "而是",
+          "我不知道。"
+        ],
+        "extra": [
+          "但是",
+          "还是"
+        ],
+        "why": "Phủ định lý do sai rồi đưa lý do thật → 不是…而是. Chữ “mà” không dịch thành 但是."
+      },
+      {
+        "t": "choose",
+        "q": "周末他不是在家看书，＿＿去图书馆，哪儿也不去。",
+        "opts": [
+          "而是",
+          "就是",
+          "还是",
+          "但是"
+        ],
+        "a": 1,
+        "vi": "Cuối tuần anh ấy không ở nhà đọc sách thì đi thư viện, chẳng đi đâu khác.",
+        "why": "Hai khả năng, chắc chắn là một trong hai → 不是 A，就是 B (không… thì…)."
+      },
+      {
+        "t": "choose",
+        "q": "这次失败的原因不是大家不努力，＿＿方法不对。",
+        "opts": [
+          "就是",
+          "还是",
+          "而是",
+          "所以"
+        ],
+        "a": 2,
+        "vi": "Nguyên nhân thất bại lần này không phải mọi người không cố gắng, mà là phương pháp không đúng.",
+        "why": "Phủ định A, khẳng định B → 不是 A，而是 B."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "小猫",
+          "每天",
+          "不是",
+          "吃",
+          "就是",
+          "睡。"
+        ],
+        "vi": "Con mèo nhỏ ngày nào cũng không ăn thì ngủ.",
+        "why": "不是 A 就是 B: liệt kê hai việc luân phiên, không có việc thứ ba."
+      },
+      {
+        "t": "pos",
+        "q": "他{A}说的{B}不是{C}汉语，{D}日语。",
+        "word": "而是",
+        "a": 3,
+        "vi": "Thứ anh ấy nói không phải tiếng Trung, mà là tiếng Nhật.",
+        "why": "而是 đứng đầu vế sau, đưa ra điều đúng sau khi đã phủ định điều trước."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他放假不是睡觉就是玩游戏。",
+          "我不是来找你的，而是来找你哥哥的。",
+          "这不是我的书，是小林的。",
+          "我不是不喜欢他，而且觉得我们不合适。"
+        ],
+        "a": 3,
+        "fix": "我不是不喜欢他，而是觉得我们不合适。",
+        "vi": "Tôi không phải không thích anh ấy, mà là cảm thấy chúng tôi không hợp.",
+        "why": "Đi với 不是 để sửa lại ý là 而是 (mà là), không phải 而且 (hơn nữa)."
+      },
+      {
+        "t": "trans",
+        "vi": "Cái tôi muốn không phải tiền, mà là thời gian.",
+        "parts": [
+          "我想要的",
+          "不是",
+          "钱，",
+          "而是",
+          "时间。"
+        ],
+        "extra": [
+          "但是",
+          "就是"
+        ],
+        "why": "不是 A，而是 B: phủ định A để khẳng định B. 不是…就是 nghĩa là \"không… thì…\" nên sai nghĩa."
+      }
     ]
   },
   {
@@ -48,25 +258,230 @@
       "刚…就 dùng 刚, không dùng 刚才."
     ],
     "mistakes": [
-      {"wrong": "我刚才进门，电话就响了。", "right": "我刚进门，电话就响了。", "why": "刚才 là danh từ chỉ thời gian (lúc nãy), không đi với 就 theo kiểu “vừa… thì đã…”. Phải dùng phó từ 刚."},
-      {"wrong": "我一到家，就他来了。", "right": "我一到家，他就来了。", "why": "就 là phó từ, đứng sau chủ ngữ 他 của vế sau, không đứng trước chủ ngữ như chữ “thì” tiếng Việt."}
+      {
+        "wrong": "我刚才进门，电话就响了。",
+        "right": "我刚进门，电话就响了。",
+        "why": "刚才 là danh từ chỉ thời gian (lúc nãy), không đi với 就 theo kiểu “vừa… thì đã…”. Phải dùng phó từ 刚."
+      },
+      {
+        "wrong": "我一到家，就他来了。",
+        "right": "我一到家，他就来了。",
+        "why": "就 là phó từ, đứng sau chủ ngữ 他 của vế sau, không đứng trước chủ ngữ như chữ “thì” tiếng Việt."
+      }
     ],
     "examples": [
-      {"zh": "他一下课就去图书馆。", "vi": "Cậu ấy hễ tan học là đi thư viện."},
-      {"zh": "我一喝咖啡，晚上就睡不着。", "vi": "Tôi cứ uống cà phê là tối mất ngủ."},
-      {"zh": "我们刚到车站，车就开走了。", "vi": "Chúng tôi vừa đến bến thì xe đã chạy mất."}
+      {
+        "zh": "他一下课就去图书馆。",
+        "vi": "Cậu ấy hễ tan học là đi thư viện."
+      },
+      {
+        "zh": "我一喝咖啡，晚上就睡不着。",
+        "vi": "Tôi cứ uống cà phê là tối mất ngủ."
+      },
+      {
+        "zh": "我们刚到车站，车就开走了。",
+        "vi": "Chúng tôi vừa đến bến thì xe đã chạy mất."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我一到家，＿＿给你打电话。", "opts": ["就", "才", "也", "都"], "a": 0, "vi": "Tôi vừa về đến nhà là gọi điện cho bạn ngay.", "why": "一 đi với 就: việc thứ hai xảy ra ngay sau việc thứ nhất."},
-      {"t": "choose", "q": "他＿＿躺下就睡着了。", "opts": ["一", "刚才", "已经", "正在"], "a": 0, "vi": "Anh ấy vừa nằm xuống là ngủ ngay.", "why": "Cặp 一…就 = vừa… là…. 刚才 là danh từ thời gian, không đi với 就 kiểu này."},
-      {"t": "choose", "q": "我刚到机场，飞机＿＿起飞了。", "opts": ["就", "才", "再", "又"], "a": 0, "vi": "Tôi vừa đến sân bay thì máy bay đã cất cánh rồi.", "why": "刚…就: hai việc nối tiếp rất nhanh. 才 lại mang nghĩa “muộn mới”, ngược ý."},
-      {"t": "choose", "q": "这个孩子很聪明，老师＿＿教他＿＿会了。", "opts": ["一…就", "刚才…就", "又…又", "越…越"], "a": 0, "vi": "Đứa trẻ này rất thông minh, thầy vừa dạy là biết ngay.", "why": "Vừa dạy là biết ngay → 一…就. 刚才 không đứng trong cặp này."},
-      {"t": "order", "parts": ["他", "一", "看到", "妈妈", "就", "哭了。"], "vi": "Thằng bé vừa thấy mẹ là khóc.", "why": "S + 一 + V1 + O + 就 + V2: 一 đứng ngay trước động từ thứ nhất."},
-      {"t": "order", "parts": ["我们", "刚", "走出", "电影院，", "就", "下雨了。"], "vi": "Chúng tôi vừa ra khỏi rạp chiếu phim thì trời mưa.", "why": "刚 đứng sau chủ ngữ, trước động từ 走出; vế sau 就 + 下雨了."},
-      {"t": "pos", "q": "{A}弟弟{B}一回家{C}打开电视{D}。", "word": "就", "a": 2, "vi": "Em trai hễ về nhà là bật tivi.", "why": "就 đứng ngay trước động từ thứ hai 打开: 一回家就打开电视."},
-      {"t": "pos", "q": "我{A}到{B}公司，{C}经理{D}就叫我去开会。", "word": "刚", "a": 0, "vi": "Tôi vừa đến công ty thì giám đốc đã gọi tôi đi họp.", "why": "刚 là phó từ, đứng sau chủ ngữ 我, ngay trước động từ 到."},
-      {"t": "error", "opts": ["我一看就明白了。", "他一下课就去打球。", "我刚才进门，电话就响了。", "她一听这个消息就哭了。"], "a": 2, "fix": "我刚进门，电话就响了。", "vi": "Tôi vừa vào cửa thì điện thoại reo.", "why": "“Vừa mới… thì…” dùng phó từ 刚; 刚才 (lúc nãy) là danh từ thời gian, không ghép với 就 như vậy."},
-      {"t": "trans", "vi": "Vừa tan làm là anh ấy về nhà ngay.", "parts": ["他", "一", "下班", "就", "回家了。"], "extra": ["才", "刚才"], "why": "“Vừa… là…” = 一…就; 一 trước 下班, 就 trước 回家."}
+      {
+        "t": "choose",
+        "q": "我一到家，＿＿给你打电话。",
+        "opts": [
+          "就",
+          "才",
+          "也",
+          "都"
+        ],
+        "a": 0,
+        "vi": "Tôi vừa về đến nhà là gọi điện cho bạn ngay.",
+        "why": "一 đi với 就: việc thứ hai xảy ra ngay sau việc thứ nhất."
+      },
+      {
+        "t": "choose",
+        "q": "他＿＿躺下就睡着了。",
+        "opts": [
+          "一",
+          "刚才",
+          "已经",
+          "正在"
+        ],
+        "a": 0,
+        "vi": "Anh ấy vừa nằm xuống là ngủ ngay.",
+        "why": "Cặp 一…就 = vừa… là…. 刚才 là danh từ thời gian, không đi với 就 kiểu này."
+      },
+      {
+        "t": "choose",
+        "q": "我刚到机场，飞机＿＿起飞了。",
+        "opts": [
+          "就",
+          "才",
+          "再",
+          "又"
+        ],
+        "a": 0,
+        "vi": "Tôi vừa đến sân bay thì máy bay đã cất cánh rồi.",
+        "why": "刚…就: hai việc nối tiếp rất nhanh. 才 lại mang nghĩa “muộn mới”, ngược ý."
+      },
+      {
+        "t": "choose",
+        "q": "这个孩子很聪明，老师＿＿教他＿＿会了。",
+        "opts": [
+          "一…就",
+          "刚才…就",
+          "又…又",
+          "越…越"
+        ],
+        "a": 0,
+        "vi": "Đứa trẻ này rất thông minh, thầy vừa dạy là biết ngay.",
+        "why": "Vừa dạy là biết ngay → 一…就. 刚才 không đứng trong cặp này."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "一",
+          "看到",
+          "妈妈",
+          "就",
+          "哭了。"
+        ],
+        "vi": "Thằng bé vừa thấy mẹ là khóc.",
+        "why": "S + 一 + V1 + O + 就 + V2: 一 đứng ngay trước động từ thứ nhất."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我们",
+          "刚",
+          "走出",
+          "电影院，",
+          "就",
+          "下雨了。"
+        ],
+        "vi": "Chúng tôi vừa ra khỏi rạp chiếu phim thì trời mưa.",
+        "why": "刚 đứng sau chủ ngữ, trước động từ 走出; vế sau 就 + 下雨了."
+      },
+      {
+        "t": "pos",
+        "q": "{A}弟弟{B}一回家{C}打开电视{D}。",
+        "word": "就",
+        "a": 2,
+        "vi": "Em trai hễ về nhà là bật tivi.",
+        "why": "就 đứng ngay trước động từ thứ hai 打开: 一回家就打开电视."
+      },
+      {
+        "t": "pos",
+        "q": "我{A}到{B}公司，{C}经理{D}就叫我去开会。",
+        "word": "刚",
+        "a": 0,
+        "vi": "Tôi vừa đến công ty thì giám đốc đã gọi tôi đi họp.",
+        "why": "刚 là phó từ, đứng sau chủ ngữ 我, ngay trước động từ 到."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我一看就明白了。",
+          "他一下课就去打球。",
+          "我刚才进门，电话就响了。",
+          "她一听这个消息就哭了。"
+        ],
+        "a": 2,
+        "fix": "我刚进门，电话就响了。",
+        "vi": "Tôi vừa vào cửa thì điện thoại reo.",
+        "why": "“Vừa mới… thì…” dùng phó từ 刚; 刚才 (lúc nãy) là danh từ thời gian, không ghép với 就 như vậy."
+      },
+      {
+        "t": "trans",
+        "vi": "Vừa tan làm là anh ấy về nhà ngay.",
+        "parts": [
+          "他",
+          "一",
+          "下班",
+          "就",
+          "回家了。"
+        ],
+        "extra": [
+          "才",
+          "刚才"
+        ],
+        "why": "“Vừa… là…” = 一…就; 一 trước 下班, 就 trước 回家."
+      },
+      {
+        "t": "choose",
+        "q": "天气一冷，我＿＿想吃火锅。",
+        "opts": [
+          "才",
+          "都",
+          "也",
+          "就"
+        ],
+        "a": 3,
+        "vi": "Trời cứ lạnh là tôi lại muốn ăn lẩu.",
+        "why": "一…就… : hễ điều kiện xảy ra thì kết quả theo ngay; 就 đứng sau chủ ngữ của vế sau."
+      },
+      {
+        "t": "choose",
+        "q": "老师一进教室，＿＿。",
+        "opts": [
+          "就同学们安静了",
+          "同学们才安静了",
+          "同学们就安静了"
+        ],
+        "a": 2,
+        "vi": "Thầy giáo vừa vào lớp, học sinh liền im lặng.",
+        "why": "Vế sau có chủ ngữ riêng (同学们) thì 就 đứng SAU chủ ngữ đó. 才 diễn tả muộn, không hợp với 一."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "一",
+          "看见",
+          "这张照片",
+          "就",
+          "想起了奶奶。"
+        ],
+        "vi": "Tôi vừa nhìn thấy bức ảnh này là nhớ đến bà.",
+        "why": "S + 一 + V1 + tân ngữ + 就 + V2: 一 đứng trước động từ thứ nhất, 就 trước động từ thứ hai."
+      },
+      {
+        "t": "pos",
+        "q": "{A}天{B}一黑，{C}小狗{D}回家了。",
+        "word": "就",
+        "a": 3,
+        "vi": "Trời vừa tối là chú chó con về nhà.",
+        "why": "Vế sau có chủ ngữ 小狗 → 就 đứng sau 小狗, ngay trước động từ 回家."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他就一到家睡觉了。",
+          "她一听这个消息就哭了。",
+          "我们刚出门，就下雨了。",
+          "我一累就想喝咖啡。"
+        ],
+        "a": 0,
+        "fix": "他一到家就睡觉了。",
+        "vi": "Anh ấy vừa về đến nhà là đi ngủ.",
+        "why": "一 đi với động từ thứ nhất (一到家), 就 đi với động từ thứ hai (就睡觉); không đặt 就 lên trước."
+      },
+      {
+        "t": "trans",
+        "vi": "Tôi vừa ra khỏi cửa thì nhớ ra là quên mang ví.",
+        "parts": [
+          "我",
+          "一出门",
+          "就",
+          "想起来",
+          "忘了带钱包。"
+        ],
+        "extra": [
+          "才",
+          "刚才"
+        ],
+        "why": "\"Vừa… thì\" → 一…就; 刚才 là \"lúc nãy\" (danh từ thời gian), không dùng thay 一."
+      }
     ]
   },
   {
@@ -83,25 +498,241 @@
       "都/还/也 đứng sau chủ ngữ, trước động từ."
     ],
     "mistakes": [
-      {"wrong": "除了妈妈以外，我们家的人也喜欢吃辣的，只有她不吃。", "right": "除了妈妈以外，我们家的人都喜欢吃辣的，只有她不吃。", "why": "Ý loại trừ (chỉ mẹ không ăn cay) phải dùng 都. Dùng 也 thành nghĩa bổ sung (mẹ thích ăn cay, những người khác cũng thích)."},
-      {"wrong": "除了英语以外，他都会说法语。", "right": "除了英语以外，他还会说法语。", "why": "Ý “biết tiếng Anh, còn biết thêm tiếng Pháp” là bổ sung → 还. 都 chỉ dùng khi loại trừ một ngoại lệ trong một nhóm."}
+      {
+        "wrong": "除了妈妈以外，我们家的人也喜欢吃辣的，只有她不吃。",
+        "right": "除了妈妈以外，我们家的人都喜欢吃辣的，只有她不吃。",
+        "why": "Ý loại trừ (chỉ mẹ không ăn cay) phải dùng 都. Dùng 也 thành nghĩa bổ sung (mẹ thích ăn cay, những người khác cũng thích)."
+      },
+      {
+        "wrong": "除了英语以外，他都会说法语。",
+        "right": "除了英语以外，他还会说法语。",
+        "why": "Ý “biết tiếng Anh, còn biết thêm tiếng Pháp” là bổ sung → 还. 都 chỉ dùng khi loại trừ một ngoại lệ trong một nhóm."
+      }
     ],
     "examples": [
-      {"zh": "除了星期天以外，图书馆每天都开门。", "vi": "Ngoài Chủ nhật ra, thư viện ngày nào cũng mở cửa."},
-      {"zh": "除了做饭，他还会修电脑。", "vi": "Ngoài nấu ăn ra, anh ấy còn biết sửa máy tính."},
-      {"zh": "除了我，大家都去看比赛了。", "vi": "Ngoài tôi ra, mọi người đều đi xem thi đấu rồi."}
+      {
+        "zh": "除了星期天以外，图书馆每天都开门。",
+        "vi": "Ngoài Chủ nhật ra, thư viện ngày nào cũng mở cửa."
+      },
+      {
+        "zh": "除了做饭，他还会修电脑。",
+        "vi": "Ngoài nấu ăn ra, anh ấy còn biết sửa máy tính."
+      },
+      {
+        "zh": "除了我，大家都去看比赛了。",
+        "vi": "Ngoài tôi ra, mọi người đều đi xem thi đấu rồi."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "除了小李以外，我们班的同学＿＿去过长城，只有他没去过。", "opts": ["都", "也", "还", "就"], "a": 0, "vi": "Ngoài Tiểu Lý ra, các bạn lớp tôi đều đã đi Vạn Lý Trường Thành, chỉ có cậu ấy chưa đi.", "why": "Tiểu Lý là ngoại lệ (只有他没去过) → loại trừ → 都. 也/还 là bổ sung, sai nghĩa."},
-      {"t": "choose", "q": "我除了会说汉语，＿＿会说一点儿日语。", "opts": ["还", "都", "就", "才"], "a": 0, "vi": "Ngoài biết nói tiếng Trung, tôi còn biết nói một chút tiếng Nhật.", "why": "Thêm một khả năng nữa → bổ sung → 还."},
-      {"t": "choose", "q": "除了周末＿＿，我每天都要上班。", "opts": ["以外", "以后", "以前", "以上"], "a": 0, "vi": "Ngoài cuối tuần ra, ngày nào tôi cũng phải đi làm.", "why": "Cấu trúc cố định 除了…以外. 以后/以前 là sau/trước (thời gian), 以上 là trở lên."},
-      {"t": "choose", "q": "这道题太难了，除了他，谁＿＿不会做。", "opts": ["都", "还", "只", "就"], "a": 0, "vi": "Bài này khó quá, ngoài cậu ấy ra, không ai làm được.", "why": "Cậu ấy là ngoại lệ, những người khác đều không biết làm → loại trừ, 谁都 = ai cũng."},
-      {"t": "order", "parts": ["除了", "英语", "以外，", "他", "还", "学过法语。"], "alt": ["他除了英语以外，还学过法语。"], "vi": "Ngoài tiếng Anh ra, anh ấy còn học qua tiếng Pháp.", "why": "Bổ sung → 还 đứng sau chủ ngữ 他. 除了…以外 đứng đầu câu hoặc sau chủ ngữ."},
-      {"t": "order", "parts": ["除了", "我", "以外，", "大家", "都", "同意了。"], "vi": "Ngoài tôi ra, mọi người đều đồng ý rồi.", "why": "Loại trừ (tôi không đồng ý) → 都 đứng sau chủ ngữ 大家."},
-      {"t": "pos", "q": "除了{A}小张，{B}其他人{C}来了{D}。", "word": "都", "a": 2, "vi": "Ngoài Tiểu Trương ra, những người khác đều đến rồi.", "why": "Loại trừ → 都, đứng sau chủ ngữ 其他人 và trước động từ 来."},
-      {"t": "pos", "q": "{A}她除了{B}会弹钢琴以外，{C}会{D}画画儿。", "word": "还", "a": 2, "vi": "Ngoài biết chơi đàn piano, cô ấy còn biết vẽ tranh.", "why": "Bổ sung → 还 đứng trước động từ năng nguyện 会 ở vế sau."},
-      {"t": "error", "opts": ["除了牛奶以外，我什么都喝。", "除了北京，他还去过上海和西安。", "除了他以外，我们都知道这件事。", "除了数学以外，他还别的课都学得很好。"], "a": 3, "fix": "除了数学以外，他别的课都学得很好。", "vi": "Ngoài môn toán ra, các môn khác cậu ấy đều học tốt.", "why": "Loại trừ thì chỉ dùng 都; 还 (bổ sung) và 都 (loại trừ) không đi cùng nhau ở đây."},
-      {"t": "trans", "vi": "Ngoài cà phê ra, tôi còn mua hai cái bánh mì.", "parts": ["除了", "咖啡", "以外，", "我", "还买了", "两个面包。"], "extra": ["都买了", "也"], "why": "Có cà phê và mua thêm bánh mì → bổ sung → 还. Dùng 都 sẽ thành nghĩa loại trừ."}
+      {
+        "t": "choose",
+        "q": "除了小李以外，我们班的同学＿＿去过长城，只有他没去过。",
+        "opts": [
+          "都",
+          "也",
+          "还",
+          "就"
+        ],
+        "a": 0,
+        "vi": "Ngoài Tiểu Lý ra, các bạn lớp tôi đều đã đi Vạn Lý Trường Thành, chỉ có cậu ấy chưa đi.",
+        "why": "Tiểu Lý là ngoại lệ (只有他没去过) → loại trừ → 都. 也/还 là bổ sung, sai nghĩa."
+      },
+      {
+        "t": "choose",
+        "q": "我除了会说汉语，＿＿会说一点儿日语。",
+        "opts": [
+          "还",
+          "都",
+          "就",
+          "才"
+        ],
+        "a": 0,
+        "vi": "Ngoài biết nói tiếng Trung, tôi còn biết nói một chút tiếng Nhật.",
+        "why": "Thêm một khả năng nữa → bổ sung → 还."
+      },
+      {
+        "t": "choose",
+        "q": "除了周末＿＿，我每天都要上班。",
+        "opts": [
+          "以外",
+          "以后",
+          "以前",
+          "以上"
+        ],
+        "a": 0,
+        "vi": "Ngoài cuối tuần ra, ngày nào tôi cũng phải đi làm.",
+        "why": "Cấu trúc cố định 除了…以外. 以后/以前 là sau/trước (thời gian), 以上 là trở lên."
+      },
+      {
+        "t": "choose",
+        "q": "这道题太难了，除了他，谁＿＿不会做。",
+        "opts": [
+          "都",
+          "还",
+          "只",
+          "就"
+        ],
+        "a": 0,
+        "vi": "Bài này khó quá, ngoài cậu ấy ra, không ai làm được.",
+        "why": "Cậu ấy là ngoại lệ, những người khác đều không biết làm → loại trừ, 谁都 = ai cũng."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "除了",
+          "英语",
+          "以外，",
+          "他",
+          "还",
+          "学过法语。"
+        ],
+        "alt": [
+          "他除了英语以外，还学过法语。"
+        ],
+        "vi": "Ngoài tiếng Anh ra, anh ấy còn học qua tiếng Pháp.",
+        "why": "Bổ sung → 还 đứng sau chủ ngữ 他. 除了…以外 đứng đầu câu hoặc sau chủ ngữ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "除了",
+          "我",
+          "以外，",
+          "大家",
+          "都",
+          "同意了。"
+        ],
+        "vi": "Ngoài tôi ra, mọi người đều đồng ý rồi.",
+        "why": "Loại trừ (tôi không đồng ý) → 都 đứng sau chủ ngữ 大家."
+      },
+      {
+        "t": "pos",
+        "q": "除了{A}小张，{B}其他人{C}来了{D}。",
+        "word": "都",
+        "a": 2,
+        "vi": "Ngoài Tiểu Trương ra, những người khác đều đến rồi.",
+        "why": "Loại trừ → 都, đứng sau chủ ngữ 其他人 và trước động từ 来."
+      },
+      {
+        "t": "pos",
+        "q": "{A}她除了{B}会弹钢琴以外，{C}会{D}画画儿。",
+        "word": "还",
+        "a": 2,
+        "vi": "Ngoài biết chơi đàn piano, cô ấy còn biết vẽ tranh.",
+        "why": "Bổ sung → 还 đứng trước động từ năng nguyện 会 ở vế sau."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "除了牛奶以外，我什么都喝。",
+          "除了北京，他还去过上海和西安。",
+          "除了他以外，我们都知道这件事。",
+          "除了数学以外，他还别的课都学得很好。"
+        ],
+        "a": 3,
+        "fix": "除了数学以外，他别的课都学得很好。",
+        "vi": "Ngoài môn toán ra, các môn khác cậu ấy đều học tốt.",
+        "why": "Loại trừ thì chỉ dùng 都; 还 (bổ sung) và 都 (loại trừ) không đi cùng nhau ở đây."
+      },
+      {
+        "t": "trans",
+        "vi": "Ngoài cà phê ra, tôi còn mua hai cái bánh mì.",
+        "parts": [
+          "除了",
+          "咖啡",
+          "以外，",
+          "我",
+          "还买了",
+          "两个面包。"
+        ],
+        "extra": [
+          "都买了",
+          "也"
+        ],
+        "why": "Có cà phê và mua thêm bánh mì → bổ sung → 还. Dùng 都 sẽ thành nghĩa loại trừ."
+      },
+      {
+        "t": "choose",
+        "q": "这个周末除了星期六下午，我＿＿有空，你什么时候来都行。",
+        "opts": [
+          "还",
+          "都",
+          "也",
+          "就"
+        ],
+        "a": 1,
+        "vi": "Cuối tuần này ngoài chiều thứ Bảy ra, lúc nào tôi cũng rảnh, bạn đến khi nào cũng được.",
+        "why": "除了 A，都… : loại trừ A, còn lại đều như nhau. 还/也 dùng khi bổ sung thêm (cả A cũng…), sai nghĩa ở đây."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿妈妈以外，家里人都不知道这件事。",
+        "opts": [
+          "只有",
+          "除非",
+          "除了",
+          "不但"
+        ],
+        "a": 2,
+        "vi": "Ngoài mẹ ra, người trong nhà đều không biết chuyện này.",
+        "why": "Đi với 以外 là 除了 (除了…以外). 只有, 除非 không kết hợp với 以外."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "除了",
+          "上课以外，",
+          "他",
+          "还",
+          "在一家咖啡店",
+          "打工。"
+        ],
+        "vi": "Ngoài đi học ra, anh ấy còn làm thêm ở một quán cà phê.",
+        "why": "除了 A 以外，S + 还 + V: bổ sung thêm việc khác; chủ ngữ có thể đứng trước 除了.",
+        "alt": [
+          "他除了上课以外，还在一家咖啡店打工。"
+        ]
+      },
+      {
+        "t": "pos",
+        "q": "除了{A}这本书{B}，{C}其他的{D}我都看过了。",
+        "word": "以外",
+        "a": 1,
+        "vi": "Ngoài cuốn sách này ra, những cuốn khác tôi đều đã đọc.",
+        "why": "以外 đứng ngay sau phần bị loại trừ: 除了这本书以外."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "除了唱歌，她还喜欢跳舞。",
+          "除了他以外，我们都也去过长城。",
+          "除了下雨天，他每天都骑车上班。",
+          "除了你，谁都不知道这件事。"
+        ],
+        "a": 1,
+        "fix": "除了他以外，我们都去过长城。",
+        "vi": "Ngoài anh ấy ra, chúng tôi đều đã đi Vạn Lý Trường Thành.",
+        "why": "Nghĩa loại trừ chỉ cần 都; không dùng 都也 (thứ tự đúng nếu cần là 也都, nhưng ở đây không cần 也)."
+      },
+      {
+        "t": "trans",
+        "vi": "Trừ cá ra, món nào tôi cũng thích ăn.",
+        "parts": [
+          "除了鱼以外，",
+          "什么菜",
+          "我",
+          "都",
+          "喜欢吃。"
+        ],
+        "extra": [
+          "还",
+          "也还"
+        ],
+        "why": "Loại trừ (trừ cá ra) → 除了…以外，…都…; 什么菜 + 都 = món nào cũng.",
+        "alt": [
+          "除了鱼以外，我什么菜都喜欢吃。"
+        ]
+      }
     ]
   },
   {
@@ -118,25 +749,241 @@
       "Hay dùng với 一 + lượng từ + phủ định: 连一句话也没说。"
     ],
     "mistakes": [
-      {"wrong": "我连这个字不认识。", "right": "我连这个字都不认识。", "why": "Câu 连 bắt buộc có 都/也 trước động từ (hoặc trước 不/没); tiếng Việt “ngay cả… cũng” cũng có chữ “cũng” đi kèm."},
-      {"wrong": "他都连饭没吃。", "right": "他连饭都没吃。", "why": "连 đứng trước phần được nhấn mạnh (饭), 都 đứng sau nó: 连 + X + 都."}
+      {
+        "wrong": "我连这个字不认识。",
+        "right": "我连这个字都不认识。",
+        "why": "Câu 连 bắt buộc có 都/也 trước động từ (hoặc trước 不/没); tiếng Việt “ngay cả… cũng” cũng có chữ “cũng” đi kèm."
+      },
+      {
+        "wrong": "他都连饭没吃。",
+        "right": "他连饭都没吃。",
+        "why": "连 đứng trước phần được nhấn mạnh (饭), 都 đứng sau nó: 连 + X + 都."
+      }
     ],
     "examples": [
-      {"zh": "这件事连他的妈妈都不知道。", "vi": "Chuyện này ngay cả mẹ anh ấy cũng không biết."},
-      {"zh": "她紧张得连一句话也说不出来。", "vi": "Cô ấy căng thẳng đến mức một câu cũng không nói ra được."},
-      {"zh": "这么简单的问题，连三岁的孩子都会回答。", "vi": "Câu hỏi đơn giản thế này, ngay cả đứa trẻ ba tuổi cũng trả lời được."}
+      {
+        "zh": "这件事连他的妈妈都不知道。",
+        "vi": "Chuyện này ngay cả mẹ anh ấy cũng không biết."
+      },
+      {
+        "zh": "她紧张得连一句话也说不出来。",
+        "vi": "Cô ấy căng thẳng đến mức một câu cũng không nói ra được."
+      },
+      {
+        "zh": "这么简单的问题，连三岁的孩子都会回答。",
+        "vi": "Câu hỏi đơn giản thế này, ngay cả đứa trẻ ba tuổi cũng trả lời được."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "这个问题太简单了，连小孩子＿＿知道。", "opts": ["都", "就", "才", "还"], "a": 0, "vi": "Câu hỏi này quá đơn giản, ngay cả trẻ con cũng biết.", "why": "连 bắt buộc đi với 都/也."},
-      {"t": "choose", "q": "他忙得＿＿饭都没时间吃。", "opts": ["连", "把", "被", "对"], "a": 0, "vi": "Anh ấy bận đến mức ngay cả cơm cũng không có thời gian ăn.", "why": "Có 都 phía sau và ý nhấn mạnh cực đoan → 连 + 饭 + 都."},
-      {"t": "choose", "q": "我太累了，连一步＿＿不想走了。", "opts": ["也", "就", "才", "又"], "a": 0, "vi": "Tôi mệt quá, đến một bước cũng không muốn đi nữa.", "why": "连 + 一 + lượng từ + 也/都 + phủ định: nhấn mạnh “một chút cũng không”."},
-      {"t": "choose", "q": "＿＿他最好的朋友＿＿不知道这件事。", "opts": ["连…都", "除了…都", "因为…都", "不管…都"], "a": 0, "vi": "Ngay cả người bạn thân nhất của anh ấy cũng không biết chuyện này.", "why": "Nêu trường hợp cực đoan (bạn thân nhất lẽ ra phải biết) → 连…都. 不管 cần từ để hỏi; 除了 cần thêm vế chủ ngữ khác."},
-      {"t": "order", "parts": ["他", "连", "自己的名字", "都", "写错了。"], "vi": "Anh ấy viết sai ngay cả tên của chính mình.", "why": "Tân ngữ 自己的名字 được đưa lên sau 连, trước 都 + động từ."},
-      {"t": "order", "parts": ["我", "昨天", "连", "一口水", "也", "没喝。"], "alt": ["昨天我连一口水也没喝。"], "vi": "Hôm qua tôi đến một ngụm nước cũng không uống.", "why": "连 + 一口水 + 也 + 没 + V; thời gian 昨天 đứng trước hoặc sau chủ ngữ."},
-      {"t": "pos", "q": "她{A}来{B}中国三年了，{C}一次长城{D}都没去过。", "word": "连", "a": 2, "vi": "Cô ấy đến Trung Quốc ba năm rồi mà ngay cả một lần Vạn Lý Trường Thành cũng chưa đi.", "why": "连 đứng ngay trước phần được nhấn mạnh (一次长城), phía sau là 都没 + V."},
-      {"t": "pos", "q": "这件事{A}连{B}老师{C}不{D}知道。", "word": "都", "a": 2, "vi": "Chuyện này ngay cả thầy giáo cũng không biết.", "why": "都 đứng sau phần nhấn mạnh 老师 và trước phủ định 不: 连 + X + 都 + 不 + V."},
-      {"t": "error", "opts": ["连他都不知道。", "我连一个字都看不懂。", "他连早饭没吃就走了。", "这么重的箱子，连他也搬不动。"], "a": 2, "fix": "他连早饭都没吃就走了。", "vi": "Anh ấy ngay cả bữa sáng cũng không ăn đã đi rồi.", "why": "Thiếu 都/也: câu 连 bắt buộc có 都/也 trước 没."},
-      {"t": "trans", "vi": "Ngay cả cuối tuần cô ấy cũng phải đi làm.", "parts": ["她", "连", "周末", "也", "要上班。"], "alt": ["连周末她也要上班。"], "extra": ["就", "把"], "why": "“Ngay cả… cũng…” = 连…也/都; 也 đứng trước động từ năng nguyện 要."}
+      {
+        "t": "choose",
+        "q": "这个问题太简单了，连小孩子＿＿知道。",
+        "opts": [
+          "都",
+          "就",
+          "才",
+          "还"
+        ],
+        "a": 0,
+        "vi": "Câu hỏi này quá đơn giản, ngay cả trẻ con cũng biết.",
+        "why": "连 bắt buộc đi với 都/也."
+      },
+      {
+        "t": "choose",
+        "q": "他忙得＿＿饭都没时间吃。",
+        "opts": [
+          "连",
+          "把",
+          "被",
+          "对"
+        ],
+        "a": 0,
+        "vi": "Anh ấy bận đến mức ngay cả cơm cũng không có thời gian ăn.",
+        "why": "Có 都 phía sau và ý nhấn mạnh cực đoan → 连 + 饭 + 都."
+      },
+      {
+        "t": "choose",
+        "q": "我太累了，连一步＿＿不想走了。",
+        "opts": [
+          "也",
+          "就",
+          "才",
+          "又"
+        ],
+        "a": 0,
+        "vi": "Tôi mệt quá, đến một bước cũng không muốn đi nữa.",
+        "why": "连 + 一 + lượng từ + 也/都 + phủ định: nhấn mạnh “một chút cũng không”."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿他最好的朋友＿＿不知道这件事。",
+        "opts": [
+          "连…都",
+          "除了…都",
+          "因为…都",
+          "不管…都"
+        ],
+        "a": 0,
+        "vi": "Ngay cả người bạn thân nhất của anh ấy cũng không biết chuyện này.",
+        "why": "Nêu trường hợp cực đoan (bạn thân nhất lẽ ra phải biết) → 连…都. 不管 cần từ để hỏi; 除了 cần thêm vế chủ ngữ khác."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "连",
+          "自己的名字",
+          "都",
+          "写错了。"
+        ],
+        "vi": "Anh ấy viết sai ngay cả tên của chính mình.",
+        "why": "Tân ngữ 自己的名字 được đưa lên sau 连, trước 都 + động từ."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "昨天",
+          "连",
+          "一口水",
+          "也",
+          "没喝。"
+        ],
+        "alt": [
+          "昨天我连一口水也没喝。"
+        ],
+        "vi": "Hôm qua tôi đến một ngụm nước cũng không uống.",
+        "why": "连 + 一口水 + 也 + 没 + V; thời gian 昨天 đứng trước hoặc sau chủ ngữ."
+      },
+      {
+        "t": "pos",
+        "q": "她{A}来{B}中国三年了，{C}一次长城{D}都没去过。",
+        "word": "连",
+        "a": 2,
+        "vi": "Cô ấy đến Trung Quốc ba năm rồi mà ngay cả một lần Vạn Lý Trường Thành cũng chưa đi.",
+        "why": "连 đứng ngay trước phần được nhấn mạnh (一次长城), phía sau là 都没 + V."
+      },
+      {
+        "t": "pos",
+        "q": "这件事{A}连{B}老师{C}不{D}知道。",
+        "word": "都",
+        "a": 2,
+        "vi": "Chuyện này ngay cả thầy giáo cũng không biết.",
+        "why": "都 đứng sau phần nhấn mạnh 老师 và trước phủ định 不: 连 + X + 都 + 不 + V."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "连他都不知道。",
+          "我连一个字都看不懂。",
+          "他连早饭没吃就走了。",
+          "这么重的箱子，连他也搬不动。"
+        ],
+        "a": 2,
+        "fix": "他连早饭都没吃就走了。",
+        "vi": "Anh ấy ngay cả bữa sáng cũng không ăn đã đi rồi.",
+        "why": "Thiếu 都/也: câu 连 bắt buộc có 都/也 trước 没."
+      },
+      {
+        "t": "trans",
+        "vi": "Ngay cả cuối tuần cô ấy cũng phải đi làm.",
+        "parts": [
+          "她",
+          "连",
+          "周末",
+          "也",
+          "要上班。"
+        ],
+        "alt": [
+          "连周末她也要上班。"
+        ],
+        "extra": [
+          "就",
+          "把"
+        ],
+        "why": "“Ngay cả… cũng…” = 连…也/都; 也 đứng trước động từ năng nguyện 要."
+      },
+      {
+        "t": "choose",
+        "q": "他太紧张了，连看＿＿没看就签了字。",
+        "opts": [
+          "就",
+          "才",
+          "又",
+          "都"
+        ],
+        "a": 3,
+        "vi": "Anh ấy căng thẳng quá, đến nhìn cũng không nhìn đã ký tên.",
+        "why": "连 + V + 都 + 没 + V: nhấn mạnh đến một hành động đơn giản nhất cũng không làm."
+      },
+      {
+        "t": "choose",
+        "q": "我＿＿他叫什么名字都不知道，怎么会是他的朋友？",
+        "opts": [
+          "连",
+          "把",
+          "被",
+          "对"
+        ],
+        "a": 0,
+        "vi": "Tôi đến tên anh ấy là gì còn không biết, sao có thể là bạn anh ấy?",
+        "why": "连 + (cả một cụm/câu nhỏ) + 都 + V: 连 có thể nhấn mạnh cả cụm \"他叫什么名字\"."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "连",
+          "这么简单的字",
+          "都",
+          "不认识？"
+        ],
+        "vi": "Chữ đơn giản như thế mà bạn cũng không biết?",
+        "why": "连 đứng ngay trước phần được nhấn mạnh (这么简单的字), 都 đứng trước động từ. Phần 连… có thể đưa lên đầu câu.",
+        "alt": [
+          "连这么简单的字你都不认识？"
+        ]
+      },
+      {
+        "t": "pos",
+        "q": "{A}小猴子{B}太饿了，{C}香蕉皮{D}都想吃。",
+        "word": "连",
+        "a": 2,
+        "vi": "Khỉ con đói quá, đến vỏ chuối cũng muốn ăn.",
+        "why": "连 đứng ngay trước phần được nhấn mạnh 香蕉皮, sau đó là 都 + V."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他连饭都忘了吃。",
+          "这件事连他自己也说不清楚。",
+          "我连一次也去过上海。",
+          "她高兴得连话都说不出来了。"
+        ],
+        "a": 2,
+        "fix": "我连一次也没去过上海。",
+        "vi": "Tôi đến một lần cũng chưa từng đi Thượng Hải.",
+        "why": "连 + 一 + lượng từ + 也/都 luôn dùng với phủ định (没/不)."
+      },
+      {
+        "t": "trans",
+        "vi": "Ngay cả tên của tôi anh ấy cũng quên rồi.",
+        "parts": [
+          "他",
+          "连",
+          "我的名字",
+          "都",
+          "忘了。"
+        ],
+        "extra": [
+          "就",
+          "才"
+        ],
+        "why": "连 + phần nhấn mạnh + 都 + V; có thể đưa 连… lên đầu câu.",
+        "alt": [
+          "连我的名字他都忘了。"
+        ]
+      }
     ]
   }
 ]

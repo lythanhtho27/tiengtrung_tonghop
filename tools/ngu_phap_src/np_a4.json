@@ -14,27 +14,229 @@
       "Động từ lặp không đi với 着/过 và không dùng cho việc đang diễn ra (✗正在看看)"
     ],
     "mistakes": [
-      {"wrong": "我们休休息息吧。", "right": "我们休息休息吧。", "why": "Động từ hai âm tiết lặp theo kiểu ABAB. Kiểu AABB chỉ dành cho tính từ (干干净净)."},
-      {"wrong": "她把房间打扫得很干干净净。", "right": "她把房间打扫得干干净净。", "why": "Tính từ lặp đã có nghĩa mức độ cao, không thêm 很 phía trước."},
-      {"wrong": "我们去散步散步吧。", "right": "我们去散散步吧。", "why": "散步 là từ ly hợp (散 + 步), chỉ lặp phần động từ: 散散步."}
+      {
+        "wrong": "我们休休息息吧。",
+        "right": "我们休息休息吧。",
+        "why": "Động từ hai âm tiết lặp theo kiểu ABAB. Kiểu AABB chỉ dành cho tính từ (干干净净)."
+      },
+      {
+        "wrong": "她把房间打扫得很干干净净。",
+        "right": "她把房间打扫得干干净净。",
+        "why": "Tính từ lặp đã có nghĩa mức độ cao, không thêm 很 phía trước."
+      },
+      {
+        "wrong": "我们去散步散步吧。",
+        "right": "我们去散散步吧。",
+        "why": "散步 là từ ly hợp (散 + 步), chỉ lặp phần động từ: 散散步."
+      }
     ],
     "examples": [
-      {"zh": "你尝尝这个菜。", "vi": "Bạn nếm thử món này xem."},
-      {"zh": "这个问题我们再研究研究。", "vi": "Vấn đề này chúng ta nghiên cứu thêm chút nữa."},
-      {"zh": "孩子们高高兴兴地去上学了。", "vi": "Bọn trẻ vui vẻ đi học."},
-      {"zh": "他看了看手表，说：“该走了。”", "vi": "Anh ấy liếc nhìn đồng hồ, nói: \"Đến lúc đi rồi.\""}
+      {
+        "zh": "你尝尝这个菜。",
+        "vi": "Bạn nếm thử món này xem."
+      },
+      {
+        "zh": "这个问题我们再研究研究。",
+        "vi": "Vấn đề này chúng ta nghiên cứu thêm chút nữa."
+      },
+      {
+        "zh": "孩子们高高兴兴地去上学了。",
+        "vi": "Bọn trẻ vui vẻ đi học."
+      },
+      {
+        "zh": "他看了看手表，说：“该走了。”",
+        "vi": "Anh ấy liếc nhìn đồng hồ, nói: \"Đến lúc đi rồi.\""
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "你＿＿这个菜，味道怎么样？", "opts": ["尝尝", "尝着", "尝过尝"], "a": 0, "vi": "Bạn nếm thử món này xem, vị thế nào?", "why": "Mời ai làm thử một chút → động từ lặp AA: 尝尝."},
-      {"t": "choose", "q": "这件事很重要，我们得好好儿＿＿。", "opts": ["研究研究", "研研究究", "研究一研究"], "a": 0, "vi": "Việc này rất quan trọng, chúng ta phải nghiên cứu kỹ một chút.", "why": "Động từ hai âm tiết lặp ABAB; không lặp AABB, và kiểu A一A chỉ dùng cho động từ một âm tiết."},
-      {"t": "choose", "q": "下课后，同学们把教室打扫得＿＿。", "opts": ["干干净净的", "很干干净净", "非常干干净净"], "a": 0, "vi": "Tan học, các bạn quét dọn lớp học sạch sẽ tinh tươm.", "why": "Tính từ lặp AABB đã mang nghĩa mức độ cao, không thêm 很/非常; thường thêm 的 ở cuối."},
-      {"t": "choose", "q": "晚饭以后，爷爷常常去楼下＿＿。", "opts": ["散散步", "散步散步", "散一散步步"], "a": 0, "vi": "Sau bữa tối, ông thường xuống dưới nhà đi dạo một chút.", "why": "散步 là từ ly hợp → chỉ lặp phần động từ: AAB (散散步)."},
-      {"t": "order", "parts": ["你", "帮我", "看看", "这个句子", "吧。"], "vi": "Bạn xem giúp tôi câu này nhé.", "why": "帮我 đứng trước động từ; 看看 = xem thử một chút, giọng nhờ vả nhẹ nhàng."},
-      {"t": "order", "parts": ["孩子们", "高高兴兴地", "跑进了", "教室。"], "vi": "Bọn trẻ vui vẻ chạy vào lớp.", "why": "Tính từ lặp AABB + 地 làm trạng ngữ, đứng trước động từ 跑进."},
-      {"t": "pos", "q": "{A}她{B}想{C}想{D}，然后点了点头。", "word": "了", "a": 2, "vi": "Cô ấy nghĩ một lát rồi gật đầu.", "why": "Việc đã xảy ra thì động từ lặp có dạng A了A: 想了想 (giống 点了点头 ở vế sau)."},
-      {"t": "pos", "q": "{A}你{B}去{C}问一{D}老师吧。", "word": "问", "a": 3, "vi": "Bạn đi hỏi thầy giáo thử xem.", "why": "Dạng A一A: 问一问. Phần 一 nằm giữa hai lần động từ."},
-      {"t": "error", "opts": ["我们去喝杯咖啡，聊聊天吧。", "她每天都打扮得漂漂亮亮的。", "这个房间非常干干净净。", "让我想一想。"], "a": 2, "fix": "这个房间干干净净的。", "vi": "Căn phòng này sạch sẽ tinh tươm.", "why": "Tính từ lặp không đi với 非常/很; thường thêm 的 ở cuối câu."},
-      {"t": "trans", "vi": "Chúng ta nghỉ ngơi một chút đi.", "parts": ["我们", "休息休息", "吧。"], "extra": ["休休息息", "一休息"], "why": "Động từ hai âm tiết lặp ABAB: 休息休息 = nghỉ một chút."}
+      {
+        "t": "choose",
+        "q": "你＿＿这个菜，味道怎么样？",
+        "opts": [
+          "尝尝",
+          "尝着",
+          "尝过尝"
+        ],
+        "a": 0,
+        "vi": "Bạn nếm thử món này xem, vị thế nào?",
+        "why": "Mời ai làm thử một chút → động từ lặp AA: 尝尝."
+      },
+      {
+        "t": "choose",
+        "q": "这件事很重要，我们得好好儿＿＿。",
+        "opts": [
+          "研究研究",
+          "研研究究",
+          "研究一研究"
+        ],
+        "a": 0,
+        "vi": "Việc này rất quan trọng, chúng ta phải nghiên cứu kỹ một chút.",
+        "why": "Động từ hai âm tiết lặp ABAB; không lặp AABB, và kiểu A一A chỉ dùng cho động từ một âm tiết."
+      },
+      {
+        "t": "choose",
+        "q": "下课后，同学们把教室打扫得＿＿。",
+        "opts": [
+          "干干净净的",
+          "很干干净净",
+          "非常干干净净"
+        ],
+        "a": 0,
+        "vi": "Tan học, các bạn quét dọn lớp học sạch sẽ tinh tươm.",
+        "why": "Tính từ lặp AABB đã mang nghĩa mức độ cao, không thêm 很/非常; thường thêm 的 ở cuối."
+      },
+      {
+        "t": "choose",
+        "q": "晚饭以后，爷爷常常去楼下＿＿。",
+        "opts": [
+          "散散步",
+          "散步散步",
+          "散一散步步"
+        ],
+        "a": 0,
+        "vi": "Sau bữa tối, ông thường xuống dưới nhà đi dạo một chút.",
+        "why": "散步 là từ ly hợp → chỉ lặp phần động từ: AAB (散散步)."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "你",
+          "帮我",
+          "看看",
+          "这个句子",
+          "吧。"
+        ],
+        "vi": "Bạn xem giúp tôi câu này nhé.",
+        "why": "帮我 đứng trước động từ; 看看 = xem thử một chút, giọng nhờ vả nhẹ nhàng."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "孩子们",
+          "高高兴兴地",
+          "跑进了",
+          "教室。"
+        ],
+        "vi": "Bọn trẻ vui vẻ chạy vào lớp.",
+        "why": "Tính từ lặp AABB + 地 làm trạng ngữ, đứng trước động từ 跑进."
+      },
+      {
+        "t": "pos",
+        "q": "{A}她{B}想{C}想{D}，然后点了点头。",
+        "word": "了",
+        "a": 2,
+        "vi": "Cô ấy nghĩ một lát rồi gật đầu.",
+        "why": "Việc đã xảy ra thì động từ lặp có dạng A了A: 想了想 (giống 点了点头 ở vế sau)."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}去{C}问一{D}老师吧。",
+        "word": "问",
+        "a": 3,
+        "vi": "Bạn đi hỏi thầy giáo thử xem.",
+        "why": "Dạng A一A: 问一问. Phần 一 nằm giữa hai lần động từ."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我们去喝杯咖啡，聊聊天吧。",
+          "她每天都打扮得漂漂亮亮的。",
+          "这个房间非常干干净净。",
+          "让我想一想。"
+        ],
+        "a": 2,
+        "fix": "这个房间干干净净的。",
+        "vi": "Căn phòng này sạch sẽ tinh tươm.",
+        "why": "Tính từ lặp không đi với 非常/很; thường thêm 的 ở cuối câu."
+      },
+      {
+        "t": "trans",
+        "vi": "Chúng ta nghỉ ngơi một chút đi.",
+        "parts": [
+          "我们",
+          "休息休息",
+          "吧。"
+        ],
+        "extra": [
+          "休休息息",
+          "一休息"
+        ],
+        "why": "Động từ hai âm tiết lặp ABAB: 休息休息 = nghỉ một chút."
+      },
+      {
+        "t": "choose",
+        "q": "你＿＿这件衣服吧，看看合不合适。",
+        "opts": [
+          "试试",
+          "试过",
+          "试了"
+        ],
+        "a": 0,
+        "vi": "Bạn mặc thử chiếc áo này đi, xem có vừa không.",
+        "why": "Lời đề nghị nhẹ nhàng \"thử một chút\" → lặp động từ AA (试试). 试过/试了 chỉ việc đã làm, không dùng trong câu khuyên với 吧."
+      },
+      {
+        "t": "choose",
+        "q": "他＿＿头，什么也没说。",
+        "opts": [
+          "摇了摇",
+          "摇摇了",
+          "摇一摇了"
+        ],
+        "a": 0,
+        "vi": "Anh ấy lắc lắc đầu, không nói gì cả.",
+        "why": "Lặp động từ cho việc đã xảy ra: A了A (摇了摇). 了 đứng giữa hai động từ, không đứng sau."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "周末",
+          "我们",
+          "去公园",
+          "散散步",
+          "吧。"
+        ],
+        "alt": [
+          "我们周末去公园散散步吧。"
+        ],
+        "vi": "Cuối tuần chúng ta đi công viên tản bộ đi.",
+        "why": "Từ ly hợp 散步 lặp theo kiểu AAB: 散散步. Thời gian 周末 có thể đứng trước hoặc sau chủ ngữ."
+      },
+      {
+        "t": "pos",
+        "q": "这个{A}房间{B}收拾得{C}干干净净{D}，真舒服。",
+        "word": "的",
+        "a": 3,
+        "vi": "Căn phòng này được dọn sạch sẽ tinh tươm, thật dễ chịu.",
+        "why": "Tính từ lặp AABB thường mang thêm 的 ở sau khi làm bổ ngữ/vị ngữ: 干干净净的."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我们商量商量再决定吧。",
+          "她的脸红红的。",
+          "你帮我检查检查一下。",
+          "他把桌子擦得干干净净。"
+        ],
+        "a": 2,
+        "fix": "你帮我检查一下。",
+        "vi": "Bạn kiểm tra giúp tôi một chút.",
+        "why": "Động từ lặp (检查检查) đã có nghĩa \"một chút\", không thêm 一下 nữa. Chọn một trong hai: 检查检查 hoặc 检查一下."
+      },
+      {
+        "t": "trans",
+        "vi": "Để tôi suy nghĩ thêm một chút.",
+        "parts": [
+          "让我",
+          "再",
+          "考虑考虑。"
+        ],
+        "extra": [
+          "考考虑虑",
+          "考虑一考虑"
+        ],
+        "why": "Động từ hai âm tiết lặp theo kiểu ABAB (考虑考虑), không lặp AABB, cũng không chen 一 vào giữa."
+      }
     ]
   },
   {
@@ -52,27 +254,243 @@
       "Lặp lại kiểu AAB: 见见面、聊聊天"
     ],
     "mistakes": [
-      {"wrong": "我明天要见面我的老师。", "right": "我明天要跟我的老师见面。", "why": "见面 không mang tân ngữ phía sau; người gặp đặt trước bằng 跟/和. Tiếng Việt \"gặp mặt thầy\" làm người Việt hay mắc lỗi này."},
-      {"wrong": "你能帮忙我吗？", "right": "你能帮我一个忙吗？", "why": "帮忙 đã có tân ngữ 忙; người được giúp chèn vào giữa: 帮我一个忙 / 帮我的忙 (hoặc dùng 帮我)."},
-      {"wrong": "我昨天睡觉了十个小时。", "right": "我昨天睡了十个小时的觉。", "why": "Thời lượng và 了 chèn vào giữa từ ly hợp: 睡了 + thời lượng + (的) + 觉."}
+      {
+        "wrong": "我明天要见面我的老师。",
+        "right": "我明天要跟我的老师见面。",
+        "why": "见面 không mang tân ngữ phía sau; người gặp đặt trước bằng 跟/和. Tiếng Việt \"gặp mặt thầy\" làm người Việt hay mắc lỗi này."
+      },
+      {
+        "wrong": "你能帮忙我吗？",
+        "right": "你能帮我一个忙吗？",
+        "why": "帮忙 đã có tân ngữ 忙; người được giúp chèn vào giữa: 帮我一个忙 / 帮我的忙 (hoặc dùng 帮我)."
+      },
+      {
+        "wrong": "我昨天睡觉了十个小时。",
+        "right": "我昨天睡了十个小时的觉。",
+        "why": "Thời lượng và 了 chèn vào giữa từ ly hợp: 睡了 + thời lượng + (的) + 觉."
+      }
     ],
     "examples": [
-      {"zh": "我们上个月见过一面。", "vi": "Tháng trước chúng tôi đã gặp nhau một lần."},
-      {"zh": "他帮了我很大的忙。", "vi": "Anh ấy đã giúp tôi rất nhiều."},
-      {"zh": "别生我的气了。", "vi": "Đừng giận tôi nữa."},
-      {"zh": "我想和她结婚。", "vi": "Tôi muốn kết hôn với cô ấy."}
+      {
+        "zh": "我们上个月见过一面。",
+        "vi": "Tháng trước chúng tôi đã gặp nhau một lần."
+      },
+      {
+        "zh": "他帮了我很大的忙。",
+        "vi": "Anh ấy đã giúp tôi rất nhiều."
+      },
+      {
+        "zh": "别生我的气了。",
+        "vi": "Đừng giận tôi nữa."
+      },
+      {
+        "zh": "我想和她结婚。",
+        "vi": "Tôi muốn kết hôn với cô ấy."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "你别＿＿了，他不是故意的。", "opts": ["生他的气", "生气他", "气生他"], "a": 0, "vi": "Bạn đừng giận anh ấy nữa, anh ấy không cố ý đâu.", "why": "生气 không mang tân ngữ phía sau; người bị giận chèn vào giữa: 生 + 他的 + 气."},
-      {"t": "choose", "q": "我们只＿＿，不太熟。", "opts": ["见过一面", "见面过一次", "见过面一次"], "a": 0, "vi": "Chúng tôi mới gặp nhau một lần, không thân lắm.", "why": "过 và số lượng chèn giữa từ ly hợp: 见 + 过 + 一 + 面."},
-      {"t": "choose", "q": "他下个月要＿＿结婚了。", "opts": ["和女朋友", "女朋友", "对女朋友", "给女朋友"], "a": 0, "vi": "Tháng sau anh ấy sẽ kết hôn với bạn gái.", "why": "Kết hôn với ai = 和/跟 + người + 结婚. Không dùng 对/给, và không được bỏ giới từ."},
-      {"t": "choose", "q": "你能帮＿＿忙吗？我搬不动这个箱子。", "opts": ["我一个", "一个我", "我了"], "a": 0, "vi": "Bạn giúp tôi một tay được không? Tôi không bê nổi cái thùng này.", "why": "Người được giúp và số lượng chèn vào giữa 帮…忙: 帮我一个忙."},
-      {"t": "order", "parts": ["我", "昨天", "跟", "朋友", "见了面。"], "alt": ["昨天我跟朋友见了面。", "我跟朋友昨天见了面。"], "vi": "Hôm qua tôi đã gặp bạn.", "why": "跟 + người đặt trước 见面; 了 chèn giữa 见 và 面."},
-      {"t": "order", "parts": ["他", "昨天晚上", "只", "睡了", "四个小时的觉。"], "alt": ["昨天晚上他只睡了四个小时的觉。"], "vi": "Tối qua anh ấy chỉ ngủ có bốn tiếng.", "why": "Thời lượng chèn giữa từ ly hợp: 睡了 + 四个小时的 + 觉."},
-      {"t": "pos", "q": "{A}我们{B}上个星期{C}见{D}面。", "word": "过", "a": 3, "vi": "Tuần trước chúng tôi đã gặp nhau.", "why": "过 chèn giữa phần động từ và phần tân ngữ của từ ly hợp: 见过面."},
-      {"t": "pos", "q": "{A}你{B}别{C}生{D}气了。", "word": "我的", "a": 3, "vi": "Bạn đừng giận tôi nữa.", "why": "Người bị giận chèn vào giữa 生 và 气: 生我的气."},
-      {"t": "error", "opts": ["我们明天见面吧。", "他帮了我很多忙。", "我想见面你的父母。", "她生了一天的气。"], "a": 2, "fix": "我想和你的父母见面。", "vi": "Tôi muốn gặp bố mẹ bạn.", "why": "见面 không mang tân ngữ phía sau; dùng 和/跟 + người + 见面."},
-      {"t": "trans", "vi": "Tôi muốn giúp anh ấy một tay.", "parts": ["我", "想", "帮他", "一个忙。"], "extra": ["帮忙他", "帮忙"], "why": "帮忙 không mang tân ngữ phía sau; người được giúp chèn vào giữa: 帮他一个忙."}
+      {
+        "t": "choose",
+        "q": "你别＿＿了，他不是故意的。",
+        "opts": [
+          "生他的气",
+          "生气他",
+          "气生他"
+        ],
+        "a": 0,
+        "vi": "Bạn đừng giận anh ấy nữa, anh ấy không cố ý đâu.",
+        "why": "生气 không mang tân ngữ phía sau; người bị giận chèn vào giữa: 生 + 他的 + 气."
+      },
+      {
+        "t": "choose",
+        "q": "我们只＿＿，不太熟。",
+        "opts": [
+          "见过一面",
+          "见面过一次",
+          "见过面一次"
+        ],
+        "a": 0,
+        "vi": "Chúng tôi mới gặp nhau một lần, không thân lắm.",
+        "why": "过 và số lượng chèn giữa từ ly hợp: 见 + 过 + 一 + 面."
+      },
+      {
+        "t": "choose",
+        "q": "他下个月要＿＿结婚了。",
+        "opts": [
+          "和女朋友",
+          "女朋友",
+          "对女朋友",
+          "给女朋友"
+        ],
+        "a": 0,
+        "vi": "Tháng sau anh ấy sẽ kết hôn với bạn gái.",
+        "why": "Kết hôn với ai = 和/跟 + người + 结婚. Không dùng 对/给, và không được bỏ giới từ."
+      },
+      {
+        "t": "choose",
+        "q": "你能帮＿＿忙吗？我搬不动这个箱子。",
+        "opts": [
+          "我一个",
+          "一个我",
+          "我了"
+        ],
+        "a": 0,
+        "vi": "Bạn giúp tôi một tay được không? Tôi không bê nổi cái thùng này.",
+        "why": "Người được giúp và số lượng chèn vào giữa 帮…忙: 帮我一个忙."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我",
+          "昨天",
+          "跟",
+          "朋友",
+          "见了面。"
+        ],
+        "alt": [
+          "昨天我跟朋友见了面。",
+          "我跟朋友昨天见了面。"
+        ],
+        "vi": "Hôm qua tôi đã gặp bạn.",
+        "why": "跟 + người đặt trước 见面; 了 chèn giữa 见 và 面."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他",
+          "昨天晚上",
+          "只",
+          "睡了",
+          "四个小时的觉。"
+        ],
+        "alt": [
+          "昨天晚上他只睡了四个小时的觉。"
+        ],
+        "vi": "Tối qua anh ấy chỉ ngủ có bốn tiếng.",
+        "why": "Thời lượng chèn giữa từ ly hợp: 睡了 + 四个小时的 + 觉."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我们{B}上个星期{C}见{D}面。",
+        "word": "过",
+        "a": 3,
+        "vi": "Tuần trước chúng tôi đã gặp nhau.",
+        "why": "过 chèn giữa phần động từ và phần tân ngữ của từ ly hợp: 见过面."
+      },
+      {
+        "t": "pos",
+        "q": "{A}你{B}别{C}生{D}气了。",
+        "word": "我的",
+        "a": 3,
+        "vi": "Bạn đừng giận tôi nữa.",
+        "why": "Người bị giận chèn vào giữa 生 và 气: 生我的气."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我们明天见面吧。",
+          "他帮了我很多忙。",
+          "我想见面你的父母。",
+          "她生了一天的气。"
+        ],
+        "a": 2,
+        "fix": "我想和你的父母见面。",
+        "vi": "Tôi muốn gặp bố mẹ bạn.",
+        "why": "见面 không mang tân ngữ phía sau; dùng 和/跟 + người + 见面."
+      },
+      {
+        "t": "trans",
+        "vi": "Tôi muốn giúp anh ấy một tay.",
+        "parts": [
+          "我",
+          "想",
+          "帮他",
+          "一个忙。"
+        ],
+        "extra": [
+          "帮忙他",
+          "帮忙"
+        ],
+        "why": "帮忙 không mang tân ngữ phía sau; người được giúp chèn vào giữa: 帮他一个忙."
+      },
+      {
+        "t": "choose",
+        "q": "我＿＿过你的忙，你不记得了吗？",
+        "opts": [
+          "帮",
+          "帮忙",
+          "帮了"
+        ],
+        "a": 0,
+        "vi": "Tôi đã từng giúp bạn mà, bạn không nhớ sao?",
+        "why": "帮忙 là từ ly hợp: 过 và \"你的\" chen vào giữa: 帮过你的忙. Không nói 帮忙过."
+      },
+      {
+        "t": "choose",
+        "q": "我们找个地方坐下来＿＿吧。",
+        "opts": [
+          "聊聊天儿",
+          "聊天聊天",
+          "聊天儿聊天儿"
+        ],
+        "a": 0,
+        "vi": "Chúng ta tìm chỗ ngồi xuống tán gẫu chút đi.",
+        "why": "Từ ly hợp lặp theo kiểu AAB (聊聊天儿), không lặp cả từ như động từ thường."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "他们",
+          "结婚",
+          "已经",
+          "五年了。"
+        ],
+        "alt": [
+          "他们已经结婚五年了。"
+        ],
+        "vi": "Họ kết hôn đã năm năm rồi.",
+        "why": "Từ ly hợp không mang thời lượng trực tiếp sau nó; có thể nói 结婚已经五年了 hoặc 已经结婚五年了 (thời gian tính từ lúc kết hôn)."
+      },
+      {
+        "t": "pos",
+        "q": "{A}我{B}洗{C}澡{D}就睡觉。",
+        "word": "完",
+        "a": 2,
+        "vi": "Tôi tắm xong là đi ngủ.",
+        "why": "Bổ ngữ kết quả chen vào giữa từ ly hợp: 洗完澡. Không nói 洗澡完."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "他请了三天假。",
+          "我们俩聊了很久的天。",
+          "她跟男朋友分手了。",
+          "我昨天见面了我的老同学。"
+        ],
+        "a": 3,
+        "fix": "我昨天跟我的老同学见面了。",
+        "vi": "Hôm qua tôi gặp bạn học cũ.",
+        "why": "见面 đã có tân ngữ bên trong (面), không mang thêm tân ngữ sau. Người gặp đưa ra trước bằng 跟/和."
+      },
+      {
+        "t": "trans",
+        "vi": "Hôm qua tôi bơi một tiếng.",
+        "parts": [
+          "我",
+          "昨天",
+          "游了",
+          "一个小时的",
+          "泳。"
+        ],
+        "extra": [
+          "游泳了",
+          "游泳"
+        ],
+        "alt": [
+          "昨天我游了一个小时的泳。"
+        ],
+        "why": "Thời lượng chen vào giữa từ ly hợp 游泳: 游了 + 一个小时的 + 泳. Không đặt sau cả từ như tiếng Việt."
+      }
     ]
   },
   {
@@ -89,27 +507,231 @@
       "Danh từ cuối thường có số lượng, chưa xác định; không dùng 这个/那个"
     ],
     "mistakes": [
-      {"wrong": "在桌子上放着一本书。", "right": "桌子上放着一本书。", "why": "Câu tồn hiện mở đầu bằng nơi chốn làm chủ ngữ, không thêm 在 phía trước."},
-      {"wrong": "前面走过来那个人。", "right": "前面走过来一个人。", "why": "Người/vật xuất hiện trong câu tồn hiện là chưa xác định → dùng 一个, không dùng 那个."},
-      {"wrong": "我们班来一个新同学了。", "right": "我们班来了一个新同学。", "why": "Câu chỉ xuất hiện: V + 了 + số lượng + N; 了 đứng ngay sau động từ."}
+      {
+        "wrong": "在桌子上放着一本书。",
+        "right": "桌子上放着一本书。",
+        "why": "Câu tồn hiện mở đầu bằng nơi chốn làm chủ ngữ, không thêm 在 phía trước."
+      },
+      {
+        "wrong": "前面走过来那个人。",
+        "right": "前面走过来一个人。",
+        "why": "Người/vật xuất hiện trong câu tồn hiện là chưa xác định → dùng 一个, không dùng 那个."
+      },
+      {
+        "wrong": "我们班来一个新同学了。",
+        "right": "我们班来了一个新同学。",
+        "why": "Câu chỉ xuất hiện: V + 了 + số lượng + N; 了 đứng ngay sau động từ."
+      }
     ],
     "examples": [
-      {"zh": "桌子上放着一本词典。", "vi": "Trên bàn để một quyển từ điển."},
-      {"zh": "墙上挂着一张中国地图。", "vi": "Trên tường treo một tấm bản đồ Trung Quốc."},
-      {"zh": "前面走过来一个人。", "vi": "Phía trước có một người đi tới."},
-      {"zh": "昨天我们家来了一位客人。", "vi": "Hôm qua nhà tôi có một vị khách đến."}
+      {
+        "zh": "桌子上放着一本词典。",
+        "vi": "Trên bàn để một quyển từ điển."
+      },
+      {
+        "zh": "墙上挂着一张中国地图。",
+        "vi": "Trên tường treo một tấm bản đồ Trung Quốc."
+      },
+      {
+        "zh": "前面走过来一个人。",
+        "vi": "Phía trước có một người đi tới."
+      },
+      {
+        "zh": "昨天我们家来了一位客人。",
+        "vi": "Hôm qua nhà tôi có một vị khách đến."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "门口＿＿着一只小狗。", "opts": ["坐", "坐在", "在坐"], "a": 0, "vi": "Ở cửa có một chú chó con đang ngồi.", "why": "Nơi chốn + V + 着 + số lượng + N. 坐在 cần nơi chốn theo sau, không đi với 着 ở đây."},
-      {"t": "choose", "q": "＿＿停着一辆红色的汽车。", "opts": ["楼下", "在楼下", "楼下有"], "a": 0, "vi": "Dưới nhà có đỗ một chiếc ô tô màu đỏ.", "why": "Câu tồn hiện mở đầu trực tiếp bằng nơi chốn, không thêm 在; đã có động từ 停着 thì không thêm 有."},
-      {"t": "choose", "q": "我们班新来了＿＿。", "opts": ["一个同学", "那个同学", "同学们"], "a": 0, "vi": "Lớp chúng tôi mới có một bạn mới đến.", "why": "Người xuất hiện là người chưa xác định → số lượng + N (一个同学), không dùng 那个 hay 们."},
-      {"t": "order", "parts": ["墙上", "挂着", "一张", "全家人的", "照片。"], "vi": "Trên tường treo một tấm ảnh cả nhà.", "why": "Nơi chốn (墙上) + V着 + số lượng (一张) + định ngữ + N."},
-      {"t": "order", "parts": ["教室里", "走出来了", "几个", "学生。"], "vi": "Từ trong lớp học đi ra mấy học sinh.", "why": "Nơi chốn + V + bổ ngữ xu hướng + số lượng + N: người xuất hiện đứng cuối câu."},
-      {"t": "order", "parts": ["前天", "我们公司", "来了", "一位", "新经理。"], "alt": ["我们公司前天来了一位新经理。"], "vi": "Hôm kia công ty chúng tôi có một giám đốc mới đến.", "why": "Thời gian/nơi chốn + 来了 + 一位 + N. Thời gian có thể đứng đầu câu hoặc sau nơi chốn."},
-      {"t": "pos", "q": "{A}床上{B}躺{C}一只{D}小猫。", "word": "着", "a": 2, "vi": "Trên giường có một con mèo con đang nằm.", "why": "Tồn tại: nơi chốn + V + 着 + số lượng + N → 躺着一只小猫."},
-      {"t": "pos", "q": "{A}昨天晚上{B}我们楼{C}搬走{D}一家人。", "word": "了", "a": 3, "vi": "Tối qua tòa nhà chúng tôi có một gia đình chuyển đi.", "why": "Mất đi: V + bổ ngữ (搬走) + 了 + số lượng + N."},
-      {"t": "error", "opts": ["路边种着很多树。", "在墙上贴着一张画儿。", "前面跑过来一只狗。", "我们班来了两个新同学。"], "a": 1, "fix": "墙上贴着一张画儿。", "vi": "Trên tường dán một bức tranh.", "why": "Câu tồn hiện bắt đầu bằng nơi chốn, không có 在 ở đầu câu."},
-      {"t": "trans", "vi": "Trong vườn nở rất nhiều hoa.", "parts": ["花园里", "开着", "很多", "花。"], "extra": ["在", "有"], "why": "Nơi chốn + V着 + số lượng + N; không thêm 在 ở đầu, đã có động từ 开着 thì không cần 有."}
+      {
+        "t": "choose",
+        "q": "门口＿＿着一只小狗。",
+        "opts": [
+          "坐",
+          "坐在",
+          "在坐"
+        ],
+        "a": 0,
+        "vi": "Ở cửa có một chú chó con đang ngồi.",
+        "why": "Nơi chốn + V + 着 + số lượng + N. 坐在 cần nơi chốn theo sau, không đi với 着 ở đây."
+      },
+      {
+        "t": "choose",
+        "q": "＿＿停着一辆红色的汽车。",
+        "opts": [
+          "楼下",
+          "在楼下",
+          "楼下有"
+        ],
+        "a": 0,
+        "vi": "Dưới nhà có đỗ một chiếc ô tô màu đỏ.",
+        "why": "Câu tồn hiện mở đầu trực tiếp bằng nơi chốn, không thêm 在; đã có động từ 停着 thì không thêm 有."
+      },
+      {
+        "t": "choose",
+        "q": "我们班新来了＿＿。",
+        "opts": [
+          "一个同学",
+          "那个同学",
+          "同学们"
+        ],
+        "a": 0,
+        "vi": "Lớp chúng tôi mới có một bạn mới đến.",
+        "why": "Người xuất hiện là người chưa xác định → số lượng + N (一个同学), không dùng 那个 hay 们."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "墙上",
+          "挂着",
+          "一张",
+          "全家人的",
+          "照片。"
+        ],
+        "vi": "Trên tường treo một tấm ảnh cả nhà.",
+        "why": "Nơi chốn (墙上) + V着 + số lượng (一张) + định ngữ + N."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "教室里",
+          "走出来了",
+          "几个",
+          "学生。"
+        ],
+        "vi": "Từ trong lớp học đi ra mấy học sinh.",
+        "why": "Nơi chốn + V + bổ ngữ xu hướng + số lượng + N: người xuất hiện đứng cuối câu."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "前天",
+          "我们公司",
+          "来了",
+          "一位",
+          "新经理。"
+        ],
+        "alt": [
+          "我们公司前天来了一位新经理。"
+        ],
+        "vi": "Hôm kia công ty chúng tôi có một giám đốc mới đến.",
+        "why": "Thời gian/nơi chốn + 来了 + 一位 + N. Thời gian có thể đứng đầu câu hoặc sau nơi chốn."
+      },
+      {
+        "t": "pos",
+        "q": "{A}床上{B}躺{C}一只{D}小猫。",
+        "word": "着",
+        "a": 2,
+        "vi": "Trên giường có một con mèo con đang nằm.",
+        "why": "Tồn tại: nơi chốn + V + 着 + số lượng + N → 躺着一只小猫."
+      },
+      {
+        "t": "pos",
+        "q": "{A}昨天晚上{B}我们楼{C}搬走{D}一家人。",
+        "word": "了",
+        "a": 3,
+        "vi": "Tối qua tòa nhà chúng tôi có một gia đình chuyển đi.",
+        "why": "Mất đi: V + bổ ngữ (搬走) + 了 + số lượng + N."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "路边种着很多树。",
+          "在墙上贴着一张画儿。",
+          "前面跑过来一只狗。",
+          "我们班来了两个新同学。"
+        ],
+        "a": 1,
+        "fix": "墙上贴着一张画儿。",
+        "vi": "Trên tường dán một bức tranh.",
+        "why": "Câu tồn hiện bắt đầu bằng nơi chốn, không có 在 ở đầu câu."
+      },
+      {
+        "t": "trans",
+        "vi": "Trong vườn nở rất nhiều hoa.",
+        "parts": [
+          "花园里",
+          "开着",
+          "很多",
+          "花。"
+        ],
+        "extra": [
+          "在",
+          "有"
+        ],
+        "why": "Nơi chốn + V着 + số lượng + N; không thêm 在 ở đầu, đã có động từ 开着 thì không cần 有."
+      },
+      {
+        "t": "choose",
+        "q": "前面＿＿过来一辆出租车，我们快上去吧。",
+        "opts": [
+          "开",
+          "开着",
+          "在开"
+        ],
+        "a": 0,
+        "vi": "Phía trước có một chiếc taxi chạy tới, chúng ta mau lên xe đi.",
+        "why": "Câu tồn hiện chỉ xuất hiện: nơi chốn + V + bổ ngữ xu hướng + số lượng + N (开过来一辆车). Không dùng 着 hay 在 trước 过来."
+      },
+      {
+        "t": "choose",
+        "q": "昨天，我们家楼下＿＿一位老人。",
+        "opts": [
+          "搬来了",
+          "来搬了",
+          "搬了来"
+        ],
+        "a": 0,
+        "vi": "Hôm qua, dưới nhà tôi có một ông cụ chuyển đến.",
+        "why": "Xuất hiện người mới: nơi chốn + V + 来 + 了 + số lượng + N. Thứ tự là 搬来了, không phải 来搬了."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "黑板上",
+          "写着",
+          "几个",
+          "大大的",
+          "字。"
+        ],
+        "vi": "Trên bảng viết mấy chữ thật to.",
+        "why": "Tồn tại: nơi chốn + V着 + số lượng + (định ngữ) + N. Nơi chốn đứng đầu, không cần 在."
+      },
+      {
+        "t": "pos",
+        "q": "{A}山上{B}下来{C}一群{D}羊。",
+        "word": "走",
+        "a": 1,
+        "vi": "Từ trên núi đi xuống một đàn cừu.",
+        "why": "Nơi chốn + V + bổ ngữ xu hướng + số lượng + N. Động từ 走 đứng ngay trước 下来."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "书架上摆着很多书。",
+          "对面开过来一辆车。",
+          "教室里坐着学生很多。",
+          "我们班走了一个同学。"
+        ],
+        "a": 2,
+        "fix": "教室里坐着很多学生。",
+        "vi": "Trong lớp có rất nhiều học sinh đang ngồi.",
+        "why": "Trong câu tồn hiện, số lượng/định ngữ đứng trước danh từ: 坐着很多学生. Không đặt 很多 sau danh từ như tiếng Việt \"học sinh rất nhiều\"."
+      },
+      {
+        "t": "trans",
+        "vi": "Phía trước có một chiếc xe buýt chạy tới.",
+        "parts": [
+          "前面",
+          "开过来",
+          "一辆",
+          "公共汽车。"
+        ],
+        "extra": [
+          "在",
+          "来过开"
+        ],
+        "why": "Nơi chốn đứng đầu câu, không cần 在; \"chạy tới\" là 开过来 (V + 过来)."
+      }
     ]
   },
   {
@@ -127,26 +749,230 @@
       "了 đặt sau cả cụm: 送给了她 / 放在桌子上了, không nói 放了在"
     ],
     "mistakes": [
-      {"wrong": "请把这句话翻译到中文。", "right": "请把这句话翻译成中文。", "why": "\"Dịch sang\" là biến thành ngôn ngữ khác → 翻译成. Người Việt hay dịch chữ \"sang\" thành 到."},
-      {"wrong": "我把书放了在桌子上。", "right": "我把书放在桌子上了。", "why": "放在 là một khối, 了 không chen vào giữa; đặt 了 ở cuối câu (hoặc 放在了桌子上)."}
+      {
+        "wrong": "请把这句话翻译到中文。",
+        "right": "请把这句话翻译成中文。",
+        "why": "\"Dịch sang\" là biến thành ngôn ngữ khác → 翻译成. Người Việt hay dịch chữ \"sang\" thành 到."
+      },
+      {
+        "wrong": "我把书放了在桌子上。",
+        "right": "我把书放在桌子上了。",
+        "why": "放在 là một khối, 了 không chen vào giữa; đặt 了 ở cuối câu (hoặc 放在了桌子上)."
+      }
     ],
     "examples": [
-      {"zh": "我住在学校附近。", "vi": "Tôi sống ở gần trường."},
-      {"zh": "我们一直聊到半夜。", "vi": "Chúng tôi nói chuyện mãi đến nửa đêm."},
-      {"zh": "这是我送给你的礼物。", "vi": "Đây là món quà tôi tặng bạn."},
-      {"zh": "请把这篇文章翻译成越南语。", "vi": "Hãy dịch bài văn này sang tiếng Việt."}
+      {
+        "zh": "我住在学校附近。",
+        "vi": "Tôi sống ở gần trường."
+      },
+      {
+        "zh": "我们一直聊到半夜。",
+        "vi": "Chúng tôi nói chuyện mãi đến nửa đêm."
+      },
+      {
+        "zh": "这是我送给你的礼物。",
+        "vi": "Đây là món quà tôi tặng bạn."
+      },
+      {
+        "zh": "请把这篇文章翻译成越南语。",
+        "vi": "Hãy dịch bài văn này sang tiếng Việt."
+      }
     ],
     "ex": [
-      {"t": "choose", "q": "我把钥匙忘＿＿出租车上了。", "opts": ["在", "到", "给", "成"], "a": 0, "vi": "Tôi để quên chìa khóa trên taxi rồi.", "why": "忘在 + nơi chốn: sau khi quên, chìa khóa ở lại nơi đó → V + 在."},
-      {"t": "choose", "q": "这封信你帮我交＿＿王老师，好吗？", "opts": ["给", "在", "成", "向"], "a": 0, "vi": "Bạn giúp tôi nộp lá thư này cho thầy Vương được không?", "why": "Chuyển vật cho một người → V + 给 + người: 交给王老师."},
-      {"t": "choose", "q": "他把“十”看＿＿了“千”。", "opts": ["成", "在", "到", "给"], "a": 0, "vi": "Anh ấy nhìn nhầm chữ \"十\" thành chữ \"千\".", "why": "看成 = nhìn thành (cái khác); 成 chỉ sự biến đổi thành kết quả khác."},
-      {"t": "choose", "q": "昨天晚上我看书看＿＿十二点才睡。", "opts": ["到", "在", "给", "成"], "a": 0, "vi": "Tối qua tôi đọc sách đến mười hai giờ mới ngủ.", "why": "Hành động kéo dài tới một thời điểm → V + 到 + thời gian."},
-      {"t": "order", "parts": ["请", "把", "你的", "名字", "写在这儿。"], "vi": "Hãy viết tên bạn vào đây.", "why": "写在 + nơi chốn: sau khi viết, tên nằm ở chỗ đó."},
-      {"t": "order", "parts": ["我们", "终于", "走到了", "山顶。"], "vi": "Cuối cùng chúng tôi cũng đi tới đỉnh núi.", "why": "走到 + nơi chốn = đi tới nơi; 了 đặt sau cả khối 走到."},
-      {"t": "pos", "q": "{A}这本书{B}我{C}已经还{D}图书馆了。", "word": "给", "a": 3, "vi": "Quyển sách này tôi đã trả cho thư viện rồi.", "why": "还给 + người/nơi nhận: 给 đứng ngay sau động từ 还."},
-      {"t": "pos", "q": "{A}小猫{B}跳{C}桌子上{D}去了。", "word": "到", "a": 2, "vi": "Mèo con nhảy lên bàn rồi.", "why": "跳到 + nơi chốn + 去: 到 đứng ngay sau động từ, trước nơi chốn."},
-      {"t": "error", "opts": ["我家住在河边。", "这些照片我要寄给妈妈。", "请把这句话翻译到英语。", "我们一直学到晚上九点。"], "a": 2, "fix": "请把这句话翻译成英语。", "vi": "Hãy dịch câu này sang tiếng Anh.", "why": "Đổi sang ngôn ngữ khác là biến đổi → 翻译成, không dùng 到."},
-      {"t": "trans", "vi": "Tôi để điện thoại lên bàn rồi.", "parts": ["我", "把手机", "放在", "桌子上了。"], "extra": ["放了在", "在桌子上"], "why": "放在 + nơi chốn; 了 không chen giữa 放 và 在, đặt ở cuối câu."}
+      {
+        "t": "choose",
+        "q": "我把钥匙忘＿＿出租车上了。",
+        "opts": [
+          "在",
+          "到",
+          "给",
+          "成"
+        ],
+        "a": 0,
+        "vi": "Tôi để quên chìa khóa trên taxi rồi.",
+        "why": "忘在 + nơi chốn: sau khi quên, chìa khóa ở lại nơi đó → V + 在."
+      },
+      {
+        "t": "choose",
+        "q": "这封信你帮我交＿＿王老师，好吗？",
+        "opts": [
+          "给",
+          "在",
+          "成",
+          "向"
+        ],
+        "a": 0,
+        "vi": "Bạn giúp tôi nộp lá thư này cho thầy Vương được không?",
+        "why": "Chuyển vật cho một người → V + 给 + người: 交给王老师."
+      },
+      {
+        "t": "choose",
+        "q": "他把“十”看＿＿了“千”。",
+        "opts": [
+          "成",
+          "在",
+          "到",
+          "给"
+        ],
+        "a": 0,
+        "vi": "Anh ấy nhìn nhầm chữ \"十\" thành chữ \"千\".",
+        "why": "看成 = nhìn thành (cái khác); 成 chỉ sự biến đổi thành kết quả khác."
+      },
+      {
+        "t": "choose",
+        "q": "昨天晚上我看书看＿＿十二点才睡。",
+        "opts": [
+          "到",
+          "在",
+          "给",
+          "成"
+        ],
+        "a": 0,
+        "vi": "Tối qua tôi đọc sách đến mười hai giờ mới ngủ.",
+        "why": "Hành động kéo dài tới một thời điểm → V + 到 + thời gian."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "请",
+          "把",
+          "你的",
+          "名字",
+          "写在这儿。"
+        ],
+        "vi": "Hãy viết tên bạn vào đây.",
+        "why": "写在 + nơi chốn: sau khi viết, tên nằm ở chỗ đó."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "我们",
+          "终于",
+          "走到了",
+          "山顶。"
+        ],
+        "vi": "Cuối cùng chúng tôi cũng đi tới đỉnh núi.",
+        "why": "走到 + nơi chốn = đi tới nơi; 了 đặt sau cả khối 走到."
+      },
+      {
+        "t": "pos",
+        "q": "{A}这本书{B}我{C}已经还{D}图书馆了。",
+        "word": "给",
+        "a": 3,
+        "vi": "Quyển sách này tôi đã trả cho thư viện rồi.",
+        "why": "还给 + người/nơi nhận: 给 đứng ngay sau động từ 还."
+      },
+      {
+        "t": "pos",
+        "q": "{A}小猫{B}跳{C}桌子上{D}去了。",
+        "word": "到",
+        "a": 2,
+        "vi": "Mèo con nhảy lên bàn rồi.",
+        "why": "跳到 + nơi chốn + 去: 到 đứng ngay sau động từ, trước nơi chốn."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我家住在河边。",
+          "这些照片我要寄给妈妈。",
+          "请把这句话翻译到英语。",
+          "我们一直学到晚上九点。"
+        ],
+        "a": 2,
+        "fix": "请把这句话翻译成英语。",
+        "vi": "Hãy dịch câu này sang tiếng Anh.",
+        "why": "Đổi sang ngôn ngữ khác là biến đổi → 翻译成, không dùng 到."
+      },
+      {
+        "t": "trans",
+        "vi": "Tôi để điện thoại lên bàn rồi.",
+        "parts": [
+          "我",
+          "把手机",
+          "放在",
+          "桌子上了。"
+        ],
+        "extra": [
+          "放了在",
+          "在桌子上"
+        ],
+        "why": "放在 + nơi chốn; 了 không chen giữa 放 và 在, đặt ở cuối câu."
+      },
+      {
+        "t": "choose",
+        "q": "这张桌子我们搬＿＿哪儿？",
+        "opts": [
+          "到",
+          "成",
+          "给",
+          "向"
+        ],
+        "a": 0,
+        "vi": "Cái bàn này chúng ta chuyển đến đâu?",
+        "why": "Chuyển vật đến một nơi → V + 到 + nơi chốn. 成 là biến thành, 给 đi với người."
+      },
+      {
+        "t": "choose",
+        "q": "他把车停＿＿门口。",
+        "opts": [
+          "在了",
+          "了在",
+          "着在"
+        ],
+        "a": 0,
+        "vi": "Anh ấy đỗ xe ở cửa rồi.",
+        "why": "了 đặt sau cả cụm V在: 停在了门口 (hoặc 停在门口了). Không chen 了 vào giữa 停 và 在."
+      },
+      {
+        "t": "order",
+        "parts": [
+          "这件礼物",
+          "是",
+          "我",
+          "准备",
+          "送给",
+          "妈妈的。"
+        ],
+        "vi": "Món quà này là tôi chuẩn bị để tặng mẹ.",
+        "why": "V给 + người: 送给妈妈. Cụm 是…的 bao lấy phần miêu tả."
+      },
+      {
+        "t": "pos",
+        "q": "{A}请把{B}这些苹果{C}切{D}小块。",
+        "word": "成",
+        "a": 3,
+        "vi": "Hãy cắt những quả táo này thành miếng nhỏ.",
+        "why": "V + 成 + kết quả biến đổi: 切成小块. 成 dính ngay sau động từ."
+      },
+      {
+        "t": "error",
+        "opts": [
+          "我把书放在桌子上了。",
+          "我们聊到很晚。",
+          "他借给我一本词典。",
+          "我把这张纸剪到两半。"
+        ],
+        "a": 3,
+        "fix": "我把这张纸剪成两半。",
+        "vi": "Tôi cắt tờ giấy này làm đôi.",
+        "why": "Biến đổi hình dạng (một tờ thành hai nửa) → V成. 到 chỉ nơi chốn, thời gian, mức độ đạt tới."
+      },
+      {
+        "t": "trans",
+        "vi": "Tôi đã gửi bức thư cho anh ấy rồi.",
+        "parts": [
+          "我",
+          "已经",
+          "把信",
+          "寄给",
+          "他了。"
+        ],
+        "extra": [
+          "寄在",
+          "寄成"
+        ],
+        "why": "Gửi cho người → V + 给 + người. 寄在/寄成 không hợp nghĩa."
+      }
     ]
   }
 ]
