@@ -28,7 +28,7 @@ word_learning/        Giáo trình HSK 3.0 (词汇速记速练手册)
   word_learning.html/.css/.js, hsk_book_data.js, json_data/quyen_*.js(.json)
 hsk_lotrinh/          Lộ trình từ vựng HSK 1–6 (SRS, đọc nhanh)
   hsk_lotrinh.html/.css/.js, hsk_vocab_data.js
-doc_them/             Đọc thêm: 423 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
+doc_them/             Đọc thêm: 447 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
   doc_them.html/.css/.js; sinh tự động: doc_index.js (mục lục), doc_exams.js, texts/<nhóm>.js (nội dung bài, nạp lười), world_data.js
   comic_art.js (chế độ Truyện tranh: khung tranh + bong bóng thoại), comic_data.js (sinh tự động), comics/<series>/*.webp
 thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của mọi trang): tổng quan, dự báo ôn 7/30 ngày, theo tuần, theo cấp, heatmap, tốc độ, từ hay quên
@@ -50,9 +50,9 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) — 10 câu/điểm, đợt 4 nối thêm 6 câu/điểm vào cuối `ex` (16 câu; không sửa câu cũ vì tiến độ gắn với nội dung câu); đợt 2 (12 câu/điểm): np_e1..e3 (câu phức 2), np_f1..f3 (năng nguyện, 不/没, lượng từ, số từ, phương vị), np_g1..g3 (phó từ 2), np_h1..h3 (cấu trúc cố định); đợt 3 (12 câu/điểm: 4 choose, 2 order, 2 pos, 2 error, 2 trans): np_i1..i3 (phó từ 3: 只/光, 根本, 赶紧, 幸亏, 尽量, 未必, 白…), np_j1..j3 (giới từ & cấu trúc: 跟/和, 通过/根据, 随着, 趁/凭/靠, 至于, 为…而, 进行/加以, 像…似的), np_k1..k3 (câu phức & câu đặc biệt: 先…然后, 要么, 要不是, 就算, 等到, 一…也不, 于是, 然而, liên động, hai tân ngữ, bị động nâng cao, câu 有), np_l1..l3 (V起来, V不了/不起, 了 với thời lượng, 了/过/着, từ dễ nhầm 认为/以为, 知道/认识, 变/改变, 发现/发明, 合适/适合, 突然/忽然, lượng từ trùng điệp, 所/之/其); đợt 4: np_m1..m3 (其实/确实, 还 mức độ, 可/就/才 nhấn mạnh, 怎么/为什么, 几/多少/多, ngữ khí từ, 再也不, 过来/过去, 比…得多, 是 nhấn mạnh, 要), np_n1..n3 (更/还 so sánh, 等于/相当于, 不只/不止, 舍不得/恨不得, 凡是, 要不, 要是…就好了, 再说, 主要是/关键是, 说不定, 该…了, 为…所) + BRIEF.md (quy cách)
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
-  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
+  doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, series_s19_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, furry_hsk4e/5e.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
                       recap/sN.json (tóm tắt từng chương truyện dài + manh mối, quy cách ở recap/README.md), world/world.json (tab Thế giới Lục Lâm)
-                      + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S18.md (dàn ý bộ truyện s6–s18), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
+                      + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S19.md (dàn ý bộ truyện s6–s19), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
   comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md
   scratch/            Script xử lý một lần (OCR, kiểm tra, sửa dữ liệu), chỉ để tham khảo
 ```
@@ -256,9 +256,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 
 ## Đọc thêm (`doc_them/`)
 
-- **Nội dung** (sáng tác mới; quy cách trong `BRIEF.md` và `BRIEF_MORE.md`): 423 bài, khoảng 332.000 chữ Hán.
-  - 123 bài đọc (`kind:"article"`): HSK 1–2 mỗi cấp 5 bài, HSK 3: 15, HSK 4: 44, HSK 5: 39, HSK 6: 15. Phần lớn là truyện ngắn, vì người dùng thích truyện; trong đó 28 truyện ngắn furry độc lập (`f4-01..14`, `f5-01..14`; 06–08 ở `furry_hsk4b/5b.json`, 09–11 ở `furry_hsk4c/5c.json`, 12–14 ở `furry_hsk4d/5d.json`; quy cách ở `BRIEF_FURRY.md`).
-  - 18 bộ truyện dài, 220 chương (`kind:"series"`, có các trường `series`, `series_title(_vi)`, `chapter`):
+- **Nội dung** (sáng tác mới; quy cách trong `BRIEF.md` và `BRIEF_MORE.md`): 447 bài, khoảng 356.000 chữ Hán.
+  - 135 bài đọc (`kind:"article"`): HSK 1–2 mỗi cấp 5 bài, HSK 3: 15, HSK 4: 50, HSK 5: 45, HSK 6: 15. Phần lớn là truyện ngắn, vì người dùng thích truyện; trong đó 40 truyện ngắn furry độc lập (`f4-01..20`, `f5-01..20`; 06–08 ở `furry_hsk4b/5b.json`, 09–11 ở `furry_hsk4c/5c.json`, 12–14 ở `furry_hsk4d/5d.json`, 15–20 ở `furry_hsk4e/5e.json`; quy cách ở `BRIEF_FURRY.md`).
+  - 19 bộ truyện dài, 232 chương (`kind:"series"`, có các trường `series`, `series_title(_vi)`, `chapter`):
     - s1 一碗汤的距离 (HSK 4, 12 chương);
     - s2 十一点的钟声, trinh thám (HSK 5, 15 chương);
     - s3 等一盏灯, tình cảm đô thị (HSK 4→5, 15 chương);
@@ -276,7 +276,8 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
     - s15 婚礼前的魔术, vụ án thứ sáu của 夜白: trâm bạc nhà họ Bạch biến mất trong tuần chuẩn bị đám cưới, 夜白 gặp lại bố là ảo thuật gia 夜影, 鹿鸣 × 凌风 (HSK 5, 12 chương, `BRIEF_S15.md`);
     - s16 寄给春天的信, furry tình cảm + bí ẩn nhẹ ở thị trấn tuyết 雪松镇: thư không địa chỉ "寄给春天" (小满 × 灰岩, 鹿奶奶) (HSK 4, 12 chương, `BRIEF_S16.md`);
     - s17 紫云谷的配方, vụ án thứ bảy của 夜白: tuần trăng mật ở thung lũng oải hương 紫云谷, cuốn 《香谱》 của bà chồn hôi 香婆婆 (mất khứu giác) bị đánh tráo, 鹿鸣 × 凌风 (HSK 5, 12 chương, `BRIEF_S17.md`);
-    - s18 麦香镇的老面, furry trinh thám nhỏ + tình cảm "từ đối thủ thành người yêu" ở trấn lúa mì 麦香镇: hũ bột cái 80 năm bị lấy trộm (麦穗 hamster × 金鬃 sư tử) (HSK 4, 12 chương, `BRIEF_S18.md`).
+    - s18 麦香镇的老面, furry trinh thám nhỏ + tình cảm "từ đối thủ thành người yêu" ở trấn lúa mì 麦香镇: hũ bột cái 80 năm bị lấy trộm (麦穗 hamster × 金鬃 sư tử) (HSK 4, 12 chương, `BRIEF_S18.md`);
+    - s19 流星雨之夜, vụ án thứ tám của 夜白: đá thiên thạch sắt 望星石 biến mất khỏi tủ kính khóa trong giờ cả núi 望星岭 tắt đèn ngắm sao, chứng cứ ngoại phạm bằng ảnh có sao Kim, 凌风 cầu hôn 鹿鸣 dưới mưa sao băng (HSK 5, 12 chương, `BRIEF_S19.md`).
   - Người dùng thích nhất truyện furry trinh thám + tình cảm: viết thêm thì ưu tiên thể loại này. Bộ truyện được sắp theo số (`s10` sau `s9`) trong `build_doc_them.py`.
   - 30 hội thoại (`kind:"dialogue"`): mỗi đoạn có dạng "Tên：lời", kèm `speakers`, `scene_vi`.
   - 50 thành ngữ (`kind:"chengyu"`, có `idiom{hz,py,hv,meaning,usage,examples}`).

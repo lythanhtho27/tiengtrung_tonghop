@@ -1,0 +1,566 @@
+[
+ {
+  "id": "f5-15",
+  "kind": "article",
+  "level": 5,
+  "title": "不会说谎的脚步声",
+  "title_vi": "Tiếng bước chân không biết nói dối",
+  "topic": "truyện furry · trinh thám + tình cảm",
+  "paragraphs": [
+   "秋天的松针城要举办一年一次的青年钢琴比赛。比赛前一天晚上，大厅里那台黑色的老钢琴刚刚调好音。调音师是一位老鼹鼠，大家都叫他安师傅。安师傅的眼睛几乎看不见东西，只能分出白天和黑夜，可是他的耳朵特别灵，一根弦只要差了一点点，他马上就能听出来。",
+   "第二天早上七点，安师傅像平时一样来做最后的检查。他刚按下几个高音键，脸色就变了：“不对！昨天晚上我离开的时候，每个音都是准的，现在右边有九根弦全松了。”负责比赛的山羊主任急坏了：“九点比赛就要开始了！这一定是有人故意弄的！”",
+   "很快，大家发现了一个奇怪的地方：被弄松的九个音，正好都是一号选手苏铃比赛曲子里最重要的高音。苏铃是一只灰色的小猫，听到这个消息，她的眼睛一下子红了。站在她身边的是比格犬小柏，他在大厅打工，也是苏铃的翻谱员。山羊主任看着他，严肃地说：“昨晚只有你有大厅的钥匙。”",
+   "小柏低着头，过了好一会儿才说：“我昨天晚上确实来过，大概十一点。可是我没有碰钢琴，我只是……把一样东西放进了苏铃的谱子里。”他的耳朵红得厉害，却怎么也不肯说放的是什么。苏铃吃惊地看着他，大厅里的人开始小声议论起来。",
+   "这时，安师傅慢慢开口了：“其实昨晚我没回家。我在后台的沙发上睡着了，半夜被声音吵醒过两次。第一次大约是十一点，脚步很急，每走一步都有‘嗒、嗒’的声音，那是指甲碰到木头地板的声音。那个人只走到第一排就停下了，不到一分钟就离开了。”",
+   "“第二次是十二点的钟声响过以后。”安师傅接着说，“这次的脚步很轻，没有指甲声，可是脚步后面总跟着一阵‘沙沙’的声音，好像有很长的东西在地上扫过去。那个人在钢琴前待了二十多分钟。最后，他还弹了一小段苏铃的曲子试了试音，这才满意地走了。”",
+   "大厅里一下子安静了。安师傅又说：“今天早上，我一直在听每个人进门的声音。小柏走路，指甲‘嗒嗒’响，跟第一个人一样，可他是一号选手的翻谱员，弄坏钢琴对他没有任何好处。另外一位进门的时候……”他转过头，朝着一个方向说：“蓝翎小姐，你的尾巴拖在地上，声音和昨晚一模一样。”",
+   "所有人都看向了二号选手——孔雀蓝翎。她那条又长又漂亮的尾巴正拖在地板上。她先说自己昨晚一直在酒店，可是酒店的服务员很快证明，她半夜出去过一个小时。最后，她只好承认：她怕输给苏铃，就想让对方在台上出错，丢掉第一名。",
+   "安师傅只用了四十分钟，就把九根弦重新调好了。九点整，比赛准时开始。苏铃弹得非常好，特别是那几个高音，干净得像山里的小溪。最后她得了第一名，而蓝翎被取消了比赛资格。",
+   "比赛结束以后，苏铃打开谱子，发现里面夹着一张小卡片，上面写着：“不管你得第几名，我都想一直为你翻谱子。”苏铃笑了。她走到钢琴前，对台下说：“我想再弹一首，送给我的翻谱员。”小柏站在台边，尾巴摇得停不下来。安师傅坐在最后一排，虽然什么也看不见，却听得清清楚楚——那是他今天听到的最好听的声音。"
+  ],
+  "translations": [
+   "Mùa thu, thành Tùng Châm tổ chức cuộc thi piano thanh niên mỗi năm một lần. Tối hôm trước cuộc thi, cây đàn piano cũ màu đen trong đại sảnh vừa được lên dây xong. Người lên dây đàn là một bác chuột chũi già, mọi người đều gọi bác là bác An. Mắt bác An gần như không nhìn thấy gì, chỉ phân biệt được ngày và đêm, nhưng tai bác cực kỳ thính, một sợi dây chỉ cần lệch một chút xíu là bác nghe ra ngay.",
+   "Bảy giờ sáng hôm sau, bác An đến kiểm tra lần cuối như thường lệ. Bác vừa bấm vài phím nốt cao thì sắc mặt đã thay đổi: “Không đúng! Tối qua lúc tôi về, nốt nào cũng chuẩn, giờ bên phải có chín sợi dây bị chùng hết rồi.” Ông chủ nhiệm dê phụ trách cuộc thi cuống cả lên: “Chín giờ là cuộc thi bắt đầu rồi! Chắc chắn có người cố ý làm chuyện này!”",
+   "Chẳng bao lâu, mọi người phát hiện một điều lạ: chín nốt bị làm chùng dây đúng là những nốt cao quan trọng nhất trong bản nhạc dự thi của thí sinh số một Tô Linh. Tô Linh là một cô mèo nhỏ lông xám, nghe tin này, mắt cô đỏ hoe ngay. Đứng cạnh cô là chú chó beagle Tiểu Bách, cậu làm thêm ở đại sảnh và cũng là người lật trang nhạc cho Tô Linh. Ông chủ nhiệm dê nhìn cậu, nghiêm giọng nói: “Tối qua chỉ có cậu có chìa khóa đại sảnh.”",
+   "Tiểu Bách cúi đầu, một lúc lâu sau mới nói: “Tối qua cháu đúng là có đến, khoảng mười một giờ. Nhưng cháu không đụng vào đàn, cháu chỉ… đặt một thứ vào tập nhạc của Tô Linh.” Tai cậu đỏ lựng, nhưng nhất định không chịu nói đã đặt thứ gì. Tô Linh ngạc nhiên nhìn cậu, mọi người trong đại sảnh bắt đầu xì xào bàn tán.",
+   "Lúc này, bác An chậm rãi lên tiếng: “Thật ra tối qua tôi không về nhà. Tôi ngủ quên trên ghế sofa ở hậu trường, nửa đêm bị tiếng động đánh thức hai lần. Lần đầu khoảng mười một giờ, bước chân rất vội, mỗi bước đều có tiếng ‘cạch, cạch’, đó là tiếng móng chạm vào sàn gỗ. Người đó chỉ đi đến hàng ghế đầu thì dừng lại, chưa đầy một phút đã rời đi.”",
+   "“Lần thứ hai là sau khi chuông điểm mười hai giờ.” Bác An nói tiếp, “Lần này bước chân rất nhẹ, không có tiếng móng, nhưng sau bước chân luôn có một tràng tiếng ‘sột soạt’, giống như có thứ gì rất dài quét trên sàn. Người đó ở trước cây đàn hơn hai mươi phút. Cuối cùng, người đó còn đánh thử một đoạn ngắn trong bản nhạc của Tô Linh để thử âm, rồi mới hài lòng bỏ đi.”",
+   "Đại sảnh bỗng im phăng phắc. Bác An lại nói: “Sáng nay, tôi vẫn luôn lắng nghe tiếng bước vào cửa của từng người. Tiểu Bách đi, móng kêu ‘cạch cạch’, giống hệt người thứ nhất, nhưng cậu ấy là người lật trang cho thí sinh số một, làm hỏng đàn chẳng có lợi gì cho cậu ấy cả. Còn một người nữa lúc bước vào cửa…” Bác quay đầu, hướng về một phía mà nói: “Cô Lam Linh, đuôi của cô kéo lê trên sàn, âm thanh giống hệt tối qua.”",
+   "Tất cả mọi người đều nhìn về phía thí sinh số hai — cô công Lam Linh. Chiếc đuôi vừa dài vừa đẹp của cô đang kéo lê trên sàn. Lúc đầu cô nói tối qua mình ở khách sạn suốt, nhưng nhân viên khách sạn nhanh chóng xác nhận cô đã ra ngoài một tiếng lúc nửa đêm. Cuối cùng, cô đành thừa nhận: cô sợ thua Tô Linh, nên muốn khiến đối thủ mắc lỗi trên sân khấu và mất giải nhất.",
+   "Bác An chỉ mất bốn mươi phút đã lên lại xong chín sợi dây. Đúng chín giờ, cuộc thi bắt đầu đúng giờ. Tô Linh chơi rất hay, nhất là mấy nốt cao kia, trong trẻo như dòng suối nhỏ trên núi. Cuối cùng cô đoạt giải nhất, còn Lam Linh bị hủy tư cách dự thi.",
+   "Cuộc thi kết thúc, Tô Linh mở tập nhạc ra, thấy bên trong kẹp một tấm thiệp nhỏ, trên đó viết: “Dù cậu đạt giải mấy, tớ vẫn muốn mãi lật trang nhạc cho cậu.” Tô Linh mỉm cười. Cô bước đến bên cây đàn, nói với khán giả bên dưới: “Tôi muốn chơi thêm một bản, tặng người lật trang của tôi.” Tiểu Bách đứng bên mép sân khấu, đuôi vẫy mãi không dừng. Bác An ngồi ở hàng cuối, tuy chẳng nhìn thấy gì, nhưng nghe rõ mồn một — đó là âm thanh hay nhất bác nghe được trong ngày hôm nay."
+  ],
+  "questions": [
+   {
+    "q": "被弄松的九根弦有什么特点？",
+    "q_vi": "Chín sợi dây bị làm chùng có đặc điểm gì?",
+    "options": [
+     "都是钢琴左边的低音",
+     "正好是苏铃曲子里最重要的高音",
+     "都是蓝翎曲子里要用的音",
+     "都是安师傅昨天没调好的弦"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 3: chín nốt bị chùng đúng là những nốt cao quan trọng nhất trong bản nhạc của Tô Linh."
+   },
+   {
+    "q": "山羊主任为什么先怀疑小柏？",
+    "q_vi": "Vì sao ông chủ nhiệm dê nghi ngờ Tiểu Bách trước?",
+    "options": [
+     "因为小柏也想得第一名",
+     "因为小柏不喜欢苏铃",
+     "因为有人看见小柏弹钢琴",
+     "因为昨晚只有他有大厅的钥匙"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 3: ông chủ nhiệm nói tối qua chỉ có Tiểu Bách có chìa khóa đại sảnh."
+   },
+   {
+    "q": "安师傅凭什么判断第一个来的人不是弄坏钢琴的人？",
+    "q_vi": "Bác An dựa vào đâu để kết luận người đến lần đầu không phải kẻ làm hỏng đàn?",
+    "options": [
+     "那个人只走到第一排，不到一分钟就走了",
+     "那个人走路没有声音",
+     "那个人弹了一小段曲子",
+     "那个人说话的声音很好听"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 5: người thứ nhất chỉ đi tới hàng ghế đầu và rời đi chưa đầy một phút, không đủ thời gian làm chùng chín sợi dây."
+   },
+   {
+    "q": "第二个人走路时为什么会有“沙沙”的声音？",
+    "q_vi": "Vì sao người thứ hai đi lại có tiếng “sột soạt”?",
+    "options": [
+     "因为她穿着一条长裙子",
+     "因为她手里拿着扫把",
+     "因为她的长尾巴拖在地上",
+     "因为外面在刮大风"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 7–8: tiếng sột soạt là tiếng chiếc đuôi dài của cô công Lam Linh kéo lê trên sàn."
+   },
+   {
+    "q": "根据故事，下面哪一项是对的？",
+    "q_vi": "Theo câu chuyện, điều nào dưới đây đúng?",
+    "options": [
+     "小柏昨晚帮安师傅调了钢琴",
+     "小柏放进谱子里的是一张表达心意的卡片",
+     "苏铃因为钢琴的问题没能参加比赛",
+     "安师傅是通过眼睛看到坏人的"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 10: trong tập nhạc có tấm thiệp Tiểu Bách viết muốn mãi lật trang cho Tô Linh — một lời bày tỏ tình cảm."
+   }
+  ]
+ },
+ {
+  "id": "f5-16",
+  "kind": "article",
+  "level": 5,
+  "title": "停电夜消失的蛋糕",
+  "title_vi": "Chiếc bánh cưới biến mất trong đêm mất điện",
+  "topic": "truyện furry · trinh thám + tình cảm",
+  "paragraphs": [
+   "白云山顶上有一家小旅馆，冬天的时候，四周全是厚厚的雪。这个周末，旅馆里要举行一场婚礼：新娘是绵羊棉棉，新郎是一只叫灰川的狼。婚礼前一天，厨师浣熊阿洗做好了一个三层的大蛋糕，白色的奶油上面放满了草莓，大家看了都说漂亮极了。",
+   "可是并不是所有人都高兴。棉棉的爸爸秦木匠是一只老绵羊，平时话不多，手特别巧，能把一块木头刻成任何东西。从知道女儿要嫁给一只狼开始，他就一直板着脸。晚饭的时候，他只说了一句：“狼就是狼。”说完就回房间了，连蛋糕都没去看一眼。",
+   "晚上十点，外面刮起了大风雪，旅馆突然停电了，四周一下子变得黑乎乎的。值夜班的猫头鹰周伯赶紧在前台点上蜡烛。十五分钟以后，电来了。阿洗跑进厨房检查，接着就发出一声大叫：“蛋糕不见了！”放蛋糕的桌子上只剩下一块空空的木板。",
+   "大家第一个想到的是狐狸红豆。她是新娘的朋友，出了名地爱吃甜的，下午还在厨房门口看了蛋糕好几次。红豆急得快哭了：“我是爱吃，可我不会偷朋友的结婚蛋糕呀！停电的时候我一直在房间里洗澡，热水突然停了，我冷得要命！”",
+   "周伯没有急着下结论。他拿着手电筒，在厨房里慢慢地看。他注意到，地上有几片很薄的浅黄色东西，捡起来一闻，是新鲜木头的味道。厨房的后门没有关紧，门把手上有一点儿白色的奶油，还带着草莓的甜味。",
+   "门外是一片新雪，上面留着一行清楚的脚印。周伯蹲下来看了很久：“这不是狐狸的脚印，也不是狼的。这是有两个脚趾的蹄子印。你们看，往外走的这一行，每一步都很短，踩得很深，说明这个人走得很小心，手里还抱着很重的东西；回来的这一行，步子大，踩得浅，说明东西已经放下了。”",
+   "脚印一直通到旅馆后面的小木屋。那里是秦木匠白天借来干活的地方。周伯推开门，里面亮着一盏小油灯。那个三层的蛋糕正好好地放在桌子上，一点儿也没坏。秦木匠站在桌子旁边，手上还拿着一把小刀，身上全是木头屑和奶油。",
+   "大家都吃了一惊。蛋糕的最上面多了两个小小的木头人：一只穿着婚纱的小绵羊，一只戴着领结的狼，两个人手拉着手，笑得很开心。木头人刻得非常细，连狼的牙齿都看得清清楚楚，可是一点儿也不吓人，反而有点儿可爱。",
+   "秦木匠的脸红了，小声说：“我本来想今天晚上偷偷放上去，给他们一个惊喜。没想到停电了，厨房里什么也看不见，这里有油灯，我就把蛋糕抱过来了。我刻了半个月，总算赶上了。”他又看了看灰川，“这几天我一直在观察你。你帮老人扫雪，给小孩子讲故事，对我女儿也是真心的。狼……也不一定就是狼。”",
+   "第二天，婚礼按时举行。那个三层的蛋糕上，两个木头人站在最高的地方。新郎灰川向秦木匠深深地弯下了腰，叫了一声“爸爸”，老绵羊的眼睛一下子湿了。红豆吃了三大块蛋糕，周伯则被请到了第一桌。他笑着说：“这是我破过的最甜的案子。”"
+  ],
+  "translations": [
+   "Trên đỉnh núi Bạch Vân có một nhà trọ nhỏ, vào mùa đông xung quanh toàn là tuyết dày. Cuối tuần này, nhà trọ sẽ tổ chức một đám cưới: cô dâu là cô cừu Miên Miên, chú rể là một chú sói tên Hôi Xuyên. Một ngày trước đám cưới, đầu bếp gấu mèo A Tẩy đã làm xong một chiếc bánh lớn ba tầng, trên lớp kem trắng bày đầy dâu tây, ai nhìn cũng khen đẹp vô cùng.",
+   "Thế nhưng không phải ai cũng vui. Bố của Miên Miên, bác thợ mộc Tần, là một ông cừu già, bình thường ít nói, tay rất khéo, có thể khắc một khúc gỗ thành bất cứ thứ gì. Từ khi biết con gái sắp lấy một con sói, ông cứ sa sầm mặt mãi. Trong bữa tối, ông chỉ nói một câu: “Sói thì vẫn là sói.” Nói xong liền về phòng, đến cả chiếc bánh cũng không thèm nhìn một cái.",
+   "Mười giờ tối, bên ngoài nổi bão tuyết lớn, nhà trọ đột nhiên mất điện, xung quanh lập tức tối om. Bác cú mèo Chu trực ca đêm vội thắp nến ở quầy lễ tân. Mười lăm phút sau, có điện trở lại. A Tẩy chạy vào bếp kiểm tra, ngay sau đó hét lớn: “Bánh mất rồi!” Trên chiếc bàn đặt bánh chỉ còn lại một tấm ván gỗ trống trơn.",
+   "Người đầu tiên mọi người nghĩ đến là cô cáo Hồng Đậu. Cô là bạn của cô dâu, nổi tiếng mê đồ ngọt, buổi chiều còn đứng ở cửa bếp ngắm chiếc bánh mấy lần. Hồng Đậu cuống đến mức sắp khóc: “Tớ đúng là ham ăn, nhưng tớ đâu có ăn trộm bánh cưới của bạn mình! Lúc mất điện tớ đang tắm trong phòng, nước nóng đột ngột tắt, tớ lạnh muốn chết!”",
+   "Bác Chu không vội kết luận. Bác cầm đèn pin, chậm rãi xem xét trong bếp. Bác để ý thấy trên sàn có vài mảnh mỏng màu vàng nhạt, nhặt lên ngửi thì là mùi gỗ mới. Cửa sau của bếp không đóng chặt, trên tay nắm cửa dính một chút kem trắng, còn thoảng mùi ngọt của dâu tây.",
+   "Ngoài cửa là một lớp tuyết mới, trên đó in một hàng dấu chân rõ ràng. Bác Chu ngồi xổm xuống xem rất lâu: “Đây không phải dấu chân cáo, cũng không phải của sói. Đây là dấu móng guốc có hai ngón. Mọi người xem, hàng đi ra này, bước nào cũng ngắn, lún rất sâu, chứng tỏ người này đi rất cẩn thận, trong tay còn ôm một thứ rất nặng; hàng quay về thì bước dài, lún nông, chứng tỏ đồ đã được đặt xuống rồi.”",
+   "Dấu chân dẫn thẳng tới căn nhà gỗ nhỏ phía sau nhà trọ. Đó là chỗ bác thợ mộc Tần mượn ban ngày để làm việc. Bác Chu đẩy cửa ra, bên trong một ngọn đèn dầu nhỏ đang sáng. Chiếc bánh ba tầng đang nằm nguyên vẹn trên bàn, không hỏng chút nào. Bác thợ mộc Tần đứng bên bàn, tay vẫn cầm một con dao nhỏ, khắp người toàn vụn gỗ và kem.",
+   "Mọi người đều sững sờ. Trên đỉnh chiếc bánh có thêm hai hình người gỗ nhỏ xíu: một cô cừu nhỏ mặc váy cưới, một chú sói thắt nơ, hai người nắm tay nhau, cười rất vui vẻ. Hình gỗ khắc vô cùng tỉ mỉ, đến răng của sói cũng thấy rõ từng chiếc, nhưng chẳng đáng sợ chút nào, ngược lại còn hơi đáng yêu.",
+   "Mặt bác thợ mộc Tần đỏ lên, bác nói khẽ: “Tôi vốn định tối nay lén đặt lên, cho chúng nó một bất ngờ. Không ngờ mất điện, trong bếp chẳng thấy gì, ở đây có đèn dầu nên tôi ôm bánh sang đây. Tôi khắc nửa tháng trời, cuối cùng cũng kịp.” Bác lại nhìn Hôi Xuyên, “Mấy hôm nay tôi vẫn luôn quan sát cậu. Cậu giúp người già quét tuyết, kể chuyện cho bọn trẻ, với con gái tôi cũng thật lòng. Sói… cũng chưa chắc vẫn là sói.”",
+   "Hôm sau, đám cưới diễn ra đúng giờ. Trên chiếc bánh ba tầng, hai hình người gỗ đứng ở chỗ cao nhất. Chú rể Hôi Xuyên cúi gập người thật sâu trước bác thợ mộc Tần, gọi một tiếng “bố”, mắt ông cừu già lập tức ướt nhòe. Hồng Đậu ăn liền ba miếng bánh to, còn bác Chu được mời ngồi bàn đầu. Bác cười nói: “Đây là vụ án ngọt ngào nhất tôi từng phá.”"
+  ],
+  "questions": [
+   {
+    "q": "一开始，秦木匠对这场婚礼是什么态度？",
+    "q_vi": "Lúc đầu, bác thợ mộc Tần có thái độ thế nào với đám cưới này?",
+    "options": [
+     "非常支持",
+     "不太满意",
+     "完全不关心",
+     "很想帮忙做蛋糕"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 2: từ khi biết con gái lấy sói, ông luôn sa sầm mặt và nói “Sói thì vẫn là sói”."
+   },
+   {
+    "q": "大家为什么先怀疑红豆？",
+    "q_vi": "Vì sao mọi người nghi ngờ Hồng Đậu trước?",
+    "options": [
+     "因为她不喜欢新郎",
+     "因为停电时她在厨房",
+     "因为她爱吃甜的，下午多次去看蛋糕",
+     "因为她的房间里有奶油"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 4: Hồng Đậu nổi tiếng mê đồ ngọt và buổi chiều đã ra cửa bếp ngắm bánh mấy lần."
+   },
+   {
+    "q": "从雪地上往外走的脚印，周伯推断出了什么？",
+    "q_vi": "Từ hàng dấu chân đi ra trên tuyết, bác Chu suy ra điều gì?",
+    "options": [
+     "那个人走得很小心，手里抱着重东西",
+     "那个人跑得非常快",
+     "那个人一共有两个",
+     "那个人是从外面进来的"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 6: bước ngắn, lún sâu cho thấy người đó đi cẩn thận và đang ôm vật nặng."
+   },
+   {
+    "q": "下面哪个线索最能说明拿走蛋糕的是秦木匠？",
+    "q_vi": "Manh mối nào dưới đây cho thấy rõ nhất người mang bánh đi là bác thợ mộc Tần?",
+    "options": [
+     "红豆房间的热水停了",
+     "门把手上有草莓的味道",
+     "停电只有十五分钟",
+     "地上的木头片和雪上的蹄子印"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 5–6: mảnh gỗ mới (thợ mộc) và dấu móng guốc hai ngón (cừu) đều chỉ về bác Tần."
+   },
+   {
+    "q": "秦木匠为什么把蛋糕抱到小木屋？",
+    "q_vi": "Vì sao bác thợ mộc Tần ôm chiếc bánh sang căn nhà gỗ?",
+    "options": [
+     "他想让婚礼取消",
+     "他想自己偷偷吃掉",
+     "停电后厨房太黑，他要在有灯的地方放上木头人",
+     "他怕红豆把蛋糕吃了"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 9: bác muốn lén đặt hai hình người gỗ lên bánh làm bất ngờ, nhưng bếp tối nên ôm bánh sang nơi có đèn dầu."
+   }
+  ]
+ },
+ {
+  "id": "f5-17",
+  "kind": "article",
+  "level": 5,
+  "title": "星期五的雨",
+  "title_vi": "Cơn mưa ngày thứ Sáu",
+  "topic": "truyện furry · tình cảm + kết bất ngờ",
+  "paragraphs": [
+   "青蛙绿萍在青河电视台主持天气预报已经五年了。她的预报准得出名，说几点下雨，几点就下雨，观众都叫她“不会错的绿萍”。可是从去年三月开始，事情变得奇怪起来：每个星期五中午，她都会笑着说：“今天下午有小雨，出门别忘了带伞。”结果呢？每一次都是大晴天。",
+   "一开始大家只是开玩笑，后来抱怨的信越来越多。刺猬一家为了躲雨，取消了好几次野餐；晒被子的兔子奶奶白白收了好几回被子。海豹白台长把实习记者小鹦鹉多多叫进办公室：“你去调查一下，她到底是怎么回事。要是没有合理的解释，下个月就换人主持。”",
+   "多多决定先从最简单的可能查起。他跑到电视台对面的雨伞店，老板是一只胖胖的獾，一听到绿萍的名字就笑开了花：“她可是我的好朋友！每到星期五，我的伞就卖得特别好。”多多心里一沉：难道她收了伞店的钱？可是他把店里的账本翻了一遍，又查了绿萍的银行记录，发现两个人之间连一分钱的关系都没有。",
+   "接下来的一周，多多一直悄悄观察绿萍。他发现，每天下午她都要对着卫星云图研究两三个小时，星期五也不例外。星期五中午，她明明看到地图上一片云都没有，出门吃饭时还戴上了墨镜。更奇怪的是，每次说“有小雨”之前，她都会轻轻摸一下衣领上那枚小雨伞形状的别针，看着镜头的眼神也特别温柔。",
+   "多多又去查了节目的播出记录。他发现，青河电视台星期五中午的这个节目，除了在本地播出，还会通过卫星送到很远很远的地方——世界最南边的一个冰原研究站。那里没有电话，也上不了网，能收到的只有这一个频道。而绿萍桌上的日历上，每个星期五都被画了一个圈，下个星期五旁边写着两个字：“回来”。",
+   "多多终于忍不住，直接去问她。绿萍沉默了很久，才红着脸说：“三年前的一个星期五，下着大雨，我在车站没带伞，一只企鹅把他的伞借给了我。他叫冬冬，是研究冰川的科学家。我们就这样认识了。去年三月，他去冰原研究站工作一年。走之前他说，他听不到我的声音，但是能看到我的节目。”",
+   "“所以我答应他，”绿萍摸了摸那枚别针，“每个星期五，我都在节目里说‘有雨’。他听到了，就知道我还在等他，就像我们第一次见面的那天。我知道这样对观众不公平，所以下一次，会是最后一次了。他的船下个星期五晚上就到。”",
+   "多多把调查结果交给了白台长。台长看完报告，半天没说话，最后只说了一句：“预报错了，就要向观众道歉。”多多以为绿萍一定会被换掉，难过了好几天。",
+   "星期五中午，节目开始了。绿萍先向观众深深地道了歉，然后把那个三年的故事简单地讲了一遍。说完，她转身看向卫星云图，突然愣了一下，又惊又喜地说：“各位观众，今天下午……真的有雨。”",
+   "那天下午，城里下起了一年来第一场星期五的雨。电视台的电话响个不停，可是没有一个是来抱怨的，大家都在问：“他到了吗？”傍晚，绿萍走出电视台大门，看见一只企鹅站在雨里，手里撑着一把旧旧的蓝伞，正是三年前的那一把。从那以后，青河城的人把星期五的雨叫作“等人的雨”。而这一次，绿萍的预报一点儿也没有错。"
+  ],
+  "translations": [
+   "Cô ếch Lục Bình đã dẫn chương trình dự báo thời tiết ở đài truyền hình Thanh Hà được năm năm. Dự báo của cô chính xác nổi tiếng, nói mấy giờ mưa là đúng mấy giờ mưa, khán giả đều gọi cô là “Lục Bình không bao giờ sai”. Thế nhưng từ tháng Ba năm ngoái, mọi chuyện trở nên kỳ lạ: trưa thứ Sáu nào cô cũng mỉm cười nói: “Chiều nay có mưa nhỏ, ra ngoài đừng quên mang ô nhé.” Kết quả thì sao? Lần nào cũng nắng chang chang.",
+   "Lúc đầu mọi người chỉ đùa thôi, về sau thư phàn nàn ngày càng nhiều. Gia đình nhà nhím vì tránh mưa mà hủy mấy lần dã ngoại; bà thỏ phơi chăn cũng mất công thu chăn vào mấy lần. Ông giám đốc đài hải cẩu Bạch gọi phóng viên thực tập là chú vẹt nhỏ Đa Đa vào văn phòng: “Cậu đi điều tra xem rốt cuộc cô ấy bị làm sao. Nếu không có lời giải thích hợp lý, tháng sau sẽ đổi người dẫn.”",
+   "Đa Đa quyết định điều tra từ khả năng đơn giản nhất trước. Cậu chạy sang tiệm ô đối diện đài truyền hình, ông chủ là một chú lửng mập mạp, vừa nghe tên Lục Bình đã cười tươi như hoa: “Cô ấy là bạn tốt của tôi đấy! Cứ đến thứ Sáu là ô của tôi bán chạy đặc biệt.” Đa Đa chột dạ: lẽ nào cô ấy nhận tiền của tiệm ô? Nhưng cậu lật hết sổ sách của tiệm, lại kiểm tra hồ sơ ngân hàng của Lục Bình, phát hiện giữa hai người chẳng có liên quan gì dù chỉ một đồng.",
+   "Suốt tuần tiếp theo, Đa Đa luôn lặng lẽ quan sát Lục Bình. Cậu phát hiện chiều nào cô cũng nghiên cứu ảnh mây vệ tinh hai ba tiếng, thứ Sáu cũng không ngoại lệ. Trưa thứ Sáu, rõ ràng cô thấy trên bản đồ chẳng có một đám mây nào, lúc ra ngoài ăn cơm còn đeo kính râm. Kỳ lạ hơn nữa là, mỗi lần trước khi nói “có mưa nhỏ”, cô đều khẽ chạm vào chiếc ghim hình chiếc ô nhỏ trên cổ áo, ánh mắt nhìn vào ống kính cũng đặc biệt dịu dàng.",
+   "Đa Đa lại đi kiểm tra lịch phát sóng của chương trình. Cậu phát hiện chương trình trưa thứ Sáu này của đài Thanh Hà, ngoài phát sóng ở địa phương, còn được truyền qua vệ tinh đến một nơi rất rất xa — một trạm nghiên cứu trên đồng băng ở tận cùng phía nam thế giới. Ở đó không có điện thoại, cũng không lên mạng được, chỉ bắt được đúng kênh này. Còn trên tờ lịch trên bàn Lục Bình, thứ Sáu nào cũng được khoanh một vòng tròn, bên cạnh thứ Sáu tuần tới có viết hai chữ: “trở về”.",
+   "Cuối cùng Đa Đa không nhịn được, đến hỏi thẳng cô. Lục Bình im lặng rất lâu, rồi đỏ mặt nói: “Ba năm trước, vào một ngày thứ Sáu trời mưa to, tôi ở nhà ga mà không mang ô, một chú chim cánh cụt đã cho tôi mượn ô của anh ấy. Anh ấy tên Đông Đông, là nhà khoa học nghiên cứu sông băng. Chúng tôi quen nhau như thế. Tháng Ba năm ngoái, anh ấy đến trạm nghiên cứu đồng băng làm việc một năm. Trước khi đi anh ấy nói, anh ấy không nghe được giọng tôi, nhưng có thể xem chương trình của tôi.”",
+   "“Vì vậy tôi đã hứa với anh ấy,” Lục Bình chạm vào chiếc ghim, “thứ Sáu nào tôi cũng nói ‘có mưa’ trong chương trình. Anh ấy nghe thấy là biết tôi vẫn đang đợi anh, giống như ngày đầu tiên chúng tôi gặp nhau. Tôi biết như vậy là không công bằng với khán giả, nên lần tới sẽ là lần cuối cùng. Tàu của anh ấy tối thứ Sáu tuần sau sẽ cập bến.”",
+   "Đa Đa nộp kết quả điều tra cho giám đốc Bạch. Giám đốc đọc xong báo cáo, rất lâu không nói gì, cuối cùng chỉ nói một câu: “Dự báo sai thì phải xin lỗi khán giả.” Đa Đa tưởng Lục Bình chắc chắn sẽ bị thay, buồn mấy ngày liền.",
+   "Trưa thứ Sáu, chương trình bắt đầu. Lục Bình trước tiên cúi đầu xin lỗi khán giả thật sâu, rồi kể vắn tắt câu chuyện ba năm ấy. Kể xong, cô quay sang nhìn ảnh mây vệ tinh, bỗng sững người một chút, rồi vừa kinh ngạc vừa mừng rỡ nói: “Thưa quý khán giả, chiều nay… thật sự có mưa.”",
+   "Chiều hôm đó, thành phố đổ cơn mưa thứ Sáu đầu tiên sau một năm. Điện thoại của đài reo không ngớt, nhưng không có cuộc nào gọi đến để phàn nàn, ai cũng hỏi: “Anh ấy đến chưa?” Chập tối, Lục Bình bước ra cổng đài truyền hình, thấy một chú chim cánh cụt đứng trong mưa, tay cầm một chiếc ô xanh cũ kỹ, chính là chiếc ô của ba năm trước. Từ đó về sau, người dân thành Thanh Hà gọi cơn mưa ngày thứ Sáu là “cơn mưa đợi người”. Và lần này, dự báo của Lục Bình không sai chút nào."
+  ],
+  "questions": [
+   {
+    "q": "从去年三月开始，绿萍的预报有什么问题？",
+    "q_vi": "Từ tháng Ba năm ngoái, dự báo của Lục Bình có vấn đề gì?",
+    "options": [
+     "每个星期五都说有雨，但是都没下",
+     "每天的预报都不准",
+     "她常常忘了说明天的天气",
+     "她总说是晴天，结果下了大雨"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 1: trưa thứ Sáu nào cô cũng nói chiều có mưa nhỏ, nhưng lần nào cũng nắng."
+   },
+   {
+    "q": "多多为什么去调查雨伞店？",
+    "q_vi": "Vì sao Đa Đa đi điều tra tiệm ô?",
+    "options": [
+     "因为伞店老板是绿萍的哥哥",
+     "因为他想买一把新伞",
+     "因为他怀疑绿萍收了伞店的钱",
+     "因为白台长让他去送信"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 3: cậu nghi Lục Bình nhận tiền của tiệm ô vì thứ Sáu ô bán rất chạy."
+   },
+   {
+    "q": "多多观察到的哪个细节说明绿萍知道星期五不会下雨？",
+    "q_vi": "Chi tiết nào Đa Đa quan sát được cho thấy Lục Bình biết thứ Sáu sẽ không mưa?",
+    "options": [
+     "她每天都研究卫星云图",
+     "她一边看着没有云的地图，一边戴上了墨镜",
+     "她的衣领上有一枚别针",
+     "她的日历上画着圈"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 4: cô thấy rõ bản đồ không có mây và còn đeo kính râm khi ra ngoài, tức là biết trời nắng."
+   },
+   {
+    "q": "绿萍在星期五说“有雨”，真正的意思是什么？",
+    "q_vi": "Lục Bình nói “có mưa” vào thứ Sáu, ý thật sự là gì?",
+    "options": [
+     "提醒观众去买伞",
+     "她不会看卫星云图",
+     "她想换一份工作",
+     "告诉冬冬她还在等他"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 7: đó là lời hứa với Đông Đông — nghe “có mưa” là biết cô vẫn đang đợi anh."
+   },
+   {
+    "q": "故事的结尾哪一点最让人意外？",
+    "q_vi": "Điều gì ở cuối truyện khiến người đọc bất ngờ nhất?",
+    "options": [
+     "白台长把绿萍换掉了",
+     "观众打电话来抱怨",
+     "最后一个星期五真的下了雨，冬冬也回来了",
+     "冬冬没有坐上回来的船"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 9–10: thứ Sáu cuối cùng trời mưa thật, và Đông Đông đứng đợi cô với chiếc ô cũ."
+   }
+  ]
+ },
+ {
+  "id": "f5-18",
+  "kind": "article",
+  "level": 5,
+  "title": "顺风回来的冠军",
+  "title_vi": "Nhà vô địch bay về theo chiều gió",
+  "topic": "truyện furry · trinh thám + ấm áp",
+  "paragraphs": [
+   "海风城每年秋天都有一场全国鸽子飞行大赛。去年的冠军是一只灰白色的鸽子，名叫银羽，她的速度快得像一支箭。今年的比赛定在星期天早上八点。可是星期六早上七点，教练乌鸦老乌推开银羽宿舍的门，发现房间里空空的，窗户开着，床上的被子叠得整整齐齐。",
+   "老乌急得满屋子转：“明天就比赛了，她去哪儿了？”打扫卫生的猫大婶说，她早上六点半看见另一位选手黑风在宿舍楼下走来走去。黑风是一只黑色的鸽子，这两年一直是第二名。老乌马上叫来了黑风：“是不是你把银羽弄走的？没有她，冠军就是你的了！”",
+   "黑风低着头，手里紧紧握着一根红丝带：“我是来过，可是我到的时候，窗户已经开着，里面一个人都没有。”他不愿意多说，大家看他的眼神都变得怀疑起来。老乌想报警，有人提议先请气象站的麻雀钟老来看看。钟老在气象站工作了四十年，对风比对自己的羽毛还熟悉。",
+   "钟老先看了窗户。窗户上的锁只能从里面打开，外面没有任何被弄坏的痕迹。“窗户是她自己打开的。”接着，他在窗台外面和屋顶上找到了七八根很小、很软的白色羽毛。“这是胸口的绒毛。鸽子用最大的力气起飞时，常常会掉这种毛。她走得很急，但不是被人抓走的。”",
+   "最重要的是，这些绒毛全都落在屋顶的北边，有几根还卡在北边的水管里。钟老拿出本子：“今天早上六点以前刮的是南风，六点十分以后变成了北风。南风会把羽毛吹到北边，所以银羽是六点以前飞走的。黑风六点半才到，那时她早就不在了。”老乌听了，脸有点儿红，向黑风说了声对不起。",
+   "那么，银羽到底去了哪里？钟老在她的书桌上发现了一封信，是住在北边雾岛的奶奶寄来的：“这个星期六是我八十岁生日，你不用回来，好好比赛，奶奶在电视上看你。”旁边的日历上，今天的日子被画了一个红圈。银羽从小跟着奶奶长大，第一次学飞，就是奶奶在雾岛的海边教她的。",
+   "“我明白了。”钟老说，“早上刮南风，正好帮她往北飞。雾岛离这儿两百公里，顺风的话，三个小时就能到。她陪奶奶吃顿饭，下午就会往回飞。天气预报说，今天下午一直是北风，她回来又是顺风。我算了算，下午五点左右，她就该到家了。”",
+   "大家半信半疑地等着。四点五十分，天边出现了一个小小的灰点。银羽落在窗台上，累得几乎站不住，背上还背着一个小布包。她红着脸说：“对不起，教练。奶奶说不用回去，可是我知道，她最想要的生日礼物就是看我一眼。我想，只要早上南风、下午北风，我就能赶回来。”",
+   "布包里是一块生日蛋糕和一条奶奶亲手织的围巾。老乌本来想狠狠地批评她，最后却只是叹了口气，把围巾给她围好：“下次至少留张纸条。”这时，黑风走过来，把那根红丝带递给她，小声说：“这是给你的……祝你明天顺利。我早上就是来送这个的。”银羽愣了一下，把丝带系在了脚上。",
+   "第二天的比赛，银羽又得了冠军，黑风紧紧跟在后面，得了第二名。记者问银羽有什么秘密，她看了看脚上的红丝带，又想起雾岛的奶奶，笑着说：“比赛最重要的不只是快，还要知道家在哪儿，知道谁在等你。”在电视机前，雾岛的奶奶开心得把一整块蛋糕都吃完了。"
+  ],
+  "translations": [
+   "Mùa thu hằng năm, thành Hải Phong đều có một cuộc đua bay bồ câu toàn quốc. Nhà vô địch năm ngoái là một cô bồ câu lông xám trắng tên Ngân Vũ, tốc độ của cô nhanh như một mũi tên. Cuộc đua năm nay định vào tám giờ sáng Chủ nhật. Thế nhưng bảy giờ sáng thứ Bảy, huấn luyện viên quạ Lão Ô đẩy cửa phòng ký túc xá của Ngân Vũ ra thì thấy trong phòng trống trơn, cửa sổ mở toang, chăn trên giường gấp gọn gàng.",
+   "Lão Ô cuống quýt đi vòng quanh khắp phòng: “Mai thi rồi, con bé đi đâu được chứ?” Bà mèo làm vệ sinh kể rằng sáng nay lúc sáu rưỡi bà thấy một tuyển thủ khác là Hắc Phong đi đi lại lại dưới ký túc xá. Hắc Phong là một chú bồ câu đen, hai năm nay toàn về nhì. Lão Ô lập tức gọi Hắc Phong tới: “Có phải cậu đưa Ngân Vũ đi không? Không có con bé, chức vô địch sẽ là của cậu!”",
+   "Hắc Phong cúi đầu, tay nắm chặt một dải ruy băng đỏ: “Cháu có đến thật, nhưng lúc cháu tới thì cửa sổ đã mở sẵn, bên trong không có ai cả.” Cậu không muốn nói thêm, ánh mắt mọi người nhìn cậu đều trở nên nghi ngờ. Lão Ô định báo cảnh sát, có người đề nghị mời ông sẻ Chung ở trạm khí tượng đến xem trước. Ông Chung làm việc ở trạm khí tượng bốn mươi năm, hiểu gió còn hơn hiểu bộ lông của chính mình.",
+   "Ông Chung xem cửa sổ trước tiên. Khóa cửa sổ chỉ mở được từ bên trong, bên ngoài không có dấu vết bị phá nào. “Cửa sổ là do cô bé tự mở.” Tiếp đó, ông tìm thấy bảy tám chiếc lông trắng rất nhỏ, rất mềm ở ngoài bậu cửa sổ và trên mái nhà. “Đây là lông tơ ở ngực. Bồ câu khi dồn hết sức cất cánh thường hay rụng loại lông này. Cô bé đi rất vội, nhưng không phải bị ai bắt đi.”",
+   "Quan trọng nhất là những sợi lông tơ này đều rơi ở phía bắc mái nhà, vài sợi còn mắc trong ống nước phía bắc. Ông Chung lấy cuốn sổ ra: “Sáng nay trước sáu giờ là gió nam, sau sáu giờ mười thì đổi thành gió bắc. Gió nam sẽ thổi lông về phía bắc, vậy Ngân Vũ bay đi trước sáu giờ. Sáu rưỡi Hắc Phong mới đến, lúc đó con bé đã đi từ lâu rồi.” Lão Ô nghe xong, mặt hơi đỏ lên, nói lời xin lỗi với Hắc Phong.",
+   "Vậy rốt cuộc Ngân Vũ đã đi đâu? Ông Chung tìm thấy trên bàn học của cô một lá thư, do bà nội sống ở đảo Sương phía bắc gửi tới: “Thứ Bảy này là sinh nhật tám mươi tuổi của bà, cháu không cần về đâu, cứ thi cho tốt, bà xem cháu trên tivi.” Trên tờ lịch bên cạnh, ngày hôm nay được khoanh một vòng đỏ. Ngân Vũ lớn lên bên bà từ nhỏ, lần đầu tiên tập bay chính là bà dạy cô ở bờ biển đảo Sương.",
+   "“Tôi hiểu rồi.” Ông Chung nói, “Buổi sáng có gió nam, vừa đúng giúp con bé bay lên phía bắc. Đảo Sương cách đây hai trăm cây số, xuôi gió thì ba tiếng là tới. Con bé ăn với bà một bữa cơm, buổi chiều sẽ bay về. Dự báo thời tiết nói chiều nay gió bắc suốt, đường về lại xuôi gió. Tôi tính rồi, khoảng năm giờ chiều con bé sẽ về đến nhà.”",
+   "Mọi người nửa tin nửa ngờ ngồi đợi. Bốn giờ năm mươi phút, nơi chân trời xuất hiện một chấm xám nhỏ xíu. Ngân Vũ đáp xuống bậu cửa sổ, mệt đến mức gần như đứng không vững, trên lưng còn đeo một chiếc túi vải nhỏ. Cô đỏ mặt nói: “Cháu xin lỗi huấn luyện viên. Bà bảo không cần về, nhưng cháu biết món quà sinh nhật bà mong nhất là được nhìn cháu một cái. Cháu nghĩ, chỉ cần sáng gió nam, chiều gió bắc là cháu kịp bay về.”",
+   "Trong túi vải là một miếng bánh sinh nhật và một chiếc khăn quàng bà tự tay đan. Lão Ô vốn định mắng cô một trận ra trò, cuối cùng chỉ thở dài, quàng khăn cho cô cẩn thận: “Lần sau ít nhất cũng phải để lại tờ giấy nhắn.” Lúc này, Hắc Phong bước tới, đưa dải ruy băng đỏ cho cô, nói khẽ: “Cái này tặng cậu… chúc cậu ngày mai thuận lợi. Sáng nay tớ đến chính là để đưa cái này.” Ngân Vũ sững lại một chút, rồi buộc dải ruy băng vào chân.",
+   "Cuộc đua hôm sau, Ngân Vũ lại giành chức vô địch, Hắc Phong bám sát phía sau, về nhì. Phóng viên hỏi Ngân Vũ có bí quyết gì, cô nhìn dải ruy băng đỏ trên chân, lại nhớ đến bà ở đảo Sương, mỉm cười nói: “Điều quan trọng nhất trong cuộc đua không chỉ là nhanh, mà còn phải biết nhà mình ở đâu, biết ai đang đợi mình.” Trước màn hình tivi, bà nội trên đảo Sương vui đến mức ăn hết cả một miếng bánh to."
+  ],
+  "questions": [
+   {
+    "q": "钟老从窗户上的锁看出了什么？",
+    "q_vi": "Từ khóa cửa sổ, ông Chung nhận ra điều gì?",
+    "options": [
+     "窗户是银羽自己从里面打开的",
+     "有人从外面把锁弄坏了",
+     "黑风有窗户的钥匙",
+     "窗户昨晚就没有关"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 4: khóa chỉ mở được từ bên trong và không có dấu vết bị phá, nên cửa sổ do Ngân Vũ tự mở."
+   },
+   {
+    "q": "为什么羽毛落在屋顶的北边很重要？",
+    "q_vi": "Vì sao việc lông rơi ở phía bắc mái nhà lại quan trọng?",
+    "options": [
+     "说明银羽往南飞了",
+     "说明羽毛是黑风的",
+     "说明那时刮的是北风",
+     "说明银羽是六点以前、刮南风的时候飞走的"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 5: gió nam thổi lông về phía bắc, mà gió nam chỉ có trước sáu giờ, nên cô bay đi trước khi Hắc Phong đến."
+   },
+   {
+    "q": "钟老是怎么推断出银羽下午五点左右会回来的？",
+    "q_vi": "Ông Chung suy ra Ngân Vũ khoảng năm giờ chiều sẽ về bằng cách nào?",
+    "options": [
+     "银羽在信里写了回来的时间",
+     "根据距离和下午一直刮北风、回来是顺风",
+     "奶奶打电话告诉了他",
+     "鸽子每天五点都要回家"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 7: đảo cách 200 km, buổi chiều gió bắc giúp cô bay xuôi gió về phía nam, nên ông tính khoảng 5 giờ sẽ về."
+   },
+   {
+    "q": "黑风早上来宿舍是为了什么？",
+    "q_vi": "Sáng sớm Hắc Phong đến ký túc xá để làm gì?",
+    "options": [
+     "把银羽带走",
+     "偷看银羽的训练计划",
+     "给银羽送一根祝她顺利的红丝带",
+     "找老乌教练请假"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 9: cậu đến để tặng Ngân Vũ dải ruy băng đỏ chúc may mắn."
+   },
+   {
+    "q": "这个故事主要想告诉我们什么？",
+    "q_vi": "Câu chuyện này chủ yếu muốn nói với chúng ta điều gì?",
+    "options": [
+     "比赛的时候速度最重要",
+     "做事以前一定要报警",
+     "不能相信对手",
+     "除了成绩，家人和关心你的人也很重要"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 8–10: Ngân Vũ liều bay về mừng sinh nhật bà và nói phải biết ai đang đợi mình — tình thân quan trọng không kém thành tích."
+   }
+  ]
+ },
+ {
+  "id": "f5-19",
+  "kind": "article",
+  "level": 5,
+  "title": "少了一根胡子",
+  "title_vi": "Thiếu mất một sợi ria",
+  "topic": "truyện furry · trinh thám + hài hước",
+  "paragraphs": [
+   "河湾镇每年冬天都要举办冰灯节。今年最受欢迎的作品，是河狸木爷爷用一个星期雕出来的大冰天鹅。天鹅有两层楼那么高，脖子又长又弯，阳光一照，全身闪闪发亮。可是冰灯节前一天下午三点，有人发现天鹅的脖子断了，掉在地上摔成了好几块。",
+   "天鹅的背上留着一道又长又光滑的痕迹，从头一直通到尾巴，像是有人从上面滑了下来。镇上的河马胖警官一看就皱起了眉头：“全镇最爱在冰上滑来滑去的，只有那对水獭姐妹。”在断掉的脖子上，他还发现了一根细细的白胡子，被冻在了冰里。",
+   "水獭姐妹水花和水草是一对双胞胎，长得一模一样，连她们的妈妈有时都会叫错。唯一的区别，只有妈妈知道：水花小时候被螃蟹夹掉过一根胡子，所以她左边只有十一根胡子，而水草左右两边都是十二根。平时姐妹俩形影不离，可是今天下午，她们说自己各去了各的地方。",
+   "胖警官把两个人分开问话。水花说：“两点到三点，我一直在图书馆看《会唱歌的鲸鱼》，看到了第四十二页。走的时候，鹅奶奶还在我手上盖了一个小星星。”她伸出手，手背上果然有一个蓝色的星星。",
+   "轮到水草，她的回答几乎一字不差：“两点到三点，我一直在图书馆看《会唱歌的鲸鱼》，看到了第四十二页。走的时候，鹅奶奶还在我手上盖了一个小星星。”她也伸出手，手背上也有一个蓝色的星星。胖警官看看这个，又看看那个，觉得自己的头都大了。",
+   "他跑到图书馆去问鹅奶奶。鹅奶奶戴上老花镜想了半天：“下午确实来过一只小水獭，借的就是那本书。可是她们俩长得一样，我老了，实在分不出来是哪一个。我只记得，就来了一个。”这下胖警官明白了：两个人里面，有一个在说谎。",
+   "于是，他想起了那根胡子。他请姐妹俩站好，开始数她们左边的胡子。可是水獭天生好动，一会儿抓抓耳朵，一会儿转转头，胖警官数到第七根就乱了，只好重新开始。数了三遍，他终于擦了擦汗，宣布结果：“水花，左边十一根。水草，左边……也是十一根！”",
+   "妈妈第一个叫了起来：“不可能！水草从小就是十二根！”大家一下子都看向了水草。胖警官又拿来一杯温水，倒在两个人的手背上。水花的星星一点儿也没变，水草的星星却慢慢化开了，变成了一团蓝色——那根本不是图书馆的印章，而是用圆珠笔画上去的。",
+   "水草的脸一下子红到了耳朵：“对不起……那只天鹅太漂亮了，它的背看起来像世界上最好玩的滑梯。我只想滑一次，谁知道一坐上去，脖子就断了。我太害怕了，就让姐姐把图书馆的事告诉我，还画了一个星星。”水花在旁边小声说：“我本来不想答应的，可她是我妹妹嘛。”",
+   "那天晚上，姐妹俩跟着木爷爷一起修天鹅，一直干到半夜。木爷爷听完她们的故事，不但没生气，反而哈哈大笑：“既然大家都这么想滑，那我就把天鹅的翅膀做成一个真正的滑梯吧！”第二天，冰灯节最热闹的地方就是那只会让人滑下来的天鹅。排在第一个的，是胖警官。只可惜他太胖了，滑到一半就卡住了，最后是水獭姐妹一人一边把他拉了下来。"
+  ],
+  "translations": [
+   "Mùa đông năm nào thị trấn Hà Loan cũng tổ chức lễ hội đèn băng. Tác phẩm được yêu thích nhất năm nay là con thiên nga băng khổng lồ mà ông hải ly Mộc tạc suốt một tuần. Con thiên nga cao bằng hai tầng nhà, cổ vừa dài vừa cong, ánh nắng chiếu vào là toàn thân lấp lánh. Thế nhưng ba giờ chiều hôm trước lễ hội, có người phát hiện cổ thiên nga đã gãy, rơi xuống đất vỡ thành mấy mảnh.",
+   "Trên lưng thiên nga để lại một vệt dài và trơn bóng, chạy từ đầu xuống tận đuôi, như thể có ai đó đã trượt từ trên xuống. Cảnh sát hà mã Mập của thị trấn vừa nhìn đã nhíu mày: “Cả thị trấn mê trượt tới trượt lui trên băng nhất chỉ có hai chị em rái cá kia thôi.” Ở chỗ cổ bị gãy, ông còn phát hiện một sợi ria trắng mảnh bị đông cứng trong băng.",
+   "Hai chị em rái cá Thủy Hoa và Thủy Thảo là một cặp sinh đôi, giống nhau như đúc, đến mẹ của chúng đôi khi cũng gọi nhầm. Điểm khác biệt duy nhất chỉ có mẹ biết: hồi nhỏ Thủy Hoa bị cua kẹp đứt mất một sợi ria, nên bên trái chỉ có mười một sợi, còn Thủy Thảo thì cả hai bên đều mười hai sợi. Bình thường hai chị em như hình với bóng, nhưng chiều nay, chúng nói mỗi đứa đi một nơi.",
+   "Cảnh sát Mập tách hai đứa ra để hỏi. Thủy Hoa nói: “Từ hai giờ đến ba giờ, cháu ở thư viện đọc cuốn《Chú cá voi biết hát》suốt, đọc đến trang bốn mươi hai. Lúc về, bà ngỗng còn đóng một ngôi sao nhỏ lên tay cháu.” Cô bé chìa tay ra, trên mu bàn tay quả nhiên có một ngôi sao màu xanh.",
+   "Đến lượt Thủy Thảo, câu trả lời gần như không sai một chữ: “Từ hai giờ đến ba giờ, cháu ở thư viện đọc cuốn《Chú cá voi biết hát》suốt, đọc đến trang bốn mươi hai. Lúc về, bà ngỗng còn đóng một ngôi sao nhỏ lên tay cháu.” Cô bé cũng chìa tay ra, trên mu bàn tay cũng có một ngôi sao màu xanh. Cảnh sát Mập nhìn đứa này, lại nhìn đứa kia, thấy đầu mình như to ra.",
+   "Ông chạy đến thư viện hỏi bà ngỗng. Bà ngỗng đeo kính lão nghĩ mãi: “Chiều nay đúng là có một con rái cá nhỏ đến, mượn đúng cuốn sách đó. Nhưng hai đứa nó giống hệt nhau, tôi già rồi, thật sự không phân biệt được là đứa nào. Tôi chỉ nhớ là chỉ có một đứa đến thôi.” Lúc này cảnh sát Mập hiểu ra: trong hai đứa, có một đứa đang nói dối.",
+   "Thế là ông nhớ tới sợi ria kia. Ông bảo hai chị em đứng yên, rồi bắt đầu đếm ria bên trái của chúng. Nhưng rái cá bẩm sinh hiếu động, lúc thì gãi tai, lúc thì quay đầu, cảnh sát Mập đếm đến sợi thứ bảy là rối, đành đếm lại từ đầu. Đếm ba lượt, cuối cùng ông lau mồ hôi, công bố kết quả: “Thủy Hoa, bên trái mười một sợi. Thủy Thảo, bên trái… cũng mười một sợi!”",
+   "Mẹ là người đầu tiên kêu lên: “Không thể nào! Thủy Thảo từ nhỏ đã có mười hai sợi!” Mọi người lập tức nhìn về phía Thủy Thảo. Cảnh sát Mập lại lấy một cốc nước ấm, đổ lên mu bàn tay của hai đứa. Ngôi sao của Thủy Hoa không thay đổi chút nào, còn ngôi sao của Thủy Thảo thì từ từ nhòe ra, thành một vệt xanh — đó hoàn toàn không phải con dấu của thư viện, mà là vẽ bằng bút bi.",
+   "Mặt Thủy Thảo lập tức đỏ đến tận mang tai: “Cháu xin lỗi… Con thiên nga ấy đẹp quá, lưng nó trông như cái cầu trượt vui nhất thế giới. Cháu chỉ muốn trượt một lần, ai ngờ vừa ngồi lên là cổ nó gãy luôn. Cháu sợ quá, nên bắt chị kể chuyện ở thư viện cho cháu nghe, còn vẽ một ngôi sao nữa.” Thủy Hoa đứng bên cạnh nói khẽ: “Cháu vốn không muốn đồng ý đâu, nhưng nó là em cháu mà.”",
+   "Tối hôm đó, hai chị em theo ông Mộc sửa con thiên nga, làm mãi đến nửa đêm. Ông Mộc nghe xong câu chuyện của chúng, chẳng những không giận mà còn cười ha hả: “Mọi người đã muốn trượt đến thế, vậy ông làm cánh thiên nga thành một cái cầu trượt thật sự luôn!” Hôm sau, chỗ náo nhiệt nhất lễ hội đèn băng chính là con thiên nga cho người ta trượt xuống. Người xếp hàng đầu tiên là cảnh sát Mập. Chỉ tiếc ông béo quá, trượt được nửa đường thì bị kẹt, cuối cùng hai chị em rái cá mỗi đứa một bên kéo ông xuống."
+  ],
+  "questions": [
+   {
+    "q": "胖警官为什么一开始就怀疑水獭姐妹？",
+    "q_vi": "Vì sao ngay từ đầu cảnh sát Mập đã nghi ngờ hai chị em rái cá?",
+    "options": [
+     "因为全镇最爱在冰上滑的就是她们",
+     "因为有人看见她们弄断了天鹅",
+     "因为她们和木爷爷吵过架",
+     "因为天鹅是她们雕的"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 2: thấy vệt trượt trên lưng thiên nga, ông nghĩ ngay đến hai chị em mê trượt băng nhất thị trấn."
+   },
+   {
+    "q": "妈妈怎么区分这对双胞胎？",
+    "q_vi": "Người mẹ phân biệt cặp sinh đôi bằng cách nào?",
+    "options": [
+     "看她们手上的星星",
+     "听她们说话的声音",
+     "数她们左边的胡子",
+     "看她们喜欢的书"
+    ],
+    "answer": 2,
+    "explain_vi": "Đoạn 3: Thủy Hoa bên trái chỉ có 11 sợi ria, Thủy Thảo cả hai bên đều 12 sợi."
+   },
+   {
+    "q": "鹅奶奶的话说明了什么？",
+    "q_vi": "Lời bà ngỗng cho thấy điều gì?",
+    "options": [
+     "下午只有一只水獭去过图书馆",
+     "姐妹俩都去过图书馆",
+     "姐妹俩都没去过图书馆",
+     "那本书被人借走了"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 6: bà nhớ chỉ có một con rái cá đến, nên một trong hai đứa đang nói dối."
+   },
+   {
+    "q": "为什么数完胡子以后，大家都看向了水草？",
+    "q_vi": "Vì sao sau khi đếm ria, mọi người đều nhìn về phía Thủy Thảo?",
+    "options": [
+     "因为她的胡子最长",
+     "因为她本来有十二根，现在只剩十一根",
+     "因为她一直在动",
+     "因为她的胡子是白色的"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 7–8: Thủy Thảo vốn có 12 sợi bên trái, giờ còn 11 — sợi bị đông trong băng chính là của cô bé."
+   },
+   {
+    "q": "水草手上的星星为什么遇到温水就化开了？",
+    "q_vi": "Vì sao ngôi sao trên tay Thủy Thảo gặp nước ấm thì nhòe ra?",
+    "options": [
+     "因为图书馆的印章质量不好",
+     "因为水太热了",
+     "因为水花把她的星星擦掉了",
+     "因为那是她自己用圆珠笔画的"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 8–9: ngôi sao của Thủy Thảo không phải dấu của thư viện mà là tự vẽ bằng bút bi."
+   }
+  ]
+ },
+ {
+  "id": "f5-20",
+  "kind": "article",
+  "level": 5,
+  "title": "蓝玫瑰的名字",
+  "title_vi": "Tên của đóa hồng xanh",
+  "topic": "truyện furry · trinh thám + tình cảm",
+  "paragraphs": [
+   "春溪镇的兔子白芷种了十年花，只为了一个目标：培养出一朵真正的蓝玫瑰。今年春天，她终于成功了。那朵玫瑰蓝得像傍晚的天空，全镇的人都在等着下个星期的花展。有人问她这朵花叫什么名字，白芷总是笑着摇头：“到花展那天再告诉大家。”",
+   "这朵玫瑰非常娇气，温度一定要保持在十五度以上，低于十度，几个小时就会死。所以白芷的温室里装了一个温度计，温度一有问题，就会给两个人的手机发警报：一个是白芷，另一个是她的助手阿暖。阿暖是一只大棕熊，话很少，力气很大，在白芷身边帮忙已经十年了。他住在东边山坡的温泉旁边，那里的土是红色的，所以他的靴子上总沾着红土。",
+   "花展前三天的早上五点，白芷走进温室，一下子站住了：花架上空空的，蓝玫瑰连花盆一起不见了。放花盆的地方只留下一圈湿湿的水印。更糟糕的是，她的手机昨晚没电了，什么警报也没收到。",
+   "镇上的人第一个想到的是狐狸红枫。红枫也是种花的，去年花展输给了白芷，一直很不服气。昨天傍晚，还有人看见他在温室外面走来走去。可是红枫生气地抬起脚：“你们看我的鞋！我家花园的土是黑的，我昨晚根本没出门！”他的鞋底上，确实只有黑色的泥土。",
+   "白芷慢慢冷静下来，开始自己找线索。她先查了温度计的记录：整个晚上都是二十二度，可是一点半的时候，温度突然开始往下掉，很快降到了九度；墙角暖气上的红灯亮着，说明暖气坏了。两点整，温度又一下子降到五度，几分钟以后才回到八度，那是有人打开过温室的门。",
+   "“奇怪，”白芷想，“如果是小偷，什么时候来不行？为什么偏偏在暖气坏了半个小时以后来？”她又低头看地面，从花架到门口，有一串大大的脚印，脚印里有红色的土。门外的小路上，每隔几步就有一颗小小的冰珠，那是花盆底下的水一路滴下来，又在夜里冻成的。冰珠一直通向东边的山坡。",
+   "白芷的心跳得很快。她顺着冰珠往东走，走到温泉旁边的小木屋。门没有锁，屋里暖暖的。那盆蓝玫瑰就放在温泉边一块又大又热的石头旁，开得比昨天还要漂亮。阿暖坐在地上，靠着墙睡着了，手里还紧紧拿着一个温度计，身上的毛被露水打湿了一大片。",
+   "白芷轻轻碰了碰他。阿暖睁开眼睛，有点儿不好意思地说：“半夜手机响了，说温度掉得很快。我给你打了好几次电话，你都没接。我怕来不及，就把它抱到这里来了，这块石头整夜都是热的。我一直看着温度计，不敢睡……后来还是睡着了。对不起，没先告诉你。”",
+   "白芷看着他，眼睛湿了。十年来，浇水、换土、搬花盆，最累的活都是阿暖干的。可是每次有人夸蓝玫瑰，他总是躲在最后面，好像这一切跟他没有关系。",
+   "花展那天，蓝玫瑰得了金奖。当大家终于看到花前的名字卡片时，都安静了——上面只写着一个字：“暖”。白芷走到台下，站在阿暖面前，红着脸说：“这朵花是在你身边长大的。这十年，我也是。我一直想等它开了，再告诉你。”阿暖愣了好久，大大的熊脸一下子红透了。台下的掌声，比给金奖的掌声还要响。"
+  ],
+  "translations": [
+   "Cô thỏ Bạch Chỉ ở thị trấn Xuân Khê trồng hoa mười năm chỉ vì một mục tiêu: lai tạo ra một đóa hồng xanh thật sự. Mùa xuân năm nay, cuối cùng cô đã thành công. Đóa hồng ấy xanh như bầu trời lúc chiều tà, cả thị trấn đều đang chờ triển lãm hoa tuần sau. Có người hỏi đóa hoa này tên là gì, Bạch Chỉ luôn cười lắc đầu: “Đến ngày triển lãm tôi sẽ nói với mọi người.”",
+   "Đóa hồng này rất mỏng manh, nhiệt độ nhất định phải giữ trên mười lăm độ, xuống dưới mười độ thì vài tiếng là chết. Vì vậy trong nhà kính của Bạch Chỉ có lắp một nhiệt kế, nhiệt độ hễ có vấn đề là gửi cảnh báo đến điện thoại của hai người: một là Bạch Chỉ, người kia là trợ lý của cô, A Noãn. A Noãn là một chú gấu nâu to lớn, ít nói, rất khỏe, đã giúp việc bên cạnh Bạch Chỉ mười năm. Cậu sống cạnh suối nước nóng trên sườn đồi phía đông, đất ở đó màu đỏ, nên đôi ủng của cậu lúc nào cũng dính đất đỏ.",
+   "Năm giờ sáng, ba ngày trước triển lãm, Bạch Chỉ bước vào nhà kính và lập tức đứng sững: giá hoa trống không, đóa hồng xanh đã biến mất cùng cả chậu. Chỗ đặt chậu chỉ còn lại một vòng nước ướt. Tệ hơn nữa, tối qua điện thoại của cô hết pin, chẳng nhận được cảnh báo nào.",
+   "Người đầu tiên dân thị trấn nghĩ đến là anh cáo Hồng Phong. Hồng Phong cũng trồng hoa, triển lãm năm ngoái thua Bạch Chỉ, vẫn luôn không phục. Chiều tối hôm qua còn có người thấy anh đi đi lại lại bên ngoài nhà kính. Nhưng Hồng Phong tức giận nhấc chân lên: “Các người nhìn giày tôi đây! Đất vườn nhà tôi màu đen, tối qua tôi hoàn toàn không ra khỏi nhà!” Đế giày của anh đúng là chỉ có đất đen.",
+   "Bạch Chỉ dần bình tĩnh lại, bắt đầu tự tìm manh mối. Trước hết cô xem bản ghi của nhiệt kế: suốt đêm đều là hai mươi hai độ, nhưng lúc một giờ rưỡi, nhiệt độ bỗng bắt đầu tụt xuống, rất nhanh giảm còn chín độ; đèn đỏ trên lò sưởi ở góc tường đang sáng, chứng tỏ lò sưởi đã hỏng. Đúng hai giờ, nhiệt độ lại đột ngột tụt xuống năm độ, vài phút sau mới trở lại tám độ, đó là lúc có người mở cửa nhà kính.",
+   "“Lạ thật,” Bạch Chỉ nghĩ, “nếu là kẻ trộm thì lúc nào đến chẳng được? Sao lại cứ đúng nửa tiếng sau khi lò sưởi hỏng mới đến?” Cô lại cúi nhìn mặt đất, từ giá hoa đến cửa có một chuỗi dấu chân to tướng, trong dấu chân có đất đỏ. Trên con đường nhỏ ngoài cửa, cứ cách vài bước lại có một hạt băng nhỏ xíu, đó là nước dưới đáy chậu nhỏ xuống suốt dọc đường rồi đông lại trong đêm. Những hạt băng dẫn thẳng về phía sườn đồi phía đông.",
+   "Tim Bạch Chỉ đập rất nhanh. Cô men theo những hạt băng đi về phía đông, đến căn nhà gỗ nhỏ bên suối nước nóng. Cửa không khóa, trong nhà ấm áp. Chậu hồng xanh được đặt bên cạnh một tảng đá to và nóng cạnh suối, nở còn đẹp hơn hôm qua. A Noãn ngồi dưới đất, dựa vào tường ngủ thiếp đi, tay vẫn nắm chặt một chiếc nhiệt kế, bộ lông bị sương làm ướt cả một mảng lớn.",
+   "Bạch Chỉ khẽ chạm vào cậu. A Noãn mở mắt, hơi ngượng ngùng nói: “Nửa đêm điện thoại kêu, báo nhiệt độ tụt rất nhanh. Tôi gọi cho cô mấy lần mà cô không nghe máy. Tôi sợ không kịp nên ôm nó về đây, tảng đá này nóng cả đêm. Tôi cứ canh nhiệt kế, không dám ngủ… rồi cuối cùng vẫn ngủ quên. Xin lỗi, đã không báo cô trước.”",
+   "Bạch Chỉ nhìn cậu, mắt rưng rưng. Mười năm qua, tưới nước, thay đất, bê chậu, những việc mệt nhất đều do A Noãn làm. Thế nhưng mỗi lần có người khen đóa hồng xanh, cậu luôn trốn ở tít phía sau, như thể mọi chuyện chẳng liên quan gì đến mình.",
+   "Ngày triển lãm, đóa hồng xanh đoạt giải vàng. Khi mọi người cuối cùng cũng nhìn thấy tấm thẻ tên trước bông hoa, ai nấy đều lặng đi — trên đó chỉ viết một chữ: “Noãn”. Bạch Chỉ bước xuống dưới sân khấu, đứng trước mặt A Noãn, đỏ mặt nói: “Đóa hoa này lớn lên bên cạnh cậu. Mười năm nay, em cũng vậy. Em vẫn luôn muốn đợi nó nở rồi mới nói với cậu.” A Noãn sững sờ hồi lâu, khuôn mặt gấu to tướng đỏ bừng lên. Tràng vỗ tay bên dưới còn vang hơn cả lúc trao giải vàng."
+  ],
+  "questions": [
+   {
+    "q": "温度计出了问题时，会给谁发警报？",
+    "q_vi": "Khi nhiệt độ có vấn đề, nhiệt kế gửi cảnh báo cho ai?",
+    "options": [
+     "白芷和阿暖",
+     "只有白芷",
+     "红枫和白芷",
+     "镇上所有种花的人"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 2: cảnh báo được gửi đến điện thoại của hai người — Bạch Chỉ và trợ lý A Noãn."
+   },
+   {
+    "q": "大家为什么后来不再怀疑红枫？",
+    "q_vi": "Vì sao về sau mọi người không còn nghi ngờ Hồng Phong?",
+    "options": [
+     "因为他去年赢了白芷",
+     "因为他昨天傍晚不在温室外面",
+     "因为他把玫瑰还回来了",
+     "因为他鞋上只有黑土，没有红土"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 4 và 6: dấu chân trong nhà kính có đất đỏ, còn giày Hồng Phong chỉ dính đất đen."
+   },
+   {
+    "q": "白芷从温度记录中发现了什么奇怪的地方？",
+    "q_vi": "Bạch Chỉ phát hiện điều gì lạ từ bản ghi nhiệt độ?",
+    "options": [
+     "温室整个晚上都很冷",
+     "拿走花的人正好在暖气坏了半个小时以后来",
+     "温度计晚上坏了",
+     "有人把温度调高了"
+    ],
+    "answer": 1,
+    "explain_vi": "Đoạn 5–6: lò sưởi hỏng lúc 1 giờ 30, đúng 2 giờ có người mở cửa — như thể người đó biết lò sưởi hỏng nên đến cứu hoa."
+   },
+   {
+    "q": "门外小路上的冰珠是怎么来的？",
+    "q_vi": "Những hạt băng trên con đường ngoài cửa từ đâu mà có?",
+    "options": [
+     "花盆底下的水一路滴下来，在夜里冻成的",
+     "昨晚下了冰雹",
+     "阿暖故意留下的记号",
+     "温泉的水流过来冻成的"
+    ],
+    "answer": 0,
+    "explain_vi": "Đoạn 6: nước dưới đáy chậu nhỏ xuống dọc đường rồi đông thành hạt băng, dẫn về phía đông."
+   },
+   {
+    "q": "蓝玫瑰的名字“暖”表达了什么？",
+    "q_vi": "Cái tên “Noãn” của đóa hồng xanh thể hiện điều gì?",
+    "options": [
+     "这朵花喜欢温暖的地方",
+     "白芷想感谢温泉",
+     "阿暖想把花买下来",
+     "白芷对阿暖的感情"
+    ],
+    "answer": 3,
+    "explain_vi": "Đoạn 10: Bạch Chỉ đặt tên hoa theo A Noãn và nói với cậu lời tỏ tình đã giữ suốt mười năm."
+   }
+  ]
+ }
+]

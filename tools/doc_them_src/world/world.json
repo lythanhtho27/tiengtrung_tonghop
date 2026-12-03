@@ -38,7 +38,7 @@
       "species_zh": "灰狼", "species_vi": "sói xám",
       "group": "绿林城",
       "first": "s6-02",
-      "series": ["s6", "s8", "s9", "s10", "s11", "s13", "s15", "s17"],
+      "series": ["s6", "s8", "s9", "s10", "s11", "s13", "s15", "s17", "s19"],
       "intro_vi": "Sói xám, nữ cảnh sát tuần tra ở ga Lục Lâm. Rất nghiêm với quy định, bề ngoài lạnh lùng.",
       "traits": [{"zh": "严肃", "py": "yánsù", "vi": "nghiêm nghị"}, {"zh": "认真", "py": "rènzhēn", "vi": "nghiêm túc, chu đáo"}, {"zh": "冷", "py": "lěng", "vi": "lạnh lùng"}],
       "quote": {"zh": "这次就算了，下次不许再随便进来。", "vi": "Lần này thì bỏ qua, lần sau không được tự tiện vào nữa.", "from": "s6-02"},
@@ -135,7 +135,7 @@
       "species_zh": "鹿", "species_vi": "hươu",
       "group": "绿林城",
       "first": "s8-01",
-      "series": ["s8", "s9", "s10", "s11", "s13", "s15", "s17"],
+      "series": ["s8", "s9", "s10", "s11", "s13", "s15", "s17", "s19"],
       "intro_vi": "Hươu cái 19 tuổi, phóng viên thực tập của báo Lục Lâm Nhật báo, mơ viết được một tin lớn. Hồi hộp là tai cụp xuống, việc gì cũng ghi vào sổ nhỏ.",
       "traits": [{"zh": "认真", "py": "rènzhēn", "vi": "chăm chỉ"}, {"zh": "紧张", "py": "jǐnzhāng", "vi": "hay hồi hộp"}, {"zh": "热情", "py": "rèqíng", "vi": "nhiệt tình"}],
       "quote": null,
@@ -144,7 +144,9 @@
         {"after": "s9-01", "vi": "Đã là phóng viên chính thức của Lục Lâm Nhật báo."},
         {"after": "s11-12", "vi": "Nhảy cùng Lăng Phong trong lễ cưới dưới đèn băng, hẹn viết thư cho nhau."},
         {"after": "s15-12", "vi": "Nhận lời tỏ tình của Lăng Phong sau đám cưới của Dạ Bạch."},
-        {"after": "s17-06", "vi": "Hai tấm ảnh cô chụp “Hương Phổ” trước và sau lúc hỗn loạn cho thấy cuốn sổ đã bị đánh tráo."}
+        {"after": "s17-06", "vi": "Hai tấm ảnh cô chụp “Hương Phổ” trước và sau lúc hỗn loạn cho thấy cuốn sổ đã bị đánh tráo."},
+        {"after": "s19-06", "vi": "Nhận ra sao Kim vẫn còn trong tấm ảnh “22:40” của ông Cẩm — điều không thể xảy ra."},
+        {"after": "s19-11", "vi": "Nhận lời cầu hôn của Lăng Phong dưới mưa sao băng ở Đông Lĩnh."}
       ]
     },
     {
@@ -153,7 +155,7 @@
       "species_zh": "黑猫", "species_vi": "mèo đen",
       "group": "绿林城",
       "first": "s8-01",
-      "series": ["s8", "s9", "s10", "s11", "s13", "s15", "s17"],
+      "series": ["s8", "s9", "s10", "s11", "s13", "s15", "s17", "s19"],
       "intro_vi": "Thám tử lười biếng ở tầng hai quán mì thím Gấu, mê cá khô. Mắt nhắm mà vẫn đoán đúng mọi chuyện từ những chi tiết nhỏ.",
       "traits": [{"zh": "懒", "py": "lǎn", "vi": "lười"}, {"zh": "细心", "py": "xìxīn", "vi": "tỉ mỉ"}, {"zh": "聪明", "py": "cōngming", "vi": "thông minh"}],
       "quote": {"zh": "眼睛会骗人，细节不会。", "vi": "Mắt có thể lừa người, chi tiết thì không.", "from": "s8-01"},
@@ -404,7 +406,7 @@
       "species_zh": "雪豹", "species_vi": "báo tuyết",
       "group": "沙漠",
       "first": "s7-02",
-      "series": ["s7", "s11", "s15", "s17"],
+      "series": ["s7", "s11", "s15", "s17", "s19"],
       "intro_vi": "Báo tuyết, nhà thám hiểm trẻ nổi tiếng trên báo. Kiêu ngạo, nhiều tiền, muốn mua nửa tấm bản đồ hồ Trăng bằng mọi giá.",
       "traits": [{"zh": "骄傲", "py": "jiāo'ào", "vi": "kiêu ngạo"}, {"zh": "有名", "py": "yǒumíng", "vi": "nổi tiếng"}, {"zh": "自信", "py": "zìxìn", "vi": "tự tin"}],
       "quote": {"zh": "这里的钱，够您再开十家茶馆。我只要那半张图。", "vi": "Số tiền này đủ cho ông mở thêm mười quán trà nữa. Tôi chỉ cần nửa tấm bản đồ đó.", "from": "s7-02"},
@@ -414,7 +416,8 @@
         {"after": "s7-12", "vi": "Viết bài báo ghi tên cả năm người đã tìm ra hồ Trăng."},
         {"after": "s11-01", "vi": "Làm phù rể cho Đại Giác, bạn đại học của anh."},
         {"after": "s15-12", "vi": "Tỏ tình với Lộc Minh và được đồng ý."},
-        {"after": "s17-11", "vi": "Hứa với Lộc Minh sẽ đi thám hiểm ít hơn để ở thành Lục Lâm nhiều hơn."}
+        {"after": "s17-11", "vi": "Hứa với Lộc Minh sẽ đi thám hiểm ít hơn để ở thành Lục Lâm nhiều hơn."},
+        {"after": "s19-11", "vi": "Cầu hôn Lộc Minh trên Đông Lĩnh; viên đá nhỏ trên nhẫn là mảnh rơi ra từ đá Vọng Tinh, giáo sư Kiêu tặng."}
       ]
     },
     {
@@ -1006,6 +1009,78 @@
       "facts": [
         {"after": "s18-05", "vi": "Chính cô đã thấy một cái bóng rất thấp đi đôi giày to về phía đường Phong Xa trong đêm mất bột cái."}
       ]
+    },
+    {
+      "id": "xiaojiaoshou",
+      "zh": "枭教授", "py": "Xiāo jiàoshòu", "vi": "giáo sư Kiêu",
+      "species_zh": "猫头鹰", "species_vi": "cú mèo",
+      "group": "望星岭",
+      "first": "s19-01",
+      "series": ["s19"],
+      "intro_vi": "Giám đốc đài thiên văn Vọng Tinh suốt bốn mươi năm. Hiền lành, đãng trí, ban đêm lại tỉnh táo nhất; mái vòm cũ cần tiền sửa nên ông phân vân có nên bán đá Vọng Tinh.",
+      "traits": [{"zh": "善良", "py": "shànliáng", "vi": "hiền lành"}, {"zh": "马虎", "py": "mǎhu", "vi": "đãng trí"}, {"zh": "犹豫", "py": "yóuyù", "vi": "do dự"}],
+      "quote": {"zh": "下一个一百年，从它开始。", "vi": "Một trăm năm tiếp theo, sẽ bắt đầu từ nó.", "from": "s19-12"},
+      "facts": [
+        {"after": "s19-10", "vi": "Quyết định không bán đá Vọng Tinh."},
+        {"after": "s19-12", "vi": "Trao đài Vọng Tinh cho Tinh Huỳnh ở hội Sao Băng."}
+      ]
+    },
+    {
+      "id": "xingying",
+      "zh": "星萤", "py": "Xīng Yíng", "vi": "Tinh Huỳnh",
+      "species_zh": "鼯鼠", "species_vi": "sóc bay",
+      "group": "望星岭",
+      "first": "s19-01",
+      "series": ["s19"],
+      "intro_vi": "Trợ lý 25 tuổi của giáo sư Kiêu, thẳng tính, yêu đài thiên văn hơn mọi thứ. Kiên quyết phản đối bán đá Vọng Tinh.",
+      "traits": [{"zh": "直接", "py": "zhíjiē", "vi": "thẳng tính"}, {"zh": "认真", "py": "rènzhēn", "vi": "nghiêm túc"}, {"zh": "坚定", "py": "jiāndìng", "vi": "kiên định"}],
+      "quote": {"zh": "望星石是望星台的心！", "vi": "Đá Vọng Tinh là trái tim của đài Vọng Tinh!", "from": "s19-01"},
+      "facts": [
+        {"after": "s19-10", "vi": "Nắm tay Mặc Xuyên khi nhận tấm bản đồ sao bầu trời đêm cô ra đời."},
+        {"after": "s19-12", "vi": "Trở thành chủ nhân mới của đài Vọng Tinh, giữ viên thiên thạch mới rơi."}
+      ]
+    },
+    {
+      "id": "mochuan",
+      "zh": "墨川", "py": "Mò Chuān", "vi": "Mặc Xuyên",
+      "species_zh": "貉", "species_vi": "lửng chó",
+      "group": "望星岭",
+      "first": "s19-01",
+      "series": ["s19"],
+      "intro_vi": "Nhiếp ảnh gia chụp trời sao, ít nói, hay đi một mình ban đêm. Trong ba lô luôn có những tờ giấy anh không cho ai xem.",
+      "traits": [{"zh": "安静", "py": "ānjìng", "vi": "trầm lặng"}, {"zh": "害羞", "py": "hàixiū", "vi": "nhút nhát"}, {"zh": "细心", "py": "xìxīn", "vi": "tỉ mỉ"}],
+      "quote": {"zh": "相机的时间，谁都能改。", "vi": "Giờ trên máy ảnh, ai mà chẳng sửa được.", "from": "s19-04"},
+      "facts": [
+        {"after": "s19-10", "vi": "Dấu × trên sơ đồ là chỗ treo tấm bản đồ sao anh vẽ tặng Tinh Huỳnh nhân sinh nhật."}
+      ]
+    },
+    {
+      "id": "jinxiansheng",
+      "zh": "锦先生", "py": "Jǐn xiānsheng", "vi": "ông Cẩm",
+      "species_zh": "金鸡", "species_vi": "gà lôi vàng",
+      "group": "望星岭",
+      "first": "s19-01",
+      "series": ["s19"],
+      "intro_vi": "Nhà sưu tầm thiên thạch giàu có, ăn mặc lộng lẫy, đuôi lông vũ dài thượt, đi đâu cũng khoe chiếc máy ảnh đắt tiền. Muốn mua đá Vọng Tinh với giá năm trăm nghìn.",
+      "traits": [{"zh": "有钱", "py": "yǒuqián", "vi": "giàu có"}, {"zh": "骄傲", "py": "jiāo'ào", "vi": "kiêu ngạo"}, {"zh": "讲究", "py": "jiǎngjiu", "vi": "cầu kỳ"}],
+      "quote": {"zh": "心里没有鬼的人，什么都不怕。", "vi": "Người không có tật thì chẳng việc gì phải giật mình.", "from": "s19-05"},
+      "facts": [
+        {"after": "s19-09", "vi": "Bị bắt ở ga cáp treo: chính ông chỉnh giờ máy ảnh nhanh một tiếng rồi lấy trộm đá Vọng Tinh."}
+      ]
+    },
+    {
+      "id": "rongnainai",
+      "zh": "绒奶奶", "py": "Róng nǎinai", "vi": "bà Nhung",
+      "species_zh": "考拉", "species_vi": "gấu koala",
+      "group": "望星岭",
+      "first": "s19-01",
+      "series": ["s19"],
+      "intro_vi": "Chủ nhà trọ Căn nhà Ánh Sao, hay buồn ngủ, nấu cháo rất ngon. Ở cửa có một giỏ tre đầy “đá sao băng” lưu niệm: đá suối bà tự sơn một vệt bạc.",
+      "traits": [{"zh": "慈祥", "py": "cíxiáng", "vi": "hiền hậu"}, {"zh": "爱睡觉", "py": "ài shuìjiào", "vi": "mê ngủ"}],
+      "quote": {"zh": "这是流星石，十块钱一块。", "vi": "Đây là đá sao băng, mười đồng một viên.", "from": "s19-01"},
+      "facts": [
+        {"after": "s19-08", "vi": "Đá Vọng Tinh thật đã nằm lẫn trong giỏ đá lưu niệm của bà suốt mấy ngày."}
+      ]
     }
   ],
   "places": [
@@ -1055,7 +1130,10 @@
       "vi": "xưởng bánh Đại Hà",
       "first": "s18-06",
       "intro_vi": "Nhà máy bánh mì lớn ở phía đông thành Lục Lâm, trên nóc có biển hình con sông xanh."
-    }
+    },
+    {"id": "wangxingling", "zh": "望星岭", "py": "Wàngxīng Lǐng", "vi": "núi Vọng Tinh", "first": "s19-01", "intro_vi": "Núi cao phía bắc thành Lục Lâm, trời rất trong và ít đèn. Lên núi có một con đường núi và tuyến cáp treo chạy từ 8 giờ sáng đến 6 giờ chiều; lưng chừng núi là làng Vọng Tinh với nhà trọ Căn nhà Ánh Sao."},
+    {"id": "wangxingtai", "zh": "望星台", "py": "Wàngxīng Tái", "vi": "đài Vọng Tinh", "first": "s19-01", "intro_vi": "Đài thiên văn cũ trên đỉnh núi Vọng Tinh: nhà đá tròn mái vòm, tầng hai là phòng trưng bày đá Vọng Tinh. Ngay dưới đài là bãi cỏ Quan Tinh, nơi cả làng ra ngắm sao."},
+    {"id": "dongling", "zh": "东岭", "py": "Dōng Lǐng", "vi": "Đông Lĩnh", "first": "s19-02", "intro_vi": "Ngọn đồi phía đông đài Vọng Tinh, bên kia một khe suối nhỏ. Đi đường lớn vòng quanh mất ba mươi phút; có một lối mòn cũ băng qua suối, ít ai biết."}
   ],
   "series": [
     {"series": "s6", "kind_vi": "Đời thường ấm áp + bí ẩn", "hook_vi": "A Chanh lên thành Lục Lâm, làm phụ việc ở phòng đồ thất lạc của ga — và thấy trên kệ cao nhất một hộp nhạc khắc hoa văn giống hệt cửa nhà mình.", "summary_vi": "Hộp nhạc là quà sinh nhật Chanh Viễn làm cho con trai trước khi đi sửa tháp đồng hồ ở nơi khác. Ông bị thương, mất trí nhớ và ở lại Tuyết Thành; bác Rùa biết chuyện qua một lá thư cũ nên giữ hộp chờ. A Chanh cùng Bạch Sương lên Tuyết Thành; chiếc chìa khóa đồng ông luôn đeo mở được hộp, khúc hát ru đánh thức ký ức, hai bố con đoàn tụ. A Chanh trở thành người kế nghiệp của bác Rùa."},
@@ -1080,6 +1158,12 @@
       "kind_vi": "Trinh thám nhỏ + tình cảm ở trấn lúa mì",
       "hook_vi": "Hũ bột cái tám mươi năm của tiệm bánh Mạch Tuệ biến mất trong đêm. Trên sàn là dấu chân to có móng, còn bên kia đường là chàng sư tử vừa mở tiệm bánh đối thủ.",
       "summary_vi": "Kim Tông bị nghi oan; thật ra cậu chỉ lén để mật ong cho ông Mạch, người từng cho cậu bánh mì năm 8 tuổi. Dấu chân bước ngắn và sợi bờm thẳng cho thấy A Phàm, người phụ việc, đã đi ủng của Kim Tông theo lệnh ông chủ Mã. Lão Phúc ngửi ra mùi táo, tìm lại chiếc hũ ở xưởng bánh Đại Hà. Cả trấn mang trả từng thìa bột cái; Mạch Tuệ và Kim Tông cùng làm bánh “Bên kia đường” và thành đôi."
+    },
+    {
+      "series": "s19",
+      "kind_vi": "Trinh thám + tình cảm · Vụ án thứ tám của Dạ Bạch",
+      "hook_vi": "Một trăm năm sau ngày rơi xuống làng, đá Vọng Tinh biến mất khỏi chiếc tủ kính vẫn khóa, đúng trong một giờ cả núi tắt đèn ngắm sao. Đường núi đã sạt, cáp treo là lối xuống duy nhất — kẻ trộm vẫn còn trên núi.",
+      "summary_vi": "Ông Cẩm chỉnh giờ máy ảnh nhanh một tiếng để có ảnh ngoại phạm ở Đông Lĩnh, rồi theo lối tắt mười phút sang đài, dùng chìa dự phòng lấy đá trong giờ tắt đèn và giấu vào giỏ đá lưu niệm của bà Nhung. Sao Kim còn trong tấm ảnh “22:40” và cửa sổ vẫn sáng đèn làm lộ giờ thật; nam châm con cá của Dạ Bạch tìm ra viên đá thật trong giỏ, và ông Cẩm bị chặn ở ga cáp treo. Mặc Xuyên bị nghi vì tờ sơ đồ đánh dấu ×, hóa ra đang làm bản đồ sao tặng Tinh Huỳnh. Lăng Phong cầu hôn Lộc Minh dưới mưa sao băng; giáo sư giữ lại đá và trao đài cho Tinh Huỳnh."
     }
   ]
 }
