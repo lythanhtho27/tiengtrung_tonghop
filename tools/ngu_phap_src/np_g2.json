@@ -1,0 +1,156 @@
+[
+  {
+    "id": "g-pianpian-zhenghao",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "偏偏 / 恰好 / 正好 / 刚好",
+    "pattern": "S + 偏偏 + (要) + V (cố tình làm trái) · (S) + 偏偏 + V (lại đúng lúc, không may) · S + 正好 / 刚好 / 恰好 + V (vừa hay, may mắn trùng hợp) · Adj / V + 得 + 正好 / 刚好 (vừa vặn)",
+    "explain": "Tiếng Việt đều có thể dịch 'lại đúng lúc', nhưng sắc thái ngược nhau. 偏偏 dùng khi sự việc TRÁI với mong muốn: hoặc người ta cố tình làm ngược lời khuyên (我不让他去，他偏偏要去 = anh ấy cứ khăng khăng đi), hoặc sự việc không may xảy ra đúng lúc (我想出门，偏偏下雨了). 正好, 刚好, 恰好 dùng khi sự trùng hợp là VỪA ĐÚNG, thuận lợi (我正想找你，你正好来了). 正好 và 刚好 còn làm tính từ 'vừa vặn' (不大不小，正好); 恰好 trang trọng hơn, chủ yếu làm phó từ.",
+    "points": [
+      "偏偏 (+ 要): cố tình làm trái ý người khác, 'cứ, nhất định'.",
+      "偏偏: chuyện không may lại xảy ra đúng lúc; có thể đứng trước chủ ngữ.",
+      "正好 / 刚好 / 恰好: trùng hợp thuận lợi, vừa đúng lúc.",
+      "正好 / 刚好 làm tính từ: 大小正好, 来得正好; không nói 很正好.",
+      "Muốn phân biệt: chuyện xảy ra làm người nói vui → 正好; làm người nói bực → 偏偏."
+    ],
+    "mistakes": [
+      {"wrong": "我想去爬山，天正好下雨了，真倒霉！", "right": "我想去爬山，天偏偏下雨了，真倒霉！", "why": "Chuyện không may, trái mong muốn → 偏偏. 正好 chỉ dùng cho sự trùng hợp thuận lợi."},
+      {"wrong": "这双鞋我穿很正好。", "right": "这双鞋我穿正好。", "why": "正好 (vừa vặn) đã mang nghĩa 'vừa đúng', không thêm 很 phía trước."}
+    ],
+    "examples": [
+      {"zh": "妈妈让他多穿点儿，他偏偏不听。", "vi": "Mẹ bảo cậu ấy mặc thêm áo, cậu ấy cứ nhất định không nghe."},
+      {"zh": "我正要去找你，你正好来了。", "vi": "Tôi đang định đi tìm bạn thì vừa hay bạn đến."},
+      {"zh": "我到车站的时候，最后一班车刚好开走了。", "vi": "Lúc tôi đến bến xe, chuyến xe cuối vừa đúng lúc chạy mất."},
+      {"zh": "那天恰好是他的生日。", "vi": "Hôm đó vừa hay là sinh nhật anh ấy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "大家都劝他别去，他＿＿要去。", "opts": ["偏偏", "正好", "终于"], "a": 0, "vi": "Mọi người đều khuyên anh ấy đừng đi, anh ấy cứ nhất định đi.", "why": "Cố tình làm ngược lời khuyên → 偏偏 (要). 正好 dùng cho sự trùng hợp thuận lợi; 终于 là 'cuối cùng' sau thời gian chờ đợi."},
+      {"t": "choose", "q": "我正想给你打电话，你＿＿来了。", "opts": ["正好", "偏偏", "终于"], "a": 0, "vi": "Tôi đang định gọi điện cho bạn thì vừa hay bạn đến.", "why": "Trùng hợp thuận lợi → 正好. 偏偏 mang ý bực bội, không may; 终于 cần có quá trình chờ đợi lâu."},
+      {"t": "choose", "q": "我好不容易休息一天，想去爬山，天＿＿下起了大雨。", "opts": ["偏偏", "随时", "果然"], "a": 0, "vi": "Khó khăn lắm tôi mới được nghỉ một ngày, định đi leo núi thì trời lại đổ mưa to.", "why": "Chuyện không may xảy ra đúng lúc, trái mong muốn → 偏偏. 随时 là \"bất cứ lúc nào\", không dùng kể việc đã xảy ra; 果然 cần có dự đoán từ trước."},
+      {"t": "choose", "q": "这双鞋不大不小，我穿＿＿合适。", "opts": ["正好", "偏偏", "只好"], "a": 0, "vi": "Đôi giày này không to không nhỏ, tôi đi vừa khít.", "why": "Vừa vặn, vừa đúng → 正好. 偏偏 mang ý trái mong muốn; 只好 là 'đành phải'."},
+      {"t": "choose", "q": "太好了！我们要找的翻译，＿＿就是你的同学。", "opts": ["恰好", "偏偏", "只好"], "a": 0, "vi": "Tuyệt quá! Người phiên dịch chúng ta cần tìm lại vừa hay là bạn học của bạn.", "why": "Trùng hợp đáng mừng (太好了) → 恰好 (= 正好, trang trọng hơn). 偏偏 dùng cho chuyện không vừa ý."},
+      {"t": "order", "parts": ["我", "去的时候，", "他", "正好", "在家。"], "alt": ["我去的时候，正好他在家。"], "vi": "Lúc tôi đến, vừa hay anh ấy ở nhà.", "why": "正好 đứng trước động từ 在 hoặc trước chủ ngữ của vế sau đều được."},
+      {"t": "order", "parts": ["我", "不让他", "去，", "他", "偏偏", "要去。"], "vi": "Tôi không cho anh ấy đi, anh ấy cứ nhất định đi.", "why": "偏偏 + 要 + V: cố tình làm trái ý người khác; 偏偏 đứng sau chủ ngữ 他."},
+      {"t": "pos", "q": "我{A}刚想{B}出门，天{C}下起{D}雨来了。", "word": "偏偏", "a": 2, "vi": "Tôi vừa định ra ngoài thì trời lại đổ mưa.", "why": "偏偏 đứng sau chủ ngữ 天, ngay trước động từ 下起; diễn tả chuyện không may đến đúng lúc."},
+      {"t": "pos", "q": "{A}我们{B}到车站的时候，{C}赶上了{D}最后一班车。", "word": "正好", "a": 2, "vi": "Lúc chúng tôi đến bến xe, vừa kịp chuyến xe cuối.", "why": "正好 là phó từ, đứng trước động từ 赶上了: vừa may đuổi kịp."},
+      {"t": "error", "opts": ["我刚要出门，他正好来了。", "这双鞋大小很正好。", "我叫他别说，他偏偏要说。", "那天恰好是星期天。"], "a": 1, "fix": "这双鞋大小正好。", "vi": "Đôi giày này cỡ vừa khít.", "why": "正好 (vừa vặn) đã có nghĩa 'vừa đúng', không dùng 很 phía trước."},
+      {"t": "trans", "vi": "Tôi đang định đi siêu thị, vừa hay bạn cũng muốn đi.", "parts": ["我", "正要去超市，", "你", "正好", "也想去。"], "alt": ["我正要去超市，正好你也想去。"], "extra": ["偏偏"], "why": "Trùng hợp thuận lợi → 正好, đứng trước 也想去 hoặc trước chủ ngữ 你."},
+      {"t": "trans", "vi": "Anh ấy biết mẹ không thích nhưng cứ khăng khăng làm như vậy.", "parts": ["他", "知道", "妈妈不喜欢，", "却", "偏偏", "要这么做。"], "extra": ["正好", "刚好"], "why": "Cố tình làm trái ý → 偏偏要 + V. 却 (nhưng) đứng trước 偏偏."}
+    ]
+  },
+  {
+    "id": "g-suishi-jishi",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "随时 / 及时 / 准时 / 按时",
+    "pattern": "随时 + V (bất cứ lúc nào) · 及时 + V / V + 得 + 很及时 (kịp thời) · 准时 + V / S + 很准时 (đúng giờ) · 按时 + V (theo đúng giờ, đúng hạn quy định)",
+    "explain": "Bốn từ đều có chữ 时 nhưng nghĩa khác nhau. 随时 = 'bất cứ lúc nào' (有问题随时问我). 及时 = 'kịp thời', làm ngay khi cần, không để muộn (及时送医院); 及时 còn là tính từ: 这场雨下得很及时. 准时 = 'đúng giờ' đúng một thời điểm (八点准时出发); cũng là tính từ: 他很准时. 按时 = 'theo đúng thời gian quy định', hay dùng với việc lặp lại hoặc có hạn (按时吃药, 按时交作业); 按时 chỉ là phó từ, không nói 很按时.",
+    "points": [
+      "随时: bất cứ lúc nào, hay đi với 可以 (随时可以 / 可以随时).",
+      "及时: kịp thời; làm được cả tính từ (很及时).",
+      "准时: đúng giờ một thời điểm cụ thể; làm được tính từ (他很准时).",
+      "按时: theo giờ quy định, đúng hạn (按时吃药, 按时完成); chỉ là phó từ.",
+      "Cả bốn từ đều đứng trước động từ."
+    ],
+    "mistakes": [
+      {"wrong": "他是一个很按时的人。", "right": "他是一个很准时的人。", "why": "按时 chỉ là phó từ, không làm tính từ sau 很; nói người 'đúng giờ' dùng 准时."},
+      {"wrong": "有问题你可以及时问我，什么时候都行。", "right": "有问题你可以随时问我，什么时候都行。", "why": "'Bất cứ lúc nào' = 随时; 及时 là 'kịp thời, không chậm trễ'."}
+    ],
+    "examples": [
+      {"zh": "你什么时候想来，随时给我打电话。", "vi": "Lúc nào bạn muốn đến thì cứ gọi điện cho tôi."},
+      {"zh": "幸亏你及时提醒我，不然我就忘了。", "vi": "May mà bạn nhắc tôi kịp thời, không thì tôi quên mất."},
+      {"zh": "会议九点准时开始。", "vi": "Cuộc họp bắt đầu đúng chín giờ."},
+      {"zh": "请大家按时交作业。", "vi": "Mời mọi người nộp bài tập đúng hạn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "有什么问题，你可以＿＿给我打电话。", "opts": ["随时", "准时", "按时"], "a": 0, "vi": "Có vấn đề gì bạn có thể gọi điện cho tôi bất cứ lúc nào.", "why": "'Bất cứ lúc nào' → 随时. 准时 / 按时 nói về đúng một giờ đã định, không hợp với lời mời 'cứ gọi'."},
+      {"t": "choose", "q": "幸亏送医院送得很＿＿，他已经没有危险了。", "opts": ["及时", "随时", "按时"], "a": 0, "vi": "May mà đưa vào viện rất kịp thời, anh ấy đã qua cơn nguy hiểm.", "why": "Sau 得很 cần tính từ, nghĩa 'kịp thời' → 及时. 随时, 按时 chỉ là phó từ, không đứng sau 很."},
+      {"t": "choose", "q": "他这个人很＿＿，从来没迟到过。", "opts": ["准时", "按时", "随时", "及时"], "a": 0, "vi": "Người này rất đúng giờ, chưa từng đến muộn.", "why": "Tính từ 'đúng giờ' miêu tả người → 准时. 按时, 随时 không làm tính từ; 及时 là 'kịp thời', không dùng để nói tính cách đúng giờ."},
+      {"t": "choose", "q": "医生说这种药要每天＿＿吃，一天三次。", "opts": ["按时", "随时", "及时"], "a": 0, "vi": "Bác sĩ nói thuốc này phải uống đúng giờ mỗi ngày, ngày ba lần.", "why": "Việc lặp lại theo giờ quy định → 按时. 随时吃 là 'lúc nào cũng được', trái với 'ngày ba lần'."},
+      {"t": "choose", "q": "发现问题要＿＿解决，不能拖。", "opts": ["及时", "准时", "随时"], "a": 0, "vi": "Phát hiện vấn đề phải giải quyết kịp thời, không được kéo dài.", "why": "'Kịp thời, không để muộn' → 及时. 准时 cần một giờ cụ thể; 随时 là 'bất cứ lúc nào', trái với 不能拖."},
+      {"t": "order", "parts": ["每个学生", "都", "应该", "按时", "完成", "作业。"], "vi": "Mỗi học sinh đều nên hoàn thành bài tập đúng hạn.", "why": "Trật tự phó từ: 都 → động từ năng nguyện 应该 → 按时 → động từ."},
+      {"t": "order", "parts": ["飞机", "晚上九点", "准时", "到达了", "北京。"], "alt": ["晚上九点飞机准时到达了北京。"], "vi": "Máy bay đến Bắc Kinh đúng chín giờ tối.", "why": "Thời gian 晚上九点 đứng trước động từ (đầu câu hoặc sau chủ ngữ); 准时 đứng ngay trước 到达."},
+      {"t": "pos", "q": "幸亏{A}医生{B}赶到了，{C}老人{D}没有危险了。", "word": "及时", "a": 1, "vi": "May mà bác sĩ đến kịp thời, ông cụ đã hết nguy hiểm.", "why": "及时 là phó từ, đứng sau chủ ngữ 医生, trước động từ 赶到."},
+      {"t": "pos", "q": "{A}病人{B}每天都要{C}吃药，{D}不能忘。", "word": "按时", "a": 2, "vi": "Người bệnh mỗi ngày đều phải uống thuốc đúng giờ, không được quên.", "why": "按时 đứng sau 都要 và ngay trước động từ 吃药."},
+      {"t": "error", "opts": ["他每天都按时吃药。", "我们要及时把情况告诉老师。", "他是个很按时的人。", "有事你随时找我。"], "a": 2, "fix": "他是个很准时的人。", "vi": "Anh ấy là người rất đúng giờ.", "why": "按时 không làm tính từ, không đứng sau 很; miêu tả người đúng giờ dùng 准时."},
+      {"t": "trans", "vi": "Bạn có thể đến tìm tôi bất cứ lúc nào.", "parts": ["你", "可以", "随时", "来找我。"], "alt": ["你随时可以来找我。"], "extra": ["及时", "准时"], "why": "'Bất cứ lúc nào' = 随时; 随时 đứng trước hoặc sau 可以 đều được."},
+      {"t": "trans", "vi": "Chuyến bay của chúng tôi cất cánh đúng mười giờ.", "parts": ["我们的航班", "十点", "准时", "起飞了。"], "extra": ["随时", "及时"], "why": "Đúng giờ tại một thời điểm cụ thể (十点) → 准时, đứng ngay trước động từ."}
+    ]
+  },
+  {
+    "id": "g-bijing-daodi",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "毕竟 / 到底 (dù sao thì cũng là)",
+    "pattern": "(S) + 毕竟 + (是) + … (dù sao, suy cho cùng) · 到底 + 是 + N, … (đúng là… có khác) · Câu hỏi: 到底 / 究竟 (không dùng 毕竟)",
+    "explain": "毕竟 = 'dù sao thì, suy cho cùng': nêu một sự thật cơ bản không thể bỏ qua để giải thích hoặc thông cảm (他毕竟还是个孩子，别要求太高). 毕竟 đứng trước hoặc sau chủ ngữ, hay đi với 是 và hay xuất hiện sau 但 / 可. Trong câu trần thuật, 到底 cũng có nghĩa này, nhất là mẫu 到底是 + N (到底是专家，一看就明白 = đúng là chuyên gia có khác). Điểm khác quan trọng: trong câu hỏi chỉ dùng 到底 / 究竟 (rốt cuộc), KHÔNG dùng 毕竟.",
+    "points": [
+      "毕竟 = dù sao, suy cho cùng: nêu sự thật để giải thích, thông cảm.",
+      "毕竟 đứng trước hoặc sau chủ ngữ: 毕竟他是… / 他毕竟是….",
+      "到底是 + N = đúng là… có khác (khen, khẳng định).",
+      "Câu hỏi: 到底 / 究竟; tuyệt đối không dùng 毕竟.",
+      "Hay gặp: 虽然…但毕竟…, 别怪他，他毕竟…."
+    ],
+    "mistakes": [
+      {"wrong": "你毕竟想去哪儿？", "right": "你到底想去哪儿？", "why": "Câu hỏi 'rốt cuộc' dùng 到底 / 究竟; 毕竟 chỉ dùng trong câu trần thuật."},
+      {"wrong": "他是毕竟第一次来中国。", "right": "他毕竟是第一次来中国。", "why": "毕竟 là phó từ, đứng TRƯỚC 是, không đứng sau."}
+    ],
+    "examples": [
+      {"zh": "别怪他了，他毕竟才工作一个月。", "vi": "Đừng trách cậu ấy nữa, dù sao cậu ấy mới làm được một tháng."},
+      {"zh": "虽然这次失败了，但毕竟积累了经验。", "vi": "Tuy lần này thất bại nhưng dù sao cũng tích lũy được kinh nghiệm."},
+      {"zh": "到底是老师，讲得清清楚楚。", "vi": "Đúng là giáo viên có khác, giảng rõ ràng rành mạch."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "别生他的气了，他＿＿还是个孩子。", "opts": ["毕竟", "终于", "居然"], "a": 0, "vi": "Đừng giận cậu bé nữa, dù sao cậu bé vẫn còn là trẻ con.", "why": "Nêu sự thật để thông cảm → 毕竟. 终于 là 'cuối cùng'; 居然 là 'không ngờ'."},
+      {"t": "choose", "q": "你＿＿想不想去？快点儿决定吧！", "opts": ["到底", "毕竟", "终于"], "a": 0, "vi": "Rốt cuộc bạn có muốn đi không? Quyết định nhanh lên!", "why": "Câu hỏi 'rốt cuộc' → 到底. 毕竟 không bao giờ dùng trong câu hỏi."},
+      {"t": "choose", "q": "虽然他做错了，但他＿＿是你的朋友，你就原谅他吧。", "opts": ["毕竟", "居然", "难道"], "a": 0, "vi": "Tuy anh ấy làm sai nhưng dù sao cũng là bạn của bạn, bạn tha thứ cho anh ấy đi.", "why": "虽然…但…毕竟…: nêu sự thật quan trọng hơn để khuyên. 居然 diễn tả bất ngờ; 难道 dùng trong câu hỏi tu từ."},
+      {"t": "choose", "q": "＿＿是专业的厨师，做的菜就是不一样。", "opts": ["到底", "终于", "竟然"], "a": 0, "vi": "Đúng là đầu bếp chuyên nghiệp có khác, món ăn nấu ra quả là khác hẳn.", "why": "到底是 + N = đúng là… có khác (khẳng định điều đã biết). 竟然 là bất ngờ, trái với ý 'quả là'; 终于 là 'cuối cùng'."},
+      {"t": "choose", "q": "＿＿他在中国住了十年，对那里的情况很了解。", "opts": ["毕竟", "终于", "居然"], "a": 0, "vi": "Dù sao anh ấy cũng đã sống ở Trung Quốc mười năm, rất hiểu tình hình ở đó.", "why": "Nêu sự thật làm lý do giải thích → 毕竟, có thể đứng trước chủ ngữ. 终于, 居然 không mang nghĩa giải thích."},
+      {"t": "order", "parts": ["他", "毕竟", "是第一次", "出国，", "有点儿紧张", "也很正常。"], "alt": ["毕竟他是第一次出国，有点儿紧张也很正常。"], "vi": "Dù sao anh ấy cũng là lần đầu ra nước ngoài, hơi căng thẳng cũng là bình thường.", "why": "毕竟 đứng trước 是, có thể đặt sau hoặc trước chủ ngữ 他."},
+      {"t": "order", "parts": ["到底", "是", "名牌大学的", "学生，", "水平就是高。"], "vi": "Đúng là sinh viên trường danh tiếng có khác, trình độ quả là cao.", "why": "到底是 + N đứng đầu câu, vế sau khẳng định đặc điểm (就是 + Adj)."},
+      {"t": "pos", "q": "{A}你{B}别对他{C}太严格了，他{D}才十岁。", "word": "毕竟", "a": 3, "vi": "Bạn đừng quá nghiêm khắc với cậu bé, dù sao cậu bé mới mười tuổi.", "why": "毕竟 đứng sau chủ ngữ 他, trước phần nêu sự thật 才十岁."},
+      {"t": "pos", "q": "他虽然输了，但{A}尽了{B}最大的{C}努力，{D}已经很好了。", "word": "毕竟", "a": 0, "vi": "Tuy anh ấy thua nhưng dù sao cũng đã cố gắng hết sức, như vậy là tốt lắm rồi.", "why": "但毕竟 + V: phó từ 毕竟 đứng ngay sau 但, trước động từ 尽了."},
+      {"t": "error", "opts": ["他毕竟是你哥哥，你应该尊重他。", "你毕竟去不去？", "到底是老司机，开得又快又稳。", "这件事你到底想怎么办？"], "a": 1, "fix": "你到底去不去？", "vi": "Rốt cuộc bạn có đi hay không?", "why": "Câu hỏi 'rốt cuộc' dùng 到底 / 究竟; 毕竟 chỉ dùng trong câu trần thuật."},
+      {"t": "trans", "vi": "Dù sao cô ấy cũng là người mới, chúng ta nên giúp cô ấy nhiều hơn.", "parts": ["她", "毕竟", "是新来的，", "我们", "应该", "多帮帮她。"], "alt": ["毕竟她是新来的，我们应该多帮帮她。"], "extra": ["终于", "居然"], "why": "'Dù sao cũng là…' → 毕竟是…, nêu sự thật làm lý do cho vế sau."},
+      {"t": "trans", "vi": "Rốt cuộc bạn có đồng ý hay không?", "parts": ["你", "到底", "同意", "不同意？"], "alt": ["到底你同意不同意？"], "extra": ["毕竟"], "why": "Câu hỏi chính phản 'rốt cuộc' → 到底; 毕竟 không dùng trong câu hỏi."}
+    ]
+  },
+  {
+    "id": "g-benlai-yuanlai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "本来 / 原来",
+    "pattern": "S + 本来 / 原来 + V…, 后来 / 现在… (lúc đầu) · 本来 + 就 + … (vốn dĩ, lẽ đương nhiên) · 原来 + (S) + … (hóa ra) · 原来的 + N (… cũ, trước đây)",
+    "explain": "Khi nói 'lúc đầu, vốn định' thì 本来 và 原来 đều dùng được (我本来 / 原来想去，后来没去). Nhưng mỗi từ có nghĩa riêng. Chỉ 本来 mang nghĩa 'vốn dĩ, lẽ đương nhiên' (theo lý thì phải vậy), thường đi với 就: 学生本来就应该学习. Chỉ 原来 mang nghĩa 'hóa ra' (phát hiện sự thật trước đây chưa biết): 原来是你！ Ngoài ra 原来的 + danh từ = '… cũ, trước đây' (原来的地方, 原来的计划).",
+    "points": [
+      "Lúc đầu, vốn định (sau đó thay đổi): 本来 = 原来.",
+      "Lẽ đương nhiên, vốn là thế: chỉ 本来, thường 本来就….",
+      "Hóa ra (phát hiện): chỉ 原来; hay đứng đầu câu.",
+      "原来的 + N: cái cũ, ban đầu (原来的地址, 原来的样子)."
+    ],
+    "mistakes": [
+      {"wrong": "我找了半天，本来钥匙在桌子上。", "right": "我找了半天，原来钥匙在桌子上。", "why": "'Hóa ra' (phát hiện sự thật) chỉ dùng 原来; 本来 không có nghĩa này."},
+      {"wrong": "这原来就是你的责任，你应该负责。", "right": "这本来就是你的责任，你应该负责。", "why": "'Vốn dĩ, lẽ đương nhiên' → 本来就…; 原来 không mang nghĩa 'theo lý phải thế'."}
+    ],
+    "examples": [
+      {"zh": "我本来想今天去看你，可是临时有事。", "vi": "Lúc đầu tôi định hôm nay đến thăm bạn nhưng bỗng có việc đột xuất."},
+      {"zh": "朋友之间本来就应该互相帮助。", "vi": "Giữa bạn bè vốn dĩ nên giúp đỡ lẫn nhau."},
+      {"zh": "原来你们早就认识啊！", "vi": "Hóa ra các bạn đã quen nhau từ lâu à!"},
+      {"zh": "他还住在原来的地方。", "vi": "Anh ấy vẫn ở chỗ cũ."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我以为是谁呢，＿＿是你啊！", "opts": ["原来", "本来", "到底"], "a": 0, "vi": "Tôi cứ tưởng là ai, hóa ra là bạn!", "why": "Phát hiện sự thật → 原来 (hóa ra). 本来 không có nghĩa 'hóa ra'; 到底 dùng trong câu hỏi hoặc 'đúng là… có khác'."},
+      {"t": "choose", "q": "学生＿＿就应该好好学习。", "opts": ["本来", "原来", "才"], "a": 0, "vi": "Học sinh vốn dĩ phải học hành chăm chỉ.", "why": "Lẽ đương nhiên → 本来就…. 原来 không mang nghĩa 'theo lý phải thế'."},
+      {"t": "choose", "q": "我找了半天钥匙，＿＿在我自己的口袋里。", "opts": ["原来", "本来", "毕竟"], "a": 0, "vi": "Tôi tìm chìa khóa mãi, hóa ra nó ở trong túi của chính mình.", "why": "Tìm mãi rồi phát hiện ra → 原来 (hóa ra). 毕竟 là 'dù sao thì'."},
+      {"t": "choose", "q": "这件事＿＿就是你不对，你应该道歉。", "opts": ["本来", "原来", "终于"], "a": 0, "vi": "Chuyện này vốn dĩ là bạn sai, bạn nên xin lỗi.", "why": "Khẳng định lẽ đương nhiên → 本来就是…. 原来就是 sẽ thành 'hóa ra là', không hợp với lời trách."},
+      {"t": "choose", "q": "我们还是在＿＿的地方见面吧。", "opts": ["原来", "自从", "毕竟"], "a": 0, "vi": "Chúng ta vẫn gặp nhau ở chỗ cũ nhé.", "why": "原来的 + danh từ = chỗ cũ, chỗ trước đây. 自从 là giới từ chỉ mốc thời gian, cần đi với mệnh đề; 毕竟 không đứng trước 的."},
+      {"t": "order", "parts": ["我", "本来", "打算", "周末去旅行，", "后来", "因为下雨", "没去成。"], "alt": ["本来我打算周末去旅行，后来因为下雨没去成。"], "vi": "Lúc đầu tôi định cuối tuần đi du lịch, sau vì trời mưa nên không đi được.", "why": "本来…后来…: kế hoạch ban đầu rồi thay đổi. 本来 đứng sau hoặc trước chủ ngữ đều được (ở đây 原来 cũng dùng được)."},
+      {"t": "order", "parts": ["原来", "他", "是", "我同学的", "哥哥。"], "alt": ["他原来是我同学的哥哥。"], "vi": "Hóa ra anh ấy là anh trai của bạn học tôi.", "why": "原来 (hóa ra) thường đứng đầu câu, cũng có thể đứng sau chủ ngữ."},
+      {"t": "pos", "q": "我{A}不想{B}来{C}，{D}是朋友非让我来的。", "word": "本来", "a": 0, "vi": "Lúc đầu tôi không muốn đến, là bạn tôi nhất định bắt tôi đến.", "why": "本来 là phó từ, đứng sau chủ ngữ 我, trước cụm 不想来."},
+      {"t": "pos", "q": "这件事{A}就{B}是{C}他的{D}责任。", "word": "本来", "a": 0, "vi": "Chuyện này vốn dĩ là trách nhiệm của anh ấy.", "why": "本来就是: 本来 đứng trước 就, nhấn mạnh 'vốn dĩ, đương nhiên'."},
+      {"t": "error", "opts": ["我本来想给你打电话，后来忘了。", "原来是你把我的书拿走了！", "我们本来就是好朋友嘛。", "我等了半天，本来他今天不来了。"], "a": 3, "fix": "我等了半天，原来他今天不来了。", "vi": "Tôi đợi mãi, hóa ra hôm nay anh ấy không đến.", "why": "Đợi rồi mới biết sự thật → 'hóa ra' = 原来, không dùng 本来."},
+      {"t": "trans", "vi": "Hóa ra anh ấy đã biết từ lâu rồi.", "parts": ["原来", "他", "早就", "知道了。"], "alt": ["他原来早就知道了。"], "extra": ["本来"], "why": "'Hóa ra' → 原来; 早就…了 = đã… từ lâu."},
+      {"t": "trans", "vi": "Trẻ con vốn dĩ thích chơi mà.", "parts": ["孩子", "本来", "就", "喜欢玩儿嘛。"], "extra": ["原来", "才"], "why": "'Vốn dĩ, đương nhiên là thế' → 本来就…; 原来 không có nghĩa này."}
+    ]
+  }
+]

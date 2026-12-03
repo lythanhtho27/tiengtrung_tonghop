@@ -1,0 +1,156 @@
+[
+  {
+    "id": "f-bu-mei",
+    "level": 3,
+    "cat": "Khác",
+    "title": "Phủ định 不 và 没(有)",
+    "pattern": "不 + V/tính từ: không (thói quen, ý muốn, hiện tại, tương lai, tính chất) · 没(有) + V: chưa / đã không (việc chưa xảy ra trong quá khứ) · 没(有) + V + 过: chưa từng · 没有 + danh từ: không có",
+    "explain": "Tiếng Việt dùng \"không\" cho cả hai, nhưng tiếng Trung tách rõ. 不 phủ định thói quen (我不抽烟), ý muốn (我不去), việc tương lai (明天我不来) và tính chất của tính từ (不贵, 不好). 没 hoặc 没有 phủ định việc đã không xảy ra hay chưa xảy ra (昨天我没去, 我还没吃饭), và là phủ định của 有 (没有钱, không nói 不有). Sau 没 không dùng 了 (没去了 là sai), nhưng dùng được 过 (没去过 = chưa từng đi). 是, 认识, 知道, 喜欢… luôn dùng 不.",
+    "points": [
+      "Thói quen, ý muốn, tương lai, tính từ → 不.",
+      "Quá khứ không xảy ra, \"chưa\" → 没(有); trả lời ngắn: 还没呢.",
+      "有 → 没有, không bao giờ 不有; 是 → 不是, không nói 没是.",
+      "没 + V + 过 được; 没 + V + 了 thì sai (bỏ 了)."
+    ],
+    "mistakes": [
+      {"wrong": "我昨天没去了学校。", "right": "我昨天没去学校。", "why": "Câu phủ định bằng 没 không có 了, vì 没 đã cho biết việc không xảy ra."},
+      {"wrong": "我不有时间。", "right": "我没有时间。", "why": "Phủ định của 有 luôn là 没有."},
+      {"wrong": "我从来没抽烟。", "right": "我从来不抽烟。", "why": "Nói thói quen (xưa nay không hút) → 从来不. Muốn nói \"chưa từng\" thì phải có 过: 从来没抽过烟."}
+    ],
+    "examples": [
+      {"zh": "我不喝酒，给我一杯茶吧。", "vi": "Tôi không uống rượu, cho tôi một cốc trà nhé."},
+      {"zh": "他昨天没来上班。", "vi": "Hôm qua anh ấy không đi làm."},
+      {"zh": "我还没去过长城。", "vi": "Tôi còn chưa đi Vạn Lý Trường Thành bao giờ."},
+      {"zh": "这个房间不大，可是很干净。", "vi": "Căn phòng này không rộng, nhưng rất sạch."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我昨天＿＿去上课，因为发烧了。", "opts": ["没", "不", "别"], "a": 0, "vi": "Hôm qua tôi không đi học vì bị sốt.", "why": "Việc trong quá khứ đã không xảy ra (昨天) → 没. 不 dùng cho thói quen, ý muốn hoặc tương lai."},
+      {"t": "choose", "q": "我＿＿喝咖啡，喝了晚上就睡不着。", "opts": ["不", "没", "没有"], "a": 0, "vi": "Tôi không uống cà phê, uống vào là tối mất ngủ.", "why": "Nói thói quen chung (lúc nào cũng không uống) → 不. 没喝 chỉ là một lần đã không uống."},
+      {"t": "choose", "q": "这家店的东西＿＿贵，我们进去看看吧。", "opts": ["不", "没", "没有"], "a": 0, "vi": "Đồ ở cửa hàng này không đắt, chúng ta vào xem đi.", "why": "Phủ định tính chất của tính từ (贵) → 不贵. 没(有)贵 là sai."},
+      {"t": "choose", "q": "明天我＿＿去公司，在家工作。", "opts": ["不", "没", "没有"], "a": 0, "vi": "Mai tôi không đến công ty, làm việc ở nhà.", "why": "Việc tương lai, kế hoạch → 不. 没 chỉ dùng cho việc đã (không) xảy ra."},
+      {"t": "choose", "q": "—你吃饭了吗？—还＿＿呢，我们一起去吃吧。", "opts": ["没", "不", "没了"], "a": 0, "vi": "– Bạn ăn cơm chưa? – Vẫn chưa, chúng ta cùng đi ăn nhé.", "why": "Trả lời \"chưa\" cho câu hỏi …了吗？ → 还没(有)呢. 还不呢 sai; 没 không đi với 了."},
+      {"t": "order", "parts": ["我", "以前", "没", "吃过", "北京烤鸭。"], "alt": ["以前我没吃过北京烤鸭。"], "vi": "Trước đây tôi chưa từng ăn vịt quay Bắc Kinh.", "why": "Chưa từng → 没 + V + 过. 没 đứng ngay trước động từ, sau trạng ngữ thời gian."},
+      {"t": "order", "parts": ["他", "一般", "不", "喝", "酒。"], "alt": ["一般他不喝酒。"], "vi": "Anh ấy thường không uống rượu.", "why": "Thói quen → 不. Phó từ 一般 đứng trước 不, 不 đứng ngay trước động từ."},
+      {"t": "pos", "q": "{A}我{B}从来{C}抽{D}烟。", "word": "不", "a": 2, "vi": "Tôi xưa nay không hút thuốc.", "why": "从来不 + V nói thói quen; 不 đứng sau 从来 và ngay trước động từ."},
+      {"t": "pos", "q": "{A}他{B}去过{C}中国{D}。", "word": "没", "a": 1, "vi": "Anh ấy chưa từng đi Trung Quốc.", "why": "没 đứng ngay trước động từ: 没去过. Kinh nghiệm (过) chỉ phủ định bằng 没, không dùng 不."},
+      {"t": "error", "opts": ["我昨天没去了超市。", "他不是老师。", "我还没吃早饭。", "她不喜欢吃辣的。"], "a": 0, "fix": "我昨天没去超市。", "vi": "Hôm qua tôi không đi siêu thị.", "why": "Sau 没 + động từ không dùng 了."},
+      {"t": "error", "opts": ["我不有中国朋友。", "这件衣服不太贵。", "他以前不认识我。", "我没看过这本书。"], "a": 0, "fix": "我没有中国朋友。", "vi": "Tôi không có bạn người Trung Quốc.", "why": "Phủ định của 有 luôn là 没有. 认识 là động từ trạng thái nên dùng 不认识 (câu C đúng)."},
+      {"t": "trans", "vi": "Hôm qua tôi không gặp được anh ấy.", "parts": ["我", "昨天", "没", "见到他。"], "alt": ["昨天我没见到他。"], "extra": ["不", "了"], "why": "Việc quá khứ không xảy ra → 没; câu có 没 thì không thêm 了."}
+    ]
+  },
+  {
+    "id": "f-yidianr-youdianr",
+    "level": 3,
+    "cat": "Khác",
+    "title": "一点儿 và 有点儿",
+    "pattern": "有点儿 + tính từ / động từ tâm lý: hơi… (thường là không vừa ý) · Tính từ + 一点儿: … hơn một chút (so sánh, yêu cầu) · Động từ + 一点儿 + danh từ: một ít · 一点儿也不 + tính từ/V: chẳng… chút nào",
+    "explain": "Cả hai đều dịch là \"một chút, hơi\", nhưng vị trí ngược nhau. 有点儿 đứng TRƯỚC tính từ, nói tình trạng hiện tại hơi quá, thường là điều mình không thích: 有点儿贵 (hơi đắt), 有点儿累. 一点儿 đứng SAU tính từ để so sánh hoặc đề nghị \"hơn một chút\": 便宜一点儿 (rẻ hơn chút), 快一点儿; đứng sau động từ, trước danh từ là \"một ít\": 喝一点儿水. Cấu trúc 一点儿也不 + tính từ là \"chẳng… chút nào\". Người Việt hay nói 一点儿贵 theo kiểu \"hơi đắt\", nhưng phải là 有点儿贵.",
+    "points": [
+      "有点儿 đứng trước tính từ: 有点儿冷, 有点儿不高兴.",
+      "一点儿 đứng sau tính từ: 大一点儿, 慢一点儿 (đề nghị, so sánh).",
+      "Động từ + 一点儿 + danh từ: 吃一点儿东西, 给我一点儿时间.",
+      "一点儿也不 / 一点儿都不 + tính từ = chẳng… chút nào."
+    ],
+    "mistakes": [
+      {"wrong": "这件衣服一点儿大。", "right": "这件衣服有点儿大。", "why": "\"Hơi\" + tính từ (không vừa ý) → 有点儿 đứng trước tính từ."},
+      {"wrong": "请你说有点儿慢。", "right": "请你说慢一点儿。", "why": "Đề nghị \"chậm hơn một chút\" → tính từ + 一点儿."},
+      {"wrong": "我有点儿也不累。", "right": "我一点儿也不累。", "why": "\"Chẳng… chút nào\" chỉ có cấu trúc 一点儿也不."}
+    ],
+    "examples": [
+      {"zh": "今天有点儿热。", "vi": "Hôm nay hơi nóng."},
+      {"zh": "能不能便宜一点儿？", "vi": "Có thể rẻ hơn một chút không?"},
+      {"zh": "你饿了吧？先吃一点儿面包。", "vi": "Bạn đói rồi phải không? Ăn tạm chút bánh mì đi."},
+      {"zh": "这部电影一点儿也不好看。", "vi": "Bộ phim này chẳng hay chút nào."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件衣服＿＿贵，能便宜一点儿吗？", "opts": ["有点儿", "一点儿", "一些"], "a": 0, "vi": "Cái áo này hơi đắt, có thể rẻ hơn chút không?", "why": "Đứng trước tính từ, nói điều không vừa ý (hơi đắt) → 有点儿. 一点儿/一些 không đứng trước tính từ."},
+      {"t": "choose", "q": "你说得太快了，请说慢＿＿。", "opts": ["一点儿", "有点儿", "一下"], "a": 0, "vi": "Bạn nói nhanh quá, xin nói chậm hơn một chút.", "why": "Đề nghị \"hơn một chút\" → tính từ + 一点儿. 有点儿 không đứng sau tính từ; 一下 đi sau động từ, không đi sau tính từ."},
+      {"t": "choose", "q": "我今天＿＿不舒服，想早点儿回家。", "opts": ["有点儿", "一点儿", "一些"], "a": 0, "vi": "Hôm nay tôi hơi khó chịu, muốn về nhà sớm.", "why": "有点儿 + 不 + tính từ = hơi… (không vừa ý). 一点儿不舒服 sai vị trí."},
+      {"t": "choose", "q": "这个菜＿＿也不辣，你放心吃吧。", "opts": ["一点儿", "有点儿", "有些"], "a": 0, "vi": "Món này chẳng cay chút nào, bạn cứ yên tâm ăn.", "why": "\"Chẳng… chút nào\" → 一点儿也不 + tính từ. Không có 有点儿也不."},
+      {"t": "choose", "q": "我渴了，想喝＿＿水。", "opts": ["一点儿", "有点儿", "一会儿"], "a": 0, "vi": "Tôi khát rồi, muốn uống chút nước.", "why": "Động từ + 一点儿 + danh từ = một ít. 有点儿 không đứng trước danh từ; 一会儿 là \"một lúc\" (thời gian)."},
+      {"t": "order", "parts": ["他", "今天", "有点儿", "不高兴。"], "alt": ["今天他有点儿不高兴。"], "vi": "Hôm nay anh ấy hơi không vui.", "why": "有点儿 đứng trước 不高兴; trạng ngữ thời gian 今天 đứng trước hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["请你", "把声音", "开", "小一点儿。"], "vi": "Bạn vặn nhỏ tiếng một chút đi.", "why": "Yêu cầu \"nhỏ hơn một chút\" → 小一点儿, đứng sau động từ 开 như một bổ ngữ."},
+      {"t": "pos", "q": "{A}这个房间{B}小{C}，{D}我们换一个吧。", "word": "有点儿", "a": 1, "vi": "Phòng này hơi nhỏ, chúng ta đổi phòng khác đi.", "why": "有点儿 đứng ngay trước tính từ 小 để nói tình trạng không vừa ý."},
+      {"t": "pos", "q": "{A}你{B}走{C}快{D}，要迟到了！", "word": "一点儿", "a": 3, "vi": "Bạn đi nhanh lên một chút, sắp muộn rồi!", "why": "一点儿 đứng sau tính từ 快 (快一点儿). Đặt trước tính từ (一点儿快) là dịch theo kiểu tiếng Việt, sai."},
+      {"t": "error", "opts": ["这双鞋一点儿贵。", "今天有点儿冷。", "请你说大声一点儿。", "我一点儿也不累。"], "a": 0, "fix": "这双鞋有点儿贵。", "vi": "Đôi giày này hơi đắt.", "why": "\"Hơi\" + tính từ → 有点儿 đứng trước tính từ; 一点儿 không đứng trước tính từ."},
+      {"t": "error", "opts": ["我有点儿饿了。", "请再给我有点儿时间。", "这个问题有点儿难。", "他一点儿也不喜欢运动。"], "a": 1, "fix": "请再给我一点儿时间。", "vi": "Xin cho tôi thêm một chút thời gian.", "why": "Trước danh từ (时间) chỉ dùng 一点儿 = một ít; 有点儿 chỉ đứng trước tính từ, động từ tâm lý."},
+      {"t": "trans", "vi": "Bạn có thể nói chậm hơn một chút không?", "parts": ["你", "能", "说", "慢一点儿", "吗？"], "extra": ["有点儿慢", "一点儿慢"], "why": "Đề nghị \"chậm hơn một chút\" → tính từ + 一点儿: 慢一点儿."}
+    ]
+  },
+  {
+    "id": "f-you-zai-shi",
+    "level": 3,
+    "cat": "Câu đặc biệt",
+    "title": "有 / 在 / 是 chỉ sự tồn tại và vị trí",
+    "pattern": "Nơi chốn + 有 + (số lượng) + vật/người: ở đâu có cái gì · Vật/người đã biết + 在 + nơi chốn: cái đó ở đâu · Nơi chốn + 是 + vật/người: chỗ đó là cái gì",
+    "explain": "Tiếng Việt nói \"Trên bàn có một cuốn sách\" và \"Cuốn sách ở trên bàn\". Tiếng Trung cũng chia hai kiểu: nơi chốn đứng đầu + 有 + vật chưa xác định (桌子上有一本书); vật đã xác định đứng đầu + 在 + nơi chốn (我的书在桌子上). Kiểu thứ ba, nơi chốn + 是, dùng khi đã biết ở đó có thứ gì và muốn nói rõ nó là gì (桌子上是我的书, 银行旁边是一家医院). Câu 有 không thêm 在 ở đầu (không nói 在桌子上有…). Phủ định: 没有 (không có), 不在 (không ở), 不是.",
+    "points": [
+      "Nơi chốn đứng đầu câu, không có 在: 桌子上有…, 学校旁边是…",
+      "Vật đã biết (我的…, 那…, tên người) + 在 + nơi chốn.",
+      "Hỏi vị trí: …在哪儿？; hỏi có hay không: 哪儿有…？ / …有…吗？",
+      "Phủ định: 没有 / 不在 / 不是."
+    ],
+    "mistakes": [
+      {"wrong": "在桌子上有一本书。", "right": "桌子上有一本书。", "why": "Câu 有 chỉ sự tồn tại bắt đầu bằng nơi chốn, không thêm 在 ở đầu (tiếng Việt có thể nói \"Ở trên bàn có…\" nhưng tiếng Trung thì không)."},
+      {"wrong": "银行有哪儿？", "right": "银行在哪儿？", "why": "Hỏi vị trí của một nơi đã biết → 在哪儿. Hỏi \"chỗ nào có\" thì là 哪儿有银行？"}
+    ],
+    "examples": [
+      {"zh": "教室里有二十个学生。", "vi": "Trong lớp học có hai mươi học sinh."},
+      {"zh": "我的自行车在楼下。", "vi": "Xe đạp của tôi ở dưới nhà."},
+      {"zh": "邮局对面是一家书店。", "vi": "Đối diện bưu điện là một hiệu sách."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "附近＿＿银行吗？我想取点儿钱。", "opts": ["有", "在", "是"], "a": 0, "vi": "Gần đây có ngân hàng không? Tôi muốn rút ít tiền.", "why": "Nơi chốn (附近) + 有 + vật chưa xác định = ở đó có… không. 在 cần chủ ngữ là vật đã biết rồi mới đến nơi chốn."},
+      {"t": "choose", "q": "—请问，王老师＿＿办公室吗？—不在，他去上课了。", "opts": ["在", "有", "是"], "a": 0, "vi": "– Xin hỏi, thầy Vương có ở văn phòng không? – Không có, thầy đi dạy rồi.", "why": "Người đã xác định (王老师) + 在 + nơi chốn; câu trả lời 不在 cũng cho thấy dùng 在."},
+      {"t": "choose", "q": "刚下过雨，地上全＿＿水，小心别滑倒。", "opts": ["是", "在", "像"], "a": 0, "vi": "Vừa mưa xong, dưới đất toàn là nước, cẩn thận kẻo trượt ngã.", "why": "Nơi chốn + 全是 + danh từ = chỗ đó toàn là… (phủ kín). 在 cần vật đứng trước nơi chốn (水在地上); 像 là \"giống như\", không hợp nghĩa."},
+      {"t": "choose", "q": "冰箱里＿＿牛奶了，你去买一点儿吧。", "opts": ["没有", "不在", "不是", "不有"], "a": 0, "vi": "Trong tủ lạnh hết sữa rồi, bạn đi mua một ít đi.", "why": "Phủ định câu tồn tại 有 → 没有. Không có 不有; 不在 cần vật đã biết đứng trước."},
+      {"t": "choose", "q": "那本词典＿＿书架的最上面。", "opts": ["在", "有", "是"], "a": 0, "vi": "Cuốn từ điển đó ở trên cùng của giá sách.", "why": "Vật đã xác định (那本词典) đứng đầu + 在 + nơi chốn."},
+      {"t": "order", "parts": ["你的手机", "在", "沙发", "下面。"], "vi": "Điện thoại của bạn ở dưới ghế sofa.", "why": "Vật đã biết + 在 + nơi chốn; nơi chốn là danh từ + phương vị từ (沙发下面), ngược với tiếng Việt \"dưới ghế sofa\"."},
+      {"t": "order", "parts": ["图书馆", "前边", "有", "一个", "小花园。"], "vi": "Phía trước thư viện có một khu vườn nhỏ.", "why": "Nơi chốn (图书馆前边) đứng đầu + 有 + số lượng + vật."},
+      {"t": "pos", "q": "{A}超市{B}银行的{C}对面{D}。", "word": "在", "a": 1, "vi": "Siêu thị ở đối diện ngân hàng.", "why": "Vật đã biết (超市) + 在 + nơi chốn (银行的对面)."},
+      {"t": "pos", "q": "{A}我家{B}附近{C}一个{D}很大的公园。", "word": "有", "a": 2, "vi": "Gần nhà tôi có một công viên rất lớn.", "why": "Cả cụm nơi chốn 我家附近 đứng trước, rồi 有 + 一个 + danh từ."},
+      {"t": "error", "opts": ["在我们学校里有一个游泳馆。", "我的自行车在楼下。", "教室里没有人。", "桥的对面是一家医院。"], "a": 0, "fix": "我们学校里有一个游泳馆。", "vi": "Trong trường chúng tôi có một bể bơi.", "why": "Câu tồn tại với 有 bắt đầu bằng nơi chốn, không thêm 在 ở đầu câu."},
+      {"t": "error", "opts": ["请问，洗手间有哪儿？", "请问，哪儿有洗手间？", "洗手间在二楼。", "二楼有洗手间吗？"], "a": 0, "fix": "请问，洗手间在哪儿？", "vi": "Xin hỏi, nhà vệ sinh ở đâu?", "why": "Hỏi vị trí của vật → vật + 在哪儿. 有 đi sau nơi chốn (哪儿有…), không đứng trước 哪儿."},
+      {"t": "trans", "vi": "Trong phòng học không có một ai.", "parts": ["教室里", "一个人", "也没有。"], "extra": ["在", "不有。"], "why": "Nơi chốn đứng đầu, không thêm 在; 一个人也没有 = không có một ai. Phủ định của 有 là 没有, không có 不有."}
+    ]
+  },
+  {
+    "id": "f-fangweici",
+    "level": 4,
+    "cat": "Giới từ & trật tự từ",
+    "title": "Phương vị từ 上 / 里 / 中 / 下 / 前 / 后 / 旁边 / 之间",
+    "pattern": "在 + danh từ + phương vị từ (在桌子上, 在房间里) · Tên nước, thành phố + KHÔNG thêm 里 (在中国) · 在 + A和B + 之间 · 在…中 / 在…下 (nghĩa trừu tượng: 在生活中, 在…的帮助下)",
+    "explain": "Danh từ chỉ đồ vật (桌子, 书包, 床) không tự làm nơi chốn được; phải thêm phương vị từ phía sau: 在桌子上, 在书包里. Thứ tự ngược tiếng Việt: \"trên bàn\" = 桌子上, \"giữa A và B\" = A和B之间. Ngược lại, tên nước, thành phố đã là nơi chốn nên không thêm 里: 在中国, 在河内. Nghĩa trừu tượng dùng 在…中 (在学习中, 在比赛中) và 在…下 với điều kiện (在老师的帮助下). Trên mạng là 网上, trên xe là 车上.",
+    "points": [
+      "Danh từ đồ vật + 上/里/下/旁边… mới thành nơi chốn.",
+      "Tên nước, thành phố: 在越南, 在北京, không thêm 里.",
+      "Thứ tự: danh từ trước, phương vị từ sau (床下面, 银行旁边).",
+      "在…的帮助下 / 在…的支持下: nhờ có; 在…中: trong quá trình."
+    ],
+    "mistakes": [
+      {"wrong": "我在越南里出生。", "right": "我在越南出生。", "why": "Tên nước, thành phố không thêm 里."},
+      {"wrong": "请把书放在桌子。", "right": "请把书放在桌子上。", "why": "桌子 là đồ vật, phải thêm phương vị từ 上 mới chỉ nơi chốn."},
+      {"wrong": "在老师的帮助中，我进步了。", "right": "在老师的帮助下，我进步了。", "why": "\"Nhờ sự giúp đỡ của…\" là cấu trúc cố định 在…的帮助下."}
+    ],
+    "examples": [
+      {"zh": "钥匙在门后面。", "vi": "Chìa khóa ở sau cửa."},
+      {"zh": "他住在上海。", "vi": "Anh ấy sống ở Thượng Hải."},
+      {"zh": "在大家的支持下，我们成功了。", "vi": "Nhờ sự ủng hộ của mọi người, chúng tôi đã thành công."},
+      {"zh": "在生活中，我们会遇到很多问题。", "vi": "Trong cuộc sống, chúng ta sẽ gặp rất nhiều vấn đề."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你的书在床＿＿，我刚才看见了。", "opts": ["上", "中", "之间"], "a": 0, "vi": "Sách của bạn ở trên giường, tôi vừa thấy.", "why": "Trên bề mặt đồ vật → 上. 中 dùng cho nghĩa trừu tượng hoặc \"ở giữa\"; 之间 cần hai vật (A和B之间)."},
+      {"t": "choose", "q": "我爸爸在＿＿工作。", "opts": ["上海", "上海里", "上海上", "上海中"], "a": 0, "vi": "Bố tôi làm việc ở Thượng Hải.", "why": "Tên thành phố đã là nơi chốn, không thêm phương vị từ."},
+      {"t": "choose", "q": "在老师的帮助＿＿，我的汉语进步得很快。", "opts": ["下", "中", "上", "里"], "a": 0, "vi": "Nhờ sự giúp đỡ của thầy cô, tiếng Trung của tôi tiến bộ rất nhanh.", "why": "Cấu trúc cố định 在…的帮助下 = nhờ sự giúp đỡ của…"},
+      {"t": "choose", "q": "邮局在银行和医院＿＿。", "opts": ["之间", "里", "上", "中"], "a": 0, "vi": "Bưu điện ở giữa ngân hàng và bệnh viện.", "why": "Giữa hai nơi → A和B之间. Thứ tự ngược tiếng Việt: \"giữa\" đứng cuối."},
+      {"t": "choose", "q": "这件事在网＿＿引起了很多讨论。", "opts": ["上", "中", "里", "下"], "a": 0, "vi": "Chuyện này đã gây ra nhiều bàn tán trên mạng.", "why": "\"Trên mạng\" tiếng Trung cố định là 网上."},
+      {"t": "order", "parts": ["他", "在", "公司", "旁边的", "饭馆", "吃午饭。"], "vi": "Anh ấy ăn trưa ở quán ăn bên cạnh công ty.", "why": "在 + nơi chốn đứng trước động từ; 公司旁边的饭馆 = quán ăn bên cạnh công ty (định ngữ đứng trước danh từ)."},
+      {"t": "order", "parts": ["学校", "和", "公园", "之间", "有一家书店。"], "alt": ["公园和学校之间有一家书店。"], "vi": "Giữa trường học và công viên có một hiệu sách.", "why": "A和B之间 làm nơi chốn đứng đầu câu, sau đó là 有 + vật."},
+      {"t": "pos", "q": "{A}我{B}在{C}房间{D}看书。", "word": "里", "a": 3, "vi": "Tôi đọc sách trong phòng.", "why": "Phương vị từ đứng sau danh từ: 房间里 (trong phòng), ngược với tiếng Việt."},
+      {"t": "pos", "q": "{A}这个问题{B}在{C}实际工作{D}很常见。", "word": "中", "a": 3, "vi": "Vấn đề này rất thường gặp trong công việc thực tế.", "why": "Nghĩa trừu tượng \"trong (quá trình, lĩnh vực)\" → 在…中; 中 đứng sau danh từ."},
+      {"t": "error", "opts": ["我在越南里出生。", "钥匙在门后面。", "他住在我家楼上。", "在大家的努力下，问题解决了。"], "a": 0, "fix": "我在越南出生。", "vi": "Tôi sinh ra ở Việt Nam.", "why": "Tên nước không thêm 里."},
+      {"t": "error", "opts": ["请把杯子放在桌子。", "他在中国学汉语。", "教室里有很多人。", "河两边有很多树。"], "a": 0, "fix": "请把杯子放在桌子上。", "vi": "Hãy đặt cái cốc lên bàn.", "why": "Đồ vật (桌子) phải thêm phương vị từ (上) mới làm nơi chốn được."},
+      {"t": "trans", "vi": "Con mèo nhỏ ngủ dưới gầm giường.", "parts": ["小猫", "在", "床下面", "睡觉。"], "extra": ["下面床", "睡觉在"], "why": "Phương vị từ đứng sau danh từ (床下面), và 在 + nơi chốn đứng trước động từ, không đặt sau như tiếng Việt."}
+    ]
+  }
+]

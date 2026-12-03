@@ -1,0 +1,153 @@
+[
+  {
+    "id": "e-bing-bingqie",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Phủ định bác bỏ 并不 / 并没有 và 并且",
+    "pattern": "S + 并 + 不/没(有) + V/Adj (thật ra không hề…) · V1/vế 1，并且 + V2/vế 2 (và, hơn nữa)",
+    "explain": "并 đặt trước 不 hoặc 没(有) để nhấn mạnh phủ định, dùng khi muốn bác bỏ một suy nghĩ, một lời đồn hay điều người khác tưởng: “thật ra không hề…”, “đâu có…”. Vì vậy câu thường có ngữ cảnh như 大家都以为…, 你说…, 其实…. 并 chỉ dùng trong câu phủ định, không dùng để nhấn mạnh câu khẳng định. 并且 là liên từ khác hẳn: “và, đồng thời, hơn nữa”, nối hai hành động hoặc hai tính chất, thường cùng chủ ngữ.",
+    "points": [
+      "并 + 不/没(有): bác bỏ điều người khác nghĩ, thường đi với 其实, 可是.",
+      "并 đứng ngay trước 不/没, sau chủ ngữ: 他并不…, không nói 不并 hay 并他不.",
+      "Không có 并 + khẳng định: không nói 并很简单.",
+      "并不 + 是/V/Adj (trạng thái); 并没有 + V (việc đã/chưa xảy ra, có 过 thì phải dùng 没).",
+      "并且 = và, hơn nữa: nối hai hành động/tính chất, thường cùng chủ ngữ."
+    ],
+    "mistakes": [
+      {"wrong": "这个问题并很简单。", "right": "这个问题并不简单。", "why": "并 chỉ đi với 不/没 để nhấn mạnh phủ định, không dùng trong câu khẳng định."},
+      {"wrong": "我不并喜欢他。", "right": "我并不喜欢他。", "why": "并 đứng trước 不: 并不. Người học hay đảo thành 不并."}
+    ],
+    "examples": [
+      {"zh": "大家都以为他是老师，其实他并不是老师，是学生。", "vi": "Mọi người đều tưởng anh ấy là giáo viên, thật ra anh ấy đâu phải giáo viên, mà là sinh viên."},
+      {"zh": "这件事我并没有告诉别人。", "vi": "Chuyện này tôi hoàn toàn không nói với ai cả."},
+      {"zh": "她通过了考试，并且拿到了奖学金。", "vi": "Cô ấy đã thi đỗ, hơn nữa còn giành được học bổng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "很多人觉得这个工作很轻松，其实＿＿轻松。", "opts": ["并不", "不并", "并且", "并很"], "a": 0, "vi": "Nhiều người cho rằng công việc này rất nhàn, thật ra chẳng nhàn chút nào.", "why": "Bác bỏ điều người khác nghĩ → 并不 + tính từ. 并 luôn đứng trước 不, và không có 并很."},
+      {"t": "choose", "q": "你说我拿了你的书，可是我＿＿拿过你的书啊。", "opts": ["并没有", "并不", "并且", "不并"], "a": 0, "vi": "Bạn nói tôi lấy sách của bạn, nhưng tôi đâu có lấy sách của bạn.", "why": "Có 过 (đã từng) thì phủ định bằng 没(有) → 并没有. 并不 + V过 là sai."},
+      {"t": "choose", "q": "他每天都练习口语，＿＿坚持写日记。", "opts": ["并且", "并不", "并没有", "否则"], "a": 0, "vi": "Ngày nào anh ấy cũng luyện nói, và còn kiên trì viết nhật ký.", "why": "Hai hành động cùng chủ ngữ, nối thêm ý → 并且 (và, hơn nữa)."},
+      {"t": "choose", "q": "他说的话＿＿是真的，你别相信。", "opts": ["并不", "并没有", "并且", "不并"], "a": 0, "vi": "Lời anh ta nói đâu phải là thật, bạn đừng tin.", "why": "Trước 是 phủ định bằng 不 → 并不是. Không nói 没有是."},
+      {"t": "choose", "q": "大家都以为她会生气，可她＿＿。", "opts": ["并没有生气", "并生气了", "没有并生气", "并且生气了"], "a": 0, "vi": "Mọi người đều tưởng cô ấy sẽ giận, nhưng cô ấy đâu có giận.", "why": "Bác bỏ điều mọi người tưởng → 并没有 + V. 并 không đi với câu khẳng định và phải đứng trước 没有."},
+      {"t": "order", "parts": ["这家饭馆的菜", "并不", "像", "广告上说的", "那么好吃。"], "vi": "Món ăn của quán này không hề ngon như quảng cáo nói.", "why": "并不 đứng trước cụm so sánh 像…那么…, bác bỏ lời quảng cáo."},
+      {"t": "order", "parts": ["他", "接受了", "我们的建议，", "并且", "马上", "改正了错误。"], "vi": "Anh ấy đã tiếp nhận góp ý của chúng tôi, và lập tức sửa lỗi.", "why": "并且 đứng đầu vế sau, nối hai hành động cùng chủ ngữ 他; 马上 đứng trước động từ."},
+      {"t": "pos", "q": "{A}我{B}说过{C}要离开{D}这里。", "word": "并没有", "a": 1, "vi": "Tôi đâu có nói là sẽ rời khỏi đây.", "why": "并没有 đứng sau chủ ngữ, trước động từ 说过."},
+      {"t": "pos", "q": "他{A}找到了{B}问题的原因，{C}提出了{D}解决的办法。", "word": "并且", "a": 2, "vi": "Anh ấy đã tìm ra nguyên nhân của vấn đề, đồng thời đưa ra cách giải quyết.", "why": "并且 nối hai hành động, đứng đầu vế thứ hai (trước 提出了)."},
+      {"t": "error", "opts": ["其实他并不想去，只是不好意思拒绝。", "我并没有忘记你的生日。", "这道题并很难，我五分钟就做完了。", "她学会了开车，并且买了一辆新车。"], "a": 2, "fix": "这道题并不难，我五分钟就做完了。", "vi": "Bài này đâu có khó, tôi năm phút là làm xong.", "why": "并 chỉ đi với phủ định (并不/并没有), không có 并很."},
+      {"t": "trans", "vi": "Thật ra tôi đâu có ghét anh ấy.", "parts": ["其实", "我", "并不", "讨厌", "他。"], "alt": ["我其实并不讨厌他。"], "extra": ["不并", "并且"], "why": "“Đâu có, thật ra không hề” = 并不, 并 đứng trước 不."},
+      {"t": "trans", "vi": "Anh ấy đã hoàn thành nhiệm vụ đúng hạn, hơn nữa làm rất tốt.", "parts": ["他", "按时", "完成了任务，", "并且", "完成得", "非常好。"], "extra": ["并不", "而是"], "why": "“Hơn nữa” nối thêm ý cùng chiều → 并且."}
+    ]
+  },
+  {
+    "id": "e-kejian-zongzhi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Kết luận 可见 / 由此可见 / 总之 / 总而言之",
+    "pattern": "Sự việc/bằng chứng，可见 + kết luận · Sự việc。由此可见，+ kết luận · (Nhiều ý/khả năng)，总之/总而言之，+ ý chốt",
+    "explain": "可见 và 由此可见 nghĩa là “đủ thấy, có thể thấy (từ đó)”: dựa vào sự việc, bằng chứng vừa nêu để suy ra kết luận. Vì thế 可见 luôn đứng SAU sự việc. 由此可见 thường mở đầu một câu mới. 总之 và 总而言之 nghĩa là “tóm lại”: gom những điều đã nói (thường nhiều ý) để chốt lại. 总之 còn dùng sau khi nêu nhiều khả năng để nói “dù sao thì, nói chung là”: 坐地铁也行，打车也行，总之别迟到. Khác biệt: 可见 là suy luận từ bằng chứng; 总之 là tóm tắt/chốt ý, không cần bằng chứng.",
+    "points": [
+      "可见 đứng sau bằng chứng, dẫn ra kết luận suy ra: 他一下课就去图书馆，可见…",
+      "由此可见 thường mở đầu câu mới, sau có dấu phẩy. Viết 可见, không viết 看见.",
+      "总之/总而言之 đứng đầu câu tổng kết, sau thường có dấu phẩy.",
+      "Sau khi liệt kê nhiều khả năng (也行…也行), chốt lại bằng 总之, không dùng 可见."
+    ],
+    "mistakes": [
+      {"wrong": "由此看见，环境对人的影响很大。", "right": "由此可见，环境对人的影响很大。", "why": "由此可见 là cụm cố định (có thể thấy từ đó). 看见 là nhìn thấy bằng mắt."},
+      {"wrong": "可见他很喜欢这本书，他已经看了五遍了。", "right": "他已经看了五遍了，可见他很喜欢这本书。", "why": "Tiếng Việt có thể nói “Có thể thấy… vì…”, nhưng 可见 phải đứng sau bằng chứng để dẫn ra kết luận."}
+    ],
+    "examples": [
+      {"zh": "他一下课就去图书馆，可见他学习很努力。", "vi": "Cậu ấy tan học là đi thư viện ngay, đủ thấy cậu ấy học rất chăm."},
+      {"zh": "这次活动参加的人比去年多了一倍。由此可见，大家对环保越来越关心了。", "vi": "Hoạt động lần này người tham gia đông gấp đôi năm ngoái. Có thể thấy mọi người ngày càng quan tâm đến bảo vệ môi trường."},
+      {"zh": "总而言之，这次旅行让我学到了很多。", "vi": "Tóm lại, chuyến đi này giúp tôi học được rất nhiều."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他刚来中国半年，汉语就说得这么好，＿＿他下了很大功夫。", "opts": ["可见", "总之", "况且", "否则"], "a": 0, "vi": "Cậu ấy mới đến Trung Quốc nửa năm mà tiếng Trung đã nói giỏi thế này, đủ thấy cậu ấy đã bỏ ra rất nhiều công sức.", "why": "Từ bằng chứng (nửa năm đã nói giỏi) suy ra kết luận → 可见. 总之 dùng để tóm lại nhiều ý, không dùng để suy luận."},
+      {"t": "choose", "q": "你坐地铁也行，打车也行，＿＿，九点以前必须到。", "opts": ["总之", "可见", "由此可见", "何况"], "a": 0, "vi": "Bạn đi tàu điện ngầm cũng được, đi taxi cũng được, nói chung là phải đến trước chín giờ.", "why": "Sau khi nêu nhiều khả năng, chốt lại điều quan trọng → 总之. 可见/由此可见 cần bằng chứng để suy luận, ở đây không có."},
+      {"t": "choose", "q": "他的房间里到处都是书，＿＿他非常喜欢读书。", "opts": ["可见", "总之", "否则", "并且"], "a": 0, "vi": "Phòng anh ấy chỗ nào cũng có sách, đủ thấy anh ấy rất thích đọc sách.", "why": "“Chỗ nào cũng có sách” là bằng chứng, “rất thích đọc sách” là kết luận suy ra → 可见."},
+      {"t": "choose", "q": "去年这里只有两家咖啡馆，今年已经有十家了。＿＿，喝咖啡的人越来越多了。", "opts": ["由此可见", "由此看见", "况且", "尽管如此"], "a": 0, "vi": "Năm ngoái ở đây chỉ có hai quán cà phê, năm nay đã có mười quán. Có thể thấy người uống cà phê ngày càng nhiều.", "why": "Từ số liệu suy ra kết luận → 由此可见 (cụm cố định, không viết 看见). 尽管如此 cần ý trái ngược."},
+      {"t": "choose", "q": "关于这次旅行，我们讨论了时间、路线和费用。＿＿，大家的意见基本一致。", "opts": ["总而言之", "可见", "否则", "并且"], "a": 0, "vi": "Về chuyến du lịch lần này, chúng tôi đã bàn về thời gian, lộ trình và chi phí. Tóm lại, ý kiến mọi người về cơ bản là thống nhất.", "why": "Bàn nhiều vấn đề rồi chốt lại → 总而言之. Việc “bàn về thời gian, lộ trình” không phải bằng chứng để suy ra mọi người đồng ý, nên không dùng 可见."},
+      {"t": "order", "parts": ["他", "连饭", "都没吃", "就去上班了，", "可见", "工作有多忙。"], "vi": "Anh ấy cơm còn chưa ăn đã đi làm, đủ thấy công việc bận đến mức nào.", "why": "Bằng chứng đứng trước, 可见 + kết luận đứng sau."},
+      {"t": "order", "parts": ["总之，", "不管", "遇到什么困难，", "我们", "都不能", "放弃。"], "vi": "Tóm lại, dù gặp khó khăn gì, chúng ta cũng không được bỏ cuộc.", "why": "总之 đứng đầu câu chốt ý, sau có dấu phẩy; tiếp theo là 不管…都…."},
+      {"t": "pos", "q": "他每次考试都{A}考第一名，{B}他{C}学习{D}很认真。", "word": "可见", "a": 1, "vi": "Lần thi nào cậu ấy cũng đứng nhất, đủ thấy cậu ấy học rất chăm chỉ.", "why": "可见 đứng đầu vế kết luận, sau bằng chứng và trước chủ ngữ 他."},
+      {"t": "pos", "q": "{A}这本书{B}一个月就卖了十万本，{C}它{D}很受读者欢迎。", "word": "由此可见，", "a": 2, "vi": "Cuốn sách này một tháng đã bán được một trăm nghìn bản, có thể thấy nó rất được độc giả yêu thích.", "why": "由此可见 dẫn kết luận, đứng sau sự việc làm bằng chứng và trước chủ ngữ 它."},
+      {"t": "error", "opts": ["他一句话也不说，可见他心里很难过。", "由此看见，健康比什么都重要。", "总之，这次比赛我们一定要赢。", "总而言之，这次会议开得很成功。"], "a": 1, "fix": "由此可见，健康比什么都重要。", "vi": "Có thể thấy sức khỏe quan trọng hơn bất cứ thứ gì.", "why": "Cụm cố định là 由此可见 (có thể thấy từ đó); 看见 là nhìn thấy bằng mắt."},
+      {"t": "trans", "vi": "Anh ấy đã xin lỗi ba lần rồi, đủ thấy anh ấy thật lòng hối hận.", "parts": ["他已经", "道了三次歉，", "可见", "他", "是真心后悔的。"], "extra": ["总之", "看见"], "why": "“Đủ thấy” = 可见, đứng sau bằng chứng (xin lỗi ba lần)."},
+      {"t": "trans", "vi": "Tóm lại, dù bạn chọn thế nào tôi cũng ủng hộ bạn.", "parts": ["总之，", "不管", "你", "怎么选择，", "我", "都支持你。"], "extra": ["可见，", "由此看见，"], "why": "“Tóm lại” chốt ý = 总之, không phải 可见 (suy luận từ bằng chứng)."}
+    ]
+  },
+  {
+    "id": "e-zai-ye",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Dù… đến mấy cũng 再…也",
+    "pattern": "S + 再 + Adj/V，(S) + 也/都 + … · S + 再怎么 + V，(S) + 也 + … · 即使/哪怕 + S + 再 + Adj，也 + …",
+    "explain": "再 + tính từ/động từ ở vế trước, 也 ở vế sau tạo nghĩa “dù… đến mấy (đi nữa) cũng…”: đưa mức độ lên cao nhất mà kết quả vẫn không đổi. Ở đây 再 không phải “lại, nữa”, mà là “đến mấy”. 再 là phó từ nên đứng SAU chủ ngữ, ngay trước tính từ/động từ (天气再冷), khác tiếng Việt đặt “dù” ở đầu câu. Muốn có chữ “dù” ở đầu thì thêm 即使/哪怕 trước chủ ngữ. 再怎么 + động từ nghĩa là “dù có… thế nào”.",
+    "points": [
+      "Chủ ngữ + 再 + tính từ: 天气再冷, không nói 再天气冷.",
+      "Sau 再 không thêm 很/非常: nói 再忙, không nói 再很忙.",
+      "Vế sau dùng 也 (hoặc 都), không dùng 但是.",
+      "再怎么 + V，也…: dù có làm thế nào cũng…",
+      "Có thể thêm 即使/哪怕 trước: 即使工作再忙，也要…"
+    ],
+    "mistakes": [
+      {"wrong": "再天气冷，我也要去跑步。", "right": "天气再冷，我也要去跑步。", "why": "再 là phó từ, đứng sau chủ ngữ 天气 và ngay trước tính từ. Tiếng Việt đặt “dù” đầu câu nhưng 再 không phải “dù”."},
+      {"wrong": "工作再忙，但是你要注意身体。", "right": "工作再忙，你也要注意身体。", "why": "再… đi với 也 (cũng), không đi với 但是."},
+      {"wrong": "他再很累，也不休息。", "right": "他再累，也不休息。", "why": "再 đã chỉ mức độ cao nhất, không thêm 很 phía sau."}
+    ],
+    "examples": [
+      {"zh": "工作再忙，也要按时吃饭。", "vi": "Công việc bận đến mấy cũng phải ăn cơm đúng giờ."},
+      {"zh": "这件衣服再便宜，我也不买，颜色太难看了。", "vi": "Cái áo này rẻ đến mấy tôi cũng không mua, màu xấu quá."},
+      {"zh": "你再怎么解释，他也不会相信的。", "vi": "Bạn có giải thích thế nào đi nữa, anh ta cũng sẽ không tin đâu."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "天气＿＿冷，他也坚持每天早上跑步。", "opts": ["再", "又", "还", "更"], "a": 0, "vi": "Trời lạnh đến mấy, anh ấy cũng kiên trì chạy bộ mỗi sáng.", "why": "再 + tính từ … 也 … = dù… đến mấy cũng…. 又/还/更 không tạo nghĩa nhượng bộ này."},
+      {"t": "choose", "q": "这个问题我想了很久，再怎么想＿＿想不明白。", "opts": ["也", "就", "才", "却"], "a": 0, "vi": "Vấn đề này tôi nghĩ rất lâu, nghĩ thế nào cũng không hiểu nổi.", "why": "再怎么 + V đi với 也: dù có… thế nào cũng…."},
+      {"t": "choose", "q": "＿＿工作再忙，你也应该常给父母打电话。", "opts": ["哪怕", "虽然", "因为", "只要"], "a": 0, "vi": "Dù công việc bận đến mấy, bạn cũng nên thường xuyên gọi điện cho bố mẹ.", "why": "Muốn có “dù” ở đầu câu thì dùng 哪怕/即使 + 再…也. 虽然 nói sự thật, không đi với 再 + tính từ kiểu này."},
+      {"t": "choose", "q": "这件衣服＿＿，我也不买，颜色太难看了。", "opts": ["再便宜", "便宜再", "再很便宜", "更便宜"], "a": 0, "vi": "Cái áo này rẻ đến mấy tôi cũng không mua, màu xấu quá.", "why": "再 đứng ngay trước tính từ và không thêm 很: 再便宜. 更 dùng để so sánh, không có nghĩa “đến mấy”."},
+      {"t": "choose", "q": "你再生气，＿＿不能打人啊。", "opts": ["也", "但是", "所以", "就"], "a": 0, "vi": "Bạn có giận đến mấy cũng không được đánh người chứ.", "why": "再 + V/Adj ở vế trước thì vế sau dùng 也, đặt trước 不能."},
+      {"t": "order", "parts": ["这道题", "再难，", "我", "也要", "自己做出来。"], "vi": "Bài này khó đến mấy, tôi cũng phải tự làm ra.", "why": "Chủ ngữ 这道题 + 再 + tính từ; vế sau chủ ngữ 我 + 也要 + động từ."},
+      {"t": "order", "parts": ["你", "再", "怎么", "劝他，", "他", "也不会", "听的。"], "vi": "Bạn có khuyên thế nào, anh ấy cũng sẽ không nghe đâu.", "why": "再怎么 + V ở vế trước (再 đứng trước 怎么), 也 đứng sau chủ ngữ 他 ở vế sau."},
+      {"t": "pos", "q": "{A}路{B}远，{C}我{D}也会去看你的。", "word": "再", "a": 1, "vi": "Đường xa đến mấy, tôi cũng sẽ đến thăm bạn.", "why": "再 đứng sau chủ ngữ 路, ngay trước tính từ 远 — không đứng đầu câu như chữ “dù”."},
+      {"t": "pos", "q": "{A}再{B}累，{C}他{D}要把今天的作业做完。", "word": "也", "a": 3, "vi": "Mệt đến mấy, cậu ấy cũng phải làm xong bài tập hôm nay.", "why": "也 là phó từ, đứng sau chủ ngữ 他 của vế sau, trước 要. 再也 lại là “không bao giờ… nữa”, nghĩa khác hẳn."},
+      {"t": "error", "opts": ["你再忙也要吃早饭。", "雨下得再大，比赛也会照常进行。", "他再很努力，也追不上第一名。", "你说得再好听，我也不会相信你。"], "a": 2, "fix": "他再努力，也追不上第一名。", "vi": "Anh ấy có cố gắng đến mấy cũng không đuổi kịp người đứng đầu.", "why": "Sau 再 không dùng 很; 再 đã mang nghĩa mức độ cao nhất."},
+      {"t": "trans", "vi": "Món quà này đắt đến mấy tôi cũng phải mua cho mẹ.", "parts": ["这个礼物", "再贵，", "我", "也要", "买给妈妈。"], "extra": ["很贵，", "但是"], "why": "“Đắt đến mấy… cũng…” = 再贵…也…. Không dùng 很 sau 再 và không dùng 但是."},
+      {"t": "trans", "vi": "Bạn có giải thích thế nào, cô ấy cũng không tin.", "parts": ["你", "再怎么", "解释，", "她", "也不会", "相信。"], "extra": ["怎么再", "都会"], "why": "“Có… thế nào cũng…” = 再怎么 + V，也…. 再 đứng trước 怎么."}
+    ]
+  },
+  {
+    "id": "e-yilai-shouxian",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Liệt kê 一来…二来 / 首先…其次…最后",
+    "pattern": "Việc，一来 + lý do 1，二来 + lý do 2 · 首先 + bước/ý 1，其次 + bước/ý 2，最后 + bước/ý 3",
+    "explain": "一来…二来 (…三来) nghĩa là “một là… hai là…”, dùng để liệt kê LÝ DO hoặc mục đích của một việc vừa nói, hay dùng khi nói. 首先…其次…最后 nghĩa là “trước tiên… tiếp theo… cuối cùng”, dùng để sắp xếp các bước làm hoặc các ý khi trình bày, phát biểu; giữa có thể dùng 然后, 再. Người Việt hay dịch “thứ hai” thành 第二次, nhưng 第二次 là “lần thứ hai”; muốn nói “thứ hai là…” thì dùng 其次 hoặc 第二.",
+    "points": [
+      "一来…二来 chỉ liệt kê lý do/mục đích (vì sao làm), không liệt kê các bước làm.",
+      "Đã dùng 一来 thì vế sau đi với 二来, không đổi thành 其次.",
+      "首先/其次/最后 đứng đầu vế, sau thường có dấu phẩy.",
+      "其次 = thứ hai, tiếp theo; 第二次 = lần thứ hai (không dùng để liệt kê)."
+    ],
+    "mistakes": [
+      {"wrong": "首先，我们复习生词；第二次，我们学习课文。", "right": "首先，我们复习生词；其次，我们学习课文。", "why": "第二次 là “lần thứ hai”. Liệt kê ý thứ hai dùng 其次 (hoặc 第二)."},
+      {"wrong": "做这道菜，一来洗菜，二来切菜。", "right": "做这道菜，首先洗菜，然后切菜。", "why": "一来…二来 chỉ dùng để liệt kê lý do, không liệt kê các bước. Các bước làm dùng 首先…然后/其次…"}
+    ],
+    "examples": [
+      {"zh": "我每天骑自行车上班，一来可以锻炼身体，二来不用担心堵车。", "vi": "Ngày nào tôi cũng đạp xe đi làm, một là có thể rèn luyện sức khỏe, hai là không phải lo tắc đường."},
+      {"zh": "首先，请大家介绍一下自己；其次，我们讨论下个月的计划；最后，安排具体的工作。", "vi": "Trước tiên, mời mọi người tự giới thiệu; tiếp theo, chúng ta bàn kế hoạch tháng sau; cuối cùng, phân công công việc cụ thể."},
+      {"zh": "周末我常去图书馆，一来那里很安静，二来可以借到很多书。", "vi": "Cuối tuần tôi hay đến thư viện, một là ở đó rất yên tĩnh, hai là có thể mượn được nhiều sách."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我喜欢住在这里，＿＿交通方便，二来房租也不贵。", "opts": ["一来", "首先", "第一次", "起来"], "a": 0, "vi": "Tôi thích sống ở đây, một là giao thông thuận tiện, hai là tiền thuê nhà cũng không đắt.", "why": "Vế sau có 二来 → vế trước dùng 一来, liệt kê lý do. 第一次 là “lần đầu tiên”."},
+      {"t": "choose", "q": "写报告的时候，首先要确定题目，＿＿要找材料，最后才开始写。", "opts": ["其次", "二来", "第二次", "最近"], "a": 0, "vi": "Khi viết báo cáo, trước tiên phải xác định đề tài, tiếp theo phải tìm tư liệu, cuối cùng mới bắt đầu viết.", "why": "Liệt kê các bước theo trình tự 首先…其次…最后. 二来 chỉ dùng cho lý do; 第二次 là “lần thứ hai”."},
+      {"t": "choose", "q": "我每天走路上班，＿＿可以锻炼身体，＿＿可以省下坐车的钱。", "opts": ["一来…二来", "首先…最后", "因为…所以", "虽然…但是"], "a": 0, "vi": "Ngày nào tôi cũng đi bộ đi làm, một là có thể rèn luyện sức khỏe, hai là tiết kiệm được tiền đi xe.", "why": "Hai lý do ngang nhau cho việc đi bộ → 一来…二来. 首先…最后 dùng cho các bước theo thứ tự."},
+      {"t": "choose", "q": "＿＿，感谢大家来参加今天的会议；其次，我介绍一下新同事。", "opts": ["首先", "一来", "最后", "第一次"], "a": 0, "vi": "Trước tiên, cảm ơn mọi người đã đến dự cuộc họp hôm nay; tiếp theo, tôi xin giới thiệu đồng nghiệp mới.", "why": "Vế sau có 其次 → vế đầu là 首先, sắp xếp các ý khi phát biểu. 一来 dùng cho lý do."},
+      {"t": "choose", "q": "这次我不去旅行了，一来工作太忙，＿＿也没有那么多钱。", "opts": ["二来", "然后", "最后", "第二次"], "a": 0, "vi": "Lần này tôi không đi du lịch nữa, một là công việc bận quá, hai là cũng không có nhiều tiền như vậy.", "why": "一来 đi với 二来 để liệt kê lý do. 然后/最后 chỉ trình tự thời gian."},
+      {"t": "order", "parts": ["我", "不想", "去，", "一来", "太远，", "二来", "天气不好。"], "vi": "Tôi không muốn đi, một là xa quá, hai là thời tiết không đẹp.", "why": "Nêu việc trước (不想去), sau đó liệt kê lý do bằng 一来…二来."},
+      {"t": "order", "parts": ["我们", "首先", "要", "把问题弄清楚，", "然后", "再想办法。"], "alt": ["首先我们要把问题弄清楚，然后再想办法。", "我们要首先把问题弄清楚，然后再想办法。"], "vi": "Trước tiên chúng ta phải làm rõ vấn đề, sau đó mới nghĩ cách.", "why": "首先 nêu bước đầu, 然后再 nêu bước tiếp theo; 首先 có thể đứng trước hoặc sau chủ ngữ 我们."},
+      {"t": "pos", "q": "他{A}选择学医，{B}一来{C}父母都是医生，{D}他自己也喜欢帮助别人。", "word": "二来", "a": 3, "vi": "Anh ấy chọn học y, một là bố mẹ đều là bác sĩ, hai là bản thân anh ấy cũng thích giúp người.", "why": "二来 đứng đầu lý do thứ hai, sau lý do của 一来."},
+      {"t": "pos", "q": "首先，大家要读一遍课文；其次，{A}要{B}回答{C}后面的问题；{D}要写一篇小作文。", "word": "最后，", "a": 3, "vi": "Trước tiên, mọi người phải đọc bài khóa một lượt; tiếp theo, trả lời các câu hỏi phía sau; cuối cùng, viết một bài văn ngắn.", "why": "最后 đứng đầu bước cuối cùng, sau 首先 và 其次."},
+      {"t": "error", "opts": ["我住在这儿，一来离公司近，二来房租便宜。", "首先，我们来看一下这张表；其次，请大家说说自己的想法。", "做这道菜，一来洗菜，二来切菜，最后炒。", "最后，祝大家新年快乐！"], "a": 2, "fix": "做这道菜，首先洗菜，然后切菜，最后炒。", "vi": "Làm món này, trước tiên rửa rau, sau đó thái rau, cuối cùng xào.", "why": "Các bước làm theo thứ tự dùng 首先…然后…最后; 一来…二来 chỉ để nêu lý do."},
+      {"t": "trans", "vi": "Tôi học tiếng Trung, một là vì công việc, hai là vì thích văn hóa Trung Quốc.", "parts": ["我学汉语，", "一来", "是为了工作，", "二来", "是因为", "喜欢中国文化。"], "extra": ["首先", "第二次"], "why": "Liệt kê lý do → 一来…二来. 第二次 là “lần thứ hai”, không dùng để liệt kê."},
+      {"t": "trans", "vi": "Trước tiên tôi giới thiệu bản thân, tiếp theo nói về kế hoạch, cuối cùng trả lời câu hỏi.", "parts": ["首先", "我", "介绍一下自己，", "其次", "说说计划，", "最后", "回答问题。"], "extra": ["一来", "第二次"], "why": "Các bước trình bày theo thứ tự → 首先…其次…最后."}
+    ]
+  }
+]

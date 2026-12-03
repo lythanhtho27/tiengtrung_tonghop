@@ -1,0 +1,161 @@
+[
+  {
+    "id": "g-haishi-hai",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "还是 (tốt hơn là / vẫn) và 还 (còn)",
+    "pattern": "S + 还是 + V + 吧 (khuyên: tốt hơn là…) · 还是 + S + V + 吧 · S + 还是 + V (vẫn, dù đã có lý do để thay đổi) · 还 + V (còn, thêm) · A + 比 + B + 还 + Adj",
+    "explain": "Ngoài nghĩa 'hay là' trong câu hỏi lựa chọn, 还是 còn là phó từ với hai nghĩa hay gặp. (1) 还是…吧 = 'tốt hơn là…, thì hơn': người nói đã cân nhắc rồi chọn cách này, giọng khuyên nhủ, cuối câu thường có 吧 (你还是去吧 = Bạn đi thì hơn). (2) 还是 = 'vẫn': tình hình không đổi dù có lý do để đổi (他解释了很多次，我还是不明白). Còn 还 (một chữ) hay dùng với nghĩa 'còn, thêm nữa' (我还有一个问题, 除了…还…) và 'còn… hơn' trong câu so sánh 比…还…; 还 KHÔNG có nghĩa 'tốt hơn là'.",
+    "points": [
+      "还是 + V + 吧: tốt hơn là, nên… thì hơn (sau khi cân nhắc). Tiếng Việt đặt 'thì hơn' cuối câu, tiếng Trung đặt 还是 trước động từ.",
+      "还是 có thể đứng trước chủ ngữ khi khuyên: 还是你去吧.",
+      "还是 = vẫn (dù đã có lý do để thay đổi): 吃了药，还是不舒服.",
+      "还 = còn, thêm: 还有…, 除了…以外，还….",
+      "比…还 + Adj = còn… hơn; không dùng 还是 hay 很 trong câu 比."
+    ],
+    "mistakes": [
+      {"wrong": "你明天去吧还是。", "right": "你还是明天去吧。", "why": "Tiếng Việt nói 'mai đi thì hơn' (đặt cuối câu), nhưng 还是 là phó từ, phải đứng trước động từ hoặc trước chủ ngữ."},
+      {"wrong": "天太冷了，你还多穿点儿衣服吧。", "right": "天太冷了，你还是多穿点儿衣服吧。", "why": "Nghĩa 'tốt hơn là' chỉ có ở 还是, 还 một chữ không mang nghĩa khuyên nhủ."},
+      {"wrong": "他比他哥哥还是高。", "right": "他比他哥哥还高。", "why": "Câu so sánh 比 dùng 还 (còn… hơn), không dùng 还是."}
+    ],
+    "examples": [
+      {"zh": "路上太堵了，我们还是坐地铁吧。", "vi": "Đường kẹt xe quá, chúng ta đi tàu điện ngầm thì hơn."},
+      {"zh": "这件事还是你去跟他说吧。", "vi": "Việc này tốt nhất là bạn đi nói với anh ấy."},
+      {"zh": "我解释了很多次，他还是不相信。", "vi": "Tôi giải thích rất nhiều lần, anh ấy vẫn không tin."},
+      {"zh": "我们班除了越南学生，还有韩国学生。", "vi": "Lớp chúng tôi ngoài học sinh Việt Nam còn có học sinh Hàn Quốc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "外面雨太大了，你＿＿明天再走吧。", "opts": ["还是", "还", "或者"], "a": 0, "vi": "Ngoài trời mưa to quá, bạn mai hãy đi thì hơn.", "why": "Khuyên sau khi cân nhắc (mưa to) → 还是…吧 = 'thì hơn'. 还 không có nghĩa này; 或者 chỉ dùng nối hai lựa chọn."},
+      {"t": "choose", "q": "这件事电话里说不清楚，我们＿＿见面谈吧。", "opts": ["还是", "或者", "还"], "a": 0, "vi": "Việc này nói qua điện thoại không rõ được, chúng ta gặp mặt nói chuyện thì hơn.", "why": "Đã so sánh hai cách (gọi điện / gặp mặt) rồi chọn một → 还是…吧. 或者 cần hai vế A 或者 B; 还 không mang nghĩa khuyên."},
+      {"t": "choose", "q": "我有一个问题，＿＿有一个建议。", "opts": ["还", "还是", "才"], "a": 0, "vi": "Tôi có một câu hỏi, còn có một đề nghị nữa.", "why": "'Còn, thêm nữa' → 还有. 还是 (tốt hơn là / vẫn) không dùng để thêm ý."},
+      {"t": "choose", "q": "十年没见，他＿＿那么喜欢开玩笑。", "opts": ["还是", "就", "才", "再"], "a": 0, "vi": "Mười năm không gặp, anh ấy vẫn thích đùa như vậy.", "why": "Thời gian trôi qua mà tính cách không đổi → 还是 = 'vẫn' (ở đây 还 cũng được). 就, 才, 再 không có nghĩa 'vẫn'."},
+      {"t": "choose", "q": "今天比昨天＿＿冷，你多穿一件吧。", "opts": ["还", "还是", "很", "非常"], "a": 0, "vi": "Hôm nay còn lạnh hơn hôm qua, bạn mặc thêm một cái áo đi.", "why": "Câu so sánh 比 chỉ dùng 还 / 更 trước tính từ. Người Việt hay dịch 'rất' thành 很 / 非常, nhưng 很, 非常 không đứng được trong câu 比."},
+      {"t": "order", "parts": ["你", "还是", "跟我们", "一起", "去吧。"], "alt": ["还是你跟我们一起去吧。"], "vi": "Bạn đi cùng chúng tôi thì hơn.", "why": "还是 (tốt hơn là) đứng sau chủ ngữ, trước cụm giới từ 跟我们; khi khuyên cũng có thể đặt 还是 trước chủ ngữ."},
+      {"t": "order", "parts": ["虽然", "吃了药，", "可是", "他的感冒", "还是", "没好。"], "vi": "Tuy đã uống thuốc nhưng bệnh cảm của anh ấy vẫn chưa khỏi.", "why": "虽然…可是…还是…: 还是 (vẫn) đứng sau chủ ngữ 他的感冒, trước động từ phủ định 没好."},
+      {"t": "pos", "q": "已经十一点了，你{A}别{B}开车{C}了，打车{D}回去吧。", "word": "还是", "a": 0, "vi": "Đã mười một giờ rồi, bạn đừng lái xe nữa thì hơn, gọi taxi về đi.", "why": "还是 là phó từ, đứng trước 别 (phó từ phủ định) để khuyên: 还是别…了 = tốt hơn là đừng…."},
+      {"t": "pos", "q": "我买了面包，{A}买了{B}牛奶{C}和{D}水果。", "word": "还", "a": 0, "vi": "Tôi mua bánh mì, còn mua sữa và hoa quả.", "why": "还 (còn, thêm) là phó từ, đứng ngay trước động từ 买了, không đứng sau động từ hay trước danh từ."},
+      {"t": "error", "opts": ["时间不早了，我们还是回去吧。", "他比他哥哥还是高。", "他还是每天早上去跑步。", "这家店除了咖啡，还有茶。"], "a": 1, "fix": "他比他哥哥还高。", "vi": "Cậu ấy còn cao hơn anh trai.", "why": "Câu 比 dùng 还 + tính từ (còn… hơn); 还是 không dùng trong câu so sánh."},
+      {"t": "trans", "vi": "Muộn quá rồi, bạn về nhà thì hơn.", "parts": ["太晚了，", "你", "还是", "回家", "吧。"], "extra": ["还", "或者"], "why": "'… thì hơn' (lời khuyên) = 还是…吧, 还是 đặt trước động từ, không đặt cuối câu như tiếng Việt."},
+      {"t": "trans", "vi": "Ngoài tiếng Anh ra, cô ấy còn biết nói tiếng Pháp.", "parts": ["除了英语以外，", "她", "还", "会说", "法语。"], "alt": ["她除了英语以外，还会说法语。"], "extra": ["还是", "都"], "why": "除了…以外，还… = ngoài… ra còn…; 还 đứng trước động từ năng nguyện 会."}
+    ]
+  },
+  {
+    "id": "g-cai-jiu-shuliang",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "才 / 就 với số lượng, tuổi (mới / chỉ)",
+    "pattern": "才 + số lượng / tuổi / giờ (ít, nhỏ, sớm: 'mới') · 就 + danh từ / số lượng (= 只: 'chỉ') · S + số lượng nhỏ + 就 + V + số lượng lớn (nhiều)",
+    "explain": "Đã học 就 / 才 chỉ sớm / muộn; bài này học cách chúng đi với SỐ LƯỢNG. 才 + số lượng = 'mới, chỉ mới': người nói thấy con số NHỎ, ÍT hơn mong đợi (他才三岁, 才五十块钱, 才来了五个人). 就 đứng trước danh từ hoặc số lượng có thể mang nghĩa 'chỉ' (= 只): 就他一个人 = chỉ có mình anh ấy. Còn khi 就 đứng SAU một số lượng nhỏ và động từ đi kèm số lượng lớn thì lại nhấn mạnh NHIỀU: 他一个人就吃了五碗 = một mình anh ấy đã ăn những năm bát. Câu 才 + số lượng thường KHÔNG có 了 ngay sau con số.",
+    "points": [
+      "才 + số lượng / tuổi / giờ: ít, nhỏ, còn sớm ('mới').",
+      "才 + V + số lượng: mới làm được bấy nhiêu (ít): 才学了三个月.",
+      "就 + danh từ (+ 一个人) = chỉ: 就我一个人, 就你知道.",
+      "Số lượng nhỏ + 就 + V + số lượng lớn = nhiều: 一天就卖了一百个.",
+      "才二十五岁就当上了经理: 才 (còn trẻ) + 就 (đã sớm)."
+    ],
+    "mistakes": [
+      {"wrong": "我的孩子才三岁了。", "right": "我的孩子才三岁。", "why": "才 + số lượng nhấn mạnh 'mới có bấy nhiêu', không thêm 了 sau con số (三岁了 là nghĩa 'đã lên ba rồi', ngược ý 才)."},
+      {"wrong": "才他一个人没来。", "right": "就他一个人没来。", "why": "'Chỉ có mình anh ấy' = 就 / 只有 + danh từ; 才 không đứng trước chủ ngữ là danh từ."},
+      {"wrong": "我学汉语学了才一年。", "right": "我才学了一年汉语。", "why": "才 là phó từ, đặt trước động từ (才学了), không chen vào giữa động từ và số lượng."}
+    ],
+    "examples": [
+      {"zh": "他才二十岁，已经去过三十多个国家了。", "vi": "Cậu ấy mới hai mươi tuổi mà đã đi hơn ba mươi nước rồi."},
+      {"zh": "这台电脑才两千块，真便宜。", "vi": "Cái máy tính này chỉ có hai nghìn tệ, rẻ thật."},
+      {"zh": "这件事就你一个人知道，别告诉别人。", "vi": "Việc này chỉ mình bạn biết, đừng nói với người khác."},
+      {"zh": "他一天就看完了一本小说。", "vi": "Một ngày anh ấy đã đọc xong một cuốn tiểu thuyết."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你别担心，现在＿＿七点，时间还早呢。", "opts": ["才", "就", "都", "已经"], "a": 0, "vi": "Bạn đừng lo, bây giờ mới bảy giờ, vẫn còn sớm.", "why": "才 + giờ = 'mới', thấy còn sớm (khớp với 还早呢). 都 / 已经 cần 了 và mang nghĩa 'đã muộn rồi', ngược ý."},
+      {"t": "choose", "q": "这么大的房子，＿＿他一个人住，不觉得孤单吗？", "opts": ["就", "才", "都", "还"], "a": 0, "vi": "Căn nhà to thế này mà chỉ có mình anh ấy ở, không thấy cô đơn sao?", "why": "就 + danh từ + 一个人 = chỉ có mình…. 才, 都, 还 là phó từ, không đứng trước chủ ngữ 他 với nghĩa 'chỉ'."},
+      {"t": "choose", "q": "这件衬衫＿＿三十块钱，太便宜了！", "opts": ["才", "都", "已经"], "a": 0, "vi": "Cái áo sơ mi này chỉ có ba mươi tệ, rẻ quá!", "why": "Thấy giá thấp (便宜) → 才 + số tiền. 都 / 已经 + số lượng + 了 lại nhấn mạnh 'nhiều', không hợp với 'rẻ'."},
+      {"t": "choose", "q": "昨天的会一共＿＿来了五个人，大部分人都请假了。", "opts": ["才", "都", "再"], "a": 0, "vi": "Cuộc họp hôm qua tổng cộng chỉ có năm người đến, phần lớn mọi người đều xin nghỉ.", "why": "Số người ít hơn mong đợi → 才 + V + số lượng. 都来了五个人 không đúng ngữ pháp ở đây; 再 dùng cho việc chưa xảy ra."},
+      {"t": "choose", "q": "他饭量真大，一个人＿＿吃了五碗米饭！", "opts": ["就", "才", "再"], "a": 0, "vi": "Anh ấy ăn khỏe thật, một mình đã ăn những năm bát cơm!", "why": "Số lượng nhỏ (一个人) + 就 + V + số lượng lớn (五碗) = nhấn mạnh nhiều. 才 sẽ nghĩa là 'chỉ mới ăn năm bát', ngược với 饭量真大."},
+      {"t": "order", "parts": ["他", "才", "二十五岁", "就", "当上了", "经理。"], "vi": "Anh ấy mới hai mươi lăm tuổi đã làm giám đốc.", "why": "才 + tuổi (còn trẻ) rồi 就 + V (đã sớm đạt được). Cả hai phó từ đứng trước phần mà chúng bổ nghĩa."},
+      {"t": "order", "parts": ["这个周末", "公司里", "就", "我", "一个人", "加班。"], "alt": ["公司里这个周末就我一个人加班。"], "vi": "Cuối tuần này ở công ty chỉ có mình tôi làm thêm.", "why": "就 + 我一个人 = chỉ có mình tôi; 就 đứng ngay trước danh từ nó giới hạn."},
+      {"t": "pos", "q": "{A}我{B}学了{C}三个月汉语，{D}说得不太好。", "word": "才", "a": 1, "vi": "Tôi mới học tiếng Trung ba tháng, nói chưa giỏi lắm.", "why": "才 là phó từ, đứng sau chủ ngữ, trước động từ 学了; không chen giữa động từ và số lượng."},
+      {"t": "pos", "q": "{A}这次考试，{B}全班{C}他{D}一个人得了满分。", "word": "就", "a": 2, "vi": "Kỳ thi lần này, cả lớp chỉ có mình cậu ấy được điểm tuyệt đối.", "why": "就 (= chỉ) đứng ngay trước danh từ bị giới hạn: 就他一个人."},
+      {"t": "error", "opts": ["我才学了两年汉语。", "他一个人就喝了四瓶啤酒。", "这个孩子才三岁了，就认识很多字。", "办公室里就你一个人吗？"], "a": 2, "fix": "这个孩子才三岁，就认识很多字。", "vi": "Đứa bé này mới ba tuổi đã biết rất nhiều chữ.", "why": "才 + tuổi nghĩa là 'mới có ngần ấy tuổi', không thêm 了 sau con số."},
+      {"t": "trans", "vi": "Cả buổi sáng cửa hàng mới bán được hai cái áo.", "parts": ["一上午，", "店里", "才", "卖了", "两件衣服。"], "extra": ["都", "已经"], "why": "Thấy ít → 才 + V + số lượng. 都 / 已经 nhấn mạnh 'nhiều', ngược nghĩa."},
+      {"t": "trans", "vi": "Cả nhà chỉ có mình tôi thích ăn cay.", "parts": ["我们家", "就", "我", "一个人", "喜欢吃辣的。"], "extra": ["才", "只是"], "why": "'Chỉ có mình tôi' = 就我一个人 (cũng nói 只有我一个人); 才 không đứng trước chủ ngữ danh từ."}
+    ]
+  },
+  {
+    "id": "g-dou-le",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "都…了 (đã… rồi, nhấn mạnh muộn / nhiều)",
+    "pattern": "都 + thời gian / tuổi / số lượng + 了 · S + 都 + V + số lượng + 了 · 都…了，还…",
+    "explain": "都…了 nghĩa là 'đã… rồi' nhưng mang cảm xúc: người nói thấy đã MUỘN, đã NHIỀU, đã LỚN, thường kèm theo trách móc, sốt ruột hoặc làm lý do (都十点了，快起床！). Cuối câu bắt buộc có 了. 都 đứng ngay trước từ chỉ thời gian / tuổi (không cần 是), hoặc trước động từ (我都说了三遍了). Vế sau hay có 还 / 怎么还 để trách. Ngược nghĩa với 都…了 là 才 (mới, còn sớm, còn ít) và câu 才 không có 了.",
+    "points": [
+      "都 + giờ / tuổi / số lượng + 了: đã muộn, đã nhiều (có cảm xúc).",
+      "Cuối câu phải có 了; thiếu 了 là sai.",
+      "Hay đi với vế sau 还 / 怎么还 để trách: 你都二十岁了，还….",
+      "都 đứng trước động từ: 我都等了一个小时了.",
+      "Ngược nghĩa: 才 + số lượng (ít, sớm), không có 了."
+    ],
+    "mistakes": [
+      {"wrong": "都十点，快起床吧！", "right": "都十点了，快起床吧！", "why": "Cấu trúc 都…了 bắt buộc có 了 ở cuối vế."},
+      {"wrong": "现在十点都了，他还没来。", "right": "现在都十点了，他还没来。", "why": "都 là phó từ, đứng TRƯỚC từ chỉ thời gian, không đứng sau như 'rồi' trong tiếng Việt."},
+      {"wrong": "电影八点开始，现在都七点，不用着急。", "right": "电影八点开始，现在才七点，不用着急。", "why": "Còn sớm, thời gian còn nhiều → dùng 才; 都…了 dùng khi thấy đã muộn."}
+    ],
+    "examples": [
+      {"zh": "都中午了，你怎么还在睡觉？", "vi": "Đã trưa rồi, sao bạn vẫn còn ngủ?"},
+      {"zh": "我都等了你一个小时了。", "vi": "Tôi đợi bạn cả tiếng đồng hồ rồi đấy."},
+      {"zh": "他都七十岁了，身体还那么好。", "vi": "Ông ấy đã bảy mươi tuổi rồi mà sức khỏe vẫn tốt như vậy."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿十一点了，你怎么还不睡觉？", "opts": ["都", "才", "就", "还"], "a": 0, "vi": "Đã mười một giờ rồi, sao bạn vẫn chưa đi ngủ?", "why": "Thấy đã muộn, có ý trách → 都…了. 才 nghĩa là 'mới' (còn sớm) và không đi với 了."},
+      {"t": "choose", "q": "你＿＿二十多岁了，应该自己照顾自己了。", "opts": ["都", "才", "还", "再"], "a": 0, "vi": "Bạn đã hơn hai mươi tuổi rồi, nên tự chăm sóc bản thân đi.", "why": "Nhấn mạnh 'đã lớn rồi' để làm lý do → 都 + tuổi + 了. 才 lại có nghĩa 'mới, còn nhỏ', ngược ý."},
+      {"t": "choose", "q": "别着急，电影八点开始，现在＿＿七点。", "opts": ["才", "都", "已经"], "a": 0, "vi": "Đừng vội, phim tám giờ mới bắt đầu, bây giờ mới bảy giờ.", "why": "Còn sớm (别着急) → 才. 都 / 已经 cần 了 và mang nghĩa 'đã muộn', ngược ý câu."},
+      {"t": "choose", "q": "他＿＿走了半个小时了，你现在去追也追不上了。", "opts": ["都", "才", "再"], "a": 0, "vi": "Anh ấy đã đi được nửa tiếng rồi, giờ bạn đuổi theo cũng không kịp nữa.", "why": "Nhấn mạnh thời gian đã lâu → 都 + V + số lượng + 了. 才 không đi với 了 ở cuối câu; 再 dùng cho việc chưa xảy ra."},
+      {"t": "choose", "q": "这个问题我＿＿说了三遍了，你怎么还记不住？", "opts": ["都", "才", "再"], "a": 0, "vi": "Vấn đề này tôi đã nói ba lần rồi, sao bạn vẫn không nhớ?", "why": "Thấy đã nhiều lần, có ý trách (怎么还) → 都…了."},
+      {"t": "order", "parts": ["都", "快", "十二点了，", "他", "怎么还没回来？"], "vi": "Sắp mười hai giờ rồi, sao anh ấy vẫn chưa về?", "why": "都 đứng trước cả cụm 快十二点了 (sắp 12 giờ rồi); vế sau dùng 怎么还没… để tỏ ý sốt ruột."},
+      {"t": "order", "parts": ["你", "都", "三十岁了，", "怎么", "还让父母", "担心呢？"], "alt": ["都三十岁了，你怎么还让父母担心呢？"], "vi": "Bạn đã ba mươi tuổi rồi, sao vẫn còn để bố mẹ lo lắng?", "why": "都 + tuổi + 了 làm lý do, vế sau 怎么还… để trách. Chủ ngữ 你 có thể đứng trước 都 hoặc ở vế sau."},
+      {"t": "pos", "q": "{A}快走吧，{B}现在{C}八点半{D}了！", "word": "都", "a": 2, "vi": "Đi nhanh lên, bây giờ đã tám rưỡi rồi!", "why": "都 đứng ngay trước từ chỉ thời gian 八点半, không cần 是; 了 ở cuối."},
+      {"t": "pos", "q": "{A}孩子{B}这么大{C}了，你{D}别什么都替他做了。", "word": "都", "a": 1, "vi": "Con đã lớn thế này rồi, bạn đừng cái gì cũng làm thay nó nữa.", "why": "都 đứng sau chủ ngữ 孩子, trước 这么大 (đã lớn chừng này rồi) + 了."},
+      {"t": "error", "opts": ["都十点了，快起床吧！", "他才五岁，就会弹钢琴了。", "你都二十岁，还像个孩子。", "妈妈都等了你一个小时了。"], "a": 2, "fix": "你都二十岁了，还像个孩子。", "vi": "Bạn đã hai mươi tuổi rồi mà vẫn như trẻ con.", "why": "都 + tuổi phải có 了 ở cuối vế; thiếu 了 thì câu không trọn nghĩa 'đã… rồi'."},
+      {"t": "trans", "vi": "Đã nửa đêm rồi, anh ấy vẫn đang làm việc.", "parts": ["都", "半夜了，", "他", "还在", "工作。"], "extra": ["才", "就"], "why": "'Đã… rồi' có ý thấy muộn → 都 + thời gian + 了; vế sau 还在 (vẫn đang)."},
+      {"t": "trans", "vi": "Tôi đã nói với bạn bao nhiêu lần rồi, sao bạn vẫn quên?", "parts": ["我", "都", "跟你说了", "多少次了，", "你", "怎么还是忘了？"], "extra": ["才", "再"], "why": "都 đứng trước cụm động từ 跟你说了 + số lần + 了, nhấn mạnh đã nhiều lần; vế sau trách bằng 怎么还是."}
+    ]
+  },
+  {
+    "id": "g-chengdu-fuci",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "Mức độ: 稍微 / 有点儿 / 比较 / 相当 / 十分 / 极其",
+    "pattern": "稍微 + Adj / V + 一点儿 / 一些 / 一下 · 有点儿 + Adj (thường là ý không như mong muốn) · 比较 / 相当 / 十分 / 极其 + Adj · A + 比 + B + 稍微 + Adj + 一点儿",
+    "explain": "Các phó từ này xếp từ nhẹ đến mạnh: 稍微 (hơi, một chút) < 有点儿 (hơi, có phần) < 比较 (tương đối, khá) < 相当 (khá là, rất) < 十分 (rất, hết sức) < 极其 (cực kỳ, văn viết). 稍微 bắt buộc có 一点儿 / 一些 / 一下 phía sau (稍微等一下, 稍微快一点儿). 有点儿 thường đi với điều không vừa ý (有点儿贵, 有点儿累), khác với tính từ + 一点儿 dùng để so sánh hoặc đề nghị. Trong câu so sánh 比, không dùng 比较, 有点儿, 十分, 相当, 极其; muốn nói 'hơn một chút' thì dùng 稍微…一点儿 hoặc tính từ + 一点儿. 极其 hay đi với tính từ hai chữ (极其重要, 极其复杂).",
+    "points": [
+      "Mức độ: 稍微 < 有点儿 < 比较 < 相当 < 十分 < 极其.",
+      "稍微 + Adj / V + 一点儿 / 一下 (bắt buộc có phần sau).",
+      "有点儿 + Adj: thường là ý tiêu cực, không vừa ý.",
+      "Câu 比: không dùng 比较 / 十分 / 有点儿…; dùng 稍微…一点儿.",
+      "相当, 十分, 极其 trang trọng hơn 很 / 非常; 极其 thường + tính từ hai chữ."
+    ],
+    "mistakes": [
+      {"wrong": "他比我比较高。", "right": "他比我高一点儿。", "why": "Trong câu 比 không dùng phó từ mức độ như 比较 / 很 / 十分; muốn nói 'hơn một chút' thì thêm 一点儿 sau tính từ."},
+      {"wrong": "请你稍微等。", "right": "请你稍微等一下。", "why": "稍微 phải đi kèm 一下 / 一点儿 / 一些 phía sau động từ hoặc tính từ."},
+      {"wrong": "这个菜一点儿辣。", "right": "这个菜有点儿辣。", "why": "'Hơi cay' (không vừa ý) = 有点儿 + tính từ, đứng TRƯỚC tính từ; 一点儿 đứng SAU tính từ và dùng để so sánh / đề nghị (辣一点儿)."}
+    ],
+    "examples": [
+      {"zh": "这条裤子稍微长了一点儿。", "vi": "Cái quần này hơi dài một chút."},
+      {"zh": "今天我有点儿不舒服，想早点儿休息。", "vi": "Hôm nay tôi hơi khó chịu, muốn nghỉ sớm."},
+      {"zh": "这次比赛的水平相当高。", "vi": "Trình độ cuộc thi lần này khá là cao."},
+      {"zh": "保护环境是一件极其重要的事情。", "vi": "Bảo vệ môi trường là một việc cực kỳ quan trọng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你说得太快了，能不能＿＿慢一点儿？", "opts": ["稍微", "有点儿", "十分", "极其"], "a": 0, "vi": "Bạn nói nhanh quá, có thể chậm lại một chút không?", "why": "Đề nghị + Adj + 一点儿 → 稍微. 有点儿 không đi với 一点儿 phía sau; 十分, 极其 không dùng trong lời đề nghị 'chậm một chút'."},
+      {"t": "choose", "q": "这件衣服＿＿贵，我不想买。", "opts": ["有点儿", "稍微", "一点儿"], "a": 0, "vi": "Cái áo này hơi đắt, tôi không muốn mua.", "why": "Điều không vừa ý (đắt) → 有点儿 + tính từ. 稍微 cần 一点儿 phía sau; 一点儿 phải đứng sau tính từ."},
+      {"t": "choose", "q": "他的汉语水平在我们班＿＿好，但跟中国人比还差得远。", "opts": ["比较", "稍微", "一点儿"], "a": 0, "vi": "Trình độ tiếng Trung của cậu ấy trong lớp chúng tôi tương đối tốt, nhưng so với người Trung Quốc thì còn kém xa.", "why": "Nhận xét 'tương đối' (không phải tuyệt đối) → 比较 + Adj. 稍微 thiếu 一点儿 phía sau; 一点儿 không đứng trước tính từ."},
+      {"t": "choose", "q": "他比我＿＿高一点儿。", "opts": ["稍微", "比较", "十分", "有点儿"], "a": 0, "vi": "Anh ấy cao hơn tôi một chút.", "why": "Trong câu 比 chỉ có thể dùng 稍微…一点儿. 比较, 十分, 有点儿 đều không đứng được trong câu so sánh 比."},
+      {"t": "choose", "q": "这个地方风景＿＿美丽，每年都吸引很多游客。", "opts": ["十分", "有点儿", "稍微"], "a": 0, "vi": "Phong cảnh nơi này hết sức đẹp, năm nào cũng thu hút rất nhiều du khách.", "why": "Khen mạnh → 十分 (= 非常). 有点儿 thường dùng cho điều không vừa ý; 稍微 thiếu 一点儿 và nghĩa quá nhẹ."},
+      {"t": "order", "parts": ["请你", "稍微", "等", "一下，", "我", "马上就来。"], "vi": "Bạn chờ một chút nhé, tôi tới ngay.", "why": "稍微 + động từ + 一下: làm gì đó một chút. 稍微 đứng trước động từ, 一下 đứng sau."},
+      {"t": "order", "parts": ["这个问题", "对公司来说", "极其", "重要。"], "alt": ["对公司来说这个问题极其重要。"], "vi": "Vấn đề này đối với công ty là cực kỳ quan trọng.", "why": "极其 đứng ngay trước tính từ hai chữ 重要; cụm 对…来说 đứng sau chủ ngữ hoặc đầu câu."},
+      {"t": "pos", "q": "{A}今天{B}我{C}不舒服，所以{D}没去上班。", "word": "有点儿", "a": 2, "vi": "Hôm nay tôi hơi khó chịu nên không đi làm.", "why": "有点儿 đứng sau chủ ngữ, ngay trước tính từ 不舒服 (cảm giác không vừa ý)."},
+      {"t": "pos", "q": "{A}这项{B}工作{C}复杂，我们{D}做了三个月。", "word": "极其", "a": 2, "vi": "Công việc này cực kỳ phức tạp, chúng tôi làm mất ba tháng.", "why": "Phó từ mức độ 极其 đứng ngay trước tính từ 复杂, sau chủ ngữ 这项工作."},
+      {"t": "error", "opts": ["他比我比较高。", "这儿的冬天相当冷。", "请稍微大声一点儿。", "我今天有点儿累。"], "a": 0, "fix": "他比我高一点儿。", "vi": "Anh ấy cao hơn tôi một chút.", "why": "Câu 比 không dùng 比较 trước tính từ; muốn nói 'hơn một chút' thì dùng Adj + 一点儿."},
+      {"t": "trans", "vi": "Món này hơi cay, tôi ăn không quen.", "parts": ["这个菜", "有点儿", "辣，", "我", "吃不惯。"], "extra": ["一点儿", "稍微"], "why": "'Hơi' + điều không vừa ý → 有点儿 + tính từ; 一点儿 đứng sau tính từ nên không dùng ở đây."},
+      {"t": "trans", "vi": "Bạn có thể đi chậm lại một chút không?", "parts": ["你", "能不能", "稍微", "走慢", "一点儿？"], "extra": ["有点儿", "比较"], "why": "Đề nghị 'một chút' → 稍微 + V + Adj + 一点儿. 有点儿 / 比较 không dùng trong lời đề nghị so sánh như vậy."}
+    ]
+  }
+]

@@ -36,7 +36,7 @@ thong_ke/             Thống kê & dự báo (chỉ đọc localStorage của m
 luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe – viết từ/câu, chép chính tả + nghe hiểu Đúng/Sai với câu truyện, 15 trò chơi; lấy từ đã học ở mọi trang
   luyen_tap.html/.css/.js, lt_data.js, lt_data_wl.js (sinh tự động), lt_games_data.js (dữ liệu trò chơi viết sẵn)
   games/<id>.js       Mỗi trò chơi một file, tự đăng ký vào window.LT_GAMES (API: games/README.md)
-ngu_phap/             Luyện ngữ pháp HSK 3–5: 64 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + ~640 câu luyện 5 dạng, ôn theo lịch từng điểm
+ngu_phap/             Luyện ngữ pháp HSK 3–5: 112 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + 1.216 câu luyện 5 dạng, ôn theo lịch từng điểm
   ngu_phap.html/.css/.js, np_data.js (sinh tự động từ tools/ngu_phap_src/np_*.json)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
 shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
@@ -47,7 +47,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   extract_hsk_vocab.py, extract_vocab.py, word_list_data/HSK1-HSK6_full.xlsx
   hanviet/            Bảng âm Hán Việt theo (chữ, pinyin): hv_1..3.tsv, overrides.tsv (sửa tay), hanviet.py
   add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
-  build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) + BRIEF.md (quy cách)
+  build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) — 10 câu/điểm; đợt 2 (12 câu/điểm): np_e1..e3 (câu phức 2), np_f1..f3 (năng nguyện, 不/没, lượng từ, số từ, phương vị), np_g1..g3 (phó từ 2), np_h1..h3 (cấu trúc cố định) + BRIEF.md (quy cách)
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
@@ -335,9 +335,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 ## Luyện ngữ pháp (`ngu_phap/`)
 
 - Người dùng tự thấy "chưa giỏi ngữ pháp" và muốn nhiều bài tập (12/2026). Trang độc lập, link ở mục "Công cụ bổ trợ" của trang chủ (huy hiệu = số điểm đến hạn).
-- **Dữ liệu** `NP_DATA = {cats, points[]}`; mỗi điểm `{id, level, cat, title, pattern (ngăn bằng " · "), explain, points[], mistakes[{wrong,right,why}], examples[{zh,vi,py}], ex[]}`; 9 nhóm trong `CATS` của `build_ngu_phap.py`.
+- **Dữ liệu** `NP_DATA = {cats, points[]}`; mỗi điểm `{id, level, cat, title, pattern (ngăn bằng " · "), explain, points[], mistakes[{wrong,right,why}], examples[{zh,vi,py}], ex[]}`; 12 nhóm trong `CATS` của `build_ngu_phap.py`.
 - **5 dạng bài** (mỗi bài có `vi`, `why`, `full`, `py`): `choose` (1 hoặc 2 chỗ trống `＿＿`, phương án cặp dạng `A…B`), `order` (mảnh theo đúng thứ tự, `alt` = câu đúng khác), `pos` (`{A}{B}{C}{D}` + `word`), `error` (chọn câu sai, `fix`), `trans` (dịch Việt → Trung bằng mảnh, `extra` = mảnh nhiễu). Mỗi điểm ≥ 3 choose, ≥ 2 order, ≥ 2 pos, ≥ 1 error, ≥ 1 trans.
-- **Trang:** danh sách theo nhóm (lọc cấp/nhóm/tìm/chỉ điểm yếu, trạng thái Mới/Đến hạn/Cần luyện/Đang học/Đã vững), trang một điểm (cấu trúc, giải thích, lỗi hay mắc, ví dụ có 🔊, làm lại câu đã sai), "🎯 Luyện hôm nay" (`buildToday`: điểm đến hạn → điểm yếu → 1–2 điểm mới theo cấp đang lọc → điểm đúng ít; mỗi điểm 2–4 câu, câu đang sai/chưa làm trước; điểm mới mở sẵn lý thuyết ở câu đầu). Câu sai hỏi lại cuối buổi, điểm tính lần đầu. Phím 1–4 / A–D, Enter, Backspace.
+- **Trang:** danh sách theo nhóm (lọc cấp/nhóm/tìm/chỉ điểm yếu, trạng thái Mới/Đến hạn/Cần luyện/Đang học/Đã vững), trang một điểm (cấu trúc, giải thích, lỗi hay mắc, ví dụ có 🔊, làm lại câu đã sai), "🎯 Luyện hôm nay" (`buildToday`: điểm đến hạn → điểm yếu → 1–2 điểm mới theo cấp đang lọc → điểm đúng ít; mỗi điểm 2–4 câu, câu đang sai/chưa làm trước; điểm mới mở sẵn lý thuyết ở câu đầu). "🧩 Luyện theo dạng bài" (`startByType`: chỉ một dạng hoặc trộn, theo cấp đang lọc, tối đa 2 câu/điểm, câu sai/chưa làm trước). Câu sai hỏi lại cuối buổi, điểm tính lần đầu. Phím 1–4 / A–D, Enter, Backspace.
 - **Lịch ôn theo điểm** (`applyResults`, cả khi thoát giữa chừng): tỉ lệ đúng ≥ 90% → Nhớ (đúng hết ≥ 4 câu → Dễ), ≥ 70% → Khó, < 70% → Quên; điểm chưa đến hạn mà làm tốt thì không đẩy lịch. `schedule()` SM-2 rút gọn + `HocSRS.fuzzIv`.
 - **Key** `ngu_phap_v1` = `{settings{speak, py, n, lv, cat, weak}, pts{id: thẻ + n, ok}, items{"id:hash(full)": {t, c, w, at}}, days}` (đồng bộ). Tóm tắt `HocProgress("ngu_phap")` (`due` = số điểm đến hạn). URL `?p=<id>`, `?today=1`. Test: `window.__NP`.
 - **Thêm điểm/bài:** viết theo `tools/ngu_phap_src/BRIEF.md` (file mới `np_*.json`, mỗi file 4 điểm), chạy `--check` rồi build.

@@ -1,0 +1,157 @@
+[
+  {
+    "id": "h-yi-wei",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "Lấy A làm B, coi A là B (以…为… / 把…当作/看作 / 作为)",
+    "pattern": "以 + A + 为 + B (lấy A làm B, văn viết): 以学生为中心 · 把 + A + 当作/当成/看作 + B (coi A là B) · 作为 + thân phận/vai trò，… (với tư cách là…)",
+    "explain": "以…为… nghĩa là \"lấy A làm B\", hay gặp trong văn viết, khẩu hiệu, giới thiệu: 以顾客为中心、以健康为目的. 把…当作/看作… nghĩa là \"coi A là B\", người nói đánh giá hoặc đối xử với A như B: 把他当作朋友. Chú ý: 认为、以为、觉得 không đi với 把. 作为 đứng đầu câu, theo sau là một thân phận/vai trò, nghĩa \"với tư cách là\": 作为老师，…",
+    "points": [
+      "以 A 为 B: cặp cố định, 为 đọc wéi, không thay bằng 是",
+      "把 A 当作/当成/看作 B: coi A là B (người hoặc sự việc)",
+      "认为/以为/觉得 không dùng trong câu 把: ✗把他认为…",
+      "作为 + vai trò, thường đứng đầu câu: 作为学生，应该…",
+      "Tiếng Việt \"coi ai là gì\" → tiếng Trung phải đưa người đó lên trước bằng 把"
+    ],
+    "mistakes": [
+      {"wrong": "我们公司以客户是中心。", "right": "我们公司以客户为中心。", "why": "以…为… là cặp cố định; không đổi 为 thành 是."},
+      {"wrong": "我们一直看作他是自己的孩子。", "right": "我们一直把他看作自己的孩子。", "why": "Nói theo trật tự tiếng Việt \"coi anh ấy là…\" là sai. Phải dùng 把 + người + 看作 + vai trò, và không thêm 是 sau 看作."},
+      {"wrong": "老师把他认为最好的学生。", "right": "老师把他看作最好的学生。", "why": "认为 không đi với 把. Muốn dùng 认为 thì nói: 老师认为他是最好的学生."}
+    ],
+    "examples": [
+      {"zh": "这家公司以服务好为特点。", "vi": "Công ty này lấy dịch vụ tốt làm đặc điểm."},
+      {"zh": "她把每一次考试都当作一次练习。", "vi": "Cô ấy coi mỗi kỳ thi là một lần luyện tập."},
+      {"zh": "作为父母，应该多听听孩子的想法。", "vi": "Là cha mẹ, nên lắng nghe suy nghĩ của con cái nhiều hơn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这家医院＿＿病人为中心，服务非常周到。", "opts": ["以", "把", "对", "被"], "a": 0, "vi": "Bệnh viện này lấy bệnh nhân làm trung tâm, phục vụ rất chu đáo.", "why": "Có 为 phía sau → cặp cố định 以…为… (lấy… làm…)."},
+      {"t": "choose", "q": "奶奶一直把这只小猫＿＿自己的孩子。", "opts": ["当作", "作为", "以为", "成为"], "a": 0, "vi": "Bà luôn coi con mèo nhỏ này như con của mình.", "why": "把 A 当作 B = coi A là B. 作为、成为、以为 không đứng sau tân ngữ của 把 theo cách này."},
+      {"t": "choose", "q": "＿＿班长，你应该多关心班里的同学。", "opts": ["作为", "当作", "以为", "看作"], "a": 0, "vi": "Là lớp trưởng, em nên quan tâm các bạn trong lớp nhiều hơn.", "why": "Đầu câu + vai trò, nghĩa \"với tư cách là\" → 作为. 当作/看作 phải đi sau 把 + tân ngữ."},
+      {"t": "choose", "q": "我们这次活动要以节约＿＿原则，不浪费一张纸。", "opts": ["为", "是", "当", "在"], "a": 0, "vi": "Hoạt động lần này của chúng ta phải lấy tiết kiệm làm nguyên tắc, không lãng phí một tờ giấy.", "why": "Đã có 以 phía trước → vế sau dùng 为: 以节约为原则."},
+      {"t": "choose", "q": "大家都把他＿＿全班最聪明的学生。", "opts": ["看作", "认为", "以为", "觉得"], "a": 0, "vi": "Mọi người đều coi cậu ấy là học sinh thông minh nhất lớp.", "why": "Sau 把 + tân ngữ chỉ dùng 看作/当作/当成. 认为、以为、觉得 là động từ chỉ suy nghĩ, không đi với 把."},
+      {"t": "order", "parts": ["这次", "活动", "以", "保护环境", "为主题。"], "vi": "Hoạt động lần này lấy bảo vệ môi trường làm chủ đề.", "why": "Chủ ngữ + 以 + A + 为 + B: 以保护环境为主题."},
+      {"t": "order", "parts": ["他", "把", "这次失败", "看作", "一次学习的机会。"], "vi": "Anh ấy coi lần thất bại này là một cơ hội học hỏi.", "why": "把 + điều được đánh giá (这次失败) + 看作 + cách nhìn nhận (学习的机会)."},
+      {"t": "pos", "q": "{A}我们{B}一直{C}他{D}看作自己的家人。", "word": "把", "a": 2, "vi": "Chúng tôi luôn coi anh ấy là người nhà.", "why": "把 đứng ngay trước người được nói tới (他); phó từ 一直 đứng trước 把."},
+      {"t": "pos", "q": "{A}这本书{B}以{C}中国历史{D}主要内容。", "word": "为", "a": 3, "vi": "Cuốn sách này lấy lịch sử Trung Quốc làm nội dung chính.", "why": "以 + A (中国历史) + 为 + B (主要内容): 为 đứng giữa A và B."},
+      {"t": "error", "opts": ["他把这份工作看作锻炼自己的机会。", "作为朋友，我必须跟你说实话。", "我一直把她认为是我的妹妹。", "这家公司以质量为生命。"], "a": 2, "fix": "我一直把她当作我的妹妹。", "vi": "Tôi luôn coi cô ấy như em gái mình.", "why": "认为 không đi với 把. Dùng 把…当作/看作…, hoặc bỏ 把: 我一直认为她是…"},
+      {"t": "trans", "vi": "Cô ấy coi việc giúp đỡ người khác là một niềm vui.", "parts": ["她", "把", "帮助别人", "当作", "一种快乐。"], "extra": ["认为", "看"], "why": "\"Coi A là B\" → 把 A 当作 B; không dùng 认为 sau 把."},
+      {"t": "trans", "vi": "Là hướng dẫn viên, anh ấy rất quen thuộc với nơi này.", "parts": ["作为", "导游，", "他", "对这里", "非常熟悉。"], "extra": ["当作", "熟悉对这里。"], "alt": ["他作为导游，对这里非常熟悉。"], "why": "\"Là/với tư cách là + vai trò\" → 作为 + vai trò. 对这里 (đối với nơi này) đứng trước 熟悉, khác trật tự tiếng Việt."}
+    ]
+  },
+  {
+    "id": "h-dui-laishuo",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "Đối với…, theo… (对…来说 / 在…看来 / 据…说 / 按照…)",
+    "pattern": "对 + người + 来说，… (đối với ai) · 在 + người + 看来，… (theo ý kiến ai) · 据 + người/nguồn + 说，… (theo lời ai kể) · 按照 + quy định/kế hoạch/yêu cầu + V (làm theo)",
+    "explain": "Bốn cấu trúc này tiếng Việt đều có thể dịch là \"theo / đối với\", nhưng dùng khác nhau. 对…来说 nói sự việc ảnh hưởng đến ai, nhìn từ hoàn cảnh của người đó: 对我来说，汉字很难. 在…看来 nêu ý kiến, đánh giá của ai: 在我看来，这个办法不好. 据…说 nêu nguồn tin (nghe ai nói): 据他说，明天放假. 按照 + quy định/kế hoạch/yêu cầu, rồi tới động từ: làm đúng theo cái đó.",
+    "points": [
+      "Cặp cố định: 对…来说、在…看来、据…说 (không trộn: ✗对我看来)",
+      "在…看来 đã có nghĩa \"tôi thấy\", không thêm 我觉得 phía sau",
+      "按照 + 规定/计划/要求/顺序…, không + người để nêu ý kiến",
+      "据说 = nghe nói (không nêu người); 据他说 = theo lời anh ấy"
+    ],
+    "mistakes": [
+      {"wrong": "对我看来，这个办法不错。", "right": "在我看来，这个办法不错。", "why": "Nêu ý kiến dùng 在…看来; 对 chỉ đi với 来说."},
+      {"wrong": "按照我，这样做不对。", "right": "在我看来，这样做不对。", "why": "按照 đi với quy định, kế hoạch, yêu cầu…, không đi với người để nêu ý kiến."},
+      {"wrong": "在我看来，我觉得这部电影很好。", "right": "在我看来，这部电影很好。", "why": "Tiếng Việt hay nói \"theo tôi, tôi thấy…\", nhưng 在我看来 đã có nghĩa \"tôi thấy\", thêm 我觉得 là lặp ý."}
+    ],
+    "examples": [
+      {"zh": "对老人来说，健康比钱重要。", "vi": "Đối với người già, sức khỏe quan trọng hơn tiền."},
+      {"zh": "在妈妈看来，我永远是个孩子。", "vi": "Trong mắt mẹ, tôi mãi là một đứa trẻ."},
+      {"zh": "据小王说，经理下个月要去上海。", "vi": "Theo lời Tiểu Vương, tháng sau giám đốc sẽ đi Thượng Hải."},
+      {"zh": "请按照顺序排好队。", "vi": "Hãy xếp hàng theo thứ tự."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿我来说，学汉字比学口语难多了。", "opts": ["对", "在", "按照", "据"], "a": 0, "vi": "Đối với tôi, học chữ Hán khó hơn học khẩu ngữ nhiều.", "why": "Phía sau là 来说 → cặp 对…来说 (đối với ai)."},
+      {"t": "choose", "q": "＿＿老师看来，这篇文章还需要修改。", "opts": ["在", "对", "按照", "据"], "a": 0, "vi": "Theo thầy giáo, bài văn này vẫn cần sửa.", "why": "Phía sau là 看来 → cặp 在…看来 (theo ý kiến ai). Không nói 对…看来."},
+      {"t": "choose", "q": "＿＿学校的规定，学生不能在宿舍里做饭。", "opts": ["按照", "对", "在", "据说"], "a": 0, "vi": "Theo quy định của trường, học sinh không được nấu ăn trong ký túc xá.", "why": "Theo quy định/kế hoạch/yêu cầu → 按照. 在 cần đi với 下/中/上; 据说 đi trước cả một câu."},
+      {"t": "choose", "q": "＿＿他说，这家饭馆的烤鸭特别有名。", "opts": ["据", "按照", "对", "在"], "a": 0, "vi": "Theo lời anh ấy, vịt quay của quán này đặc biệt nổi tiếng.", "why": "Nêu nguồn tin (nghe ai nói) → 据 + người + 说."},
+      {"t": "choose", "q": "在很多年轻人＿＿，钱不是最重要的。", "opts": ["看来", "来说", "说来", "看"], "a": 0, "vi": "Theo nhiều bạn trẻ, tiền không phải là quan trọng nhất.", "why": "Đầu cặp là 在 → vế sau phải là 看来. 来说 đi với 对."},
+      {"t": "order", "parts": ["对", "刚来的留学生", "来说，", "这里的冬天", "太冷了。"], "alt": ["这里的冬天对刚来的留学生来说，太冷了。"], "vi": "Đối với du học sinh mới đến, mùa đông ở đây quá lạnh.", "why": "对 + người + 来说 đặt đầu câu (hoặc sau chủ ngữ), người được nói tới nằm giữa 对 và 来说."},
+      {"t": "order", "parts": ["我们", "按照", "老师的要求", "完成了", "这个任务。"], "alt": ["按照老师的要求我们完成了这个任务。"], "vi": "Chúng tôi đã hoàn thành nhiệm vụ này theo yêu cầu của thầy giáo.", "why": "按照 + yêu cầu đứng trước động từ (完成), khác tiếng Việt hay đặt \"theo yêu cầu\" ở cuối câu."},
+      {"t": "pos", "q": "{A}这件事{B}他{C}来说{D}不算什么。", "word": "对", "a": 1, "vi": "Việc này đối với anh ấy chẳng đáng gì.", "why": "对 đứng ngay trước người (他), 来说 đứng sau: 对他来说."},
+      {"t": "pos", "q": "{A}大家{B}计划{C}准时{D}出发了。", "word": "按照", "a": 1, "vi": "Mọi người đã xuất phát đúng giờ theo kế hoạch.", "why": "按照 + 计划 làm trạng ngữ, đứng sau chủ ngữ và trước động từ."},
+      {"t": "pos", "q": "在{A}我{B}，{C}这个价格{D}有点儿贵。", "word": "看来", "a": 1, "vi": "Theo tôi, giá này hơi đắt.", "why": "在 + người + 看来: 看来 đứng ngay sau người nêu ý kiến, trước dấu phẩy."},
+      {"t": "error", "opts": ["对孩子来说，玩儿也是一种学习。", "按照我，这个办法不太好。", "据他说，这次考试不太难。", "在我看来，你的选择没有错。"], "a": 1, "fix": "在我看来，这个办法不太好。", "vi": "Theo tôi, cách này không tốt lắm.", "why": "Nêu ý kiến của ai dùng 在…看来; 按照 chỉ đi với quy định, kế hoạch, yêu cầu."},
+      {"t": "trans", "vi": "Theo lời bác sĩ, uống nhiều nước rất tốt cho sức khỏe.", "parts": ["据医生说，", "多喝水", "对身体", "很好。"], "extra": ["按照", "来说"], "why": "Nêu nguồn tin \"theo lời ai\" → 据…说. \"Tốt cho sức khỏe\" = 对身体很好."}
+    ]
+  },
+  {
+    "id": "h-zai-shang-zhong-xia",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "在…上 / 在…中 / 在…下 (在学习上, 在…过程中, 在…帮助下)",
+    "pattern": "在 + lĩnh vực/vấn đề + 上 (về mặt…): 在学习上、在这个问题上 · 在 + quá trình/phạm vi + 中 (trong…): 在…过程中、在生活中 · 在 + (người + 的) + 帮助/支持/影响/领导/条件 + 下 (dưới/nhờ…)",
+    "explain": "Ba khung này không chỉ vị trí thật mà mang nghĩa trừu tượng. 在…上 = \"về mặt, trong lĩnh vực\": 他在工作上很认真. 在…中 = \"trong (quá trình, hoàn cảnh, phạm vi)\": 在学习的过程中. 在…下 = \"dưới (sự giúp đỡ, ảnh hưởng, điều kiện)\", tiếng Việt thường nói \"nhờ sự giúp đỡ của…\": 在老师的帮助下. Người Việt hay quên chữ 下/上/中 ở cuối vì tiếng Việt không có.",
+    "points": [
+      "在…上: 学习、工作、生活、问题、方面… (về mặt)",
+      "在…中: 过程、生活、比赛、讨论… (trong lúc, trong phạm vi)",
+      "在…下: 帮助、支持、鼓励、影响、领导、条件 (dưới, nhờ)",
+      "Không bỏ phần cuối: ✗在老师的帮助，…",
+      "在…方面 đã đủ nghĩa, không thêm 上: ✗在学习方面上"
+    ],
+    "mistakes": [
+      {"wrong": "在老师的帮助，我进步得很快。", "right": "在老师的帮助下，我进步得很快。", "why": "Tiếng Việt \"nhờ sự giúp đỡ của thầy\" không có từ tương ứng với 下, nhưng tiếng Trung bắt buộc: 在…帮助下."},
+      {"wrong": "在妈妈的鼓励中，她参加了比赛。", "right": "在妈妈的鼓励下，她参加了比赛。", "why": "帮助、鼓励、支持、影响、领导 đi với 下, không đi với 中."},
+      {"wrong": "在学习方面上，他很努力。", "right": "在学习上，他很努力。", "why": "Dùng 在…上 hoặc 在…方面, không dùng cả hai cùng lúc."}
+    ],
+    "examples": [
+      {"zh": "在大家的支持下，我们终于成功了。", "vi": "Nhờ sự ủng hộ của mọi người, cuối cùng chúng tôi đã thành công."},
+      {"zh": "他在生活上遇到了一些困难。", "vi": "Anh ấy gặp một số khó khăn trong cuộc sống."},
+      {"zh": "在讨论中，每个人都说出了自己的想法。", "vi": "Trong buổi thảo luận, mỗi người đều nói ra suy nghĩ của mình."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "在朋友们的鼓励＿＿，她终于报名参加了比赛。", "opts": ["下", "上", "中", "里"], "a": 0, "vi": "Nhờ sự động viên của bạn bè, cuối cùng cô ấy đã đăng ký tham gia cuộc thi.", "why": "鼓励 (động viên) thuộc nhóm 帮助/支持/影响 → 在…下."},
+      {"t": "choose", "q": "他在工作＿＿很认真，可是在生活＿＿很马虎。", "opts": ["上…上", "下…下", "下…中", "中…下"], "a": 0, "vi": "Anh ấy rất nghiêm túc trong công việc, nhưng trong cuộc sống thì rất đại khái.", "why": "\"Về mặt công việc / cuộc sống\" → 在…上. 在…下 chỉ đi với giúp đỡ, ảnh hưởng, điều kiện."},
+      {"t": "choose", "q": "在学习汉语的过程＿＿，我认识了很多好朋友。", "opts": ["中", "上", "下", "前"], "a": 0, "vi": "Trong quá trình học tiếng Trung, tôi đã quen nhiều bạn tốt.", "why": "过程 luôn đi với 中: 在…过程中."},
+      {"t": "choose", "q": "在这个问题＿＿，我们的看法不一样。", "opts": ["上", "下", "前", "后"], "a": 0, "vi": "Về vấn đề này, quan điểm của chúng tôi không giống nhau.", "why": "\"Về (vấn đề, phương diện)\" → 在…上."},
+      {"t": "choose", "q": "＿＿这样的条件下，很难做出好的产品。", "opts": ["在", "对", "从", "向"], "a": 0, "vi": "Trong điều kiện như thế này, rất khó làm ra sản phẩm tốt.", "why": "Khung 在 + 条件 + 下 (trong điều kiện…); phía sau có 下 nên đầu phải là 在."},
+      {"t": "order", "parts": ["在", "父母的支持下，", "他", "开了", "一家咖啡馆。"], "alt": ["他在父母的支持下，开了一家咖啡馆。"], "vi": "Nhờ sự ủng hộ của bố mẹ, anh ấy đã mở một quán cà phê.", "why": "在 + 父母的支持 + 下 làm trạng ngữ, đặt đầu câu hoặc sau chủ ngữ."},
+      {"t": "order", "parts": ["我们", "在", "生活中", "会遇到", "各种各样的困难。"], "alt": ["在生活中我们会遇到各种各样的困难。"], "vi": "Trong cuộc sống chúng ta sẽ gặp đủ loại khó khăn.", "why": "在生活中 là trạng ngữ, đứng trước động từ (遇到), không đặt cuối câu như tiếng Việt."},
+      {"t": "pos", "q": "在{A}医生的{B}照顾{C}，奶奶的身体{D}好多了。", "word": "下", "a": 2, "vi": "Nhờ sự chăm sóc của bác sĩ, sức khỏe của bà đã tốt hơn nhiều.", "why": "下 đóng khung ở cuối: 在 + 医生的照顾 + 下."},
+      {"t": "pos", "q": "{A}他{B}在{C}数学{D}有了很大的进步。", "word": "上", "a": 3, "vi": "Cậu ấy đã tiến bộ rất nhiều về môn toán.", "why": "在 + lĩnh vực + 上: 上 đứng ngay sau 数学, trước động từ."},
+      {"t": "error", "opts": ["在大家的帮助下，问题很快就解决了。", "在学习方面上，他比我努力得多。", "在比赛中，她得了第一名。", "在这件事上，你做得很对。"], "a": 1, "fix": "在学习上，他比我努力得多。", "vi": "Về mặt học tập, cậu ấy chăm chỉ hơn tôi nhiều.", "why": "在…上 và 在…方面 cùng nghĩa \"về mặt\", dùng một trong hai, không chồng lên nhau."},
+      {"t": "trans", "vi": "Trong quá trình làm thí nghiệm, nhất định phải hết sức cẩn thận.", "parts": ["在", "做实验的", "过程中，", "一定要", "非常小心。"], "extra": ["过程下，", "过程，"], "why": "过程 đi với 中: 在…过程中. Không được bỏ 中."},
+      {"t": "trans", "vi": "Dưới sự lãnh đạo của anh ấy, công ty phát triển rất nhanh.", "parts": ["在", "他的", "领导下，", "公司", "发展得很快。"], "extra": ["领导中，", "发展很快得。"], "why": "领导 (lãnh đạo) đi với 下: 在…领导下. Bổ ngữ trình độ: 发展得很快."}
+    ]
+  },
+  {
+    "id": "h-v-lai-v-qu",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "V来V去 và 一会儿…一会儿… (đi tới đi lui; lúc thì… lúc thì…)",
+    "pattern": "V + 来 + V + 去 (làm đi làm lại): 走来走去、想来想去、商量来商量去 · 一会儿 + A，一会儿 + B (lúc thì A, lúc thì B)",
+    "explain": "V来V去 diễn tả hành động lặp đi lặp lại nhiều lần, giống \"đi tới đi lui, nghĩ tới nghĩ lui\" trong tiếng Việt. Thứ tự luôn là 来 trước 去. Cấu trúc này không mang tân ngữ phía sau; tân ngữ đưa lên đầu câu: 这个问题我想来想去. Vế sau thường nói kết quả với 还是/也/最后. 一会儿A，一会儿B nghĩa \"lúc thì A, lúc thì B\": hai trạng thái thay nhau liên tục, mỗi vế đều phải có 一会儿.",
+    "points": [
+      "Luôn là V来V去 (来 trước): ✗走去走来",
+      "Không có tân ngữ sau V来V去: ✗想来想去这个问题",
+      "Vế sau hay có 还是/也/最后 nói kết quả",
+      "一会儿A，一会儿B: lặp 一会儿 ở cả hai vế, A và B thường trái nhau"
+    ],
+    "mistakes": [
+      {"wrong": "他想来想去这个问题，还是不明白。", "right": "这个问题他想来想去，还是不明白。", "why": "V来V去 không mang tân ngữ phía sau; đưa tân ngữ (这个问题) lên đầu câu."},
+      {"wrong": "小狗在院子里跑去跑来。", "right": "小狗在院子里跑来跑去。", "why": "Thứ tự cố định: 来 trước, 去 sau, dù tiếng Việt có thể nói \"chạy qua chạy lại\"."},
+      {"wrong": "天气一会儿冷，一下儿热。", "right": "天气一会儿冷，一会儿热。", "why": "Cả hai vế đều phải dùng 一会儿."}
+    ],
+    "examples": [
+      {"zh": "鸟儿在树上飞来飞去。", "vi": "Chim bay qua bay lại trên cây."},
+      {"zh": "这件事我们讨论来讨论去，最后还是没有决定。", "vi": "Việc này chúng tôi bàn tới bàn lui, cuối cùng vẫn chưa quyết định."},
+      {"zh": "她一会儿哭，一会儿笑，不知道怎么了。", "vi": "Cô ấy lúc khóc lúc cười, không biết bị làm sao."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他在房间里走＿＿，看起来很着急。", "opts": ["来走去", "去走来", "走来去"], "a": 0, "vi": "Anh ấy đi tới đi lui trong phòng, trông rất sốt ruột.", "why": "Khung V来V去: 走来走去, 来 luôn đứng trước 去."},
+      {"t": "choose", "q": "这个问题我想来想去，＿＿不知道该怎么办。", "opts": ["还是", "就", "才", "再"], "a": 0, "vi": "Vấn đề này tôi nghĩ tới nghĩ lui mà vẫn không biết nên làm thế nào.", "why": "Sau V来V去 thường nói kết quả không thay đổi bằng 还是 (vẫn)."},
+      {"t": "choose", "q": "这几天的天气一会儿晴，＿＿下雨，真让人受不了。", "opts": ["一会儿", "一下儿", "一边", "一直"], "a": 0, "vi": "Mấy hôm nay thời tiết lúc nắng lúc mưa, thật chịu không nổi.", "why": "Vế trước có 一会儿 → vế sau cũng phải là 一会儿 (lúc thì… lúc thì…)."},
+      {"t": "choose", "q": "＿＿，我最后决定还是留在家里过年。", "opts": ["想来想去", "想去想来", "想来去", "一会儿想"], "a": 0, "vi": "Nghĩ tới nghĩ lui, cuối cùng tôi quyết định vẫn ở nhà ăn Tết.", "why": "Đúng khung là V来V去: 想来想去. 一会儿 phải có hai vế đối nhau."},
+      {"t": "choose", "q": "弟弟一会儿要喝水，＿＿要吃饼干，真麻烦。", "opts": ["一会儿又", "又一会儿", "一下又", "一边又"], "a": 0, "vi": "Em trai lúc thì đòi uống nước, lúc lại đòi ăn bánh quy, thật phiền.", "why": "Vế sau lặp 一会儿; 又 (lại) là phó từ nên đứng sau 一会儿, trước động từ."},
+      {"t": "order", "parts": ["他", "找来找去，", "也", "没找到", "那把钥匙。"], "vi": "Anh ấy tìm tới tìm lui cũng không tìm thấy chiếc chìa khóa đó.", "why": "V来V去 không có tân ngữ; tân ngữ 那把钥匙 nằm ở vế sau với 没找到. 也 đứng trước 没."},
+      {"t": "order", "parts": ["这个孩子", "一会儿哭，", "一会儿笑，", "真可爱。"], "alt": ["这个孩子一会儿笑，一会儿哭，真可爱。"], "vi": "Đứa bé này lúc khóc lúc cười, thật đáng yêu.", "why": "Chủ ngữ + 一会儿A，一会儿B: hai trạng thái luân phiên."},
+      {"t": "pos", "q": "{A}这件衣服我{B}看来看去，{C}没有{D}买。", "word": "还是", "a": 2, "vi": "Chiếc áo này tôi xem đi xem lại, rốt cuộc vẫn không mua.", "why": "还是 mở đầu vế kết quả, đứng trước 没有: 看来看去，还是没有买."},
+      {"t": "pos", "q": "天气{A}一会儿{B}冷，{C}热，{D}很容易感冒。", "word": "一会儿", "a": 2, "vi": "Thời tiết lúc lạnh lúc nóng, rất dễ bị cảm.", "why": "Mỗi vế đều có 一会儿: 一会儿冷，一会儿热."},
+      {"t": "error", "opts": ["我们商量来商量去，还是没有结果。", "她一会儿看书，一会儿看手机。", "他想来想去这件事，一夜没睡。", "小狗在院子里跑来跑去。"], "a": 2, "fix": "这件事他想来想去，一夜没睡。", "vi": "Việc này anh ấy nghĩ tới nghĩ lui, cả đêm không ngủ.", "why": "V来V去 không mang tân ngữ phía sau; đưa 这件事 lên đầu câu."},
+      {"t": "trans", "vi": "Tôi chọn tới chọn lui, cuối cùng vẫn mua cái màu đen.", "parts": ["我", "选来选去，", "最后还是", "买了", "黑色的。"], "extra": ["选去选来，", "还是最后"], "why": "\"Chọn tới chọn lui\" = 选来选去 (来 trước 去); kết quả: 最后还是…"},
+      {"t": "trans", "vi": "Anh ấy lúc thì nói tiếng Anh, lúc thì nói tiếng Trung.", "parts": ["他", "一会儿", "说英语，", "一会儿说汉语。"], "extra": ["一下儿说汉语。", "有时"], "why": "\"Lúc thì… lúc thì…\" = 一会儿…，一会儿…, lặp 一会儿 ở cả hai vế."}
+    ]
+  }
+]

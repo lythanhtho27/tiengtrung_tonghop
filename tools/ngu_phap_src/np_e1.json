@@ -1,0 +1,154 @@
+[
+  {
+    "id": "e-ningke-yuqi",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Câu lựa chọn 宁可…也不 / 与其…不如",
+    "pattern": "S + 宁可 + A，也不 + B (thà A còn hơn B) · S + 宁可 + A，也要 + B (thà chịu A cũng phải B) · 与其 + A，不如 + B (thay vì A, chi bằng B)",
+    "explain": "Hai cặp đều dùng khi cân nhắc hai khả năng rồi chọn một. 宁可…也不 giống “thà… còn hơn…”: điều đứng sau 宁可 là điều được CHỌN (dù có thiệt), điều sau 也不 bị loại. 宁可…也要 là “thà chịu thiệt A để đạt được B”. 与其…不如 giống “thay vì… chi bằng…”: điều sau 与其 là điều bị LOẠI, điều sau 不如 mới được chọn. Vì vậy hai cặp có vị trí ngược nhau, đừng ghép lẫn 宁可 với 不如 hay 与其 với 也不.",
+    "points": [
+      "宁可 + điều được chọn (thường là thiệt thòi), 也不 + điều bị loại.",
+      "宁可…也要: chấp nhận thiệt thòi để làm cho được việc phía sau.",
+      "与其 + điều bị loại, 不如 + điều được chọn — ngược vị trí với 宁可.",
+      "Cặp cố định: 宁可 đi với 也不/也要; 与其 đi với 不如 (hay 还不如). Không ghép chéo.",
+      "宁可 là phó từ, thường đứng sau chủ ngữ: 我宁可…; 不如 đứng đầu vế sau."
+    ],
+    "mistakes": [
+      {"wrong": "我宁可走路去，不如坐他的车。", "right": "我宁可走路去，也不坐他的车。", "why": "宁可 đi với 也不 (thà… còn hơn…). 不如 là cặp của 与其, ghép chéo sẽ sai."},
+      {"wrong": "我宁可不睡觉，也完成这个报告。", "right": "我宁可不睡觉，也要完成这个报告。", "why": "Vế sau là việc nhất định phải làm thì dùng 也要; thiếu 要 câu không trọn nghĩa."}
+    ],
+    "examples": [
+      {"zh": "我宁可多花点儿钱，也不想买质量差的东西。", "vi": "Tôi thà tốn thêm chút tiền còn hơn mua đồ kém chất lượng."},
+      {"zh": "他宁可自己辛苦一点，也要让孩子上好学校。", "vi": "Anh ấy thà mình vất vả một chút cũng phải cho con học trường tốt."},
+      {"zh": "与其在这儿等，不如我们先走过去。", "vi": "Thay vì đứng đây đợi, chi bằng chúng ta đi bộ qua trước."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我＿＿走路回家，也不想坐他开的车。", "opts": ["宁可", "与其", "不如", "虽然"], "a": 0, "vi": "Tôi thà đi bộ về nhà còn hơn ngồi xe anh ta lái.", "why": "Vế sau là 也不 → vế trước dùng 宁可 (thà). 与其 phải đi với 不如; 虽然 đi với 但是, không đi với 也不想."},
+      {"t": "choose", "q": "与其在家里生气，＿＿出去走走，心情会好一些。", "opts": ["不如", "也不", "宁可", "而且"], "a": 0, "vi": "Thay vì ngồi nhà bực bội, chi bằng ra ngoài đi dạo, tâm trạng sẽ khá hơn.", "why": "与其 luôn đi với 不如: điều sau 不如 là điều nên chọn (ra ngoài đi dạo)."},
+      {"t": "choose", "q": "＿＿把时间花在玩手机上，＿＿多读几本书，这样更有收获。", "opts": ["与其…不如", "宁可…也不", "因为…所以", "虽然…但是"], "a": 0, "vi": "Thay vì dành thời gian chơi điện thoại, chi bằng đọc thêm vài cuốn sách, như vậy thu hoạch nhiều hơn.", "why": "Điều bị loại (chơi điện thoại) đứng trước, điều được chọn (đọc sách) đứng sau → 与其…不如. Dùng 宁可…也不 thì thành “thà chơi điện thoại còn hơn đọc sách”, ngược ý câu sau."},
+      {"t": "choose", "q": "他＿＿每天早上五点起床，也要坚持去公园跑步。", "opts": ["宁可", "与其", "不如", "既然"], "a": 0, "vi": "Anh ấy thà mỗi sáng dậy lúc năm giờ cũng phải kiên trì ra công viên chạy bộ.", "why": "宁可…也要: chấp nhận cái khổ (dậy sớm) để làm cho được việc (chạy bộ). 既然 đi với 就, 与其 đi với 不如."},
+      {"t": "choose", "q": "这家店排队要一个小时，与其在这儿等，＿＿。", "opts": ["不如去旁边那家吃", "也不去旁边那家吃", "宁可去旁边那家吃", "不如在这儿继续等"], "a": 0, "vi": "Quán này phải xếp hàng một tiếng, thay vì đứng đây đợi, chi bằng sang quán bên cạnh ăn.", "why": "与其 + điều bị loại (đợi ở đây), 不如 + điều được chọn (sang quán khác). Phương án cuối chọn lại đúng điều vừa loại nên vô lý."},
+      {"t": "order", "parts": ["我宁可", "加班", "到深夜，", "也不想", "把工作", "留到明天。"], "vi": "Tôi thà tăng ca đến khuya còn hơn để công việc sang ngày mai.", "why": "宁可 + điều chấp nhận (tăng ca đến khuya), 也不想 + điều không muốn (để việc sang mai)."},
+      {"t": "order", "parts": ["与其", "每天抱怨工作，", "不如", "想办法", "改变它。"], "vi": "Thay vì ngày nào cũng than phiền về công việc, chi bằng nghĩ cách thay đổi nó.", "why": "与其 + điều nên bỏ ở vế đầu; 不如 + điều nên làm ở vế sau."},
+      {"t": "pos", "q": "{A}他{B}宁可{C}自己吃亏，{D}不愿意让朋友为难。", "word": "也", "a": 3, "vi": "Anh ấy thà mình chịu thiệt chứ không muốn làm khó bạn bè.", "why": "宁可 đi với 也不/也不愿意; 也 đứng đầu vế sau, ngay trước 不愿意."},
+      {"t": "pos", "q": "{A}与其{B}花钱{C}买新的，{D}把旧的修一修。", "word": "不如", "a": 3, "vi": "Thay vì tốn tiền mua cái mới, chi bằng sửa lại cái cũ.", "why": "不如 đứng đầu vế sau, dẫn ra điều được chọn (sửa cái cũ)."},
+      {"t": "error", "opts": ["我宁可少睡一会儿，也要把这本书看完。", "与其在这里等车，不如走回去。", "他宁可自己受累，也不让父母担心。", "我宁可走路去，不如坐出租车。"], "a": 3, "fix": "我宁可走路去，也不坐出租车。", "vi": "Tôi thà đi bộ còn hơn đi taxi.", "why": "宁可 không đi với 不如; cặp đúng là 宁可…也不 (hoặc 与其…不如)."},
+      {"t": "trans", "vi": "Tôi thà ở nhà một mình còn hơn đi cùng anh ta.", "parts": ["我宁可", "一个人", "待在家里，", "也不", "跟他一起去。"], "extra": ["不如", "与其"], "why": "“Thà A còn hơn B” = 宁可 A，也不 B. Điều được chọn (ở nhà) đứng sau 宁可."},
+      {"t": "trans", "vi": "Thay vì ngồi đây lo lắng, chi bằng gọi điện hỏi xem sao.", "parts": ["与其", "坐在这儿", "担心，", "不如", "打个电话", "问问。"], "extra": ["宁可", "也不"], "why": "“Thay vì A, chi bằng B” = 与其 A，不如 B. Điều bị loại (ngồi lo) đứng sau 与其."}
+    ]
+  },
+  {
+    "id": "e-hekuang-kuangqie",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Huống chi, vả lại 何况 / 况且 / 更何况",
+    "pattern": "A 都/还…，(更)何况 + B (呢)？ · Lý do 1，况且 + (S) + 又/也/还 + lý do 2",
+    "explain": "何况 nghĩa là “huống chi, huống hồ”: vế trước nêu một trường hợp khó hơn/rõ hơn đã thế (thường có 都, 连…都, 还), thì trường hợp sau càng hiển nhiên; cuối câu hay có 呢 và là câu hỏi tu từ. 更何况 là 何况 nhấn mạnh hơn. 况且 nghĩa là “vả lại, hơn nữa”: chỉ thêm một lý do nữa, không có ý so sánh mức độ, sau nó thường có 又/也/还. 何况 cũng dùng được để thêm lý do như 况且, nhưng 况且 thì KHÔNG dùng được kiểu “huống chi + danh từ + 呢”.",
+    "points": [
+      "Vế trước thường có 都/连…都/还: 大人都搬不动，何况孩子呢？",
+      "Sau 何况 có thể chỉ là danh từ + 呢 (câu hỏi tu từ); 况且 không dùng như vậy.",
+      "况且 = vả lại: thêm lý do, sau thường có 又/也/还.",
+      "Ý của hai vế phải cùng chiều: trường hợp sau “càng” như vậy.",
+      "更何况 mạnh hơn 何况, hay gặp khi nói và viết trang trọng."
+    ],
+    "mistakes": [
+      {"wrong": "这么简单的题我都会，况且他呢？", "right": "这么简单的题我都会，何况他呢？", "why": "“Huống chi + người/vật + 呢” chỉ dùng 何况. 况且 chỉ để thêm lý do."},
+      {"wrong": "大人都搬不动，何况孩子能搬动。", "right": "大人都搬不动，何况孩子呢？", "why": "何况 nói trường hợp sau càng như vậy (trẻ con càng không bê nổi), ý phải cùng chiều với vế trước, không nói ngược lại."}
+    ],
+    "examples": [
+      {"zh": "这个问题连老师都回答不了，何况我们呢？", "vi": "Câu hỏi này đến thầy giáo còn không trả lời được, huống chi chúng ta?"},
+      {"zh": "天已经黑了，况且又下着雨，你就别走了。", "vi": "Trời đã tối rồi, vả lại còn đang mưa, cậu đừng về nữa."},
+      {"zh": "他是新来的，不熟悉情况，更何况他还这么年轻，犯错很正常。", "vi": "Cậu ấy là người mới, chưa quen tình hình, huống hồ còn trẻ như vậy, mắc lỗi là bình thường."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这道题连老师都觉得难，＿＿我们这些学生呢？", "opts": ["何况", "况且", "而且", "因此"], "a": 0, "vi": "Bài này đến thầy giáo còn thấy khó, huống chi đám học sinh chúng em?", "why": "Vế trước có 连…都, vế sau là danh từ + 呢 (hỏi tu từ) → 何况. 况且 chỉ thêm lý do, không dùng kiểu này."},
+      {"t": "choose", "q": "这家饭店离我们很远，＿＿价格也不便宜，我们换一家吧。", "opts": ["况且", "因此", "可是", "即使"], "a": 0, "vi": "Nhà hàng này cách chúng ta rất xa, vả lại giá cũng không rẻ, mình đổi quán khác đi.", "why": "Xa và đắt là hai lý do cùng chiều → 况且 (vả lại) thêm lý do. 可是 cần ý trái ngược; 因此 sai vì “xa” không làm giá đắt."},
+      {"t": "choose", "q": "大人都搬不动这个箱子，＿＿是一个五岁的孩子。", "opts": ["更何况", "况且", "而且", "因为"], "a": 0, "vi": "Người lớn còn không bê nổi cái thùng này, huống hồ là một đứa trẻ năm tuổi.", "why": "Người lớn còn không được thì trẻ con càng không → 更何况. 而且/况且 chỉ nối thêm ý, không mang nghĩa “huống hồ”."},
+      {"t": "choose", "q": "你别跟他生气了，他还是个孩子，＿＿他已经向你道歉了。", "opts": ["况且", "但是", "所以", "否则"], "a": 0, "vi": "Bạn đừng giận nó nữa, nó vẫn còn là trẻ con, vả lại nó đã xin lỗi bạn rồi.", "why": "“Còn là trẻ con” và “đã xin lỗi” là hai lý do cùng chiều để đừng giận → 况且."},
+      {"t": "choose", "q": "这本书中国人读起来都很吃力，何况外国人＿＿？", "opts": ["呢", "吗", "吧", "了"], "a": 0, "vi": "Cuốn sách này người Trung Quốc đọc còn thấy vất vả, huống chi người nước ngoài?", "why": "何况 + danh từ là câu hỏi tu từ, cuối câu dùng 呢, không dùng 吗."},
+      {"t": "order", "parts": ["这么重的东西", "连他", "都拿不动，", "何况", "是你呢？"], "vi": "Đồ nặng thế này đến anh ấy còn không nhấc nổi, huống chi là cậu?", "why": "连…都 nêu trường hợp “khó nhất” ở vế trước; 何况…呢 ở vế sau."},
+      {"t": "order", "parts": ["天这么晚了，", "况且", "外面", "还在", "下雨，", "你就住这儿吧。"], "vi": "Trời muộn thế này rồi, vả lại bên ngoài còn đang mưa, cậu ở lại đây đi.", "why": "况且 đứng đầu vế thêm lý do; 还在 + động từ (vẫn đang)."},
+      {"t": "pos", "q": "我自己的事{A}都{B}忙不过来，{C}帮别人{D}呢？", "word": "何况", "a": 2, "vi": "Việc của mình tôi còn lo không xuể, huống chi giúp người khác?", "why": "何况 đứng đầu vế sau, trước nội dung được so sánh (帮别人), cuối câu có 呢."},
+      {"t": "pos", "q": "这件衣服的颜色我不喜欢，{A}价格{B}也太贵，{C}所以我{D}决定不买了。", "word": "况且", "a": 0, "vi": "Màu của chiếc áo này tôi không thích, vả lại giá cũng quá đắt, nên tôi quyết định không mua.", "why": "况且 là liên từ, đứng đầu vế thêm lý do (trước 价格), không chen giữa chủ ngữ và vị ngữ."},
+      {"t": "error", "opts": ["连专家都解决不了，何况我们呢？", "时间太晚了，况且你也累了，早点儿睡吧。", "这么简单的事，我都会做，况且你呢？", "他连北京都去过了，何况离家很近的天津呢？"], "a": 2, "fix": "这么简单的事，我都会做，何况你呢？", "vi": "Việc đơn giản như thế tôi còn làm được, huống chi là bạn?", "why": "Kiểu “huống chi + người + 呢” phải dùng 何况; 况且 chỉ để thêm lý do."},
+      {"t": "trans", "vi": "Bài văn này người lớn đọc còn thấy khó, huống chi là trẻ con?", "parts": ["这篇文章", "大人", "读起来", "都觉得难，", "何况", "孩子呢？"], "extra": ["况且", "孩子吗？"], "why": "“…còn…, huống chi…” = …都…，何况…呢？ Cuối câu dùng 呢, không dùng 吗."},
+      {"t": "trans", "vi": "Muộn quá rồi, vả lại bạn cũng chưa ăn cơm, ở lại ăn tối đi.", "parts": ["太晚了，", "况且", "你", "也还没吃饭，", "留下来", "吃晚饭吧。"], "extra": ["何况你呢？", "所以"], "why": "“Vả lại” thêm một lý do cùng chiều → 况且, sau có 也. “何况你呢” là câu hỏi tu từ, không hợp ở đây."}
+    ]
+  },
+  {
+    "id": "e-yizhiyu-yiner-conger",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Kết quả, hệ quả 以至于 / 因而 / 从而",
+    "pattern": "… 太/那么 + Adj，以至于 + kết quả · 原因，因而 + kết quả · 方法/行动，从而 + V (đạt được kết quả)",
+    "explain": "Cả ba đều đứng đầu vế sau để nói kết quả, nhưng sắc thái khác nhau. 以至于 là “đến nỗi, đến mức”: mức độ ở vế trước quá cao nên dẫn đến kết quả (thường bất ngờ hoặc không hay), vế trước hay có 太, 那么, 这么, 非常. 因而 là “vì thế, do đó”, giống 因此, dùng trong văn viết, sau nó có thể có chủ ngữ mới. 从而 là “từ đó, nhờ đó”: hành động/biện pháp ở vế trước giúp đạt được kết quả; sau 从而 là động từ (提高, 实现, 减少…), chủ ngữ là chủ ngữ của vế trước, không đặt chủ ngữ mới ngay sau 从而.",
+    "points": [
+      "以至于 = đến nỗi: vế trước nhấn mạnh mức độ (太/那么…), kết quả thường không mong muốn.",
+      "因而 = vì thế (văn viết), sau có thể là một chủ ngữ mới.",
+      "从而 = nhờ đó: biện pháp → kết quả; sau 从而 là động từ, không phải chủ ngữ mới.",
+      "Cả ba đứng đầu vế sau, không đứng ở vế nguyên nhân."
+    ],
+    "mistakes": [
+      {"wrong": "他每天坚持练习，以至于提高了口语水平。", "right": "他每天坚持练习，从而提高了口语水平。", "why": "Kết quả tốt đạt được nhờ biện pháp (luyện tập) → 从而. 以至于 dùng khi mức độ quá cao dẫn tới hậu quả."},
+      {"wrong": "他太紧张了，从而忘了要说什么。", "right": "他太紧张了，以至于忘了要说什么。", "why": "Căng thẳng quá mức dẫn đến hậu quả không mong muốn → 以至于. 从而 chỉ kết quả của một biện pháp chủ động."},
+      {"wrong": "我们改进了方法，从而效率提高了。", "right": "我们改进了方法，从而提高了效率。", "why": "Sau 从而 là động từ (提高…), không phải chủ ngữ mới. Muốn có chủ ngữ mới thì dùng 因而/所以."}
+    ],
+    "examples": [
+      {"zh": "他看书看得太入迷了，以至于坐过了站。", "vi": "Anh ấy đọc sách say mê quá, đến nỗi đi quá bến."},
+      {"zh": "这个地区交通不便，因而经济发展比较慢。", "vi": "Khu vực này giao thông bất tiện, vì thế kinh tế phát triển khá chậm."},
+      {"zh": "公司改进了管理方法，从而提高了工作效率。", "vi": "Công ty cải tiến phương pháp quản lý, nhờ đó nâng cao hiệu quả công việc."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他工作太投入了，＿＿连饭都忘了吃。", "opts": ["以至于", "从而", "而且", "否则"], "a": 0, "vi": "Anh ấy làm việc quá nhập tâm, đến nỗi quên cả ăn cơm.", "why": "Vế trước có 太 (mức độ quá cao), vế sau là hậu quả → 以至于 (đến nỗi). 从而 dùng cho kết quả đạt được nhờ biện pháp."},
+      {"t": "choose", "q": "我们应该多听多说，＿＿提高自己的汉语水平。", "opts": ["从而", "以至于", "况且", "否则"], "a": 0, "vi": "Chúng ta nên nghe nhiều nói nhiều, từ đó nâng cao trình độ tiếng Trung của mình.", "why": "Biện pháp (nghe nói nhiều) → kết quả tốt (nâng cao trình độ), sau chỗ trống là động từ 提高 → 从而."},
+      {"t": "choose", "q": "这个地方交通不方便，＿＿来旅游的人很少。", "opts": ["因而", "从而", "况且", "尽管"], "a": 0, "vi": "Nơi này giao thông không thuận tiện, vì thế rất ít người đến du lịch.", "why": "Sau chỗ trống là chủ ngữ mới (来旅游的人) → dùng 因而. 从而 phải đi liền với động từ, không đi với chủ ngữ mới."},
+      {"t": "choose", "q": "雨下得那么大，＿＿很多航班都被取消了。", "opts": ["以至于", "从而", "何况", "不如"], "a": 0, "vi": "Mưa to đến thế, đến nỗi nhiều chuyến bay bị hủy.", "why": "那么大 nhấn mạnh mức độ, kết quả là điều không mong muốn → 以至于."},
+      {"t": "choose", "q": "公司引进了新技术，＿＿大大降低了生产成本。", "opts": ["从而", "以至于", "何况", "尽管"], "a": 0, "vi": "Công ty đưa vào công nghệ mới, nhờ đó giảm đáng kể chi phí sản xuất.", "why": "Biện pháp (đưa công nghệ mới) đem lại kết quả tốt, sau là động từ 降低 → 从而."},
+      {"t": "order", "parts": ["他", "说话", "声音太小，", "以至于", "后面的人", "都没听清楚。"], "vi": "Anh ấy nói nhỏ quá, đến nỗi người ngồi phía sau đều không nghe rõ.", "why": "Vế trước có 太 (mức độ), 以至于 đứng đầu vế hậu quả."},
+      {"t": "order", "parts": ["她", "通过", "每天阅读", "扩大了词汇量，", "从而", "提高了写作能力。"], "vi": "Cô ấy nhờ đọc mỗi ngày mà mở rộng vốn từ, từ đó nâng cao khả năng viết.", "why": "通过 + cách làm đứng trước động từ chính; 从而 + động từ ở vế sau."},
+      {"t": "pos", "q": "这次比赛他{A}准备得{B}非常{C}充分，{D}取得了第一名。", "word": "从而", "a": 3, "vi": "Lần thi này anh ấy chuẩn bị rất kỹ, nhờ đó giành được giải nhất.", "why": "从而 đứng đầu vế kết quả, ngay trước động từ 取得."},
+      {"t": "pos", "q": "他{A}太相信{B}别人了，{C}被骗了{D}好几次。", "word": "以至于", "a": 2, "vi": "Anh ấy quá tin người, đến nỗi bị lừa mấy lần.", "why": "以至于 đứng đầu vế hậu quả, sau vế có 太 (mức độ)."},
+      {"t": "error", "opts": ["他太累了，以至于上课时睡着了。", "这里气候温和，因而吸引了很多游客。", "他认真总结了经验，从而避免了同样的错误。", "由于路上堵车，从而我们迟到了。"], "a": 3, "fix": "由于路上堵车，因而我们迟到了。", "vi": "Do đường bị tắc nên chúng tôi đến muộn.", "why": "Tắc đường không phải biện pháp chủ động, và sau chỗ đó là chủ ngữ mới 我们 → không dùng 从而, dùng 因而 (hoặc 所以)."},
+      {"t": "trans", "vi": "Anh ấy chơi game đến khuya, đến nỗi sáng hôm sau ngủ quên.", "parts": ["他", "玩游戏", "玩到很晚，", "以至于", "第二天早上", "睡过头了。"], "extra": ["从而", "睡头过了。"], "why": "“Đến nỗi” (hậu quả không mong muốn) = 以至于. 从而 chỉ dùng cho kết quả của biện pháp."},
+      {"t": "trans", "vi": "Thành phố này mở thêm nhiều tuyến xe buýt, nhờ đó giảm bớt áp lực giao thông.", "parts": ["这座城市", "增加了", "很多公交线路，", "从而", "缓解了", "交通压力。"], "extra": ["以至于", "交通压力缓解了。"], "why": "“Nhờ đó” = 从而, sau là động từ 缓解. Không viết 从而 + 交通压力缓解了 (chủ ngữ mới)."}
+    ]
+  },
+  {
+    "id": "e-fouze-buran",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Nếu không thì 否则 / 不然 / 要不然",
+    "pattern": "Điều nên làm，否则/不然/要不然 + (S) + (就/会) + hậu quả",
+    "explain": "否则, 不然, 要不然 đều là “nếu không thì”: vế trước nói việc cần làm (hay có 得, 必须, 应该, 最好, 快…), vế sau nói hậu quả nếu KHÔNG làm việc đó, nên thường là điều không hay. 否则 trang trọng hơn, 不然/要不然 dùng nhiều khi nói. Ba từ đều là liên từ, đứng đầu vế sau, trước chủ ngữ. Chú ý: chúng không mở đầu một câu điều kiện “nếu…” như 如果; tiếng Việt “nếu không thì” không dịch thành 如果不…就 khi vế trước đã nói rõ việc cần làm.",
+    "points": [
+      "否则/不然/要不然 đứng đầu vế sau, trước chủ ngữ: 不然你会迟到的.",
+      "Vế sau là hậu quả khi KHÔNG làm vế trước → thường là kết quả xấu.",
+      "Vế sau hay có 就, 会…的, 还.",
+      "Có thể dùng khi nói chuyện đã qua: 还好你提醒我，要不然我就忘了。",
+      "否则 thiên về văn viết; 不然/要不然 thiên về khẩu ngữ."
+    ],
+    "mistakes": [
+      {"wrong": "你要多穿点儿，如果不你会感冒。", "right": "你要多穿点儿，不然会感冒的。", "why": "Dịch sát “nếu không” thành 如果不 là sai; “nếu không thì” sau một lời khuyên là 不然/否则."},
+      {"wrong": "我们必须早点儿出发，否则能赶上火车。", "right": "我们必须早点儿出发，否则就赶不上火车了。", "why": "Vế sau 否则 là hậu quả khi KHÔNG làm vế trước (không đi sớm → lỡ tàu), không phải kết quả khi làm."}
+    ],
+    "examples": [
+      {"zh": "你最好带把伞，不然会被雨淋湿的。", "vi": "Tốt nhất bạn mang theo ô, nếu không sẽ bị ướt mưa đấy."},
+      {"zh": "我们得马上出发，否则就来不及了。", "vi": "Chúng ta phải xuất phát ngay, nếu không sẽ không kịp."},
+      {"zh": "还好你提醒我，要不然我就忘了。", "vi": "May mà bạn nhắc tôi, không thì tôi quên mất rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "快点儿走吧，＿＿就赶不上公共汽车了。", "opts": ["不然", "所以", "但是", "而且"], "a": 0, "vi": "Đi nhanh lên, nếu không sẽ lỡ xe buýt đấy.", "why": "Vế sau là hậu quả nếu không đi nhanh → 不然 (nếu không thì)."},
+      {"t": "choose", "q": "你必须按时吃药，＿＿病是不会好的。", "opts": ["否则", "因此", "而且", "虽然"], "a": 0, "vi": "Bạn phải uống thuốc đúng giờ, nếu không bệnh sẽ không khỏi đâu.", "why": "Vế trước có 必须 (việc phải làm), vế sau là hậu quả khi không làm → 否则."},
+      {"t": "choose", "q": "还好你提醒我，＿＿我就忘了带护照了。", "opts": ["要不然", "所以", "因为", "但是"], "a": 0, "vi": "May mà bạn nhắc tôi, không thì tôi đã quên mang hộ chiếu rồi.", "why": "要不然 dùng được cho chuyện đã qua: “nếu không có việc vừa nói thì đã…”. 所以 sai nghĩa vì nhắc nhở không làm tôi quên."},
+      {"t": "choose", "q": "我们得早点儿出发，否则＿＿。", "opts": ["就赶不上飞机了", "就能赶上飞机了", "一定会准时到", "可以早点儿到"], "a": 0, "vi": "Chúng ta phải xuất phát sớm, nếu không sẽ lỡ máy bay.", "why": "Sau 否则 là hậu quả khi KHÔNG làm vế trước (không đi sớm) → kết quả xấu: lỡ máy bay."},
+      {"t": "choose", "q": "＿＿你不想去，就别去了。", "opts": ["如果", "否则", "不然", "要不然"], "a": 0, "vi": "Nếu bạn không muốn đi thì đừng đi nữa.", "why": "Mở đầu câu điều kiện “nếu… thì…” phải dùng 如果…就. 否则/不然 chỉ đứng ở vế sau, sau khi đã nói việc cần làm."},
+      {"t": "order", "parts": ["你", "最好", "现在就", "出发，", "不然", "会迟到的。"], "alt": ["最好你现在就出发，不然会迟到的。"], "vi": "Tốt nhất bạn xuất phát ngay bây giờ, nếu không sẽ muộn đấy.", "why": "Vế trước là lời khuyên (最好…), 不然 đứng đầu vế hậu quả."},
+      {"t": "order", "parts": ["我们", "必须", "节约用水，", "否则", "将来会", "没有水喝。"], "vi": "Chúng ta phải tiết kiệm nước, nếu không sau này sẽ không có nước uống.", "why": "必须 + việc cần làm; 否则 đứng đầu vế sau, rồi mới đến thời gian 将来 và hậu quả."},
+      {"t": "pos", "q": "你{A}应该{B}早点儿睡觉，{C}明天{D}起不来。", "word": "否则", "a": 2, "vi": "Bạn nên ngủ sớm một chút, nếu không mai sẽ không dậy nổi.", "why": "否则 là liên từ, đứng đầu vế hậu quả, trước cả từ chỉ thời gian 明天."},
+      {"t": "pos", "q": "{A}这个周末{B}我得把报告写完，{C}老板{D}会生气的。", "word": "否则", "a": 2, "vi": "Cuối tuần này tôi phải viết xong báo cáo, nếu không sếp sẽ giận đấy.", "why": "否则 đứng đầu vế sau, trước chủ ngữ 老板; không đứng sau chủ ngữ như phó từ."},
+      {"t": "error", "opts": ["你快点儿吃，不然饭就凉了。", "我们打车去吧，否则会迟到的。", "你得好好复习，否则考试能考好。", "还好带了伞，要不然衣服就湿了。"], "a": 2, "fix": "你得好好复习，否则考试会考不好。", "vi": "Bạn phải ôn tập cho tốt, nếu không sẽ thi không tốt.", "why": "Vế sau 否则 là hậu quả khi không ôn tập → phải là kết quả xấu (考不好)."},
+      {"t": "trans", "vi": "Bạn phải nói thật với cô ấy, nếu không cô ấy sẽ càng giận hơn.", "parts": ["你", "得", "跟她", "说实话，", "不然", "她会更生气的。"], "extra": ["如果不", "所以"], "why": "“Nếu không” sau lời khuyên = 不然, không dịch sát thành 如果不."},
+      {"t": "trans", "vi": "May mà bạn gọi tôi dậy, nếu không thì tôi đã không kịp máy bay rồi.", "parts": ["还好", "你", "叫醒了我，", "要不然", "我就", "赶不上飞机了。"], "extra": ["所以", "就我"], "why": "要不然 dùng cho chuyện đã qua; 就 là phó từ, đứng sau chủ ngữ 我."}
+    ]
+  }
+]

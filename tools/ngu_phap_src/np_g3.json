@@ -1,0 +1,157 @@
+[
+  {
+    "id": "g-jianzhi",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "简直 (quả thực là, phóng đại)",
+    "pattern": "S + 简直 + (是) + N / 像…一样 · S + 简直 + 太 + Adj + 了 / Adj + 极了 · S + 简直 + 不敢 / 没法儿 / V不了 · V + 得 + 简直 + …",
+    "explain": "简直 nghĩa là 'quả thực là, đơn giản là, cứ như là', dùng để PHÓNG ĐẠI: người nói thấy mức độ cao đến mức gần như hoàn toàn (这儿简直是天堂). Phần sau 简直 phải là cách nói mạnh: 是 + danh từ, 像…一样, 太…了, …极了, 不敢相信, 受不了…; không dùng với 很 + tính từ bình thường. Khác với 几乎 (gần như, nói thật về số lượng: 几乎每个人都来了), 简直 mang cảm xúc, không dùng với con số khách quan. 简直 đứng sau chủ ngữ, trước vị ngữ, hoặc sau 得 trong bổ ngữ trình độ.",
+    "points": [
+      "简直 = quả thực là, cứ như là: phóng đại, mang cảm xúc.",
+      "Sau 简直 là cách nói mạnh: 是 N, 像…一样, 太…了, …极了, 不敢 / 没法儿….",
+      "Không nói 简直很 + Adj.",
+      "几乎 + số lượng (几乎每天, 几乎所有人): nói khách quan; 简直 không dùng như vậy.",
+      "V + 得 + 简直 + …: 累得简直走不动了."
+    ],
+    "mistakes": [
+      {"wrong": "这个地方简直很漂亮。", "right": "这个地方简直太漂亮了。", "why": "简直 là phóng đại nên phần sau phải là cách nói mạnh (太…了, …极了, 像…一样), không dùng 很 + tính từ."},
+      {"wrong": "我们班简直每个人都去过上海。", "right": "我们班几乎每个人都去过上海。", "why": "Nói khách quan về số lượng 'gần như tất cả' dùng 几乎; 简直 dùng để phóng đại cảm xúc."}
+    ],
+    "examples": [
+      {"zh": "他画的猫简直跟真的一样。", "vi": "Con mèo anh ấy vẽ cứ như thật vậy."},
+      {"zh": "这么难的题他三分钟就做完了，简直不敢相信。", "vi": "Bài khó như vậy mà ba phút anh ấy đã làm xong, quả thực không dám tin."},
+      {"zh": "今天热得简直受不了。", "vi": "Hôm nay nóng đến mức quả thực chịu không nổi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这儿的风景太美了，＿＿像一幅画一样。", "opts": ["简直", "几乎", "差点儿"], "a": 0, "vi": "Phong cảnh ở đây đẹp quá, quả thực như một bức tranh.", "why": "Phóng đại với 像…一样 → 简直. 几乎 nói khách quan về số lượng, mức độ; 差点儿 là 'suýt nữa'."},
+      {"t": "choose", "q": "我们班＿＿每个人都去过北京。", "opts": ["几乎", "简直", "差点儿"], "a": 0, "vi": "Lớp chúng tôi gần như ai cũng đã từng đến Bắc Kinh.", "why": "Nói khách quan về số lượng (每个人) → 几乎. 简直 dùng để phóng đại cảm xúc, không đi với con số khách quan."},
+      {"t": "choose", "q": "他做的菜＿＿好吃极了，我吃了三碗饭。", "opts": ["简直", "比较", "稍微"], "a": 0, "vi": "Món anh ấy nấu quả thực ngon tuyệt, tôi ăn liền ba bát cơm.", "why": "…极了 là cách nói cực mạnh, đi với 简直. 比较 (tương đối) và 稍微 (hơi) mâu thuẫn với 极了."},
+      {"t": "choose", "q": "这道题＿＿太难了，全班没有一个人会做。", "opts": ["简直", "几乎", "稍微"], "a": 0, "vi": "Bài này quả thực khó quá, cả lớp không ai biết làm.", "why": "太…了 kèm cảm xúc phóng đại → 简直太…了. 几乎 không đứng trước 太…了; 稍微 cần 一点儿 và nghĩa quá nhẹ."},
+      {"t": "choose", "q": "他汉语说得这么好，你＿＿听不出来他是外国人。", "opts": ["简直", "稍微", "比较"], "a": 0, "vi": "Anh ấy nói tiếng Trung giỏi thế, bạn quả thực không nghe ra anh ấy là người nước ngoài.", "why": "Phóng đại khả năng (V不出来) → 简直. 稍微, 比较 là phó từ mức độ cho tính từ, không đứng trước bổ ngữ khả năng phủ định."},
+      {"t": "order", "parts": ["这个消息", "简直", "让人", "不敢", "相信。"], "alt": ["这个消息让人简直不敢相信。"], "vi": "Tin này quả thực khiến người ta không dám tin.", "why": "简直 đứng trước vị ngữ 让人不敢相信, cũng có thể đứng ngay trước 不敢."},
+      {"t": "order", "parts": ["他", "高兴得", "简直", "像个", "孩子", "一样。"], "alt": ["他简直高兴得像个孩子一样。"], "vi": "Anh ấy vui đến mức cứ như một đứa trẻ.", "why": "V / Adj + 得 + 简直 + 像…一样; 简直 cũng có thể đứng trước cả cụm 高兴得…."},
+      {"t": "pos", "q": "{A}你{B}这么做{C}是在{D}浪费时间。", "word": "简直", "a": 2, "vi": "Bạn làm thế này quả thực là đang lãng phí thời gian.", "why": "简直 đứng sau chủ ngữ (你这么做), ngay trước vị ngữ 是在…."},
+      {"t": "pos", "q": "房间里乱得{A}没法儿{B}住{C}人{D}。", "word": "简直", "a": 0, "vi": "Trong phòng bừa bộn đến mức quả thực không ở được.", "why": "Trong bổ ngữ trình độ, 简直 đứng sau 得, trước phần phóng đại 没法儿住人."},
+      {"t": "error", "opts": ["我简直不敢相信自己的眼睛。", "这件衣服简直很漂亮。", "他跑得简直比汽车还快。", "今天热得简直受不了。"], "a": 1, "fix": "这件衣服简直太漂亮了。", "vi": "Bộ quần áo này quả thực đẹp quá.", "why": "简直 không đi với 很 + tính từ; cần cách nói mạnh như 太…了."},
+      {"t": "trans", "vi": "Mệt quá, tôi quả thực không đi nổi nữa.", "parts": ["我", "累得", "简直", "走不动了。"], "extra": ["很", "比较"], "why": "Adj + 得 + 简直 + bổ ngữ mạnh (走不动了). 很, 比较 không dùng để phóng đại như vậy."},
+      {"t": "trans", "vi": "Thành phố này quả thực là thiên đường của người mê ẩm thực.", "parts": ["这个城市", "简直", "是", "美食爱好者的", "天堂。"], "extra": ["比较", "差点儿"], "why": "简直是 + danh từ: so sánh phóng đại 'quả thực là…'."}
+    ]
+  },
+  {
+    "id": "g-huxiang-qinzi",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "互相 / 彼此 / 亲自 / 亲眼 / 亲手",
+    "pattern": "互相 + V (lẫn nhau, chỉ là phó từ) · 彼此 (đại từ: làm tân ngữ, định ngữ, cũng đứng trước V) · 亲自 + V (đích thân) · 亲眼 + 看见 / 看到 (tận mắt) · 亲手 + V (tự tay)",
+    "explain": "互相 và 彼此 đều là 'lẫn nhau', nhưng 互相 chỉ là phó từ, phải đứng TRƯỚC động từ (互相帮助); còn 彼此 là đại từ nên còn làm được tân ngữ và định ngữ (了解彼此, 彼此的关系). Tiếng Việt nói 'hiểu nhau', 'giúp nhau' (đặt 'nhau' sau động từ), nên người Việt hay nói sai 帮助互相. Ba từ có chữ 亲 nghĩa là 'tự mình': 亲自 = đích thân (người có vai trò quan trọng tự làm, không nhờ ai: 校长亲自来了); 亲眼 = tận mắt, chỉ đi với 看见 / 看到 / 见到; 亲手 = tự tay, đi với hành động bằng tay (做, 写, 种, 画).",
+    "points": [
+      "互相 + V: chỉ đứng trước động từ, không làm tân ngữ.",
+      "彼此: làm tân ngữ (了解彼此), định ngữ (彼此的), hoặc đứng trước động từ.",
+      "亲自: đích thân, tự mình làm (thay vì nhờ người khác).",
+      "亲眼 + 看见 / 看到; 亲手 + hành động bằng tay.",
+      "Các từ này đều đứng trước cụm giới từ và động từ: 亲自给我打电话."
+    ],
+    "mistakes": [
+      {"wrong": "我们应该帮助互相。", "right": "我们应该互相帮助。", "why": "Tiếng Việt nói 'giúp nhau', nhưng 互相 là phó từ, phải đứng trước động từ. Muốn đặt sau động từ thì dùng 彼此 (帮助彼此)."},
+      {"wrong": "这是我亲眼做的蛋糕。", "right": "这是我亲手做的蛋糕。", "why": "亲眼 chỉ đi với 'nhìn' (看见, 看到); việc làm bằng tay dùng 亲手."}
+    ],
+    "examples": [
+      {"zh": "同事之间要互相理解。", "vi": "Giữa đồng nghiệp với nhau cần thông cảm lẫn nhau."},
+      {"zh": "他们俩认识很多年了，非常信任彼此。", "vi": "Hai người họ quen nhau nhiều năm rồi, rất tin tưởng nhau."},
+      {"zh": "这件事市长亲自过问了。", "vi": "Việc này thị trưởng đã đích thân hỏi đến."},
+      {"zh": "我亲眼看见他把钱包放进了包里。", "vi": "Tôi tận mắt thấy anh ấy bỏ ví vào túi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "同学之间应该＿＿帮助。", "opts": ["互相", "亲自", "亲手"], "a": 0, "vi": "Bạn học với nhau nên giúp đỡ lẫn nhau.", "why": "'Lẫn nhau' + động từ → 互相帮助. 亲自, 亲手 là 'tự mình, tự tay', không có nghĩa qua lại."},
+      {"t": "choose", "q": "我们认识十年了，非常了解＿＿。", "opts": ["彼此", "互相", "亲自"], "a": 0, "vi": "Chúng tôi quen nhau mười năm rồi, rất hiểu nhau.", "why": "Vị trí tân ngữ sau động từ 了解 → chỉ đại từ 彼此 đứng được. 互相 là phó từ, phải đứng trước động từ."},
+      {"t": "choose", "q": "这件事很重要，经理决定＿＿去一趟。", "opts": ["亲自", "亲眼", "亲手"], "a": 0, "vi": "Việc này rất quan trọng, giám đốc quyết định đích thân đi một chuyến.", "why": "Người quan trọng tự mình làm (không nhờ ai) → 亲自. 亲眼 chỉ đi với 'nhìn'; 亲手 với hành động bằng tay."},
+      {"t": "choose", "q": "要不是我＿＿看见，我真不敢相信。", "opts": ["亲眼", "亲手", "互相"], "a": 0, "vi": "Nếu không phải tôi tận mắt nhìn thấy thì tôi thật không dám tin.", "why": "Đi với 看见 → 亲眼 (tận mắt)."},
+      {"t": "choose", "q": "这个蛋糕是我＿＿做的，你尝尝。", "opts": ["亲手", "亲眼", "彼此"], "a": 0, "vi": "Cái bánh này là tôi tự tay làm, bạn nếm thử đi.", "why": "Hành động bằng tay (做蛋糕) → 亲手. 亲眼 chỉ dùng với 'nhìn'; 彼此 là 'lẫn nhau'."},
+      {"t": "order", "parts": ["这件事", "我", "是", "亲眼", "看到的。"], "alt": ["这件事是我亲眼看到的。"], "vi": "Chuyện này là tôi tận mắt nhìn thấy.", "why": "Cấu trúc 是…的 nhấn mạnh; 亲眼 đứng ngay trước 看到."},
+      {"t": "order", "parts": ["我们", "应该", "互相", "学习，", "共同进步。"], "vi": "Chúng ta nên học hỏi lẫn nhau, cùng tiến bộ.", "why": "互相 đứng sau động từ năng nguyện 应该, ngay trước động từ 学习."},
+      {"t": "pos", "q": "{A}校长{B}昨天{C}给我们{D}打了电话。", "word": "亲自", "a": 2, "vi": "Hôm qua hiệu trưởng đích thân gọi điện cho chúng tôi.", "why": "亲自 đứng sau trạng ngữ thời gian 昨天, trước cụm giới từ 给我们."},
+      {"t": "pos", "q": "这些{A}花{B}都是{C}奶奶{D}种的。", "word": "亲手", "a": 3, "vi": "Những bông hoa này đều do bà tự tay trồng.", "why": "亲手 đứng sau người làm (奶奶), ngay trước động từ 种."},
+      {"t": "error", "opts": ["朋友之间应该互相信任。", "他们俩很关心互相。", "总经理亲自来机场接我们。", "这是我亲手画的画。"], "a": 1, "fix": "他们俩很关心彼此。", "vi": "Hai người họ rất quan tâm đến nhau.", "why": "互相 không làm tân ngữ; sau động từ phải dùng 彼此 (hoặc nói 他们俩互相关心)."},
+      {"t": "trans", "vi": "Tôi tận mắt nhìn thấy anh ấy đi vào.", "parts": ["我", "亲眼", "看见", "他", "走进去了。"], "extra": ["亲手", "亲自"], "why": "'Tận mắt' + nhìn thấy → 亲眼看见."},
+      {"t": "trans", "vi": "Hai người họ đều rất hiểu nhau.", "parts": ["他们俩", "对彼此", "都", "很了解。"], "extra": ["对互相", "亲自"], "why": "彼此 là đại từ nên đứng sau giới từ 对 được; 互相 là phó từ, không đứng sau giới từ."}
+    ]
+  },
+  {
+    "id": "g-jianjian-zhujian",
+    "level": 4,
+    "cat": "Phó từ",
+    "title": "渐渐 / 逐渐 / 慢慢 (biến đổi dần)",
+    "pattern": "S + 渐渐 / 逐渐 + V / Adj + 起来 / 了 · 渐渐地，S + … · (你) + 慢慢 + V (làm chậm rãi, câu cầu khiến) · V + 得 + 越来越 + Adj",
+    "explain": "渐渐 và 逐渐 đều là 'dần dần': sự vật tự biến đổi từng chút theo thời gian, câu thường có kết quả thay đổi (变, 起来, 了, 习惯). 逐渐 trang trọng hơn, hay đi với từ hai chữ (逐渐提高, 逐渐增加); 渐渐地 có thể đứng đầu câu. 慢慢 cũng nói được về sự thay đổi dần, nhưng nghĩa gốc là 'chậm rãi' và là từ duy nhất trong ba từ dùng được trong lời khuyên, câu cầu khiến (你慢慢吃, 慢慢说). Cả ba đều đứng trước động từ; nếu muốn đặt sau 得 thì dùng 越来越 (雨下得越来越大).",
+    "points": [
+      "渐渐 / 逐渐 + biến đổi (变, 起来, 了): dần dần.",
+      "逐渐 trang trọng, hay + từ hai chữ; 渐渐地 có thể đứng đầu câu.",
+      "Cầu khiến, khuyên làm chậm: chỉ dùng 慢慢 (你慢慢说).",
+      "Phó từ đứng trước giới từ, động từ: 逐渐对…产生兴趣.",
+      "Sau 得 không dùng 渐渐; dùng 越来越: 下得越来越大."
+    ],
+    "mistakes": [
+      {"wrong": "别着急，你渐渐吃。", "right": "别着急，你慢慢吃。", "why": "渐渐 / 逐渐 nói về sự biến đổi tự nhiên, không dùng trong lời khuyên, câu cầu khiến; 'ăn từ từ' dùng 慢慢."},
+      {"wrong": "雨下得渐渐大了。", "right": "雨渐渐下大了。", "why": "渐渐 là phó từ, phải đứng trước động từ; muốn dùng bổ ngữ sau 得 thì nói 雨下得越来越大了."}
+    ],
+    "examples": [
+      {"zh": "到了晚上，风渐渐小了。", "vi": "Đến tối, gió nhỏ dần."},
+      {"zh": "来这儿的游客逐渐增加了。", "vi": "Du khách đến đây tăng dần."},
+      {"zh": "渐渐地，我们成了好朋友。", "vi": "Dần dần, chúng tôi trở thành bạn tốt."},
+      {"zh": "你慢慢想，想好了再告诉我。", "vi": "Bạn cứ từ từ nghĩ, nghĩ kỹ rồi hãy nói với tôi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "别着急，你＿＿说，我听着呢。", "opts": ["慢慢", "渐渐", "逐渐"], "a": 0, "vi": "Đừng vội, bạn cứ từ từ nói, tôi đang nghe đây.", "why": "Lời khuyên, câu cầu khiến → chỉ dùng 慢慢. 渐渐, 逐渐 nói về sự biến đổi tự nhiên, không dùng để bảo ai làm gì."},
+      {"t": "choose", "q": "天气一天比一天冷，树叶也＿＿变黄了。", "opts": ["渐渐", "突然", "马上"], "a": 0, "vi": "Thời tiết mỗi ngày một lạnh hơn, lá cây cũng dần dần chuyển vàng.", "why": "一天比一天 cho thấy biến đổi từ từ → 渐渐. 突然 là bất ngờ; 马上 là 'ngay lập tức'."},
+      {"t": "choose", "q": "随着经济的发展，人们的生活水平＿＿提高了。", "opts": ["逐渐", "突然", "马上"], "a": 0, "vi": "Cùng với sự phát triển kinh tế, mức sống của người dân dần được nâng cao.", "why": "Biến đổi từng bước theo thời gian (随着…) → 逐渐, hợp với văn phong trang trọng và từ hai chữ 提高."},
+      {"t": "choose", "q": "雨下得＿＿大了，我们找个地方躲一躲吧。", "opts": ["越来越", "渐渐", "慢慢"], "a": 0, "vi": "Mưa càng lúc càng to, chúng ta tìm chỗ trú một lát đi.", "why": "Sau 得 (bổ ngữ trình độ) dùng 越来越 + Adj. 渐渐, 慢慢 là phó từ, phải đứng trước động từ (雨渐渐下大了)."},
+      {"t": "choose", "q": "＿＿地，天黑了，路边的灯都亮了起来。", "opts": ["渐渐", "马上", "立刻"], "a": 0, "vi": "Dần dần trời tối, đèn bên đường đều sáng lên.", "why": "渐渐地 có thể đứng đầu câu, có dấu phẩy, chỉ sự biến đổi từ từ. 马上, 立刻 không thêm 地 đứng đầu câu như vậy."},
+      {"t": "order", "parts": ["出院以后，", "他的身体", "逐渐", "好起来了。"], "vi": "Sau khi xuất viện, sức khỏe của anh ấy dần dần tốt lên.", "why": "逐渐 đứng sau chủ ngữ 他的身体, trước cụm biến đổi 好起来了."},
+      {"t": "order", "parts": ["渐渐地，", "我", "习惯了", "这里的", "生活。"], "vi": "Dần dần, tôi đã quen với cuộc sống ở đây.", "why": "渐渐地 + dấu phẩy đứng đầu câu; vế sau có kết quả thay đổi 习惯了."},
+      {"t": "pos", "q": "来中国以后，我{A}对{B}中国文化{C}产生了{D}兴趣。", "word": "逐渐", "a": 0, "vi": "Sau khi đến Trung Quốc, tôi dần dần nảy sinh hứng thú với văn hóa Trung Quốc.", "why": "Phó từ 逐渐 đứng sau chủ ngữ, trước cụm giới từ 对…; không đặt giữa giới từ và tân ngữ."},
+      {"t": "pos", "q": "你{A}别急，{B}饭要{C}吃，{D}对胃好。", "word": "慢慢", "a": 2, "vi": "Bạn đừng vội, cơm phải ăn từ từ mới tốt cho dạ dày.", "why": "慢慢 (chậm rãi) đứng sau động từ năng nguyện 要, ngay trước động từ 吃."},
+      {"t": "error", "opts": ["天渐渐黑了。", "你渐渐吃，还有很多呢。", "他的病逐渐好了起来。", "慢慢地，大家都习惯了。"], "a": 1, "fix": "你慢慢吃，还有很多呢。", "vi": "Bạn ăn từ từ thôi, vẫn còn nhiều lắm.", "why": "Câu cầu khiến 'ăn từ từ' dùng 慢慢; 渐渐 chỉ sự biến đổi tự nhiên."},
+      {"t": "trans", "vi": "Mưa dần dần tạnh, mặt trời ló ra.", "parts": ["雨", "渐渐", "停了，", "太阳", "出来了。"], "extra": ["越来越", "马上"], "why": "Biến đổi từ từ → 渐渐 + V + 了, đứng sau chủ ngữ 雨."},
+      {"t": "trans", "vi": "Bạn ăn từ từ thôi, đừng vội.", "parts": ["你", "慢慢", "吃，", "别着急。"], "extra": ["渐渐", "逐渐"], "why": "Lời khuyên làm chậm rãi → 慢慢 + V; 渐渐 / 逐渐 không dùng trong câu cầu khiến."}
+    ]
+  },
+  {
+    "id": "g-zaisan-chongxin",
+    "level": 5,
+    "cat": "Phó từ",
+    "title": "再三 / 一再 / 反复 / 重新",
+    "pattern": "再三 + V / V + 再三 (nhiều lần, có chủ ý: 考虑再三) · 一再 + V (hết lần này đến lần khác) · 反复 + V / 反反复复 (lặp đi lặp lại) · 重新 + V (làm lại từ đầu, lần nữa theo cách mới)",
+    "explain": "Ba từ đầu đều chỉ 'nhiều lần' nhưng khác nhau. 再三 dùng cho hành động có chủ ý như nói, dặn, cảm ơn, suy nghĩ (再三感谢, 再三考虑); 再三 là từ duy nhất đứng được SAU động từ (考虑再三). 一再 = 'hết lần này đến lần khác', chỉ đứng trước động từ, hay dùng cho việc đã xảy ra, nhiều khi là chuyện không vừa ý (一再迟到). 反复 = 'lặp đi lặp lại' như khi luyện tập, đọc, nghe (反复练习), có thể lặp thành 反反复复. 重新 nghĩa khác hẳn: làm LẠI TỪ ĐẦU vì lần trước sai hoặc không dùng được (写错了，重新写).",
+    "points": [
+      "再三: nói / nghĩ / cảm ơn nhiều lần; đứng trước hoặc SAU động từ (考虑再三).",
+      "一再: hết lần này đến lần khác, chỉ đứng trước động từ; hay dùng cho chuyện không vừa ý.",
+      "反复 / 反反复复: lặp đi lặp lại (luyện, đọc, nghe, sửa).",
+      "重新: làm lại từ đầu (写错了，重新写).",
+      "重新 đứng sau động từ năng nguyện: 得重新做, 要重新考虑."
+    ],
+    "mistakes": [
+      {"wrong": "他考虑一再，终于同意了。", "right": "他考虑再三，终于同意了。", "why": "Chỉ 再三 đứng được sau động từ (考虑再三); 一再 chỉ đứng trước động từ."},
+      {"wrong": "作业写错了，我反复写了一遍。", "right": "作业写错了，我重新写了一遍。", "why": "Làm lại từ đầu vì sai → 重新. 反复 là lặp đi lặp lại nhiều lần, mâu thuẫn với 一遍."}
+    ],
+    "examples": [
+      {"zh": "妈妈再三告诉我出门要注意安全。", "vi": "Mẹ dặn đi dặn lại tôi ra ngoài phải chú ý an toàn."},
+      {"zh": "他一再保证下次不会再犯同样的错误。", "vi": "Anh ấy hết lần này đến lần khác cam đoan lần sau sẽ không mắc lỗi tương tự."},
+      {"zh": "这段录音我反复听了五遍。", "vi": "Đoạn ghi âm này tôi nghe đi nghe lại năm lần."},
+      {"zh": "我们换个方法，重新试一次吧。", "vi": "Chúng ta đổi cách khác, thử lại lần nữa xem."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这封信写错了好几个字，我得＿＿写一封。", "opts": ["重新", "反复", "一再"], "a": 0, "vi": "Bức thư này viết sai mấy chữ, tôi phải viết lại một bức.", "why": "Sai nên làm lại từ đầu → 重新. 反复 (lặp đi lặp lại) và 一再 (hết lần này đến lần khác) không hợp với 一封."},
+      {"t": "choose", "q": "这件事他考虑＿＿，最后还是决定辞职。", "opts": ["再三", "一再", "重新"], "a": 0, "vi": "Việc này anh ấy cân nhắc đi cân nhắc lại, cuối cùng vẫn quyết định nghỉ việc.", "why": "Đứng SAU động từ (考虑＿＿) chỉ có thể là 再三. 一再, 重新 đều phải đứng trước động từ."},
+      {"t": "choose", "q": "他上班＿＿迟到，经理终于生气了。", "opts": ["一再", "再三", "重新"], "a": 0, "vi": "Anh ấy đi làm muộn hết lần này đến lần khác, giám đốc cuối cùng đã nổi giận.", "why": "Chuyện không vừa ý lặp lại nhiều lần → 一再. 再三 dùng cho hành động có chủ ý (dặn, cảm ơn, suy nghĩ), không nói 再三迟到."},
+      {"t": "choose", "q": "这几个句子很重要，你要＿＿练习，直到说得很流利。", "opts": ["反复", "重新", "一再"], "a": 0, "vi": "Mấy câu này rất quan trọng, bạn phải luyện đi luyện lại cho đến khi nói thật trôi chảy.", "why": "Luyện tập lặp đi lặp lại → 反复练习. 重新 là làm lại từ đầu; 一再 không dùng cho việc luyện tập có chủ đích."},
+      {"t": "choose", "q": "他把这封信＿＿看了好几遍。", "opts": ["反反复复", "重新", "一再"], "a": 0, "vi": "Anh ấy đọc đi đọc lại bức thư này mấy lần.", "why": "Chỉ 反复 lặp thành 反反复复 để nhấn mạnh 'đi đi lại lại'. 重新 là làm lại từ đầu, không hợp với 好几遍."},
+      {"t": "order", "parts": ["老师", "再三", "提醒", "我们", "别忘了带护照。"], "vi": "Thầy giáo nhắc đi nhắc lại chúng tôi đừng quên mang hộ chiếu.", "why": "再三 đứng sau chủ ngữ, trước động từ nói năng 提醒."},
+      {"t": "order", "parts": ["这个计划", "有问题，", "我们", "得", "重新", "考虑。"], "vi": "Kế hoạch này có vấn đề, chúng ta phải xem xét lại.", "why": "重新 đứng sau động từ năng nguyện 得, ngay trước động từ 考虑."},
+      {"t": "pos", "q": "{A}这个问题{B}老师{C}强调过，{D}你怎么又忘了？", "word": "一再", "a": 2, "vi": "Vấn đề này thầy giáo đã nhấn mạnh hết lần này đến lần khác, sao bạn lại quên?", "why": "一再 đứng sau chủ ngữ 老师, ngay trước động từ 强调; không đứng sau động từ."},
+      {"t": "pos", "q": "实验失败了，{A}我们{B}得{C}做{D}一次。", "word": "重新", "a": 2, "vi": "Thí nghiệm thất bại rồi, chúng ta phải làm lại một lần.", "why": "重新 đứng sau động từ năng nguyện 得, ngay trước động từ 做."},
+      {"t": "error", "opts": ["写错了，你重新写一遍吧。", "他考虑一再，终于同意了。", "这个动作要反复练习。", "妈妈再三告诉我要注意安全。"], "a": 1, "fix": "他考虑再三，终于同意了。", "vi": "Anh ấy cân nhắc đi cân nhắc lại, cuối cùng đã đồng ý.", "why": "Chỉ 再三 đứng được sau động từ; 一再 luôn đứng trước động từ."},
+      {"t": "trans", "vi": "Bài hát này tôi đã nghe đi nghe lại rất nhiều lần.", "parts": ["这首歌", "我", "反复", "听了", "很多遍。"], "extra": ["重新", "再三"], "why": "'Nghe đi nghe lại' → 反复 + V. 重新 là làm lại từ đầu; 再三 dùng cho nói, dặn, nghĩ."},
+      {"t": "trans", "vi": "Câu này sai rồi, bạn làm lại một lần đi.", "parts": ["这道题", "错了，", "你", "重新", "做一遍吧。"], "extra": ["反复", "一再"], "why": "Sai nên làm lại từ đầu → 重新 + V + 一遍."}
+    ]
+  }
+]

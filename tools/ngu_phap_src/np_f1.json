@@ -1,0 +1,159 @@
+[
+  {
+    "id": "f-neng-hui-keyi",
+    "level": 3,
+    "cat": "Động từ năng nguyện",
+    "title": "Phân biệt 能 / 会 / 可以",
+    "pattern": "会 + V: biết (kỹ năng học được) · 会 + V: sẽ, có khả năng xảy ra (dự đoán) · 能 + V: làm được (năng lực đạt mức nào đó, hoặc điều kiện cho phép) · 可以 + V: được phép",
+    "explain": "Tiếng Việt chỉ có \"biết / có thể / được\", nhưng tiếng Trung chia rõ ba từ. 会 là biết làm một việc nhờ học mà có (会游泳, 会说汉语), và còn dùng để dự đoán \"sẽ\" (明天会下雨). 能 là có năng lực hoặc có điều kiện để làm: nói được đến mức nào (一分钟能打一百个字), hoặc hoàn cảnh cho phép hay không (我感冒了，不能游泳). 可以 chủ yếu là được phép (这儿可以拍照吗？). Phủ định của \"được phép\" thường dùng 不能 hoặc 不可以; \"chưa học nên không biết\" thì phải dùng 不会.",
+    "points": [
+      "Kỹ năng học được (bơi, lái xe, nói tiếng…) → 会; phủ định 不会.",
+      "Đạt mức độ, số lượng cụ thể (游一千米, 吃三碗) → 能, không dùng 会.",
+      "Hoàn cảnh không cho phép (ốm, bận, uống rượu) → 不能.",
+      "Xin phép → 可以…吗？ / 能…吗？; trả lời từ chối thường là 不行 / 不可以.",
+      "Dự đoán việc tương lai → 会 (明天会下雨), không dùng 可以."
+    ],
+    "mistakes": [
+      {"wrong": "我会游一千米。", "right": "我能游一千米。", "why": "Nói khả năng đạt đến một con số cụ thể thì dùng 能; 会 chỉ là biết hay không biết bơi."},
+      {"wrong": "老师，我会走了吗？", "right": "老师，我可以走了吗？", "why": "Xin phép thì dùng 可以 (hoặc 能); 会 không có nghĩa \"được phép\"."},
+      {"wrong": "明天可以下雨。", "right": "明天会下雨。", "why": "Dự đoán thời tiết, việc sẽ xảy ra → 会. 可以 là được phép, không dùng để đoán."}
+    ],
+    "examples": [
+      {"zh": "我会说汉语，也会说一点儿英语。", "vi": "Tôi biết nói tiếng Trung, cũng biết nói chút tiếng Anh."},
+      {"zh": "他一顿能吃三碗米饭。", "vi": "Một bữa anh ấy ăn được ba bát cơm."},
+      {"zh": "请问，这儿可以拍照吗？", "vi": "Xin hỏi, ở đây được chụp ảnh không?"},
+      {"zh": "别担心，他一定会来的。", "vi": "Đừng lo, anh ấy nhất định sẽ đến."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "他在美国长大，所以不＿＿写汉字。", "opts": ["会", "可以", "要"], "a": 0, "vi": "Anh ấy lớn lên ở Mỹ nên không biết viết chữ Hán.", "why": "Viết chữ Hán là kỹ năng phải học; chưa học nên \"không biết\" → 不会. 不可以 là \"không được phép\", 不要 là \"đừng\"."},
+      {"t": "choose", "q": "天阴了，晚上＿＿下雨，你带把伞吧。", "opts": ["会", "可以", "敢"], "a": 0, "vi": "Trời âm u rồi, tối nay sẽ mưa đấy, bạn mang ô đi.", "why": "Dự đoán việc sắp xảy ra → 会. 可以 là được phép, 敢 là dám, đều không hợp với trời mưa."},
+      {"t": "choose", "q": "—老师，我＿＿进来吗？—请进。", "opts": ["可以", "会", "愿意"], "a": 0, "vi": "– Thưa thầy, em vào được không ạ? – Mời vào.", "why": "Xin phép → 可以…吗？. 会 là biết hoặc sẽ; 愿意 là sẵn lòng, không dùng để xin phép."},
+      {"t": "choose", "q": "我＿＿游泳，可是今天感冒了，不＿＿游。", "opts": ["会…能", "能…会", "可以…会", "会…会"], "a": 0, "vi": "Tôi biết bơi, nhưng hôm nay bị cảm nên không bơi được.", "why": "Vế đầu là kỹ năng đã học → 会; vế sau là hoàn cảnh (bị cảm) không cho phép → 不能. 不会游 nghĩa là không biết bơi, mâu thuẫn với vế đầu."},
+      {"t": "choose", "q": "他游泳游得很好，一次＿＿游两千米。", "opts": ["能", "会", "懂"], "a": 0, "vi": "Anh ấy bơi rất giỏi, một lần bơi được hai nghìn mét.", "why": "Đạt đến mức cụ thể (两千米) → 能. 会 chỉ nói biết bơi hay không, không đi với con số."},
+      {"t": "order", "parts": ["你", "明天", "能", "来", "参加我的生日晚会吗？"], "alt": ["明天你能来参加我的生日晚会吗？"], "vi": "Ngày mai bạn đến dự tiệc sinh nhật của tôi được không?", "why": "Hỏi người khác có điều kiện đến hay không → 能. Thời gian 明天 đứng trước hoặc sau chủ ngữ đều được, nhưng luôn trước 能."},
+      {"t": "order", "parts": ["我弟弟", "才五岁", "就", "会", "游泳了。"], "vi": "Em trai tôi mới năm tuổi đã biết bơi rồi.", "why": "Mới học được một kỹ năng → 会 + động từ; 了 cuối câu báo sự thay đổi (trước không biết, giờ biết)."},
+      {"t": "pos", "q": "{A}你{B}帮我{C}拿一下{D}那本书吗？", "word": "能", "a": 1, "vi": "Bạn lấy giúp tôi cuốn sách kia được không?", "why": "Động từ năng nguyện đứng sau chủ ngữ và trước cả cụm động từ (帮我拿…): 你能帮我拿一下…"},
+      {"t": "pos", "q": "{A}我{B}已经{C}用汉语{D}打电话了。", "word": "能", "a": 2, "vi": "Tôi đã có thể gọi điện bằng tiếng Trung rồi.", "why": "Phó từ 已经 đứng trước 能, còn 能 đứng trước cụm giới từ 用汉语. Không đặt 能 sau cụm giới từ như tiếng Việt \"dùng tiếng Trung có thể gọi\"."},
+      {"t": "error", "opts": ["我会开车，可是今天喝了酒，不能开。", "明天会下雪吗？", "这儿可以停车吗？", "他一分钟会打一百个字。"], "a": 3, "fix": "他一分钟能打一百个字。", "vi": "Một phút anh ấy gõ được một trăm chữ.", "why": "Năng lực đạt đến con số cụ thể → 能, không dùng 会."},
+      {"t": "error", "opts": ["写完作业以后，妈妈说我会看电视了。", "我学了半年，现在会说一点儿汉语了。", "他一顿能喝三碗汤。", "这儿不能抽烟。"], "a": 0, "fix": "写完作业以后，妈妈说我可以看电视了。", "vi": "Làm xong bài tập, mẹ nói tôi được xem ti vi rồi.", "why": "Mẹ cho phép → 可以. 会 là biết (kỹ năng) hoặc sẽ, không mang nghĩa được phép."},
+      {"t": "trans", "vi": "Ở đây không được chụp ảnh, nhưng bên ngoài thì được.", "parts": ["这儿", "不能", "拍照，", "可是", "外边", "可以。"], "extra": ["不会", "会。"], "why": "Không được phép → 不能 (hoặc 不可以); được phép → 可以, có thể đứng một mình cuối câu. 会/不会 không mang nghĩa cho phép."}
+    ]
+  },
+  {
+    "id": "f-yao-xiang-yuanyi-dasuan",
+    "level": 3,
+    "cat": "Động từ năng nguyện",
+    "title": "Phân biệt 要 / 想 / 愿意 / 打算",
+    "pattern": "想 + V: muốn (mong muốn, có thể thêm 很/非常) · 要 + V: muốn (ý chí mạnh), phải, sắp · 要 + danh từ: muốn có · 想 + danh từ/người: nhớ · 愿意 + V: sẵn lòng, bằng lòng · 打算 + V: dự định; 打算 còn là danh từ (kế hoạch)",
+    "explain": "Cả 想 và 要 đều dịch là \"muốn\", nhưng 想 nhẹ hơn (mong, nghĩ đến) và đi được với 很/非常 (很想去), còn 要 là ý muốn dứt khoát và KHÔNG đi với 很. 要 còn nghĩa là \"phải, cần\" và \"sắp\". 要 + danh từ là muốn có thứ đó (我要一杯咖啡), còn 想 + danh từ/người thường là \"nhớ\" (想家, 想妈妈). 不要 nghĩa là \"đừng\"; muốn nói \"không muốn\" thì dùng 不想. 愿意 là sẵn lòng, đồng ý làm (thường là việc người khác đề nghị). 打算 là dự định, có kế hoạch; nó còn làm danh từ được (你有什么打算？).",
+    "points": [
+      "很想 / 非常想 được; không nói 很要 / 很打算.",
+      "Không muốn → 不想; 不要 = đừng (khuyên, cấm).",
+      "要 + danh từ = muốn có (gọi món, mua đồ); 想 + danh từ = nhớ.",
+      "愿意 = sẵn lòng, đồng ý; 打算 = dự định, có thể làm danh từ."
+    ],
+    "mistakes": [
+      {"wrong": "我很要去北京看看。", "right": "我很想去北京看看。", "why": "要 (muốn) không đi với 很; muốn nhấn mạnh mức độ thì dùng 很想."},
+      {"wrong": "服务员，我想一碗面条。", "right": "服务员，我要一碗面条。", "why": "Gọi món, muốn có một thứ → 要 + danh từ. 想 + danh từ là \"nhớ\"."},
+      {"wrong": "你毕业以后有什么想？", "right": "你毕业以后有什么打算？", "why": "\"Dự định, kế hoạch\" làm danh từ chỉ có 打算; 想 không làm danh từ."}
+    ],
+    "examples": [
+      {"zh": "我非常想去看看大海。", "vi": "Tôi rất muốn đi ngắm biển."},
+      {"zh": "我要一张去上海的票。", "vi": "Tôi muốn mua một vé đi Thượng Hải."},
+      {"zh": "他很愿意帮助别人。", "vi": "Anh ấy rất sẵn lòng giúp đỡ người khác."},
+      {"zh": "你打算什么时候结婚？", "vi": "Bạn định bao giờ kết hôn?"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我很＿＿去中国看看长城。", "opts": ["想", "要", "打算", "会"], "a": 0, "vi": "Tôi rất muốn đi Trung Quốc ngắm Vạn Lý Trường Thành.", "why": "Có 很 đứng trước → chỉ dùng 想. 要 và 打算 không đi với 很; 很会 là \"giỏi (làm gì)\", không hợp nghĩa."},
+      {"t": "choose", "q": "你毕业以后有什么＿＿？", "opts": ["打算", "想", "要", "愿意"], "a": 0, "vi": "Sau khi tốt nghiệp bạn có dự định gì?", "why": "Sau 什么 cần một danh từ; trong bốn từ chỉ 打算 làm danh từ được (kế hoạch, dự định)."},
+      {"t": "choose", "q": "你感冒了，＿＿喝冰水。", "opts": ["不要", "不想", "不愿意", "不打算"], "a": 0, "vi": "Bạn bị cảm rồi, đừng uống nước đá.", "why": "Khuyên người nghe \"đừng\" → 不要. 不想/不愿意/不打算 nói về ý muốn của chính người đó, không dùng để khuyên."},
+      {"t": "choose", "q": "服务员，我＿＿两碗米饭和一碗汤。", "opts": ["要", "想", "打算", "愿意"], "a": 0, "vi": "Phục vụ ơi, cho tôi hai bát cơm và một bát canh.", "why": "Gọi món, muốn có thứ gì → 要 + danh từ. 想 + danh từ nghĩa là nhớ; 打算/愿意 phải đi với động từ."},
+      {"t": "choose", "q": "来中国以后，我常常＿＿妈妈做的菜。", "opts": ["想", "要", "愿意", "打算"], "a": 0, "vi": "Từ khi sang Trung Quốc, tôi hay nhớ món mẹ nấu.", "why": "想 + danh từ = nhớ (想家, 想妈妈做的菜). 要 + danh từ là muốn có ngay, không hợp với 常常 và ngữ cảnh xa nhà."},
+      {"t": "order", "parts": ["我", "打算", "暑假", "去云南", "旅行。"], "alt": ["暑假我打算去云南旅行。", "我暑假打算去云南旅行。"], "vi": "Tôi định nghỉ hè đi du lịch Vân Nam.", "why": "打算 + việc định làm. Thời gian 暑假 có thể đứng đầu câu, sau chủ ngữ, hoặc sau 打算."},
+      {"t": "order", "parts": ["他", "不愿意", "把这件事", "告诉", "别人。"], "vi": "Anh ấy không muốn kể chuyện này cho người khác.", "why": "不愿意 đứng trước cả cụm 把… + động từ; động từ năng nguyện luôn đứng trước 把."},
+      {"t": "pos", "q": "{A}我{B}非常{C}去{D}看看大熊猫。", "word": "想", "a": 2, "vi": "Tôi rất muốn đi xem gấu trúc.", "why": "Phó từ mức độ 非常 đứng trước 想, và 想 đứng trước động từ chính 去."},
+      {"t": "pos", "q": "{A}周末{B}你{C}去哪儿{D}玩？", "word": "打算", "a": 2, "vi": "Cuối tuần bạn định đi đâu chơi?", "why": "打算 đứng sau chủ ngữ 你, trước cụm động từ 去哪儿玩. Không đặt trước chủ ngữ."},
+      {"t": "error", "opts": ["我很想家。", "服务员，我想一杯咖啡。", "他不愿意跟我们一起去。", "你打算什么时候回国？"], "a": 1, "fix": "服务员，我要一杯咖啡。", "vi": "Phục vụ ơi, cho tôi một cốc cà phê.", "why": "Gọi đồ → 要 + danh từ. 想 + danh từ là nhớ (我很想家 = tôi rất nhớ nhà, câu này đúng)."},
+      {"t": "error", "opts": ["我很要去中国留学。", "我今年打算参加汉语考试。", "她愿意帮我们照顾小狗。", "明天我要去银行办事。"], "a": 0, "fix": "我很想去中国留学。", "vi": "Tôi rất muốn đi Trung Quốc du học.", "why": "要 không đi với 很; \"rất muốn\" = 很想."},
+      {"t": "trans", "vi": "Bạn có sẵn lòng giúp tôi chuyển nhà không?", "parts": ["你", "愿意", "帮我", "搬家", "吗？"], "extra": ["打算", "很要"], "why": "Hỏi người khác có sẵn lòng làm giúp không → 愿意. 打算 là \"định\", hỏi kế hoạch chứ không phải nhờ vả."}
+    ]
+  },
+  {
+    "id": "f-yinggai-dei-bixu",
+    "level": 4,
+    "cat": "Động từ năng nguyện",
+    "title": "应该 / 得 / 必须 và phủ định 不用 / 不必 / 不应该",
+    "pattern": "应该 + V: nên; 应该 + mệnh đề: chắc là · 得 (děi) + V: phải (khẩu ngữ) · 必须 + V: bắt buộc phải · Phủ định: 不应该 (không nên) · 不用 / 不必 (không cần)",
+    "explain": "应该 là \"nên\" (lời khuyên, điều hợp lý), còn dùng để đoán \"chắc là\" (他应该到了). 得 đọc děi, là \"phải\" trong khẩu ngữ (我得走了). 必须 là bắt buộc phải, mạnh hơn, hay dùng trong quy định. Điều dễ sai nhất là phủ định: \"không cần, không phải\" là 不用 hoặc 不必, KHÔNG nói 不必须, cũng không nói 不得 (不得 trong văn viết là \"cấm\", như 不得吸烟). \"Không nên\" mới là 不应该.",
+    "points": [
+      "应该 = nên; 应该 + câu = chắc là (đoán).",
+      "得 (děi) = phải, dùng trong khẩu ngữ; 必须 = bắt buộc, mạnh hơn.",
+      "Không cần → 不用 / 不必; không có 不必须.",
+      "不得 không phải phủ định của 得 (děi): nó nghĩa là \"cấm\", dùng trên biển báo, quy định.",
+      "Không nên → 不应该."
+    ],
+    "mistakes": [
+      {"wrong": "你不必须来接我。", "right": "你不用来接我。", "why": "Phủ định của 必须 là 不用 hoặc 不必; tiếng Trung không nói 不必须."},
+      {"wrong": "明天休息，你不得早起。", "right": "明天休息，你不用早起。", "why": "\"Không phải dậy sớm\" là 不用; 不得 nghĩa là \"cấm\"."},
+      {"wrong": "你不用骂人。", "right": "你不应该骂人。", "why": "Muốn nói \"không nên (vì sai)\" dùng 不应该; 不用 chỉ là \"không cần\"."}
+    ],
+    "examples": [
+      {"zh": "你应该早点儿睡觉。", "vi": "Bạn nên ngủ sớm một chút."},
+      {"zh": "明天有考试，我得好好复习。", "vi": "Mai có bài thi, tôi phải ôn bài kỹ."},
+      {"zh": "进实验室必须穿白大衣。", "vi": "Vào phòng thí nghiệm bắt buộc phải mặc áo blouse trắng."},
+      {"zh": "这么点儿小事，你不必客气。", "vi": "Chuyện nhỏ thế này, bạn không cần khách sáo."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "明天不上课，你＿＿早起。", "opts": ["不用", "不得", "不必须", "不应该"], "a": 0, "vi": "Mai không đi học, bạn không cần dậy sớm.", "why": "\"Không cần\" → 不用. Không có 不必须; 不得 là \"cấm\"; 不应该 là \"không nên\", không hợp ngữ cảnh."},
+      {"t": "choose", "q": "你＿＿在背后说别人的坏话。", "opts": ["不应该", "不用", "不必", "不得"], "a": 0, "vi": "Bạn không nên nói xấu người khác sau lưng.", "why": "Khuyên rằng việc đó sai, \"không nên\" → 不应该. 不用/不必 chỉ là \"không cần\", như thể nói xấu là việc tốt nhưng không cần làm."},
+      {"t": "choose", "q": "已经九点了，他＿＿到公司了吧。", "opts": ["应该", "必须", "得", "不用"], "a": 0, "vi": "Đã chín giờ rồi, chắc anh ấy đến công ty rồi nhỉ.", "why": "应该 + câu có thể nghĩa là \"chắc là\" (đoán). 必须/得 là \"phải\", không dùng để đoán."},
+      {"t": "choose", "q": "参加考试的人＿＿带身份证，没有身份证不能进考场。", "opts": ["必须", "不必", "可以", "愿意"], "a": 0, "vi": "Người dự thi bắt buộc phải mang chứng minh thư, không có thì không được vào phòng thi.", "why": "Quy định bắt buộc (không có thì không được vào) → 必须. 不必 ngược nghĩa; 可以/愿意 quá nhẹ."},
+      {"t": "choose", "q": "—这些作业都要今天交吗？—不，你＿＿今天交，下周一交就行。", "opts": ["不必", "不得", "不必须", "不应该"], "a": 0, "vi": "– Mấy bài tập này đều phải nộp hôm nay à? – Không, em không cần nộp hôm nay, thứ hai tuần sau nộp là được.", "why": "Trả lời \"không cần\" cho câu hỏi \"có phải… không\" → 不必 (hoặc 不用). 不必须 không tồn tại; 不得 là cấm."},
+      {"t": "order", "parts": ["学生", "上课的时候", "不应该", "玩", "手机。"], "alt": ["上课的时候学生不应该玩手机。"], "vi": "Học sinh không nên chơi điện thoại trong giờ học.", "why": "不应该 đứng ngay trước động từ 玩. Cụm thời gian 上课的时候 đứng trước động từ, sau hoặc trước chủ ngữ."},
+      {"t": "order", "parts": ["你", "不必", "为这件小事", "生气。"], "vi": "Bạn không cần phải tức giận vì chuyện nhỏ này.", "why": "不必 là động từ năng nguyện nên đứng trước cụm giới từ 为这件小事, rồi mới đến động từ 生气."},
+      {"t": "pos", "q": "{A}快八点了，{B}我{C}走{D}了。", "word": "得", "a": 2, "vi": "Sắp tám giờ rồi, tôi phải đi đây.", "why": "得 (děi) đứng sau chủ ngữ, trước động từ: 我得走了. Đây là cách nói rất khẩu ngữ khi chào để rời đi."},
+      {"t": "pos", "q": "{A}开车的时候{B}系{C}安全带{D}。", "word": "必须", "a": 1, "vi": "Khi lái xe bắt buộc phải thắt dây an toàn.", "why": "必须 đứng ngay trước động từ 系; cụm thời gian 开车的时候 đứng đầu câu."},
+      {"t": "error", "opts": ["明天放假，你不必须来公司。", "时间不早了，我得回家了。", "你不应该骗他。", "这件事不用着急。"], "a": 0, "fix": "明天放假，你不用来公司。", "vi": "Mai được nghỉ, bạn không cần đến công ty.", "why": "Không nói 不必须; \"không cần\" là 不用 hoặc 不必."},
+      {"t": "error", "opts": ["已经买好票了，你不得排队了。", "参加比赛的人必须先报名。", "都十点了，他应该到家了。", "这点儿小事，你不必放在心上。"], "a": 0, "fix": "已经买好票了，你不用排队了。", "vi": "Đã mua vé xong rồi, bạn không phải xếp hàng nữa.", "why": "\"Không phải, không cần\" → 不用. 不得 là \"cấm\" (văn viết), không phải phủ định của 得 (děi)."},
+      {"t": "trans", "vi": "Bạn không cần đến đón tôi, tôi tự bắt taxi đi.", "parts": ["你", "不用", "来接我，", "我", "自己", "打车去。"], "extra": ["不必须", "不得"], "why": "\"Không cần\" → 不用 (hoặc 不必). Không có 不必须; 不得 là cấm."}
+    ]
+  },
+  {
+    "id": "f-gan-ken-zhide-keneng",
+    "level": 4,
+    "cat": "Động từ năng nguyện",
+    "title": "敢 / 肯 / 值得 / 可能",
+    "pattern": "敢 + V: dám · 肯 + V: chịu, bằng lòng (hay dùng 不肯) · 值得 + V / 值得 + người + V: đáng · 可能 + V / 可能 + câu: có lẽ, có khả năng · 不可能: không thể nào",
+    "explain": "敢 là dám (vượt qua sợ hãi): 我不敢一个人走夜路. 肯 là chịu, bằng lòng làm, thường gặp ở dạng 不肯 (không chịu), khi người khác khuyên mà vẫn không làm. 值得 là đáng (bỏ công, bỏ tiền): 值得一看, 值得我们学习; nói về giá tiền thì dùng 值, không dùng 值得 (不值一百块). 可能 là có lẽ, đoán khả năng; nó đứng trước động từ hoặc trước cả chủ ngữ (他可能忘了 = 可能他忘了). Người Việt hay dịch \"có thể\" thành 可能 khi nhờ vả, nhưng nhờ vả phải dùng 能/可以.",
+    "points": [
+      "Sợ nên không làm → 不敢; được khuyên mà vẫn không làm → 不肯.",
+      "值得 + động từ (值得去, 值得一看); giá tiền dùng 值 (值五十块).",
+      "可能 = có lẽ (đoán); đứng trước động từ hoặc đầu câu.",
+      "Nhờ \"bạn có thể… không\" → 能/可以, không dùng 可能."
+    ],
+    "mistakes": [
+      {"wrong": "你可能帮我一下吗？", "right": "你能帮我一下吗？", "why": "\"Có thể\" khi nhờ vả, xin phép → 能/可以. 可能 chỉ dùng để đoán khả năng."},
+      {"wrong": "这双鞋不值得三百块。", "right": "这双鞋不值三百块。", "why": "Nói giá trị bằng tiền dùng 值 + số tiền; 值得 phải đi với động từ (值得买)."}
+    ],
+    "examples": [
+      {"zh": "这么高的山，你敢爬吗？", "vi": "Núi cao thế này, bạn dám leo không?"},
+      {"zh": "孩子不肯睡觉，一直哭。", "vi": "Đứa bé không chịu ngủ, cứ khóc mãi."},
+      {"zh": "他的努力值得我们学习。", "vi": "Sự cố gắng của anh ấy đáng để chúng ta học tập."},
+      {"zh": "外面这么黑，可能要下雨了。", "vi": "Bên ngoài tối thế này, có lẽ sắp mưa rồi."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我小时候被狗咬过，现在还不＿＿摸狗。", "opts": ["敢", "值得", "可能", "必须"], "a": 0, "vi": "Hồi nhỏ tôi bị chó cắn, đến giờ vẫn không dám sờ vào chó.", "why": "Vì sợ mà không làm → 不敢. 不值得 là không đáng, 不可能 là không thể nào, 不必须 không tồn tại."},
+      {"t": "choose", "q": "他觉得自己没病，我劝了他半天，他就是不＿＿去医院。", "opts": ["肯", "敢", "值得", "可能"], "a": 0, "vi": "Anh ấy thấy mình không bệnh, tôi khuyên mãi mà anh ấy vẫn không chịu đi viện.", "why": "Được khuyên nhưng vẫn không đồng ý làm → 不肯. Anh ấy không sợ (vì thấy mình khỏe) nên không phải 不敢."},
+      {"t": "choose", "q": "这本小说写得非常好，很＿＿一看。", "opts": ["值得", "可能", "敢", "肯"], "a": 0, "vi": "Cuốn tiểu thuyết này viết rất hay, rất đáng đọc.", "why": "Đánh giá đáng bỏ công làm → 值得 + động từ (值得一看). 很可能一看 không có nghĩa."},
+      {"t": "choose", "q": "他今天没来上课，＿＿是生病了。", "opts": ["可能", "值得", "敢", "肯"], "a": 0, "vi": "Hôm nay anh ấy không đi học, có lẽ là bị ốm.", "why": "Đoán lý do → 可能 (có lẽ). Ba từ còn lại nói về ý muốn, lòng can đảm, giá trị, không dùng để đoán."},
+      {"t": "choose", "q": "他是这儿的经理，这么简单的事，他不＿＿不知道。", "opts": ["可能", "敢", "肯", "值得"], "a": 0, "vi": "Ông ấy là giám đốc ở đây, chuyện đơn giản thế này không thể nào ông ấy không biết.", "why": "不可能不 + V = không thể nào không… (chắc chắn có). 不敢不/不肯不 không hợp nghĩa ở đây."},
+      {"t": "order", "parts": ["这个地方", "很", "值得", "我们", "再来一次。"], "vi": "Nơi này rất đáng để chúng ta đến thêm lần nữa.", "why": "值得 + người + động từ: 值得我们再来一次. Phó từ mức độ 很 đứng trước 值得."},
+      {"t": "order", "parts": ["你", "敢不敢", "一个人", "去", "爬山？"], "vi": "Bạn có dám một mình đi leo núi không?", "why": "Câu hỏi chính phản 敢不敢 đứng sau chủ ngữ, trước cụm động từ; 一个人 (một mình) đứng trước động từ."},
+      {"t": "pos", "q": "{A}她{B}不{C}把手机{D}借给我。", "word": "肯", "a": 2, "vi": "Cô ấy không chịu cho tôi mượn điện thoại.", "why": "不 + 肯 rồi mới đến 把 + tân ngữ: 不肯把手机借给我. Động từ năng nguyện luôn đứng trước 把."},
+      {"t": "pos", "q": "{A}这么高的地方，{B}我{C}往下{D}看。", "word": "不敢", "a": 2, "vi": "Chỗ cao thế này, tôi không dám nhìn xuống.", "why": "不敢 đứng sau chủ ngữ và trước cụm 往下看 (giới từ + động từ). Không đặt giữa 往下 và 看."},
+      {"t": "error", "opts": ["你可能借我一支笔吗？", "他可能还在路上。", "我不敢告诉妈妈这件事。", "这个博物馆值得参观。"], "a": 0, "fix": "你能借我一支笔吗？", "vi": "Bạn cho tôi mượn một cây bút được không?", "why": "Nhờ vả \"có thể… không\" → 能/可以. 可能 chỉ để đoán khả năng."},
+      {"t": "error", "opts": ["这件衣服不值得两百块。", "这个问题值得注意。", "他不肯说出自己的名字。", "你敢吃辣的吗？"], "a": 0, "fix": "这件衣服不值两百块。", "vi": "Cái áo này không đáng giá hai trăm tệ.", "why": "Sau 值得 phải là động từ; nói giá tiền thì dùng 值 + số tiền."},
+      {"t": "trans", "vi": "Anh ấy không chịu nói cho tôi biết lý do.", "parts": ["他", "不肯", "告诉我", "原因。"], "extra": ["不敢", "肯不"], "why": "Không chịu (không đồng ý) → 不肯; 不敢 là \"không dám\", nghĩa khác. Phủ định 不 đứng trước 肯."}
+    ]
+  }
+]

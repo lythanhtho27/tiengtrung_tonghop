@@ -14,7 +14,8 @@ OUT = os.path.join(ROOT, "ngu_phap", "np_data.js")
 
 # Thứ tự nhóm hiển thị trên trang
 CATS = ["Trợ từ & thời thể", "Bổ ngữ", "Câu đặc biệt", "So sánh", "Giới từ & trật tự từ",
-        "Câu hỏi", "Phó từ", "Câu phức & liên từ", "Khác"]
+        "Câu hỏi", "Động từ năng nguyện", "Số từ & lượng từ", "Phó từ", "Câu phức & liên từ",
+        "Cấu trúc cố định", "Khác"]
 TYPES = ("choose", "order", "pos", "error", "trans")
 MIN_T = {"choose": 3, "order": 2, "pos": 2, "error": 1, "trans": 1}
 LATIN = re.compile(r"[A-Za-z]")

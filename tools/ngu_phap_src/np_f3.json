@@ -1,0 +1,156 @@
+[
+  {
+    "id": "f-liangci-mingci",
+    "level": 4,
+    "cat": "Số từ & lượng từ",
+    "title": "Lượng từ cho danh từ hay gặp",
+    "pattern": "Số từ / 这 / 那 / 几 + lượng từ + danh từ · 本 sách · 张 vật phẳng · 条 vật dài, 裤子, 狗, 鱼, 消息 · 件 áo, việc · 只 con vật nhỏ, một chiếc trong đôi · 位 người (lịch sự) · 辆 xe · 台 máy · 份 phần, tờ báo, công việc · 双 đôi · 对 cặp · 把 vật có cán, 椅子, 钥匙 · 封 thư · 首 bài hát, bài thơ",
+    "explain": "Giống tiếng Việt có \"cuốn, tờ, con, chiếc\", tiếng Trung giữa số từ và danh từ luôn phải có lượng từ: 三本书, không nói 三书. Lượng từ thường chọn theo hình dáng: vật phẳng dùng 张 (纸, 桌子, 床, 票, 照片), vật dài dùng 条 (裤子, 河, 路, 鱼, 狗), áo trên và sự việc dùng 件. Người dùng 位 khi lịch sự, xe dùng 辆, máy móc dùng 台, giày, tất, đũa (đi theo đôi) dùng 双, cặp người dùng 对, đồ có cán (ô, dao) và 椅子, 钥匙 dùng 把. Thư dùng 封, bài hát bài thơ dùng 首. Sau 这/那 cũng cần lượng từ (这张照片).",
+    "points": [
+      "Số từ + lượng từ + danh từ; không bỏ lượng từ.",
+      "Áo trên 件, quần 条, giày 双, thư 封, bài hát 首.",
+      "Phẳng 张, dài 条, có cán 把, máy 台, xe 辆.",
+      "位 dùng cho người khi lịch sự (这位老师), không dùng cho mình."
+    ],
+    "mistakes": [
+      {"wrong": "我有三书。", "right": "我有三本书。", "why": "Giữa số từ và danh từ phải có lượng từ."},
+      {"wrong": "他买了一张裤子。", "right": "他买了一条裤子。", "why": "Quần là vật dài → 条; 张 dùng cho vật phẳng như giấy, ảnh, bàn."},
+      {"wrong": "我是一位学生。", "right": "我是一个学生。", "why": "位 thể hiện sự tôn trọng nên không dùng để nói về chính mình."}
+    ],
+    "examples": [
+      {"zh": "桌子上有两张照片。", "vi": "Trên bàn có hai tấm ảnh."},
+      {"zh": "他养了一条小狗和两只猫。", "vi": "Anh ấy nuôi một con chó nhỏ và hai con mèo."},
+      {"zh": "这首歌我听过很多遍。", "vi": "Bài hát này tôi đã nghe rất nhiều lần."},
+      {"zh": "我家有两辆自行车。", "vi": "Nhà tôi có hai chiếc xe đạp."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我昨天买了一＿＿裤子和两＿＿衬衫。", "opts": ["条…件", "件…条", "张…件", "条…张"], "a": 0, "vi": "Hôm qua tôi mua một cái quần và hai cái áo sơ mi.", "why": "Quần là vật dài → 条; áo trên → 件. Người Việt dùng \"cái\" cho cả hai nên hay nhầm."},
+      {"t": "choose", "q": "这＿＿电影票是给你的。", "opts": ["张", "本", "条", "把"], "a": 0, "vi": "Tấm vé xem phim này là cho bạn.", "why": "Vé là vật phẳng, mỏng → 张. 本 cho sách vở, 条 cho vật dài, 把 cho vật có cán."},
+      {"t": "choose", "q": "她给远方的朋友写了一＿＿信。", "opts": ["封", "首", "张", "件"], "a": 0, "vi": "Cô ấy viết một bức thư cho người bạn ở xa.", "why": "Thư → 封. 首 dùng cho bài hát, bài thơ."},
+      {"t": "choose", "q": "这＿＿先生是我们公司的经理。", "opts": ["位", "只", "条", "台"], "a": 0, "vi": "Vị này là giám đốc công ty chúng tôi.", "why": "Người, nói lịch sự → 位. 只/条 dùng cho con vật, 台 cho máy móc."},
+      {"t": "choose", "q": "我买了一＿＿运动鞋，穿着很舒服。", "opts": ["双", "对", "条", "件"], "a": 0, "vi": "Tôi mua một đôi giày thể thao, đi rất thoải mái.", "why": "Giày, tất, đũa đi thành đôi → 双. 对 dùng cho cặp người hoặc vật đi theo cặp như hoa tai (一对夫妻)."},
+      {"t": "order", "parts": ["他", "送给我", "一份", "很特别的", "生日礼物。"], "alt": ["他送给我很特别的一份生日礼物。"], "vi": "Anh ấy tặng tôi một món quà sinh nhật rất đặc biệt.", "why": "Số từ + lượng từ (一份) thường đứng trước định ngữ có 的 rồi mới đến danh từ: 一份很特别的礼物."},
+      {"t": "order", "parts": ["桌子上", "放着", "一台", "新电脑。"], "vi": "Trên bàn đặt một chiếc máy tính mới.", "why": "Máy móc (电脑, 电视, 空调) → 台; số từ + lượng từ đứng trước tính từ + danh từ."},
+      {"t": "pos", "q": "{A}门口{B}有{C}一{D}老人在等你。", "word": "位", "a": 3, "vi": "Ở cửa có một cụ già đang đợi bạn.", "why": "Lượng từ đứng giữa số từ và danh từ: 一位老人. 位 dùng khi nói lịch sự về người."},
+      {"t": "pos", "q": "{A}她{B}唱了{C}一{D}中国歌。", "word": "首", "a": 3, "vi": "Cô ấy hát một bài hát Trung Quốc.", "why": "Bài hát → 首, đứng giữa số từ 一 và danh từ."},
+      {"t": "error", "opts": ["我有三本书。", "这是一件好事。", "他养了两条狗。", "我家有三车。"], "a": 3, "fix": "我家有三辆车。", "vi": "Nhà tôi có ba chiếc xe.", "why": "Thiếu lượng từ; xe cộ dùng 辆."},
+      {"t": "error", "opts": ["我买了一张桌子。", "他穿了一条红色的裤子。", "这本照片很漂亮。", "我们班来了一位新老师。"], "a": 2, "fix": "这张照片很漂亮。", "vi": "Tấm ảnh này rất đẹp.", "why": "Ảnh là vật phẳng → 张; 本 dùng cho sách, vở, tạp chí."},
+      {"t": "trans", "vi": "Tôi đánh mất một chiếc chìa khóa.", "parts": ["我", "丢了", "一把", "钥匙。"], "extra": ["一张", "一只"], "why": "Chìa khóa dùng lượng từ 把 (giống ô, ghế, dao). 张 cho vật phẳng, 只 cho con vật nhỏ."}
+    ]
+  },
+  {
+    "id": "f-dongliangci",
+    "level": 4,
+    "cat": "Số từ & lượng từ",
+    "title": "Động lượng từ 次 / 遍 / 趟 / 下 / 顿 / 场",
+    "pattern": "V + (了/过) + số + động lượng từ (+ danh từ): 看了三遍书 · V + đại từ người + số + động lượng từ: 找过他两次 · Địa danh: 去了一趟北京 / 去了北京一趟",
+    "explain": "Động lượng từ đếm số lần của hành động và đứng SAU động từ, khác tiếng Việt hay nói \"ba lần đến\". 次 là lần nói chung; 遍 là một lượt trọn vẹn từ đầu đến cuối (读一遍, 写十遍); 趟 là một chuyến đi và về (去一趟银行); 下 là một cái, một chút (敲三下门, 看一下); 顿 dùng cho bữa ăn và trận mắng, đánh (吃一顿饭, 骂了一顿); 场 dùng cho trận mưa, trận bệnh, trận đấu, buổi phim (下了一场雨). Vị trí với tân ngữ: danh từ thường đứng sau động lượng từ (看了两遍这本书), đại từ người đứng trước (见过他一次); địa danh đứng trước hay sau đều được.",
+    "points": [
+      "Số lần đứng SAU động từ: 去过三次, không nói 三次去过.",
+      "Đại từ người (他, 你…) đứng trước động lượng từ: 叫了他两次.",
+      "遍 = lượt trọn vẹn; 趟 = chuyến đi về; 下 = cái, chút.",
+      "顿: bữa, trận mắng; 场: trận mưa, bệnh, phim, trận đấu."
+    ],
+    "mistakes": [
+      {"wrong": "他三次去过北京。", "right": "他去过北京三次。", "why": "Số lần là bổ ngữ, đứng sau động từ (và sau địa danh hoặc trước địa danh), không đứng trước động từ như tiếng Việt \"ba lần đi\"."},
+      {"wrong": "我见过一次他。", "right": "我见过他一次。", "why": "Tân ngữ là đại từ người thì đứng trước động lượng từ."}
+    ],
+    "examples": [
+      {"zh": "这本书我看了三遍。", "vi": "Cuốn sách này tôi đã đọc ba lượt."},
+      {"zh": "明天我要去一趟医院。", "vi": "Ngày mai tôi phải đi bệnh viện một chuyến."},
+      {"zh": "他轻轻地拍了我一下。", "vi": "Anh ấy vỗ nhẹ tôi một cái."},
+      {"zh": "上个月他生了一场大病。", "vi": "Tháng trước anh ấy bị một trận ốm nặng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我昨天去了一＿＿银行，可是银行关门了。", "opts": ["趟", "顿", "场", "下"], "a": 0, "vi": "Hôm qua tôi đi ngân hàng một chuyến nhưng ngân hàng đóng cửa.", "why": "Một chuyến đi (đến nơi rồi về) → 趟."},
+      {"t": "choose", "q": "昨天下了一＿＿大雨，路上到处是水。", "opts": ["场", "顿", "趟", "遍"], "a": 0, "vi": "Hôm qua có một trận mưa to, đường đâu đâu cũng là nước.", "why": "Trận mưa, trận tuyết, trận bệnh → 场."},
+      {"t": "choose", "q": "今天是你的生日，我请你吃一＿＿饭吧。", "opts": ["顿", "场", "趟", "遍"], "a": 0, "vi": "Hôm nay sinh nhật bạn, tôi mời bạn một bữa nhé.", "why": "Bữa ăn → 顿 (吃一顿饭)."},
+      {"t": "choose", "q": "他敲了三＿＿门，可是没有人开。", "opts": ["下", "顿", "场", "趟"], "a": 0, "vi": "Anh ấy gõ cửa ba cái nhưng không ai mở.", "why": "Động tác ngắn như gõ, vỗ, đánh → 下 (敲三下)."},
+      {"t": "choose", "q": "这个字我写错了，老师让我再写十＿＿。", "opts": ["遍", "顿", "场", "趟"], "a": 0, "vi": "Chữ này tôi viết sai, thầy bắt tôi viết lại mười lượt.", "why": "Làm lại trọn vẹn từ đầu đến cuối (viết, đọc, nghe) → 遍."},
+      {"t": "order", "parts": ["我", "去过", "两次", "长城。"], "alt": ["我去过长城两次。"], "vi": "Tôi đã đi Vạn Lý Trường Thành hai lần.", "why": "Số lần đứng sau động từ; với địa danh, có thể đặt trước hoặc sau địa danh."},
+      {"t": "order", "parts": ["我", "找过", "他", "好几次，", "他都不在。"], "vi": "Tôi đã tìm anh ấy mấy lần, lần nào anh ấy cũng không có ở đó.", "why": "Tân ngữ là đại từ người (他) đứng trước động lượng từ: 找过他好几次."},
+      {"t": "pos", "q": "{A}我{B}叫了{C}他{D}，他没听见。", "word": "三次", "a": 3, "vi": "Tôi gọi anh ấy ba lần mà anh ấy không nghe thấy.", "why": "Đại từ người 他 đứng trước, số lần đứng sau: 叫了他三次."},
+      {"t": "pos", "q": "{A}这本书{B}我{C}看了{D}。", "word": "两遍", "a": 3, "vi": "Cuốn sách này tôi đã đọc hai lượt.", "why": "Số lần đứng sau động từ (看了两遍), không đứng trước như tiếng Việt \"hai lượt đọc\"."},
+      {"t": "error", "opts": ["我见过一次他。", "我去过上海两次。", "请你再说一遍。", "昨天晚上下了一场雪。"], "a": 0, "fix": "我见过他一次。", "vi": "Tôi đã gặp anh ấy một lần.", "why": "Đại từ người làm tân ngữ phải đứng trước động lượng từ."},
+      {"t": "error", "opts": ["他三次来过我家。", "我每天吃三顿饭。", "你来一下，我有事跟你说。", "我回了一趟老家。"], "a": 0, "fix": "他来过我家三次。", "vi": "Anh ấy đã đến nhà tôi ba lần.", "why": "Số lần là bổ ngữ, đứng sau động từ, không đứng trước động từ."},
+      {"t": "trans", "vi": "Tuần trước tôi đi Thượng Hải một chuyến.", "parts": ["我", "上个星期", "去了", "一趟", "上海。"], "alt": ["上个星期我去了一趟上海。", "我上个星期去了上海一趟。", "上个星期我去了上海一趟。"], "extra": ["一场", "一顿"], "why": "Chuyến đi → 趟, đứng sau động từ; với địa danh có thể nói 去了一趟上海 hoặc 去了上海一趟."}
+    ]
+  },
+  {
+    "id": "f-shuci",
+    "level": 4,
+    "cat": "Số từ & lượng từ",
+    "title": "Số từ: 二/两, 半/一半, số ước lượng, 倍, 百分之",
+    "pattern": "两 + lượng từ (两个人) · 二: đếm số, số thứ tự (十二, 第二, 二楼) · 一个半小时 / 半个小时 · 一半 (một nửa, danh từ) · Số tròn + 多/来/几 + lượng từ (二十多个) · Số + lượng từ + 多 (三个多月) · … + 左右 · A是B的 + số + 倍 · 百分之 + số",
+    "explain": "Trước lượng từ, số 2 đọc là 两 (两本书, 两个人); khi đếm, trong số nhiều chữ số và số thứ tự thì dùng 二 (十二, 二十, 第二, 二楼). 半 đứng trước lượng từ khi không có số nguyên (半个小时), đứng SAU lượng từ khi có số nguyên (一个半小时); 一半 là \"một nửa\" làm danh từ (一半的学生). Số ước lượng: 多 sau số tròn chục trước lượng từ (二十多个), nhưng với số lẻ 1–9 thì 多 đứng sau lượng từ (三个多月, 一年多); 来 cũng sau số tròn (十来个); 几 = vài (十几个, 几十个); 左右 đứng sau cả cụm (三十岁左右). Phần trăm ngược tiếng Việt: 百分之二十 = 20%; 倍 = lần (gấp).",
+    "points": [
+      "两 + lượng từ; 二 khi đếm, số thứ tự, hàng đơn vị của số lớn (十二).",
+      "一个半小时 (半 sau lượng từ); 半个小时; 一半 = một nửa.",
+      "二十多个 nhưng 三个多月, 一年多; 三十岁左右.",
+      "百分之 + số: \"phần trăm\" đọc trước, số đọc sau."
+    ],
+    "mistakes": [
+      {"wrong": "我有二个哥哥。", "right": "我有两个哥哥。", "why": "Trước lượng từ dùng 两, không dùng 二."},
+      {"wrong": "他学了三多年汉语。", "right": "他学了三年多汉语。", "why": "Số lẻ (1–9) thì 多 đứng sau lượng từ/đơn vị: 三年多, 三个多月."},
+      {"wrong": "我等了一个小时半。", "right": "我等了一个半小时。", "why": "半 đứng ngay sau lượng từ 个, trước danh từ 小时."}
+    ],
+    "examples": [
+      {"zh": "我们学校有两千多个学生。", "vi": "Trường chúng tôi có hơn hai nghìn học sinh."},
+      {"zh": "这条路只修好了一半。", "vi": "Con đường này mới sửa xong một nửa."},
+      {"zh": "他看起来四十岁左右。", "vi": "Ông ấy trông khoảng bốn mươi tuổi."},
+      {"zh": "这个城市的人口是十年前的两倍。", "vi": "Dân số thành phố này gấp đôi mười năm trước."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我＿＿个朋友都住在＿＿楼。", "opts": ["两…二", "二…两", "两…两", "二…二"], "a": 0, "vi": "Hai người bạn của tôi đều sống ở tầng hai.", "why": "Trước lượng từ 个 dùng 两; số thứ tự tầng nhà dùng 二 (二楼 = tầng hai)."},
+      {"t": "choose", "q": "从这儿到机场坐车要一个＿＿小时。", "opts": ["半", "一半", "半个"], "a": 0, "vi": "Từ đây đến sân bay đi xe mất một tiếng rưỡi.", "why": "Có số nguyên thì 半 đứng ngay sau lượng từ: 一个半小时."},
+      {"t": "choose", "q": "班里＿＿的同学都去过中国。", "opts": ["一半", "半", "半个"], "a": 0, "vi": "Một nửa số bạn trong lớp đều đã đi Trung Quốc.", "why": "\"Một nửa\" làm định ngữ có 的 → 一半的. 半 và 半个 phải đi với lượng từ/danh từ đơn vị, không đứng trước 的."},
+      {"t": "choose", "q": "他看起来三十岁＿＿。", "opts": ["左右", "多", "来", "几"], "a": 0, "vi": "Anh ấy trông khoảng ba mươi tuổi.", "why": "左右 đứng sau cả cụm số lượng (三十岁左右). 多/来/几 phải đứng giữa số và đơn vị: 三十多岁, 三十来岁."},
+      {"t": "choose", "q": "我在北京住了两个＿＿月。", "opts": ["多", "左右", "几"], "a": 0, "vi": "Tôi đã sống ở Bắc Kinh hơn hai tháng.", "why": "Số lẻ (两) + lượng từ + 多 + danh từ: 两个多月. 左右 phải đứng cuối (两个月左右)."},
+      {"t": "order", "parts": ["我们", "等了", "他", "半个小时。"], "vi": "Chúng tôi đã đợi anh ấy nửa tiếng.", "why": "半个小时 (半 trước lượng từ khi không có số nguyên) là thời lượng, đứng sau đại từ 他."},
+      {"t": "order", "parts": ["我们班", "有", "十几个", "越南学生。"], "vi": "Lớp chúng tôi có mười mấy sinh viên Việt Nam.", "why": "几 sau số tròn = mười mấy (十几个); 几 đứng trước lượng từ."},
+      {"t": "pos", "q": "{A}我{B}学了{C}一年{D}汉语。", "word": "多", "a": 3, "vi": "Tôi đã học tiếng Trung hơn một năm.", "why": "Số lẻ 一 + đơn vị 年 + 多: 一年多. Không nói 多一年."},
+      {"t": "pos", "q": "{A}这件衣服的价格{B}比去年{C}高了{D}。", "word": "一倍", "a": 3, "vi": "Giá cái áo này cao gấp đôi năm ngoái.", "why": "Mức tăng đứng sau tính từ + 了: 高了一倍 = tăng thêm một lần, tức gấp đôi."},
+      {"t": "error", "opts": ["我有二个姐姐。", "现在是两点半。", "他住在二十二号楼。", "我们班一半的同学是女生。"], "a": 0, "fix": "我有两个姐姐。", "vi": "Tôi có hai người chị.", "why": "Trước lượng từ dùng 两. 两点 (hai giờ) cũng dùng 两; 二十二 là số nhiều chữ số nên dùng 二."},
+      {"t": "error", "opts": ["他在这儿工作了五多年。", "他三十多岁了。", "这儿离学校两公里左右。", "我等了你一个半小时。"], "a": 0, "fix": "他在这儿工作了五年多。", "vi": "Anh ấy đã làm việc ở đây hơn năm năm.", "why": "Số lẻ (五) thì 多 đứng sau đơn vị: 五年多. Số tròn chục mới nói 三十多岁."},
+      {"t": "trans", "vi": "20% nhân viên công ty chúng tôi là người nước ngoài.", "parts": ["我们公司", "百分之二十的", "员工", "是外国人。"], "extra": ["二十百分之的", "两十"], "why": "Phần trăm: 百分之 + số (百分之二十), ngược với tiếng Việt \"hai mươi phần trăm\"."}
+    ]
+  },
+  {
+    "id": "f-shihou-yiqian-yihou",
+    "level": 3,
+    "cat": "Giới từ & trật tự từ",
+    "title": "的时候 / 以前 / 以后 / 之前 / 之后 đặt sau mệnh đề",
+    "pattern": "Mệnh đề / động từ + 的时候: khi… · Mệnh đề + 以前 / 之前: trước khi… · Mệnh đề + 以后 / 之后: sau khi… · Thời lượng + 以前 / 以后: … trước / … sau (三年以前) · 以前 đứng một mình: trước đây",
+    "explain": "Tiếng Việt nói \"trước khi ăn cơm\", \"khi tôi còn nhỏ\": từ chỉ thời gian đứng TRƯỚC. Tiếng Trung ngược lại: 吃饭以前, 我小的时候, từ chỉ thời gian đứng SAU cả mệnh đề. 之前, 之后 nghĩa giống 以前, 以后 nhưng hơi trang trọng hơn. Cả cụm này làm trạng ngữ thời gian, đứng đầu câu hoặc sau chủ ngữ. Nếu 以前 đứng một mình ở đầu câu thì nghĩa là \"trước đây\" (以前他是老师), 以后 đứng một mình là \"sau này\".",
+    "points": [
+      "Thứ tự: mệnh đề + 以前/以后/的时候 (ngược tiếng Việt).",
+      "Khi… = …的时候; không có 时候 đứng đầu như \"khi\".",
+      "三年以前 = ba năm trước; 三年以后 = ba năm sau.",
+      "以前 / 以后 đứng một mình = trước đây / sau này."
+    ],
+    "mistakes": [
+      {"wrong": "以前吃饭，要洗手。", "right": "吃饭以前，要洗手。", "why": "\"Trước khi ăn\" → 吃饭以前; 以前 đặt sau động từ, ngược tiếng Việt."},
+      {"wrong": "时候我小，常常去河边玩。", "right": "我小的时候，常常去河边玩。", "why": "\"Khi tôi còn nhỏ\" → 我小的时候; 的时候 đứng cuối mệnh đề."}
+    ],
+    "examples": [
+      {"zh": "上课以前，请把手机关了。", "vi": "Trước khi vào học, hãy tắt điện thoại."},
+      {"zh": "我到家的时候，妈妈正在做饭。", "vi": "Khi tôi về đến nhà, mẹ đang nấu cơm."},
+      {"zh": "下班之后，我们一起去喝咖啡吧。", "vi": "Sau khi tan làm, chúng ta cùng đi uống cà phê nhé."},
+      {"zh": "以前这里是一片农田。", "vi": "Trước đây chỗ này là một cánh đồng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿，你要先洗手。", "opts": ["吃饭以前", "以前吃饭", "吃饭的以前", "前吃饭"], "a": 0, "vi": "Trước khi ăn cơm, con phải rửa tay trước.", "why": "\"Trước khi ăn cơm\" → 吃饭以前: 以前 đứng sau động từ, không thêm 的."},
+      {"t": "choose", "q": "我＿＿常常去河边钓鱼。", "opts": ["小的时候", "时候小", "的时候小"], "a": 0, "vi": "Hồi nhỏ tôi hay ra bờ sông câu cá.", "why": "\"Khi còn nhỏ\" → 小的时候; 的时候 đứng cuối cụm."},
+      {"t": "choose", "q": "三年＿＿，我第一次来中国，那时候我一句汉语也不会说。", "opts": ["以前", "以后", "的时候"], "a": 0, "vi": "Ba năm trước, tôi lần đầu đến Trung Quốc, khi đó tôi không biết nói câu tiếng Trung nào.", "why": "Thời lượng + 以前 = … trước (việc đã qua, có 那时候). 三年以后 là tương lai; 三年的时候 không có nghĩa."},
+      {"t": "choose", "q": "你到了北京＿＿，给我打个电话。", "opts": ["以后", "以前", "时候"], "a": 0, "vi": "Sau khi bạn đến Bắc Kinh, gọi điện cho tôi nhé.", "why": "到了 (đã đến xong) + 以后 = sau khi. 到了…以前 mâu thuẫn; 时候 phải có 的 phía trước."},
+      {"t": "choose", "q": "＿＿，他是一名老师，现在是作家。", "opts": ["以前", "以后", "之后"], "a": 0, "vi": "Trước đây anh ấy là giáo viên, bây giờ là nhà văn.", "why": "以前 đứng một mình đầu câu = trước đây, đối lập với 现在. 以后/之后 đứng một mình là sau này, sau đó."},
+      {"t": "order", "parts": ["你", "出门", "以前", "要", "关好", "窗户。"], "alt": ["出门以前你要关好窗户。"], "vi": "Trước khi ra khỏi nhà, bạn phải đóng kỹ cửa sổ.", "why": "出门以前 (trước khi ra ngoài): 以前 đứng sau động từ; cả cụm đứng trước 要 + động từ."},
+      {"t": "order", "parts": ["上课", "的时候", "请", "不要", "说话。"], "vi": "Trong giờ học xin đừng nói chuyện.", "why": "上课的时候 = khi đang học; 的时候 đứng sau động từ, cả cụm đứng đầu câu."},
+      {"t": "pos", "q": "{A}我{B}在银行{C}工作{D}，认识了我的妻子。", "word": "的时候", "a": 3, "vi": "Khi làm việc ở ngân hàng, tôi đã quen vợ tôi.", "why": "的时候 đứng sau cả mệnh đề 我在银行工作, không đặt đầu câu như chữ \"khi\" của tiếng Việt."},
+      {"t": "pos", "q": "{A}睡{B}觉{C}，{D}他总是要喝一杯牛奶。", "word": "之前", "a": 2, "vi": "Trước khi ngủ, anh ấy luôn uống một cốc sữa.", "why": "之前 đứng sau cả động từ 睡觉: 睡觉之前 = trước khi ngủ. Không chen vào giữa 睡 và 觉."},
+      {"t": "error", "opts": ["以前睡觉，我常常看一会儿书。", "吃完饭以后，我们去散步吧。", "我小的时候住在农村。", "两年以前，他来过这里。"], "a": 0, "fix": "睡觉以前，我常常看一会儿书。", "vi": "Trước khi ngủ, tôi hay đọc sách một lúc.", "why": "\"Trước khi ngủ\" → 睡觉以前; 以前 phải đứng sau động từ."},
+      {"t": "error", "opts": ["时候我上大学，常常去图书馆。", "他到北京以后给我打了电话。", "上飞机之前，请关掉手机。", "放假以前，我们要考试。"], "a": 0, "fix": "我上大学的时候，常常去图书馆。", "vi": "Khi học đại học, tôi hay lên thư viện.", "why": "\"Khi…\" → mệnh đề + 的时候, đặt ở cuối mệnh đề."},
+      {"t": "trans", "vi": "Sau khi tốt nghiệp, tôi muốn về Việt Nam làm việc.", "parts": ["毕业", "以后，", "我", "想", "回越南", "工作。"], "alt": ["我毕业以后，想回越南工作。"], "extra": ["以后毕业，", "工作回越南"], "why": "\"Sau khi tốt nghiệp\" → 毕业以后: 以后 đứng sau động từ, ngược với tiếng Việt."}
+    ]
+  }
+]

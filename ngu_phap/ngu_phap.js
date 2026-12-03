@@ -141,7 +141,35 @@
         $("f-weak").checked = !!S.settings.weak;
         $("opt-speak").checked = !!S.settings.speak;
         $("opt-py").checked = !!S.settings.py;
+        renderTypes();
         renderList();
+    }
+    // Luyện theo dạng bài: đếm câu theo dạng trong các điểm của cấp đang lọc
+    const TYPE_IC = { choose: "✏️", order: "🔀", pos: "📍", error: "🔍", trans: "🇻🇳", mix: "🎲" };
+    const TYPE_DESC = { choose: "Chọn từ điền chỗ trống", order: "Xếp mảnh thành câu (HSK Viết)", pos: "Đặt từ vào A/B/C/D", error: "Tìm câu sai ngữ pháp", trans: "Dịch Việt → Trung", mix: "Trộn mọi dạng" };
+    function typePool(t) {
+        const lv = S.settings.lv, out = [];
+        PTS.forEach(p => { if (lv && p.level !== lv) return; p.ex.forEach(e => { if (t === "mix" || e.t === t) out.push({ p, e }); }); });
+        return out;
+    }
+    function renderTypes() {
+        $("type-btns").innerHTML = ["choose", "order", "pos", "error", "trans", "mix"].map(t => {
+            const pool = typePool(t), wrong = pool.filter(x => (S.items[ik(x.p, x.e)] || {}).w).length;
+            return `<button class="type-btn" type="button" data-type="${t}"><b>${TYPE_IC[t]} ${t === "mix" ? "Trộn tất cả" : TNAME[t]}</b><span>${TYPE_DESC[t]} · ${pool.length} câu${wrong ? ` · ${wrong} đang sai` : ""}</span></button>`;
+        }).join("");
+    }
+    function startByType(t) {
+        const n = +S.settings.n || 12, now = Date.now();
+        const items = typePool(t).map(x => {
+            const r = S.items[ik(x.p, x.e)];
+            const sc = !r ? 2 : r.w ? 3 : (1 - (r.c || 0) / Math.max(1, r.t || 1)) + Math.min(1, (now - (r.at || 0)) / (30 * DAY));
+            return { x, sc: sc + Math.random() * 1.2 };
+        }).sort((a, b) => b.sc - a.sc);
+        // không quá 2 câu của cùng một điểm để buổi luyện đa dạng
+        const per = {}, out = [];
+        for (const o of items) { if (out.length >= n) break; const id = o.x.p.id; if ((per[id] || 0) >= 2) continue; per[id] = (per[id] || 0) + 1; out.push(o.x); }
+        if (!out.length) { toast("Không có câu nào cho dạng này."); return; }
+        startQuiz(shuffle(out), { title: TNAME[t] || "Trộn tất cả", type: t });
     }
     function renderList() {
         const q = ($("f-q").value || "").trim().toLowerCase();
@@ -182,6 +210,7 @@
     $("opt-n").onchange = e => { S.settings.n = +e.target.value || 12; save(); };
     $("list").addEventListener("click", e => { const b = e.target.closest("[data-p]"); if (b) renderPoint(BY.get(b.dataset.p)); });
     $("btn-today").onclick = startToday;
+    $("type-btns").addEventListener("click", e => { const b = e.target.closest("[data-type]"); if (b) startByType(b.dataset.type); });
 
     // ================================================================ Một điểm ngữ pháp
     function patternHTML(p) { return `<div class="pattern">${p.pattern.split(" · ").map(x => `<div>${esc(x)}</div>`).join("")}</div>`; }
@@ -486,7 +515,7 @@
         $("result").onclick = e => {
             const r = e.target.closest("[data-p]"); if (r) { renderPoint(BY.get(r.dataset.p)); return; }
             if (e.target.closest("[data-home]")) { renderHome(); return; }
-            if (e.target.closest("[data-again]")) { if (opt.point) startQuiz(shuffle(opt.point.ex.map(ex => ({ p: opt.point, e: ex }))), opt); else startToday(); }
+            if (e.target.closest("[data-again]")) { if (opt.point) startQuiz(shuffle(opt.point.ex.map(ex => ({ p: opt.point, e: ex }))), opt); else if (opt.type) startByType(opt.type); else startToday(); }
         };
         Q = null;
     }
@@ -499,5 +528,5 @@
     else if (qs.get("today") === "1" && PTS.length) { renderHome(); startToday(); }
     else renderHome();
 
-    window.__NP = { state: () => S, quiz: () => Q, buildToday, startQuiz, startToday, answer, renderPoint, renderHome, schedule, pStat, ik };
+    window.__NP = { state: () => S, quiz: () => Q, buildToday, startQuiz, startToday, startByType, answer, renderPoint, renderHome, schedule, pStat, ik };
 })();

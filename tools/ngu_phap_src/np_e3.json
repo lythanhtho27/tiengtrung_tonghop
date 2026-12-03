@@ -1,0 +1,151 @@
+[
+  {
+    "id": "e-jinguan-ruci",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Nối câu nhượng bộ 尽管如此 / 即便如此 / 虽说",
+    "pattern": "Câu trước。尽管如此/即便如此，S + 还是/仍然/也 + … · 虽说 + sự thật，可(是)/但是 + S + (还是/却) + …",
+    "explain": "尽管如此 và 即便如此 nghĩa là “mặc dù vậy, dù vậy”: 如此 = “như vậy”, chỉ lại điều vừa nói ở câu trước, nên chúng đứng ĐẦU câu (vế) sau, có dấu phẩy, phía sau thường có 还是, 仍然, 也, 却. 即便如此 nhấn mạnh hơn một chút, “cho dù như thế đi nữa”. 虽说 nghĩa như 虽然 (“tuy nói là, tuy”), khẩu ngữ hơn, mở đầu vế thứ nhất và đi với 可(是)/但是/还是. Vì đã mang nghĩa nhượng bộ, các từ này không đi với 所以/因此.",
+    "points": [
+      "尽管如此/即便如此 đứng đầu vế sau, chỉ lại câu trước; không mở đầu một câu khi chưa có gì phía trước.",
+      "Vế sau thường có 还是/仍然/也/却.",
+      "虽说 = 虽然 (khẩu ngữ), mở đầu vế đầu, đi với 可/可是/但是.",
+      "Đây là quan hệ trái ngược, không dùng chung với 所以/因此."
+    ],
+    "mistakes": [
+      {"wrong": "他已经很努力了，尽管如此，所以成绩还是不好。", "right": "他已经很努力了，尽管如此，成绩还是不好。", "why": "尽管如此 là nhượng bộ (dù vậy), đi với 还是; thêm 所以 (kết quả) là mâu thuẫn."},
+      {"wrong": "虽说天气不好，所以我们还是出发了。", "right": "虽说天气不好，可我们还是出发了。", "why": "虽说 giống 虽然, đi với 可/但是. 所以 là quan hệ nhân quả, không đi với 虽说."}
+    ],
+    "examples": [
+      {"zh": "这次考试很难。尽管如此，他还是考了九十分。", "vi": "Kỳ thi lần này rất khó. Mặc dù vậy, cậu ấy vẫn được chín mươi điểm."},
+      {"zh": "医生说手术有风险。即便如此，她也决定试一试。", "vi": "Bác sĩ nói ca phẫu thuật có rủi ro. Dù vậy, cô ấy vẫn quyết định thử."},
+      {"zh": "虽说他是第一次做饭，可做得还挺好吃的。", "vi": "Tuy là lần đầu nấu cơm nhưng anh ấy nấu khá ngon."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这份工作工资不高，也很辛苦。＿＿，他还是很喜欢。", "opts": ["尽管如此", "因此", "由此可见", "何况"], "a": 0, "vi": "Công việc này lương không cao, lại rất vất vả. Mặc dù vậy, anh ấy vẫn rất thích.", "why": "Câu trước nêu điểm xấu, câu sau lại “vẫn thích” → trái ngược, dùng 尽管如此 + 还是. 因此 là kết quả, sai ý."},
+      {"t": "choose", "q": "＿＿他已经六十岁了，可身体比年轻人还好。", "opts": ["虽说", "尽管如此", "即便如此", "因为"], "a": 0, "vi": "Tuy ông ấy đã sáu mươi tuổi nhưng sức khỏe còn tốt hơn người trẻ.", "why": "Chỗ trống mở đầu vế thứ nhất, vế sau có 可 → 虽说 (= 虽然). 尽管如此/即便如此 phải đứng sau một câu đã nói trước đó."},
+      {"t": "choose", "q": "我知道这件事很难。＿＿，我也要试一试。", "opts": ["即便如此", "因此", "可见", "况且"], "a": 0, "vi": "Tôi biết việc này rất khó. Dù vậy, tôi cũng phải thử.", "why": "Khó nhưng vẫn thử → nhượng bộ, 即便如此 + 也. 因此/可见 dẫn kết quả, kết luận, không hợp."},
+      {"t": "choose", "q": "虽说他是第一次参加比赛，＿＿表现得非常好。", "opts": ["可是", "所以", "而且", "因此"], "a": 0, "vi": "Tuy là lần đầu tham gia thi đấu nhưng anh ấy thể hiện rất tốt.", "why": "虽说 (= 虽然) đi với 可是/但是. 所以/因此 là quan hệ nhân quả."},
+      {"t": "choose", "q": "下了一整天的雨，路很难走。尽管如此，大家＿＿准时到了。", "opts": ["还是", "才", "却是", "再"], "a": 0, "vi": "Mưa suốt cả ngày, đường rất khó đi. Mặc dù vậy, mọi người vẫn đến đúng giờ.", "why": "尽管如此 thường đi với 还是 (vẫn). 才 là “muộn mới”, mâu thuẫn với 准时."},
+      {"t": "order", "parts": ["这个办法", "有不少缺点，", "即便如此，", "它", "仍然是", "最好的选择。"], "vi": "Cách này có không ít nhược điểm, dù vậy nó vẫn là lựa chọn tốt nhất.", "why": "即便如此 đứng đầu vế sau, sau câu nêu nhược điểm; 仍然 (vẫn) đứng sau chủ ngữ 它."},
+      {"t": "order", "parts": ["虽说", "他", "嘴上", "不承认，", "可", "心里", "还是很后悔。"], "alt": ["他虽说嘴上不承认，可心里还是很后悔。"], "vi": "Tuy ngoài miệng anh ấy không thừa nhận, nhưng trong lòng vẫn rất hối hận.", "why": "虽说 đứng trước hoặc sau chủ ngữ 他 ở vế đầu; 可 đứng đầu vế sau."},
+      {"t": "pos", "q": "这家店{A}不大，{B}东西{C}却很齐全，{D}价格也不贵。", "word": "虽说", "a": 0, "vi": "Cửa hàng này tuy không lớn nhưng đồ rất đầy đủ, giá cũng không đắt.", "why": "虽说 mở đầu vế nêu sự thật bị nhượng bộ (不大), đứng sau chủ ngữ 这家店; vế sau có 却 thể hiện ý trái ngược."},
+      {"t": "pos", "q": "大家都说这条路很危险。{A}他还是{B}决定{C}一个人{D}去试试。", "word": "即便如此，", "a": 0, "vi": "Mọi người đều nói con đường này rất nguy hiểm. Dù vậy, anh ấy vẫn quyết định đi thử một mình.", "why": "即便如此 chỉ lại câu trước, đứng đầu câu sau, trước chủ ngữ 他."},
+      {"t": "error", "opts": ["这本书很难懂。尽管如此，我还是把它看完了。", "虽说他年纪不大，可是经验很丰富。", "天气预报说有雨。即便如此，比赛也照常进行。", "他已经道歉了，尽管如此，所以我还是很生气。"], "a": 3, "fix": "他已经道歉了，尽管如此，我还是很生气。", "vi": "Anh ấy đã xin lỗi rồi, mặc dù vậy, tôi vẫn rất giận.", "why": "尽管如此 (nhượng bộ) không đi với 所以 (kết quả); chỉ cần 还是."},
+      {"t": "trans", "vi": "Tuy nói là đã sang xuân rồi nhưng trời vẫn còn rất lạnh.", "parts": ["虽说", "已经", "是春天了，", "可", "天气", "还是很冷。"], "extra": ["所以", "尽管如此"], "why": "“Tuy nói là… nhưng…” = 虽说…可…; không dùng 所以."},
+      {"t": "trans", "vi": "Chuyến bay bị hoãn hai tiếng. Dù vậy, cô ấy vẫn rất vui vẻ.", "parts": ["航班", "推迟了两个小时。", "尽管如此，", "她", "还是", "很开心。"], "extra": ["所以", "因此，"], "why": "“Dù vậy” chỉ lại câu trước = 尽管如此, đứng đầu câu sau; vế sau có 还是 (vẫn)."}
+    ]
+  },
+  {
+    "id": "e-zhibuguo-zhishi",
+    "level": 4,
+    "cat": "Câu phức & liên từ",
+    "title": "Chỉ là, có điều 只不过 / 不过 / 只是",
+    "pattern": "Ý chính，不过/只是/只不过 + điểm hạn chế nhỏ · S + 只是/只不过 + V/是… (chỉ là…)",
+    "explain": "不过 là “nhưng, có điều”, chuyển ý nhẹ hơn 但是. 只是 có hai cách dùng: (1) liên từ “chỉ có điều” — vế trước khen/nói ý chính, vế sau nêu một điểm chưa tốt nhỏ; (2) phó từ “chỉ là” — giảm nhẹ sự việc: 我只是有点儿累. 只不过 nghĩa giống 只是 nhưng nhấn mạnh “chỉ… thôi, có gì to tát đâu”. Khi dùng như “có điều”, vế sau phải là ý trái chiều với vế trước; nếu cùng chiều thì dùng 而且. Lưu ý: “chỉ là + danh từ” phải dùng 只是, vì 只 là phó từ, không đứng trực tiếp trước danh từ.",
+    "points": [
+      "不过/只是 (có điều) đứng đầu vế sau, nêu điểm chưa tốt nhỏ, nhẹ hơn 但是.",
+      "只是/只不过 (chỉ là) đứng sau chủ ngữ, trước động từ: 他只是开玩笑.",
+      "“Chỉ là + danh từ” = 只是 + danh từ: 他只是一个孩子, không nói 他只一个孩子.",
+      "Vế sau cùng chiều với vế trước thì dùng 而且, không dùng 只是/不过."
+    ],
+    "mistakes": [
+      {"wrong": "他只一个学生，没有那么多钱。", "right": "他只是一个学生，没有那么多钱。", "why": "只 là phó từ, cần đứng trước động từ; “chỉ là + danh từ” phải nói 只是."},
+      {"wrong": "他很聪明，只是很努力。", "right": "他很聪明，只是不太努力。", "why": "只是 (có điều) nêu điểm trái chiều, chưa tốt. Muốn thêm ý cùng chiều thì dùng 而且: 他很聪明，而且很努力."}
+    ],
+    "examples": [
+      {"zh": "这个房间很漂亮，只是离地铁站远了点儿。", "vi": "Căn phòng này rất đẹp, chỉ có điều hơi xa ga tàu điện ngầm."},
+      {"zh": "我不是不想帮你，只不过最近实在太忙了。", "vi": "Không phải tôi không muốn giúp bạn, chỉ là dạo này thật sự quá bận."},
+      {"zh": "他说得对，不过态度不太好。", "vi": "Anh ấy nói đúng, có điều thái độ không tốt lắm."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件衣服样子很好看，＿＿颜色我不太喜欢。", "opts": ["只是", "而且", "所以", "并且"], "a": 0, "vi": "Kiểu dáng chiếc áo này rất đẹp, chỉ có điều màu thì tôi không thích lắm.", "why": "Vế sau là điểm chưa ưng, trái chiều nhẹ với vế trước → 只是 (có điều). 而且/并且 dùng cho ý cùng chiều."},
+      {"t": "choose", "q": "你别生气，他＿＿跟你开个玩笑。", "opts": ["只不过", "但是", "而且", "虽然"], "a": 0, "vi": "Bạn đừng giận, anh ấy chỉ đùa với bạn thôi.", "why": "Chỗ trống nằm sau chủ ngữ, nghĩa “chỉ là” để giảm nhẹ → 只不过. 但是/而且 là liên từ, không đứng sau chủ ngữ như vậy."},
+      {"t": "choose", "q": "他＿＿一个孩子，你别对他要求太高。", "opts": ["只是", "只", "但是", "不仅"], "a": 0, "vi": "Nó chỉ là một đứa trẻ, bạn đừng đòi hỏi nó quá cao.", "why": "Trước danh từ 一个孩子 cần động từ 是 → 只是. Chỉ có 只 thì câu thiếu động từ."},
+      {"t": "choose", "q": "我很想跟你们一起去，＿＿明天要上班，去不了。", "opts": ["不过", "而且", "所以", "因此"], "a": 0, "vi": "Tôi rất muốn đi cùng các bạn, có điều mai phải đi làm, không đi được.", "why": "“Rất muốn đi” và “không đi được” trái chiều → 不过 (nhưng, có điều)."},
+      {"t": "choose", "q": "我＿＿想问问，没有别的意思。", "opts": ["只是", "但是", "而且", "所以"], "a": 0, "vi": "Tôi chỉ muốn hỏi thử thôi, không có ý gì khác.", "why": "只是 làm phó từ “chỉ là”, đứng sau chủ ngữ, trước động từ 想. Các từ còn lại là liên từ, không đứng ở vị trí này."},
+      {"t": "order", "parts": ["这个房间", "又干净", "又安静，", "只是", "离学校", "有点儿远。"], "vi": "Căn phòng này vừa sạch vừa yên tĩnh, chỉ có điều hơi xa trường.", "why": "Vế trước khen (又…又…), 只是 đứng đầu vế sau nêu điểm chưa tốt nhỏ."},
+      {"t": "order", "parts": ["我", "不是", "不想去，", "只不过", "最近太忙了。"], "vi": "Không phải tôi không muốn đi, chỉ là dạo này bận quá.", "why": "不是…，只不过… = không phải…, chỉ là… : vế sau giải thích lý do thật một cách nhẹ nhàng."},
+      {"t": "pos", "q": "这家饭馆的菜{A}很好吃，{B}服务员的态度{C}不太好{D}。", "word": "不过", "a": 1, "vi": "Món ăn của quán này rất ngon, có điều thái độ nhân viên phục vụ không tốt lắm.", "why": "不过 là liên từ, đứng đầu vế sau (trước chủ ngữ 服务员的态度), nêu ý trái chiều nhẹ."},
+      {"t": "pos", "q": "{A}别担心，{B}有点儿{C}感冒{D}，休息两天就好了。", "word": "只是", "a": 1, "vi": "Đừng lo, chỉ là hơi cảm thôi, nghỉ hai ngày là khỏi.", "why": "只是 (chỉ là) đứng trước cụm vị ngữ 有点儿感冒 để giảm nhẹ sự việc."},
+      {"t": "error", "opts": ["这件衣服很好看，只是有点儿贵。", "他只一个学生，哪有那么多钱？", "我只不过说了一句，他就生气了。", "这本书不错，不过有点儿难。"], "a": 1, "fix": "他只是一个学生，哪有那么多钱？", "vi": "Cậu ấy chỉ là một sinh viên, lấy đâu ra nhiều tiền như vậy?", "why": "Trước danh từ phải có động từ 是: 只是 + danh từ. 只 đứng một mình trước danh từ là sai."},
+      {"t": "trans", "vi": "Tôi không giận, chỉ là hơi thất vọng thôi.", "parts": ["我", "没有生气，", "只是", "有点儿", "失望。"], "extra": ["而且", "所以"], "why": "“Chỉ là” giảm nhẹ = 只是, đứng trước 有点儿 + tính từ."},
+      {"t": "trans", "vi": "Bài khóa này không khó, có điều hơi dài.", "parts": ["这篇课文", "不难，", "不过", "有点儿", "长。"], "extra": ["所以", "而且"], "why": "“Có điều” nêu điểm chưa tốt nhỏ = 不过 (hoặc 只是), đứng đầu vế sau."}
+    ]
+  },
+  {
+    "id": "e-bujin-ruci-ciwai",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Bổ sung ý 不仅如此 / 除此之外 / 另外 / 此外",
+    "pattern": "Câu trước，不仅如此，(S) + 还/也/更 + … · Câu trước，除此之外，(S) + 还 + … / 都/没有 + … · 此外/另外，… · 另外 + 数量 + N / 另外 + V",
+    "explain": "Bốn từ đều dùng để thêm ý, nhưng có khác nhau. 不仅如此 = “không chỉ vậy”: ý sau tăng tiến, cùng chiều và thường mạnh hơn ý trước, hay có 还/也/更. 除此之外 = “ngoài điều đó ra”: có thể bổ sung (除此之外，还…) hoặc loại trừ (除此之外，都…/没有…). 此外 = “ngoài ra”, văn viết, chỉ đứng đầu câu/vế. 另外 = “ngoài ra” khi nói, nhưng còn là tính từ/phó từ “khác, riêng”: 另外一个人 (một người khác), 另外找 (tìm cái khác). 此外 không dùng được như vậy.",
+    "points": [
+      "不仅如此: tăng tiến cùng chiều, sau thường có 还/也/更.",
+      "除此之外 có hai nghĩa: bổ sung (还) hoặc loại trừ (都/没有/别的…不).",
+      "此外 chỉ là liên từ đầu câu; 另外 còn đứng trước số lượng + danh từ hoặc trước động từ.",
+      "Viết đúng 除此之外, không lẫn với 除了…以外 thành 除了此以外."
+    ],
+    "mistakes": [
+      {"wrong": "我还有此外一个问题。", "right": "我还有另外一个问题。", "why": "此外 chỉ là liên từ đầu câu; “một… khác” phải dùng 另外 + số lượng + danh từ."},
+      {"wrong": "他会说英语，不仅如此，他不会说法语。", "right": "他会说英语，不仅如此，还会说法语。", "why": "不仅如此 là tăng tiến cùng chiều (không chỉ vậy, còn…), không nối với ý ngược lại."},
+      {"wrong": "除了此以外，我还学过日语。", "right": "除此之外，我还学过日语。", "why": "Cụm cố định là 除此之外; người học hay trộn với 除了…以外."}
+    ],
+    "examples": [
+      {"zh": "这款手机很便宜，不仅如此，质量也很好。", "vi": "Chiếc điện thoại này rất rẻ, không chỉ vậy, chất lượng cũng rất tốt."},
+      {"zh": "我每天要上课、做作业，除此之外，还要去打工。", "vi": "Mỗi ngày tôi phải lên lớp, làm bài tập, ngoài ra còn phải đi làm thêm."},
+      {"zh": "会议将讨论明年的计划。此外，还会选出新的负责人。", "vi": "Cuộc họp sẽ thảo luận kế hoạch năm sau. Ngoài ra, còn sẽ bầu ra người phụ trách mới."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "人来得比我们想的多，我们还需要＿＿两把椅子。", "opts": ["另外", "此外", "不仅如此", "除此之外"], "a": 0, "vi": "Người đến đông hơn chúng ta nghĩ, chúng ta còn cần thêm hai cái ghế nữa.", "why": "Đứng trước số lượng + danh từ (两把椅子) chỉ có 另外. Ba từ kia là liên từ, chỉ đứng đầu câu/vế."},
+      {"t": "choose", "q": "这家酒店环境很好，＿＿，服务员的态度也非常热情。", "opts": ["不仅如此", "尽管如此", "由此可见", "总之"], "a": 0, "vi": "Khách sạn này môi trường rất tốt, không chỉ vậy, thái độ nhân viên cũng rất nhiệt tình.", "why": "Thêm một ưu điểm cùng chiều → 不仅如此 + 也. 尽管如此 cần ý trái ngược; 由此可见 là suy luận, 总之 là tóm lại."},
+      {"t": "choose", "q": "我只会做蛋炒饭，＿＿，别的菜都不会做。", "opts": ["除此之外", "不仅如此", "另外", "而且"], "a": 0, "vi": "Tôi chỉ biết làm cơm rang trứng, ngoài ra món nào khác cũng không biết làm.", "why": "Ý loại trừ (ngoài cái đó ra thì không có gì khác) → 除此之外 + 都不. 不仅如此/另外/而且 chỉ dùng để bổ sung thêm."},
+      {"t": "choose", "q": "这个方法不但没有解决问题，＿＿，还让问题变得更严重了。", "opts": ["不仅如此", "尽管如此", "否则", "可见"], "a": 0, "vi": "Cách này không những không giải quyết được vấn đề, không chỉ vậy, còn khiến vấn đề nghiêm trọng hơn.", "why": "Ý sau tăng tiến, mạnh hơn ý trước (còn tệ hơn) → 不仅如此 + 还/更."},
+      {"t": "choose", "q": "这个房间太小了，我们＿＿找一个大一点儿的吧。", "opts": ["另外", "此外", "不仅如此", "除此之外"], "a": 0, "vi": "Căn phòng này nhỏ quá, chúng ta tìm một phòng khác rộng hơn đi.", "why": "Chỗ trống đứng sau chủ ngữ, trước động từ 找, nghĩa “khác, riêng” → chỉ 另外 làm được phó từ như vậy."},
+      {"t": "order", "parts": ["他", "会说", "汉语和英语，", "除此之外，", "还会", "一点儿日语。"], "vi": "Anh ấy biết nói tiếng Trung và tiếng Anh, ngoài ra còn biết một chút tiếng Nhật.", "why": "除此之外 đứng đầu vế bổ sung, sau đó dùng 还 + động từ."},
+      {"t": "order", "parts": ["这个公园", "很大，", "不仅如此，", "里面", "还有", "一个漂亮的湖。"], "vi": "Công viên này rất rộng, không chỉ vậy, bên trong còn có một cái hồ đẹp.", "why": "不仅如此 đứng đầu vế sau, nối ý tăng tiến; 还有 = còn có."},
+      {"t": "pos", "q": "我们{A}需要{B}准备{C}一些水，{D}还要带上地图。", "word": "此外，", "a": 3, "vi": "Chúng ta cần chuẩn bị một ít nước, ngoài ra còn phải mang theo bản đồ.", "why": "此外 là liên từ, đứng đầu vế bổ sung, trước 还要."},
+      {"t": "pos", "q": "这家店的面包很好吃，{A}价格{B}也很{C}便宜{D}。", "word": "不仅如此，", "a": 0, "vi": "Bánh mì của tiệm này rất ngon, không chỉ vậy, giá cũng rất rẻ.", "why": "不仅如此 đứng đầu vế sau, trước chủ ngữ 价格, không chen giữa chủ ngữ và vị ngữ."},
+      {"t": "error", "opts": ["我还有另外一个问题想问你。", "他工作很努力，不仅如此，还经常帮助同事。", "我去过北京，除了此之外，还去过上海。", "会议讨论了三个问题。此外，还决定了下次开会的时间。"], "a": 2, "fix": "我去过北京，除此之外，还去过上海。", "vi": "Tôi đã đến Bắc Kinh, ngoài ra còn đến Thượng Hải.", "why": "Cụm cố định là 除此之外, không có 除了此之外."},
+      {"t": "trans", "vi": "Ngoài ra, mọi người còn phải mang theo hộ chiếu.", "parts": ["此外，", "大家", "还要", "带上", "护照。"], "extra": ["另外一个", "不仅"], "why": "“Ngoài ra” đầu câu = 此外 (hoặc 另外), sau có 还要."},
+      {"t": "trans", "vi": "Căn phòng này ồn quá, chúng ta tìm một phòng khác đi.", "parts": ["这个房间", "太吵了，", "我们", "另外", "找一间吧。"], "extra": ["此外", "除此之外"], "why": "“Tìm cái khác” = 另外 + V. 此外/除此之外 chỉ là liên từ đầu câu, không đứng trước động từ."}
+    ]
+  },
+  {
+    "id": "e-fanzheng-wulun-ruhe",
+    "level": 5,
+    "cat": "Câu phức & liên từ",
+    "title": "Dù sao đi nữa 反正 / 不管怎样 / 无论如何",
+    "pattern": "反正 + sự thật chắc chắn，(đề nghị/quyết định) · 不管/无论…，反正 + … · 不管怎样/无论如何，S + 都/也/一定 + …",
+    "explain": "反正 = “đằng nào thì, dù sao thì”: nêu một sự thật không thay đổi rồi dựa vào đó để đề nghị hay quyết định (反正明天放假，今晚晚点儿睡吧), hoặc đứng ở vế sau câu 不管… để khẳng định kết quả không đổi. 不管怎样 và 无论如何 = “dù thế nào đi nữa”: bất kể tình huống ra sao, ý chí/kết quả vẫn vậy; sau thường có 都, 也, 一定, 必须. 无论如何 trang trọng và nhấn mạnh quyết tâm hơn. Khác biệt chính: 反正 đi với một SỰ THẬT làm lý do; 无论如何/不管怎样 không dẫn ra lý do. Ngoài ra 反正 không thay được 不管 trước câu hỏi lựa chọn (来不来, 同意不同意).",
+    "points": [
+      "反正 + sự thật làm lý do: 反正时间还早，我们走路去吧.",
+      "不管 A 不 A，反正…: 反正 đứng ở vế sau, không thay cho 不管 ở vế trước.",
+      "不管怎样/无论如何 + 都/也/一定/必须…: nhấn mạnh quyết tâm, bất kể tình huống.",
+      "无论如何 là cụm cố định, trang trọng hơn 不管怎样."
+    ],
+    "mistakes": [
+      {"wrong": "无论如何明天放假，我们今晚去看电影吧。", "right": "反正明天放假，我们今晚去看电影吧。", "why": "“Mai được nghỉ” là sự thật dùng làm lý do → 反正. 无论如何 nghĩa là “dù thế nào”, không dẫn ra lý do."},
+      {"wrong": "反正他来不来，我都要去。", "right": "不管他来不来，我都要去。", "why": "Trước câu hỏi lựa chọn (来不来) phải dùng 不管/无论. 反正 đứng ở vế sau: 不管他来不来，反正我要去."}
+    ],
+    "examples": [
+      {"zh": "反正时间还早，我们走路过去吧。", "vi": "Đằng nào cũng còn sớm, chúng ta đi bộ qua đi."},
+      {"zh": "不管怎样，你先吃点儿东西再说。", "vi": "Dù thế nào thì bạn cũng ăn chút gì đã rồi tính."},
+      {"zh": "不管你信不信，反正我没拿你的东西。", "vi": "Bạn tin hay không thì tùy, dù sao tôi cũng không lấy đồ của bạn."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿明天不上班，今天晚上我们看场电影吧。", "opts": ["反正", "无论如何", "不管", "尽管"], "a": 0, "vi": "Đằng nào mai cũng không đi làm, tối nay chúng ta đi xem phim đi.", "why": "“Mai không đi làm” là sự thật làm lý do cho lời đề nghị → 反正. 无论如何/不管 không dẫn ra lý do; 尽管 là nhượng bộ, sai ý."},
+      {"t": "choose", "q": "这件事很重要，你＿＿都要在今天完成。", "opts": ["无论如何", "即使", "尽管", "况且"], "a": 0, "vi": "Việc này rất quan trọng, dù thế nào bạn cũng phải hoàn thành trong hôm nay.", "why": "Nhấn mạnh quyết tâm bất kể tình huống, sau có 都 → 无论如何. 即使/尽管 cần một vế điều kiện đi kèm."},
+      {"t": "choose", "q": "不管你同意不同意，＿＿我已经决定了。", "opts": ["反正", "尽管", "否则", "即使"], "a": 0, "vi": "Bạn đồng ý hay không thì tùy, dù sao tôi cũng đã quyết định rồi.", "why": "Vế trước có 不管…, vế sau khẳng định kết quả không đổi → 反正."},
+      {"t": "choose", "q": "＿＿，你都要先把身体养好。", "opts": ["不管怎样", "虽然这样", "由此可见", "因此"], "a": 0, "vi": "Dù thế nào đi nữa, bạn cũng phải dưỡng sức khỏe cho tốt trước đã.", "why": "Vế sau có 都 → cần một cụm “bất kể” phía trước: 不管怎样. 虽然 không đi với 都; 由此可见/因此 dẫn kết luận, kết quả."},
+      {"t": "choose", "q": "我们走路去吧，＿＿也不远。", "opts": ["反正", "无论如何", "不管怎样", "即使"], "a": 0, "vi": "Chúng ta đi bộ đi, đằng nào cũng không xa.", "why": "“Không xa” là sự thật làm lý do cho đề nghị đi bộ → 反正. 无论如何/不管怎样 không dùng để nêu lý do."},
+      {"t": "order", "parts": ["这次机会", "很难得，", "你", "无论如何", "都要", "试一试。"], "alt": ["这次机会很难得，无论如何你都要试一试。"], "vi": "Cơ hội lần này rất hiếm có, dù thế nào bạn cũng phải thử.", "why": "无论如何 đứng trước hoặc sau chủ ngữ 你, sau đó là 都要 + động từ."},
+      {"t": "order", "parts": ["你", "别着急，", "反正", "时间", "还早，", "慢慢来。"], "alt": ["反正时间还早，你别着急，慢慢来。"], "vi": "Bạn đừng vội, đằng nào cũng còn sớm, cứ từ từ.", "why": "反正 + sự thật (时间还早) làm lý do cho lời khuyên “đừng vội, từ từ”."},
+      {"t": "pos", "q": "这件事{A}你{B}无论如何{C}要{D}保密。", "word": "都", "a": 2, "vi": "Việc này dù thế nào bạn cũng phải giữ bí mật.", "why": "无论如何 thường đi với 都/也, đặt ngay sau 无论如何 và trước động từ năng nguyện 要."},
+      {"t": "pos", "q": "这个问题{A}我想了{B}很久，{C}也{D}想不明白。", "word": "无论如何", "a": 2, "vi": "Vấn đề này tôi đã nghĩ rất lâu, dù thế nào cũng không nghĩ ra.", "why": "无论如何 đứng trước 也: 无论如何也 + V不…, nhấn mạnh “thế nào cũng không…”."},
+      {"t": "error", "opts": ["反正时间还多，我们再逛一会儿吧。", "不管怎样，你都应该先给他打个电话。", "反正你去不去，我都要去。", "这件事无论如何都不能告诉她。"], "a": 2, "fix": "不管你去不去，我都要去。", "vi": "Dù bạn có đi hay không, tôi cũng sẽ đi.", "why": "Trước câu hỏi lựa chọn (去不去) phải dùng 不管/无论, không dùng 反正."},
+      {"t": "trans", "vi": "Dù thế nào đi nữa, chúng ta cũng phải đến đúng giờ.", "parts": ["无论如何", "我们", "都要", "准时", "到达。"], "alt": ["我们无论如何都要准时到达。"], "extra": ["尽管", "就要"], "why": "“Dù thế nào… cũng…” = 无论如何…都…; 无论如何 đứng trước hoặc sau chủ ngữ."},
+      {"t": "trans", "vi": "Đằng nào cũng không kịp nữa rồi, chúng ta đừng chạy nữa.", "parts": ["反正", "也", "来不及了，", "我们", "别跑了。"], "extra": ["尽管", "不管"], "why": "“Đằng nào cũng…” + sự thật làm lý do = 反正 (也)…."}
+    ]
+  }
+]

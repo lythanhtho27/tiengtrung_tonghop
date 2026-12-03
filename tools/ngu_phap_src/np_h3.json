@@ -1,0 +1,158 @@
+[
+  {
+    "id": "h-gantan",
+    "level": 3,
+    "cat": "Cấu trúc cố định",
+    "title": "Câu cảm thán (太…了 / 可…了 / …极了 / 多么…啊 / 真…)",
+    "pattern": "太 + tính từ + 了！ · 可 + tính từ + 了！ (khẩu ngữ) · Tính từ + 极了 · 多(么) + tính từ + 啊！/ 多么 + tính từ + 的 + N + 啊！ · 真 + tính từ！ (chỉ làm vị ngữ)",
+    "explain": "Các cách nói \"quá, lắm, thật là\" trong câu cảm thán. 太…了 và 可…了 phải có 了 ở cuối. 极了 đứng sau tính từ, phía trước không thêm 很/非常. 多(么)…啊 là câu cảm thán có 啊 cuối câu. 真 chỉ dùng làm vị ngữ (这个人真好！), không đứng trong cụm bổ nghĩa cho danh từ: không nói 一个真好的人, mà nói 一个很好的人. Tiếng Việt \"một người thật tốt\" dễ làm người Việt dùng sai 真.",
+    "points": [
+      "太…了、可…了: không bỏ 了 khi cảm thán",
+      "Tính từ + 极了: không có 很/非常 phía trước",
+      "多(么) + tính từ + 啊！; có thể + 的 + danh từ: 多么美的地方啊！",
+      "真 + tính từ chỉ làm vị ngữ: ✗真好的人 → 很好的人",
+      "不太 + tính từ = không… lắm (không phải cảm thán)"
+    ],
+    "mistakes": [
+      {"wrong": "今天很热极了。", "right": "今天热极了。", "why": "极了 đã chỉ mức độ cao nhất, không thêm 很 phía trước."},
+      {"wrong": "她是一个真漂亮的女孩。", "right": "她是一个很漂亮的女孩。", "why": "真 không đứng trong định ngữ trước danh từ; dùng 很/非常. Muốn dùng 真 thì nói: 这个女孩真漂亮！"},
+      {"wrong": "这个菜太好吃！", "right": "这个菜太好吃了！", "why": "Cảm thán với 太 cần 了 ở cuối câu."}
+    ],
+    "examples": [
+      {"zh": "这儿的风景太美了！", "vi": "Phong cảnh ở đây đẹp quá!"},
+      {"zh": "你的女儿可聪明了。", "vi": "Con gái bạn thông minh lắm."},
+      {"zh": "听到这个消息，他高兴极了。", "vi": "Nghe tin này, anh ấy vui vô cùng."},
+      {"zh": "多么可爱的小狗啊！", "vi": "Con chó con đáng yêu biết bao!"}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这部电影＿＿有意思了，你一定要去看。", "opts": ["太", "很", "非常", "真"], "a": 0, "vi": "Bộ phim này hay quá, bạn nhất định phải đi xem.", "why": "Có 了 ở cuối để cảm thán → 太…了. 很/非常/真 không đi với 了 theo cách này."},
+      {"t": "choose", "q": "听说你考上了北京大学，我高兴＿＿！", "opts": ["极了", "很了", "太了", "非常"], "a": 0, "vi": "Nghe nói bạn đỗ Đại học Bắc Kinh, tôi vui vô cùng!", "why": "Tính từ + 极了 đứng sau tính từ. 太 và 非常 phải đứng trước tính từ."},
+      {"t": "choose", "q": "她是一个＿＿热情的人，大家都喜欢她。", "opts": ["很", "真", "太", "极"], "a": 0, "vi": "Cô ấy là một người rất nhiệt tình, mọi người đều thích cô ấy.", "why": "Trong cụm bổ nghĩa cho danh từ (…的人) dùng 很, không dùng 真. 太热情 là \"nhiệt tình quá mức\", không hợp với vế sau."},
+      {"t": "choose", "q": "这里的夜景＿＿！", "opts": ["多么美啊", "太美啊", "很美极了"], "a": 0, "vi": "Cảnh đêm ở đây đẹp biết bao!", "why": "多么 + tính từ + 啊 là câu cảm thán đúng. 太 phải đi với 了; 极了 không có 很 phía trước."},
+      {"t": "choose", "q": "你做的红烧鱼＿＿好吃了！", "opts": ["可", "很", "非常", "真"], "a": 0, "vi": "Món cá kho bạn nấu ngon lắm!", "why": "Khẩu ngữ: 可 + tính từ + 了 = lắm, quá. Có 了 cuối nên không dùng 很/非常/真."},
+      {"t": "order", "parts": ["这家", "饭馆的", "饺子", "好吃", "极了。"], "vi": "Sủi cảo của quán này ngon tuyệt.", "why": "极了 đứng ngay sau tính từ, ở cuối câu."},
+      {"t": "order", "parts": ["他", "汉字", "写得", "可漂亮了！"], "alt": ["汉字他写得可漂亮了！"], "vi": "Chữ Hán anh ấy viết đẹp lắm!", "why": "Bổ ngữ trình độ: 写得 + 可漂亮了; 可…了 dùng khi khen trong khẩu ngữ."},
+      {"t": "pos", "q": "{A}今天{B}的天气{C}好{D}了！", "word": "太", "a": 2, "vi": "Thời tiết hôm nay đẹp quá!", "why": "太 đứng ngay trước tính từ 好, 了 ở cuối: 太好了."},
+      {"t": "pos", "q": "{A}这{B}是{C}聪明的{D}孩子啊！", "word": "多么", "a": 2, "vi": "Đây là một đứa trẻ thông minh biết bao!", "why": "多么 + tính từ + 的 + danh từ + 啊: 多么 đứng trước 聪明."},
+      {"t": "error", "opts": ["这件衣服太贵了！", "他是一个真认真的学生。", "那儿的风景美极了。", "你妹妹可聪明了！"], "a": 1, "fix": "他是一个很认真的学生。", "vi": "Cậu ấy là một học sinh rất chăm chỉ.", "why": "真 không đứng trong cụm bổ nghĩa cho danh từ (…的学生); dùng 很."},
+      {"t": "trans", "vi": "Hôm nay lạnh quá!", "parts": ["今天", "太", "冷", "了！"], "extra": ["很", "极"], "why": "\"…quá!\" cảm thán → 太 + tính từ + 了."},
+      {"t": "trans", "vi": "Đây là một cuốn sách rất hay.", "parts": ["这", "是", "一本", "很有意思的", "书。"], "extra": ["真有意思的", "太有意思"], "why": "Bổ nghĩa cho danh từ dùng 很 + tính từ + 的; không dùng 真 ở vị trí này."}
+    ]
+  },
+  {
+    "id": "h-cong-qi",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "Mốc thời gian (从…起 / 到…为止 / 自…以来 / …以来)",
+    "pattern": "从 + thời điểm + 起 (bắt đầu từ…) · 到 + thời điểm + 为止 (tính đến…) · (自/自从) + thời điểm/sự việc + 以来 (từ… đến nay) · Khoảng thời gian + 以来: 几年以来",
+    "explain": "从…起 nêu điểm bắt đầu, hay dùng cho kế hoạch, quy định từ nay về sau: 从明天起. 到…为止 nêu điểm kết thúc của một khoảng tính toán: 到目前为止 (tính đến nay). (自)…以来 = \"từ… cho đến nay\", chỉ dùng cho khoảng từ quá khứ đến hiện tại, thường đi với 一直、已经; không dùng với thời điểm tương lai. Đây là các cặp cố định: không nói 从明天以来, 到现在止.",
+    "points": [
+      "从…起: điểm bắt đầu, thường cho tương lai/quy định (从下周起)",
+      "到…为止: điểm kết thúc (到今天为止、到目前为止)",
+      "(自/自从)…以来: từ quá khứ đến nay, không dùng cho tương lai",
+      "以来 có thể sau khoảng thời gian: 三年以来、几个月以来",
+      "Không trộn cặp: ✗从…为止, ✗到…以来"
+    ],
+    "mistakes": [
+      {"wrong": "从明天以来，我要早起。", "right": "从明天起，我要早起。", "why": "以来 chỉ khoảng từ quá khứ đến nay; điểm bắt đầu trong tương lai dùng 从…起."},
+      {"wrong": "到现在止，他还没回来。", "right": "到现在为止，他还没回来。", "why": "Cặp cố định là 到…为止, không bỏ 为."},
+      {"wrong": "自从上大学来，我很少回家。", "right": "自从上大学以来，我很少回家。", "why": "Vế sau phải là 以来, không chỉ 来."}
+    ],
+    "examples": [
+      {"zh": "从下个月起，我们每天上午八点上班。", "vi": "Từ tháng sau, chúng ta đi làm lúc tám giờ sáng mỗi ngày."},
+      {"zh": "到目前为止，已经有五百人报名了。", "vi": "Tính đến nay đã có năm trăm người đăng ký."},
+      {"zh": "自从搬到这里以来，我很少生病。", "vi": "Từ khi chuyển đến đây, tôi ít khi bị ốm."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "＿＿下周一起，图书馆周末也开放。", "opts": ["从", "到", "在", "离"], "a": 0, "vi": "Từ thứ Hai tuần sau, thư viện mở cửa cả cuối tuần.", "why": "Phía sau có 起 → cặp 从…起 (bắt đầu từ)."},
+      {"t": "choose", "q": "到今天＿＿，我们已经收到了两百多份申请。", "opts": ["为止", "以来", "起", "开始"], "a": 0, "vi": "Tính đến hôm nay, chúng tôi đã nhận được hơn hai trăm hồ sơ.", "why": "Đầu cặp là 到 → vế sau là 为止 (tính đến)."},
+      {"t": "choose", "q": "自从来到中国＿＿，他交了很多中国朋友。", "opts": ["以来", "为止", "起来", "之前"], "a": 0, "vi": "Từ khi đến Trung Quốc, anh ấy đã kết bạn với nhiều người Trung Quốc.", "why": "自从…以来 = từ khi… đến nay. 为止 đi với 到; 自从 không đi với 之前."},
+      {"t": "choose", "q": "从明天＿＿，我每天早上跑步半个小时。", "opts": ["起", "以来", "为止", "以前"], "a": 0, "vi": "Từ ngày mai, mỗi sáng tôi chạy bộ nửa tiếng.", "why": "Thời điểm tương lai + kế hoạch → 从…起. 以来 chỉ dùng cho quá khứ đến nay."},
+      {"t": "choose", "q": "几个月＿＿，他一直在准备考试。", "opts": ["以来", "为止", "起", "从"], "a": 0, "vi": "Mấy tháng nay, anh ấy luôn chuẩn bị cho kỳ thi.", "why": "Khoảng thời gian + 以来 = suốt… nay, hay đi với 一直."},
+      {"t": "order", "parts": ["从", "下个月", "起，", "这条街", "不能停车了。"], "alt": ["这条街从下个月起，不能停车了。"], "vi": "Từ tháng sau, con phố này không được đỗ xe nữa.", "why": "从 + thời điểm + 起 làm trạng ngữ ở đầu câu (hoặc sau chủ ngữ)."},
+      {"t": "order", "parts": ["到", "目前", "为止，", "这个问题", "还没有解决。"], "vi": "Tính đến nay, vấn đề này vẫn chưa được giải quyết.", "why": "到 + thời điểm + 为止 đóng khung mốc thời gian, đặt đầu câu."},
+      {"t": "pos", "q": "{A}自{B}去年{C}，{D}这里的房价一直在涨。", "word": "以来", "a": 2, "vi": "Từ năm ngoái đến nay, giá nhà ở đây liên tục tăng.", "why": "自 + thời điểm + 以来: 以来 đứng ngay sau 去年."},
+      {"t": "pos", "q": "{A}我们{B}从今天{C}，{D}每天都要说汉语。", "word": "起", "a": 2, "vi": "Từ hôm nay, mỗi ngày chúng ta đều phải nói tiếng Trung.", "why": "从 + thời điểm + 起: 起 đứng ngay sau 今天."},
+      {"t": "error", "opts": ["从下周起，我们开始放假。", "到现在为止，他一次都没迟到过。", "从明天以来，我要好好学习。", "工作以来，她一直很努力。"], "a": 2, "fix": "从明天起，我要好好学习。", "vi": "Từ ngày mai, tôi sẽ học hành chăm chỉ.", "why": "以来 chỉ khoảng từ quá khứ đến hiện tại; với thời điểm tương lai dùng 从…起."},
+      {"t": "trans", "vi": "Tính đến hôm qua, đã có ba trăm người đăng ký.", "parts": ["到", "昨天", "为止，", "已经有", "三百人报名了。"], "extra": ["以来，", "起，"], "why": "\"Tính đến…\" → 到…为止."},
+      {"t": "trans", "vi": "Từ khi tốt nghiệp đến nay, anh ấy vẫn luôn làm việc ở Thượng Hải.", "parts": ["毕业", "以来，", "他", "一直在上海", "工作。"], "extra": ["为止，", "起来，"], "why": "\"Từ khi… đến nay\" → (sự việc) + 以来, hay đi với 一直."}
+    ]
+  },
+  {
+    "id": "h-yixia-yihuir",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "Một chút, một lát, bỗng chốc (一下 / 一会儿 / 一下子)",
+    "pattern": "V + 一下 (+ O): 看一下、介绍一下 (làm thử, làm nhanh) · V + (了) + 一会儿: 休息一会儿、等了一会儿 (một lúc) · 一会儿 + (就) + V: 一会儿就来 (lát nữa) · 一下子 + V: 一下子明白了 (bỗng chốc, ngay lập tức)",
+    "explain": "一下 đứng sau động từ, làm cho hành động nhẹ nhàng, nhanh, lịch sự: 请等一下、你看一下. 一会儿 sau động từ chỉ một khoảng thời gian ngắn (vài phút): 休息一会儿; đứng trước động từ thì nghĩa là \"lát nữa\": 我一会儿就回来. 一下子 đứng trước động từ, nghĩa \"bỗng chốc, trong nháy mắt\", nói một thay đổi xảy ra rất nhanh: 灯一下子亮了. 了 đứng sau động từ, trước 一下/一会儿: 看了一下.",
+    "points": [
+      "一下 đứng SAU động từ: 看一下, ✗一下看",
+      "一会儿 sau động từ = một lúc; trước động từ = lát nữa",
+      "一下子 đứng TRƯỚC động từ = bỗng chốc, ngay lập tức",
+      "了 đặt giữa: 看了一下、等了一会儿 (✗看一下了)"
+    ],
+    "mistakes": [
+      {"wrong": "我一下看这本书。", "right": "我看一下这本书。", "why": "一下 đứng sau động từ, khác tiếng Việt \"xem qua một chút\" có thể đổi chỗ."},
+      {"wrong": "他休息一会儿了，又开始工作。", "right": "他休息了一会儿，又开始工作。", "why": "了 đứng ngay sau động từ, trước 一会儿."},
+      {"wrong": "你等等，我一下子就回来。", "right": "你等等，我一会儿就回来。", "why": "\"Lát nữa\" (việc sắp làm) dùng 一会儿; 一下子 nói một thay đổi bỗng chốc xảy ra."}
+    ],
+    "examples": [
+      {"zh": "请等一下，我马上来。", "vi": "Xin chờ một chút, tôi đến ngay."},
+      {"zh": "我们休息一会儿再走吧。", "vi": "Chúng ta nghỉ một lát rồi đi tiếp nhé."},
+      {"zh": "听了老师的话，他一下子明白了。", "vi": "Nghe thầy nói, cậu ấy bỗng chốc hiểu ra."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "你先坐，我＿＿就回来。", "opts": ["一会儿", "刚才", "一直"], "a": 0, "vi": "Bạn ngồi trước đi, lát nữa tôi quay lại.", "why": "Trước động từ, nghĩa \"lát nữa\" → 一会儿 (+ 就). 刚才 chỉ quá khứ."},
+      {"t": "choose", "q": "灯＿＿全灭了，房间里什么也看不见。", "opts": ["一下子", "一会儿", "有点儿"], "a": 0, "vi": "Đèn bỗng chốc tắt hết, trong phòng không nhìn thấy gì cả.", "why": "Thay đổi xảy ra đột ngột → 一下子 + động từ."},
+      {"t": "choose", "q": "我在门口等了他＿＿，他还是没来。", "opts": ["一会儿", "有点儿", "一点儿"], "a": 0, "vi": "Tôi đợi anh ấy ở cửa một lúc, anh ấy vẫn không đến.", "why": "Thời lượng ngắn sau động từ → 一会儿. 有点儿 đứng trước tính từ; 一点儿 chỉ số lượng."},
+      {"t": "choose", "q": "麻烦你＿＿，我去拿个东西，马上回来。", "opts": ["等我一下", "一下等我", "等一下子我"], "a": 0, "vi": "Phiền bạn đợi tôi một chút, tôi đi lấy đồ, quay lại ngay.", "why": "一下 đứng sau động từ (và sau đại từ chỉ người): 等我一下. 一下 không đứng trước động từ."},
+      {"t": "choose", "q": "他休息＿＿，又开始工作了。", "opts": ["了一会儿", "一会儿了", "了有点儿"], "a": 0, "vi": "Anh ấy nghỉ một lát rồi lại bắt đầu làm việc.", "why": "了 đứng ngay sau động từ, rồi mới tới thời lượng: 休息了一会儿."},
+      {"t": "order", "parts": ["这件事", "我想", "跟你", "商量", "一下。"], "vi": "Việc này tôi muốn bàn với bạn một chút.", "why": "跟你 đứng trước động từ; 一下 đứng sau động từ 商量."},
+      {"t": "order", "parts": ["下课铃", "一响，", "孩子们", "一下子", "跑出了教室。"], "vi": "Chuông tan học vừa reo, bọn trẻ đã ào ra khỏi lớp trong nháy mắt.", "why": "一下子 đứng trước động từ (跑出), sau chủ ngữ."},
+      {"t": "pos", "q": "{A}你{B}来{C}介绍{D}自己吧。", "word": "一下", "a": 3, "vi": "Bạn giới thiệu bản thân một chút đi.", "why": "一下 đứng ngay sau động từ 介绍, trước tân ngữ 自己."},
+      {"t": "pos", "q": "听了{A}这个消息，他{B}哭{C}了{D}起来。", "word": "一下子", "a": 1, "vi": "Nghe tin này, anh ấy bỗng òa khóc.", "why": "一下子 đứng trước động từ: 一下子哭了起来."},
+      {"t": "error", "opts": ["请你等一下，我马上来。", "我们休息一会儿再走吧。", "他看一下了那封信。", "听了这个笑话，大家一下子都笑了。"], "a": 2, "fix": "他看了一下那封信。", "vi": "Anh ấy xem qua lá thư đó.", "why": "了 đặt ngay sau động từ, trước 一下: 看了一下."},
+      {"t": "trans", "vi": "Bạn đợi tôi một lát nhé.", "parts": ["你", "等", "我", "一会儿", "吧。"], "extra": ["一下子", "了"], "why": "\"Một lát\" (thời lượng) → 一会儿 đặt sau động từ và người: 等我一会儿."},
+      {"t": "trans", "vi": "Trời bỗng chốc tối sầm lại.", "parts": ["天", "一下子", "就", "黑了。"], "extra": ["一会儿", "黑一下"], "why": "\"Bỗng chốc\" → 一下子 trước động từ/tính từ, thường kèm 就."}
+    ]
+  },
+  {
+    "id": "h-zui-bishuidou",
+    "level": 5,
+    "cat": "So sánh",
+    "title": "So sánh nhất (最 / 比谁都 / 比什么都 / 没有比…更…的 / 再…不过了)",
+    "pattern": "最 + tính từ · A + 比谁都 + tính từ (hơn ai hết) · A + 比什么都 + tính từ (hơn bất cứ điều gì) · 没有比 + B + 更 + tính từ + 的 + (N) + 了 (không có gì… hơn B) · 再 + tính từ + 不过了 (… hết mức)",
+    "explain": "Ngoài 最, tiếng Trung có nhiều cách nói \"nhất\" mạnh hơn. 比谁都 dùng khi so với người (他比谁都努力), 比什么都 khi so với sự vật, sự việc (健康比什么都重要). Sau hai cụm này là tính từ trơn, không thêm 很/非常/最. 没有比…更…的…了 = \"không có… nào… hơn…\", trong câu 比 dùng 更, không dùng 最. 再 + tính từ + 不过了 = \"… hết mức, không gì hơn\": 再好不过了.",
+    "points": [
+      "比谁都 (người) / 比什么都 (sự vật) + tính từ trơn",
+      "Không có 很/非常/最 sau 比谁都、比什么都",
+      "没有比 B 更 + tính từ + 的 + N + 了: dùng 更, không dùng 最",
+      "再 + tính từ + 不过了: 再合适不过了、再简单不过了"
+    ],
+    "mistakes": [
+      {"wrong": "他比谁都很努力。", "right": "他比谁都努力。", "why": "Câu có 比 không dùng 很 trước tính từ; người Việt hay dịch \"rất\" sang."},
+      {"wrong": "健康比谁都重要。", "right": "健康比什么都重要。", "why": "So với sự vật (tiền bạc, công việc…) dùng 比什么都; 比谁都 dùng khi so với người."},
+      {"wrong": "没有比他最聪明的人了。", "right": "没有比他更聪明的人了。", "why": "Có 比 thì dùng 更, không dùng 最."}
+    ],
+    "examples": [
+      {"zh": "在我们家，奶奶起得最早。", "vi": "Trong nhà tôi, bà dậy sớm nhất."},
+      {"zh": "这件事他比谁都清楚。", "vi": "Chuyện này anh ấy rõ hơn ai hết."},
+      {"zh": "没有比自己的家更舒服的地方了。", "vi": "Không có nơi nào thoải mái hơn nhà mình."},
+      {"zh": "你能来帮忙，那真是再好不过了。", "vi": "Bạn đến giúp được thì còn gì tốt bằng."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件事交给小李做吧，他比谁都＿＿。", "opts": ["认真", "很认真", "最认真", "非常认真"], "a": 0, "vi": "Việc này giao cho Tiểu Lý làm đi, cậu ấy nghiêm túc hơn ai hết.", "why": "Sau 比谁都 dùng tính từ trơn, không thêm 很/非常/最."},
+      {"t": "choose", "q": "对一个学生来说，健康比＿＿都重要。", "opts": ["什么", "谁", "哪儿", "怎么"], "a": 0, "vi": "Đối với một học sinh, sức khỏe quan trọng hơn bất cứ thứ gì.", "why": "So sánh sức khỏe với các sự việc khác → 比什么都. 比谁都 dùng khi so với người."},
+      {"t": "choose", "q": "你能来参加我的婚礼，那就再好＿＿了。", "opts": ["不过", "最", "更", "极"], "a": 0, "vi": "Bạn đến dự đám cưới của tôi được thì còn gì tốt bằng.", "why": "Khung cố định 再 + tính từ + 不过了 = hết mức."},
+      {"t": "choose", "q": "没有比这＿＿简单的办法了。", "opts": ["更", "最", "很", "太"], "a": 0, "vi": "Không có cách nào đơn giản hơn cách này.", "why": "Khung 没有比…更…的…了: có 比 thì dùng 更."},
+      {"t": "choose", "q": "在全班同学中，他跑得＿＿快。", "opts": ["最", "比谁", "很多"], "a": 0, "vi": "Trong các bạn cả lớp, cậu ấy chạy nhanh nhất.", "why": "Có phạm vi \"在…中\" → 最. 比谁 phải đi với 都; 很多 không đứng trước tính từ."},
+      {"t": "order", "parts": ["这个", "问题", "他", "比谁都", "清楚。"], "vi": "Vấn đề này anh ấy rõ hơn ai hết.", "why": "Chủ đề (这个问题) đứng đầu; chủ ngữ + 比谁都 + tính từ."},
+      {"t": "order", "parts": ["没有", "比", "家", "更温暖的", "地方了。"], "vi": "Không có nơi nào ấm áp hơn nhà.", "why": "没有 + 比 + B + 更 + tính từ + 的 + danh từ + 了."},
+      {"t": "pos", "q": "{A}对我来说，{B}家人{C}比什么{D}重要。", "word": "都", "a": 3, "vi": "Đối với tôi, gia đình quan trọng hơn bất cứ điều gì.", "why": "比什么都 là cụm cố định: 都 đứng ngay sau 什么, trước tính từ."},
+      {"t": "pos", "q": "{A}今天{B}是{C}一年中{D}热的一天。", "word": "最", "a": 3, "vi": "Hôm nay là ngày nóng nhất trong năm.", "why": "最 đứng ngay trước tính từ 热."},
+      {"t": "error", "opts": ["这家店的饺子是全城最好吃的。", "她比谁都很努力。", "没有比这更好的机会了。", "我们能在一起，再好不过了。"], "a": 1, "fix": "她比谁都努力。", "vi": "Cô ấy chăm chỉ hơn ai hết.", "why": "Sau 比谁都 dùng tính từ trơn, không thêm 很."},
+      {"t": "trans", "vi": "Đối với tôi, thời gian quý hơn bất cứ thứ gì.", "parts": ["对我来说，", "时间", "比什么都", "宝贵。"], "extra": ["比谁都", "很"], "why": "So với sự vật → 比什么都 + tính từ trơn (không có 很)."},
+      {"t": "trans", "vi": "Không có món nào ngon hơn món mẹ nấu.", "parts": ["没有", "比", "妈妈做的菜", "更好吃的", "菜了。"], "extra": ["最好吃的", "很"], "why": "没有比…更…的…了: có 比 dùng 更, không dùng 最."}
+    ]
+  }
+]

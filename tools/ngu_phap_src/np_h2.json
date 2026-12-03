@@ -1,0 +1,158 @@
+[
+  {
+    "id": "h-fei-buke",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "Phủ định kép (非…不可 / 没有…不 / 不是不… / 无不)",
+    "pattern": "非 + V/cụm từ + 不可 (nhất định phải) · 没有 + (一个)人/N + 不 + V (không ai/cái gì là không…) · 不是不 + V，是/只是… (không phải không…, mà là…) · 无不 + V (không ai không…, văn viết)",
+    "explain": "Hai lần phủ định thành khẳng định, nhưng giọng mạnh hơn câu khẳng định thường. 非…不可 = \"nhất định phải, không làm không được\": 你非去不可. 没有…不… = \"không ai/cái gì là không…\" = tất cả đều: 没有人不喜欢她. 不是不… dùng để giải thích nhẹ nhàng: \"không phải là không…, chỉ là…\". 无不 là dạng văn viết của 没有…不: 大家无不感动. (不得不 và 不能不 đã học ở bài khác.)",
+    "points": [
+      "非…不可: 非 đứng trước, 不可 đứng cuối; khẩu ngữ cũng nói 非…不行",
+      "没有 + 人/一个人 + 不 + V = ai cũng…",
+      "Việc đã xảy ra (có 过) thì vế phủ định thứ hai dùng 没: 没有人没去过",
+      "不是不…，是/只是…: giải thích lý do thật",
+      "无不 đã có hai lần phủ định, đứng trước động từ: 无不感动"
+    ],
+    "mistakes": [
+      {"wrong": "这件事我非做。", "right": "这件事我非做不可。", "why": "非 phải đi cặp với 不可 (hoặc 不行) ở cuối câu."},
+      {"wrong": "这部电影没有人不看过。", "right": "这部电影没有人没看过。", "why": "Có 过 (việc đã trải qua) thì phủ định bằng 没, không dùng 不."},
+      {"wrong": "听了他的话，大家无不不感动。", "right": "听了他的话，大家无不感动。", "why": "无不 đã là phủ định kép; thêm 不 nữa thành sai và ngược nghĩa."}
+    ],
+    "examples": [
+      {"zh": "要想学好汉语，非多练习不可。", "vi": "Muốn học giỏi tiếng Trung thì nhất định phải luyện tập nhiều."},
+      {"zh": "我们班没有一个人不知道这件事。", "vi": "Lớp chúng tôi không có ai là không biết chuyện này."},
+      {"zh": "我不是不想帮你，是真的没有时间。", "vi": "Không phải tôi không muốn giúp bạn, mà là thật sự không có thời gian."},
+      {"zh": "看了这场演出，观众无不鼓掌叫好。", "vi": "Xem xong buổi biểu diễn, khán giả ai cũng vỗ tay khen hay."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这件事很重要，你非亲自去＿＿。", "opts": ["不可", "不能", "可以", "不得"], "a": 0, "vi": "Việc này rất quan trọng, bạn nhất định phải đích thân đi.", "why": "非 đi cặp với 不可 ở cuối câu: 非…不可 = nhất định phải."},
+      {"t": "choose", "q": "他的歌这么好听，＿＿人不喜欢。", "opts": ["没有", "不是", "无不", "非"], "a": 0, "vi": "Bài hát của anh ấy hay như vậy, không ai là không thích.", "why": "Khung 没有 + 人 + 不 + V = ai cũng… 无不 đã có phủ định, không đứng trước 人…不."},
+      {"t": "choose", "q": "我＿＿想去，是这几天实在太忙了。", "opts": ["不是不", "非", "没有不", "无不"], "a": 0, "vi": "Không phải tôi không muốn đi, mà là mấy hôm nay bận quá.", "why": "Giải thích lý do thật → 不是不…，是…"},
+      {"t": "choose", "q": "听了这个感人的故事，在场的人＿＿流下了眼泪。", "opts": ["无不", "没有", "非", "不是不"], "a": 0, "vi": "Nghe câu chuyện cảm động này, những người có mặt ai cũng rơi nước mắt.", "why": "无不 + V = không ai không… (văn viết). 没有 không đi với 了 sau động từ; 非 cần 不可."},
+      {"t": "choose", "q": "医生说，你这个病＿＿住院不可。", "opts": ["非", "不是", "没有", "不得"], "a": 0, "vi": "Bác sĩ nói bệnh của bạn nhất định phải nằm viện.", "why": "Cuối câu có 不可 → phía trước dùng 非."},
+      {"t": "order", "parts": ["你", "非", "向她", "道歉", "不可。"], "vi": "Bạn nhất định phải xin lỗi cô ấy.", "why": "非 đứng trước cả cụm 向她道歉, 不可 đứng cuối câu."},
+      {"t": "order", "parts": ["我们班", "没有", "一个人", "不", "喜欢她。"], "vi": "Lớp chúng tôi không có ai là không thích cô ấy.", "why": "没有 + 一个人 + 不 + V: hai lần phủ định = tất cả đều thích."},
+      {"t": "pos", "q": "{A}他{B}不是{C}知道{D}答案，是不敢说。", "word": "不", "a": 2, "vi": "Không phải anh ấy không biết đáp án, mà là không dám nói.", "why": "不是 + 不 + V: 不 đứng ngay trước động từ 知道."},
+      {"t": "pos", "q": "{A}这么{B}重要的{C}事，你{D}去不可。", "word": "非", "a": 3, "vi": "Chuyện quan trọng như thế, bạn nhất định phải đi.", "why": "非 đứng sau chủ ngữ, trước động từ; 不可 ở cuối: 你非去不可."},
+      {"t": "error", "opts": ["这件事非你去办不可。", "这本书没有人不看过。", "我不是不喜欢，只是觉得太贵了。", "大家无不为他感到高兴。"], "a": 1, "fix": "这本书没有人没看过。", "vi": "Cuốn sách này không có ai là chưa đọc.", "why": "Có 过 (đã từng) thì vế phủ định thứ hai dùng 没: 没有人没看过."},
+      {"t": "trans", "vi": "Không có ai mà không biết anh ấy.", "parts": ["没有", "人", "不认识", "他。"], "extra": ["不是", "认识不"], "why": "\"Không có ai mà không…\" → 没有 + 人 + 不 + V."},
+      {"t": "trans", "vi": "Muốn khỏi bệnh, bạn nhất định phải uống thuốc đúng giờ.", "parts": ["想要病好，", "你", "非", "按时吃药", "不可。"], "extra": ["不能", "可以"], "why": "\"Nhất định phải\" → 非…不可; 按时 (đúng giờ) đứng trước động từ."}
+    ]
+  },
+  {
+    "id": "h-a-shi-a",
+    "level": 5,
+    "cat": "Cấu trúc cố định",
+    "title": "A是A，就是… (好是好，就是太贵) và A就A吧",
+    "pattern": "A + 是 + A，就是/但是/可是 + nhược điểm (A thì có A thật, nhưng…) · A + 就 + A + 吧 (A thì A thôi, chấp nhận)",
+    "explain": "A是A，就是… dùng khi người nói thừa nhận một điểm (A) rồi chuyển sang điểm chưa hài lòng: 好是好，就是太贵 = \"tốt thì tốt thật, nhưng đắt quá\". A lặp lại y nguyên, thường là tính từ hoặc động từ; vế sau phải chuyển ý (就是/但是/可是), không dùng 而且. A就A吧 thể hiện chấp nhận một điều không như ý: 贵就贵吧 = \"đắt thì đắt, thôi kệ\". Cách nói gần với tiếng Việt \"…thì… thật / …thì… thôi\".",
+    "points": [
+      "A是A: lặp lại đúng A (好是好、喜欢是喜欢)",
+      "Vế sau chuyển ý bằng 就是/但是/可是/不过, không dùng 而且/所以",
+      "A就A吧: chấp nhận, buông bỏ; vế sau thường nói điều quan trọng hơn",
+      "Đừng đổi lẫn: chuyển ý dùng 是, chấp nhận dùng 就…吧"
+    ],
+    "mistakes": [
+      {"wrong": "这家饭馆的菜好吃是好吃，而且很便宜。", "right": "这家饭馆的菜好吃是好吃，就是有点儿贵。", "why": "A是A dùng để thừa nhận rồi chuyển ý; vế sau phải là nhược điểm và dùng 就是/但是/可是."},
+      {"wrong": "贵是贵吧，我还是买了。", "right": "贵就贵吧，我还是买。", "why": "Chấp nhận (\"đắt thì đắt thôi\") dùng A就A吧; 是 dùng trong A是A khi chuyển ý."},
+      {"wrong": "这件衣服是好，就是太贵。", "right": "这件衣服好是好，就是太贵。", "why": "Phải lặp lại tính từ ở hai bên 是: 好是好."}
+    ],
+    "examples": [
+      {"zh": "这个办法好是好，就是太麻烦了。", "vi": "Cách này tốt thì tốt thật, nhưng phiền phức quá."},
+      {"zh": "我想去是想去，可是没有时间。", "vi": "Tôi muốn đi thì muốn thật, nhưng không có thời gian."},
+      {"zh": "下雨就下雨吧，我们带上伞出发。", "vi": "Mưa thì mưa thôi, chúng ta mang ô rồi xuất phát."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "这双鞋好看＿＿好看，就是有点儿小。", "opts": ["是", "就", "也", "很"], "a": 0, "vi": "Đôi giày này đẹp thì đẹp thật, nhưng hơi nhỏ.", "why": "Thừa nhận rồi chuyển ý (就是有点儿小) → A是A: 好看是好看."},
+      {"t": "choose", "q": "这个手机贵是贵，＿＿质量很好。", "opts": ["但是", "而且", "所以", "因为"], "a": 0, "vi": "Chiếc điện thoại này đắt thì đắt thật, nhưng chất lượng rất tốt.", "why": "Sau A是A phải có từ chuyển ý: 但是/可是/就是."},
+      {"t": "choose", "q": "迟到＿＿迟到吧，反正已经来不及了。", "opts": ["就", "是", "也", "才"], "a": 0, "vi": "Muộn thì muộn thôi, đằng nào cũng không kịp rồi.", "why": "Có 吧 và ý chấp nhận → A就A吧: 迟到就迟到吧."},
+      {"t": "choose", "q": "他的汉语流利是流利，＿＿声调不太准。", "opts": ["就是", "而是", "于是", "并且"], "a": 0, "vi": "Tiếng Trung của anh ấy lưu loát thì lưu loát thật, nhưng thanh điệu chưa chuẩn lắm.", "why": "Vế sau là nhược điểm → 就是 (chỉ có điều). 而是 đi với 不是; 于是/并且 không chuyển ý."},
+      {"t": "choose", "q": "甲：这家饭店离这儿太远了。乙：远＿＿，菜好吃就行。", "opts": ["就远吧", "是远吧", "也远吧"], "a": 0, "vi": "Giáp: Nhà hàng này cách đây xa quá. Ất: Xa thì xa thôi, đồ ăn ngon là được.", "why": "Người nói thứ hai chấp nhận điều không như ý → 远就远吧."},
+      {"t": "order", "parts": ["这个房间", "大是大，", "就是", "离学校", "太远了。"], "vi": "Căn phòng này rộng thì rộng thật, nhưng cách trường xa quá.", "why": "Chủ ngữ + A是A + 就是 + nhược điểm; 离学校 đứng trước 太远."},
+      {"t": "order", "parts": ["钱包", "丢了", "就", "丢了吧，", "人没事就好。"], "vi": "Ví mất thì mất thôi, người không sao là tốt rồi.", "why": "A就A吧 với A là 丢了: 丢了就丢了吧, rồi nói điều quan trọng hơn."},
+      {"t": "pos", "q": "{A}这本书{B}有意思{C}有意思，{D}就是太长了。", "word": "是", "a": 2, "vi": "Cuốn sách này hay thì hay thật, nhưng dài quá.", "why": "是 đứng giữa hai lần lặp: 有意思是有意思."},
+      {"t": "pos", "q": "{A}输{B}输吧，{C}下次{D}再努力。", "word": "就", "a": 1, "vi": "Thua thì thua thôi, lần sau cố gắng tiếp.", "why": "就 đứng giữa hai lần lặp: 输就输吧."},
+      {"t": "error", "opts": ["这件衣服漂亮是漂亮，就是颜色深了点儿。", "累就累吧，能学到东西就好。", "这台电脑旧是旧，可是还能用。", "这家饭馆的菜好吃是好吃，而且很便宜。"], "a": 3, "fix": "这家饭馆的菜好吃是好吃，就是有点儿贵。", "vi": "Món ăn ở quán này ngon thì ngon thật, nhưng hơi đắt.", "why": "A是A phải chuyển sang nhược điểm bằng 就是/但是/可是; 而且 (hơn nữa) không chuyển ý."},
+      {"t": "trans", "vi": "Đắt thì đắt thôi, chiếc váy này tôi rất thích, mua đi.", "parts": ["贵就贵吧，", "这条裙子", "我很喜欢，", "买吧。"], "extra": ["贵是贵，"], "why": "Chấp nhận \"đắt thì đắt thôi\" → A就A吧, không dùng A是A."},
+      {"t": "trans", "vi": "Tôi muốn đi thì muốn thật, nhưng không có thời gian.", "parts": ["我", "想去是想去，", "可是", "没有时间。"], "extra": ["想去就想去，", "而且"], "why": "Thừa nhận rồi chuyển ý → A是A，可是…"}
+    ]
+  },
+  {
+    "id": "h-youde",
+    "level": 3,
+    "cat": "Cấu trúc cố định",
+    "title": "Một số, có cái… có cái… (有的…有的 / 有些 / 一些)",
+    "pattern": "有的 + N…，有的 + N… (có người/cái thì…, có người/cái thì…) · 一些 + N (một số, đứng sau động từ được) · Tính từ + 一些 (hơn một chút) · 有些 + tính từ (hơi…)",
+    "explain": "有的 nghĩa là \"một số trong nhóm\", hay dùng thành cặp 有的…有的… để chia nhóm: 有的人喜欢茶，有的人喜欢咖啡. 有的 đứng ở đầu câu hoặc trước động từ, không đứng sau động từ làm tân ngữ; khi muốn nói \"mua một số, đọc một ít\" thì dùng 一些: 买了一些水果. 一些 đặt sau tính từ để so sánh: 便宜一些 (rẻ hơn một chút). 有些 vừa giống 有的, vừa có nghĩa \"hơi\" trước tính từ: 有些累.",
+    "points": [
+      "有的…有的…: chia một nhóm thành các phần",
+      "有的 không đứng sau động từ: ✗买了有的书 → 买了一些书",
+      "Tính từ + 一些: 大一些、慢一些 (hơn một chút)",
+      "有些 + tính từ = hơi (giống 有点儿): 有些冷"
+    ],
+    "mistakes": [
+      {"wrong": "我买了有的水果。", "right": "我买了一些水果。", "why": "有的 không làm tân ngữ đứng sau động từ; \"một ít, một số\" sau động từ dùng 一些."},
+      {"wrong": "今天比昨天冷有些。", "right": "今天比昨天冷一些。", "why": "Sau tính từ trong câu so sánh dùng 一些 (hơn một chút)."},
+      {"wrong": "我今天有的累。", "right": "我今天有些累。", "why": "\"Hơi\" + tính từ dùng 有些 hoặc 有点儿, không dùng 有的."}
+    ],
+    "examples": [
+      {"zh": "周末，有的同学去爬山，有的同学在宿舍休息。", "vi": "Cuối tuần, có bạn đi leo núi, có bạn nghỉ ở ký túc xá."},
+      {"zh": "这些问题有的很简单，有的很难。", "vi": "Những câu hỏi này có câu rất đơn giản, có câu rất khó."},
+      {"zh": "我想喝一些热水。", "vi": "Tôi muốn uống một ít nước nóng."},
+      {"zh": "今天我有些不舒服。", "vi": "Hôm nay tôi hơi khó chịu trong người."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "我去超市买了＿＿水果。", "opts": ["一些", "有的", "有些"], "a": 0, "vi": "Tôi đi siêu thị mua một ít trái cây.", "why": "Sau động từ (买了) dùng 一些; 有的/有些 với nghĩa \"một số\" không đứng sau động từ."},
+      {"t": "choose", "q": "教室里的同学，＿＿在看书，有的在聊天。", "opts": ["有的", "一些", "一点儿"], "a": 0, "vi": "Các bạn trong lớp, có bạn đang đọc sách, có bạn đang trò chuyện.", "why": "Vế sau có 有的 → cặp 有的…有的… chia nhóm."},
+      {"t": "choose", "q": "这条裤子有点儿长，有没有短＿＿的？", "opts": ["一些", "有些", "有的"], "a": 0, "vi": "Cái quần này hơi dài, có cái nào ngắn hơn chút không?", "why": "Tính từ + 一些 = hơn một chút: 短一些."},
+      {"t": "choose", "q": "昨天没睡好，今天我觉得＿＿累。", "opts": ["有些", "有的", "一些"], "a": 0, "vi": "Hôm qua ngủ không ngon, hôm nay tôi thấy hơi mệt.", "why": "\"Hơi\" + tính từ → 有些 (giống 有点儿). 一些 phải đứng sau tính từ."},
+      {"t": "order", "parts": ["这些", "汉字", "有的", "我认识，", "有的我不认识。"], "vi": "Những chữ Hán này có chữ tôi biết, có chữ tôi không biết.", "why": "Chủ đề (这些汉字) đứng đầu, sau đó 有的…有的… chia nhóm."},
+      {"t": "order", "parts": ["同学们", "有的", "坐车去，", "有的走路去。"], "vi": "Các bạn có người đi xe, có người đi bộ.", "why": "有的 đứng sau chủ ngữ tổng (同学们), trước động từ."},
+      {"t": "order", "parts": ["这件衣服", "比那件", "便宜", "一些。"], "vi": "Cái áo này rẻ hơn cái kia một chút.", "why": "Câu so sánh: A 比 B + tính từ + 一些; 一些 đứng sau tính từ."},
+      {"t": "pos", "q": "{A}我{B}买了{C}苹果{D}和香蕉。", "word": "一些", "a": 2, "vi": "Tôi đã mua một ít táo và chuối.", "why": "一些 đứng sau động từ, ngay trước danh từ: 买了一些苹果."},
+      {"t": "pos", "q": "{A}这些书{B}，{C}是中文的，有的是英文的{D}。", "word": "有的", "a": 2, "vi": "Những cuốn sách này, có cuốn bằng tiếng Trung, có cuốn bằng tiếng Anh.", "why": "Cặp 有的…有的…: 有的 thứ nhất mở đầu vế đầu tiên sau dấu phẩy."},
+      {"t": "error", "opts": ["这些问题有的很难，有的很容易。", "我在书店买了有的书。", "今天我有些头疼。", "请你说得慢一些。"], "a": 1, "fix": "我在书店买了一些书。", "vi": "Tôi đã mua một số cuốn sách ở hiệu sách.", "why": "Sau động từ dùng 一些, không dùng 有的."},
+      {"t": "trans", "vi": "Các bạn lớp tôi có bạn đến từ Hàn Quốc, có bạn đến từ Nhật Bản.", "parts": ["我们班的同学", "有的", "是从韩国来的，", "有的是从日本来的。"], "extra": ["一些", "有些的"], "why": "\"Có bạn… có bạn…\" → 有的…有的…, đứng sau chủ ngữ tổng."},
+      {"t": "trans", "vi": "Hôm nay tôi hơi mệt.", "parts": ["今天", "我", "有些", "累。"], "extra": ["有的", "一些"], "alt": ["我今天有些累。"], "why": "\"Hơi\" + tính từ → 有些 + 累. 一些 phải đứng sau tính từ, 有的 không mang nghĩa \"hơi\"."}
+    ]
+  },
+  {
+    "id": "h-shenmede",
+    "level": 4,
+    "cat": "Cấu trúc cố định",
+    "title": "Liệt kê: vân vân (什么的 / 等·等等 / 之类)",
+    "pattern": "A、B + 什么的 (khẩu ngữ, cuối câu) · A、B + 等 (+ số lượng/danh từ chung): 北京、上海等城市 · A、B，等等。 (đứng cuối, không + danh từ) · A、B + 之类的 + danh từ chung (những thứ loại như A, B)",
+    "explain": "Cả ba đều giống \"vân vân, …\" trong tiếng Việt, đặt sau các mục liệt kê. 什么的 dùng trong khẩu ngữ, thường đứng cuối câu, không đặt trước danh từ. 等 dùng nhiều trong văn viết, có thể nối tiếp danh từ chung hoặc tổng số: 中国、日本等十个国家. 等等 thường đứng cuối, không trực tiếp đi với danh từ phía sau. 之类的 + danh từ = \"những thứ thuộc loại…\": 小说之类的书.",
+    "points": [
+      "什么的: khẩu ngữ, đứng cuối, không có danh từ sau",
+      "等 + danh từ chung/tổng số: 北京、上海等城市",
+      "等等: đứng cuối câu, ✗等等城市",
+      "之类的 + danh từ: 苹果之类的水果",
+      "Chỉ dùng một từ liệt kê, không chồng 什么的 + 等等"
+    ],
+    "mistakes": [
+      {"wrong": "我去过北京、上海等等城市。", "right": "我去过北京、上海等城市。", "why": "Muốn nối danh từ chung (城市) thì dùng 等; 等等 thường đứng ở cuối."},
+      {"wrong": "我买了苹果、香蕉什么的水果。", "right": "我买了苹果、香蕉之类的水果。", "why": "什么的 thường đứng cuối câu, không đặt trước danh từ; trước danh từ chung dùng 之类的 hoặc 等."},
+      {"wrong": "我们买了面包、牛奶什么的等等。", "right": "我们买了面包、牛奶什么的。", "why": "什么的 và 等等 cùng nghĩa \"vân vân\", chỉ dùng một."}
+    ],
+    "examples": [
+      {"zh": "我喜欢打篮球、游泳什么的。", "vi": "Tôi thích chơi bóng rổ, bơi lội các thứ."},
+      {"zh": "他去过北京、上海、西安等城市。", "vi": "Anh ấy đã đến các thành phố như Bắc Kinh, Thượng Hải, Tây An."},
+      {"zh": "我不太喜欢看爱情片之类的电影。", "vi": "Tôi không thích xem những loại phim như phim tình cảm lắm."}
+    ],
+    "ex": [
+      {"t": "choose", "q": "冰箱里有鸡蛋、牛奶＿＿，你饿了就自己拿。", "opts": ["什么的", "等等的", "什么", "哪些"], "a": 0, "vi": "Trong tủ lạnh có trứng, sữa các thứ, đói thì bạn tự lấy nhé.", "why": "Liệt kê trong khẩu ngữ, cuối vế câu → 什么的."},
+      {"t": "choose", "q": "我去过北京、上海、广州＿＿城市。", "opts": ["等", "什么的", "等等", "之类"], "a": 0, "vi": "Tôi đã đến các thành phố như Bắc Kinh, Thượng Hải, Quảng Châu.", "why": "Sau liệt kê có danh từ chung (城市) → 等. 什么的/等等 không đứng trước danh từ; 之类 phải có 的."},
+      {"t": "choose", "q": "她喜欢看小说、诗歌＿＿的书。", "opts": ["之类", "什么", "等等"], "a": 0, "vi": "Cô ấy thích đọc những loại sách như tiểu thuyết, thơ ca.", "why": "之类的 + danh từ chung = những thứ thuộc loại đó."},
+      {"t": "choose", "q": "我们学校有中国、日本、韩国＿＿十几个国家的留学生。", "opts": ["等", "等等", "什么的", "之类的"], "a": 0, "vi": "Trường chúng tôi có du học sinh của hơn mười nước như Trung Quốc, Nhật Bản, Hàn Quốc.", "why": "Sau liệt kê là tổng số (十几个国家) → dùng 等."},
+      {"t": "choose", "q": "甲：晚会上有什么节目？乙：有唱歌、跳舞、讲故事，＿＿。", "opts": ["等等", "等", "之类"], "a": 0, "vi": "Giáp: Buổi dạ hội có tiết mục gì? Ất: Có hát, múa, kể chuyện, vân vân.", "why": "Đứng riêng ở cuối câu sau dấu phẩy → 等等."},
+      {"t": "order", "parts": ["他", "买了", "很多", "铅笔、本子", "什么的。"], "vi": "Anh ấy mua rất nhiều bút chì, vở các thứ.", "why": "什么的 đứng sau các mục liệt kê, ở cuối câu."},
+      {"t": "order", "parts": ["我们班", "有", "越南、泰国", "等", "国家的留学生。"], "vi": "Lớp chúng tôi có du học sinh từ các nước như Việt Nam, Thái Lan.", "why": "Liệt kê + 等 + danh từ chung (国家)."},
+      {"t": "pos", "q": "{A}我{B}平时{C}喜欢打球、跑步{D}。", "word": "什么的", "a": 3, "vi": "Bình thường tôi thích chơi bóng, chạy bộ các thứ.", "why": "什么的 đứng sau mục liệt kê cuối cùng (跑步)."},
+      {"t": "pos", "q": "{A}这里{B}有{C}苹果、香蕉{D}水果。", "word": "之类的", "a": 3, "vi": "Ở đây có những loại trái cây như táo, chuối.", "why": "之类的 đứng giữa phần liệt kê và danh từ chung: 苹果、香蕉之类的水果."},
+      {"t": "error", "opts": ["我们买了面包、牛奶什么的。", "他学过法语、德语等外语。", "我去过上海、杭州、苏州等等城市。", "桌子上放着本子、笔之类的东西。"], "a": 2, "fix": "我去过上海、杭州、苏州等城市。", "vi": "Tôi đã đến các thành phố như Thượng Hải, Hàng Châu, Tô Châu.", "why": "Trước danh từ chung (城市) dùng 等, không dùng 等等."},
+      {"t": "trans", "vi": "Tôi thích ăn những loại trái cây như táo, nho.", "parts": ["我", "喜欢吃", "苹果、葡萄", "之类的", "水果。"], "extra": ["什么的", "等等"], "why": "Trước danh từ chung (水果) dùng 之类的; 什么的/等等 không đặt trước danh từ."},
+      {"t": "trans", "vi": "Trong vali có quần áo, sách vở các thứ.", "parts": ["箱子里", "有", "衣服、书", "什么的。"], "extra": ["等等的", "之类"], "why": "Liệt kê khẩu ngữ ở cuối câu → 什么的."}
+    ]
+  }
+]
