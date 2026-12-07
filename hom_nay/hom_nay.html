@@ -33,13 +33,18 @@
                     <div>
                         <div class="eyebrow" id="hero-date">Hôm nay</div>
                         <h1 id="hero-title">Buổi học hôm nay</h1>
-                        <p class="muted" id="hero-note">Làm lần lượt 3 bước, khoảng 30–45 phút.</p>
+                        <p class="muted" id="hero-note">Làm lần lượt từng bước.</p>
                     </div>
                     <div class="streak" id="streak" title="Chuỗi ngày học: ngày có ôn ≥ 10 thẻ hoặc xong bước 2/3">
                         <b id="streak-n">0</b><span>ngày liên tiếp</span>
                     </div>
                 </div>
-                <div class="day-bar"><i id="day-bar"></i></div>
+                <div class="week" id="week" title="7 ngày gần nhất: ngày tô màu là ngày đã học đủ để giữ chuỗi"></div>
+                <div class="hero-actions">
+                    <a class="btn btn-primary btn-lg" id="btn-next" href="#">▶ Tiếp tục</a>
+                    <button class="btn" id="btn-settings" type="button">⚙️ Cài đặt</button>
+                </div>
+                <div class="day-sum" id="day-sum" hidden></div>
             </div>
 
             <ol class="steps">
@@ -48,70 +53,14 @@
                     <div class="step-body">
                         <div class="step-head">
                             <h2>Ôn tập đến hạn</h2>
-                            <span class="tag" id="review-tag"></span>
+                            <span class="step-r"><span class="step-time" id="review-time"></span><span class="tag" id="review-tag"></span></span>
                         </div>
                         <p class="muted" id="review-note">Đang đọc lịch ôn…</p>
                         <div class="src-chips" id="review-src"></div>
+                        <p class="step-hint" id="review-hide" hidden></p>
                         <div class="step-actions">
                             <button class="btn btn-primary btn-lg" id="btn-review">▶ Bắt đầu ôn</button>
-                            <label class="field-inline">Mỗi phiên
-                                <select id="opt-limit">
-                                    <option value="20">20 thẻ</option>
-                                    <option value="50">50 thẻ</option>
-                                    <option value="100">100 thẻ</option>
-                                    <option value="0">Tất cả</option>
-                                </select>
-                            </label>
-                            <label class="field-inline">Cách ôn
-                                <select id="opt-review">
-                                    <option value="active">🧠 Ôn chủ động</option>
-                                    <option value="flip">🃏 Lật thẻ</option>
-                                </select>
-                            </label>
-                            <label class="field-inline" id="wrap-answer">Trả lời
-                                <select id="opt-answer">
-                                    <option value="choose">Chọn / ghép chữ (không cần bộ gõ)</option>
-                                    <option value="type">Gõ chữ Hán / pinyin</option>
-                                </select>
-                            </label>
-                            <label class="field-inline" id="wrap-recall">Khi gõ
-                                <select id="opt-recall">
-                                    <option value="type">Gõ chữ Hán / pinyin</option>
-                                    <option value="self">Không gõ, tự chấm</option>
-                                </select>
-                            </label>
-                            <label class="field-inline" id="wrap-mode">Kiểu thẻ
-                                <select id="opt-mode">
-                                    <option value="mix">Trộn (khuyên dùng)</option>
-                                    <option value="hz">Chữ → nghĩa</option>
-                                    <option value="vi">Nghĩa → chữ</option>
-                                    <option value="listen">Nghe → nghĩa</option>
-                                </select>
-                            </label>
-                            <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
-                            <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
-                            <label class="check"><input type="checkbox" id="opt-story"> Câu ví dụ từ truyện</label>
-                            <label class="check"><input type="checkbox" id="opt-grammar"> 📐 Kèm ngữ pháp Boya</label>
-                            <label class="check"><input type="checkbox" id="opt-np-review"> 📐 Kèm câu ngữ pháp HSK đến hạn</label>
-                            <label class="check"><input type="checkbox" id="opt-np-step"> 📐 Bước “Ngữ pháp hôm nay”</label>
-                            <label class="check"><input type="checkbox" id="opt-freq-tier"> 📊 Từ HSK 5–6 hiếm chỉ ôn nhận diện</label>
                         </div>
-                        <details class="skip-box" id="qt-box">
-                            <summary>🎯 Dạng câu hỏi khi ôn chủ động <span id="qt-sum"></span></summary>
-                            <p class="muted">Bỏ tích dạng bạn thấy khó hoặc không thích. Từ mới học (ôn dưới 3 ngày) luôn hỏi kiểu chọn nghĩa. Bỏ hết các dạng của một giai đoạn thì từ ở giai đoạn đó cũng hỏi kiểu chọn nghĩa.</p>
-                            <div id="qt-list"></div>
-                        </details>
-                        <details class="skip-box" id="skip-box">
-                            <summary>⏸ Tạm ẩn thẻ theo cấp HSK <span id="skip-sum"></span></summary>
-                            <p class="muted">Thẻ của cấp được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi ở đây và không tính vào số thẻ đến hạn ở trang chủ. Bỏ tích là chúng quay lại. Chỉ áp dụng cho thẻ của trang Lộ trình HSK; cùng một chữ mà đến hạn ở Boya/HSK 3.0 thì vẫn được hỏi.</p>
-                            <div class="skip-lv" id="skip-lv"></div>
-                        </details>
-                        <details class="skip-box" id="skip-book-box">
-                            <summary>📘 Từ vựng Boya: chia tầng &amp; tạm ẩn theo quyển <span id="skip-book-sum"></span></summary>
-                            <label class="check"><input type="checkbox" id="opt-boya-tier"> Chia tầng từ Boya: từ có trong HSK 1–6 ôn đầy đủ; từ ngoài HSK 1–6 chỉ ôn nhận diện (thấy chữ → chọn nghĩa, Đúng/Sai), khoảng ôn giãn ×1,5; tên riêng không ôn</label>
-                            <p class="muted">Tạm ẩn quyển: thẻ của quyển được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi (ở đây và ở “Ôn hôm nay” của Boya Learning) và không tính vào số thẻ đến hạn. Bỏ tích là chúng quay lại. Cùng một chữ mà đến hạn ở Lộ trình HSK thì vẫn được hỏi.</p>
-                            <div class="skip-lv" id="skip-book"></div>
-                        </details>
                     </div>
                 </li>
                 <li class="step" id="step-learn">
@@ -119,7 +68,7 @@
                     <div class="step-body">
                         <div class="step-head">
                             <h2>Học bài mới</h2>
-                            <span class="tag" id="learn-tag"></span>
+                            <span class="step-r"><span class="step-time" id="learn-time"></span><span class="tag" id="learn-tag"></span></span>
                         </div>
                         <p class="muted" id="learn-note"></p>
                         <div class="lesson-list" id="learn-list"></div>
@@ -131,20 +80,12 @@
                     <div class="step-body">
                         <div class="step-head">
                             <h2>📐 Ngữ pháp hôm nay</h2>
-                            <span class="tag" id="gram-tag"></span>
+                            <span class="step-r"><span class="step-time" id="gram-time"></span><span class="tag" id="gram-tag"></span></span>
                         </div>
                         <p class="muted" id="gram-note">Đang tải bài ngữ pháp…</p>
                         <div class="lesson-list" id="gram-list"></div>
                         <div class="step-actions">
                             <a class="btn" id="btn-gram" href="../ngu_phap/ngu_phap.html?today=1&amp;from=hom_nay">🎯 Luyện ngữ pháp</a>
-                            <label class="field-inline">Mục tiêu mỗi ngày
-                                <select id="opt-np-goal">
-                                    <option value="5">5 câu</option>
-                                    <option value="8">8 câu</option>
-                                    <option value="12">12 câu</option>
-                                    <option value="20">20 câu</option>
-                                </select>
-                            </label>
                         </div>
                     </div>
                 </li>
@@ -153,24 +94,111 @@
                     <div class="step-body">
                         <div class="step-head">
                             <h2 id="read-h">Đọc 3 bài</h2>
-                            <span class="tag" id="read-tag"></span>
+                            <span class="step-r"><span class="step-time" id="read-time"></span><span class="tag" id="read-tag"></span></span>
                         </div>
                         <p class="muted" id="read-note">Đang tìm bài vừa sức…</p>
+                        <p class="muted step-info" id="read-info" hidden>🎯 Vừa sức = bài ở cấp gần trình độ mà bạn biết nhiều từ nhất (lý tưởng 90–95% từ). 💪 Thử sức = khó hơn một chút (biết 80–89%) để luyện lên cao hơn. 📗 Dễ nhất hiện có = chưa có bài nào bạn biết đủ 75% từ, đây là bài bạn biết nhiều từ nhất. Đánh dấu “đã đọc” ở cuối bài thì mới được tính.</p>
                         <div class="lesson-list" id="read-list"></div>
+                        <button class="btn btn-ghost btn-sm" id="read-more" type="button" hidden></button>
                         <div class="step-actions">
                             <a class="btn" id="btn-read" href="../doc_them/doc_them.html">📖 Mở thư viện Đọc thêm</a>
-                            <label class="field-inline">Mục tiêu mỗi ngày
-                                <select id="opt-read-goal">
-                                    <option value="1">1 bài</option>
-                                    <option value="2">2 bài</option>
-                                    <option value="3">3 bài</option>
-                                    <option value="5">5 bài</option>
-                                </select>
-                            </label>
                         </div>
                     </div>
                 </li>
             </ol>
+
+            <!-- Cài đặt buổi học (gom từ các bước; chỉnh một lần rồi thôi) -->
+            <details class="card settings-box" id="settings-box">
+                <summary>⚙️ Cài đặt buổi học <small class="muted" id="settings-sum"></small></summary>
+                <div class="set-group">
+                    <h3>① Ôn tập</h3>
+                    <div class="step-actions">
+                        <label class="field-inline">Mỗi phiên
+                            <select id="opt-limit">
+                                <option value="20">20 thẻ</option>
+                                <option value="50">50 thẻ</option>
+                                <option value="100">100 thẻ</option>
+                                <option value="0">Tất cả</option>
+                            </select>
+                        </label>
+                        <label class="field-inline">Cách ôn
+                            <select id="opt-review">
+                                <option value="active">🧠 Ôn chủ động</option>
+                                <option value="flip">🃏 Lật thẻ</option>
+                            </select>
+                        </label>
+                        <label class="field-inline" id="wrap-answer">Trả lời
+                            <select id="opt-answer">
+                                <option value="choose">Chọn / ghép chữ (không cần bộ gõ)</option>
+                                <option value="type">Gõ chữ Hán / pinyin</option>
+                            </select>
+                        </label>
+                        <label class="field-inline" id="wrap-recall">Khi gõ
+                            <select id="opt-recall">
+                                <option value="type">Gõ chữ Hán / pinyin</option>
+                                <option value="self">Không gõ, tự chấm</option>
+                            </select>
+                        </label>
+                        <label class="field-inline" id="wrap-mode">Kiểu thẻ
+                            <select id="opt-mode">
+                                <option value="mix">Trộn (khuyên dùng)</option>
+                                <option value="hz">Chữ → nghĩa</option>
+                                <option value="vi">Nghĩa → chữ</option>
+                                <option value="listen">Nghe → nghĩa</option>
+                            </select>
+                        </label>
+                        <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
+                        <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
+                        <label class="check"><input type="checkbox" id="opt-story"> Câu ví dụ từ truyện</label>
+                        <label class="check"><input type="checkbox" id="opt-grammar"> 📐 Kèm ngữ pháp Boya</label>
+                        <label class="check"><input type="checkbox" id="opt-np-review"> 📐 Kèm câu ngữ pháp HSK đến hạn</label>
+                        <label class="check"><input type="checkbox" id="opt-freq-tier"> 📊 Từ HSK 5–6 hiếm chỉ ôn nhận diện</label>
+                    </div>
+                    <details class="skip-box" id="qt-box">
+                        <summary>🎯 Dạng câu hỏi khi ôn chủ động <span id="qt-sum"></span></summary>
+                        <p class="muted">Bỏ tích dạng bạn thấy khó hoặc không thích. Từ mới học (ôn dưới 3 ngày) luôn hỏi kiểu chọn nghĩa. Bỏ hết các dạng của một giai đoạn thì từ ở giai đoạn đó cũng hỏi kiểu chọn nghĩa.</p>
+                        <div id="qt-list"></div>
+                    </details>
+                    <details class="skip-box" id="skip-box">
+                        <summary>⏸ Tạm ẩn thẻ theo cấp HSK <span id="skip-sum"></span></summary>
+                        <p class="muted">Thẻ của cấp được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi ở đây và không tính vào số thẻ đến hạn ở trang chủ. Bỏ tích là chúng quay lại. Chỉ áp dụng cho thẻ của trang Lộ trình HSK; cùng một chữ mà đến hạn ở Boya/HSK 3.0 thì vẫn được hỏi.</p>
+                        <div class="skip-lv" id="skip-lv"></div>
+                    </details>
+                    <details class="skip-box" id="skip-book-box">
+                        <summary>📘 Từ vựng Boya: chia tầng &amp; tạm ẩn theo quyển <span id="skip-book-sum"></span></summary>
+                        <label class="check"><input type="checkbox" id="opt-boya-tier"> Chia tầng từ Boya: từ có trong HSK 1–6 ôn đầy đủ; từ ngoài HSK 1–6 chỉ ôn nhận diện (thấy chữ → chọn nghĩa, Đúng/Sai), khoảng ôn giãn ×1,5; tên riêng không ôn</label>
+                        <p class="muted">Tạm ẩn quyển: thẻ của quyển được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi (ở đây và ở “Ôn hôm nay” của Boya Learning) và không tính vào số thẻ đến hạn. Bỏ tích là chúng quay lại. Cùng một chữ mà đến hạn ở Lộ trình HSK thì vẫn được hỏi.</p>
+                        <div class="skip-lv" id="skip-book"></div>
+                    </details>
+                </div>
+                <div class="set-group">
+                    <h3>📐 Ngữ pháp</h3>
+                    <div class="step-actions">
+                        <label class="check"><input type="checkbox" id="opt-np-step"> 📐 Bước “Ngữ pháp hôm nay”</label>
+                        <label class="field-inline">Mục tiêu mỗi ngày
+                            <select id="opt-np-goal">
+                                <option value="5">5 câu</option>
+                                <option value="8">8 câu</option>
+                                <option value="12">12 câu</option>
+                                <option value="20">20 câu</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+                <div class="set-group">
+                    <h3>📖 Đọc</h3>
+                    <div class="step-actions">
+                        <label class="field-inline">Mục tiêu mỗi ngày
+                            <select id="opt-read-goal">
+                                <option value="1">1 bài</option>
+                                <option value="2">2 bài</option>
+                                <option value="3">3 bài</option>
+                                <option value="5">5 bài</option>
+                            </select>
+                        </label>
+                    </div>
+                </div>
+            </details>
 
             <!-- Câu của tôi: câu người học lưu khi đọc (shared/sentences.js), ôn dạng điền từ ở bước 1 -->
             <div class="card sent-box" id="sent-box" hidden>

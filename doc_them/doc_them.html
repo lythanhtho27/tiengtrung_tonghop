@@ -43,6 +43,12 @@
             <div class="chips kinds" id="lib-kinds"></div>
             <div class="lib-tools">
                 <input type="search" id="lib-search" placeholder="🔎 Tìm theo tiêu đề (Trung / Việt), chủ đề, thành ngữ…" aria-label="Tìm bài" autocomplete="off">
+                <select id="lib-sort" aria-label="Sắp xếp" title="Sắp xếp danh sách bài">
+                    <option value="fit">Hợp trình độ</option>
+                    <option value="known">Biết nhiều từ nhất</option>
+                    <option value="unread">Chưa đọc trước</option>
+                    <option value="level">Theo cấp</option>
+                </select>
             </div>
             <div class="chips" id="lib-levels"></div>
             <div class="text-list" id="lib-list"></div>
@@ -89,25 +95,30 @@
     <main class="reader-wrap" id="reader-view" hidden>
         <div class="toolbar" id="toolbar" role="toolbar" aria-label="Công cụ đọc">
             <button class="tb" id="tb-py" title="Pinyin: tất cả / chỉ trên từ chưa học / tắt"><b class="cn">拼</b> <span id="tb-py-label">Pinyin</span></button>
-            <button class="tb" id="tb-smaller" title="Chữ nhỏ hơn">A−</button>
-            <button class="tb" id="tb-bigger" title="Chữ lớn hơn">A+</button>
-            <button class="tb" id="tb-new" title="Tô các chữ thuộc từ chưa học">🖍 <span>Từ mới</span></button>
             <button class="tb" id="tb-tr" title="Bản dịch: tắt / từng đoạn / tất cả">🇻🇳 <span id="tb-tr-label">Dịch</span></button>
             <button class="tb" id="tb-lookup" title="Chạm chữ để tra từ">🔍 <span>Tra</span></button>
-            <button class="tb" id="tb-comic" title="Chế độ Truyện tranh (khung tranh minh họa + bong bóng thoại)">🎨 <span id="tb-comic-label">Truyện tranh</span></button>
             <button class="tb" id="tb-listen" title="Nghe cả bài">🔊 <span>Nghe</span></button>
-            <button class="tb" id="tb-role" title="Đọc nhập vai: lời dẫn một giọng, lời thoại trong ngoặc kép hai giọng luân phiên"><span id="tb-role-ico">🎭</span> <span id="tb-role-label">Nhập vai</span></button>
-            <button class="tb tb-voice" id="tb-voice" data-hoc-voice title="Chọn giọng Người dẫn / Vai 1 / Vai 2" aria-label="Chọn giọng đọc">⚙</button>
-            <label class="tb tb-select" title="Tốc độ đọc">
-                <select id="tb-rate">
-                    <option value="0.6">0.6×</option>
-                    <option value="0.75">0.75×</option>
-                    <option value="0.9">0.9×</option>
-                    <option value="1">1×</option>
-                    <option value="1.15">1.15×</option>
-                </select>
-            </label>
-            <button class="tb" id="tb-timer" title="Đọc tính giờ">⏱ <span id="tb-timer-label">Tính giờ</span></button>
+            <details class="tb-more" id="tb-more">
+                <summary class="tb" title="Cỡ chữ, tô từ mới, truyện tranh, nhập vai, giọng, tốc độ, tính giờ">Aa <span>Tùy chọn</span></summary>
+                <div class="tb-menu" id="tb-menu">
+                    <button class="tb" id="tb-smaller" title="Chữ nhỏ hơn">A−</button>
+                    <button class="tb" id="tb-bigger" title="Chữ lớn hơn">A+</button>
+                    <button class="tb" id="tb-new" title="Tô các chữ thuộc từ chưa học">🖍 <span>Từ mới</span></button>
+                    <button class="tb" id="tb-comic" title="Chế độ Truyện tranh (khung tranh minh họa + bong bóng thoại)">🎨 <span id="tb-comic-label">Truyện tranh</span></button>
+                    <button class="tb" id="tb-role" title="Đọc nhập vai: lời dẫn một giọng, lời thoại trong ngoặc kép hai giọng luân phiên"><span id="tb-role-ico">🎭</span> <span id="tb-role-label">Nhập vai</span></button>
+                    <button class="tb tb-voice" id="tb-voice" data-hoc-voice title="Chọn giọng Người dẫn / Vai 1 / Vai 2" aria-label="Chọn giọng đọc">⚙ <span>Giọng đọc</span></button>
+                    <label class="tb tb-select" title="Tốc độ đọc">
+                        <select id="tb-rate">
+                            <option value="0.6">0.6×</option>
+                            <option value="0.75">0.75×</option>
+                            <option value="0.9">0.9×</option>
+                            <option value="1">1×</option>
+                            <option value="1.15">1.15×</option>
+                        </select>
+                    </label>
+                    <button class="tb" id="tb-timer" title="Đọc tính giờ">⏱ <span id="tb-timer-label">Tính giờ</span></button>
+                </div>
+            </details>
         </div>
 
         <div class="reader" id="reader">
@@ -134,9 +145,12 @@
             <div class="card idiom" id="doc-idiom" hidden></div>
 
             <div id="doc-result"></div>
-            <div class="card act-box" id="doc-active" hidden></div>
-            <details class="card beyond" id="doc-beyond" hidden></details>
-            <div class="rv-line" id="doc-rv" hidden></div>
+            <div class="card vocab-box" id="doc-vocab" hidden>
+                <div class="vb-tabs" id="vb-tabs" role="tablist"></div>
+                <div class="vb-pane act-box" id="doc-active" data-pane="new" hidden></div>
+                <div class="vb-pane beyond" id="doc-beyond" data-pane="beyond" hidden></div>
+                <div class="vb-pane rv-line" id="doc-rv" data-pane="rv" hidden></div>
+            </div>
             <article class="doc-body" id="doc-body"></article>
             <section class="quiz" id="doc-quiz" hidden></section>
             <div class="doc-end" id="doc-end"></div>

@@ -351,7 +351,7 @@
 
         const next = nextStep();
         const steps = [];
-        steps.push(`<li class="${due === 0 ? "done" : ""}"><b>Ôn tập</b> ${due === 0 ? "— đã ôn hết từ đến hạn ✓" : `— ${fmtNum(due)} từ đến hạn`}${skipNote()}</li>`);
+        steps.push(`<li class="${due === 0 ? "done" : ""}"><b>Ôn tập</b> ${due === 0 ? "— đã ôn hết từ đến hạn ✓" : `— ${fmtNum(due)} từ đến hạn · nên ôn ở <a href="../hom_nay/hom_nay.html">Buổi học hôm nay</a> (gộp với Boya, không hỏi trùng)`}${skipNote()}</li>`);
         steps.push(`<li class="${d.n >= goal ? "done" : ""}"><b>Học từ mới</b> — ${d.n >= goal ? "đã đạt mục tiêu ✓" : `còn ${goal - d.n} từ để đạt mục tiêu`}</li>`);
         const slowN = slowWords().length;
         const speedToday = (d.sp || 0) > 0;
@@ -361,7 +361,10 @@
         $("plan-steps").innerHTML = steps.join("");
 
         const acts = [];
-        if (due > 0) acts.push(`<button class="btn btn-primary btn-lg" data-act="review">🔁 Ôn tập ${fmtNum(due)} từ</button>`);
+        if (due > 0) {
+            acts.push(`<a class="btn btn-primary btn-lg" href="../hom_nay/hom_nay.html">🔁 Ôn ở Buổi học hôm nay</a>`);
+            acts.push(`<button class="btn btn-lg" data-act="review" title="Chỉ ôn thẻ của lộ trình HSK, ngay tại trang này">Chỉ ôn thẻ HSK (${fmtNum(due)})</button>`);
+        }
         if (fr.ready.length) acts.push(`<button class="btn ${due > 0 ? "" : "btn-primary"} btn-lg" data-act="fresh">🌱 Nhớ lại ${fr.ready.length} từ mới</button>`);
         if (learnedCount() >= 4 && !speedToday) acts.push(`<button class="btn btn-lg" data-act="speed">⚡ Đọc nhanh</button>`);
         if (next) {
@@ -389,11 +392,12 @@
         $("st-learned").textContent = fmtNum(learned);
         $("st-mastered").textContent = fmtNum(mastered);
         $("st-due").textContent = fmtNum(due);
-        $("st-acc").textContent = t ? Math.round(c / t * 100) + "%" : "–";
         const art = avgRT();
-        $("st-rt").textContent = art ? fmtSec(art) : "–";
-        $("st-slow").textContent = fmtNum(slowN);
-        renderHeatmap();
+        const more = [];
+        if (t) more.push("đúng " + Math.round(c / t * 100) + "%");
+        if (art) more.push("nhận diện " + fmtSec(art));
+        if (slowN) more.push(fmtNum(slowN) + " từ chậm");
+        $("st-more").textContent = more.length ? more.join(" · ") : "độ chính xác, tốc độ, hoạt động";
 
         // Chọn cấp
         $("level-switch").innerHTML = [1, 2, 3, 4, 5, 6].map(lv => {
@@ -414,21 +418,7 @@
         renderPlacementCTA();
     }
 
-    function renderHeatmap() {
-        const cells = [];
-        const end = startOfDay();
-        const startDow = (new Date(end).getDay() + 6) % 7; // thứ hai = 0
-        const total = 11 * 7 + startDow + 1;
-        for (let i = total - 1; i >= 0; i--) {
-            const t = end - i * DAY;
-            const x = S.days[dayKey(t)];
-            const v = x ? (x.n || 0) + (x.r || 0) : 0;
-            const lvl = v === 0 ? 0 : v < 10 ? 1 : v < 30 ? 2 : v < 60 ? 3 : 4;
-            cells.push(`<i class="h${lvl}" title="${fmtDate(t)}: ${x ? x.n : 0} từ mới, ${x ? x.r : 0} lượt ôn"></i>`);
-        }
-        $("heatmap").innerHTML = cells.join("");
-    }
-
+    const stageOpen = {};   // chặng người học tự mở/đóng (nhớ trong phiên)
     function renderLevelPanel(lv) {
         const L = LEVELS[lv];
         const s = levelStats(lv);
@@ -456,45 +446,60 @@
             </div>`;
         }
         html += `<div class="stages">`;
-        L.stages.forEach(st => {
+        const nx = nextStep();
+        const nextKey = nx ? (nx.type === "unit" ? nx.u.key : nx.st.key) : "";
+        const curIdx = L.stages.findIndex(st => !stageDone(st));
+        L.stages.forEach((st, si) => {
             const done = st.units.filter(unitDone).length;
-            html += `<div class="stage ${stageDone(st) ? "stage-done" : ""}" style="--c:${color}">
-                <div class="stage-head"><span>Chặng ${st.n + 1}</span><small>${done}/${st.units.length} bài${stageDone(st) ? " · đã qua kiểm tra" : ""}</small>
+            const sDone = stageDone(st);
+            const srec = S.stages[st.key];
+            // Mặc định: chặng xong thu gọn; chặng hiện tại và chặng kế tiếp mở; chặng xa hơn thu gọn. Người học bấm mở/đóng thì nhớ trong phiên.
+            const open = st.key in stageOpen ? stageOpen[st.key] : !sDone && (si === curIdx || si === curIdx + 1);
+            const sum = sDone
+                ? `✓ Chặng ${st.n + 1}<small>${done}/${st.units.length} bài${srec && srec.best ? ` · kiểm tra ${srec.best}%` : ""}</small>`
+                : `Chặng ${st.n + 1}<small>${done}/${st.units.length} bài${si === curIdx ? " · đang học" : si > curIdx && !levelUnlocked(lv) ? "" : si > curIdx ? " · 🔒" : ""}</small>`;
+            html += `<details class="stage ${sDone ? "stage-done" : ""} ${si === curIdx ? "stage-cur" : ""}" data-st="${st.key}" style="--c:${color}" ${open ? "open" : ""}>
+                <summary class="stage-head"><span class="st-sum">${sum}</span><span class="st-chev" aria-hidden="true">▾</span>
                     ${levelUnlocked(lv) && !stageDone(st) && stageUnseen(st).length >= 5 ? `<button class="reset-btn scan-btn" data-scan-stage="${st.key}" title="Lướt các từ chưa học của chặng, bỏ qua từ đã biết">⚡ Quét nhanh ${stageUnseen(st).length} từ</button>` : ""}
-                    ${done || stageDone(st) ? `<button class="reset-btn" data-reset-stage="${st.key}" title="Đặt lại chặng ${st.n + 1}">↺ Đặt lại</button>` : ""}</div>
+                    ${done || stageDone(st) ? `<button class="reset-btn" data-reset-stage="${st.key}" title="Đặt lại chặng ${st.n + 1}">↺ Đặt lại</button>` : ""}</summary>
                 <div class="nodes">`;
             st.units.forEach(u => {
                 const r = S.units[u.key];
                 const avail = unitAvailable(u);
                 const cls = unitDone(u) ? "done" : avail ? "open" : "locked";
+                const isNext = u.key === nextKey;
                 const stars = r && r.stars ? "★".repeat(r.stars) + "☆".repeat(3 - r.stars) : "";
                 const learnedN = u.words.filter(w => S.srs[w.id]).length;
-                html += `<button class="node ${cls}" data-unit="${u.key}" title="${esc(u.words.slice(0, 6).map(w => w.hz).join(" · "))}…">
+                const score = unitDone(u) && r ? (r.known ? "đã biết" : r.placed ? "xếp lớp" : r.best ? r.best + "%" : "") : "";
+                html += `<button class="node ${cls} ${isNext ? "next" : ""}" data-unit="${u.key}" title="${esc(u.words.slice(0, 6).map(w => w.hz).join(" · "))}…">
                     <span class="node-n">${u.n + 1}</span>
                     <span class="node-body">
                         <span class="node-title">Bài ${u.n + 1}</span>
                         <span class="node-preview">${esc(u.words.slice(0, 4).map(w => w.clean).join(" "))}</span>
-                        <span class="node-meta">${u.words.length} từ${learnedN && !unitDone(u) ? ` · đã học ${learnedN}` : ""}${stars ? ` · <em>${stars}</em>` : ""}</span>
+                        <span class="node-meta">${u.words.length} từ${learnedN && !unitDone(u) ? ` · đã học ${learnedN}` : ""}${score ? ` · <b class="node-score">${score}</b>` : ""}${stars ? ` · <em>${stars}</em>` : ""}</span>
                     </span>
-                    <span class="node-ic">${cls === "done" ? "✓" : cls === "locked" ? "🔒" : "▶"}</span>
+                    <span class="node-ic">${isNext ? `<span class="node-go">▶ Học</span>` : cls === "done" ? "✓" : cls === "locked" ? "🔒" : "▶"}</span>
                 </button>`;
             });
             const sa = stageAvailable(st);
             const sr = S.stages[st.key];
-            html += `<button class="node node-stage ${stageDone(st) ? "done" : sa ? "open" : "locked"}" data-stage="${st.key}">
+            const sNext = st.key === nextKey;
+            html += `<button class="node node-stage ${stageDone(st) ? "done" : sa ? "open" : "locked"} ${sNext ? "next" : ""}" data-stage="${st.key}">
                     <span class="node-n">🏁</span>
                     <span class="node-body">
-                        <span class="node-title">Kiểm tra chặng ${st.n + 1}</span>
-                        <span class="node-meta">${sr ? "Cao nhất " + sr.best + "%" : "Cần đạt 80% · " + Math.min(25, st.units.reduce((a, u) => a + u.words.length, 0)) + " câu"}</span>
+                        <span class="node-title">Kiểm tra · ≥ 80%</span>
+                        <span class="node-meta">${sr && sr.best ? "Cao nhất " + sr.best + "%" : Math.min(25, st.units.reduce((a, u) => a + u.words.length, 0)) + " câu"}</span>
                     </span>
-                    <span class="node-ic">${stageDone(st) ? "✓" : sa ? "▶" : "🔒"}</span>
+                    <span class="node-ic">${sNext ? `<span class="node-go">▶ Làm</span>` : stageDone(st) ? "✓" : sa ? "▶" : "🔒"}</span>
                 </button>`;
-            html += `</div></div>`;
+            html += `</div></details>`;
         });
         html += `</div>`;
         const panel = $("level-panel");
         panel.innerHTML = html;
+        panel.querySelectorAll("details.stage").forEach(d => d.addEventListener("toggle", () => { stageOpen[d.dataset.st] = d.open; }));
         panel.onclick = e => {
+            if (e.target.closest("summary .reset-btn")) e.preventDefault();   // nút trong tiêu đề chặng không mở/đóng chặng
             if (e.target.id === "btn-unlock") {
                 S.unlocked[lv] = true; S.lastLevel = lv; save(); renderPath(); toast("Đã mở khóa HSK " + lv); return;
             }
@@ -2240,9 +2245,8 @@
         } else if (s.stage === "intro" && e.key === "Enter") { e.preventDefault(); startPlacement(s.maxLv); }
     }
     function renderPlacementCTA() {
-        const el = $("placement-cta"); if (!el) return;
         const p = S.placement;
-        el.innerHTML = `<div class="pl-cta-ic">🎯</div>
+        const html = `<div class="pl-cta-ic">🎯</div>
             <div class="pl-cta-txt">
                 <b>Kiểm tra xếp lớp</b>
                 <span>${p && p.at
@@ -2250,11 +2254,21 @@
                     : "Đã có nền tảng? Làm bài kiểm tra 15–20 phút để bỏ qua các bài đã biết."}</span>
             </div>
             <div class="pl-cta-acts">
-                <button class="btn ${p && p.at ? "" : "btn-primary"} pl-cta-btn" id="btn-placement">${p && p.at ? "Làm lại" : "Bắt đầu"}</button>
-                ${p && p.at && !p.undone ? `<button class="btn btn-ghost-danger pl-cta-btn" id="btn-placement-undo" title="Bỏ các đánh dấu do bài kiểm tra tạo">↺ Hoàn tác</button>` : ""}
+                <button class="btn ${p && p.at ? "" : "btn-primary"} pl-cta-btn" data-pl="go">${p && p.at ? "Làm lại" : "Bắt đầu"}</button>
+                ${p && p.at && !p.undone ? `<button class="btn btn-ghost-danger pl-cta-btn" data-pl="undo" title="Bỏ các đánh dấu do bài kiểm tra tạo">↺ Hoàn tác</button>` : ""}
             </div>`;
-        $("btn-placement").onclick = openPlacementIntro;
-        if ($("btn-placement-undo")) $("btn-placement-undo").onclick = undoPlacement;
+        // Thẻ lớn ở đầu Lộ trình chỉ hiện khi chưa làm và chưa qua chặng 1 của HSK 1; còn lại nằm ở Cài đặt
+        const top = $("placement-cta");
+        const showTop = !(p && p.at) && !stageDone(LEVELS[1].stages[0]);
+        [top, $("placement-set")].forEach(el => {
+            if (!el) return;
+            el.innerHTML = html;
+            el.onclick = e => {
+                const b = e.target.closest("[data-pl]"); if (!b) return;
+                b.dataset.pl === "go" ? openPlacementIntro() : undoPlacement();
+            };
+        });
+        if (top) top.hidden = !showTop;
     }
 
     // ---------- Luyện tập tự do (không ảnh hưởng tiến độ bài)
@@ -2361,6 +2375,7 @@
 
     // ================================================================ CÀI ĐẶT
     function renderSettings() {
+        renderPlacementCTA();
         $("set-goal").value = String(S.settings.goal);
         $("set-speak").checked = !!S.settings.speak;
         $("set-rate").value = String(S.settings.rate);

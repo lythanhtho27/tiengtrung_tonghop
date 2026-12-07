@@ -36,17 +36,10 @@
                 <div class="brand-titles">
                     <h1>
                         <span class="brand-name">Boya Chinese</span>
-                        <span class="brand-badge">Full</span>
                     </h1>
-                    <div class="brand-sub">Hệ Thống Học Giáo Trình Boya Toàn Diện (7 Quyển · 82 Bài · 5.348 Từ Vựng)</div>
                 </div>
             </div>
         </div>
-
-        <!-- Book Switcher Nav Pills -->
-        <nav class="book-pills-nav" id="bookPillsNav" aria-label="Chọn Quyển Giáo Trình Boya">
-            <!-- Populated dynamically via JS -->
-        </nav>
 
         <div class="header-right">
             <!-- Global Search Trigger -->
@@ -117,9 +110,6 @@
             <!-- Lesson Top Banner -->
             <div class="lesson-top-banner">
                 <div class="ltb-left">
-                    <button class="btn-sidebar-toggle" id="sidebarToggleBtn" title="Đóng / Mở danh mục bài học (Ctrl + B)">
-                        ☰ Danh sách bài
-                    </button>
                     <div>
                         <div class="lesson-meta-badge" id="lessonMetaBadge">
                             <!-- e.g. 📘 CHUẨN TRUNG CẤP 1 • BÀI 1 / 16 -->
@@ -143,41 +133,40 @@
 
             <!-- Mode Tabs Bar (Sticky Top with Fixed Pinyin Toggle) -->
             <div class="mode-tabs-bar">
+                <!-- 4 bước của bài (mỗi tab hiện tiến độ của bước); các chế độ phụ nằm trong "⋯ Thêm" -->
                 <div class="mode-tabs-list" role="tablist">
-                    <button class="mode-tab-btn" data-mode="vocab" title="Danh sách từ vựng, loại từ & ví dụ">
-                        <span>🏮</span>
-                        <span>Từ Vựng</span>
-                        <span class="tab-badge" id="tabBadgeVocab">0</span>
+                    <button class="mode-tab-btn step-tab" data-mode="flashcard" data-step="0" role="tab">
+                        <span class="st-dot">1</span>
+                        <span class="st-label">Từ vựng</span>
+                        <span class="st-sub"></span>
                     </button>
-                    <button class="mode-tab-btn" data-mode="flashcard" title="Lật thẻ & chấm Quên/Khó/Nhớ/Dễ (bước 1)">
-                        <span>🎴</span>
-                        <span>Flashcards</span>
+                    <button class="mode-tab-btn step-tab" data-mode="reading" data-step="1" role="tab">
+                        <span class="st-dot">2</span>
+                        <span class="st-label">Bài khóa</span>
+                        <span class="st-sub"></span>
                     </button>
-                    <button class="mode-tab-btn" data-mode="reading" title="Bài khóa song ngữ, đọc tính giờ, nghe-nhại (bước 2)">
-                        <span>📖</span>
-                        <span>Bài Khóa</span>
+                    <button class="mode-tab-btn step-tab" data-mode="grammar" data-step="2" role="tab">
+                        <span class="st-dot">3</span>
+                        <span class="st-label">Ngữ pháp</span>
+                        <span class="st-sub"></span>
                     </button>
-                    <button class="mode-tab-btn" data-mode="grammar" title="Cấu trúc ngữ pháp & điểm ngôn ngữ (bước 3)">
-                        <span>📐</span>
-                        <span>Ngữ Pháp</span>
-                        <span class="tab-badge" id="tabBadgeGrammar">0</span>
-                    </button>
-                    <button class="mode-tab-btn" data-mode="quiz" title="Trắc nghiệm, nghe chọn từ, ghép cặp">
-                        <span>🎯</span>
-                        <span>Luyện Tập</span>
-                    </button>
-                    <button class="mode-tab-btn" data-mode="test" title="Bài kiểm tra cuối bài: đạt ≥ 80% để hoàn thành bài (bước 4)">
-                        <span>🏁</span>
-                        <span>Kiểm Tra</span>
-                    </button>
-                    <button class="mode-tab-btn" data-mode="podcast" title="Nghe thụ động rảnh tay">
-                        <span>🎧</span>
-                        <span>Podcast</span>
+                    <button class="mode-tab-btn step-tab" data-mode="test" data-step="3" role="tab">
+                        <span class="st-dot">4</span>
+                        <span class="st-label">Kiểm tra</span>
+                        <span class="st-sub"></span>
                     </button>
                 </div>
 
                 <div class="mode-tabs-actions">
-                    <button class="btn-tab-pinyin active" id="stickyTogglePinyin" title="Bật / Tắt phiên âm Pinyin (Phím P)">
+                    <div class="more-wrap">
+                        <button class="more-tab-btn" id="moreTabBtn" type="button" aria-haspopup="true" aria-expanded="false" title="Danh sách từ, Luyện tập, Podcast">⋯ <span id="moreTabLabel">Thêm</span></button>
+                        <div class="more-menu" id="moreMenu" hidden>
+                            <button class="mode-tab-btn" data-mode="vocab" title="Danh sách từ vựng, loại từ &amp; ví dụ">📋 Danh sách từ <span class="tab-badge" id="tabBadgeVocab">0</span></button>
+                            <button class="mode-tab-btn" data-mode="quiz" title="Trắc nghiệm, nghe chọn từ, ghép cặp (không tính vào 4 bước)">🎯 Luyện tập</button>
+                            <button class="mode-tab-btn" data-mode="podcast" title="Nghe thụ động rảnh tay">🎧 Podcast</button>
+                        </div>
+                    </div>
+                    <button class="btn-tab-pinyin active" id="stickyTogglePinyin" title="Pinyin: tất cả → chỉ từ mới của bài → tắt (Phím P)">
                         <span class="pinyin-icon">👁️</span>
                         <span class="pinyin-label">Pinyin: <strong id="stickyPinyinStatus">Bật</strong></span>
                     </button>
@@ -192,7 +181,7 @@
     </main>
 
     <!-- 3. STICKY GLOBAL AUDIO PLAYER (BOTTOM) -->
-    <div class="boya-audio-dock">
+    <div class="boya-audio-dock is-empty">
         <audio id="globalAudioElement" preload="metadata"></audio>
 
         <!-- Track Information -->

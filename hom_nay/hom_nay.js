@@ -1509,6 +1509,7 @@
         if (r === 1) s.queue.push({ g: it.g, again: true });      // Quên: hỏi lại cuối hàng đợi trong phiên
         const d = today();
         d.r = (d.r || 0) + 1;
+        if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
         if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
         save();
         renderCard();
@@ -1619,6 +1620,7 @@
         if (r === 1) s.queue.push({ sent: it.sent, again: true });
         const d = today();
         d.r = (d.r || 0) + 1;
+        if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
         if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
         save();
         renderCard();
@@ -1721,6 +1723,7 @@
         if (r === 1) s.queue.push({ gram: it.gram, again: true });
         const d = today();
         d.r = (d.r || 0) + 1;
+        if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
         if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
         save();
         renderCard();
@@ -1824,6 +1827,7 @@
         if (r === 1) s.queue.push({ np: it.np, again: true });
         const d = today();
         d.r = (d.r || 0) + 1;
+        if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
         if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
         save();
         renderCard();
@@ -2152,7 +2156,7 @@
         return Math.min(6, Math.max(1, lv || 1));
     }
     const KIND_VI = { article: "Bài đọc", series: "Truyện dài", dialogue: "Hội thoại", chengyu: "Thành ngữ" };
-    function docLink(id) { return "../doc_them/doc_them.html?id=" + encodeURIComponent(id); }
+    function docLink(id) { return "../doc_them/doc_them.html?id=" + encodeURIComponent(id) + "&from=hom_nay"; }   // from: trang Đọc thêm hiện nút quay về + tiến độ đọc hôm nay
     // Gợi ý bước 4 (null nếu chưa nạp được mục lục): [{type: "next"|"reread"|"fit", id, title, sub, url, level, pct}]
     function readSuggestions() {
         const D = window.DOC_INDEX;
@@ -2304,6 +2308,32 @@
             $("fresh-go").onclick = e => { e.preventDefault(); HocActive.startFresh({ onClose: renderHome }); };
         }
     }
+    const HEAVY_DUE = 100;           // từ chừng này thẻ đến hạn trở lên thì bước 2 khuyên bớt bài mới
+    const unfolded = new Set();      // bước đã xong mà người học bấm mở ra
+    const UNIT_N = { 1: 10, 2: 10, 3: 10, 4: 15, 5: 20, 6: 20 };     // số từ mỗi bài của hsk_lotrinh (UNIT_SIZE)
+    const lessonNCache = {};
+    // Số từ mới của bài gợi ý: HSK theo UNIT_SIZE; Boya đếm id "<quyển>_<bài>_*" trong LT_DATA (bỏ tên riêng khi chia tầng)
+    function lessonWordsN(n) {
+        const lv = /level=(\d)/.exec(n.url || "");
+        if (lv) return UNIT_N[lv[1]] || 0;
+        const b = /book=(\w+)/.exec(n.url || "");
+        const l = (/lesson=(\d+)/.exec(n.url || "") || /Bài (\d+)/.exec(n.label || "") || [])[1];
+        if (!b || !l || !window.LT_DATA) return 0;
+        const pre = `${b[1]}_${l}_`;
+        if (lessonNCache[pre] == null) {
+            const o = BT ? BT.opts() : null;
+            lessonNCache[pre] = Object.keys(LT_DATA.words || {}).filter(id => id.startsWith(pre) && !(o && o.tier && BT.tier(id) === "p")).length;
+        }
+        return lessonNCache[pre];
+    }
+    // Mở khung ⚙️ Cài đặt (và các ô con cần mở), cuộn tới
+    function openSettings(ids) {
+        const box = $("settings-box");
+        box.open = true;
+        (ids || []).forEach(id => { if ($(id)) $(id).open = true; });
+        const tgt = (ids && ids.length && $(ids[0])) || box;
+        setTimeout(() => tgt.scrollIntoView({ block: "center" }), 50);
+    }
     function renderHome() {
         const due = collectDue();
         const sdue = sentDue();
@@ -2332,14 +2362,48 @@
         $("hero-date").textContent = `${wd}, ${now.getDate()}/${now.getMonth() + 1}/${now.getFullYear()}`;
         const nDone = flags.filter(Boolean).length;
         const NSTEP = flags.length;
+        // Ước lượng thời gian mỗi bước (giống banner trang chủ): ôn ~10 giây/thẻ, bài mới ~15 phút, ngữ pháp ~45 giây/câu, đọc ~6 phút/bài
+        const limN = +S.settings.limit || 0;
+        const revN = limN ? Math.min(nDue, limN) : nDue;
+        const mins = { "step-review": Math.max(1, Math.round(revN * 10 / 60)), "step-learn": 15,
+            "step-gram": Math.ceil(Math.max(0, st.gram.goal - st.gram.n) * 0.75), "step-read": Math.max(0, st.read.goal - st.read.n) * 6 };
+        const left = stepIds.reduce((a, id, i) => a + (flags[i] ? 0 : mins[id]), 0);
+        stepIds.forEach((id, i) => { $(id.replace("step-", "") + "-time").textContent = flags[i] ? "" : `~${mins[id]} phút`; });
         $("hero-title").textContent = nDone === NSTEP ? "🎉 Xong buổi học hôm nay!" : "Buổi học hôm nay";
         $("hero-note").textContent = nDone === NSTEP
             ? `Bạn đã làm đủ ${NSTEP} bước. Có thể ôn thêm hoặc học thêm nếu còn thời gian.`
-            : `Đã xong ${nDone}/${NSTEP} bước · khoảng 30–45 phút: ôn tập → học bài mới${st.gram.on ? " → ngữ pháp" : ""} → đọc bài.`;
-        $("day-bar").style.width = Math.round(nDone / NSTEP * 100) + "%";
+            : `Đã xong ${nDone}/${NSTEP} bước · còn khoảng ${left} phút.`;
         const sk = currentStreak();
         $("streak-n").textContent = sk;
         $("streak").classList.toggle("cold", !(S.streak.last === dayKey()));
+        // 7 ngày gần nhất: chấm tô màu = ngày đã học đủ để giữ chuỗi (days[k].ok)
+        const WD = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
+        $("week").innerHTML = [6, 5, 4, 3, 2, 1, 0].map(i => {
+            const t = startOfDay() - i * DAY + DAY / 2, k = dayKey(t), ok = !!(S.days[k] && S.days[k].ok);
+            return `<span class="wk ${ok ? "ok" : ""} ${i ? "" : "today"}" title="${k}${ok ? " · đã học" : ""}"><i>${ok ? "✓" : ""}</i>${WD[new Date(t).getDay()]}</span>`;
+        }).join("");
+        // Nút "Tiếp tục": đi thẳng tới việc của bước chưa xong đầu tiên (bước đọc do renderRead đặt lại link bài)
+        const nb = $("btn-next"), curId = stepIds[curStep];
+        nb.hidden = curStep < 0;
+        nb.onclick = null;
+        if (curId === "step-review") {
+            nb.href = "#"; nb.textContent = `▶ Tiếp tục: Ôn ${fmt(revN)} thẻ`;
+            nb.onclick = e => { e.preventDefault(); startReview(); };
+        } else if (curId === "step-learn") {
+            const it = st.learn.items[0];
+            nb.href = it ? it.url : "../word_learning/word_learning.html";
+            nb.textContent = `▶ Tiếp tục: ${it ? it.label : "Giáo trình HSK 3.0"}`;
+        } else if (curId === "step-gram") {
+            nb.href = npTodayUrl(st.gram); nb.textContent = `▶ Tiếp tục: Ngữ pháp ${Math.max(4, st.gram.goal - st.gram.n)} câu`;
+        } else if (curId === "step-read") {
+            nb.href = "../doc_them/doc_them.html"; nb.textContent = "▶ Tiếp tục: Đọc bài";
+        }
+        // Tổng kết trong ngày
+        const rN = d.r || 0, rPct = rN && d.c != null ? ` · nhớ ${Math.round(d.c / rN * 100)}%` : "";
+        const sumParts = [rN ? `🔁 ${fmt(rN)} lượt ôn${rPct}` : "", st.learn.n ? `🌱 ${fmt(st.learn.n)} từ mới` : "",
+            st.gram.n ? `📐 ${fmt(st.gram.n)} câu ngữ pháp` : "", st.read.n ? `📖 ${fmt(st.read.n)} bài đã đọc` : ""].filter(Boolean);
+        $("day-sum").hidden = !sumParts.length;
+        $("day-sum").innerHTML = `<b>${nDone === NSTEP ? "Tổng kết hôm nay" : "Hôm nay"}</b>` + sumParts.map(p => `<span>${p}</span>`).join("");
 
         // Bước 1
         $("step-gram").hidden = !st.gram.on;
@@ -2347,6 +2411,7 @@
             $(id).classList.toggle("done", flags[i]);
             $(id).classList.toggle("current", i === curStep);
             $(id).querySelector(".step-num").textContent = flags[i] ? "✓" : i + 1;
+            $(id).classList.toggle("fold", flags[i] && !unfolded.has(id));      // bước đã xong thu thành một dòng, bấm để mở
         });
         const bySrc = {};
         let cards = 0;
@@ -2354,8 +2419,9 @@
         due.forEach(g => { cards += g.cards.length; });
         const ngN = gdue.length + npN;
         const dueTxt = [due.length ? `${fmt(due.length)} từ` : "", sdue.length ? `${fmt(sdue.length)} câu` : "", ngN ? `${fmt(ngN)} ngữ pháp` : ""].filter(Boolean).join(" + ");
-        setTag("review-tag", reviewDone, dueTxt || "Không còn thẻ");
         const todayR = d.r || 0;
+        setTag("review-tag", reviewDone, reviewDone && todayR
+            ? `${fmt(todayR)} lượt${rPct}${nDue ? ` · còn ${fmt(nDue)}` : ""}` : (dueTxt || "Không còn thẻ"));
         const sentTxt = sdue.length ? ` và <b>${fmt(sdue.length)}</b> câu ✂️ đến hạn` : "";
         $("review-note").innerHTML = due.length
             ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}${ngN ? `, kèm <b>${fmt(ngN)}</b> câu ngữ pháp` : ""}.`
@@ -2366,8 +2432,14 @@
             + (sdue.length ? `<span class="src-chip">✂️ ${esc(SENT_LABEL)}<b>${fmt(sdue.length)}</b></span>` : "")
             + (gdue.length ? `<span class="src-chip">📐 Ngữ pháp Boya<b>${fmt(gdue.length)}</b></span>` : "")
             + (npN ? `<span class="src-chip">📐 Ngữ pháp HSK<b>${fmt(npN)}</b></span>` : "");
+        // Dòng nhắc thẻ đang tạm ẩn (chỉnh trong ⚙️ Cài đặt)
+        const hideHsk = (S.settings.skipLv || []).length ? `HSK ${S.settings.skipLv.join(", ")}` : "";
+        const hideBoya = BT && (S.settings.skipBooks || []).length ? S.settings.skipBooks.map(b => (BT.BOOKS.find(x => x[0] === b) || [b, b])[1]).join(", ") : "";
+        $("review-hide").hidden = !hideHsk && !hideBoya;
+        $("review-hide").innerHTML = "⏸ Đang tạm ẩn: " + [hideHsk ? `${esc(hideHsk)} <a href="#" data-open-set="skip-box">sửa</a>` : "",
+            hideBoya ? `${esc(hideBoya)} <a href="#" data-open-set="skip-book-box">sửa</a>` : ""].filter(Boolean).join(" · ");
         $("btn-review").hidden = !nDue;
-        const lim = +S.settings.limit || 0;
+        const lim = limN;
         $("btn-review").textContent = reviewDone && nDue ? `🔁 Ôn tiếp (${fmt(nDue)})` : `▶ Bắt đầu ôn${lim && nDue > lim ? ` ${lim} thẻ` : ""}`;
         $("opt-limit").value = String(lim);
         $("opt-speak").checked = !!S.settings.speak;
@@ -2389,21 +2461,29 @@
         if (nDue) setTimeout(ensureSents, 800);      // nạp sẵn câu ví dụ từ truyện trước khi bắt đầu ôn
         renderSkip();
         renderSkipBooks();
+        $("settings-sum").textContent = `· ${act ? "ôn chủ động" : "lật thẻ"} · ${lim ? `${lim} thẻ/phiên` : "không giới hạn thẻ"}`
+            + `${st.gram.on ? ` · ngữ pháp ${st.gram.goal} câu` : ""} · đọc ${st.read.goal} bài/ngày`;
         renderHard();
         renderSentBox();
 
         // Bước 2
         setTag("learn-tag", st.learn.done, st.learn.done ? `${fmt(st.learn.n)} từ mới` : "Chưa học");
-        $("learn-note").textContent = st.learn.items.length
-            ? (st.learn.done ? "Hôm nay bạn đã học từ mới. Có thể học thêm:" : "Học một bài khóa Boya và/hoặc một bài từ vựng HSK (hai lộ trình độc lập), làm bài kiểm tra cho đến khi đạt.")
-            : "🎉 Bạn đã hoàn thành toàn bộ lộ trình! Có thể học thêm ở Giáo trình HSK 3.0.";
-        $("learn-list").innerHTML = st.learn.items.map(n => `
+        // Nhiều thẻ ôn thì khuyên bớt bài mới, kẻo ngày mai còn dồn thêm
+        const heavy = !st.learn.done && nDue >= HEAVY_DUE;
+        $("learn-note").innerHTML = !st.learn.items.length ? "🎉 Bạn đã hoàn thành toàn bộ lộ trình! Có thể học thêm ở Giáo trình HSK 3.0."
+            : st.learn.done ? "Hôm nay bạn đã học từ mới. Có thể học thêm:"
+            : heavy ? `<span class="step-warn">⚠️ Hôm nay có <b>${fmt(nDue)}</b> thẻ cần ôn. Nên ôn xong trước, rồi chỉ học 1 bài (hoặc nghỉ bài mới hôm nay) để ngày mai không bị dồn thêm.</span>`
+            : "Mỗi lộ trình một bài, làm bài kiểm tra cho đến khi đạt.";
+        $("learn-list").innerHTML = st.learn.items.map(n => {
+            const wN = lessonWordsN(n);
+            return `
             <a class="lesson" href="${esc(n.url)}" style="--c:${n.color}">
-                <span><b>${esc(n.label)}</b><small>${esc(n.kind)} · đã xong ${n.pct}%</small></span>
+                <span><b>${esc(n.label)}</b><small>${esc(n.kind)}${wN ? ` · +${fmt(wN)} từ mới` : ""}${n.pct ? ` · đã xong ${n.pct}%` : ""}</small></span>
                 <span class="go">Học ▶</span>
-            </a>`).join("") || `<a class="lesson" href="../word_learning/word_learning.html"><span><b>Giáo trình HSK 3.0</b><small>8 quyển · 368 bài</small></span><span class="go">Mở ▶</span></a>`;
+            </a>`; }).join("") || `<a class="lesson" href="../word_learning/word_learning.html"><span><b>Giáo trình HSK 3.0</b><small>8 quyển · 368 bài</small></span><span class="go">Mở ▶</span></a>`;
 
         renderFresh();
+        if (!$("fresh-list").hidden) $("step-learn").classList.remove("fold");      // còn từ mới chờ nhớ lại thì không thu gọn
 
         // Bước 3 · Ngữ pháp hôm nay
         const readIdx = stepIds.indexOf("step-read");
@@ -2439,7 +2519,7 @@
             .sort((a, b) => pts[a.id].ok / pts[a.id].n - pts[b.id].ok / pts[b.id].n);
         $("gram-note").innerHTML = (gs.done
             ? `Hôm nay bạn đã làm <b>${fmt(gs.n)}</b> câu ngữ pháp, đạt mục tiêu 🎉.`
-            : `Mỗi ngày làm ${gs.goal} câu: ôn điểm đến hạn, luyện lại điểm còn yếu rồi học thêm điểm mới (đọc giải thích ngay trong bài). Hôm nay đã làm <b>${fmt(gs.n)}</b>/${gs.goal} câu.`)
+            : `Hôm nay đã làm <b>${fmt(gs.n)}</b>/${gs.goal} câu: ôn điểm đến hạn → điểm còn yếu → điểm mới.`)
             + ` <span class="muted">Đã học ${fmt(learned)}/${fmt(all.length)} điểm${nDue ? ` · ${fmt(nDue)} điểm đến hạn` : ""}.</span>`;
         const row = (href, tag, title, meta, go) => `<a class="lesson" href="${esc(href)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, tag.lv || 4))})">
                 <span><span class="rd-tag">${tag.t}</span><b>${esc(title)}</b><small>${esc(meta)}</small></span><span class="go">${go}</span></a>`;
@@ -2450,6 +2530,7 @@
         $("gram-list").innerHTML = out.join("");
     }
 
+    let readAll = false;
     function renderRead(rs, isCur) {
         const done = rs.done, sug = readSuggestions();
         $("read-h").textContent = `Đọc ${rs.goal} bài`;
@@ -2461,18 +2542,28 @@
             $("read-list").innerHTML = "";
             return;
         }
-        $("read-note").textContent = done
+        $("read-note").innerHTML = (done
             ? `Hôm nay bạn đã đọc ${fmt(rs.n)} bài, đạt mục tiêu 🎉. Còn hứng thì đọc thêm:`
-            : `Hôm nay đã đọc ${fmt(rs.n)}/${rs.goal} bài (đánh dấu “đã đọc” ở cuối bài). Vừa sức = bài ở cấp gần trình độ mà bạn biết nhiều từ nhất (lý tưởng 90–95%); Thử sức = khó hơn một chút (biết 80–89% từ) để luyện lên trình độ cao hơn.`;
-        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", review: "🎯 Ôn từ đến hạn", fit: "🎯 Vừa sức", stretch: "💪 Thử sức" };
-        $("read-list").innerHTML = sug.map(x => {
+            : `Hôm nay đã đọc ${fmt(rs.n)}/${rs.goal} bài.`) + ` <button class="info-btn" type="button" data-info="read-info">ⓘ Cách chọn bài</button>`;
+        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", review: "🎯 Ôn từ đến hạn", fit: "🎯 Vừa sức", stretch: "💪 Thử sức", easy: "📗 Dễ nhất hiện có" };
+        // Mặc định hiện số bài bằng mục tiêu (ít nhất 3), phần còn lại sau nút "Xem thêm"
+        const nShow = Math.max(3, rs.goal), list = readAll ? sug : sug.slice(0, nShow);
+        $("read-more").hidden = sug.length <= nShow;
+        $("read-more").textContent = readAll ? "Thu gọn ▲" : `Xem thêm ${sug.length - nShow} gợi ý ▼`;
+        if (isCur && sug[0]) {      // nút "Tiếp tục" ở đầu trang mở thẳng bài đầu tiên
+            const t0 = sug[0].title.length > 22 ? sug[0].title.slice(0, 21) + "…" : sug[0].title;
+            $("btn-next").href = sug[0].url; $("btn-next").textContent = `▶ Tiếp tục: Đọc “${t0}”`;
+        }
+        $("read-list").innerHTML = list.map(x => {
+            // "Vừa sức" mà biết dưới 75% từ (chưa có bài nào vừa hơn) thì gọi đúng tên: bài dễ nhất hiện có
+            const ty = x.type === "fit" && x.pct < 75 ? "easy" : x.type;
             const meta = [`HSK ${x.level}`, KIND_VI[x.kind] || "", x.title_vi,
                 x.type === "next" && x.progress ? `đã đọc ${x.progress}` : "",
                 x.type === "reread" ? `đã đọc ${x.times} lần` : "",
                 x.type === "review" && x.dueN ? `ôn ${x.dueN} từ đến hạn` : "",
                 `biết ${x.pct}% từ`].filter(Boolean).join(" · ");
-            return `<a class="lesson rd-${x.type}" href="${esc(x.url)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, x.level || 1))})" data-read-id="${esc(x.id)}">
-                <span><span class="rd-tag">${TAG[x.type]}</span><b class="rd-title">${esc(x.title)}</b><small>${esc(meta)}</small></span>
+            return `<a class="lesson rd rd-${ty}" href="${esc(x.url)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, x.level || 1))})" data-read-id="${esc(x.id)}">
+                <span><span class="rd-line"><span class="rd-tag">${TAG[ty]}</span><b class="rd-title">${esc(x.title)}</b></span><small>${esc(meta)}</small></span>
                 <span class="go">Đọc ▶</span></a>`;
         }).join("");
     }
@@ -2535,6 +2626,20 @@
 
     // ====================================================================== Sự kiện
     $("btn-review").onclick = startReview;
+    $("btn-settings").onclick = () => openSettings();
+    $("read-more").onclick = () => { readAll = !readAll; renderHome(); };
+    document.addEventListener("click", e => {
+        const info = e.target.closest("[data-info]");
+        if (info) { e.preventDefault(); $(info.dataset.info).hidden = !$(info.dataset.info).hidden; return; }
+        const set = e.target.closest("[data-open-set]");
+        if (set) { e.preventDefault(); openSettings([set.dataset.openSet]); return; }
+        const head = e.target.closest(".step.done .step-head");      // bấm đầu bước đã xong: mở / thu gọn
+        if (head && !e.target.closest("a, button, select, input")) {
+            const st = head.closest(".step");
+            if (unfolded.has(st.id)) unfolded.delete(st.id); else unfolded.add(st.id);
+            st.classList.toggle("fold", !unfolded.has(st.id));
+        }
+    });
     $("opt-limit").onchange = e => { S.settings.limit = +e.target.value; save(); renderHome(); };
     $("opt-speak").onchange = e => { S.settings.speak = e.target.checked; save(); };
     $("opt-review").onchange = e => { S.settings.review = e.target.value; save(); renderHome(); };
@@ -2712,11 +2817,8 @@
 
     show("home");
     // Link từ Boya Learning / trang chủ (…/hom_nay.html#skip-book-box hoặc #skip-box): mở sẵn ô cài đặt tạm ẩn
-    const hashBox = { "#skip-book-box": "skip-book-box", "#skip-box": "skip-box" }[location.hash];
-    if (hashBox && $(hashBox)) {
-        $(hashBox).open = true;
-        setTimeout(() => $(hashBox).scrollIntoView({ block: "center" }), 50);
-    }
+    const hashBox = { "#skip-book-box": "skip-book-box", "#skip-box": "skip-box", "#settings": "" }[location.hash];
+    if (hashBox != null) openSettings(hashBox ? [hashBox] : []);
     // test tự động có thể dùng
     window.__HN = { collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
         sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt, boyaDueByBook, nextLessons };

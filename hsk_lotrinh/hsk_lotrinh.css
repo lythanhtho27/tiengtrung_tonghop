@@ -181,7 +181,8 @@ kbd {
 .heatmap i.h4 { background: var(--ui-success); }
 
 /* ---------- Chọn cấp ---------- */
-.level-switch { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin-bottom: 18px; }
+.level-switch { display: flex; gap: 10px; margin-bottom: 14px; overflow-x: auto; scroll-snap-type: x proximity; padding: 2px 2px 6px; scrollbar-width: thin; }
+.level-switch .lvl-btn { flex: 1 0 130px; scroll-snap-align: start; }
 .lvl-btn {
     --c: var(--primary);
     text-align: left; background: var(--card); border: 1px solid var(--border); border-radius: 14px;
@@ -460,7 +461,6 @@ kbd {
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
     .today-grid { grid-template-columns: 1fr; }
-    .level-switch { grid-template-columns: repeat(3, 1fr); }
     .method-grid { grid-template-columns: 1fr 1fr; }
     .practice-grid { grid-template-columns: 1fr; }
     .practice-card { margin-bottom: 0; }
@@ -471,8 +471,7 @@ kbd {
     .tab { flex: 1; justify-content: center; padding: 7px 4px; font-size: 13px; flex-direction: column; gap: 0; }
     .tab-badge { position: absolute; top: 2px; right: 6px; }
     .topbar-right { margin-left: auto; }
-    .stats-card { grid-template-columns: repeat(2, 1fr); }
-    .level-switch { grid-template-columns: repeat(2, 1fr); }
+    .level-switch .lvl-btn { flex-basis: 118px; padding: 9px 11px; }
     .method-grid { grid-template-columns: 1fr; }
     .lp-nums { width: 100%; }
     .lp-nums div { flex: 1; min-width: 0; }
@@ -667,3 +666,59 @@ kbd {
 .q-twin { margin: 6px auto 0; max-width: 520px; font-size: 13px; color: var(--ui-warning); font-weight: 600; text-align: center; }
 .q-twin .q-cloze.sm { font-size: 19px; color: var(--ui-text); font-weight: 400; margin-top: 4px; }
 .q-twin small { display: block; color: var(--ui-muted); font-weight: 400; font-style: italic; }
+
+/* ---------- Gọn lại 12/2026: thống kê 3 số, cách học thu gọn, chặng thu gọn, bài tiếp theo nổi bật ---------- */
+.stats-more {
+    grid-column: 1 / -1; display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: var(--primary-2, var(--primary));
+    border: 1px dashed var(--border); border-radius: var(--radius-sm); padding: 10px 12px; font-weight: 600; font-size: 14px;
+}
+.stats-more small { color: var(--muted); font-weight: 400; font-size: 12.5px; }
+.stats-more:hover { border-color: var(--primary); }
+.method-card { padding: 0; }
+.method-card > summary { cursor: pointer; padding: 12px 18px; font-weight: 600; color: var(--text-2); list-style: none; }
+.method-card > summary::-webkit-details-marker { display: none; }
+.method-card[open] > summary { border-bottom: 1px solid var(--border); }
+.method-card .method-grid { padding: 14px 18px 18px; }
+.placement-set { border: 0; background: none; padding: 0; }
+
+.stages { gap: 10px; }
+details.stage { border-left-width: 3px; }
+details.stage > summary { list-style: none; cursor: pointer; padding: 6px 0; margin-bottom: 0; }
+details.stage > summary::-webkit-details-marker { display: none; }
+details.stage[open] > summary { margin-bottom: 8px; }
+.st-sum { font-weight: 700; display: inline-flex; align-items: baseline; gap: 8px; }
+.st-sum small { font-weight: 400; color: var(--muted); font-size: 13px; }
+.st-chev { color: var(--muted); transition: transform 0.2s; order: 99; margin-left: 4px; }
+details.stage[open] .st-chev { transform: rotate(180deg); }
+details.stage.stage-done > summary .st-sum { color: var(--ok); }
+details.stage.stage-cur { border-left-color: color-mix(in srgb, var(--c) 70%, transparent); }
+details.stage.stage-cur > summary .st-sum { color: var(--c); }
+details.stage > summary .reset-btn:first-of-type { margin-left: auto; }
+
+.node.done { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 35%, transparent); }
+.node-score { color: var(--ok); font-weight: 700; }
+.node.locked { opacity: 0.42; filter: grayscale(0.6); }
+.node.next { border: 2px solid var(--c); box-shadow: 0 0 0 4px color-mix(in srgb, var(--c) 18%, transparent); }
+.today-grid { align-items: start; }
+a.btn { text-decoration: none; }
+.node.next { flex-wrap: wrap; }
+.node.next .node-ic { flex-basis: 100%; }
+.node.next .node-go { display: block; text-align: center; padding: 6px 10px; font-size: 13.5px; }
+.node-go {
+    display: inline-block; background: var(--c); color: #fff; border-radius: 999px; padding: 4px 10px;
+    font-size: 12.5px; font-weight: 700; white-space: nowrap;
+}
+
+.section-h { margin: 22px 4px 10px; font-size: 18px; }
+.section-h small { font-size: 13px; font-weight: 400; }
+.practice-grid { grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.practice-card .speed-meta { font-size: 12.5px; margin: 0; flex: 0; }
+.speed-card .speed-setup { display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+.speed-card .speed-setup .select { width: 100%; }
+@media (max-width: 1000px) { .practice-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .practice-grid { grid-template-columns: 1fr; } }
+@media (max-width: 720px) {
+    .brand-text small { display: none; }
+    .tab { font-size: 12px; }
+    .method-card > summary { padding: 10px 14px; }
+}

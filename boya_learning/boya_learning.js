@@ -38,6 +38,8 @@
 
         // Reading Options
         pinyinVisible: true,
+        pinyinNew: false,          // pinyin 3 nấc: tất cả (visible) → chỉ từ mới của bài (visible + pinyinNew) → tắt
+        rtMoreOpen: false,         // khung "Aa Tùy chọn" của thanh công cụ đọc đang mở
         transVisible: false,
         readingLayout: 'interlinear', // 'interlinear' | 'standard'
         clozeMode: false,
@@ -128,12 +130,16 @@
         })));
 
         loadPersistedData();
+        const savedAt = state.activeBookId + '/' + state.activeLessonNum;
         applyUrlParams();
         bindGlobalEvents();
 
         renderBookSelector();
-        switchBook(state.activeBookId, state.activeLessonNum, false, true);
+        // mở lại đúng bài lần trước (hoặc URL có ?mode=) thì giữ tab cũ; bài khác thì vào bước chưa xong đầu tiên
+        const keepTab = savedAt === state.activeBookId + '/' + state.activeLessonNum || !!new URLSearchParams(location.search).get('mode');
+        switchBook(state.activeBookId, state.activeLessonNum, false, keepTab);
         initAudioDock();
+        if (dom.audioPlayer && dom.audioPlayer.getAttribute('src') && dom.audioPlayer.paused) setDockIdle(true);
         updatePinyinUI();
         initSidebarState();
         refreshGlobal();
@@ -173,6 +179,7 @@
                 if (parsed.fontStyle) state.fontStyle = parsed.fontStyle;
                 if (parsed.readingLayout) state.readingLayout = parsed.readingLayout;
                 if (parsed.pinyinVisible !== undefined) state.pinyinVisible = parsed.pinyinVisible;
+                state.pinyinNew = !!parsed.pinyinNew;
                 if (parsed.quizSubMode) state.quizSubMode = parsed.quizSubMode;
                 if (parsed.lookupOn !== undefined) state.lookupOn = !!parsed.lookupOn;
                 if (parsed.learnMode === 'classic' || parsed.learnMode === 'active') state.learnMode = parsed.learnMode;
@@ -233,6 +240,7 @@
                 fontStyle: state.fontStyle,
                 readingLayout: state.readingLayout,
                 pinyinVisible: state.pinyinVisible,
+                pinyinNew: state.pinyinNew,
                 transVisible: state.transVisible,
                 quizSubMode: state.quizSubMode,
                 lookupOn: state.lookupOn,
@@ -592,11 +600,18 @@
         return (l || book.lessons[0]).lesson_num;
     }
 
+    // Tab mở đầu của một bài: bước chưa xong đầu tiên; bài đã xong thì Bài khóa
+    function entryMode(book, lesson) {
+        const info = lessonSteps(book, lesson);
+        return info.done || !info.next ? 'reading' : info.next.mode;
+    }
+
     function switchBook(bookId, lessonNum = 1, scrollToTop = true, keepMode = false) {
         if (!findBook(bookId)) bookId = 'tc1';
         state.activeBookId = bookId;
         state.activeLessonNum = lessonNum;
         state.activeReadingIdx = 0;
+        if (!keepMode) state.activeMode = entryMode(getActiveBook(), getActiveLesson());
         onLessonChanged();
 
         // Màu chính theo quyển: lấy từ bảng màu chung (shared/theme.css)
@@ -624,28 +639,33 @@
         renderCurrentMode();
 
         if (scrollToTop) scrollMainTop();
+        preloadLessonAudio();
 
         // Close mobile drawer if open
         closeSidebar();
     }
 
-    function switchLesson(lessonNum) {
+    function switchLesson(lessonNum, keepMode = false) {
         state.activeLessonNum = lessonNum;
         state.activeReadingIdx = 0;
+        if (!keepMode) state.activeMode = entryMode(getActiveBook(), getActiveLesson());
+        else if (state.activeMode === 'review') state.activeMode = state.prevMode || 'reading';
         onLessonChanged();
-        if (state.activeMode === 'review') state.activeMode = state.prevMode || 'reading';
         syncModeTabs();
         renderSidebar();
         renderLessonHeader();
         renderCurrentMode();
         closeSidebar();
         scrollMainTop();
+        preloadLessonAudio();
+    }
 
-        // Nạp sẵn audio bài khóa (không tự phát)
+    // Nạp sẵn audio bài khóa (không tự phát, không cắt audio đang phát); trình phát thu thành nút ▶ cho tới khi bấm phát
+    function preloadLessonAudio() {
         const lesson = getActiveLesson();
-        if (lesson && lesson.audio_baikhoa && state.activeMode === 'reading') {
-            loadAudioTrack(lesson.audio_baikhoa, `${getActiveBook().name} • Bài ${lesson.lesson_num} (Bài Khóa)`, false);
-        }
+        if (!dom.audioPlayer || !lesson || !lesson.audio_baikhoa) return;
+        if (dom.audioPlayer.src && !dom.audioPlayer.paused) return;
+        loadAudioTrack(lesson.audio_baikhoa, `${getActiveBook().name} • Bài ${lesson.lesson_num} (Bài khóa)`, false);
     }
 
     // Dọn trạng thái gắn với bài cũ, lưu bài đang học
@@ -696,6 +716,14 @@
         });
 
         if (!dom.sidebarLessonList) return;
+        // số thẻ đến hạn theo bài (id thẻ "<quyển>_<bài>_<n>", bỏ thẻ đang tạm ẩn)
+        const dueBy = {}, now = Date.now(), bo = BT ? BT.opts() : null;
+        Object.keys(P.srs).forEach(id => {
+            const c = P.srs[id];
+            if (!c || c.due > now || id.indexOf(book.id + '_') !== 0 || (BT && BT.hidden(id, bo))) return;
+            const n = id.split('_')[1];
+            dueBy[n] = (dueBy[n] || 0) + 1;
+        });
         dom.sidebarLessonList.innerHTML = filtered.map(l => {
             const isCurrent = l.lesson_num === state.activeLessonNum;
             const info = lessonSteps(book, l);
@@ -703,7 +731,8 @@
             const stepsDone = info.steps.filter(s => s.done).length;
             const status = isDone
                 ? '✓'
-                : (stepsDone > 0 ? `<span class="lci-steps">${stepsDone}/4</span>` : '○');
+                : `<span class="lci-dots">${info.steps.map(s => `<i class="${s.done ? 'ok' : ''}"></i>`).join('')}</span>`;
+            const due = dueBy[l.lesson_num] || 0;
             return `
                 <div class="lesson-card-item ${isCurrent ? 'active' : ''} ${isDone ? 'completed' : ''}" data-lesson="${l.lesson_num}">
                     <div class="lci-left">
@@ -715,11 +744,12 @@
                                 <span>•</span>
                                 <span>${(l.grammar || []).length} ngữ pháp</span>
                                 ${info.L.best ? `<span>•</span><span>KT ${info.L.best}%</span>` : ''}
+                                ${due ? `<span class="lci-due" title="${due} thẻ đến hạn ôn">🔁 ${due}</span>` : ''}
                             </div>
                         </div>
                     </div>
                     <div class="lci-right">
-                        <span class="lci-status-icon" title="${isDone ? 'Đã hoàn thành' : stepsDone + '/4 bước'}">${status}</span>
+                        <span class="lci-status-icon" title="${isDone ? 'Đã hoàn thành' : stepsDone + '/4 bước: ' + info.steps.map(s => (s.done ? '✓ ' : '') + s.label).join(' · ')}">${status}</span>
                     </div>
                 </div>
             `;
@@ -767,36 +797,30 @@
         const info = lessonSteps(book, lesson);
         const nxt = lessonAfter(book, lesson);
 
-        const chips = info.steps.map((s, i) => {
-            const cls = s.done ? 'is-done' : (info.next === s ? 'is-next' : '');
+        // Mỗi tab bước hiện số thứ tự / ✓ và tiến độ; bước kế tiếp được làm nổi bật
+        document.querySelectorAll('.step-tab').forEach(tab => {
+            const i = +tab.getAttribute('data-step'), s = info.steps[i];
+            if (!s) return;
             const sub = s.key === 'test'
-                ? (s.done ? (info.L.best ? `${info.L.best}%` : 'Xong') : (info.L.best ? `Cao nhất ${info.L.best}%` : `Cần ≥ ${PASS_TEST}%`))
-                : (s.total ? `${s.n}/${s.total}` : '—');
-            return `
-                <button class="lp-step ${cls} ${state.activeMode === s.mode ? 'is-current' : ''}" data-mode="${s.mode}" title="${escapeHtml(s.crit)}">
-                    <span class="lp-dot">${s.done ? '✓' : i + 1}</span>
-                    <span class="lp-text">
-                        <span class="lp-label">${s.label}</span>
-                        <span class="lp-sub">${sub}</span>
-                    </span>
-                </button>
-            `;
-        }).join('<span class="lp-sep" aria-hidden="true"></span>');
+                ? (s.done ? (info.L.best ? `${info.L.best}%` : '') : (info.L.best ? `cao nhất ${info.L.best}%` : `≥ ${PASS_TEST}%`))
+                : (s.total ? (s.done ? '' : `${s.n}/${s.total}`) : '—');
+            tab.classList.toggle('is-done', s.done);
+            tab.classList.toggle('is-next', !info.done && info.next === s);
+            tab.querySelector('.st-dot').textContent = s.done ? '✓' : i + 1;
+            tab.querySelector('.st-sub').textContent = sub;
+            tab.title = `Bước ${i + 1} · ${s.label}: ${s.crit}`;
+        });
 
-        let note;
+        // Dòng dưới tên bài: chỉ hiện khi bài đã xong (ngày xong, điểm, nút sang bài tiếp)
         if (info.done) {
             const L = info.L;
-            note = `<span class="lp-note-done">✓ Đã hoàn thành${L.doneAt ? ` ngày ${fmtDate(L.doneAt)}` : ''}${L.best ? ` · điểm cao nhất ${L.best}%` : ''}</span>
-                ${nxt ? `<button class="lp-next-lesson" id="btnNextLesson">Bài tiếp: ${nxt.book !== book ? escapeHtml(nxt.book.name) + ' · ' : ''}Bài ${nxt.lesson.lesson_num} →</button>` : ''}`;
+            dom.lessonPath.hidden = false;
+            dom.lessonPath.innerHTML = `<div class="lp-note"><span class="lp-note-done">✓ Đã hoàn thành${L.doneAt ? ` ngày ${fmtDate(L.doneAt)}` : ''}${L.best ? ` · điểm cao nhất ${L.best}%` : ''}</span>
+                ${nxt ? `<button class="lp-next-lesson" id="btnNextLesson">Bài tiếp: ${nxt.book !== book ? escapeHtml(nxt.book.name) + ' · ' : ''}Bài ${nxt.lesson.lesson_num} →</button>` : ''}</div>`;
         } else {
-            note = `<span class="lp-note-label">Bước tiếp theo:</span> <b>${info.next.label}</b> — ${escapeHtml(info.next.crit)}`;
+            dom.lessonPath.hidden = true;
+            dom.lessonPath.innerHTML = '';
         }
-
-        dom.lessonPath.innerHTML = `
-            <div class="lp-steps" role="list">${chips}</div>
-            <div class="lp-note">${note}</div>
-        `;
-        dom.lessonPath.querySelectorAll('.lp-step').forEach(b => b.addEventListener('click', () => switchMode(b.getAttribute('data-mode'))));
         const bn = document.getElementById('btnNextLesson');
         if (bn && nxt) bn.addEventListener('click', () => goToLesson(nxt.book.id, nxt.lesson.lesson_num));
 
@@ -809,8 +833,8 @@
     }
 
     function goToLesson(bookId, num, mode) {
-        if (bookId !== state.activeBookId) switchBook(bookId, num, true);
-        else switchLesson(num);
+        if (bookId !== state.activeBookId) switchBook(bookId, num, true, !!mode);
+        else switchLesson(num, !!mode);
         if (mode) switchMode(mode);
         renderSidebar();
     }
@@ -818,10 +842,15 @@
     // ==========================================================================
     // 5. STUDY MODES ROUTING & RENDERING
     // ==========================================================================
+    const MORE_LABEL = { vocab: '📋 Danh sách từ', quiz: '🎯 Luyện tập', podcast: '🎧 Podcast' };
     function syncModeTabs() {
         if (dom.modeTabs) {
             dom.modeTabs.forEach(btn => btn.classList.toggle('active', btn.getAttribute('data-mode') === state.activeMode));
         }
+        // nút "⋯ Thêm" sáng lên và mang tên chế độ phụ đang mở
+        const mb = document.getElementById('moreTabBtn'), ml = document.getElementById('moreTabLabel');
+        if (mb) mb.classList.toggle('active', !!MORE_LABEL[state.activeMode]);
+        if (ml) ml.textContent = MORE_LABEL[state.activeMode] || 'Thêm';
         if (dom.mainPanel) dom.mainPanel.classList.toggle('is-review', state.activeMode === 'review');
         const rb = document.getElementById('hdrReviewBtn');
         if (rb) rb.classList.toggle('active', state.activeMode === 'review');
@@ -1258,6 +1287,9 @@
             clozeCount = res.count;
         }
 
+        // đánh dấu từ mới của bài (kể cả từ 1 chữ) để chế độ pinyin "chỉ từ mới" chỉ hiện pinyin trên các từ này
+        if (!state.clozeMode || state.timed) processedHtml = applyClozeFilter(processedHtml, lesson.words || [], 'py-nw', 1).html;
+
         const L = peekLesson(lessonId(book, lesson)) || { rd: {} };
         const subBarHtml = lesson.readings.length > 1 ? `
             <div class="sub-readings-bar">
@@ -1290,45 +1322,49 @@
                 ${subBarHtml}
 
                 <div class="reading-toolbar">
-                    <div class="rt-group">
+                    <div class="rt-group rt-main">
                         ${reading.audio ? `
                             <button class="rt-btn audio-play-btn" id="btnPlayReadingAudio" data-audio="${escapeHtml(reading.audio)}" data-title="${escapeHtml(`${book.name} - Bài ${lesson.lesson_num} (${reading.title})`)}">
-                                🔊 Nghe Bài Này
+                                🔊 Nghe bài này
                             </button>
                         ` : ''}
-                        ${rpHtml}
 
                         <button class="rt-btn trans-toggle-btn ${state.transVisible ? 'active' : ''}" id="btnToggleTrans" title="Bật / Tắt hiển thị bản dịch (Phím T)">
                             <span>🇻🇳</span>
-                            <span>Bản Dịch: <strong id="transStatusText">${state.transVisible ? 'Hiện' : 'Ẩn'}</strong></span>
-                        </button>
-
-                        <button class="rt-btn ${state.clozeMode ? 'active' : ''}" id="btnToggleCloze" title="Ôn bài khóa: che các từ vựng của bài, chạm vào ô để hiện lại">
-                            🙈 Che từ vựng${state.clozeMode ? `: ${clozeCount}` : ''}
+                            <span>Dịch: <strong id="transStatusText">${state.transVisible ? 'Hiện' : 'Ẩn'}</strong></span>
                         </button>
 
                         <button class="rt-btn ${state.lookupOn ? 'active' : ''}" id="btnToggleLookup" title="Chạm vào chữ Hán trong bài để tra nghĩa và thêm vào Từ của tôi (tắt: chạm để nghe phát âm)">
                             🔍 Chạm để tra: <strong>${state.lookupOn ? 'Bật' : 'Tắt'}</strong>
                         </button>
 
-                        <select class="rt-btn" id="selectReadingLayout" title="Bố cục hiển thị bản dịch">
-                            <option value="interlinear" ${state.readingLayout === 'interlinear' ? 'selected' : ''}>📝 Dịch xen kẽ từng đoạn</option>
-                            <option value="standard" ${state.readingLayout === 'standard' ? 'selected' : ''}>📄 Dịch ở cuối bài</option>
-                        </select>
-                    </div>
-
-                    <div class="rt-group">
-                        <select class="rt-btn" id="selectFontFamily" title="Kiểu chữ Hán">
-                            <option value="kaiti" ${state.fontStyle === 'kaiti' ? 'selected' : ''}>Khải Thư (Chuẩn)</option>
-                            <option value="heiti" ${state.fontStyle === 'heiti' ? 'selected' : ''}>Hán Thể Không Chân</option>
-                            <option value="songti" ${state.fontStyle === 'songti' ? 'selected' : ''}>Tống Thể</option>
-                        </select>
-
-                        <div class="zoom-controls" title="Cỡ chữ">
-                            <button class="zoom-btn" id="btnZoomOut">A-</button>
-                            <span class="zoom-label">${state.fontSize}px</span>
-                            <button class="zoom-btn" id="btnZoomIn">A+</button>
-                        </div>
+                        <details class="rt-more" id="rtMore" ${state.rtMoreOpen ? 'open' : ''}>
+                            <summary class="rt-btn" title="Đọc nhập vai, che từ vựng, cách hiện bản dịch, kiểu chữ, cỡ chữ">Aa Tùy chọn${state.clozeMode ? ' · đang che từ' : ''}</summary>
+                            <div class="rt-more-pop">
+                                <div class="rt-more-row">${rpHtml}</div>
+                                <div class="rt-more-row">
+                                    <button class="rt-btn ${state.clozeMode ? 'active' : ''}" id="btnToggleCloze" title="Ôn bài khóa: che các từ vựng của bài, chạm vào ô để hiện lại">
+                                        🙈 Che từ vựng${state.clozeMode ? `: ${clozeCount}` : ''}
+                                    </button>
+                                    <select class="rt-btn" id="selectReadingLayout" title="Bố cục hiển thị bản dịch">
+                                        <option value="interlinear" ${state.readingLayout === 'interlinear' ? 'selected' : ''}>📝 Dịch xen kẽ từng đoạn</option>
+                                        <option value="standard" ${state.readingLayout === 'standard' ? 'selected' : ''}>📄 Dịch ở cuối bài</option>
+                                    </select>
+                                </div>
+                                <div class="rt-more-row">
+                                    <select class="rt-btn" id="selectFontFamily" title="Kiểu chữ Hán">
+                                        <option value="kaiti" ${state.fontStyle === 'kaiti' ? 'selected' : ''}>Khải thư (chuẩn)</option>
+                                        <option value="heiti" ${state.fontStyle === 'heiti' ? 'selected' : ''}>Hắc thể (không chân)</option>
+                                        <option value="songti" ${state.fontStyle === 'songti' ? 'selected' : ''}>Tống thể</option>
+                                    </select>
+                                    <div class="zoom-controls" title="Cỡ chữ">
+                                        <button class="zoom-btn" id="btnZoomOut">A-</button>
+                                        <span class="zoom-label">${state.fontSize}px</span>
+                                        <button class="zoom-btn" id="btnZoomIn">A+</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </details>
                     </div>
                 </div>
 
@@ -1394,6 +1430,9 @@
                 if (sb && !sb.textContent.trim().startsWith('✓')) sb.textContent = '✓ ' + sb.textContent.trim();
             }, wait);
         });
+
+        const rtMore = document.getElementById('rtMore');
+        if (rtMore) rtMore.addEventListener('toggle', () => { state.rtMoreOpen = rtMore.open; });
 
         // Bind Sub-reading buttons
         dom.modeContainer.querySelectorAll('.sub-reading-btn').forEach(btn => {
@@ -1591,8 +1630,11 @@
         }
     }
 
+    // Pinyin 3 nấc: tất cả → chỉ từ mới của bài → tắt
     function togglePinyin() {
-        state.pinyinVisible = !state.pinyinVisible;
+        if (state.pinyinVisible && !state.pinyinNew) state.pinyinNew = true;
+        else if (state.pinyinVisible) { state.pinyinVisible = false; state.pinyinNew = false; }
+        else state.pinyinVisible = true;
         if (!state.timed) saveSettings();
         updatePinyinUI();
     }
@@ -1604,15 +1646,19 @@
             stickyBtn.classList.toggle('active', state.pinyinVisible);
             stickyBtn.setAttribute('aria-pressed', state.pinyinVisible ? 'true' : 'false');
         }
-        if (stickyText) stickyText.textContent = state.pinyinVisible ? 'Bật' : 'Tắt';
+        if (stickyText) stickyText.textContent = !state.pinyinVisible ? 'Tắt' : state.pinyinNew ? 'Từ mới' : 'Bật';
 
         // Đổi ngay trên bài đọc, không cần vẽ lại
         const textContent = document.getElementById('chineseTextContent');
-        if (textContent) textContent.classList.toggle('hide-pinyin', !state.pinyinVisible);
+        if (textContent) {
+            textContent.classList.toggle('hide-pinyin', !state.pinyinVisible);
+            textContent.classList.toggle('py-new-only', state.pinyinVisible && state.pinyinNew);
+        }
     }
 
     // Che các từ vựng của bài trong văn bản (mỗi chữ Hán nằm trong một <ruby>)
-    function applyClozeFilter(html, words) {
+    // cls: lớp bọc nhóm chữ khớp (mặc định ô che từ); minLen: độ dài từ tối thiểu (ô che bỏ từ 1 chữ)
+    function applyClozeFilter(html, words, cls = 'cloze-hidden-word', minLen = 2) {
         const re = /<ruby>([^<]*)<rt>[^<]*<\/rt><\/ruby>/g;
         const toks = [];
         let m;
@@ -1629,7 +1675,7 @@
 
         const mark = new Array(toks.length).fill(0); // 0: không che, >0: id nhóm
         let gid = 0;
-        const targets = [...new Set((words || []).map(w => cleanHz(w.hz)).filter(h => h.length >= 2))]
+        const targets = [...new Set((words || []).map(w => cleanHz(w.hz)).filter(h => h.length >= minLen))]
             .sort((a, b) => b.length - a.length);
         targets.forEach(h => {
             let from = 0, at;
@@ -1649,7 +1695,7 @@
             if (i > 0 && mark[i - 1] === mark[i]) continue;
             let j = i;
             while (j + 1 < toks.length && mark[j + 1] === mark[i]) j++;
-            out += html.slice(last, toks[i].s) + `<span class="cloze-hidden-word">` + html.slice(toks[i].s, toks[j].e) + `</span>`;
+            out += html.slice(last, toks[i].s) + `<span class="${cls}">` + html.slice(toks[i].s, toks[j].e) + `</span>`;
             last = toks[j].e;
         }
         out += html.slice(last);
@@ -1660,7 +1706,7 @@
     // Tra từ trong bài khóa: chạm vào chữ Hán → tìm từ dài nhất (HOC_DICT) chứa chữ đó,
     // hiện khung tra (desktop: nổi cạnh chữ; điện thoại ≤720px: bottom sheet), thêm vào "Từ của tôi".
     // --------------------------------------------------------------------------
-    const BOOK_SHORT = { tc1: 'Chuẩn TC1', tc2: 'Chuẩn TC2', tc3: 'TC1', tc4: 'TC2', gc1: 'Cao cấp 1', gc2: 'Cao cấp 2', gc3: 'Cao cấp 3' };
+    const BOOK_SHORT = { tc1: 'Chuẩn Trung cấp 1', tc2: 'Chuẩn Trung cấp 2', tc3: 'Trung cấp 1', tc4: 'Trung cấp 2', gc1: 'Cao cấp 1', gc2: 'Cao cấp 2', gc3: 'Cao cấp 3' };
     let dictLoad = 0;              // 0 chưa nạp, 1 đang nạp, 2 xong, 3 lỗi
     const dictWaiters = [];
     let LK = null;                 // { units, idx, words, anchor, cands, cur }
@@ -2054,8 +2100,8 @@
                 </div>
 
                 <div class="step-hint">
-                    <span>🏮 Bước <b>Từ vựng</b> được tính là xong khi bạn lật hết thẻ của bài trong Flashcards.</span>
-                    <button class="rt-btn audio-play-btn" id="btnGoFlashcards">Mở Flashcards ➔</button>
+                    <span>🏮 Bước <b>Từ vựng</b> xong khi bạn học hết từ của bài bằng 🧠 Học chủ động hoặc 🃏 Lật thẻ.</span>
+                    <button class="rt-btn audio-play-btn" id="btnGoFlashcards">Học từ vựng ➔</button>
                 </div>
 
                 <div class="vocab-grid">
@@ -2456,9 +2502,11 @@
         return `<div class="lm-switch" role="radiogroup" aria-label="Cách học từ vựng">
             <button class="lm-btn ${state.learnMode === 'active' ? 'active' : ''}" data-lm="active" role="radio" aria-checked="${state.learnMode === 'active'}">🧠 Học chủ động</button>
             <button class="lm-btn ${state.learnMode === 'classic' ? 'active' : ''}" data-lm="classic" role="radio" aria-checked="${state.learnMode === 'classic'}">🃏 Lật thẻ</button>
+            <button class="lm-btn lm-list" data-go="vocab" title="Xem danh sách từ của bài (loại từ, ví dụ)">📋 Danh sách từ</button>
         </div>`;
     }
     function bindLearnMode() {
+        dom.modeContainer.querySelectorAll('.lm-switch [data-go]').forEach(b => b.addEventListener('click', () => switchMode(b.getAttribute('data-go'))));
         dom.modeContainer.querySelectorAll('[data-lm]').forEach(b => b.addEventListener('click', () => {
             if (state.learnMode === b.getAttribute('data-lm')) return;
             state.learnMode = b.getAttribute('data-lm');
@@ -3604,6 +3652,7 @@
         }
 
         // Audio state listeners
+        dom.audioPlayer.addEventListener('play', () => setDockIdle(false));
         dom.audioPlayer.addEventListener('play', () => {
             stopRoleplay(); // audio thật và đọc nhập vai không chạy cùng lúc
             if (dom.btnPlayPause) dom.btnPlayPause.innerHTML = '⏸';
@@ -3726,8 +3775,20 @@
         }
     }
 
+    // Trình phát: is-empty = chưa có audio (ẩn hẳn); is-idle = đã nạp nhưng chưa phát (chỉ còn nút ▶ tròn ở góc)
+    function setDockIdle(on) {
+        const dock = document.querySelector('.boya-audio-dock');
+        if (!dock) return;
+        dock.classList.remove('is-empty');
+        dock.classList.toggle('is-idle', on);
+        if (dom.btnPlayPause) dom.btnPlayPause.title = on ? 'Nghe bài khóa' : 'Phát / Dừng';
+        const h = on || dock.classList.contains('mode-pill') ? '0px' : dock.classList.contains('is-collapsed') ? '38px' : '72px';
+        document.documentElement.style.setProperty('--player-height', h);
+    }
+
     function loadAudioTrack(url, title, autoPlay = true) {
         if (!dom.audioPlayer) return;
+        if (!autoPlay && dom.audioPlayer.paused) setDockIdle(true);
         // dữ liệu lưu đường dẫn tính từ thư mục gốc ("audio/..."), trang nằm trong thư mục con
         if (!/^(https?:|\.\.\/|\/|blob:|data:)/.test(url)) url = "../" + url;
         dom.audioPlayer.src = encodeURI(url);
@@ -3782,14 +3843,20 @@
         }
 
         // Mode Navigation Tabs
+        const moreMenu = document.getElementById('moreMenu'), moreBtn = document.getElementById('moreTabBtn');
+        const setMore = open => { if (moreMenu) moreMenu.hidden = !open; if (moreBtn) moreBtn.setAttribute('aria-expanded', open ? 'true' : 'false'); };
         if (dom.modeTabs) {
             dom.modeTabs.forEach(btn => {
                 btn.addEventListener('click', () => {
                     const mode = btn.getAttribute('data-mode');
+                    setMore(false);
                     switchMode(mode);
                 });
             });
         }
+        if (moreBtn) moreBtn.addEventListener('click', e => { e.stopPropagation(); setMore(moreMenu.hidden); });
+        document.addEventListener('click', e => { if (moreMenu && !moreMenu.hidden && !e.target.closest('.more-wrap')) setMore(false); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') setMore(false); });
 
         // Sidebar Search
         if (dom.sidebarSearch) {

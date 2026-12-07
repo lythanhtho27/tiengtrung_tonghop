@@ -4274,3 +4274,85 @@ html[data-theme="dark"] .sp-btn-stop { color: var(--ui-bg); }
 .lm-w { font-family: var(--ui-font-cn); font-size: 16px; border: 1px solid var(--ui-border); border-radius: 99px; padding: 2px 11px; color: var(--ui-text); }
 .lm-w.in { border-color: var(--ui-success); background: var(--ui-success-soft); }
 .lm-card .lm-note { margin: 0; font-size: 14px; color: var(--ui-muted); }
+
+
+/* ==========================================================================
+   GỌN GIAO DIỆN (12/2026): tab = 4 bước của bài, "⋯ Thêm", thanh đọc gọn,
+   pinyin chỉ trên từ mới, trình phát thu thành nút ▶, chấm 4 bước ở danh sách bài
+   ========================================================================== */
+.step-tab .st-dot {
+    width: 20px; height: 20px; border-radius: 50%; display: grid; place-items: center;
+    font-size: 11px; font-weight: 800; background: var(--bg-subtle); border: 1px solid var(--border-color-strong); color: var(--text-muted);
+}
+.step-tab .st-sub { font-size: 11px; font-weight: 600; color: var(--text-muted); }
+.step-tab.is-done .st-dot { background: var(--color-success); border-color: var(--color-success); color: var(--bg-surface); }
+.step-tab.is-done .st-sub { color: var(--color-success); }
+.step-tab.is-next .st-dot { background: var(--primary-strong); border-color: var(--primary); color: var(--on-primary); }
+.step-tab.is-next:not(.active) .st-label { color: var(--primary-text); }
+.mode-tab-btn.step-tab.active .st-sub { color: var(--primary-text); }
+.lesson-path[hidden] { display: none !important; }
+
+.more-wrap { position: relative; margin-right: 10px; }
+.more-tab-btn {
+    display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; border-radius: var(--radius-md);
+    border: 1px solid var(--border-color); background: var(--bg-subtle); color: var(--text-muted);
+    font-size: 12.5px; font-weight: 600; cursor: pointer; white-space: nowrap;
+}
+.more-tab-btn:hover { color: var(--text-main); }
+.more-tab-btn.active { color: var(--primary-text); border-color: var(--primary); background: var(--primary-light); }
+.more-menu {
+    position: absolute; right: 0; top: calc(100% + 6px); z-index: 60; min-width: 190px; padding: 6px;
+    display: flex; flex-direction: column; gap: 2px; background: var(--bg-surface);
+    border: 1px solid var(--border-color-strong); border-radius: var(--radius-md); box-shadow: 0 12px 28px rgba(0, 0, 0, .25);
+}
+.more-menu[hidden] { display: none; }
+.more-menu .mode-tab-btn { border-bottom: 0; border-radius: var(--radius-sm); justify-content: flex-start; width: 100%; padding: 9px 12px; }
+
+/* Thanh công cụ đọc: "Aa Tùy chọn" mở ra thành một hàng bên dưới (không dùng popup nổi để khỏi bị cắt khi cuộn ngang) */
+.rt-more > summary { list-style: none; cursor: pointer; }
+.rt-more > summary::-webkit-details-marker { display: none; }
+.rt-more > summary::after { content: " ▾"; }
+.rt-more[open] > summary::after { content: " ▴"; }
+.rt-more[open] { flex-basis: 100%; }
+.rt-more-pop { display: flex; flex-direction: column; gap: 8px; margin-top: 10px; padding: 10px 12px; border-radius: var(--radius-md); background: var(--bg-subtle); border: 1px dashed var(--border-color); }
+.rt-more-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+
+/* Pinyin "chỉ từ mới": chữ khác không có pinyin (bỏ hẳn rt để chữ Hán không bị giãn) */
+.chinese-text-content.py-new-only rt { display: none; }
+.chinese-text-content.py-new-only .py-nw rt,
+.chinese-text-content.py-new-only .cloze-hidden-word rt { display: ruby-text; }
+.chinese-text-content.py-new-only .py-nw ruby rb,
+.chinese-text-content.py-new-only .py-nw { color: inherit; }
+
+/* Trình phát */
+.boya-audio-dock.is-empty { display: none !important; }
+.boya-audio-dock.is-idle {
+    position: fixed !important; right: 24px !important; bottom: 22px !important; left: auto !important;
+    width: auto !important; height: auto !important; max-width: none !important; padding: 6px !important;
+    border-radius: 9999px !important; border: 1px solid var(--border-color-strong) !important;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, .25) !important; z-index: 1000;
+}
+.boya-audio-dock.is-idle .dock-left,
+.boya-audio-dock.is-idle .dock-timeline-row,
+.boya-audio-dock.is-idle .dock-right,
+.boya-audio-dock.is-idle #btnAudioRewind,
+.boya-audio-dock.is-idle #btnAudioForward { display: none !important; }
+.boya-audio-dock.is-idle .dock-center,
+.boya-audio-dock.is-idle .dock-controls-row { display: flex !important; margin: 0 !important; width: auto !important; }
+.boya-audio-dock.is-idle .btn-play-pause { width: 46px !important; height: 46px !important; font-size: 18px !important; }
+
+/* Danh sách bài: 4 chấm cho 4 bước, số thẻ đến hạn */
+.lci-dots { display: inline-flex; gap: 3px; }
+.lci-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--border-color-strong); }
+.lci-dots i.ok { background: var(--color-success); }
+.lci-due { color: var(--color-danger, #dc2626); font-weight: 700; }
+
+@media (max-width: 768px) {
+    :root { --header-height: 52px; }            /* hàng nút chọn quyển đã bỏ: đầu trang chỉ còn một hàng */
+    .ltb-right { display: none; }               /* tiến độ "x/4 bước" đã hiện trên các tab bước */
+    .ltb-left > div { grid-row: 1; }
+    .step-tab .st-sub { display: none; }
+    .step-tab.active .st-sub, .step-tab.is-next .st-sub { display: inline; }
+    .more-wrap { margin-right: 6px; }
+    .more-tab-btn { padding: 6px 9px; }
+}
