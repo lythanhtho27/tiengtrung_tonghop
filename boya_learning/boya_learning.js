@@ -7,6 +7,8 @@
 
 (function () {
     'use strict';
+    // Chia tầng từ & tạm ẩn quyển (shared/srs_util.js nạp trước file này)
+    const BT = window.HocSRS && HocSRS.boya;
 
     // ==========================================================================
     // 1. STORAGE KEYS & INITIAL STATE
@@ -411,8 +413,11 @@
         n.due = startOfDay() + n.iv * DAY;
         return n;
     }
-    function ivLabel(c, rating) {
+    // Chia tầng & tạm ẩn quyển (shared/srs_util.js HocSRS.boya, cài đặt ở Buổi học hôm nay)
+    function isExt(id) { return !!(BT && id && BT.ext(id)); }
+    function ivLabel(c, rating, id) {
         const n = schedule(c, rating, true);
+        if (isExt(id)) BT.stretch(n, rating);
         if (n.iv === 0) return "10 phút";
         if (n.iv < 30) return n.iv + " ngày";
         if (n.iv < 365) return Math.round(n.iv / 30) + " tháng";
@@ -422,11 +427,13 @@
         if (!P.srs[id]) today().n = (today().n || 0) + 1;
         const c = P.srs[id] || newCard();
         P.srs[id] = schedule(c, rating);
+        if (isExt(id)) BT.stretch(P.srs[id], rating);      // từ mở rộng (ngoài HSK 1–6): giãn khoảng ôn ×1,5
         addActivity('r');
     }
     function dueIds() {
         const now = Date.now();
-        return Object.keys(P.srs).filter(id => WORDS.has(id) && P.srs[id].due <= now)
+        const o = BT ? BT.opts() : null;
+        return Object.keys(P.srs).filter(id => WORDS.has(id) && P.srs[id].due <= now && !(BT && BT.hidden(id, o)))
             .sort((a, b) => P.srs[a].due - P.srs[b].due);
     }
     // Từ sai trong bài kiểm tra/luyện tập: đưa về ôn ngay hôm nay
@@ -441,7 +448,9 @@
     }
     // Bài hoàn thành: từ chưa có trong hàng ôn được thêm, hạn ôn đầu tiên là ngày mai
     function enrollLessonWords(lesson) {
+        const o = BT ? BT.opts() : null;
         eligibleWords(lesson).forEach(w => {
+            if (o && o.tier && w.is_proper) return;         // tên riêng không vào hàng ôn khi bật chia tầng
             if (!P.srs[w.id]) { P.srs[w.id] = newCard(startOfDay() + DAY, 1); today().n = (today().n || 0) + 1; }
         });
     }
@@ -2427,13 +2436,13 @@
     // ==========================================================================
     // 8. MODE 3: FLASHCARDS 3D + CHẤM ĐIỂM SM-2
     // ==========================================================================
-    function rateButtonsHtml(card) {
+    function rateButtonsHtml(card, id) {
         const c = card || newCard();
         const defs = [[1, 'Quên', 'again'], [2, 'Khó', 'hard'], [3, 'Nhớ', 'good'], [4, 'Dễ', 'easy']];
         return defs.map(([r, label, cls]) => `
             <button class="srs-rate-btn rate-${cls}" data-rate="${r}" title="Phím ${r}">
                 <span class="srs-rate-label">${label}</span>
-                <span class="srs-rate-iv">${ivLabel(c, r)}</span>
+                <span class="srs-rate-iv">${ivLabel(c, r, id)}</span>
             </button>`).join('');
     }
 
@@ -2631,7 +2640,7 @@
                     </div>
                 </div>
 
-                <div class="srs-rate-row" id="fcRateRow">${rateButtonsHtml(card)}</div>
+                <div class="srs-rate-row" id="fcRateRow">${rateButtonsHtml(card, w.id)}</div>
 
                 <div class="fc-bottom-nav">
                     <button class="btn-fc-nav" id="btnFcPrev">← Trước</button>
@@ -3254,6 +3263,15 @@
     // ==========================================================================
     // 9d. ÔN HÔM NAY: gom từ đến hạn của mọi bài, mọi quyển
     // ==========================================================================
+    // Ghi chú số thẻ đang ẩn (quyển tạm ẩn / tên riêng), kèm link sang cài đặt ở Buổi học hôm nay
+    function hiddenNote() {
+        if (!BT) return '';
+        const o = BT.opts(), now = Date.now();
+        const n = Object.keys(P.srs).filter(id => WORDS.has(id) && P.srs[id].due <= now && BT.hidden(id, o)).length;
+        const books = o.skip.map(b => (BT.BOOKS.find(x => x[0] === b) || [b, b])[1]);
+        if (!n && !books.length) return '';
+        return ` · <a href="../hom_nay/hom_nay.html#skip-book-box" title="Đổi ở Buổi học hôm nay → Cài đặt ôn tập">tạm ẩn ${n} thẻ${books.length ? ' (' + escapeHtml(books.join(', ')) + ')' : ''}</a>`;
+    }
     function renderReviewStudio() {
         if (!state.review) state.review = { queue: dueIds(), flipped: false, done: 0 };
         const rv = state.review;
@@ -3287,14 +3305,14 @@
                 <div class="review-head">
                     <div>
                         <div class="review-title">🔁 Ôn hôm nay</div>
-                        <div class="review-sub">Còn ${rv.queue.length} thẻ · đã ôn ${rv.done} · từ mọi bài, mọi quyển</div>
+                        <div class="review-sub">Còn ${rv.queue.length} thẻ · đã ôn ${rv.done} · từ mọi bài, mọi quyển${hiddenNote()}</div>
                     </div>
                     ${backBtn}
                 </div>
                 <div class="flashcard-stage ${rv.flipped ? 'flipped' : ''}" id="flashcardStage">
                     <div class="flashcard-inner">
                         <div class="fc-face fc-front">
-                            <span class="review-src">${escapeHtml(it.book.name)} · Bài ${it.lesson.lesson_num}</span>
+                            <span class="review-src">${escapeHtml(it.book.name)} · Bài ${it.lesson.lesson_num}${isExt(id) ? ' · <span title="Từ ngoài HSK 1–6: chỉ cần nhận ra nghĩa, khoảng ôn giãn ×1,5">mở rộng</span>' : ''}</span>
                             <div class="fc-front-hz">${escapeHtml(w.hz)}</div>
                             <div class="fc-hint-tag">💡 Nhớ lại nghĩa, rồi chạm hoặc nhấn Space để lật</div>
                         </div>
@@ -3314,7 +3332,7 @@
                         </div>
                     </div>
                 </div>
-                <div class="srs-rate-row" id="fcRateRow">${rateButtonsHtml(P.srs[id])}</div>
+                <div class="srs-rate-row" id="fcRateRow">${rateButtonsHtml(P.srs[id], id)}</div>
                 <div class="fc-bottom-nav">
                     <button class="btn-fc-nav btn-fc-flip" id="btnFcFlip">🔄 Lật thẻ (Space)</button>
                 </div>

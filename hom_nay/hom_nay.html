@@ -106,6 +106,12 @@
                             <p class="muted">Thẻ của cấp được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi ở đây và không tính vào số thẻ đến hạn ở trang chủ. Bỏ tích là chúng quay lại. Chỉ áp dụng cho thẻ của trang Lộ trình HSK; cùng một chữ mà đến hạn ở Boya/HSK 3.0 thì vẫn được hỏi.</p>
                             <div class="skip-lv" id="skip-lv"></div>
                         </details>
+                        <details class="skip-box" id="skip-book-box">
+                            <summary>📘 Từ vựng Boya: chia tầng &amp; tạm ẩn theo quyển <span id="skip-book-sum"></span></summary>
+                            <label class="check"><input type="checkbox" id="opt-boya-tier"> Chia tầng từ Boya: từ có trong HSK 1–6 ôn đầy đủ; từ ngoài HSK 1–6 chỉ ôn nhận diện (thấy chữ → chọn nghĩa, Đúng/Sai), khoảng ôn giãn ×1,5; tên riêng không ôn</label>
+                            <p class="muted">Tạm ẩn quyển: thẻ của quyển được tích vẫn giữ nguyên lịch ôn, chỉ tạm không hỏi (ở đây và ở “Ôn hôm nay” của Boya Learning) và không tính vào số thẻ đến hạn. Bỏ tích là chúng quay lại. Cùng một chữ mà đến hạn ở Lộ trình HSK thì vẫn được hỏi.</p>
+                            <div class="skip-lv" id="skip-book"></div>
+                        </details>
                     </div>
                 </li>
                 <li class="step" id="step-learn">
@@ -257,6 +263,7 @@
     <div class="toast" id="toast" hidden></div>
 
     <script src="../shared/progress.js"></script>
+    <script src="../shared/boya_tier.js"></script>
     <script src="../shared/srs_util.js"></script>
     <script src="../shared/vocab_extra.js"></script>
     <script src="../shared/extra_ui.js"></script>

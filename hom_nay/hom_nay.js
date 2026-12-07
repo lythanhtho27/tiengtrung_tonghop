@@ -197,6 +197,19 @@
         return out;
     }
 
+    // Boya: chia tầng (settings.boyaTier) & tạm ẩn quyển (settings.skipBooks) — logic ở HocSRS.boya (shared/srs_util.js)
+    const BT = window.HocSRS && HocSRS.boya;
+    const boyaHidden = id => !!(BT && BT.hidden(id));
+    const boyaExt = id => !!(BT && BT.ext(id));
+    // Số thẻ Boya (boya_learning + boya_tv) đến hạn theo quyển (tính cả quyển đang ẩn; bỏ tên riêng khi bật chia tầng)
+    function boyaDueByBook(now) {
+        const out = {}, o = BT ? BT.opts() : { tier: false, skip: [] };
+        const scan = m => { for (const id in (m || {})) { const c = m[id]; if (c && c.due <= now && LT.words[id] && !(o.tier && BT && BT.tier(id) === "p")) { const b = id.split("_")[0]; out[b] = (out[b] || 0) + 1; } } };
+        scan(((readJSON("boya_learning_progress_v2", {}) || {}).srs) || {});
+        scan(readJSON("boya_tv_srs", {}) || {});
+        return out;
+    }
+
     const SOURCES = {
         hsk: {
             key: "hsk_lotrinh_v1",
@@ -248,7 +261,7 @@
                 const P = readJSON(this.key, null);
                 const srs = (P && P.srs) || {};
                 // boya_learning dueIds() chỉ tính từ có trong dữ liệu sách
-                return Object.keys(srs).filter(id => srs[id] && srs[id].due <= now && LT.words[id]).map(id => ({ id, card: srs[id] }));
+                return Object.keys(srs).filter(id => srs[id] && srs[id].due <= now && LT.words[id] && !boyaHidden(id)).map(id => ({ id, card: srs[id] }));
             },
             info(id) { const w = LT.words[id] || []; return { hz: w[0] || "", py: w[1] || "", vi: w[2] || "" }; },
             schedule: scheduleBoya,
@@ -256,6 +269,7 @@
                 const P = readJSON(this.key, null);
                 if (!P || !P.srs || !P.srs[id]) return null;
                 const n = scheduleBoya(P.srs[id], r);    // boya_learning không đo rt khi ôn
+                if (boyaExt(id)) BT.stretch(n, r);       // từ mở rộng: giãn ×1,5 (giống rateWord của boya_learning)
                 P.srs[id] = n;
                 // addActivity('r'): đếm thẻ ôn, streak tăng khi trong ngày q + r ≥ 10
                 P.days = P.days || {};
@@ -278,7 +292,7 @@
                 const d = (P.days || {})[dayKey()] || {};
                 const st = P.streak || {};
                 patchSummary("boya_learning", s => {
-                    s.due = countDue(P.srs || {}, id => !!LT.words[id]);
+                    s.due = countDue(P.srs || {}, id => !!LT.words[id] && !boyaHidden(id));
                     s.today = Object.assign({}, s.today, { n: d.n || 0, r: d.r || 0, q: d.q || 0 });
                     s.streak = (st.last === dayKey() || st.last === yesterdayKey()) ? (st.count || 0) : 0;
                 });
@@ -289,7 +303,7 @@
             daysKey: "boya_tv_days",
             list(now) {
                 const srs = readJSON(this.key, {}) || {};
-                return Object.keys(srs).filter(id => srs[id] && srs[id].due <= now && LT.words[id]).map(id => ({ id, card: srs[id] }));
+                return Object.keys(srs).filter(id => srs[id] && srs[id].due <= now && LT.words[id] && !boyaHidden(id)).map(id => ({ id, card: srs[id] }));
             },
             info(id) { const w = LT.words[id] || []; return { hz: w[0] || "", py: w[1] || "", vi: w[2] || "" }; },
             schedule: scheduleTv,
@@ -300,6 +314,7 @@
                 const before = srs[id];
                 const wasLearned = before.reps > 0 || before.iv > 0;
                 const n = scheduleTv(before, r);
+                if (boyaExt(id)) BT.stretch(n, r);
                 if (r === 1) { if (wasLearned) trackMistakeTv(n, false); else n.streak = 0; }
                 else trackMistakeTv(n, true);
                 // gradeFlashcard(): đo tốc độ khi mặt trước là chữ Hán
@@ -319,7 +334,7 @@
                 const srs = readJSON(this.key, {}) || {};
                 const d = (readJSON(this.daysKey, {}) || {})[dayKey()] || {};
                 patchSummary("tuvung", s => {
-                    s.due = countDue(srs, id => !!LT.words[id]);
+                    s.due = countDue(srs, id => !!LT.words[id] && !boyaHidden(id));
                     s.today = Object.assign({}, s.today, { n: d.n || 0, r: d.r || 0 });
                 });
             },
@@ -387,7 +402,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8 }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -480,6 +495,8 @@
             g.minDue = Math.min.apply(null, g.cards.map(c => c.card.due || 0));
             g.lapses = Math.max.apply(null, g.cards.map(c => (c.card.lapses || 0) + (c.card.wrong || 0)));
             g.forgot = Math.max.apply(null, g.cards.map(c => forgotCount(c.card)));
+            // chỉ có thẻ Boya và mọi thẻ đều là từ mở rộng (ngoài HSK 1–6) -> ôn nhận diện; có thẻ HSK/HSK 3.0/Từ của tôi thì ôn đầy đủ
+            g.ext = g.cards.every(c => (c.src === "boya" || c.src === "tv") && boyaExt(c.id));
         });
         return out;
     }
@@ -618,7 +635,7 @@
         const iv = Math.max.apply(null, g.cards.map(c => (c.card && c.card.iv) || 0)), reps = Math.max.apply(null, g.cards.map(c => (c.card && c.card.reps) || 0));
         const listen = "speechSynthesis" in window && HocActive.audio().listen, x = Math.random();
         const lv = hskLvOfGroup(g);
-        if (S.settings.freqTier !== false && window.HocExtra && HocExtra.isRareWord(g.hz, lv)) {
+        if (g.ext || (S.settings.freqTier !== false && window.HocExtra && HocExtra.isRareWord(g.hz, lv))) {
             it.rare = true;
             if (iv < 3 || reps <= 1 || it.again) return "pick";
             const off = new Set(S.settings.qtOff || []);
@@ -1268,6 +1285,7 @@
     function curItem() { return session && session.queue[0]; }
     // Chọn kiểu thẻ cho một lượt hỏi
     function pickMode(g) {
+        if (g.ext) return "hz";                            // từ Boya mở rộng: chỉ cần nhận ra nghĩa
         let m = S.settings.cardMode || "mix";
         if (m === "mix") {
             const reps = Math.min.apply(null, g.cards.map(c => (c.card && c.card.reps) || 0));
@@ -1339,7 +1357,9 @@
         $("fc-hard").hidden = hc < HARD_MIN;
         $("fc-hard").textContent = "🧠 Cứng đầu";
         $("fc-hard").title = `Đã quên ${hc} lần`;
-        $("fc-rare").hidden = !it.rare;
+        $("fc-rare").hidden = !(it.rare || g.ext);
+        $("fc-rare").textContent = g.ext ? "Boya mở rộng · nhận diện" : "văn viết ít gặp";
+        $("fc-rare").title = g.ext ? "Từ ngoài HSK 1–6: chỉ cần nhận ra nghĩa, khoảng ôn giãn ×1,5" : "";
         if (it.q) { renderActiveFront(it); return; }
         $("fc-front").className = "fc-front m-" + it.mode;
         $("fc-front").innerHTML = frontHTML(g, it.mode);
@@ -1439,8 +1459,13 @@
         const main = g.cards[0];
         const sched = SOURCES[main.src].schedule;
         const live = freshCard(main) || main.card;
-        for (let r = 1; r <= 4; r++) $("iv-" + r).textContent = s.practice ? "luyện thêm"
-            : ivText(sched(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, live), r, true).iv);
+        const stretch = (main.src === "boya" || main.src === "tv") && boyaExt(main.id);
+        for (let r = 1; r <= 4; r++) {
+            if (s.practice) { $("iv-" + r).textContent = "luyện thêm"; continue; }
+            const n = sched(Object.assign({ ef: 2.5, iv: 0, reps: 0, lapses: 0 }, live), r, true);
+            if (stretch) BT.stretch(n, r);
+            $("iv-" + r).textContent = ivText(n.iv);
+        }
         // đọc từ rồi đọc câu ví dụ (thẻ Nghe → nghĩa đã đọc từ ở mặt trước nên chỉ đọc câu)
         if (S.settings.speak) speakCard(it.mode === "listen" || it.mode === "ltype" ? "" : g.hz, ex && ex.zh);
     }
@@ -1969,12 +1994,20 @@
         tc3: { label: "Trung cấp 1", total: 12 }, tc4: { label: "Trung cấp 2", total: 10 },
         gc1: { label: "Cao cấp 1", total: 10 }, gc2: { label: "Cao cấp 2", total: 10 }, gc3: { label: "Cao cấp 3", total: 8 },
     };
-    const STAGES = [
-        { title: "Nền tảng", tracks: ["hsk1", "hsk2", "hsk3"] },
-        { title: "Trung cấp nền", tracks: ["tc1", "tc2", "hsk4"] },
-        { title: "Trung cấp nâng cao", tracks: ["tc3", "tc4", "hsk5"] },
-        { title: "Cao cấp", tracks: ["gc1", "gc2", "gc3", "hsk6"] },
-    ];
+    // Hai lộ trình độc lập (giống index.html): giáo trình Boya và từ vựng HSK, mỗi bên có chặng riêng
+    const ROADS = {
+        boya: [
+            { title: "Chuẩn Trung cấp", tracks: ["tc1", "tc2"], lv: 4 },
+            { title: "Trung cấp", tracks: ["tc3", "tc4"], lv: 5 },
+            { title: "Cao cấp", tracks: ["gc1", "gc2", "gc3"], lv: 6 },
+        ],
+        hsk: [
+            { title: "Nền tảng", tracks: ["hsk1", "hsk2", "hsk3"] },
+            { title: "Trung cấp", tracks: ["hsk4"] },
+            { title: "Trung cấp nâng cao", tracks: ["hsk5"] },
+            { title: "Cao cấp", tracks: ["hsk6"] },
+        ],
+    };
     function summaryToday(page) {      // bản tóm tắt chỉ có giá trị "hôm nay" nếu được ghi trong hôm nay
         const s = window.HocProgress ? HocProgress.load(page) : null;
         return s && s.at && dayKey(s.at) === dayKey() ? (s.today || {}) : {};
@@ -2009,28 +2042,32 @@
             g.url = isHsk ? `hsk_lotrinh/hsk_lotrinh.html?level=${key.slice(3)}` : `boya_learning/boya_learning.html?book=${key}`;
             return g;
         }
-        const stages = STAGES.map((s, i) => {
-            const gs = s.tracks.map(group);
-            const done = gs.reduce((a, g) => a + g.done, 0), total = gs.reduce((a, g) => a + (g.total || 0), 0);
-            return { n: i + 1, title: s.title, gs, complete: total > 0 && done >= total };
-        });
-        let curIdx = stages.findIndex(s => !s.complete);
-        if (curIdx < 0) curIdx = stages.length - 1;
-        const cur = stages[curIdx];
+        function road(key) {
+            const stages = ROADS[key].map((s, i) => {
+                const gs = s.tracks.map(group);
+                const done = gs.reduce((a, g) => a + g.done, 0), total = gs.reduce((a, g) => a + (g.total || 0), 0);
+                return { n: i + 1, title: s.title, lv: s.lv || 0, gs, done, complete: total > 0 && done >= total };
+            });
+            let curIdx = stages.findIndex(s => !s.complete);
+            if (curIdx < 0) curIdx = stages.length - 1;
+            return { stages, cur: stages[curIdx], started: stages.some(s => s.done > 0) };
+        }
         function nextFor(g) {
             const src = g.isHsk ? hsk : boya;
             if (src.next && src.nextUrl && (g.isHsk ? src.nextUrl.indexOf("level=" + g.key.slice(3)) >= 0 : src.nextUrl.indexOf("book=" + g.key) >= 0))
                 return { label: src.next, url: src.nextUrl };
             return { label: g.done ? `${g.label} · Bài ${g.done + 1}` : `${g.label} · Bài 1`, url: g.url };
         }
-        const pending = cur.gs.filter(g => g.done < g.total);
-        const picks = [pending.find(g => !g.isHsk), pending.find(g => g.isHsk)].filter(Boolean);
+        const B = road("boya"), H = road("hsk");
+        const items = [];
+        [[B, "Bài khóa Boya"], [H, "Từ vựng HSK"]].forEach(([r, kind]) => {
+            const g = r.cur.gs.find(x => x.done < x.total);
+            if (!g) return;
+            const n = nextFor(g);
+            items.push({ label: n.label, url: "../" + n.url, kind: `${kind} · Chặng ${r.cur.n}/${r.stages.length} ${r.cur.title}`, pct: g.pct, color: g.color });
+        });
         return {
-            stage: cur,
-            items: picks.map(g => {
-                const n = nextFor(g);
-                return { label: n.label, url: "../" + n.url, kind: g.isHsk ? "Từ vựng" : "Bài khóa", pct: g.pct, color: g.color };
-            }),
+            boya: B, hsk: H, items,      // boya.cur.lv: chặng Boya ≈ HSK 4/5/6 (learnerLevel dùng)
         };
     }
     // ====================================================================== Bước 3: Đọc 1 bài (doc_them)
@@ -2111,7 +2148,7 @@
         let lv = 0;
         const hs = readJSON("hsk_lotrinh_v1", {}) || {};
         Object.keys(hs.srs || {}).forEach(id => { const n = parseInt(id, 10); if (n > lv) lv = n; });
-        try { const st = nextLessons().stage; if (st && st.n > 1) lv = Math.max(lv, st.n + 2); } catch (e) {}
+        try { const nl = nextLessons(); if (nl.boya.started) lv = Math.max(lv, nl.boya.cur.lv); } catch (e) {}
         return Math.min(6, Math.max(1, lv || 1));
     }
     const KIND_VI = { article: "Bài đọc", series: "Truyện dài", dialogue: "Hội thoại", chengyu: "Thành ngữ" };
@@ -2200,7 +2237,7 @@
         const newN = newWordsToday();
         return {
             review: { done: !!steps.review },
-            learn: { done: newN > 0 || !!steps.learn, n: newN, items: nl.items, stage: nl.stage },
+            learn: { done: newN > 0 || !!steps.learn, n: newN, items: nl.items },
             gram: npStepState(),
             read: (function () { const n = readCountToday(), g = readGoal(); return { done: n >= g, n, goal: g }; })(),
         };
@@ -2219,6 +2256,17 @@
         const hidden = skip.reduce((a, lv) => a + (by[lv] || 0), 0);
         $("skip-sum").textContent = skip.length ? `· đang ẩn HSK ${skip.join(", ")} (${fmt(hidden)} thẻ)` : "";
         if (skip.length) $("skip-box").classList.add("on"); else $("skip-box").classList.remove("on");
+    }
+    function renderSkipBooks() {
+        if (!BT) return;
+        const by = boyaDueByBook(Date.now()), skip = S.settings.skipBooks || [];
+        $("skip-book").innerHTML = BT.BOOKS.map(([b, name]) =>
+            `<label class="check"><input type="checkbox" data-skip-book="${b}" ${skip.indexOf(b) >= 0 ? "checked" : ""}> ${esc(name)} <small class="muted">(${fmt(by[b] || 0)} đến hạn)</small></label>`).join("");
+        const hidden = skip.reduce((a, b) => a + (by[b] || 0), 0);
+        const names = skip.map(b => (BT.BOOKS.find(x => x[0] === b) || [b, b])[1]);
+        $("skip-book-sum").textContent = skip.length ? `· đang ẩn ${names.join(", ")} (${fmt(hidden)} thẻ)` : "";
+        $("skip-book-box").classList.toggle("on", skip.length > 0);
+        $("opt-boya-tier").checked = S.settings.boyaTier !== false;
     }
     // Từ mới học hôm nay ở Lộ trình HSK chờ nhớ lại (bản chép freshAt()/freshInfo() của hsk_lotrinh.js)
     function freshInfo() {
@@ -2340,17 +2388,18 @@
         $("opt-freq-tier").checked = S.settings.freqTier !== false;
         if (nDue) setTimeout(ensureSents, 800);      // nạp sẵn câu ví dụ từ truyện trước khi bắt đầu ôn
         renderSkip();
+        renderSkipBooks();
         renderHard();
         renderSentBox();
 
         // Bước 2
         setTag("learn-tag", st.learn.done, st.learn.done ? `${fmt(st.learn.n)} từ mới` : "Chưa học");
         $("learn-note").textContent = st.learn.items.length
-            ? `Chặng ${st.learn.stage.n} · ${st.learn.stage.title}. ${st.learn.done ? "Hôm nay bạn đã học từ mới. Có thể học thêm:" : "Học một bài khóa Boya và/hoặc một bài từ vựng HSK, làm bài kiểm tra cho đến khi đạt."}`
+            ? (st.learn.done ? "Hôm nay bạn đã học từ mới. Có thể học thêm:" : "Học một bài khóa Boya và/hoặc một bài từ vựng HSK (hai lộ trình độc lập), làm bài kiểm tra cho đến khi đạt.")
             : "🎉 Bạn đã hoàn thành toàn bộ lộ trình! Có thể học thêm ở Giáo trình HSK 3.0.";
         $("learn-list").innerHTML = st.learn.items.map(n => `
             <a class="lesson" href="${esc(n.url)}" style="--c:${n.color}">
-                <span><b>${esc(n.label)}</b><small>${n.kind} · đã xong ${n.pct}%</small></span>
+                <span><b>${esc(n.label)}</b><small>${esc(n.kind)} · đã xong ${n.pct}%</small></span>
                 <span class="go">Học ▶</span>
             </a>`).join("") || `<a class="lesson" href="../word_learning/word_learning.html"><span><b>Giáo trình HSK 3.0</b><small>8 quyển · 368 bài</small></span><span class="go">Mở ▶</span></a>`;
 
@@ -2517,6 +2566,18 @@
         S.settings.skipLv = Array.from(set).sort((a, b) => a - b);
         save(); renderHome();
     };
+    $("skip-book").onchange = e => {
+        const b = e.target.dataset.skipBook;
+        if (!b) return;
+        const set = new Set(S.settings.skipBooks || []);
+        if (e.target.checked) set.add(b); else set.delete(b);
+        S.settings.skipBooks = (BT ? BT.BOOKS.map(x => x[0]) : []).filter(x => set.has(x));
+        save(); SOURCES.boya.summary(); SOURCES.tv.summary(); renderHome();
+    };
+    $("opt-boya-tier").onchange = e => {
+        S.settings.boyaTier = e.target.checked;
+        save(); SOURCES.boya.summary(); SOURCES.tv.summary(); renderHome();
+    };
     $("btn-hard").onclick = startPractice;
     $("hard-more").onclick = () => { hardAll = !hardAll; renderHard(); };
     $("hard-list").addEventListener("click", e => {
@@ -2650,7 +2711,13 @@
     document.addEventListener("visibilitychange", () => { if (!document.hidden && !$("home").hidden) renderHome(); });
 
     show("home");
+    // Link từ Boya Learning / trang chủ (…/hom_nay.html#skip-book-box hoặc #skip-box): mở sẵn ô cài đặt tạm ẩn
+    const hashBox = { "#skip-book-box": "skip-book-box", "#skip-box": "skip-box" }[location.hash];
+    if (hashBox && $(hashBox)) {
+        $(hashBox).open = true;
+        setTimeout(() => $(hashBox).scrollIntoView({ block: "center" }), 50);
+    }
     // test tự động có thể dùng
     window.__HN = { collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
-        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt };
+        sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt, boyaDueByBook, nextLessons };
 })();

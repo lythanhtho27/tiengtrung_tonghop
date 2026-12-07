@@ -14,7 +14,7 @@ Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK*
 ## Cấu trúc thư mục
 
 ```
-index.html            Trang chủ: banner "Buổi học hôm nay" + lộ trình 4 chặng + công cụ
+index.html            Trang chủ: banner "Buổi học hôm nay" + hai lộ trình (Boya / từ vựng HSK) + công cụ
 hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng, kèm câu ngữ pháp) → bài mới → ngữ pháp → đọc bài
   hom_nay.html/.css/.js
 audio/                MP3 bài khóa Boya (Trung cap 1–4, Cao cap 1–3), DÙNG CHUNG
@@ -40,13 +40,13 @@ ngu_phap/             Luyện ngữ pháp HSK 3–5: 184 điểm (giải thích,
   ngu_phap.html/.css/.js, np_data.js (sinh tự động từ tools/ngu_phap_src/np_*.json)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
 shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
-                      srs_util.js (fuzzing ngày ôn, nối đọc→SRS, cặp nhầm cá nhân, ngữ pháp Boya), vocab_extra.js (đa âm, collocation, trái nghĩa, Hán Việt lệch nghĩa, ly hợp, lượng từ, tần suất, ngữ pháp, chùm từ — sinh tự động), extra_ui.js (`HocExtra`),
+                      srs_util.js (fuzzing ngày ôn, nối đọc→SRS, cặp nhầm cá nhân, ngữ pháp Boya, chia tầng + ẩn quyển Boya), boya_tier.js (tầng từ Boya, sinh tự động), vocab_extra.js (đa âm, collocation, trái nghĩa, Hán Việt lệch nghĩa, ly hợp, lượng từ, tần suất, ngữ pháp, chùm từ — sinh tự động), extra_ui.js (`HocExtra`),
                       visual.js (emoji · ảnh · nét viết), emoji_map.js (viết tay), hanzi_parts.js (tách bộ, sinh tự động),
                       vocab_img/*.webp + vocab_img_map.js (ảnh minh họa, sinh bởi tools/fetch_vocab_img.py)
 tools/                Script sinh dữ liệu + dữ liệu nguồn
   extract_hsk_vocab.py, extract_vocab.py, word_list_data/HSK1-HSK6_full.xlsx
   hanviet/            Bảng âm Hán Việt theo (chữ, pinyin): hv_1..3.tsv, overrides.tsv (sửa tay), hanviet.py
-  add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
+  add_hanviet_wl.py, build_dict.py, build_luyen_tap.py, build_boya_tier.py, build_doc_them.py, build_visual.py, build_vocab_extra.py, vocab_extra_src.json
   build_ngu_phap.py, ngu_phap_src/  Bài tập ngữ pháp viết tay: np_a1..a4 (thời thể, bổ ngữ), np_b1..b4 (把/被, so sánh, giới từ, trật tự từ, câu hỏi), np_c1..c4 (phó từ), np_d1..d4 (câu phức, liên từ) — 10 câu/điểm, đợt 4 nối thêm 6 câu/điểm vào cuối `ex` (16 câu; không sửa câu cũ vì tiến độ gắn với nội dung câu); đợt 2 (12 câu/điểm): np_e1..e3 (câu phức 2), np_f1..f3 (năng nguyện, 不/没, lượng từ, số từ, phương vị), np_g1..g3 (phó từ 2), np_h1..h3 (cấu trúc cố định); đợt 3 (12 câu/điểm: 4 choose, 2 order, 2 pos, 2 error, 2 trans): np_i1..i3 (phó từ 3: 只/光, 根本, 赶紧, 幸亏, 尽量, 未必, 白…), np_j1..j3 (giới từ & cấu trúc: 跟/和, 通过/根据, 随着, 趁/凭/靠, 至于, 为…而, 进行/加以, 像…似的), np_k1..k3 (câu phức & câu đặc biệt: 先…然后, 要么, 要不是, 就算, 等到, 一…也不, 于是, 然而, liên động, hai tân ngữ, bị động nâng cao, câu 有), np_l1..l3 (V起来, V不了/不起, 了 với thời lượng, 了/过/着, từ dễ nhầm 认为/以为, 知道/认识, 变/改变, 发现/发明, 合适/适合, 突然/忽然, lượng từ trùng điệp, 所/之/其); đợt 4: np_m1..m3 (其实/确实, 还 mức độ, 可/就/才 nhấn mạnh, 怎么/为什么, 几/多少/多, ngữ khí từ, 再也不, 过来/过去, 比…得多, 是 nhấn mạnh, 要), np_n1..n3 (更/还 so sánh, 等于/相当于, 不只/不止, 舍不得/恨不得, 凡是, 要不, 要是…就好了, 再说, 主要是/关键是, 说不定, 该…了, 为…所) + BRIEF.md (quy cách)
   fetch_vocab_img.py, vocab_img_meta.json (nguồn từng ảnh), vocab_img_blocklist.txt (từ không lấy ảnh)
   hanzi_parts/        Nguồn tách bộ: dictionary.txt (Make Me a Hanzi, LGPL, tự tải, không commit), unihan_vi.tsv (âm Việt dự phòng từ Unihan)
@@ -118,6 +118,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   - `fuzzIv(iv)` rải hạn ôn ±12% (1–7 ngày) cho `iv ≥ 4`, ưu tiên ngày có ít thẻ đến hạn nhất trên mọi nguồn SRS (được gọi trong `schedule()` của `hom_nay`, `hsk_lotrinh`, `boya_learning`, `word_learning`, `mywords`, `sentences`).
   - `dueMap()` & `markRememberedFromReading(hzList)`: nối Đọc thêm ngược về SRS (đánh dấu Nhớ hàng loạt các từ đến hạn trong bài mà người học không tra).
   - Cặp nhầm cá nhân (`hoc_confuse_v1`, được đồng bộ) và SRS nhẹ cho ngữ pháp Boya (`hoc_grammar_v1`, được đồng bộ).
+  - **`HocSRS.boya`: chia tầng từ Boya & tạm ẩn theo quyển** (người dùng thấy lượng từ Boya cần ôn mỗi ngày quá lớn, 12/2026). Cài đặt ở `hom_nay_v1.settings`: `boyaTier` (mặc định bật), `skipBooks` (`["tc1", …]`). Tầng theo id thẻ, lấy từ `shared/boya_tier.js` (`HOC_BOYA_TIER = {x, p}` gom theo bài): **cốt lõi** (có trong HSK 1–6 bản 2.0, hoặc khung ngữ pháp có "……", ~1.900 từ) ôn đầy đủ; **mở rộng** `x` (ngoài HSK 1–6, ~3.300 từ) chỉ ôn nhận diện, khoảng ôn ×1,5 khi Nhớ/Dễ (`stretch`); **tên riêng** `p` (115 từ) không ôn và không vào hàng ôn khi xong bài. API `opts/book/tier/hidden(id)/ext(id)/stretch(card, rating)/BOOKS`. Thẻ bị ẩn giữ nguyên lịch, chỉ không được hỏi và không tính đến hạn: `hom_nay` (nguồn `boya`/`tv`, tóm tắt), `boya_learning` (`dueIds`, `rateWord`, `ivLabel`, `enrollLessonWords`, ghi chú "tạm ẩn N thẻ" ở Ôn hôm nay), trang chủ (banner), `dueMap`. Nạp `shared/boya_tier.js` trước `srs_util.js` ở `index`, `hom_nay`, `boya_learning`, `doc_them`.
 
 ## Tài khoản & đồng bộ (`shared/sync.js`, Supabase)
 
@@ -156,20 +157,20 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   ```
 - **Supabase → Authentication → Email:** tắt "Confirm email", vì link xác nhận trỏ về `localhost`, không dùng được khi mở trang bằng file.
 
-## Trang chủ (`index.html`): lộ trình 4 chặng
+## Trang chủ (`index.html`): hai lộ trình độc lập
 
-| Chặng | Nội dung | Nhóm (key trong `groups`) |
+Người dùng muốn tách học giáo trình Boya và học từ vựng HSK (12/2026), nên trang chủ có hai lộ trình song song (`ROADS`), mỗi bên một cột chặng và một nút "học tiếp" riêng ở khung đầu trang:
+
+| Lộ trình | Chặng | Nhóm (key trong `groups`) |
 |---|---|---|
-| 1. Nền tảng | Từ vựng HSK 1–3 | `hsk1..hsk3` (từ `hsk_lotrinh`) |
-| 2. Trung cấp nền | Boya Chuẩn Trung cấp 1–2 + HSK 4 | `tc1, tc2, hsk4` |
-| 3. Trung cấp nâng cao | Boya Trung cấp 1–2 + HSK 5 | `tc3, tc4, hsk5` |
-| 4. Cao cấp | Boya Cao cấp 1–3 + HSK 6 | `gc1, gc2, gc3, hsk6` |
+| 📘 Giáo trình Boya (`boya_learning`) | 1. Chuẩn Trung cấp · 2. Trung cấp · 3. Cao cấp | `tc1, tc2` · `tc3, tc4` · `gc1, gc2, gc3` |
+| 🔤 Từ vựng HSK (`hsk_lotrinh`) | 1. Nền tảng · 2. Trung cấp · 3. Trung cấp nâng cao · 4. Cao cấp | `hsk1..hsk3` · `hsk4` · `hsk5` · `hsk6` |
 
-- Chặng hiện tại là chặng đầu tiên chưa hoàn thành.
-- Khung "Ôn tập hôm nay" cộng `due` của mọi trang.
+- Chặng hiện tại của mỗi lộ trình là chặng đầu tiên chưa hoàn thành của lộ trình đó; link Kiểm tra xếp lớp hiện khi lộ trình HSK còn ở chặng 1.
+- **Bố cục** (gọn lại 12/2026 vì trước đó số thẻ ôn và bài tiếp theo bị nhắc 3–4 lần): banner "Buổi học hôm nay" (lối vào chính duy nhất: số thẻ cần ôn, các bước kèm ước lượng phút, "còn khoảng N phút"; chưa có thẻ nào thì ẩn số) → hai thẻ lộ trình cùng khuôn (`#hero-tracks`: chặng, `done/total bài`, nút học tiếp mang màu quyển/cấp, chân thẻ = số thẻ đến hạn của lộ trình + thẻ đang tạm ẩn, link `hom_nay.html#skip-box|#skip-book-box`) → Lộ trình dạng thu gọn (mỗi chặng một `<details>`, mở ra thấy mô tả + từng quyển/cấp) → Công cụ bổ trợ. Đã bỏ khung "Ôn tập hôm nay" riêng và mục "Mỗi ngày 30–45 phút". Chưa học thì ghi "Chưa học" thay cho 0%.
 - Mục "Công cụ bổ trợ": `doc_them`, `ngu_phap`, `luyen_tap`, `thong_ke`, `word_learning`.
-- `word_learning` (HSK 3.0) bị ẩn khỏi "Ôn tập hôm nay" và "Công cụ bổ trợ" khi `hsk_wl_srs_v3` chưa có thẻ nào (người dùng chưa học từ nào ở đó); khi ẩn có một dòng nhỏ kèm link "vẫn mở được".
-- `tuvung` và `sach_boya` đã ẩn khỏi trang chủ: nội dung trùng với `boya_learning`, file vẫn giữ và có dải thông báo chuyển trang. Thẻ SRS cũ của `tuvung` (`boya_tv_srs`) vẫn được ôn ở `hom_nay`; dòng "tuvung" trong khung "Ôn tập hôm nay" trỏ tới `hom_nay`.
+- `word_learning` (HSK 3.0) bị ẩn khỏi "Công cụ bổ trợ" (huy hiệu số thẻ đến hạn của nó nằm ở đó) khi `hsk_wl_srs_v3` chưa có thẻ nào (người dùng chưa học từ nào ở đó); khi ẩn có một dòng nhỏ kèm link "vẫn mở được".
+- `tuvung` và `sach_boya` đã ẩn khỏi trang chủ: nội dung trùng với `boya_learning`, file vẫn giữ và có dải thông báo chuyển trang. Thẻ SRS cũ của `tuvung` (`boya_tv_srs`) vẫn được ôn ở `hom_nay`; số thẻ đến hạn của nó được cộng vào thẻ lộ trình Boya.
 - **Link vào trang con:** `hsk_lotrinh.html?level=N`, `boya_learning.html?book=<id>&lesson=N`.
 
 Tên quyển thống nhất theo Boya Learning: `tc1/tc2` = Chuẩn Trung cấp 1/2, `tc3/tc4` = Trung cấp 1/2 (冲刺), `gc1/gc2/gc3` = Cao cấp 1/2/3.
@@ -189,6 +190,7 @@ Không sửa tay các file dữ liệu sinh tự động. Sửa nguồn rồi ch
 | `doc_them/doc_index.js` (~700KB: mục lục mọi bài, mỗi bài có nhóm `g` và danh sách từ `w`; trang Đọc thêm và `hom_nay` dùng), `doc_them/texts/<g>.js` (nội dung bài, 27 file: mỗi bộ truyện `s8.js`, còn lại theo loại-cấp `article-4.js`; trang chỉ nạp file của bài đang mở), `doc_them/doc_exams.js` (đề luyện thi), `doc_them/world_data.js` (từ `world/world.json`) và `doc_them/doc_sents.js` (~2,2MB: 11.172 câu ví dụ cho 5.378 từ, 98% có bản dịch từng câu, `hom_nay` dùng khi ôn) | mọi `tools/doc_them_src/*.json` (`exam*.json` là đề luyện thi) + `recap/*.json` + `world/world.json` | `python tools/build_doc_them.py` (cần `pypinyin`, `jieba`). Script tự tính pinyin từng chữ và danh sách "từ ngoài cấp" (so với HSK 2.0 cộng HSK 3.0 cùng cấp; cụm tách nhầm cho vào `SPLIT_ARTIFACTS`). |
 | `shared/hanzi_parts.js` (~170KB: tách bộ của khoảng 3.300 chữ trong `HOC_DICT`) | `tools/hanzi_parts/dictionary.txt` (Make Me a Hanzi, tự tải nếu thiếu) + `tools/hanviet/` + `tools/hanzi_parts/unihan_vi.tsv` + bảng `RADICALS` (tên bộ thủ biến thể) trong script | `python tools/build_visual.py` (chạy sau `build_dict.py` khi thêm chữ mới) |
 | `shared/vocab_img/*.webp`, `shared/vocab_img_map.js`, trang duyệt `tools/scratch/review_vocab_img.html` | Wikipedia / Wikimedia Commons (cần mạng và `Pillow`) | `python tools/fetch_vocab_img.py --levels 1,2,3` (hoặc `--source boya`, `--words …`); bỏ ảnh sai: `--block từ1,từ2` (xóa ảnh và ghi vào blocklist để không tải lại). ⚠️ Không tải thêm ảnh cho từ trừu tượng (đợt Wikidata HSK 4–6 có 46% ảnh sai/kém). Script tra theo mặt chữ nên hay sai nghĩa (大方 → huyện Đại Phương) hoặc lấy nhầm ảnh khung chủ đề chung của nhiều bài: **phải duyệt bằng mắt mọi ảnh mới tải**. `vocab_img_meta.json` chưa có tác giả/giấy phép ảnh. |
+| `shared/boya_tier.js` (~11KB) | `boya_learning/boya_data.json` + `hsk_lotrinh/hsk_vocab_data.js` | `python tools/build_boya_tier.py` (chạy lại khi đổi dữ liệu Boya hoặc danh sách HSK) |
 | `luyen_tap/lt_data.js`, `lt_data_wl.js` | `hsk_lotrinh/hsk_vocab_data.js` (câu ví dụ), `boya_learning/boya_data.json` (từ + câu ví dụ ngữ pháp), `word_learning/json_data/quyen_*.json` (câu ví dụ) | `python tools/build_luyen_tap.py` (cần `pypinyin`, `jieba`). Chạy lại sau khi đổi dữ liệu ở các trang kia. |
 | `boya_learning/boya_data.js` / `.json` (phần Cao cấp gc1/gc2/gc3) | `tools/scratch/gc_rebuild/gc1_L01.json` … `gc3_L08.json`: chép từ PDF `pdf/高级飞翔篇1.pdf`, `2.pdf`, `3 - old version.pdf`, mỗi bài một file (có thể tách `_part_*.json`) gồm từ vựng, bài đọc + bản dịch và ngữ pháp | Từ thư mục gốc: `python tools/scratch/gc_rebuild/build_gc_books.py` (sinh `tools/scratch/gc1_book.json`, `gc2_book.json`, `gc3_book.json`, tự thêm ruby pinyin và câu ví dụ, cần `pypinyin`), rồi `python tools/scratch/merge_all_books.py`. **Không chạy `super_enrich.py`** vì script này thêm từ bịa vào Cao cấp. Quy cách chép nằm trong `gc_rebuild/BRIEF.md`. |
 
@@ -210,7 +212,7 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
   - Trang cũng sửa `due` trong tóm tắt `hoc_summary_v1:*`.
   - **Khi đổi logic SRS ở một trang học, phải sửa bản chép tương ứng trong `hom_nay.js`.**
 - **Dữ liệu hiển thị:** `luyen_tap/lt_data.js` (id → chữ, nghĩa, câu ví dụ) và `shared/dict_vi.js` (Hán Việt). Thẻ Boya chỉ được lấy khi id có trong `LT_DATA.words`, nên phải chạy lại `build_luyen_tap.py` khi đổi dữ liệu Boya.
-- **Bước 2 · Học bài mới:** gợi ý bài tiếp theo của chặng hiện tại (logic chặng chép từ `index.html`). Xong khi hôm nay có học từ mới.
+- **Bước 2 · Học bài mới:** gợi ý bài tiếp theo của mỗi lộ trình (Boya và HSK, `ROADS`/`nextLessons()` chép từ `index.html`, sửa thì sửa cả hai). Xong khi hôm nay có học từ mới.
 - (Bước Luyện tập 10 phút đã bỏ theo yêu cầu người dùng; trang `luyen_tap` vẫn ở mục Công cụ bổ trợ.)
 - **Bước 3 · 📐 Ngữ pháp hôm nay** (`settings.npStep`, mặc định bật; tắt thì bước ẩn và số bước còn 3; người dùng muốn học ngữ pháp mỗi ngày): nút chính mở `ngu_phap.html?today=1&n=<số câu còn thiếu, ≥ 4>&from=hom_nay`, kèm gợi ý "📘 Điểm mới" (điểm chưa học đầu tiên theo cấp đang lọc ở `ngu_phap_v1.settings.lv`) và "💪 Còn yếu" (điểm chưa đến hạn, `n ≥ 3`, đúng < 70%). Xong khi `ngu_phap_v1.days[hôm nay].n ≥ settings.npGoal` (5/8/12/20, mặc định 8; tính cả câu ngữ pháp HSK ôn ở bước 1). Ghi `steps.gram`, được tính vào streak. Banner trang chủ hiện "Ngữ pháp n/N câu". `renderGramStep`, `npStepState`, `npTodayUrl`.
 - **Bước 4 · Đọc N bài** (mục tiêu `settings.readGoal` 1/2/3/5, mặc định 3; người dùng thích đọc nhiều): nạp lười `doc_them/doc_index.js`, gợi ý tối đa 8 bài (`READ_MAX`):
@@ -226,8 +228,9 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
   - Ngữ pháp Boya hỏi điền cặp liên từ (`1–4` chọn phương án), mặt sau hiện cấu trúc + giải thích + chấm SM-2 lưu vào `hoc_grammar_v1`.
   - Mặt trước là câu đã che từ, có ô gõ thử. Mặt sau là câu đầy đủ kèm `ctx_vi` và link mở lại bài.
   - Trang có khối quản lý "✂️ Câu của tôi (N)".
-- **Tạm ẩn theo cấp HSK** (`settings.skipLv`, ví dụ `[1,2,3]`): thẻ `hsk_lotrinh` của các cấp này không được hỏi ở bước 1, không tính vào số đến hạn ở `hom_nay` và trang chủ (banner + khung "Ôn tập hôm nay"); lịch SRS giữ nguyên. `hsk_lotrinh` cũng đọc cài đặt này (`skipLevels()`, `dueIds()` bỏ cấp ẩn; ghi chú "tạm ẩn N từ · hiện lại" ở kế hoạch học và tab Ôn tập), biểu đồ dự báo 7 ngày cũng bỏ cấp ẩn; nhưng tóm tắt `due` gửi trang chủ vẫn đếm đủ (`dueIds(true)`) vì trang chủ tự trừ phần ẩn.
-- **Key lưu:** `hom_nay_v1` = `{settings{limit, speak, review, answer, qtOff, storyEx, cardMode, skipLv, readGoal, grammar, npReview, npStep, npGoal}, days{date:{r, ok, steps{review, learn, gram, read}}}, streak}`. Streak tăng khi ôn ≥ 10 lượt hoặc xong bước 2 (bài mới) / bước 3 (ngữ pháp) / bước 4 (đọc). Tóm tắt ghi qua `HocProgress("hom_nay")`.
+- **📘 Từ vựng Boya: chia tầng & tạm ẩn theo quyển** (`settings.boyaTier`, `settings.skipBooks`; khối `#skip-book-box` trong cài đặt bước 1, link `hom_nay.html#skip-book-box` mở sẵn): xem `HocSRS.boya` ở mục `srs_util.js`. Nhóm chỉ gồm thẻ Boya mở rộng có `g.ext`: ôn chủ động chỉ hỏi `pick`/`tf` (cùng đường với từ hiếm `freqTier`), lật thẻ luôn Chữ → nghĩa, nhãn "Boya mở rộng · nhận diện"; có thẻ HSK/HSK 3.0/Từ của tôi cùng chữ thì ôn đầy đủ.
+- **Tạm ẩn theo cấp HSK** (`settings.skipLv`, ví dụ `[1,2,3]`): thẻ `hsk_lotrinh` của các cấp này không được hỏi ở bước 1, không tính vào số đến hạn ở `hom_nay` và trang chủ (banner + chân thẻ lộ trình HSK); lịch SRS giữ nguyên. `hsk_lotrinh` cũng đọc cài đặt này (`skipLevels()`, `dueIds()` bỏ cấp ẩn; ghi chú "tạm ẩn N từ · hiện lại" ở kế hoạch học và tab Ôn tập), biểu đồ dự báo 7 ngày cũng bỏ cấp ẩn; nhưng tóm tắt `due` gửi trang chủ vẫn đếm đủ (`dueIds(true)`) vì trang chủ tự trừ phần ẩn.
+- **Key lưu:** `hom_nay_v1` = `{settings{limit, speak, review, answer, qtOff, storyEx, cardMode, skipLv, skipBooks, boyaTier, readGoal, grammar, npReview, npStep, npGoal}, days{date:{r, ok, steps{review, learn, gram, read}}}, streak}`. Streak tăng khi ôn ≥ 10 lượt hoặc xong bước 2 (bài mới) / bước 3 (ngữ pháp) / bước 4 (đọc). Tóm tắt ghi qua `HocProgress("hom_nay")`.
 - **Hai cách ôn** (`settings.review`: `active` mặc định | `flip`; người dùng muốn giữ cả hai):
   - **`active` · Ôn chủ động** (`pickActive`, `renderActiveFront`, `answerActive`): hỏi theo độ chín (iv lớn nhất của nhóm), iv < 3 hoặc vừa quên → `pick` chọn nghĩa. Cách trả lời `settings.answer`:
     - `choose` (mặc định, không cần bộ gõ; người dùng thấy gõ pinyin theo nghĩa ngắn kiểu "đáng" khó đoán đúng từ): 3–13 → trộn `mchz` nghĩa → chọn chữ Hán (kèm câu ví dụ tiếng Việt để rõ nghĩa), `build` ghép chữ từ 6–8 ô (phím 1–8, Backspace), `tone` chọn pinyin đúng thanh; ≥ 14 → `mcloze` chọn từ điền vào câu truyện, `build`, `lchz` nghe chọn từ, `tf` Đúng/Sai trong 6 giây (đúng chỉ gợi ý tối đa Khó). Phương án nhiễu (`similarWords`, `prepChoice`): từ có chung chữ / cùng số chữ / nghĩa gần (`hz`) hoặc âm gần (`py`), loại từ có chung một nghĩa (`senses`) để không có hai đáp án cùng đúng; nguồn là `LT_DATA.words` + `HOC_DICT.w`. Dạng nào không dựng được thì bốc dạng khác. Người học tắt được từng dạng ở khối "🎯 Dạng câu hỏi" (`settings.qtOff`, `renderQt`; người dùng thấy chọn thanh điệu khó vì các phương án quá giống nhau); tắt hết dạng của một giai đoạn thì hỏi `pick`.

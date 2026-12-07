@@ -5,6 +5,7 @@
    - markRememberedFromReading(hzList): chấm Nhớ (rating 3) khi đọc bài mà không tra
    - Theo dõi cặp nhầm cá nhân (hoc_confuse_v1, được sync.js đồng bộ)
    - Lịch SRS nhẹ cho khung ngữ pháp Boya (hoc_grammar_v1, được sync.js đồng bộ)
+   - HocSRS.boya: chia tầng từ Boya (cốt lõi / mở rộng / tên riêng) + tạm ẩn theo quyển
    ========================================================================== */
 (function () {
     "use strict";
@@ -111,13 +112,14 @@
             var w = LT && LT[id];
             add("hsk", id, w ? w[0] : id.slice(id.indexOf("-") + 1), hs.srs[id]);
         });
+        var bo = boyaOpts();
         var bl = readJSON("boya_learning_progress_v2", null);
         if (bl && bl.srs && LT) Object.keys(bl.srs).forEach(function (id) {
-            var w = LT[id]; if (w) add("boya", id, w[0], bl.srs[id]);
+            var w = LT[id]; if (w && !boyaHidden(id, bo)) add("boya", id, w[0], bl.srs[id]);
         });
         var tv = readJSON("boya_tv_srs", null);
         if (tv && LT) Object.keys(tv).forEach(function (id) {
-            var w = LT[id]; if (w) add("tv", id, w[0], tv[id]);
+            var w = LT[id]; if (w && !boyaHidden(id, bo)) add("tv", id, w[0], tv[id]);
         });
         var wl = readJSON("hsk_wl_srs_v3", null);
         if (wl) Object.keys(wl).forEach(function (id) {
@@ -423,7 +425,49 @@
         return { total: ids.length, mastered: ids.filter(function (id) { return (g.cards[id].iv || 0) >= 21; }).length };
     }
 
+    // ------------------------------------------------------------------ 6. Boya: chia tầng từ & tạm ẩn theo quyển
+    // Cài đặt nằm ở hom_nay_v1.settings (đồng bộ): boyaTier (mặc định bật), skipBooks ["tc1", …].
+    // Tầng lấy từ shared/boya_tier.js (HOC_BOYA_TIER, sinh bởi tools/build_boya_tier.py):
+    //   "c" cốt lõi (HSK 1–6) ôn đầy đủ · "x" mở rộng: ôn nhận diện, khoảng cách ×1,5 · "p" tên riêng: không ôn.
+    // Thẻ bị ẩn vẫn giữ nguyên lịch, chỉ không được hỏi / không tính đến hạn.
+    var BOYA_BOOKS = [["tc1", "Chuẩn Trung cấp 1"], ["tc2", "Chuẩn Trung cấp 2"], ["tc3", "Trung cấp 1"], ["tc4", "Trung cấp 2"],
+        ["gc1", "Cao cấp 1"], ["gc2", "Cao cấp 2"], ["gc3", "Cao cấp 3"]];
+    var EXT_STRETCH = 1.5;
+    var tierSets = null;
+    function boyaOpts() {
+        var s = ((readJSON("hom_nay_v1", null) || {}).settings) || {};
+        return { tier: s.boyaTier !== false, skip: Array.isArray(s.skipBooks) ? s.skipBooks : [] };
+    }
+    function boyaBook(id) { return String(id || "").split("_")[0]; }
+    function boyaTier(id) {
+        var T = window.HOC_BOYA_TIER;
+        if (!T) return "";
+        if (!tierSets) {
+            tierSets = { x: {}, p: {} };
+            ["x", "p"].forEach(function (k) {
+                var m = T[k] || {};
+                for (var L in m) m[L].forEach(function (n) { tierSets[k][L + "_" + n] = true; });
+            });
+        }
+        return tierSets.p[id] ? "p" : tierSets.x[id] ? "x" : "c";
+    }
+    // Thẻ Boya (boya_learning / boya_tv) có bị ẩn không: quyển đang tạm ẩn, hoặc tên riêng khi bật chia tầng
+    function boyaHidden(id, o) {
+        o = o || boyaOpts();
+        if (o.skip.length && o.skip.indexOf(boyaBook(id)) >= 0) return true;
+        return o.tier && boyaTier(id) === "p";
+    }
+    function boyaExt(id, o) { o = o || boyaOpts(); return o.tier && boyaTier(id) === "x"; }
+    // Giãn khoảng ôn của từ mở rộng khi nhớ (Nhớ/Dễ); n là thẻ vừa lập lịch xong (sửa tại chỗ)
+    function boyaStretch(n, rating) {
+        if (!n || rating < 3 || !(n.iv >= 1)) return n;
+        n.iv = Math.min(365, Math.round(n.iv * EXT_STRETCH));
+        n.due = startOfDay() + n.iv * DAY;
+        return n;
+    }
+
     window.HocSRS = {
+        boya: { BOOKS: BOYA_BOOKS, opts: boyaOpts, book: boyaBook, tier: boyaTier, hidden: boyaHidden, ext: boyaExt, stretch: boyaStretch },
         fuzzIv: fuzzIv,
         invalidateCache: invalidateCache,
         allDueCounts: allDueCounts,

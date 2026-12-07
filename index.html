@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lộ Trình Học Tiếng Trung</title>
-    <meta name="description" content="Lộ trình học tiếng Trung 4 chặng: từ vựng HSK 1–6 kết hợp giáo trình Boya Trung cấp – Cao cấp.">
+    <meta name="description" content="Học tiếng Trung theo hai lộ trình song song: giáo trình Boya Chuẩn Trung cấp – Cao cấp và từ vựng HSK 1–6.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -61,24 +61,34 @@
         .btn small { font-weight: 500; opacity: 0.85; }
 
         /* Tiếp tục học */
-        .hero { display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; }
-        .hero-main h1 { font-size: 24px; margin: 4px 0 6px; }
         .stage-progress { display: flex; align-items: center; gap: 10px; margin: 12px 0 16px; }
         .bar { flex: 1; height: 8px; border-radius: 99px; background: var(--ui-surface-3); overflow: hidden; }
         .bar i { display: block; height: 100%; border-radius: 99px; background: var(--c, var(--ui-primary)); }
-        .hero-actions { display: flex; flex-direction: column; gap: 8px; }
-        .hero-actions .btn { justify-content: space-between; text-align: left; }
-        .review-list { list-style: none; margin: 10px 0 0; padding: 0; }
-        .review-list li { border-top: 1px dashed var(--ui-border); }
-        .review-list li:first-child { border-top: 0; }
-        .review-list a { display: flex; justify-content: space-between; align-items: center; padding: 9px 2px; gap: 10px; }
-        .review-list a:hover { color: var(--ui-primary); }
+        /* Hai thẻ lộ trình: cùng một khuôn, nút mang màu của lộ trình */
+        .hero-eyebrow { margin: 4px 2px 8px; }
+        .hero-tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+        .hero-track { --c: var(--ui-primary); padding: 16px 18px; border-top: 4px solid var(--c); display: flex; flex-direction: column; }
+        .ht-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+        .ht-head .eyebrow { color: var(--c); }
+        .ht-stage { font-size: 12px; font-weight: 700; color: var(--ui-muted); white-space: nowrap; }
+        .hero-track h2 { font-size: 18px; margin: 6px 0 0; }
+        .hero-track h2 small { font-weight: 500; font-size: 13.5px; color: var(--ui-muted); }
+        .hero-track .stage-progress { margin: 10px 0 12px; }
+        .ht-count { font-size: 13px; font-weight: 600; color: var(--ui-text-2); white-space: nowrap; }
+        .btn-track { justify-content: space-between; text-align: left; background: var(--c); border-color: var(--c); color: #fff; }
+        .btn-track:hover { border-color: var(--c); filter: brightness(1.08); }
+        .ht-foot { margin-top: 10px; display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: var(--ui-muted); }
+        .ht-foot a { color: var(--ui-text-2); }
+        .ht-foot a:hover { color: var(--c); }
+        .ht-foot b { color: var(--ui-danger); }
+        .ht-foot .ht-place { color: var(--ui-primary); font-weight: 600; }
+        .roads { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; }
+        .road-title { font-size: 16px; margin: 0 0 8px; }
         .due-badge {
             min-width: 30px; padding: 1px 9px; border-radius: 99px; font-weight: 700; font-size: 13px; text-align: center;
             background: var(--ui-danger-soft); color: var(--ui-danger);
         }
         .due-badge.zero { background: var(--ui-success-soft); color: var(--ui-success); }
-        .review-total { font-size: 28px; font-weight: 700; }
 
         /* Buổi học hôm nay (lối vào chính) */
         .today-banner {
@@ -90,36 +100,40 @@
         .today-banner .tb-play { width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0; display: grid; place-items: center; font-size: 20px; background: rgba(255,255,255,.18); }
         .today-banner .tb-main { flex: 1; min-width: 0; }
         .today-banner strong { display: block; font-size: 19px; line-height: 1.25; }
+        .today-banner strong small { font-size: 13px; font-weight: 500; opacity: .85; margin-left: 6px; }
         .today-banner .tb-steps { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
         .today-banner .tb-step { font-size: 12.5px; font-weight: 600; padding: 2px 10px; border-radius: 99px; background: rgba(255,255,255,.16); white-space: nowrap; }
         .today-banner .tb-step.ok { background: rgba(255,255,255,.92); color: var(--ui-success); }
         .today-banner .tb-due { text-align: center; flex-shrink: 0; }
         .today-banner .tb-due b { display: block; font-size: 28px; line-height: 1.1; }
         .today-banner .tb-due span { font-size: 12px; opacity: .9; }
+        .today-banner .tb-due[hidden] { display: none; }
 
-        /* Lộ trình 4 chặng */
-        .stages { display: flex; flex-direction: column; gap: 14px; position: relative; }
-        .stage { display: grid; grid-template-columns: 54px 1fr; gap: 14px; }
+        /* Lộ trình (Boya và HSK): mỗi chặng một dòng, bấm để mở chi tiết quyển / cấp */
+        .stages { padding: 4px 0; }
+        .stage { border-top: 1px solid var(--ui-border); }
+        .stage:first-child { border-top: 0; }
+        .stage > summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: center; padding: 12px 16px; }
+        .stage > summary::-webkit-details-marker { display: none; }
+        .stage > summary:hover { background: var(--ui-surface-2); }
         .stage-num {
-            width: 54px; height: 54px; border-radius: 50%; display: grid; place-items: center;
-            font-size: 20px; font-weight: 700; background: var(--ui-surface-3); color: var(--ui-text-2);
-            position: relative; z-index: 1;
+            width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center;
+            font-size: 15px; font-weight: 700; background: var(--ui-surface-3); color: var(--ui-text-2);
         }
-        .stage.current .stage-num { background: var(--ui-primary); color: var(--ui-on-primary); box-shadow: 0 0 0 5px var(--ui-primary-soft); }
+        .stage.current .stage-num { background: var(--ui-primary); color: var(--ui-on-primary); box-shadow: 0 0 0 4px var(--ui-primary-soft); }
         .stage.done .stage-num { background: var(--ui-success-soft); color: var(--ui-success); }
-        .stage:not(:last-child) .stage-num::after {
-            content: ""; position: absolute; top: 58px; left: 26px; width: 2px; height: calc(100% + 40px);
-            background: var(--ui-border-strong); z-index: -1;
-        }
-        .stage .card { padding: 16px 18px; }
-        .stage.current .card { border-color: var(--ui-primary); box-shadow: 0 0 0 1px var(--ui-primary), var(--ui-shadow); }
-        .stage-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; flex-wrap: wrap; }
-        .stage-head h3 { font-size: 18px; }
-        .stage-head h3 small { font-weight: 500; color: var(--ui-muted); font-size: 14px; margin-left: 4px; }
-        .tag { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
-        .tag-current { background: var(--ui-primary-soft); color: var(--ui-primary); }
-        .tag-done { background: var(--ui-success-soft); color: var(--ui-success); }
-        .tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+        .st-title { font-weight: 700; }
+        .st-title small { font-weight: 500; color: var(--ui-muted); font-size: 13px; margin-left: 4px; }
+        .st-line { display: flex; align-items: center; gap: 10px; margin-top: 5px; }
+        .st-line .bar { height: 6px; }
+        .st-meta { font-size: 12.5px; color: var(--ui-muted); white-space: nowrap; }
+        .stage.current .st-meta.st-state { color: var(--ui-primary); font-weight: 700; }
+        .stage.done .st-meta.st-state { color: var(--ui-success); font-weight: 700; }
+        .st-chev { color: var(--ui-muted); transition: transform var(--ui-transition); }
+        .stage[open] .st-chev { transform: rotate(180deg); }
+        .st-body { padding: 0 16px 14px 62px; }
+        .st-body > p { font-size: 13.5px; margin: 0 0 8px; }
+        .tracks { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 8px; }
         .track {
             --c: var(--ui-primary);
             display: flex; flex-direction: column; gap: 6px; padding: 12px 14px; border-radius: 12px;
@@ -130,14 +144,8 @@
         .track-top { display: flex; justify-content: space-between; gap: 8px; align-items: baseline; }
         .track-kind { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--c); }
         .track-name { font-weight: 700; }
-        .track-meta { font-size: 12.5px; color: var(--ui-muted); }
+        .track-meta { font-size: 12.5px; color: var(--ui-muted); white-space: nowrap; }
         .track .bar { flex: none; height: 6px; }
-
-        /* Thói quen hằng ngày */
-        .routine { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
-        .routine .card { padding: 16px; }
-        .routine b { display: block; margin-bottom: 2px; }
-        .routine .time { font-size: 12.5px; font-weight: 700; color: var(--ui-primary); }
 
         /* Công cụ bổ trợ */
         .tools { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
@@ -151,15 +159,13 @@
         footer { text-align: center; color: var(--ui-muted); font-size: 13px; margin-top: 36px; }
 
         @media (max-width: 820px) {
-            .hero { grid-template-columns: 1fr; }
-            .routine { grid-template-columns: 1fr; }
+            .hero-tracks { grid-template-columns: 1fr; }
+            .roads { grid-template-columns: 1fr; }
         }
         @media (max-width: 520px) {
-            .stage { grid-template-columns: 40px 1fr; gap: 10px; }
-            .stage-num { width: 40px; height: 40px; font-size: 16px; }
-            .stage:not(:last-child) .stage-num::after { top: 44px; left: 19px; }
+            .stage > summary { padding: 12px; gap: 10px; }
+            .st-body { padding: 0 12px 12px; }
             .card { padding: 16px; }
-            .hero-main h1 { font-size: 21px; }
             .today-banner { padding: 14px 16px; gap: 12px; }
             .today-banner .tb-play { display: none; }
             .today-banner strong { font-size: 17px; }
@@ -171,7 +177,7 @@
         <div class="topbar-inner">
             <div class="brand">
                 <span class="brand-mark">汉</span>
-                <span><strong>Học Tiếng Trung</strong><small>Từ vựng HSK + Giáo trình Boya · lộ trình 4 chặng</small></span>
+                <span><strong>Học Tiếng Trung</strong><small>Giáo trình Boya + Từ vựng HSK · hai lộ trình song song</small></span>
             </div>
             <button class="account-btn" data-hoc-account type="button">Đăng nhập</button>
             <button class="ui-voice-btn" data-hoc-voice title="Giọng đọc (chọn giọng, luân phiên, đọc nhập vai)" aria-label="Giọng đọc">🔊</button>
@@ -182,27 +188,17 @@
     <main class="container">
         <a class="today-banner" id="today-banner" href="hom_nay/hom_nay.html">
             <span class="tb-play">▶</span>
-            <span class="tb-main"><strong>Buổi học hôm nay</strong><span class="tb-steps" id="tb-steps"></span></span>
-            <span class="tb-due"><b id="tb-due">0</b><span>thẻ cần ôn</span></span>
+            <span class="tb-main"><strong>Buổi học hôm nay<small id="tb-time"></small></strong><span class="tb-steps" id="tb-steps"></span></span>
+            <span class="tb-due" id="tb-due-box"><b id="tb-due">0</b><span id="tb-due-lbl">thẻ cần ôn</span></span>
         </a>
-        <section class="hero">
-            <div class="card hero-main" id="hero-main"></div>
-            <div class="card">
-                <div class="eyebrow">Ôn tập hôm nay</div>
-                <div class="review-total" id="review-total">0 từ</div>
-                <p class="muted" id="review-note">Ôn các từ đến hạn trước khi học bài mới.</p>
-                <ul class="review-list" id="review-list"></ul>
-            </div>
-        </section>
+        <div class="eyebrow hero-eyebrow" id="hero-eyebrow">Hai lộ trình song song</div>
+        <section class="hero-tracks" id="hero-tracks"></section>
 
-        <h2 class="section-title">Lộ trình 4 chặng</h2>
-        <div class="stages" id="stages"></div>
-
-        <h2 class="section-title">Mỗi ngày 30–45 phút</h2>
-        <div class="routine">
-            <div class="card"><span class="time">① 5–10 phút</span><b>Ôn tập đến hạn</b><p class="muted">Ôn hết các từ đến hạn ở khung "Ôn tập hôm nay" trước, để không quên những gì đã học.</p></div>
-            <div class="card"><span class="time">② 15–20 phút</span><b>Học bài mới</b><p class="muted">Một bài từ vựng HSK và/hoặc một bài khóa Boya của chặng hiện tại. Làm bài kiểm tra cho đến khi đạt.</p></div>
-            <div class="card"><span class="time">③ 5–10 phút</span><b>Đọc nhanh</b><p class="muted">Luyện Đọc nhanh các từ nhận diện chậm, hoặc đọc lại bài khóa đã học có tính giờ và tắt pinyin.</p></div>
+        <h2 class="section-title">Lộ trình</h2>
+        <p class="muted" style="margin:-6px 0 14px;font-size:14px">Học bài khóa Boya và học từ vựng HSK song song, mỗi bên theo nhịp riêng. Bấm vào một chặng để xem từng quyển / cấp.</p>
+        <div class="roads">
+            <section><h3 class="road-title">📘 Giáo trình Boya <small class="muted" style="font-weight:500;font-size:13px">· 3 chặng</small></h3><div class="card stages" id="stages-boya" style="padding:0"></div></section>
+            <section><h3 class="road-title">🔤 Từ vựng HSK <small class="muted" style="font-weight:500;font-size:13px">· 4 chặng</small></h3><div class="card stages" id="stages-hsk" style="padding:0"></div></section>
         </div>
 
         <h2 class="section-title">Công cụ bổ trợ</h2>
@@ -212,6 +208,8 @@
     </main>
 
     <script src="shared/progress.js"></script>
+    <script src="shared/boya_tier.js"></script>
+    <script src="shared/srs_util.js"></script>
     <script>
     (function () {
         "use strict";
@@ -225,16 +223,20 @@
             gc1: { label: "Cao cấp 1", total: 10, words: 791 }, gc2: { label: "Cao cấp 2", total: 10, words: 1116 },
             gc3: { label: "Cao cấp 3", total: 8, words: 876 },
         };
-        const STAGES = [
-            { title: "Nền tảng", sub: "HSK 1–3", desc: "Khoảng 600 từ cơ bản, đọc được câu đơn giản. Mỗi ngày học 10–20 từ theo bài, ôn tập đều đặn.",
-              tracks: ["hsk1", "hsk2", "hsk3"] },
-            { title: "Trung cấp nền", sub: "Boya Chuẩn Trung cấp + HSK 4", desc: "Bắt đầu đọc bài khóa có audio và học ngữ pháp, song song với từ vựng HSK 4.",
-              tracks: ["tc1", "tc2", "hsk4"] },
-            { title: "Trung cấp nâng cao", sub: "Boya Trung cấp + HSK 5", desc: "Bài khóa dài hơn, nhiều chủ đề xã hội. Tập đọc nhanh, đọc lại không pinyin.",
-              tracks: ["tc3", "tc4", "hsk5"] },
-            { title: "Cao cấp", sub: "Boya Cao cấp + HSK 6", desc: "Văn bản nghị luận, thành ngữ, từ vựng học thuật. Mục tiêu: đọc hiểu báo chí.",
-              tracks: ["gc1", "gc2", "gc3", "hsk6"] },
-        ];
+        // Hai lộ trình độc lập: giáo trình Boya và từ vựng HSK (mỗi bên có chặng riêng)
+        const ROADS = {
+            boya: { name: "Giáo trình Boya", ic: "📘", kind: "Bài khóa", stages: [
+                { title: "Chuẩn Trung cấp", sub: "Boya 准中级 1–2", desc: "Bài khóa có audio, ngữ pháp trung cấp nền, từ vựng theo bài. Tương đương khoảng HSK 4.", tracks: ["tc1", "tc2"] },
+                { title: "Trung cấp", sub: "Boya 中级冲刺 1–2", desc: "Bài khóa dài hơn, nhiều chủ đề xã hội. Tập đọc nhanh, đọc lại không pinyin. Tương đương khoảng HSK 5.", tracks: ["tc3", "tc4"] },
+                { title: "Cao cấp", sub: "Boya 高级飞翔 1–3", desc: "Văn nghị luận, thành ngữ, từ vựng học thuật. Mục tiêu: đọc hiểu báo chí.", tracks: ["gc1", "gc2", "gc3"] },
+            ] },
+            hsk: { name: "Từ vựng HSK", ic: "🔤", kind: "Từ vựng", stages: [
+                { title: "Nền tảng", sub: "HSK 1–3", desc: "Khoảng 600 từ cơ bản, đọc được câu đơn giản. Mỗi ngày học 10–20 từ theo bài, ôn tập đều đặn.", tracks: ["hsk1", "hsk2", "hsk3"] },
+                { title: "Trung cấp", sub: "HSK 4", desc: "600 từ thường gặp trong đời sống, công việc.", tracks: ["hsk4"] },
+                { title: "Trung cấp nâng cao", sub: "HSK 5", desc: "Khoảng 1.300 từ, đọc được báo và truyện ngắn.", tracks: ["hsk5"] },
+                { title: "Cao cấp", sub: "HSK 6", desc: "Khoảng 2.500 từ, phần lớn là văn viết.", tracks: ["hsk6"] },
+            ] },
+        };
         const P = window.HocProgress ? HocProgress.all() : {};
         // Giáo trình HSK 3.0: chưa có thẻ ôn nào (chưa lật thẻ học từ nào) thì ẩn khỏi trang chủ
         const WL_CARDS = (function () { try { return Object.keys(JSON.parse(localStorage.getItem("hsk_wl_srs_v3") || "null") || {}).length; } catch (e) { return 0; } })();
@@ -253,16 +255,21 @@
             g.url = isHsk ? `hsk_lotrinh/hsk_lotrinh.html?level=${key.slice(3)}` : `boya_learning/boya_learning.html?book=${key}`;
             return g;
         }
-        const stages = STAGES.map((s, i) => {
-            const gs = s.tracks.map(group);
-            const done = gs.reduce((a, g) => a + g.done, 0), total = gs.reduce((a, g) => a + (g.total || 0), 0);
-            return Object.assign({}, s, { n: i + 1, gs, pct: total ? Math.round(done / total * 100) : 0, complete: total > 0 && done >= total });
-        });
-        let curIdx = stages.findIndex(s => !s.complete);
-        if (curIdx < 0) curIdx = stages.length - 1;
-        const cur = stages[curIdx];
+        function buildRoad(key) {
+            const R = ROADS[key];
+            const stages = R.stages.map((s, i) => {
+                const gs = s.tracks.map(group);
+                const done = gs.reduce((a, g) => a + g.done, 0), total = gs.reduce((a, g) => a + (g.total || 0), 0);
+                return Object.assign({}, s, { n: i + 1, gs, done, total, pct: total ? Math.round(done / total * 100) : 0, complete: total > 0 && done >= total });
+            });
+            let curIdx = stages.findIndex(s => !s.complete);
+            const finished = curIdx < 0;
+            if (finished) curIdx = stages.length - 1;
+            return Object.assign({}, R, { key, stages, curIdx, cur: stages[curIdx], finished });
+        }
+        const roads = [buildRoad("boya"), buildRoad("hsk")];
 
-        // ----- Tiếp tục học
+        // ----- Tiếp tục học: mỗi lộ trình gợi ý bài tiếp theo của nhóm chưa xong đầu tiên
         function nextFor(g) {
             // bước tiếp theo trong nhóm: dùng gợi ý của trang con nếu nó thuộc nhóm này
             const src = g.isHsk ? hsk : boya;
@@ -270,22 +277,6 @@
                 return { label: src.next, url: src.nextUrl };
             return { label: g.done ? `${g.label} · Bài ${g.done + 1}` : `${g.label} · Bài 1`, url: g.url };
         }
-        // Mỗi loại (bài khóa Boya / từ vựng HSK) chỉ gợi ý nhóm chưa xong đầu tiên, vì các nhóm học theo thứ tự
-        const pending = cur.gs.filter(g => g.done < g.total);
-        const nextGroups = [pending.find(g => !g.isHsk), pending.find(g => g.isHsk)].filter(Boolean);
-        const actions = nextGroups.map(g => {
-            const n = nextFor(g);
-            return `<a class="btn ${g.isHsk ? "" : "btn-primary"}" href="${esc(n.url)}"><span>▶ ${esc(n.label)}</span><small>${g.isHsk ? "Từ vựng" : "Bài khóa"} · ${g.pct}%</small></a>`;
-        });
-        const started = Object.values(P).some(Boolean);
-        document.getElementById("hero-main").innerHTML = `
-            <div class="eyebrow">${started ? "Tiếp tục học" : "Bắt đầu từ đây"} · Chặng ${cur.n}/4</div>
-            <h1>${esc(cur.title)} <span class="muted" style="font-weight:500;font-size:16px">${esc(cur.sub)}</span></h1>
-            <p class="muted">${esc(cur.desc)}</p>
-            <div class="stage-progress"><div class="bar"><i style="width:${cur.pct}%"></i></div><b>${cur.pct}%</b></div>
-            <div class="hero-actions">${actions.join("") || `<span class="muted">🎉 Bạn đã hoàn thành toàn bộ lộ trình!</span>`}</div>
-            ${curIdx === 0 ? `<p class="muted" style="margin-top:12px;font-size:13.5px">Đã có nền tảng? <a href="hsk_lotrinh/hsk_lotrinh.html?placement=1" style="color:var(--ui-primary);font-weight:600">🎯 Làm Kiểm tra xếp lớp</a> (15–20 phút) để bỏ qua các bài HSK đã biết và nhảy tới đúng chặng.</p>` : ""}`;
-
         // ----- Ôn tập hôm nay
         const REVIEW = [
             { key: "hsk_lotrinh", name: "Từ vựng HSK", url: "hsk_lotrinh/hsk_lotrinh.html" },
@@ -302,16 +293,40 @@
             for (const id in srs) if (srs[id] && srs[id].due <= now && SKIP_LV.indexOf(parseInt(id, 10)) >= 0) n++;
             return n;
         })();
+        // Thẻ Boya đang ẩn (quyển tạm ẩn ở Hôm nay, tên riêng khi chia tầng): tóm tắt boya_learning/tuvung đã không đếm
+        const BT = window.HocSRS && HocSRS.boya;
+        const BOYA_SKIP = BT ? BT.opts().skip : [];
         const dueOf = r => Math.max(0, (P[r.key].due || 0) - (r.key === "hsk_lotrinh" ? HSK_HIDDEN : 0));
-        const totalDue = REVIEW.reduce((a, r) => a + dueOf(r), 0);
-        document.getElementById("review-total").textContent = fmt(totalDue) + " từ";
-        document.getElementById("review-note").textContent = !REVIEW.length
-            ? "Chưa có từ nào trong lịch ôn. Hãy học bài đầu tiên của chặng hiện tại."
-            : totalDue ? "Ôn các từ đến hạn trước khi học bài mới." : "Đã ôn hết từ đến hạn hôm nay. Tuyệt vời!";
-        document.getElementById("review-list").innerHTML = REVIEW.map(r => {
-            const d = dueOf(r);
-            const hid = r.key === "hsk_lotrinh" && HSK_HIDDEN ? ` <small class="muted">(tạm ẩn ${fmt(HSK_HIDDEN)} thẻ HSK ${SKIP_LV.join(", ")})</small>` : "";
-            return `<li><a href="${r.url}"><span>${r.name}${hid}</span><span class="due-badge ${d ? "" : "zero"}">${d ? fmt(d) : "✓"}</span></a></li>`;
+        const prog = (done, total) => `${fmt(done)}/${fmt(total)} bài`;
+        const pctTxt = g => g.done ? `${g.pct}%` : "Chưa học";
+
+        // ----- Hai thẻ lộ trình: cùng khuôn; chân thẻ = số thẻ đến hạn của lộ trình (+ thẻ đang tạm ẩn) và lối vào kiểm tra xếp lớp
+        const started = Object.values(P).some(Boolean);
+        document.getElementById("hero-eyebrow").textContent = (started ? "Tiếp tục học" : "Bắt đầu từ đây") + " · hai lộ trình song song";
+        const ROAD_SRC = { boya: ["boya_learning", "tuvung"], hsk: ["hsk_lotrinh"] };
+        function dueLine(r) {
+            const keys = ROAD_SRC[r.key].filter(k => P[k]);
+            if (!keys.length) return "";
+            const d = keys.reduce((a, k) => a + dueOf({ key: k }), 0);
+            const hid = r.key === "hsk" ? (HSK_HIDDEN ? `tạm ẩn ${fmt(HSK_HIDDEN)} thẻ HSK ${SKIP_LV.join(", ")}` : "")
+                : (BOYA_SKIP.length ? `tạm ẩn ${BOYA_SKIP.map(b => (BT.BOOKS.find(x => x[0] === b) || [b, b])[1]).join(", ")}` : "");
+            return `<a href="hom_nay/hom_nay.html">${d ? `🔁 <b>${fmt(d)}</b> thẻ đến hạn · ôn ở Buổi học hôm nay` : "✓ Đã ôn hết thẻ đến hạn"}</a>`
+                + (hid ? `<a href="hom_nay/hom_nay.html#${r.key === "hsk" ? "skip-box" : "skip-book-box"}">⏸ ${esc(hid)}</a>` : "");
+        }
+        document.getElementById("hero-tracks").innerHTML = roads.map(r => {
+            const g = r.cur.gs.find(x => x.done < x.total);
+            const n = g ? nextFor(g) : null;
+            const foot = dueLine(r) + (r.key === "hsk" && r.curIdx === 0
+                ? `<span>Đã có nền tảng? <a class="ht-place" href="hsk_lotrinh/hsk_lotrinh.html?placement=1">🎯 Kiểm tra xếp lớp</a> (15–20 phút) để bỏ qua bài đã biết.</span>` : "")
+                || (r.key === "boya" ? `<span>Mỗi bài: từ vựng → bài khóa có audio → ngữ pháp → kiểm tra (đạt 80% là qua bài).</span>` : "");
+            return `<div class="card hero-track" style="--c:${(g || r.cur.gs[0]).color}">
+                <div class="ht-head"><span class="eyebrow">${r.ic} ${esc(r.name)}</span><span class="ht-stage">Chặng ${r.cur.n}/${r.stages.length}</span></div>
+                <h2>${esc(r.cur.title)} <small>${esc(r.cur.sub)}</small></h2>
+                <div class="stage-progress"><div class="bar"><i style="width:${r.cur.pct}%"></i></div><span class="ht-count">${prog(r.cur.done, r.cur.total)}</span></div>
+                ${n ? `<a class="btn btn-track" href="${esc(n.url)}"><span>▶ ${esc(n.label)}</span>${g.done ? `<small>${g.pct}%</small>` : ""}</a>`
+                    : `<span class="muted">🎉 Đã xong lộ trình ${esc(r.name)}!</span>`}
+                ${foot ? `<div class="ht-foot">${foot}</div>` : ""}
+            </div>`;
         }).join("");
 
         // ----- Buổi học hôm nay: đếm nhanh thẻ đến hạn ở mọi nguồn SRS (không gộp trùng) + Câu của tôi + trạng thái 3 bước
@@ -324,56 +339,70 @@
             const my = (read("hoc_mywords_v1") || {}).words || {};
             const skipLv = ((hn.settings || {}).skipLv) || [];
             const hsDue = m => { let n = 0; for (const id in (m || {})) { const c = m[id]; if (c && c.due <= now && skipLv.indexOf(parseInt(id, 10)) < 0) n++; } return n; };
-            let due = hsDue(hs.srs) + countDue(bl.srs) + countDue(read("boya_tv_srs")) + countDue(read("hsk_wl_srs_v3"));
+            const bo = BT ? BT.opts() : null;
+            const boDue = m => { let n = 0; for (const id in (m || {})) { const c = m[id]; if (c && c.due <= now && !(BT && BT.hidden(id, bo))) n++; } return n; };
+            let due = hsDue(hs.srs) + boDue(bl.srs) + boDue(read("boya_tv_srs")) + countDue(read("hsk_wl_srs_v3"));
             for (const k in my) if (my[k] && my[k].card && my[k].card.due <= now) due++;
             const sents = (read("hoc_sentences_v1") || {}).items || {};
             for (const k in sents) if (sents[k] && sents[k].card && sents[k].card.due <= now) due++;
             if ((hn.settings || {}).npReview !== false) due += Math.min(4, countDue((read("ngu_phap_v1") || {}).pts));    // hom_nay hỏi tối đa 4 điểm ngữ pháp HSK đến hạn
+            const anyCards = [hs.srs, bl.srs, read("boya_tv_srs"), read("hsk_wl_srs_v3"), my].some(m => m && Object.keys(m).length);
             const steps = ((hn.days || {})[dk] || {}).steps || {};
+            const lim = +((hn.settings || {}).limit) || 0;
+            const revN = lim ? Math.min(due, lim) : due;      // mỗi phiên ôn ở Hôm nay hỏi tối đa settings.limit thẻ
             const day = (o) => (o || {})[dk] || {};
             const newN = (day(hs.days).n || 0) + (day(bl.days).n || 0) + (day(bl.days).c || 0) + (day(tvd).n || 0) + (wp.daily && wp.daily.d === dk ? wp.daily.n || 0 : 0);
             const st = [
-                ["Ôn tập", !due || !!steps.review],
-                ["Học bài mới", newN > 0 || !!steps.learn],
+                [due ? `Ôn ${fmt(due)} thẻ` : "Ôn tập", !due || !!steps.review, Math.max(1, Math.round(revN * 10 / 60))],     // ~10 giây/thẻ
+                ["Học bài mới", newN > 0 || !!steps.learn, 15],
                 (function () {      // số câu ngữ pháp làm hôm nay (ngu_phap_v1.days) so với mục tiêu hom_nay_v1.settings.npGoal (mặc định 8)
                     if ((hn.settings || {}).npStep === false) return null;
                     const goal = Math.max(1, +((hn.settings || {}).npGoal) || 8);
                     const n = (((read("ngu_phap_v1") || {}).days || {})[dk] || {}).n || 0;
-                    return [`Ngữ pháp ${n}/${goal} câu`, n >= goal];
+                    return [`Ngữ pháp ${n}/${goal} câu`, n >= goal, Math.ceil((goal - n) * 0.75)];
                 })(),
                 (function () {      // số bài đọc xong hôm nay ở doc_them so với mục tiêu (hom_nay_v1.settings.readGoal, mặc định 3)
                     const goal = Math.max(1, +((hn.settings || {}).readGoal) || 3);
                     const t0 = new Date(d0.getFullYear(), d0.getMonth(), d0.getDate()).getTime();
                     const rd = (read("doc_them_v1") || {}).read || {};
                     const n = Object.keys(rd).filter(id => { const r = rd[id] || {}; return (Array.isArray(r.rr) && r.rr.some(x => +x >= t0)) || (r.done && (r.at || 0) >= t0); }).length;
-                    return [`Đọc ${n}/${goal} bài`, n >= goal];
+                    return [`Đọc ${n}/${goal} bài`, n >= goal, (goal - n) * 6];
                 })(),
             ].filter(Boolean);
-            document.getElementById("tb-due").textContent = fmt(due);
-            document.getElementById("tb-steps").innerHTML = st.map((x, i) => `<span class="tb-step ${x[1] ? "ok" : ""}">${x[1] ? "✓" : i + 1} ${x[0]}</span>`).join("");
+            // Bên phải: số thẻ cần ôn; ôn xong thì ✓; chưa có thẻ nào (người mới) thì ẩn
+            document.getElementById("tb-due").textContent = due ? fmt(due) : "✓";
+            document.getElementById("tb-due-lbl").textContent = due ? "thẻ cần ôn" : "đã ôn xong";
+            document.getElementById("tb-due-box").hidden = !due && !anyCards;
+            document.getElementById("tb-steps").innerHTML = st.map((x, i) => `<span class="tb-step ${x[1] ? "ok" : ""}">${x[1] ? "✓" : i + 1} ${x[0]}${x[1] ? "" : ` · ~${x[2]}′`}</span>`).join("");
+            const left = st.reduce((a, x) => a + (x[1] ? 0 : x[2]), 0);
+            document.getElementById("tb-time").textContent = left ? `· còn khoảng ${left} phút` : "· xong hết rồi 🎉";
         })();
 
-        // ----- Lộ trình
-        document.getElementById("stages").innerHTML = stages.map((s, i) => {
-            const state = s.complete ? "done" : i === curIdx ? "current" : "";
-            return `<div class="stage ${state}">
-                <div class="stage-num">${s.complete ? "✓" : s.n}</div>
-                <div class="card">
-                    <div class="stage-head">
-                        <div><h3>Chặng ${s.n} · ${esc(s.title)} <small>${esc(s.sub)}</small></h3><p class="muted">${esc(s.desc)}</p></div>
-                        ${state === "current" ? `<span class="tag tag-current">Đang học · ${s.pct}%</span>` : state === "done" ? `<span class="tag tag-done">Hoàn thành</span>` : s.pct ? `<span class="tag tag-current">${s.pct}%</span>` : ""}
+        // ----- Lộ trình: mỗi chặng một dòng (<details>), mở ra thấy mô tả + từng quyển / cấp
+        roads.forEach(r => {
+            document.getElementById("stages-" + r.key).innerHTML = r.stages.map((s, i) => {
+                const state = s.complete ? "done" : i === r.curIdx ? "current" : "";
+                const label = state === "done" ? "✓ Hoàn thành" : state === "current" ? (s.done ? `Đang học · ${s.pct}%` : "Đang học") : s.done ? `${s.pct}%` : "Chưa học";
+                return `<details class="stage ${state}">
+                    <summary>
+                        <span class="stage-num">${s.complete ? "✓" : s.n}</span>
+                        <span><span class="st-title">Chặng ${s.n} · ${esc(s.title)}<small>${esc(s.sub)}</small></span>
+                            <span class="st-line"><span class="bar"><i style="width:${s.pct}%"></i></span><span class="st-meta">${prog(s.done, s.total)}</span><span class="st-meta st-state">${label}</span></span></span>
+                        <span class="st-chev">▾</span>
+                    </summary>
+                    <div class="st-body">
+                        <p class="muted">${esc(s.desc)}</p>
+                        <div class="tracks">${s.gs.map(g => `
+                            <a class="track" href="${g.url}" style="--c:${g.color}">
+                                <div class="track-top"><span class="track-name">${esc(g.label)}</span><span class="track-meta">${pctTxt(g)}</span></div>
+                                <div class="bar"><i style="width:${g.pct}%"></i></div>
+                                <span class="track-meta">${g.done}/${g.total} bài${g.words ? ` · ${fmt(g.words)} từ` : ""}</span>
+                            </a>`).join("")}
+                        </div>
                     </div>
-                    <div class="tracks">${s.gs.map(g => `
-                        <a class="track" href="${g.url}" style="--c:${g.color}">
-                            <div class="track-top"><span class="track-kind">${g.isHsk ? "Từ vựng" : "Giáo trình Boya"}</span><span class="track-meta">${g.pct}%</span></div>
-                            <span class="track-name">${esc(g.label)}</span>
-                            <div class="bar"><i style="width:${g.pct}%"></i></div>
-                            <span class="track-meta">${g.done}/${g.total} bài${g.words ? ` · ${fmt(g.words)} từ` : ""}</span>
-                        </a>`).join("")}
-                    </div>
-                </div>
-            </div>`;
-        }).join("");
+                </details>`;
+            }).join("");
+        });
 
         // ----- Công cụ bổ trợ
         const TOOLS = [
