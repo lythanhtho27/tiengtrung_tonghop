@@ -58,6 +58,8 @@
                         <p class="muted" id="review-note">Đang đọc lịch ôn…</p>
                         <div class="src-chips" id="review-src"></div>
                         <p class="step-hint" id="review-hide" hidden></p>
+                        <p class="step-hint" id="review-young" hidden></p>
+                        <div class="lesson-list" id="fresh-list" hidden></div>
                         <div class="step-actions">
                             <button class="btn btn-primary btn-lg" id="btn-review">▶ Bắt đầu ôn</button>
                         </div>
@@ -72,7 +74,6 @@
                         </div>
                         <p class="muted" id="learn-note"></p>
                         <div class="lesson-list" id="learn-list"></div>
-                        <div class="lesson-list" id="fresh-list" hidden></div>
                     </div>
                 </li>
                 <li class="step" id="step-gram">
@@ -149,6 +150,7 @@
                         </label>
                         <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
                         <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
+                        <label class="check"><input type="checkbox" id="opt-auto-next"> ⏩ Trả lời đúng và nhanh thì tự sang thẻ sau (1,5 giây, chạm thẻ để dừng)</label>
                         <label class="check"><input type="checkbox" id="opt-story"> Câu ví dụ từ truyện</label>
                         <label class="check"><input type="checkbox" id="opt-grammar"> 📐 Kèm ngữ pháp Boya</label>
                         <label class="check"><input type="checkbox" id="opt-np-review"> 📐 Kèm câu ngữ pháp HSK đến hạn</label>
@@ -247,21 +249,22 @@
                 </div>
                 <div class="fc-front" id="fc-front"></div>
                 <div class="fc-back" id="fc-back" hidden>
-                    <div class="fc-res" id="fc-res" hidden></div>
                     <div class="fc-py" id="fc-py"></div>
                     <div class="fc-hv" id="fc-hv"></div>
                     <div class="fc-vi" id="fc-vi"></div>
                     <div class="fc-twins" id="fc-twins" hidden></div>
                     <div class="fc-confuse" id="fc-confuse" hidden></div>
                     <div class="fc-extra" id="fc-extra"></div>
-                    <div class="fc-vis" id="fc-vis"></div>
-                    <div class="zz-tip">👆 Chạm chữ để xem họ chữ</div>
-                    <div class="note-box" id="fc-note"></div>
+                    <div class="fc-tools">
+                        <div class="fc-vis" id="fc-vis"></div>
+                        <div class="note-box" id="fc-note"></div>
+                    </div>
                     <div class="fc-ex" id="fc-ex"></div>
                 </div>
                 <div class="fc-hint" id="fc-hint">Chạm vào thẻ hoặc nhấn <kbd>Space</kbd> để lật</div>
             </div>
             <div class="rate-bar" id="rate-bar">
+                <div class="fc-res" id="fc-res" hidden></div>
                 <button class="btn btn-primary btn-lg flip-btn" id="btn-flip">Lật thẻ <kbd>Space</kbd></button>
                 <div class="rate-row" id="rate-row" hidden>
                     <button class="rate r1" data-rate="1"><b>Quên</b><small id="iv-1"></small><kbd>1</kbd></button>

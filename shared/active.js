@@ -624,11 +624,17 @@ html.ha-lock{overflow:hidden}
         });
         return out;
     }
+    // opts.extra = [{id, hz, py, vi, ex, exvi}] từ mới do trang gọi tự quản (vd từ HSK của hsk_lotrinh, id không trùng khóa ở đây);
+    // xong lượt thì gọi opts.onExtra([{id, ok}]) để trang tự ghi lịch.
     function startFresh(opts) {
-        const keys = shuffle(freshInfo().ready).slice(0, 30);
-        if (!keys.length) return false;
-        const fr = load().fresh, words = keys.map(k => Object.assign({}, fr[k].w, { id: k }));
-        openShell(Object.assign({ title: `🌱 Nhớ lại từ mới · ${words.length} từ` }, opts || {}, { words, kind: "" }));
+        opts = opts || {};
+        const extra = (opts.extra || []).slice(0, 30);
+        const keys = shuffle(freshInfo().ready).slice(0, Math.max(0, 30 - extra.length));
+        if (!keys.length && !extra.length) return false;
+        const fr = load().fresh, own = keys.map(k => Object.assign({}, fr[k].w, { id: k }));
+        const words = shuffle(own.concat(extra.map(w => Object.assign({}, w))));
+        const shellOpts = Object.assign({}, opts); delete shellOpts.extra; delete shellOpts.onExtra;
+        openShell(Object.assign({ title: `🌱 Nhớ lại từ mới · ${words.length} từ` }, shellOpts, { words, kind: "" }));
         A.dirty = true;
         runRecall({
             words, tag: "Nhớ lại từ học hôm nay", progress: n => prog(n / words.length, `${Math.min(n + 1, words.length)}/${words.length}`),
@@ -637,7 +643,11 @@ html.ha-lock{overflow:hidden}
                 keys.forEach(k => { const f = o.fresh[k], c = cardOf(k); if (f && c) o.fresh[k] = Object.assign({}, f, { s: step(f, c) === 0 && now < evening(f) ? 1 : 2, u: now }); });
                 writeJSON(KEY, o);
                 const wrong = words.filter(w => !res.get(w.id)), ok = words.length - wrong.length;
-                wrong.forEach(w => failCard(w.id));
+                const ownSet = new Set(keys);
+                wrong.forEach(w => { if (ownSet.has(w.id)) failCard(w.id); });
+                if (extra.length && typeof opts.onExtra === "function") {
+                    try { opts.onExtra(extra.map(w => ({ id: w.id, ok: !!res.get(w.id) }))); } catch (e) { console.error(e); }
+                }
                 A.dirty = false;
                 prog(1, "✓ Xong");
                 html(`<div class="ha-card ha-c"><h2 style="margin:0 0 6px">Xong lượt nhớ lại!</h2><div class="ha-score">${Math.round(ok / words.length * 100)}%</div>

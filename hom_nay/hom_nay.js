@@ -65,7 +65,7 @@
     function writeJSON(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { console.warn("Không lưu được " + k, e); return false; } }
     // Bỏ chú thích trong ngoặc: "（杯）子" -> "杯子", "打（电话）" -> "打" (giống luyen_tap.js)
     function cleanHz(s) {
-        let t = String(s || "").replace(/[（(]([^）)]*)[）)](?=[一-鿿])/g, "$1");
+        let t = String(s || "").replace(/[※＊*]/g, "").replace(/[（(]([^）)]*)[）)](?=[一-鿿])/g, "$1");     // ※ / * = ký hiệu chú thích của sách Boya
         t = t.replace(/\s*[（(][^）)]*[）)]\s*/g, "");
         return t.replace(/\s+/g, "").trim() || String(s || "");
     }
@@ -402,7 +402,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -500,6 +500,19 @@
         });
         return out;
     }
+    // Từ non: khoảng ôn của nhóm < 7 ngày (mới học / vừa quên) — ba lần ôn đầu là lúc dễ quên nhất, nên được ưu tiên khi phải cắt bớt thẻ
+    const YOUNG_IV = 7, YOUNG_SHARE = 0.6;
+    function groupIv(g) { return Math.max.apply(null, g.cards.map(c => (c.card && c.card.iv) || 0)); }
+    function isYoung(g) { return groupIv(g) < YOUNG_IV; }
+    // Chọn n nhóm từ danh sách đã sắp: giữ ít nhất 60% chỗ cho từ non (nhiều hơn nếu thiếu thẻ cũ), giữ nguyên thứ tự
+    function pickWithYoung(list, n) {
+        if (list.length <= n) return { groups: list, youngLeft: 0, oldLeft: 0 };
+        const young = list.filter(isYoung), old = list.filter(g => !isYoung(g));
+        const ny = Math.min(young.length, Math.max(Math.round(n * YOUNG_SHARE), n - old.length));
+        const no = Math.min(old.length, n - ny);
+        const keep = new Set(young.slice(0, ny).concat(old.slice(0, no)));
+        return { groups: list.filter(g => keep.has(g)), youngLeft: young.length - ny, oldLeft: old.length - no, young: young.length };
+    }
     // Số lần quên của một thẻ: lapses (SM-2) hoặc wrong (sổ lỗi boya_tv), lấy giá trị lớn hơn vì một lần sai tăng cả hai
     function forgotCount(c) { return Math.max((c && c.lapses) || 0, (c && c.wrong) || 0); }
     function collectDue(now) {
@@ -592,8 +605,15 @@
         return out;
     }
     // Mỗi lần ôn một câu khác: xoay theo số lần ôn + ngày. Từ còn mới thì giữ câu ví dụ gốc cho dễ.
+    // Từ non đã ôn ≥ 1 lần (lần ôn thứ 2–3): ưu tiên câu truyện NGẮN chứa từ (gặp lại từ trong ngữ cảnh), xoay trong 3 câu ngắn nhất
     function pickExample(g) {
         const base = exampleFor(g), reps = Math.max.apply(null, g.cards.map(c => (c.card && c.card.reps) || 0));
+        if (reps >= 1 && isYoung(g)) {
+            const st = storySents(g.hz);
+            const c = st.read.concat(st.other).filter(x => hanOnly(x.zh).length <= 30)
+                .sort((a, b) => hanOnly(a.zh).length - hanOnly(b.zh).length).slice(0, 3);
+            return c.length ? c[(reps + Math.floor(startOfDay() / DAY)) % c.length] : base;
+        }
         if (reps <= 1) return base;
         const st = storySents(g.hz);
         const pool = st.read.length ? (st.read.length < 3 && base ? st.read.concat([base]) : st.read) : (base ? [base] : []).concat(st.other);
@@ -642,7 +662,16 @@
             if (S.settings.answer !== "type" && !off.has("tf") && Math.random() < 0.4 && prepChoice(it, "tf")) return "tf";
             return "pick";
         }
-        if (iv < 3 || reps <= 1 || it.again) return "pick";
+        if (it.again) return "pick";
+        if (iv < 3 || reps <= 1) {
+            // Từ mới đã nhớ ở lần ôn trước (iv ≥ 1, không phải từ cứng đầu): chọn chữ theo nghĩa / nghe chọn từ thay vì chỉ chọn nghĩa
+            const step2 = reps >= 1 && iv >= 1 && g.forgot < HARD_MIN && S.settings.answer !== "type";
+            if (!step2) return "pick";
+            const off = new Set(S.settings.qtOff || []);
+            const bag = shuffled(["mchz", "mchz", listen ? "lchz" : ""].filter(q => q && !off.has(q)));
+            for (const q of bag) if (prepChoice(it, q)) return q;
+            return "pick";
+        }
         if (S.settings.answer === "type") {
             if (iv < 14) return listen && x < 0.25 ? "ltype" : "type";
             if (x < 0.2) return "pick";
@@ -786,7 +815,7 @@
         return null;
     }
     // Mặt sau: so sánh với các từ cùng nghĩa
-    function twinBackHTML(g) {
+    function twinBackHTML(g, open) {
         const tw = twinsShown(g, 3);
         if (!tw.length) return "";
         const row = (o, me) => {
@@ -795,7 +824,8 @@
                 ${det ? `<div class="tw-m">${esc(det)}</div>` : ""}
                 ${ex ? `<div class="tw-ex"><button class="say" type="button" data-say="${esc(ex.zh)}" title="Nghe câu">🔊</button>${esc(ex.zh).split(esc(o.hz)).join(`<mark>${esc(o.hz)}</mark>`)}${ex.vi ? `<small>${esc(ex.vi)}</small>` : ""}</div>` : ""}</li>`;
         };
-        return `<div class="tw-head">👯 Cùng nghĩa “${esc(normMean(g.vi))}” — phân biệt:</div><ul>${row({ hz: hzOnly(g.hz), py: g.py }, true)}${tw.map(o => row(o)).join("")}</ul>`;
+        return `<details class="fold"${open ? " open" : ""}><summary class="tw-head">👯 Cùng nghĩa: <b>${tw.map(o => esc(o.hz)).join(" · ")}</b><span class="fold-more"> — phân biệt</span></summary>
+            <div class="fold-body"><div class="tw-sub">Cùng nghĩa “${esc(normMean(g.vi))}”:</div><ul>${row({ hz: hzOnly(g.hz), py: g.py }, true)}${tw.map(o => row(o)).join("")}</ul></div></details>`;
     }
 
     // how = "hz": giống mặt chữ / nghĩa gần (chọn chữ, điền câu, ghép chữ) · "py": âm đọc gần (nghe chọn từ)
@@ -1042,7 +1072,7 @@
         if (tw) { twinRetry(it, tw, typed); return; }
         if (!ok && typed && window.HocSRS) {
             const whz = hzOnly(typed), thz = hzOnly(it.g.hz);
-            if (whz && whz !== thz) HocSRS.recordConfusion(thz, whz);
+            if (whz && whz !== thz && isRealWord(whz)) HocSRS.recordConfusion(thz, whz);
         }
         const ms = performance.now() - s.t0, slow = ms > (Q_SLOW[it.q] || 25000);
         it.res = { ok, typed: typed || "", sugg: !ok ? 1 : slow || it.hint ? 2 : 3, why: ok && it.hint ? "có gợi ý" : ok && slow ? "hơi lâu" : "" };
@@ -1076,7 +1106,22 @@
         box.innerHTML = (r.ok ? `✓ Đúng${r.why ? " (" + r.why + ")" : ""}` : r.typed ? `✗ ${r.typed === "hết giờ" ? "Hết giờ" : `Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b>${esc(r.typed)}</b>`}` : "Chưa nhớ")
             + (it.q === "tf" ? `<small>Câu hỏi: ${esc(it.g.hz)} = ${esc(it.tfShow)} → ${it.tfTrue ? "Đúng" : "Sai"}</small>` : "")
             + (!r.ok && r.typed && TYPED_Q.has(it.q) ? ` <button class="btn btn-sm" type="button" data-accept>Từ tôi gõ cũng đúng nghĩa</button>` : "")
-            + `<small>Gợi ý chấm: <b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r.sugg]}</b><span class="kb-only"> · nhấn Enter để nhận</span></small>`;
+            + `<small>Gợi ý: <b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r.sugg]}</b><span class="kb-only"> · Enter để nhận</span></small>`;
+    }
+    // Tự sang thẻ sau khi trả lời đúng và nhanh (settings.autoNext, mặc định tắt)
+    let autoT = 0;
+    function cancelAuto() {
+        if (autoT) { clearTimeout(autoT); autoT = 0; }
+        const b = $("fc-res"); b.classList.remove("auto");
+        const bar = b.querySelector(".auto-bar"); if (bar) bar.remove();
+    }
+    function startAuto(it) {
+        cancelAuto();
+        if (!S.settings.autoNext || !it.res || !it.res.ok || it.res.sugg < 3) return;
+        const s = session, box = $("fc-res");
+        box.classList.add("auto");
+        box.insertAdjacentHTML("beforeend", `<i class="auto-bar"></i><small class="auto-tip">Tự sang thẻ sau · chạm thẻ để dừng</small>`);
+        autoT = setTimeout(() => { autoT = 0; if (session === s && s.flipped && s.queue[0] === it) rate(it.res.sugg); }, 1500);
     }
 
     // ====================================================================== Phát âm
@@ -1253,9 +1298,35 @@
             let ns = Math.min(sAll.length, Math.max(sAll.length ? 1 : 0, Math.round(avail * 0.3)));
             let nw = Math.min(all.length, avail - ns);
             ns = Math.min(sAll.length, avail - nw);
-            groups = all.slice(0, nw); sents = sAll.slice(0, ns);
+            groups = pickWithYoung(all, nw).groups; sents = sAll.slice(0, ns);
         }
         newSession(groups, false, all.length + sAll.length + gAll.length - groups.length - sents.length - grams.length, sents, grams);
+    }
+    // Ôn nốt từ non còn đến hạn, gom theo bài (từ cùng bài gợi nhớ cho nhau)
+    function lessonKey(g) {
+        const c = g.cards[0], id = String(c.id);
+        if (c.src === "boya" || c.src === "tv") return "a:" + id.replace(/_\d+$/, "");
+        if (c.src === "wl") { const m = /^(L\d+)-(\d+)/.exec(id); return m ? "b:" + m[1] + "-" + String(Math.floor((+m[2] - 1) / 20)).padStart(4, "0") : "b:" + id; }
+        if (c.src === "hsk") { return "c:" + id.split("-")[0] + ":" + String(HSK_ORDER().get(id) != null ? Math.floor(HSK_ORDER().get(id) / 10) : 0).padStart(4, "0"); }
+        return "d:" + dayKey((c.card && c.card.first) || (c.card && c.card.added) || 0);
+    }
+    let HSK_ORD = null;
+    function HSK_ORDER() {        // thứ tự từ trong cấp HSK (theo LT_DATA) để gom ~10 từ/bài
+        if (HSK_ORD) return HSK_ORD;
+        HSK_ORD = new Map(); const cnt = {};
+        Object.keys(LT.words || {}).forEach(id => { const m = /^([1-6])-/.exec(id); if (m) { cnt[m[1]] = (cnt[m[1]] || 0); HSK_ORD.set(id, cnt[m[1]]++); } });
+        return HSK_ORD;
+    }
+    function youngLeftGroups() { return collectDue().filter(isYoung); }
+    function startYoung() {
+        let groups = youngLeftGroups();
+        if (!groups.length) { toast("Không còn từ non nào đến hạn."); renderHome(); return; }
+        const keyed = groups.map((g, i) => ({ g, k: lessonKey(g), i }));
+        keyed.sort((a, b) => (a.k < b.k ? -1 : a.k > b.k ? 1 : a.i - b.i));
+        groups = keyed.map(x => x.g);
+        const lim = +S.settings.limit || 0;
+        const take = lim ? groups.slice(0, lim) : groups;
+        newSession(take, false, groups.length - take.length, [], []);
     }
     // Luyện riêng từ cứng đầu: bất kể hạn, không ghi vào lịch SRS
     function startPractice() {
@@ -1337,6 +1408,7 @@
         if (!s.queue.length) { finishReview(); return; }
         const it = s.queue[0], g = it.g;
         s.flipped = false;
+        cancelAuto();
         $("prog-bar").style.width = (s.done / s.total * 100) + "%";
         $("prog-text").textContent = Math.min(s.done + 1, s.total) + "/" + s.total;
         showActiveRes(null);
@@ -1399,20 +1471,32 @@
         box.hidden = false;
     }
     function uniqSrc(g) { return Array.from(new Set(g.cards.map(c => c.src))); }
-    function confuseBackHTML(g) {
+    // Từ có thật (có trong từ điển / kho từ): chữ ghép nhầm ở dạng "ghép chữ" (vd 从到) không tính là nhầm từ
+    function isRealWord(hz) {
+        hz = hzOnly(hz);
+        if (!hz) return false;
+        if (DICT.w && DICT.w[hz]) return true;
+        return wordPool().some(o => o.hz === hz);
+    }
+    function confuseBackHTML(g, wrongHz) {
         if (!window.HocSRS) return "";
         const thz = hzOnly(g.hz);
-        const list = HocSRS.getConfused(thz, 1);
+        const list = HocSRS.getConfused(thz, 1).filter(x => isRealWord(x.hz));
         if (!list.length) return "";
-        const top = list[0];
+        const hit = wrongHz ? list.find(x => x.hz === wrongHz) : null, top = hit || list[0], open = !!hit;     // vừa chọn nhầm sang từ này → mở sẵn, đặt nó lên trước
         const di = dictInfo(top.hz);
         const col = (hz, py, hv, vi, me) => `<div class="cf-col${me ? " me" : ""}">
             <div><span class="cf-hz">${zizuHTML(hz)}</span><span class="cf-py">${esc(py || "")}</span></div>
             ${hv ? `<div class="cf-hv">${esc(hv.toUpperCase())}</div>` : ""}
-            ${vi ? `<div class="cf-vi">${esc(meaningOnly(vi) || vi)}</div>` : ""}
+            ${vi ? `<div class="cf-vi">${viHTML(meaningOnly(vi) || vi)}</div>` : ""}
         </div>`;
-        return `<div class="cf-head">🔀 Bạn từng nhầm ${top.n > 1 ? top.n + " lần " : ""}với “${esc(top.hz)}” — đặt cạnh để phân biệt:</div>
-            <div class="cf-grid">${col(thz, g.py, g.hv, g.vi, true)}${col(top.hz, di.py, di.hv, di.vi, false)}</div>`;
+        return `<details class="fold"${open ? " open" : ""}><summary class="cf-head">🔀 Từng nhầm ${top.n > 1 ? top.n + " lần " : ""}với <b>${esc(top.hz)}</b><span class="fold-more"> — đặt cạnh để phân biệt</span></summary>
+            <div class="fold-body cf-grid">${col(thz, g.py, g.hv, g.vi, true)}${col(top.hz, di.py, di.hv, di.vi, false)}</div></details>`;
+    }
+    // Nghĩa bắt đầu bằng "…" (vd "…đến nay" của 以来): làm mờ phần "…" để đọc tự nhiên hơn
+    function viHTML(vi) {
+        const m = /^\s*(…+|\.{2,})\s*/.exec(vi || "");
+        return m ? `<span class="vi-gap">(…)</span> ${esc(vi.slice(m[0].length))}` : esc(vi || "");
     }
     function flip() {
         const s = session;
@@ -1424,15 +1508,16 @@
         if (it.gram) { flipGram(it); showActiveRes(it); return; }
         if (it.np) { flipNp(it); showActiveRes(it); return; }
         $("fc-front").className = "fc-front m-back";
-        $("fc-front").innerHTML = `<div class="fc-hz">${zizuHTML(g.hz)}</div>
+        $("fc-front").innerHTML = `<div class="fc-hz" title="Chạm chữ để xem họ chữ">${zizuHTML(g.hz)}</div>
             <button class="say" id="fc-say" type="button" title="Nghe phát âm" aria-label="Nghe phát âm">🔊</button>`;
         $("fc-py").textContent = g.py || "";
         $("fc-hv").textContent = g.hv ? g.hv.toUpperCase() : "";
-        $("fc-vi").textContent = g.vi || "";
-        const twb = twinBackHTML(g);
+        $("fc-vi").innerHTML = viHTML(g.vi);
+        const res = it.res, wrong = !!res && !res.ok;
+        const twb = twinBackHTML(g, wrong || !!(it.twinTried && it.twinTried.length));
         $("fc-twins").innerHTML = twb;
         $("fc-twins").hidden = !twb;
-        const cfb = confuseBackHTML(g);
+        const cfb = confuseBackHTML(g, res && !res.ok && res.typed ? hzOnly(res.typed) : "");
         $("fc-confuse").innerHTML = cfb;
         $("fc-confuse").hidden = !cfb;
         $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz) : "";
@@ -1455,6 +1540,7 @@
         $("fcard").classList.add("flipped");
         $("btn-flip").hidden = true;
         $("rate-row").hidden = false;
+        startAuto(it);
         // khoảng ôn kế tiếp: theo thẻ chính (nguồn đầu tiên) của nhóm
         const main = g.cards[0];
         const sched = SOURCES[main.src].schedule;
@@ -1481,6 +1567,7 @@
         return null;
     }
     function rate(r) {
+        cancelAuto();
         const s = session;
         if (!s || !s.flipped || !s.queue.length) return;
         const it = s.queue.shift();
@@ -1494,6 +1581,9 @@
             renderCard();
             return;
         }
+        // Lần ôn đầu tiên của từ mới (chưa quên lần nào, chưa ôn quá 1 lần, không chạm tới trong hôm nay): đo tỉ lệ nhớ từ mới
+        const sod0 = startOfDay();
+        const firstRev = !it.again && it.g.cards.some(c => c.card && !c.card.lapses && (c.card.reps || 0) <= 1 && (c.card.iv || 0) <= 1 && (c.card.last || c.card.first || 0) < sod0);
         // chỉ đo tốc độ ở lần hỏi đầu (giống hsk_lotrinh) và chỉ khi mặt trước là chữ Hán
         const ms = it.again || it.mode !== "hz" ? null : s.ms;
         const touched = new Set();
@@ -1510,6 +1600,7 @@
         const d = today();
         d.r = (d.r || 0) + 1;
         if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
+        if (firstRev) { d.f1 = (d.f1 || 0) + 1; if (r >= 2) d.f1ok = (d.f1ok || 0) + 1; }      // lần ôn đầu của từ mới: Khó trở lên = còn nhớ
         if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
         save();
         renderCard();
@@ -1857,6 +1948,8 @@
         ].map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
         const st = stepState();
         const acts = [];
+        const yLeft = youngLeftGroups().length;
+        if (yLeft) acts.push(`<button class="btn btn-primary" id="res-young">🌱 Ôn nốt ${fmt(yLeft)} từ non (~${Math.max(1, Math.round(yLeft * 10 / 60))} phút)</button>`);
         if (remain.length) acts.push(`<button class="btn ${st.learn.done && st.read.done && (!st.gram.on || st.gram.done) ? "btn-primary" : ""}" id="res-more">🔁 Ôn tiếp (${fmt(remain.length)})</button>`);
         if (!st.learn.done && st.learn.items.length) {
             const n = st.learn.items[0];
@@ -1868,8 +1961,10 @@
             acts.unshift(`<a class="btn btn-primary" href="${esc(r0 ? r0.url : "../doc_them/doc_them.html")}">Bước ${st.gram.on ? 4 : 3} · 📖 ${esc(r0 ? r0.title : "Đọc 1 bài")}</a>`);
         }
         acts.push(`<button class="btn" id="res-home">Về buổi học hôm nay</button>`);
+        if (yLeft) for (let i = 0; i < acts.length; i++) if (acts[i].indexOf('id="res-young"') < 0) acts[i] = acts[i].replace("btn btn-primary", "btn");
         $("res-actions").innerHTML = acts.join("");
         if ($("res-more")) $("res-more").onclick = startReview;
+        if ($("res-young")) $("res-young").onclick = startYoung;
         $("res-home").onclick = () => { session = null; show("home"); };
         session = null;
         show("done");
@@ -2208,6 +2303,20 @@
             });
             if (bestRev) push("review", bestRev, { dueN: bestN });
         }
+        // (c2) bài chưa đọc chứa nhiều từ non nhất (học trong ~1 tuần qua): gặp lại từ mới trong truyện
+        {
+            const yset = new Set(gatherGroups(Infinity).filter(isYoung).map(g => hanOnly(g.hz)).filter(Boolean));
+            if (yset.size >= 3) {
+                let best = null, bestN = 2;
+                cands.forEach(d => {
+                    if (used.has(d.id) || pct(d) < 80) return;
+                    const uniq = new Set();
+                    String(d.w || "").split(/\s+/).forEach(t => { t = hanOnly(cleanHz(t)); if (yset.has(t)) uniq.add(t); });
+                    if (uniq.size > bestN) { bestN = uniq.size; best = d; }
+                });
+                if (best) push("young", best, { youngN: bestN });
+            }
+        }
         // (d) 1–2 bài chưa đọc "vừa sức" (bỏ chương giữa truyện: truyện nên đọc từ chương 1), ưu tiên cấp gần trình độ
         const room = Math.max(3, READ_MAX - 1 - out.length);      // chừa 1 chỗ cho bài "thử sức"
         const lv = learnerLevel();
@@ -2292,6 +2401,51 @@
         });
         return out;
     }
+    // Từ HSK (hsk_lotrinh) đến lượt nhớ lại trong ngày: danh sách id (cùng quy tắc freshInfo ở trên)
+    function hskFreshReady() {
+        const H = readJSON("hsk_lotrinh_v1", {}) || {}, F = H.fresh || {}, srs = H.srs || {}, now = Date.now(), out = [];
+        if (H.settings && H.settings.sameDay === false) return out;
+        const sod = startOfDay();
+        Object.keys(F).forEach(id => {
+            const f = F[id], c = srs[id];
+            if (!f || !c || f.at < sod || !LT.words[id]) return;
+            const st = f.s === 0 && c.last > f.at + 5 * 60000 ? 1 : f.s;
+            let t = 0;
+            if (st === 0) t = f.at + 10 * 60000;
+            else if (st === 1) { t = Math.max(sod + 19 * 3600000, f.at + 2 * 3600000); if (t >= sod + DAY) t = 0; }
+            if (t && t <= now && c.due > now) out.push(id);
+        });
+        return out;
+    }
+    // Ghi kết quả nhớ lại từ HSK về hsk_lotrinh_v1 (bản chép startFresh/softFail của hsk_lotrinh.js — sửa bên đó thì sửa cả ở đây)
+    function hskFreshDone(results) {
+        const H = readJSON("hsk_lotrinh_v1", null);
+        if (!H || !H.srs) return;
+        const now = Date.now(), sod = startOfDay();
+        H.fresh = H.fresh || {};
+        results.forEach(r => {
+            const id = r.id.replace(/^hsk:/, ""), f = H.fresh[id], c = H.srs[id];
+            if (!f || !c) return;
+            const st = f.s === 0 && c.last > f.at + 5 * 60000 ? 1 : f.s, eve = Math.max(sod + 19 * 3600000, f.at + 2 * 3600000);
+            H.fresh[id] = { at: f.at, s: st === 0 && now < eve ? 1 : 2, u: now };
+            if (!r.ok) {
+                if (dayKey(c.first) !== dayKey()) H.srs[id] = scheduleHsk(c, 1);
+                else Object.assign(c, { iv: 0, reps: 0, last: now, due: now + 10 * 60000 });
+            }
+        });
+        writeJSON("hsk_lotrinh_v1", H);
+        try { SOURCES.hsk.summary(); } catch (e) {}
+    }
+    function startFreshAll() {
+        const ids = hskFreshReady();
+        const extra = ids.map(id => {
+            const w = LT.words[id], hz = cleanHz(w[0]), s = sentIndex().get(id);
+            return { id: "hsk:" + id, hz, py: w[1] || "", hv: dictInfo(hz).hv || "", vi: meaningOnly(w[2]) || w[2] || "",
+                ex: s ? String(s[1] || "").replace(/\|/g, "") : "", exvi: s ? s[3] || "" : "" };
+        });
+        if (!window.HocActive || !HocActive.startFresh({ onClose: renderHome, extra, onExtra: hskFreshDone })) toast("Chưa có từ nào đến lượt nhớ lại");
+    }
+    let FRESH_N = 0;            // số từ đang chờ nhớ lại (nút "Tiếp tục" ưu tiên lượt này)
     function renderFresh() {
         const f = freshInfo(), el = $("fresh-list");
         // từ mới học chủ động ở Boya và Đọc thêm (shared/active.js): nhớ lại ngay tại trang này
@@ -2300,13 +2454,25 @@
         if (el.hidden) return;
         if (!f.ready && (a.waiting || f.waiting)) { f.next = f.next && a.next ? Math.min(f.next, a.next) : f.next || a.next; f.waiting += a.waiting; }
         const d = new Date(f.next), at = d.getHours() + ":" + String(d.getMinutes()).padStart(2, "0");
-        el.innerHTML = f.ready
-            ? `<a class="lesson" href="../hsk_lotrinh/hsk_lotrinh.html?fresh=1"><span><b>🌱 Nhớ lại ${fmt(f.ready)} từ mới hôm nay</b><small>Tự nhớ ra từ vừa học để chống quên · khoảng ${Math.max(1, Math.round(f.ready / 4))} phút</small></span><span class="go">Nhớ lại ▶</span></a>`
-            : f.waiting && !a.ready.length ? `<p class="muted">🌱 ${fmt(f.waiting)} từ mới sẽ đến lượt nhớ lại từ ${at}.</p>` : "";
-        if (a.ready.length) {
-            el.insertAdjacentHTML("beforeend", `<a class="lesson" href="#" id="fresh-go"><span><b>🌱 Nhớ lại ${fmt(a.ready.length)} từ mới Boya · Đọc thêm</b><small>Tự nhớ ra từ vừa học để chống quên · khoảng ${Math.max(1, Math.round(a.ready.length / 4))} phút</small></span><span class="go">Nhớ lại ▶</span></a>`);
-            $("fresh-go").onclick = e => { e.preventDefault(); HocActive.startFresh({ onClose: renderHome }); };
+        // Gộp một lượt: từ HSK + Boya + Đọc thêm, chạy ngay tại trang (shared/active.js)
+        const n = Math.min(30, f.ready + a.ready.length);
+        FRESH_N = n;
+        el.innerHTML = n
+            ? `<a class="lesson fresh-go" href="#" id="fresh-go"><span><b>🌱 Nhớ lại ${fmt(n)} từ mới hôm nay</b><small>Tự nhớ ra từ vừa học để chống quên · khoảng ${Math.max(1, Math.round(n / 4))} phút${f.waiting + a.waiting ? ` · còn ${fmt(f.waiting + a.waiting)} từ đến lượt sau` : ""}</small></span><span class="go">Nhớ lại ▶</span></a>`
+            : (f.waiting || a.waiting) ? `<p class="muted">🌱 ${fmt(f.waiting + a.waiting)} từ mới sẽ đến lượt nhớ lại từ ${at}.</p>` : "";
+        if (n) {
+            $("fresh-go").onclick = e => { e.preventDefault(); startFreshAll(); };
+            const nb = $("btn-next");          // nút "Tiếp tục" ở đầu trang: làm lượt nhớ lại trước (chỉ vài phút)
+            nb.hidden = false; nb.href = "#"; nb.textContent = `▶ Tiếp tục: Nhớ lại ${fmt(n)} từ mới`;
+            nb.onclick = e => { e.preventDefault(); startFreshAll(); };
         }
+    }
+    const NR_MIN = 15, NR_LOW = 75, NR_HIGH = 90;     // tỉ lệ nhớ lần ôn đầu: đủ dữ liệu / thấp / cao
+    function newRetention(days) {
+        days = days || 7;
+        let n = 0, ok = 0;
+        for (let i = 0; i < days; i++) { const x = S.days[dayKey(startOfDay() - i * DAY + DAY / 2)]; if (x && x.f1) { n += x.f1; ok += x.f1ok || 0; } }
+        return { n, ok, pct: n ? Math.round(ok * 100 / n) : 0 };
     }
     const HEAVY_DUE = 100;           // từ chừng này thẻ đến hạn trở lên thì bước 2 khuyên bớt bài mới
     const unfolded = new Set();      // bước đã xong mà người học bấm mở ra
@@ -2425,7 +2591,7 @@
         const sentTxt = sdue.length ? ` và <b>${fmt(sdue.length)}</b> câu ✂️ đến hạn` : "";
         $("review-note").innerHTML = due.length
             ? `Có <b>${fmt(due.length)}</b> từ${sentTxt ? "" : " đến hạn"}${cards > due.length ? ` (${fmt(cards)} thẻ, từ trùng giữa các trang chỉ hỏi một lần)` : ""}${sentTxt}${ngN ? `, kèm <b>${fmt(ngN)}</b> câu ngữ pháp` : ""}.`
-              + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "") + " Từ quá hạn lâu và hay quên được hỏi trước."
+              + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "") + (limN && nDue > limN ? " Từ mới học (khoảng ôn dưới 7 ngày) được giữ chỗ trước, rồi tới từ quá hạn lâu." : " Từ quá hạn lâu và hay quên được hỏi trước.")
             : (sdue.length || ngN) ? `Có ${[sdue.length ? `<b>${fmt(sdue.length)}</b> câu ✂️` : "", ngN ? `<b>${fmt(ngN)}</b> câu ngữ pháp 📐` : ""].filter(Boolean).join(" và ")} đến hạn.` + (todayR ? ` Hôm nay đã ôn ${fmt(todayR)} lượt.` : "")
             : todayR ? `Đã ôn ${fmt(todayR)} lượt hôm nay. Không còn thẻ nào đến hạn.` : "Không có thẻ nào đến hạn hôm nay. Hãy sang bước 2.";
         $("review-src").innerHTML = SRC_KEYS.filter(k => bySrc[k]).map(k => `<span class="src-chip">${esc(SRC[k].name)}<b>${fmt(bySrc[k])}</b></span>`).join("")
@@ -2440,6 +2606,11 @@
             hideBoya ? `${esc(hideBoya)} <a href="#" data-open-set="skip-book-box">sửa</a>` : ""].filter(Boolean).join(" · ");
         $("btn-review").hidden = !nDue;
         const lim = limN;
+        // Phải cắt bớt thẻ: báo từ non được ôn trước, thẻ cũ để sau
+        const yInfo = lim && nDue > lim ? (() => { const all = collectDue(); return all.length > lim ? pickWithYoung(all, Math.round(lim * 0.85)) : null; })() : null;
+        $("review-young").hidden = !(yInfo && yInfo.young);
+        if (yInfo && yInfo.young) $("review-young").innerHTML = `🌱 <b>${fmt(yInfo.young)}</b> từ non (khoảng ôn dưới 7 ngày) được ôn trước`
+            + (yInfo.oldLeft ? ` · <b>${fmt(yInfo.oldLeft)}</b> thẻ cũ đã thuộc lâu để phiên sau` : "") + ".";
         $("btn-review").textContent = reviewDone && nDue ? `🔁 Ôn tiếp (${fmt(nDue)})` : `▶ Bắt đầu ôn${lim && nDue > lim ? ` ${lim} thẻ` : ""}`;
         $("opt-limit").value = String(lim);
         $("opt-speak").checked = !!S.settings.speak;
@@ -2454,6 +2625,7 @@
         renderQt();
         if (window.HocActive) { $("opt-recall").value = HocActive.settings().recall; $("opt-listen").checked = !!HocActive.audio().listen; }
         $("opt-story").checked = !!S.settings.storyEx;
+        $("opt-auto-next").checked = !!S.settings.autoNext;
         $("opt-grammar").checked = S.settings.grammar !== false;
         $("opt-np-review").checked = S.settings.npReview !== false;
         $("opt-np-step").checked = S.settings.npStep !== false;
@@ -2468,12 +2640,16 @@
 
         // Bước 2
         setTag("learn-tag", st.learn.done, st.learn.done ? `${fmt(st.learn.n)} từ mới` : "Chưa học");
-        // Nhiều thẻ ôn thì khuyên bớt bài mới, kẻo ngày mai còn dồn thêm
+        // Số bài mới tự điều chỉnh theo tỉ lệ nhớ từ mới ở lần ôn đầu (7 ngày qua); chưa đủ dữ liệu thì theo số thẻ đến hạn
         const heavy = !st.learn.done && nDue >= HEAVY_DUE;
-        $("learn-note").innerHTML = !st.learn.items.length ? "🎉 Bạn đã hoàn thành toàn bộ lộ trình! Có thể học thêm ở Giáo trình HSK 3.0."
+        const nr = newRetention(), nrOk = nr.n >= NR_MIN;
+        const nrLine = nr.n >= 5 ? `<br><small class="muted">🌱 Từ mới 7 ngày qua: nhớ <b>${nr.pct}%</b> ở lần ôn đầu (${fmt(nr.n)} từ).</small>` : "";
+        $("learn-note").innerHTML = (!st.learn.items.length ? "🎉 Bạn đã hoàn thành toàn bộ lộ trình! Có thể học thêm ở Giáo trình HSK 3.0."
             : st.learn.done ? "Hôm nay bạn đã học từ mới. Có thể học thêm:"
+            : nrOk && nr.pct < NR_LOW ? `<span class="step-warn">⚠️ 7 ngày qua bạn chỉ nhớ <b>${nr.pct}%</b> từ mới ở lần ôn đầu (${fmt(nr.n)} từ). Nên học chậm lại: hôm nay 1 bài thôi, hoặc ôn lại bài vừa học trước khi sang bài mới.</span>`
             : heavy ? `<span class="step-warn">⚠️ Hôm nay có <b>${fmt(nDue)}</b> thẻ cần ôn. Nên ôn xong trước, rồi chỉ học 1 bài (hoặc nghỉ bài mới hôm nay) để ngày mai không bị dồn thêm.</span>`
-            : "Mỗi lộ trình một bài, làm bài kiểm tra cho đến khi đạt.";
+            : nrOk && nr.pct >= NR_HIGH ? `👍 Bạn nhớ <b>${nr.pct}%</b> từ mới ở lần ôn đầu — còn thời gian thì có thể học thêm 1 bài.`
+            : "Mỗi lộ trình một bài, làm bài kiểm tra cho đến khi đạt.") + (nrOk && !st.learn.done && st.learn.items.length ? "" : nrLine);
         $("learn-list").innerHTML = st.learn.items.map(n => {
             const wN = lessonWordsN(n);
             return `
@@ -2545,12 +2721,12 @@
         $("read-note").innerHTML = (done
             ? `Hôm nay bạn đã đọc ${fmt(rs.n)} bài, đạt mục tiêu 🎉. Còn hứng thì đọc thêm:`
             : `Hôm nay đã đọc ${fmt(rs.n)}/${rs.goal} bài.`) + ` <button class="info-btn" type="button" data-info="read-info">ⓘ Cách chọn bài</button>`;
-        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", review: "🎯 Ôn từ đến hạn", fit: "🎯 Vừa sức", stretch: "💪 Thử sức", easy: "📗 Dễ nhất hiện có" };
+        const TAG = { next: "📖 Đọc tiếp", reread: "🔁 Đọc lại", review: "🎯 Ôn từ đến hạn", young: "🌱 Gặp lại từ mới", fit: "🎯 Vừa sức", stretch: "💪 Thử sức", easy: "📗 Dễ nhất hiện có" };
         // Mặc định hiện số bài bằng mục tiêu (ít nhất 3), phần còn lại sau nút "Xem thêm"
         const nShow = Math.max(3, rs.goal), list = readAll ? sug : sug.slice(0, nShow);
         $("read-more").hidden = sug.length <= nShow;
         $("read-more").textContent = readAll ? "Thu gọn ▲" : `Xem thêm ${sug.length - nShow} gợi ý ▼`;
-        if (isCur && sug[0]) {      // nút "Tiếp tục" ở đầu trang mở thẳng bài đầu tiên
+        if (isCur && sug[0] && !FRESH_N) {      // nút "Tiếp tục" ở đầu trang mở thẳng bài đầu tiên (trừ khi đang có lượt nhớ lại)
             const t0 = sug[0].title.length > 22 ? sug[0].title.slice(0, 21) + "…" : sug[0].title;
             $("btn-next").href = sug[0].url; $("btn-next").textContent = `▶ Tiếp tục: Đọc “${t0}”`;
         }
@@ -2561,6 +2737,7 @@
                 x.type === "next" && x.progress ? `đã đọc ${x.progress}` : "",
                 x.type === "reread" ? `đã đọc ${x.times} lần` : "",
                 x.type === "review" && x.dueN ? `ôn ${x.dueN} từ đến hạn` : "",
+                x.type === "young" && x.youngN ? `có ${x.youngN} từ bạn mới học` : "",
                 `biết ${x.pct}% từ`].filter(Boolean).join(" · ");
             return `<a class="lesson rd rd-${ty}" href="${esc(x.url)}" style="--c:var(--ui-hsk-${Math.min(6, Math.max(1, x.level || 1))})" data-read-id="${esc(x.id)}">
                 <span><span class="rd-line"><span class="rd-tag">${TAG[ty]}</span><b class="rd-title">${esc(x.title)}</b></span><small>${esc(meta)}</small></span>
@@ -2646,6 +2823,12 @@
     $("opt-recall").onchange = e => HocActive.set("recall", e.target.value);
     $("opt-answer").onchange = e => { S.settings.answer = e.target.value; save(); renderHome(); };
     $("opt-listen").onchange = e => HocActive.setAudio("listen", e.target.checked);
+    $("opt-auto-next").onchange = e => { S.settings.autoNext = e.target.checked; save(); };
+    // Nút "Từ tôi gõ cũng đúng nghĩa" nằm ở dòng kết quả (thanh chấm), ngoài thẻ
+    $("fc-res").addEventListener("click", e => {
+        const cur = curItem();
+        if (e.target.closest("[data-accept]") && cur && cur.res) { cancelAuto(); cur.res = { ok: true, typed: "", sugg: cur.hint ? 2 : 3, why: "bạn xác nhận" }; showActiveRes(cur); }
+    });
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
     $("opt-grammar").onchange = e => { S.settings.grammar = e.target.checked; save(); renderHome(); };
     $("opt-np-review").onchange = e => { S.settings.npReview = e.target.checked; save(); renderHome(); };
@@ -2720,6 +2903,7 @@
         it && it.q && !it.self ? answerActive(false, "") : flip();
     };
     $("fcard").addEventListener("click", e => {
+        if (autoT) { cancelAuto(); if (!e.target.closest("button, a, summary, [data-zizu]")) return; }    // chạm thẻ = dừng tự sang thẻ
         const aw = e.target.closest("[data-alt-write]");
         if (aw && window.HocVisual && HocVisual.write) { e.stopPropagation(); HocVisual.write(aw.dataset.altWrite, 0); return; }
         const as = e.target.closest("[data-alt-sent]");
@@ -2773,6 +2957,7 @@
     document.addEventListener("keydown", e => {
         if (!session || $("review").hidden || zzOpenAtKey || (window.HocActive && HocActive.isOpen())) return;
         if (e.ctrlKey || e.metaKey || e.altKey) return;
+        if (autoT && e.key !== "Enter" && !/^[1-4]$/.test(e.key)) cancelAuto();
         const tag = e.target && e.target.tagName;
         if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
         const it0 = curItem(), need = it0 && it0.q && !it0.self && !session.flipped;       // đang chờ trả lời
@@ -2820,6 +3005,6 @@
     const hashBox = { "#skip-book-box": "skip-book-box", "#skip-box": "skip-box", "#settings": "" }[location.hash];
     if (hashBox != null) openSettings(hashBox ? [hashBox] : []);
     // test tự động có thể dùng
-    window.__HN = { collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
+    window.__HN = { startYoung, startFreshAll, hskFreshReady, hskFreshDone, pickWithYoung, newRetention, readSuggestions, pickActive, pickExample, collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
         sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt, boyaDueByBook, nextLessons };
 })();

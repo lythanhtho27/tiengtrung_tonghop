@@ -433,3 +433,45 @@ select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--ui-bord
 .np-link { display: inline-block; margin-top: 6px; font-size: 13.5px; font-weight: 600; color: var(--primary); }
 .gram-pat div + div { margin-top: 2px; }
 @media (max-width: 640px) { .q-opts.np-pos { grid-template-columns: repeat(4, 1fr); } }
+
+/* Mặt sau thẻ gọn lại (12/2026): kết quả + nút chấm luôn trong tầm nhìn, khối phụ thu gọn */
+.rate-bar .fc-res { margin: 0 0 8px; padding: 7px 12px; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 4px 10px; text-align: center; position: relative; overflow: hidden; }
+.rate-bar .fc-res small { display: inline; margin: 0; }
+.rate-bar .fc-res .btn-sm { padding: 3px 10px; font-size: 13px; }
+.fc-res .auto-bar { position: absolute; left: 0; bottom: 0; height: 3px; width: 100%; background: currentColor; transform-origin: left; animation: autoBar 1.5s linear forwards; }
+.fc-res .auto-tip { flex-basis: 100%; font-size: 12px; }
+@keyframes autoBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@media (min-width: 641px) {
+    body.in-review .rate-bar { position: sticky; bottom: 0; z-index: 20; background: var(--bg); padding: 10px 0 12px; margin-top: 10px; box-shadow: 0 -10px 14px -10px rgba(0, 0, 0, .25); }
+    body.in-review .rate { padding: 6px 4px 5px; }
+}
+@media (hover: hover) {
+    .rate { position: relative; }
+    .rate.sugg::after { content: "Enter"; position: absolute; top: -9px; right: 8px; font-size: 10.5px; font-weight: 700; padding: 0 6px; border-radius: 99px; background: var(--surface); border: 1px solid currentColor; line-height: 17px; }
+}
+@media (max-width: 640px) {
+    body.in-review .container { padding-bottom: 170px; }
+    .rate-bar .fc-res { padding: 5px 10px; font-size: 14px; }
+}
+.fc-vi .vi-gap { color: var(--muted); font-size: .85em; }
+.fold > summary { cursor: pointer; list-style: none; display: flex; align-items: baseline; gap: 4px; flex-wrap: wrap; margin-bottom: 0; }
+.fold > summary::-webkit-details-marker { display: none; }
+.fold > summary::before { content: "▸"; color: var(--muted); font-size: 12px; transition: transform .15s; }
+.fold[open] > summary::before { transform: rotate(90deg); }
+.fold > summary b { font-family: var(--cn); font-size: 16px; }
+.fold:not([open]) .fold-more { color: var(--muted); font-weight: 500; font-size: 12.5px; }
+.fold[open] .fold-more { display: none; }
+.fold .fold-body { margin-top: 8px; }
+.fc-twins, .fc-confuse { padding: 8px 12px; }
+.fc-twins .tw-sub { font-size: 12.5px; color: var(--muted); margin-bottom: 4px; }
+.fc-tools { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 8px; margin-top: 10px; }
+.fc-tools > .fc-vis { display: contents; }
+.fc-tools > .fc-vis > * { margin: 0 !important; }
+.fc-tools details[open] { flex-basis: 100%; }
+.fc-tools .note-box:has(.note-show, .note-ask) { flex-basis: 100%; }
+.fc-tools .note-box .note-add { margin: 0; }
+
+/* Lượt nhớ lại từ mới ở đầu bước 1 */
+#fresh-list { margin-top: 8px; }
+#fresh-list .fresh-go { border-color: var(--ok); }
+#review-young b { color: var(--ok); }

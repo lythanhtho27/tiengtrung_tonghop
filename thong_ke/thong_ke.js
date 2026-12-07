@@ -453,6 +453,7 @@
             barChart($("wk-new"), W.map((w, i) => Object.assign(lbl(w, i), { v: w.n, tip: "Tuần từ " + ddmm(w.t) + ": " + fmt(w.n) + " từ mới" })), { values: true, h: 170, aria: "Số từ mới mỗi tuần" });
             lineChart($("wk-rev"), W.map((w, i) => Object.assign(lbl(w, i), { v: w.r, tip: "Tuần từ " + ddmm(w.t) + ": " + fmt(w.r) + " lượt ôn" })), { h: 160, aria: "Số lượt ôn mỗi tuần" });
         }
+        renderFirstReview(lbl);
         const h = M.has, src = [];
         if (h.hsk) src.push("Lộ trình HSK");
         if (h.boya) src.push("Boya Learning");
@@ -462,6 +463,27 @@
         $("wk-note").textContent = src.length
             ? "Nguồn có dữ liệu: " + src.join(" · ") + ". Lượt ôn ở trang Hôm nay đã nằm trong số của từng trang."
             : "";
+    }
+
+    // Tỉ lệ nhớ từ mới ở lần ôn đầu (ghi ở Buổi học hôm nay: hom_nay_v1.days[d].f1 / f1ok), theo tuần
+    function renderFirstReview(lbl) {
+        const days = (readJSON("hom_nay_v1", {}) || {}).days || {}, W = M.weeks;
+        const ws = W.map(w => ({ t: w.t, n: 0, ok: 0 }));
+        Object.keys(days).forEach(k => {
+            const x = days[k]; if (!x || !x.f1) return;
+            const t = parseDay(k);
+            for (let i = ws.length - 1; i >= 0; i--) if (t >= ws[i].t) { if (i < ws.length - 1 || t < addDays(ws[i].t, 7)) { ws[i].n += x.f1; ws[i].ok += x.f1ok || 0; } break; }
+        });
+        const tot = ws.reduce((a, w) => a + w.n, 0);
+        if (!tot) {
+            $("wk-f1").innerHTML = empty("🌱", "Chưa có dữ liệu. Số liệu được ghi khi bạn ôn từ mới lần đầu ở Buổi học hôm nay.");
+            $("wk-f1-note").textContent = "";
+            return;
+        }
+        barChart($("wk-f1"), ws.map((w, i) => Object.assign(lbl(w, i), { v: w.n ? Math.round(w.ok * 100 / w.n) : 0,
+            tip: "Tuần từ " + ddmm(w.t) + ": " + (w.n ? Math.round(w.ok * 100 / w.n) + "% (" + w.ok + "/" + w.n + " từ)" : "chưa có từ mới nào được ôn lần đầu") })),
+            { values: true, ref: 75, refLabel: "75%", h: 150, aria: "Tỉ lệ nhớ từ mới ở lần ôn đầu mỗi tuần (%)" });
+        $("wk-f1-note").textContent = "Phần trăm từ mới còn nhớ (chấm Khó trở lên) ở lần ôn đầu tiên sau khi học. Dưới 75% nghĩa là đang học từ mới nhanh hơn sức nhớ, nên bớt bài mới.";
     }
 
     function renderLevels() {
