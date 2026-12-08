@@ -1098,12 +1098,21 @@
         if (inp) { inp.value = ""; inp.focus({ preventScroll: true }); }
     }
     function showActiveRes(it) {
-        const box = $("fc-res"), r = it && it.res;
+        const box = $("fc-res"), r = it && it.res, wb = $("fc-wrong");
         box.hidden = !r;
+        // Chọn / gõ sai: hiện lựa chọn sai ngay dưới chữ ở đầu thẻ (kèm nghĩa của từ đã chọn) để so ngay với đáp án
+        const showWrong = !!r && !r.ok && !!r.typed && r.typed !== "hết giờ" && it.q !== "tf";
+        wb.hidden = !showWrong;
+        if (showWrong) {
+            const whz = hzOnly(r.typed), di = whz && whz !== r.typed.replace(/\s/g, "") ? null : whz ? dictInfo(whz) : null;
+            const wm = di && (meaningOnly(di.vi) || di.vi);
+            wb.innerHTML = `✗ Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b class="${whz ? "cn" : ""}">${esc(r.typed)}</b>`
+                + (di && di.py ? ` <span class="w-py">${esc(di.py)}</span>` : "") + (wm ? ` <span class="w-vi">· ${esc(wm.length > 60 ? wm.slice(0, 60) + "…" : wm)}</span>` : "");
+        }
         document.querySelectorAll("#rate-row .rate").forEach(b => b.classList.toggle("sugg", !!r && +b.dataset.rate === r.sugg));
         if (!r) return;
         box.className = "fc-res " + (r.ok ? "ok" : "bad");
-        box.innerHTML = (r.ok ? `✓ Đúng${r.why ? " (" + r.why + ")" : ""}` : r.typed ? `✗ ${r.typed === "hết giờ" ? "Hết giờ" : `Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b>${esc(r.typed)}</b>`}` : "Chưa nhớ")
+        box.innerHTML = (r.ok ? `✓ Đúng${r.why ? " (" + r.why + ")" : ""}` : showWrong ? "✗ Chưa đúng" : r.typed ? `✗ ${r.typed === "hết giờ" ? "Hết giờ" : `Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b>${esc(r.typed)}</b>`}` : "Chưa nhớ")
             + (it.q === "tf" ? `<small>Câu hỏi: ${esc(it.g.hz)} = ${esc(it.tfShow)} → ${it.tfTrue ? "Đúng" : "Sai"}</small>` : "")
             + (!r.ok && r.typed && TYPED_Q.has(it.q) ? ` <button class="btn btn-sm" type="button" data-accept>Từ tôi gõ cũng đúng nghĩa</button>` : "")
             + `<small>Gợi ý: <b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r.sugg]}</b><span class="kb-only"> · Enter để nhận</span></small>`;
@@ -1521,8 +1530,8 @@
         $("fc-confuse").innerHTML = cfb;
         $("fc-confuse").hidden = !cfb;
         $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz) : "";
-        // emoji · ảnh · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js)
-        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
+        // emoji · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js); không hiện ảnh minh họa vì ảnh làm thẻ dài, phải cuộn (người dùng yêu cầu bỏ, 12/2026)
+        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz, { photo: false }) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
         const ex = it.ex || (it.ex = pickExample(g));
         s.curEx = ex || null;
         if (ex) {
@@ -1672,7 +1681,7 @@
         $("fc-twins").hidden = true;
         $("fc-confuse").hidden = true;
         $("fc-extra").innerHTML = "";
-        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(hanOnly(e.target) || e.target) : "";
+        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(hanOnly(e.target) || e.target, { photo: false }) : "";
         const typed = hanOnly(it.typed);
         let res = "";
         if (typed) {

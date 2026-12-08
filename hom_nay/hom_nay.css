@@ -475,3 +475,12 @@ select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--ui-bord
 #fresh-list { margin-top: 8px; }
 #fresh-list .fresh-go { border-color: var(--ok); }
 #review-young b { color: var(--ok); }
+
+/* Lựa chọn sai hiện ở đầu mặt sau thẻ, ngay dưới chữ */
+.fc-wrong { margin: 8px auto 4px; padding: 6px 12px; border-radius: 10px; background: var(--bad-soft); color: var(--bad); font-weight: 700; display: table; max-width: 100%; }
+.fc-wrong[hidden] { display: none; }
+.fc-wrong b.cn { font-family: var(--cn); font-size: 19px; }
+.fc-wrong .w-py { color: var(--ui-pinyin); font-weight: 600; }
+.fc-wrong .w-vi { color: var(--text); font-weight: 500; font-size: 14px; }
+.fc-wrong .w-py { margin-left: 6px; }
+.fc-wrong .w-vi { margin-left: 4px; }
