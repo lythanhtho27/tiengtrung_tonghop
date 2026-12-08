@@ -15,7 +15,7 @@ Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK*
 
 ```
 index.html            Trang chủ: banner "Buổi học hôm nay" + hai lộ trình (Boya / từ vựng HSK) + công cụ
-hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng, kèm câu ngữ pháp) → bài mới → ngữ pháp → đọc bài
+hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng) → bài mới → đọc bài (bước ngữ pháp tắt mặc định)
   hom_nay.html/.css/.js
 audio/                MP3 bài khóa Boya (Trung cap 1–4, Cao cap 1–3), DÙNG CHUNG
 boya_learning/        Boya Learning: bài khóa 7 quyển + audio + từ vựng
@@ -217,7 +217,8 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
 - **Dữ liệu hiển thị:** `luyen_tap/lt_data.js` (id → chữ, nghĩa, câu ví dụ) và `shared/dict_vi.js` (Hán Việt). Thẻ Boya chỉ được lấy khi id có trong `LT_DATA.words`, nên phải chạy lại `build_luyen_tap.py` khi đổi dữ liệu Boya.
 - **Bước 2 · Học bài mới:** gợi ý bài tiếp theo của mỗi lộ trình (Boya và HSK, `ROADS`/`nextLessons()` chép từ `index.html`, sửa thì sửa cả hai). Xong khi hôm nay có học từ mới.
 - (Bước Luyện tập 10 phút đã bỏ theo yêu cầu người dùng; trang `luyen_tap` vẫn ở mục Công cụ bổ trợ.)
-- **Bước 3 · 📐 Ngữ pháp hôm nay** (`settings.npStep`, mặc định bật; tắt thì bước ẩn và số bước còn 3; người dùng muốn học ngữ pháp mỗi ngày): nút chính mở `ngu_phap.html?today=1&n=<số câu còn thiếu, ≥ 4>&from=hom_nay`, kèm gợi ý "📘 Điểm mới" (điểm chưa học đầu tiên theo cấp đang lọc ở `ngu_phap_v1.settings.lv`) và "💪 Còn yếu" (điểm chưa đến hạn, `n ≥ 3`, đúng < 70%). Xong khi `ngu_phap_v1.days[hôm nay].n ≥ settings.npGoal` (5/8/12/20, mặc định 8; tính cả câu ngữ pháp HSK ôn ở bước 1). Ghi `steps.gram`, được tính vào streak. Banner trang chủ hiện "Ngữ pháp n/N câu". `renderGramStep`, `npStepState`, `npTodayUrl`.
+- **Ngữ pháp đã bỏ khỏi Buổi học hôm nay (12/2026, theo yêu cầu người dùng):** `npStep`, `npReview`, `grammar` mặc định `false`; `loadState` tắt một lần cả ba cho dữ liệu cũ (cờ `settings.gramOff = 1`, ghi ngay). Trang chủ chỉ đếm/hiện phần ngữ pháp khi có `gramOff` và người học tự bật lại (`hnOn` trong `index.html`). Các ô bật lại vẫn nằm trong ⚙️ Cài đặt; trang `ngu_phap` vẫn ở Công cụ bổ trợ. Mô tả dưới đây áp dụng khi bật lại.
+- **Bước 3 · 📐 Ngữ pháp hôm nay** (`settings.npStep`, mặc định tắt; tắt thì bước ẩn và số bước còn 3): nút chính mở `ngu_phap.html?today=1&n=<số câu còn thiếu, ≥ 4>&from=hom_nay`, kèm gợi ý "📘 Điểm mới" (điểm chưa học đầu tiên theo cấp đang lọc ở `ngu_phap_v1.settings.lv`) và "💪 Còn yếu" (điểm chưa đến hạn, `n ≥ 3`, đúng < 70%). Xong khi `ngu_phap_v1.days[hôm nay].n ≥ settings.npGoal` (5/8/12/20, mặc định 8; tính cả câu ngữ pháp HSK ôn ở bước 1). Ghi `steps.gram`, được tính vào streak. Banner trang chủ hiện "Ngữ pháp n/N câu". `renderGramStep`, `npStepState`, `npTodayUrl`.
 - **Bước 4 · Đọc N bài** (mục tiêu `settings.readGoal` 1/2/3/5, mặc định 3; người dùng thích đọc nhiều): nạp lười `doc_them/doc_index.js`, gợi ý tối đa 8 bài (`READ_MAX`):
   - Đọc tiếp: chương kế của tối đa 3 bộ truyện đang đọc dở;
   - Đọc lại: tối đa 3 bài đến hạn theo quy tắc `rr` (xem mục Đọc thêm);
@@ -226,8 +227,8 @@ Trên Windows, khi in tiếng Việt / chữ Hán ra console thì đặt `PYTHON
   - Vừa sức (≥ 3 bài, mỗi loại bài tối đa 2): tầng 1 cấp ≥ trình độ − 1 và biết ≥ 90% từ trong `w`; tầng 2 cùng khoảng cấp (không cao hơn trình độ), biết ≥ 75%, nhiều nhất trước; tầng 3 cấp thấp hơn nhưng biết 90–95%;
   - 💪 Thử sức (1 bài): cấp ≥ trình độ, biết 80–89%, ưu tiên cấp cao hơn rồi tới truyện.
   - Xong khi số bài đọc xong hôm nay (`readCountToday()`, tính cả đọc lại) ≥ mục tiêu. Banner trang chủ hiện "Đọc n/N bài". Streak được tính khi đọc xong ít nhất 1 bài.
-- **Thẻ "📐 Ngữ pháp HSK"** (`settings.npReview`, mặc định bật): mỗi điểm đến hạn trong `ngu_phap_v1.pts` hỏi 1 câu dạng `choose`/`pos`/`error` (câu từng sai → chưa làm → làm lâu nhất), tối đa `NP_MAX` = 4 điểm/phiên, không bị cắt theo giới hạn số thẻ. `ngu_phap/np_data.js` (~1,5MB) chỉ nạp lười (`ensureNP`) khi có điểm đến hạn hoặc bước 3 đang bật. Chấm xong ghi ngược vào `ngu_phap_v1` (bản ghi câu `items[npIk]`, `days.n/ok`, lịch điểm bằng `npSchedule` theo mức người học chọn; điểm chưa đến hạn chỉ dời lịch khi Quên) và cập nhật `HocProgress("ngu_phap")`. **`npHash`/`npIk`/`npSchedule` là bản chép của `ngu_phap.js`, sửa bên đó thì sửa cả ở đây.** Trang chủ đếm thêm tối đa 4 vào số thẻ đến hạn.
-- **Thẻ "✂️ Câu của tôi"** (`HocSentences.due()`) & **"📐 Ngữ pháp Boya"** (`HocSRS.grammarDue`, tối đa 3 thẻ/ngày khi bật `settings.grammar`):
+- **Thẻ "📐 Ngữ pháp HSK"** (`settings.npReview`, mặc định tắt): mỗi điểm đến hạn trong `ngu_phap_v1.pts` hỏi 1 câu dạng `choose`/`pos`/`error` (câu từng sai → chưa làm → làm lâu nhất), tối đa `NP_MAX` = 4 điểm/phiên, không bị cắt theo giới hạn số thẻ. `ngu_phap/np_data.js` (~1,5MB) chỉ nạp lười (`ensureNP`) khi có điểm đến hạn hoặc bước 3 đang bật. Chấm xong ghi ngược vào `ngu_phap_v1` (bản ghi câu `items[npIk]`, `days.n/ok`, lịch điểm bằng `npSchedule` theo mức người học chọn; điểm chưa đến hạn chỉ dời lịch khi Quên) và cập nhật `HocProgress("ngu_phap")`. **`npHash`/`npIk`/`npSchedule` là bản chép của `ngu_phap.js`, sửa bên đó thì sửa cả ở đây.** Trang chủ đếm thêm tối đa 4 vào số thẻ đến hạn.
+- **Thẻ "✂️ Câu của tôi"** (`HocSentences.due()`) & **"📐 Ngữ pháp Boya"** (`HocSRS.grammarDue`, tối đa 3 thẻ/ngày khi bật `settings.grammar`, mặc định tắt):
   - Rải xen trong hàng đợi bước 1, không gộp với thẻ từ. Câu của tôi chiếm tối đa ~30% khi giới hạn số thẻ.
   - Ngữ pháp Boya hỏi điền cặp liên từ (`1–4` chọn phương án), mặt sau hiện cấu trúc + giải thích + chấm SM-2 lưu vào `hoc_grammar_v1`.
   - Mặt trước là câu đã che từ, có ô gõ thử. Mặt sau là câu đầy đủ kèm `ctx_vi` và link mở lại bài.

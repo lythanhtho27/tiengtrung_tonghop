@@ -402,12 +402,18 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: true, freqTier: true, npReview: true, npStep: true, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: false, freqTier: true, npReview: false, npStep: false, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
         const s = Object.assign({}, DEFAULT, o);
         s.settings = Object.assign({}, DEFAULT.settings, o.settings || {});
+        // 12/2026: người dùng muốn bỏ ngữ pháp khỏi Buổi học hôm nay → tắt một lần cả 3 phần (bước Ngữ pháp, câu ngữ pháp HSK và
+        // thẻ ngữ pháp Boya trong phần ôn); vẫn bật lại được trong ⚙️ Cài đặt. Ghi ngay để trang chủ cũng thôi đếm phần ngữ pháp.
+        if (!s.settings.gramOff) {
+            Object.assign(s.settings, { grammar: false, npReview: false, npStep: false, gramOff: 1 });
+            writeJSON(STORE, s);
+        }
         if (!s.days || typeof s.days !== "object") s.days = {};
         s.streak = Object.assign({}, DEFAULT.streak, o.streak || {});
         return s;

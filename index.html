@@ -338,6 +338,8 @@
             const wp = read("hsk_wl_json_progress_v2") || {}, lt = read("luyen_tap_v1") || {}, hn = read("hom_nay_v1") || {};
             const my = (read("hoc_mywords_v1") || {}).words || {};
             const skipLv = ((hn.settings || {}).skipLv) || [];
+            // Phần ngữ pháp của Buổi học hôm nay: mặc định tắt (12/2026); chỉ bật khi người học tự bật lại sau đợt tắt (có gramOff)
+            const hnOn = k => { const s = hn.settings || {}; return !!s.gramOff && s[k] === true; };
             const hsDue = m => { let n = 0; for (const id in (m || {})) { const c = m[id]; if (c && c.due <= now && skipLv.indexOf(parseInt(id, 10)) < 0) n++; } return n; };
             const bo = BT ? BT.opts() : null;
             const boDue = m => { let n = 0; for (const id in (m || {})) { const c = m[id]; if (c && c.due <= now && !(BT && BT.hidden(id, bo))) n++; } return n; };
@@ -345,7 +347,7 @@
             for (const k in my) if (my[k] && my[k].card && my[k].card.due <= now) due++;
             const sents = (read("hoc_sentences_v1") || {}).items || {};
             for (const k in sents) if (sents[k] && sents[k].card && sents[k].card.due <= now) due++;
-            if ((hn.settings || {}).npReview !== false) due += Math.min(4, countDue((read("ngu_phap_v1") || {}).pts));    // hom_nay hỏi tối đa 4 điểm ngữ pháp HSK đến hạn
+            if (hnOn("npReview")) due += Math.min(4, countDue((read("ngu_phap_v1") || {}).pts));    // hom_nay hỏi tối đa 4 điểm ngữ pháp HSK đến hạn
             const anyCards = [hs.srs, bl.srs, read("boya_tv_srs"), read("hsk_wl_srs_v3"), my].some(m => m && Object.keys(m).length);
             const steps = ((hn.days || {})[dk] || {}).steps || {};
             const lim = +((hn.settings || {}).limit) || 0;
@@ -356,7 +358,7 @@
                 [due ? `Ôn ${fmt(due)} thẻ` : "Ôn tập", !due || !!steps.review, Math.max(1, Math.round(revN * 10 / 60))],     // ~10 giây/thẻ
                 ["Học bài mới", newN > 0 || !!steps.learn, 15],
                 (function () {      // số câu ngữ pháp làm hôm nay (ngu_phap_v1.days) so với mục tiêu hom_nay_v1.settings.npGoal (mặc định 8)
-                    if ((hn.settings || {}).npStep === false) return null;
+                    if (!hnOn("npStep")) return null;
                     const goal = Math.max(1, +((hn.settings || {}).npGoal) || 8);
                     const n = (((read("ngu_phap_v1") || {}).days || {})[dk] || {}).n || 0;
                     return [`Ngữ pháp ${n}/${goal} câu`, n >= goal, Math.ceil((goal - n) * 0.75)];
