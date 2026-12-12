@@ -1536,8 +1536,12 @@
         $("fc-confuse").innerHTML = cfb;
         $("fc-confuse").hidden = !cfb;
         $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz) : "";
-        // emoji · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js); không hiện ảnh minh họa vì ảnh làm thẻ dài, phải cuộn (người dùng yêu cầu bỏ, 12/2026)
-        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz, { photo: false }) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
+        // emoji · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js). Ảnh Wikimedia không hiện vì làm thẻ dài,
+        // phải cuộn (người dùng yêu cầu bỏ, 12/2026); chỉ hiện ảnh người dùng tự vẽ bằng AI (HocVisual.aiPhoto), thay cho emoji.
+        const aiImg = window.HocVisual && HocVisual.aiPhoto ? HocVisual.aiPhoto(g.hz) : "";
+        $("fc-img").innerHTML = aiImg ? HocVisual.photoHTML(g.hz, aiImg) : "";
+        $("fc-img").hidden = !aiImg;
+        $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz, { photo: false, emoji: !aiImg }) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
         const ex = it.ex || (it.ex = pickExample(g));
         s.curEx = ex || null;
         if (ex) {
@@ -1687,6 +1691,7 @@
         $("fc-twins").hidden = true;
         $("fc-confuse").hidden = true;
         $("fc-extra").innerHTML = "";
+        $("fc-img").hidden = true;
         $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(hanOnly(e.target) || e.target, { photo: false }) : "";
         const typed = hanOnly(it.typed);
         let res = "";

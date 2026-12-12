@@ -75,6 +75,17 @@
         return f ? base + "vocab_img/" + f : "";
     }
     function photo(hz) { return settings().photo ? photoRaw(hz) : ""; }
+    // Chỉ ảnh người dùng tự vẽ bằng AI (HOC_IMG_AI trong vocab_img_map.js); vẫn theo công tắc "Ảnh minh họa"
+    function aiPhoto(hz) {
+        var m = window.HOC_IMG_AI; if (!m || !settings().photo) return "";
+        var f = pick(m, cleanHz(hz));
+        return f ? base + "vocab_img/" + f : "";
+    }
+    function photoHTML(hz, p) {
+        injectCSS();
+        var w = cleanHz(hz);
+        return p ? '<div class="hv-photo-wrap"><img class="hv-photo" src="' + esc(p) + '" alt="' + esc(w) + '" loading="lazy" data-hv-zoom="' + esc(p) + '" data-hv-cap="' + esc(w) + '" title="Chạm để phóng to ảnh minh họa"></div>' : "";
+    }
     function emojiRaw(hz) {
         var m = window.HOC_EMOJI; if (!m) return "";
         var w = cleanHz(hz);
@@ -579,6 +590,6 @@
         e.stopPropagation();
         if (e.key === "Escape") { e.preventDefault(); close(); }
     }, true);
-    window.HocVisual = { photo: photo, emoji: emoji, barHTML: barHTML, readingHTML: readingHTML, checkChar: checkChar, splitPinyin: splitPinyin,
+    window.HocVisual = { photo: photo, aiPhoto: aiPhoto, photoHTML: photoHTML, emoji: emoji, barHTML: barHTML, readingHTML: readingHTML, checkChar: checkChar, splitPinyin: splitPinyin,
         loadParts: loadParts, partsHTML: partsHTML, write: write, close: close, settings: settings, set: set, imgUrl: imgUrl };
 })();

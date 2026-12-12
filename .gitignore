@@ -3,3 +3,6 @@ tools/comics/raw/
 # Nguồn tách bộ chữ Hán (tải tự động bởi tools/build_visual.py)
 tools/hanzi_parts/dictionary.txt
 __pycache__/
+tools/ai_img/raw/
+tools/ai_img/*.log
+tools/ai_img/QUEUE_DONE

@@ -182,7 +182,7 @@ def load_blocklist() -> set[str]:
 def save_blocklist(items: set[str]) -> None:
     BLOCKLIST_TXT.parent.mkdir(parents=True, exist_ok=True)
     lines = ["# Danh sách từ bỏ qua không tải ảnh tự động (mỗi dòng 1 từ Hán)"] + sorted(items)
-    BLOCKLIST_TXT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    BLOCKLIST_TXT.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def load_meta() -> dict:
@@ -196,7 +196,7 @@ def load_meta() -> dict:
 
 def save_meta(meta: dict) -> None:
     META_JSON.parent.mkdir(parents=True, exist_ok=True)
-    META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    META_JSON.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8", newline="\n")
 
 
 def load_hsk_words(levels: set[int]) -> list[dict]:
@@ -571,13 +571,16 @@ def rebuild_outputs(meta: dict) -> int:
     js_lines = [
         "/* ==========================================================================",
         "   SHARED/VOCAB_IMG_MAP.JS — bảng ánh xạ từ Hán → ảnh thật (shared/vocab_img/*.webp)",
-        "   - Tự động sinh bởi tools/fetch_vocab_img.py (nguồn: Wikimedia Commons / Wikipedia).",
+        "   - Tự động sinh bởi tools/fetch_vocab_img.py (nguồn: Wikimedia Commons / Wikipedia; ảnh AI: tools/ai_img/).",
         "   - Dùng bởi shared/visual.js (HocVisual.photo).",
         "   ========================================================================== */",
         "window.HOC_IMG = " + json.dumps(mapping, ensure_ascii=False, separators=(",", ":")) + ";",
+        "// Ảnh do người dùng tự vẽ bằng AI (tools/ai_img/): hom_nay chỉ hiện nhóm này ở mặt sau thẻ ôn",
+        "window.HOC_IMG_AI = " + json.dumps({w: mapping[w] for w in mapping if cleaned_meta[w].get("ai")},
+                                            ensure_ascii=False, separators=(",", ":")) + ";",
         "",
     ]
-    MAP_JS.write_text("\n".join(js_lines), encoding="utf-8")
+    MAP_JS.write_text("\n".join(js_lines), encoding="utf-8", newline="\n")
 
     # Sinh trang HTML duyệt nhanh ảnh (đánh dấu ảnh xấu → copy 1 lệnh để xóa & block)
     REVIEW_HTML.parent.mkdir(parents=True, exist_ok=True)
@@ -639,7 +642,7 @@ document.getElementById('copy').onclick = () => {{
   if (t) navigator.clipboard.writeText(t).then(() => alert('Đã copy lệnh! Dán vào terminal để xóa.'));
 }};
 </script></body></html>"""
-    REVIEW_HTML.write_text(html, encoding="utf-8")
+    REVIEW_HTML.write_text(html, encoding="utf-8", newline="\n")
     return len(mapping)
 
 
