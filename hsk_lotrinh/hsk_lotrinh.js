@@ -629,6 +629,7 @@
         setProgress(0, "");
     }
     function closeSession(force) {
+        if (window.HocLookup) HocLookup.close();
         if (session && session.dirty && !force) {
             const pl = session.kind === "placement";
             if (pl || session.vf) clearTimeout(session.timer);
@@ -1155,16 +1156,31 @@
         return { t: "", tv: "Câu trong kho Đọc thêm", corpus: true,
             p: pick.map(si => { const s = D.s[si], t = D.t[s[2]]; return [[s[0], s[1] || "", "", t ? t[1] : ""]]; }) };
     }
-    // Bọc mỗi từ của bài trong câu bằng <mark data-sw="id"> (khớp dài nhất trước)
+    // Mỗi chữ Hán thành .lk-c[data-i] để chạm-tra (shared/lookup.js); từ của bài bọc thêm <mark class="sw"> (khớp dài nhất trước)
     function storyMarkHTML(zh, words) {
         const list = words.filter(w => w.clean).slice().sort((a, b) => b.clean.length - a.clean.length);
+        const ch = (c, i) => /[㐀-鿿]/.test(c) ? `<span class="lk-c" data-i="${i}">${esc(c)}</span>` : esc(c);
         let out = "", i = 0;
         while (i < zh.length) {
             const w = list.find(x => zh.startsWith(x.clean, i));
-            if (w) { out += `<mark class="sw" data-sw="${esc(w.id)}">${esc(w.clean)}</mark>`; i += w.clean.length; }
-            else { out += esc(zh[i]); i++; }
+            if (w) { out += `<mark class="sw">${Array.from(w.clean).map((c, k) => ch(c, i + k)).join("")}</mark>`; i += w.clean.length; }
+            else { out += ch(zh[i], i); i++; }
         }
         return out;
+    }
+    // Chạm chữ trong truyện để tra (gắn một lần vào khung phiên học)
+    function attachStoryLookup() {
+        const el = body();
+        if (!window.HocLookup || el.__lk) return;
+        el.__lk = true;
+        HocLookup.attach(el, {
+            dictUrl: "../shared/dict_vi.js",
+            enabled: () => !!el.querySelector(".story"),
+            getSrc: () => { const u = session && session.unit; return u ? `Truyện HSK ${u.level} · Bài ${u.n + 1}` : "Lộ trình HSK"; },
+            getSentenceVi: para => para.getAttribute("data-vi") || "",
+            isKnown: hz => WORDS.some(w => w.clean === hz && S.srs[w.id]),
+            speak: t => speak(t),
+        });
     }
     // Ở bước đoán nghĩa: câu trong truyện vừa đọc có chứa từ (chưa dịch), để đoán theo ngữ cảnh
     function storyGuessHTML(w) {
@@ -1188,7 +1204,7 @@
                 <div class="story ${s.storyPy ? "py-on" : ""} ${s.storyVi ? "vi-on" : ""}">
                     ${st.t ? `<h3 class="st-title"><span class="hz">${esc(st.t)}</span><small>${esc(st.tv)}</small></h3>` : `<h3 class="st-title"><small>${esc(st.tv)}</small></h3>`}
                     <p class="ac-lead">${pre
-                        ? `${st.corpus ? "Mấy câu dưới đây" : "Truyện ngắn này"} dùng ${st.corpus ? "nhiều" : "đủ"} từ của bài (<mark class="sw">tô vàng</mark>). Đọc thử, đoán nghĩa từ ngữ cảnh; chạm một từ tô vàng để xem nghĩa, chạm câu để xem dịch.`
+                        ? `${st.corpus ? "Mấy câu dưới đây" : "Truyện ngắn này"} dùng ${st.corpus ? "nhiều" : "đủ"} từ của bài (<mark class="sw">tô vàng</mark>). Đọc thử, đoán nghĩa từ ngữ cảnh; chạm chữ bất kỳ để tra từ (có nút dịch câu đó).`
                         : "Bây giờ bạn đã học các từ của bài. Đọc lại xem hiểu được bao nhiêu nhé."}</p>
                     <div class="st-bar">
                         ${st.corpus ? "" : `<button type="button" class="btn sm" data-st="py">${s.storyPy ? "Ẩn" : "Hiện"} pinyin</button>`}
@@ -1196,9 +1212,8 @@
                         <button type="button" class="btn sm" data-st="say">🔊 Nghe cả bài</button>
                         <span class="muted">${n} chữ</span>
                     </div>
-                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map((x, i) => `<span class="st-s" data-ss="${esc(x[0])}">
-                        <span class="st-zh">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}</div>
-                    <div class="st-word" id="st-word" hidden></div>
+                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map(x => `<span class="st-s">
+                        <span class="st-zh" data-lk-text="${esc(x[0])}" data-vi="${esc(x[1] || "")}">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}</div>
                     <div class="btn-row center">
                         ${pre ? `<button class="btn" data-st="skip">Bỏ qua</button>` : ""}
                         <button class="btn btn-primary btn-lg" data-st="next">${pre ? "Bắt đầu học từ →" : "Xong"}</button>
@@ -1218,21 +1233,13 @@
                 if (a === "skip" || a === "next") {
                     const off = $("st-off");
                     if (off && off.checked) { S.settings.preRead = false; save(); toast("Đã tắt Đọc trước (bật lại trong Cài đặt)"); }
-                    if (speechSynthesis) speechSynthesis.cancel();
+                    if (window.speechSynthesis) speechSynthesis.cancel();
+                    if (window.HocLookup) HocLookup.close();
                     onNext(); return;
                 }
             }
-            const m = e.target.closest("[data-sw]");
-            if (m) {
-                const w = BY_ID.get(m.dataset.sw), box = $("st-word");
-                box.innerHTML = `<span class="hz">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> <span>${esc(w.vi)}</span>`;
-                box.hidden = false;
-                autoSpeak(w.clean);
-                return;
-            }
-            const sen = e.target.closest(".st-s");
-            if (sen) { sen.classList.toggle("show"); if (S.settings.speak) speak(sen.dataset.ss); }
         };
+        attachStoryLookup();
     }
     // Gọi trước khi học bài: có truyện / câu ngữ cảnh thì đọc trước, không thì vào học luôn
     function preReadThen(u, go) {
