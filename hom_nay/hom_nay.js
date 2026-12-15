@@ -962,10 +962,12 @@
         return false;
     }
     function shuffled(a) { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
-    function pickOptions(g) {
+    // it.optHz: nghĩa → từ mang nghĩa đó (để mặt sau thẻ hiện lại cả 4 phương án kèm từ gốc)
+    function pickOptions(g, it) {
         const right = meaningOnly(g.vi), seen = new Set([right]), out = [], n = g.hz.length, rs = senses(g.vi);
+        if (it) it.optHz = { [right]: g.hz };
         const clash = v => { for (const s of senses(v)) if (rs.has(s)) return true; return false; };
-        const take = list => { for (const x of list) { if (out.length >= 3) return; const v = meaningOnly(x.vi); if (v && x.hz !== g.hz && !seen.has(v) && !clash(v)) { seen.add(v); out.push(v); } } };
+        const take = list => { for (const x of list) { if (out.length >= 3) return; const v = meaningOnly(x.vi); if (v && x.hz !== g.hz && !seen.has(v) && !clash(v)) { seen.add(v); out.push(v); if (it) it.optHz[v] = x.hz; } } };
         const near = session.pool || (session.pool = shuffled(session.queue.filter(q => q.g).map(q => ({ hz: q.g.hz, vi: q.g.vi })))
             .concat(shuffled(Object.keys(LT.words)).slice(0, 400).map(k => ({ hz: LT.words[k][0], vi: LT.words[k][2] }))));
         take(shuffled(near.filter(x => x.hz.length === n)));
@@ -1006,7 +1008,7 @@
                 <div class="tf-timer"><i id="tf-bar"></i></div>
                 <div class="tf-row"><button class="q-opt tf-yes" type="button" data-tf="1"><kbd>1</kbd><span>✓ Đúng</span></button><button class="q-opt tf-no" type="button" data-tf="0"><kbd>2</kbd><span>✗ Sai</span></button></div>`;
         } else if (q === "pick") {
-            it.opts = pickOptions(g); it.right = meaningOnly(g.vi);
+            it.opts = pickOptions(g, it); it.right = meaningOnly(g.vi);
             h = `<div class="fc-hz">${esc(g.hz)}</div><div class="q-opts">${it.opts.map((o, i) => `<button class="q-opt" type="button" data-opt="${i}"><kbd>${i + 1}</kbd><span>${esc(o.length > 70 ? o.slice(0, 70) + "…" : o)}</span></button>`).join("")}</div>`;
         } else if (q === "type") h = `<div class="fc-q-vi">${vi}</div>${twf}<div class="fc-q-sub">${n} chữ Hán · từ tiếng Trung là gì?</div>${form}${hint}`;
         else if (q === "ltype") h = `<button class="say-big" type="button" data-say-word title="Nghe lại" aria-label="Nghe lại">🔊</button>
@@ -1107,7 +1109,8 @@
         const box = $("fc-res"), r = it && it.res, wb = $("fc-wrong");
         box.hidden = !r;
         // Chọn / gõ sai: hiện lựa chọn sai ngay dưới chữ ở đầu thẻ (kèm nghĩa của từ đã chọn) để so ngay với đáp án
-        const showWrong = !!r && !r.ok && !!r.typed && r.typed !== "hết giờ" && it.q !== "tf";
+        // đã có khối "Các lựa chọn" (đánh dấu ✗ bạn chọn) thì không lặp lại ở đây
+        const showWrong = !!r && !r.ok && !!r.typed && r.typed !== "hết giờ" && it.q !== "tf" && !it.optsShown;
         wb.hidden = !showWrong;
         if (showWrong) {
             const whz = hzOnly(r.typed), di = whz && whz !== r.typed.replace(/\s/g, "") ? null : whz ? dictInfo(whz) : null;
@@ -1118,7 +1121,7 @@
         document.querySelectorAll("#rate-row .rate").forEach(b => b.classList.toggle("sugg", !!r && +b.dataset.rate === r.sugg));
         if (!r) return;
         box.className = "fc-res " + (r.ok ? "ok" : "bad");
-        box.innerHTML = (r.ok ? `✓ Đúng${r.why ? " (" + r.why + ")" : ""}` : showWrong ? "✗ Chưa đúng" : r.typed ? `✗ ${r.typed === "hết giờ" ? "Hết giờ" : `Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b>${esc(r.typed)}</b>`}` : "Chưa nhớ")
+        box.innerHTML = (r.ok ? `✓ Đúng${r.why ? " (" + r.why + ")" : ""}` : showWrong || (it.optsShown && r.typed && r.typed !== "hết giờ") ? "✗ Chưa đúng" : r.typed ? `✗ ${r.typed === "hết giờ" ? "Hết giờ" : `Bạn ${TYPED_Q.has(it.q) ? "gõ" : it.q === "build" ? "ghép" : "chọn"}: <b>${esc(r.typed)}</b>`}` : "Chưa nhớ")
             + (it.q === "tf" ? `<small>Câu hỏi: ${esc(it.g.hz)} = ${esc(it.tfShow)} → ${it.tfTrue ? "Đúng" : "Sai"}</small>` : "")
             + (!r.ok && r.typed && TYPED_Q.has(it.q) ? ` <button class="btn btn-sm" type="button" data-accept>Từ tôi gõ cũng đúng nghĩa</button>` : "")
             + `<small>Gợi ý: <b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r.sugg]}</b><span class="kb-only"> · Enter để nhận</span></small>`;
@@ -1508,6 +1511,33 @@
         return `<details class="fold"${open ? " open" : ""}><summary class="cf-head">🔀 Từng nhầm ${top.n > 1 ? top.n + " lần " : ""}với <b>${esc(top.hz)}</b><span class="fold-more"> — đặt cạnh để phân biệt</span></summary>
             <div class="fold-body cf-grid">${col(thz, g.py, g.hv, g.vi, true)}${col(top.hz, di.py, di.hv, di.vi, false)}</div></details>`;
     }
+    // Mặt sau câu hỏi 4 phương án: liệt kê lại cả 4 lựa chọn (đúng hay sai đều hiện), mỗi phương án kèm
+    // chữ Hán + pinyin + nghĩa, để đọc so sánh và nhớ luôn các từ nhiễu (người dùng yêu cầu, 12/2026).
+    // Dạng Thanh điệu (tone) không liệt kê vì các phương án là cách đọc sai, không phải từ.
+    const OPTS_BACK_Q = new Set(["pick", "mchz", "lchz", "mcloze", "colloc"]);
+    let WPOOL_MAP = null;
+    function optWord(hz, g) {
+        if (hzOnly(hz) === hzOnly(g.hz)) return { hz: g.hz, py: g.py || "", vi: meaningOnly(g.vi) || g.vi || "" };
+        if (!WPOOL_MAP) { WPOOL_MAP = new Map(); wordPool().forEach(o => WPOOL_MAP.set(o.hz, o)); }
+        const o = WPOOL_MAP.get(hzOnly(hz)), di = dictInfo(hzOnly(hz));
+        const vi = (o && o.vi) || meaningOnly(di.vi) || di.vi || "";
+        return { hz, py: (o && o.py) || di.py || "", vi: vi.split(/\s*\/\s*[（(]/)[0] };     // bỏ phần câu ví dụ kèm theo nghĩa "… / （例句）"
+    }
+    function optsBackHTML(it) {
+        if (!it || !it.q || !OPTS_BACK_Q.has(it.q) || !Array.isArray(it.opts) || it.opts.length < 2) return "";
+        const r = it.res, picked = r && r.typed, tw = it.twinTried || [];
+        const rows = it.opts.map((o, i) => {
+            const right = o === it.right, mine = !!picked && o === picked && !right, twin = !right && tw.includes(o);
+            const w = it.q === "pick" ? optWord(it.optHz && it.optHz[o] || "", it.g) : optWord(o, it.g);
+            const mean = it.q === "pick" ? o : w.vi;
+            const word = w.hz ? `<button class="op-hz" type="button" data-say="${esc(hzOnly(w.hz))}" title="Nghe">${esc(w.hz)}</button>${w.py ? `<span class="op-py">${esc(w.py)}</span>` : ""}` : "";
+            const tag = right ? (r && r.ok ? "✓ đúng" : "✓ đáp án") : mine ? "✗ bạn chọn" : twin ? "cùng nghĩa" : "";
+            return `<li class="op${right ? " right" : ""}${mine ? " mine" : ""}"><span class="op-n">${i + 1}</span>
+                <span class="op-main">${it.q === "pick" ? `<span class="op-vi">${viHTML(mean)}</span><span class="op-w">${word}</span>` : `<span class="op-w">${word}</span>${mean ? `<span class="op-vi">${viHTML(mean.length > 80 ? mean.slice(0, 80) + "…" : mean)}</span>` : ""}`}</span>
+                ${tag ? `<span class="op-tag">${tag}</span>` : ""}</li>`;
+        }).join("");
+        return `<div class="op-head">📋 Các lựa chọn</div><ol class="op-list">${rows}</ol>`;
+    }
     // Nghĩa bắt đầu bằng "…" (vd "…đến nay" của 以来): làm mờ phần "…" để đọc tự nhiên hơn
     function viHTML(vi) {
         const m = /^\s*(…+|\.{2,})\s*/.exec(vi || "");
@@ -1519,6 +1549,10 @@
         s.flipped = true;
         s.ms = performance.now() - s.t0;
         const it = s.queue[0], g = it.g;
+        const opb = it.sent || it.gram || it.np ? "" : optsBackHTML(it);
+        it.optsShown = !!opb;
+        $("fc-opts").innerHTML = opb;
+        $("fc-opts").hidden = !opb;
         if (it.sent) { flipSent(it); showActiveRes(it); return; }
         if (it.gram) { flipGram(it); showActiveRes(it); return; }
         if (it.np) { flipNp(it); showActiveRes(it); return; }

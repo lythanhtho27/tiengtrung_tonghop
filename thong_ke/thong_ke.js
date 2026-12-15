@@ -83,11 +83,23 @@
     }
 
     // Mọi thẻ SRS: [{ src, id, card, hz, py, vi }] — cùng bộ lọc với trang Hôm nay
+    // Thẻ đang tạm ẩn ở Buổi học hôm nay (cấp HSK trong skipLv, quyển Boya trong skipBooks, tên riêng Boya khi chia tầng):
+    // vẫn tính là đã học, nhưng KHÔNG tính vào số thẻ cần ôn / dự báo (giống hom_nay, trang chủ và HocSRS.dueMap)
+    function hiddenTest(D) {
+        const s = obj(D.hn.settings);
+        const skipLv = new Set((Array.isArray(s.skipLv) ? s.skipLv : []).map(Number));
+        const BT = window.HocSRS && HocSRS.boya, bo = BT ? BT.opts() : null;
+        return (src, id) => {
+            if (src === "hsk") return skipLv.has(parseInt(id, 10) || 0);
+            if (src === "boya" || src === "tv") return !!(BT && BT.hidden(id, bo));
+            return false;
+        };
+    }
     function collectCards(D) {
-        const out = [];
+        const out = [], isHidden = hiddenTest(D);
         const push = (src, id, card, hz, py, vi) => {
             if (!card || typeof card !== "object" || !hz || !HAN.test(hz)) return;
-            out.push({ src, id, card, hz: cleanHz(hz), py: py || "", vi: vi || "" });
+            out.push({ src, id, card, hz: cleanHz(hz), py: py || "", vi: vi || "", hidden: isHidden(src, id) });
         };
         const hs = obj(D.hsk.srs);
         Object.keys(hs).forEach(id => {
@@ -193,6 +205,7 @@
         for (let i = 0; i <= n; i++) bounds.push(addDays(sod, i));
         const sets = Array.from({ length: n }, () => new Set());
         cards.forEach(x => {
+            if (x.hidden) return;              // thẻ đang tạm ẩn: không phải ôn
             const due = +x.card.due;
             if (!due || isNaN(due)) return;
             let i;
@@ -332,7 +345,10 @@
         words.forEach(w => { if (w.iv >= MASTER_IV) mastered++; });
         const bySrc = {};
         cards.forEach(x => { bySrc[x.src] = (bySrc[x.src] || 0) + 1; });
-        M = { D, cards, words, days, has, fc30, fc7: fc30.slice(0, 7), mastered, learned: words.size, bySrc, streak: streakOf(days) };
+        // số chữ đang tạm ẩn (mọi thẻ của chữ đó đều ẩn) — để ghi chú cạnh số đến hạn
+        const vis = new Set(cards.filter(x => !x.hidden).map(x => x.hz));
+        const hiddenHz = new Set(cards.filter(x => x.hidden && !vis.has(x.hz)).map(x => x.hz));
+        M = { D, cards, words, days, has, fc30, fc7: fc30.slice(0, 7), mastered, learned: words.size, bySrc, streak: streakOf(days), hiddenN: hiddenHz.size };
         M.weeks = weekly(days);
         M.levels = levels(words);
         M.cpm = readingPoints(D);
@@ -410,7 +426,7 @@
             { v: M.mastered, l: "Đã thuộc", s: M.learned ? pct(M.mastered / M.learned) + " · ôn cách ≥ 21 ngày" : "ôn cách ≥ 21 ngày", c: "ok" },
             { v: M.learned - M.mastered, l: "Đang học", s: "chưa tới mốc 21 ngày" },
             { v: st.cur, l: "Ngày liên tiếp", s: "kỷ lục " + fmt(st.best) + " · " + fmt(st.activeDays) + " ngày có học", c: st.cur ? "warn" : "" },
-            { v: due, l: "Đến hạn hôm nay", s: due ? "gồm cả từ quá hạn" : "không còn từ nào", c: due > OVERLOAD ? "bad" : "pri", href: due ? "../hom_nay/hom_nay.html" : "" },
+            { v: due, l: "Đến hạn hôm nay", s: (due ? "gồm cả từ quá hạn" : "không còn từ nào") + (M.hiddenN ? " · không tính " + fmt(M.hiddenN) + " từ đang tạm ẩn" : ""), c: due > OVERLOAD ? "bad" : "pri", href: due ? "../hom_nay/hom_nay.html" : "" },
         ];
         $("ov-tiles").innerHTML = tiles.map(t => {
             const inner = `<b>${fmt(t.v)}</b><span class="t-l">${t.l}</span><span class="t-s">${t.s}</span>`;
@@ -433,6 +449,7 @@
         $("fc-alert").innerHTML = over.length
             ? `<div class="alert"><span>⚠️</span><div><b>Có ${over.length} ngày quá tải (> ${OVERLOAD} từ)</b>: ${over.slice(0, 6).map(x => (x.t === M.fc30[0].t ? "hôm nay" : WD[new Date(x.t).getDay()] + " " + ddmm(x.t)) + " (" + fmt(x.n) + ")").join(", ")}${over.length > 6 ? "…" : ""}. Nên ôn bớt trước hoặc giảm số từ mới mỗi ngày.</div></div>`
             : `<p class="ok-note">✓ 7 ngày tới có ${fmt(total7)} lượt từ cần ôn, không ngày nào quá ${OVERLOAD} từ.</p>`;
+        if (M.hiddenN) $("fc-alert").innerHTML += `<p class="muted small">⏸ Không tính ${fmt(M.hiddenN)} từ thuộc cấp HSK / quyển Boya đang tạm ẩn · <a href="../hom_nay/hom_nay.html#settings">sửa</a></p>`;
         const mk = (x, i, compact) => ({
             label: i === 0 ? (compact ? "Nay" : "Hôm nay") : compact ? ddmm(x.t) : WD[new Date(x.t).getDay()],
             sub: i === 0 ? "" : ddmm(x.t), v: x.n, strong: i === 0,
