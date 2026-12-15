@@ -402,7 +402,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: false, freqTier: true, npReview: false, npStep: false, npGoal: 8, boyaTier: true, skipBooks: [] }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: false, freqTier: true, npReview: false, npStep: false, npGoal: 8, boyaTier: true, skipBooks: [], sentShare: 0.2, dayTheme: true, cluster: false }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -580,8 +580,8 @@
 
     // ====================================================================== Câu ví dụ đổi mới từ bài đọc (doc_them/doc_sents.js)
     let sentsLoading = null;
-    function ensureSents() {
-        if (!S.settings.storyEx) return Promise.resolve(false);
+    function ensureSents(force) {         // force: Ôn bằng câu / bài Phân biệt cần kho câu kể cả khi tắt "Câu ví dụ từ truyện"
+        if (!S.settings.storyEx && !force) return Promise.resolve(false);
         if (window.DOC_SENTS) return Promise.resolve(true);
         if (sentsLoading) return sentsLoading;
         sentsLoading = new Promise(resolve => {
@@ -673,28 +673,40 @@
             // Từ mới đã nhớ ở lần ôn trước (iv ≥ 1, không phải từ cứng đầu): chọn chữ theo nghĩa / nghe chọn từ thay vì chỉ chọn nghĩa
             const step2 = reps >= 1 && iv >= 1 && g.forgot < HARD_MIN && S.settings.answer !== "type";
             if (!step2) return "pick";
-            const off = new Set(S.settings.qtOff || []);
-            const bag = shuffled(["mchz", "mchz", listen ? "lchz" : ""].filter(q => q && !off.has(q)));
+            const off = new Set(S.settings.qtOff || []), th = curTheme();
+            const base = th === "listen" && listen ? ["lchz", "lchz", "mchz"] : th === "rev" ? ["mchz", "build"] : ["mchz", "mchz", listen ? "lchz" : ""];
+            const bag = th === "listen" || th === "rev" ? base.filter(q => q && !off.has(q)) : shuffled(base.filter(q => q && !off.has(q)));
             for (const q of bag) if (prepChoice(it, q)) return q;
             return "pick";
         }
+        const th = curTheme();       // kiểu ôn của ngày: nghiêng tỉ lệ các dạng câu hỏi
         if (S.settings.answer === "type") {
+            if (th === "listen" && listen && x < 0.6) return "ltype";
             if (iv < 14) return listen && x < 0.25 ? "ltype" : "type";
-            if (x < 0.2) return "pick";
+            if (x < 0.2 && th !== "rev") return "pick";
             if (x < 0.4 && listen) return "ltype";
             it.ex = pickExample(g);
             return it.ex && it.ex.zh.indexOf(g.hz) >= 0 ? "cloze" : "type";
         }
         const off = new Set(S.settings.qtOff || []);
         let bag = [];
-        if (iv < 14) bag.push(["mchz", 4], ["build", 3], ["tone", 3]);
-        else {
+        if (iv < 14) {
+            if (th === "rev") bag.push(["mchz", 5], ["build", 5], ["tone", 1]);
+            else bag.push(["mchz", 4], ["build", 3], ["tone", 3]);
+            if (th === "listen" && listen) bag.push(["lchz", 8]);
+            if (th === "story") { it.ex = pickExample(g); if (it.ex && it.ex.zh.indexOf(g.hz) >= 0) bag.push(["mcloze", 8]); }
+        } else {
             it.ex = pickExample(g);
-            if (it.ex && it.ex.zh.indexOf(g.hz) >= 0) bag.push(["mcloze", 30]);
-            bag.push(["colloc", 20]);
-            bag.push(["build", 20]);
-            if (listen) bag.push(["lchz", 20]);
-            bag.push(["tf", 10]);
+            const W = th === "listen" ? { mcloze: 15, colloc: 10, build: 10, lchz: 60, tf: 5 }
+                : th === "rev" ? { mcloze: 10, colloc: 10, build: 40, lchz: 10, tf: 5, mchz: 30 }
+                : th === "story" ? { mcloze: 80, colloc: 10, build: 10, lchz: 10, tf: 5 }
+                : { mcloze: 30, colloc: 20, build: 20, lchz: 20, tf: 10 };
+            if (it.ex && it.ex.zh.indexOf(g.hz) >= 0) bag.push(["mcloze", W.mcloze]);
+            bag.push(["colloc", W.colloc]);
+            bag.push(["build", W.build]);
+            if (listen) bag.push(["lchz", W.lchz]);
+            bag.push(["tf", W.tf]);
+            if (W.mchz) bag.push(["mchz", W.mchz]);
         }
         bag = bag.filter(b => !off.has(b[0]));             // dạng người học đã tắt (settings.qtOff)
         if (!bag.length) return "pick";
@@ -1168,6 +1180,381 @@
         else if (word) speak(word);
     }
 
+    // ====================================================================== Mỗi ngày một kiểu ôn (12/2026: người dùng thấy ngày nào cũng ôn một kiểu nên nhàm)
+    // Lịch SRS không đổi, chỉ đổi cách hỏi. settings.dayTheme (mặc định bật); đổi riêng hôm nay: days[ngày].theme.
+    const THEMES = {
+        listen:  { icon: "🎧", name: "Ngày nghe", d: "nhiều câu nghe rồi chọn từ" },
+        sent:    { icon: "🧩", name: "Ngày ôn bằng câu", d: "khoảng 60% từ đã quen được ôn qua câu truyện" },
+        rev:     { icon: "✍️", name: "Ngày nhớ ngược", d: "nhìn nghĩa rồi chọn hoặc ghép chữ Hán" },
+        cf:      { icon: "🔀", name: "Ngày phân biệt", d: "mở đầu bằng bài phân biệt các cặp từ bạn hay nhầm" },
+        cluster: { icon: "🌳", name: "Ngày chùm từ", d: "từ có chung chữ được ôn liền nhau" },
+        story:   { icon: "📖", name: "Ngày truyện", d: "nhiều câu chọn từ điền vào câu truyện" },
+        mix:     { icon: "🎲", name: "Ngày trộn", d: "các kiểu câu hỏi xen kẽ như thường lệ" },
+    };
+    const WEEK_THEME = ["mix", "listen", "sent", "rev", "cf", "cluster", "story"];      // getDay(): 0 = Chủ nhật
+    const WD_VI = ["Chủ nhật", "Thứ Hai", "Thứ Ba", "Thứ Tư", "Thứ Năm", "Thứ Sáu", "Thứ Bảy"];
+    function listenAvail() { return "speechSynthesis" in window && !!window.HocActive && HocActive.audio().listen !== false; }
+    function sentShareBase() { return S.settings.sentShare == null ? 0.2 : Math.max(0, +S.settings.sentShare || 0); }
+    // Kiểu ôn hôm nay: { k, pick (người học tự chọn hôm nay), why (lý do phải đổi kiểu) }
+    function themeInfo() {
+        const d = S.days[dayKey()] || {};
+        const pick = d.theme && THEMES[d.theme] ? d.theme : "";
+        let k = pick || (S.settings.dayTheme === false ? "mix" : WEEK_THEME[new Date().getDay()]), why = "";
+        if (k === "listen" && !listenAvail()) { k = "rev"; why = "câu nghe đang tắt nên dùng ✍️ Nhớ ngược"; }
+        if (k === "sent" && !sentShareBase()) { k = "story"; why = "Ôn bằng câu đang tắt trong Cài đặt nên dùng 📖 Ngày truyện"; }
+        if (k === "cf" && !(window.HocSRS && HocSRS.allConfused(2).length)) { k = "cluster"; why = "chưa có cặp từ hay nhầm nên dùng 🌳 Chùm từ"; }
+        return { k, pick, why };
+    }
+    function sentShare(th) {
+        const base = sentShareBase();
+        if (!base) return 0;
+        return th.k === "sent" ? Math.max(base, 0.6) : th.k === "story" ? Math.max(base, 0.35) : base;
+    }
+    function curTheme() { return (session && session.theme) || ""; }
+
+    // ====================================================================== 🧩 Ôn bằng câu
+    // Từ đã quen (iv ≥ 3, không phải từ cứng đầu) được gom vào câu truyện chứa 1–4 từ đến hạn (doc_them/doc_sents.js).
+    // Đọc câu, chọn bản dịch đúng trong 3. Hiểu đúng → mọi từ trong câu được chấm theo mức người học chọn (gợi ý Nhớ);
+    // từ người học chạm để tra hoặc bỏ chọn "nhớ" thì được hỏi lại riêng như thẻ thường. Hiểu sai → mọi từ hỏi riêng.
+    const SS_MIN_IV = 3, SS_MAX_W = 4, SS_LEN = [6, 40], SS_SLOW = 25000;
+    function ssEligible(g) { return !g.ext && (g.forgot || 0) < HARD_MIN && groupIv(g) >= SS_MIN_IV && !!meaningOnly(g.vi); }
+    // Câu dùng được: có bản dịch, dài vừa phải, không lấy truyện dài chưa đọc (khỏi lộ tình tiết)
+    function ssSentOk(D, i) {
+        const s = D.s[i];
+        if (!s || !s[1]) return false;
+        const n = hanOnly(s[0]).length;
+        if (n < SS_LEN[0] || n > SS_LEN[1]) return false;
+        const t = D.t[s[2]];
+        return !!t && (doneTexts().has(t[0]) || !t[2]);
+    }
+    function buildSentItems(groups, share) {
+        const D = window.DOC_SENTS, covered = new Set(), items = [];
+        if (!D || !share || !groups.length) return { items, covered };
+        const want = Math.round(groups.length * share);
+        const bySent = new Map();             // chỉ số câu → các nhóm đến hạn có trong câu
+        groups.filter(ssEligible).forEach(g => {
+            const hz = hzOnly(g.hz);
+            (D.w[hz] || []).forEach(i => {
+                if (!ssSentOk(D, i) || D.s[i][0].indexOf(hz) < 0) return;
+                let a = bySent.get(i);
+                if (!a) bySent.set(i, a = []);
+                a.push(g);
+            });
+        });
+        const cands = Array.from(bySent.entries()).map(([i, gs]) => ({ i, gs, len: hanOnly(D.s[i][0]).length, r: Math.random() }));
+        // tham lam: câu chứa nhiều từ chưa được phủ nhất (tối đa 4), cùng số từ thì câu ngắn hơn
+        while (covered.size < want) {
+            let best = null, bs = -Infinity;
+            for (const c of cands) {
+                if (c.used) continue;
+                const n = Math.min(SS_MAX_W, c.gs.filter(g => !covered.has(g)).length);
+                if (!n) continue;
+                const sc = n * 100 - c.len + c.r * 8;
+                if (sc > bs) { bs = sc; best = c; }
+            }
+            if (!best) break;
+            best.used = true;
+            const gs = best.gs.filter(g => !covered.has(g)).slice(0, SS_MAX_W);
+            const it = makeSsItem(D, best.i, gs);
+            if (!it) continue;
+            gs.forEach(g => covered.add(g));
+            items.push(it);
+        }
+        return { items, covered };
+    }
+    const normSent = v => String(v || "").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, "");
+    function makeSsItem(D, i, gs) {
+        const s = D.s[i], t = D.t[s[2]], right = s[1], seen = new Set([normSent(right)]), dis = [];
+        const take = j => {
+            const v = D.s[j] && D.s[j][1];
+            if (!v || j === i || seen.has(normSent(v)) || dis.length >= 2) return;
+            seen.add(normSent(v)); dis.push(v);
+        };
+        // phương án nhiễu: bản dịch của câu khác có chung một trong các từ (dễ nhầm hơn câu ngẫu nhiên)
+        shuffled(Array.from(new Set([].concat(...gs.map(g => D.w[hzOnly(g.hz)] || []))))).forEach(take);
+        const len = hanOnly(s[0]).length;
+        for (let k = 0; k < 300 && dis.length < 2; k++) {
+            const j = Math.floor(Math.random() * D.s.length);
+            if (Math.abs(hanOnly(D.s[j][0]).length - len) <= 10) take(j);
+        }
+        if (dis.length < 2) return null;
+        return { ss: {
+            zh: s[0], vi: right, gs, unsure: new Set(), opts: shuffled([right].concat(dis)),
+            src: t[1], url: "../doc_them/doc_them.html?id=" + encodeURIComponent(t[0]) + "&s=" + encodeURIComponent(s[0].slice(0, 14)),
+        }, again: false };
+    }
+    // Câu có từ ôn: mặt trước gạch chân (chạm để tra), mặt sau tô sáng. Thay bằng ký hiệu trước để từ chứa nhau không lồng thẻ.
+    function ssZhHTML(e, back) {
+        let t = e.zh;
+        e.gs.map((g, k) => [hzOnly(g.hz), k]).sort((a, b) => b[0].length - a[0].length)
+            .forEach(([hz, k]) => { t = t.split(hz).join("\u0001" + k + "\u0002"); });
+        return esc(t).replace(/\u0001(\d+)\u0002/g, (m, k) => {
+            const hz = esc(hzOnly(e.gs[+k].hz));
+            return back ? `<mark>${zizuHTML(hzOnly(e.gs[+k].hz))}</mark>` : `<span class="ss-w${e.unsure.has(+k) ? " un" : ""}" data-ssw="${k}">${hz}</span>`;
+        });
+    }
+    // Pinyin cả câu (mặt sau): tách khớp dài nhất theo từ điển, không có thì pinyin từng chữ
+    function sentPinyin(zh) {
+        const out = [], a = Array.from(zh);
+        for (let i = 0; i < a.length;) {
+            if (!HAN.test(a[i])) { if (/[，。！？、；：,.!?]/.test(a[i]) && out.length) out[out.length - 1] += a[i]; i++; continue; }
+            let hit = 0;
+            for (let L = Math.min(4, a.length - i); L >= 2; L--) { const w = DICT.w[a.slice(i, i + L).join("")]; if (w && w[0]) { out.push(w[0]); hit = L; break; } }
+            if (!hit) { const c = DICT.c[a[i]]; out.push(c && c[0] ? c[0] : a[i]); hit = 1; }
+            i += hit;
+        }
+        return out.join(" ");
+    }
+    function renderSsCard(it) {
+        const s = session, e = it.ss;
+        it.res = null;
+        $("fc-mode").textContent = "🧩 Hiểu câu";
+        $("fc-mode").className = "fc-mode m-sent";
+        $("fc-src").innerHTML = `<span class="s-sent">Ôn bằng câu · ${e.gs.length} từ</span>`;
+        $("fc-again").hidden = true;
+        $("fc-hard").hidden = true;
+        $("fc-rare").hidden = true;
+        $("fc-front").className = "fc-front m-q m-ss";
+        $("fc-front").innerHTML = `<div class="fc-sent ss-sent">${ssZhHTML(e)}</div>
+            <button class="say" type="button" data-say="${esc(e.zh)}" title="Nghe cả câu" aria-label="Nghe cả câu">🔊</button>
+            <div class="fc-q-sub">Câu này nghĩa là gì? <small class="muted">Chưa chắc từ gạch chân nào thì chạm vào để xem nghĩa (từ đó sẽ được hỏi lại riêng).</small></div>
+            <div class="ss-look" id="ss-look" hidden></div>
+            <div class="q-opts ss-opts">${e.opts.map((o, i) => `<button class="q-opt" type="button" data-ssopt="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>`;
+        $("fc-back").hidden = true;
+        $("fcard").classList.remove("flipped");
+        $("fc-hint").hidden = true;
+        $("btn-flip").hidden = false;
+        $("btn-flip").innerHTML = "Không hiểu câu";
+        $("btn-flip").classList.remove("btn-primary");
+        $("rate-row").hidden = true;
+        s.t0 = performance.now();
+        window.scrollTo(0, 0);
+    }
+    function ssLook(it, k) {
+        const e = it.ss, g = e.gs[k];
+        if (!g) return;
+        e.unsure.add(k);
+        document.querySelectorAll(`#fc-front [data-ssw="${k}"]`).forEach(x => x.classList.add("un"));
+        const box = $("ss-look");
+        box.innerHTML = `<b class="cn">${esc(g.hz)}</b> <span class="w-py">${esc(g.py || "")}</span> — ${viHTML(meaningOnly(g.vi) || g.vi)}`;
+        box.hidden = false;
+        speak(hzOnly(g.hz));
+    }
+    function answerSs(it, i) {
+        const s = session, e = it.ss;
+        if (s.flipped) return;
+        const ok = i >= 0 && e.opts[i] === e.vi, slow = performance.now() - s.t0 > SS_SLOW;
+        it.res = { ok, typed: i >= 0 ? e.opts[i] : "", sugg: !ok ? 1 : slow ? 2 : 3, why: ok && slow ? "hơi lâu" : "" };
+        it.optsShown = true;            // khối các lựa chọn đã có ở mặt sau, không lặp dòng "Bạn chọn"
+        s.ansAt = Date.now();
+        flip();
+    }
+    function flipSs(it) {
+        const e = it.ss, ok = !!(it.res && it.res.ok);
+        if (!it.res) { it.res = { ok: false, typed: "", sugg: 1, why: "" }; it.optsShown = true; }
+        $("fc-front").className = "fc-front m-sent m-back";
+        $("fc-front").innerHTML = `<div class="fc-sent ss-sent">${ssZhHTML(e, true)}</div>
+            <button class="say" type="button" data-say="${esc(e.zh)}" title="Nghe cả câu" aria-label="Nghe cả câu">🔊</button>`;
+        $("fc-py").textContent = sentPinyin(e.zh);
+        $("fc-hv").textContent = "";
+        $("fc-vi").textContent = e.vi;
+        ["fc-twins", "fc-confuse", "fc-img"].forEach(id => { $(id).hidden = true; });
+        $("fc-extra").innerHTML = "";
+        $("fc-vis").innerHTML = "";
+        $("fc-note").innerHTML = "";
+        $("fc-ex").innerHTML = `<div class="ss-head">${ok ? "Các từ đang ôn trong câu · bỏ chọn từ bạn chưa chắc để hỏi lại riêng" : "Chưa hiểu câu: các từ này sẽ được hỏi lại riêng từng từ"}</div>
+            <div class="ss-words">${e.gs.map((g, k) => `<div class="ss-row${ok && !e.unsure.has(k) ? " on" : ""}">
+                ${ok ? `<button class="ss-chk" type="button" data-ssflag="${k}" aria-pressed="${!e.unsure.has(k)}">${e.unsure.has(k) ? "✗ chưa chắc" : "✓ nhớ"}</button>` : ""}
+                <button class="op-hz" type="button" data-say="${esc(hzOnly(g.hz))}">${esc(g.hz)}</button><span class="op-py">${esc(g.py || "")}</span>
+                <span class="ss-vi">${viHTML(meaningOnly(g.vi) || g.vi)}</span></div>`).join("")}</div>
+            <div class="sent-src">📖 ${esc(e.src)} · <a href="${esc(e.url)}" target="_blank" rel="noopener">Mở lại đoạn ↗</a></div>`;
+        const picked = it.res.typed;
+        $("fc-opts").innerHTML = `<div class="op-head">📋 Các lựa chọn</div><ol class="op-list one">${e.opts.map((o, i) => {
+            const right = o === e.vi, mine = !!picked && o === picked && !right;
+            return `<li class="op${right ? " right" : ""}${mine ? " mine" : ""}"><span class="op-n">${i + 1}</span><span class="op-main"><span class="op-vi">${esc(o)}</span></span>${right ? `<span class="op-tag">✓ đáp án</span>` : mine ? `<span class="op-tag">✗ bạn chọn</span>` : ""}</li>`;
+        }).join("")}</ol>`;
+        $("fc-opts").hidden = false;
+        ssRateLabels(it);
+        $("fc-back").hidden = false;
+        $("fcard").classList.add("flipped");
+        $("btn-flip").hidden = true;
+        $("rate-row").hidden = false;
+        if (S.settings.speak) speak(e.zh);
+    }
+    function ssRateLabels(it) {
+        const e = it.ss, n = e.gs.length, un = it.res && it.res.ok ? e.unsure.size : n, sure = n - un;
+        $("iv-1").textContent = "hỏi riêng " + n + " từ";
+        for (let r = 2; r <= 4; r++) $("iv-" + r).textContent = sure ? `${sure} từ` + (un ? ` · hỏi riêng ${un}` : "") : "hỏi riêng";
+    }
+    function ssToggle(it, k) {
+        const e = it.ss;
+        if (!it.res || !it.res.ok) return;
+        if (e.unsure.has(k)) e.unsure.delete(k); else e.unsure.add(k);
+        const b = document.querySelector(`#fc-ex [data-ssflag="${k}"]`);
+        if (b) { const on = !e.unsure.has(k); b.textContent = on ? "✓ nhớ" : "✗ chưa chắc"; b.setAttribute("aria-pressed", String(on)); b.closest(".ss-row").classList.toggle("on", on); }
+        ssRateLabels(it);
+    }
+    function rateSs(it, r) {
+        const s = session, e = it.ss, ok = !!(it.res && it.res.ok);
+        const ask = r === 1 || !ok ? e.gs.slice() : e.gs.filter((g, k) => e.unsure.has(k));
+        if (!s.practice) e.gs.forEach(g => { if (ask.indexOf(g) < 0) rateGroup(g, r, null, false); });
+        // từ chưa chắc: hỏi riêng ngay sau 2 thẻ nữa (để vẫn còn nhớ ngữ cảnh câu)
+        ask.forEach((g, k) => s.queue.splice(Math.min(s.queue.length, 2 + k), 0, { g, again: false }));
+        s.total += ask.length;
+        s.rated++; s.done++; s.stats[r]++;
+        s.ssN++; s.ssWords += e.gs.length - ask.length;
+        if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
+        save();
+        renderCard();
+    }
+
+    // ====================================================================== 🔀 Bài phân biệt cặp hay nhầm
+    // Lấy từ hoc_confuse_v1 (ghi khi chọn/gõ nhầm sang một từ Hán khác). Mỗi cặp 2 câu: một câu cho mỗi từ, che từ đó,
+    // chọn giữa hai từ. Mặt sau đặt hai từ cạnh nhau. Không ghi lịch ôn; đúng thì giảm 1 lần nhầm (HocSRS.easeConfusion),
+    // sai thì ghi thêm 1 lần nhầm và hỏi lại cuối phiên.
+    function cfSentence(hz) {
+        const D = window.DOC_SENTS;
+        if (D && D.w[hz]) {
+            const c = D.w[hz].filter(i => ssSentOk(D, i) && hanOnly(D.s[i][0]).length <= 30 && D.s[i][0].indexOf(hz) >= 0);
+            if (c.length) { const i = c[Math.floor(Math.random() * c.length)]; return { zh: D.s[i][0], vi: D.s[i][1], src: D.t[D.s[i][2]][1] }; }
+        }
+        const ex = exampleOfHz(hz);
+        return ex && ex.zh ? ex : null;
+    }
+    function cfItems(maxPairs) {
+        if (!window.HocSRS) return [];
+        const seen = new Set(), out = [];
+        let pairs = 0;
+        for (const p of HocSRS.allConfused(2)) {
+            if (pairs >= maxPairs) break;
+            const key = [p.a, p.b].sort().join("|");
+            if (seen.has(key)) continue;
+            seen.add(key);
+            const items = [[p.a, p.b], [p.b, p.a]].map(([t, o]) => {
+                const ex = cfSentence(t), vi = meaningOnly(dictInfo(t).vi);
+                return ex || vi ? { cf: { t, o, ex, vi, opts: shuffled([t, o]) }, again: false } : null;
+            }).filter(Boolean);
+            if (!items.length) continue;
+            pairs++;
+            out.push(...items);
+        }
+        return out;
+    }
+    function startCfDrill() {
+        const go = () => {
+            const items = cfItems(6);
+            if (!items.length) { toast("Chưa có cặp hay nhầm nào (cần nhầm ít nhất 2 lần)."); return; }
+            newSession([], true, 0, [], [], { front: shuffled(items), kind: "cf",
+                note: "🔀 Bài phân biệt cặp hay nhầm · <b>không thay đổi lịch ôn</b> · chọn đúng thì cặp đó dần biến khỏi danh sách" });
+        };
+        window.DOC_SENTS ? go() : ensureSents(true).then(go);
+    }
+    function renderCfCard(it) {
+        const s = session, c = it.cf, n = Math.max(2, hanOnly(c.t).length);
+        it.res = null;
+        $("fc-mode").textContent = "🔀 Phân biệt";
+        $("fc-mode").className = "fc-mode m-vi";
+        $("fc-src").innerHTML = `<span class="s-sent">Cặp hay nhầm</span>`;
+        $("fc-again").hidden = !it.again;
+        $("fc-hard").hidden = true;
+        $("fc-rare").hidden = true;
+        const gap = `<span class="gap">${"＿".repeat(n)}</span>`;
+        const q = c.ex
+            ? `<div class="fc-sent">${esc(c.ex.zh).split(esc(c.t)).join(gap)}</div>${c.ex.vi ? `<div class="fc-q-ctx">${esc(c.ex.vi)}</div>` : ""}<div class="fc-q-sub">Từ nào điền vào chỗ trống?</div>`
+            : `<div class="fc-q-vi">${esc(c.vi)}</div><div class="fc-q-sub">Từ nào mang nghĩa này?</div>`;
+        $("fc-front").className = "fc-front m-q";
+        $("fc-front").innerHTML = q + `<div class="q-opts q-hz">${c.opts.map((o, i) => `<button class="q-opt" type="button" data-cfopt="${i}"><kbd>${i + 1}</kbd><span>${esc(o)}</span></button>`).join("")}</div>`;
+        $("fc-back").hidden = true;
+        $("fcard").classList.remove("flipped");
+        $("fc-hint").hidden = true;
+        $("btn-flip").hidden = true;
+        $("rate-row").hidden = true;
+        s.t0 = performance.now();
+        window.scrollTo(0, 0);
+    }
+    function answerCf(it, i) {
+        const s = session, c = it.cf;
+        if (s.flipped || i < 0 || i >= c.opts.length) return;
+        it.res = { ok: c.opts[i] === c.t, typed: c.opts[i], sugg: 3, why: "" };
+        s.ansAt = Date.now();
+        flip();
+    }
+    function flipCf(it) {
+        const c = it.cf, ok = !!(it.res && it.res.ok), ti = dictInfo(c.t), oi = dictInfo(c.o);
+        $("fc-front").className = "fc-front m-back";
+        $("fc-front").innerHTML = c.ex
+            ? `<div class="fc-sent">${esc(c.ex.zh).split(esc(c.t)).join(`<mark>${zizuHTML(c.t)}</mark>`)}</div><button class="say" type="button" data-say="${esc(c.ex.zh)}" title="Nghe cả câu">🔊</button>`
+            : `<div class="fc-hz">${zizuHTML(c.t)}</div><button class="say" type="button" data-say="${esc(c.t)}" title="Nghe">🔊</button>`;
+        $("fc-py").textContent = c.ex ? sentPinyin(c.ex.zh) : ti.py;
+        $("fc-hv").textContent = "";
+        $("fc-vi").textContent = c.ex ? c.ex.vi || "" : "";
+        ["fc-twins", "fc-confuse", "fc-img", "fc-wrong"].forEach(id => { $(id).hidden = true; });
+        $("fc-extra").innerHTML = "";
+        $("fc-vis").innerHTML = "";
+        $("fc-note").innerHTML = "";
+        const oex = cfSentence(c.o);
+        const col = (hz, d, me, ex) => `<div class="cf-col${me ? " me" : ""}">
+            <div><span class="cf-hz">${zizuHTML(hz)}</span><span class="cf-py">${esc(d.py || "")}</span> <button class="say sm" type="button" data-say="${esc(hz)}" title="Nghe">🔊</button></div>
+            ${d.hv ? `<div class="cf-hv">${esc(String(d.hv).toUpperCase())}</div>` : ""}
+            ${d.vi ? `<div class="cf-vi">${viHTML(meaningOnly(d.vi) || d.vi)}</div>` : ""}
+            ${ex ? `<div class="cf-ex">${esc(ex.zh).split(esc(hz)).join(`<mark>${esc(hz)}</mark>`)}${ex.vi ? `<small>${esc(ex.vi)}</small>` : ""}</div>` : ""}</div>`;
+        $("fc-ex").innerHTML = "";
+        $("fc-opts").innerHTML = `<div class="op-head">🔀 Đặt cạnh nhau để phân biệt</div><div class="cf-grid">${col(c.t, ti, true, null)}${col(c.o, oi, false, oex)}</div>`;
+        $("fc-opts").hidden = false;
+        const box = $("fc-res");
+        box.hidden = false;
+        box.className = "fc-res " + (ok ? "ok" : "bad");
+        box.innerHTML = ok ? "✓ Đúng" : `✗ Bạn chọn <b>${esc(it.res ? it.res.typed : "")}</b> · câu này sẽ được hỏi lại cuối phiên`;
+        $("fc-back").hidden = false;
+        $("fcard").classList.add("flipped");
+        $("btn-flip").hidden = false;
+        $("btn-flip").innerHTML = "Tiếp tục <kbd>Enter</kbd>";
+        $("btn-flip").classList.add("btn-primary");
+        $("rate-row").hidden = true;
+    }
+    function doneCf(it) {
+        const s = session, c = it.cf, ok = !!(it.res && it.res.ok);
+        if (window.HocSRS) { if (ok) { if (!it.again) HocSRS.easeConfusion(c.t, c.o); } else HocSRS.recordConfusion(c.t, c.o); }
+        s.rated++;
+        if (!it.again) { s.done++; s.stats[ok ? 3 : 1]++; s.cfN++; if (ok) s.cfOk++; }
+        if (!ok) s.queue.push({ cf: Object.assign({}, c, { opts: shuffled(c.opts) }), again: true });
+        renderCard();
+    }
+
+    // ====================================================================== 🌳 Ôn theo chùm
+    // Chữ xuất hiện ở ≥ 2 từ đến hạn trong phiên làm gốc chùm; mỗi từ theo chữ gốc phổ biến nhất của nó.
+    // Các từ cùng chùm đứng liền nhau (giữ chỗ của từ đầu tiên trong chùm, nên thứ tự ưu tiên chung gần như không đổi).
+    const CL_SKIP = new Set(Array.from("子儿们的了着过么头得地"));      // hậu tố / hư từ: chung chữ này không giúp nhớ (盒子 · 镜子)
+    function clusterize(groups) {
+        const cnt = new Map(), chars = g => Array.from(new Set(Array.from(hzOnly(g.hz)))).filter(ch => !CL_SKIP.has(ch));
+        groups.forEach(g => chars(g).forEach(ch => cnt.set(ch, (cnt.get(ch) || 0) + 1)));
+        const anchor = new Map(), byA = new Map();
+        groups.forEach(g => {
+            let best = "", bn = 1;
+            chars(g).forEach(ch => { const n = cnt.get(ch); if (n > bn) { bn = n; best = ch; } });
+            if (best) { anchor.set(g, best); if (!byA.has(best)) byA.set(best, []); byA.get(best).push(g); }
+        });
+        const out = [], placed = new Set();
+        groups.forEach(g => {
+            if (placed.has(g)) return;
+            const a = anchor.get(g), mem = a ? byA.get(a).slice(0, 6) : null;
+            if (mem && mem.length >= 2 && mem.indexOf(g) >= 0) {
+                mem.forEach((m, i) => { placed.add(m); m.cl = { ch: a, i, mem }; out.push(m); });
+            } else { placed.add(g); g.cl = null; out.push(g); }
+        });
+        return out;
+    }
+    // Mặt sau: các từ cùng chùm đã ôn trong phiên + từ hiện tại; từ chưa tới chỉ báo số lượng (không lộ đáp án thẻ sau)
+    function clusterBackHTML(g) {
+        const cl = g && g.cl;
+        if (!cl) return "";
+        const seen = cl.mem.slice(0, cl.i + 1), later = cl.mem.length - seen.length;
+        return `<div class="op-head">🌳 Chùm chữ “${zizuHTML(cl.ch)}”</div><div class="cl-list">${seen.map(m => `<span class="cl-w${m === g ? " me" : ""}">
+            <button class="op-hz" type="button" data-say="${esc(hzOnly(m.hz))}">${esc(m.hz)}</button><span class="op-py">${esc(m.py || "")}</span>
+            <span class="cl-vi">${esc(meaningOnly(m.vi) || m.vi || "")}</span></span>`).join("")}
+            ${later ? `<span class="cl-more">+${later} từ nữa ở thẻ sau</span>` : ""}</div>`;
+    }
+
     // ====================================================================== Phiên ôn tập
     let session = null;
     let hardMap = new Map();         // chữ Hán -> số lần quên (để gắn nhãn 🧠 trên thẻ ôn thường)
@@ -1181,14 +1568,24 @@
         } catch (e) { console.warn("Không đọc được Câu của tôi", e); return []; }
     }
     // Trộn thẻ câu + ngữ pháp vào giữa thẻ từ (rải đều) để phiên không dồn về cuối
-    function mixQueue(groups, sents, grams) {
+    function mixQueue(groups, sents, grams, ssItems) {
         const q = groups.map(g => ({ g, again: false }));
         const extras = (sents || []).map(e => ({ sent: e, again: false }))
-            .concat((grams || []).map(gr => gr.np ? { np: gr, again: false } : { gram: gr, again: false }));
+            .concat((grams || []).map(gr => gr.np ? { np: gr, again: false } : { gram: gr, again: false }))
+            .concat(ssItems || []);
         if (!extras.length) return q;
-        const step = Math.max(1, Math.floor((q.length + extras.length) / extras.length));
-        extras.forEach((it, i) => q.splice(Math.min(q.length, i * step + Math.floor(step / 2)), 0, it));
-        return q;
+        // Rải đều theo tỉ lệ: thẻ phụ thứ j đứng ở vị trí ≈ (j + ½)·N/số thẻ phụ (kể cả khi thẻ phụ nhiều hơn thẻ từ).
+        // Không chen vào giữa một chùm từ đang liền nhau (ôn theo chùm).
+        const N = q.length + extras.length, out = [];
+        const inCluster = i => i > 0 && i < q.length && q[i].g.cl && q[i - 1].g.cl && q[i].g.cl.ch === q[i - 1].g.cl.ch;
+        let wi = 0;
+        extras.forEach((it, j) => {
+            let want = Math.round((j + 0.5) * N / extras.length) - j;      // số thẻ từ nên đứng trước thẻ phụ này
+            while (wi < q.length && (wi < want || inCluster(wi))) out.push(q[wi++]);
+            out.push(it);
+        });
+        while (wi < q.length) out.push(q[wi++]);
+        return out;
     }
     function gramDueList() {
         if (S.settings.grammar === false || !window.HocSRS || !window.HOC_EXTRA || !HOC_EXTRA.grammar) return [];
@@ -1279,17 +1676,23 @@
             today: { n: ((o.days || {})[dayKey()] || {}).n || 0 },
         }));
     }
-    function newSession(groups, practice, remainAfter, sents, grams) {
+    // extra (không bắt buộc): { ss: thẻ ôn bằng câu, front: thẻ đặt đầu phiên (bài phân biệt), kind: "cf" (phiên chỉ có bài phân biệt), note }
+    function newSession(groups, practice, remainAfter, sents, grams, extra) {
         hardMap = new Map(collectHard().map(g => [g.key, g.forgot]));
         LEARNED = null;
         sents = sents || [];
         grams = grams || [];
+        extra = extra || {};
+        const ss = extra.ss || [], front = extra.front || [];
         session = {
-            queue: mixQueue(groups, sents, grams),
-            total: groups.length + sents.length + grams.length, done: 0, rated: 0,
+            queue: front.concat(mixQueue(groups, sents, grams, ss)),
+            total: groups.length + sents.length + grams.length + ss.length + front.length, done: 0, rated: 0,
             stats: { 1: 0, 2: 0, 3: 0, 4: 0 },
             remainAfter: remainAfter || 0,
             practice: !!practice,
+            kind: extra.kind || "",
+            theme: practice ? "" : themeInfo().k,
+            ssWords: 0, ssN: 0, cfOk: 0, cfN: 0,
             flipped: false, t0: 0, ms: 0,
         };
         readDone = null;
@@ -1297,6 +1700,7 @@
         ensureSents();
         document.body.classList.add("in-review");
         $("practice-note").hidden = !practice;
+        if (practice) $("practice-note").innerHTML = extra.note || "🎯 Luyện riêng từ cứng đầu · <b>không thay đổi lịch ôn</b> (chấm “Quên” cũng không sao)";
         show("review");
         renderCard();
     }
@@ -1305,6 +1709,15 @@
             ensureNP().then(ok => { if (!ok) S.settings.npReview = false; startReview(); });     // không nạp được thì bỏ qua phần ngữ pháp HSK phiên này
             return;
         }
+        const th = themeInfo(), share = sentShare(th);
+        // Ôn bằng câu / bài phân biệt cần kho câu truyện (doc_sents.js ~2,6MB, nạp lười một lần)
+        if (!window.DOC_SENTS && !ssLoadTried && (share || th.k === "cf")) {
+            ssLoadTried = true;
+            toast("Đang nạp câu truyện…");
+            ensureSents(true).then(() => startReview());
+            return;
+        }
+        readDone = null;
         const all = collectDue();
         const sAll = sentDue();
         const gAll = gramDueList().concat(npDueList());
@@ -1314,12 +1727,22 @@
         if (limit && all.length + sAll.length + gAll.length > limit) {
             const avail = Math.max(0, limit - grams.length);
             let ns = Math.min(sAll.length, Math.max(sAll.length ? 1 : 0, Math.round(avail * 0.3)));
-            let nw = Math.min(all.length, avail - ns);
-            ns = Math.min(sAll.length, avail - nw);
+            // thẻ câu gom nhiều từ một lượt: cho phép lấy thêm từ (mỗi câu ~2 từ) để giữ đúng số lượt hỏi
+            let nw = Math.min(all.length, Math.round((avail - ns) * (1 + share * 0.5)));
+            ns = Math.min(sAll.length, Math.max(0, avail - nw));
             groups = pickWithYoung(all, nw).groups; sents = sAll.slice(0, ns);
         }
-        newSession(groups, false, all.length + sAll.length + gAll.length - groups.length - sents.length - grams.length, sents, grams);
+        const remain = all.length + sAll.length + gAll.length - groups.length - sents.length - grams.length;
+        // 🧩 Ôn bằng câu: một phần từ đã quen được ôn qua câu truyện chứa 1–4 từ đến hạn
+        const ssb = buildSentItems(groups, share);
+        let wordGroups = groups.filter(g => !ssb.covered.has(g));
+        // 🌳 Ôn theo chùm: từ có chung chữ đứng liền nhau
+        if (th.k === "cluster" || S.settings.cluster) wordGroups = clusterize(wordGroups);
+        // 🔀 Ngày phân biệt: mở đầu bằng bài phân biệt các cặp hay nhầm (không ghi lịch ôn)
+        const front = th.k === "cf" ? cfItems(3) : [];
+        newSession(wordGroups, false, remain, sents, grams, { ss: ssb.items, front });
     }
+    let ssLoadTried = false;
     // Ôn nốt từ non còn đến hạn, gom theo bài (từ cùng bài gợi nhớ cho nhau)
     function lessonKey(g) {
         const c = g.cards[0], id = String(c.id);
@@ -1378,8 +1801,11 @@
         let m = S.settings.cardMode || "mix";
         if (m === "mix") {
             const reps = Math.min.apply(null, g.cards.map(c => (c.card && c.card.reps) || 0));
+            const th = curTheme(), x = Math.random();
             if (reps <= 1) m = "hz";                       // thẻ mới học: nhận diện chữ trước
-            else { const x = Math.random(); m = x < 0.5 ? "hz" : x < 0.8 ? "vi" : "listen"; }
+            else if (th === "listen") m = x < 0.3 ? "hz" : x < 0.4 ? "vi" : "listen";
+            else if (th === "rev") m = x < 0.3 ? "hz" : x < 0.9 ? "vi" : "listen";
+            else m = x < 0.5 ? "hz" : x < 0.8 ? "vi" : "listen";
         }
         if (!MODES[m]) m = "hz";
         if (m === "vi" && !meaningOnly(g.vi)) m = "hz";                 // không có nghĩa thì không hỏi ngược được
@@ -1432,9 +1858,14 @@
         showActiveRes(null);
         $("btn-flip").innerHTML = "Lật thẻ <kbd>Space</kbd>";
         $("btn-flip").classList.add("btn-primary");
+        const cl = g && g.cl;          // chùm từ chung chữ (ôn theo chùm)
+        $("fc-clchip").hidden = !cl;
+        if (cl) { $("fc-clchip").textContent = `🌳 ${cl.ch} · ${cl.i + 1}/${cl.mem.length}`; $("fc-clchip").title = `Chùm từ có chữ “${cl.ch}”: ôn liền nhau`; }
         if (it.sent) { renderSentCard(it); return; }
         if (it.gram) { renderGramCard(it); return; }
         if (it.np) { renderNpCard(it); return; }
+        if (it.ss) { renderSsCard(it); return; }
+        if (it.cf) { renderCfCard(it); return; }
         if (!it.mode) {
             it.q = activeOn() ? pickActive(it) : "";
             it.mode = it.q || pickMode(g);
@@ -1549,10 +1980,13 @@
         s.flipped = true;
         s.ms = performance.now() - s.t0;
         const it = s.queue[0], g = it.g;
-        const opb = it.sent || it.gram || it.np ? "" : optsBackHTML(it);
+        const opb = it.sent || it.gram || it.np || it.ss || it.cf ? "" : optsBackHTML(it);
         it.optsShown = !!opb;
         $("fc-opts").innerHTML = opb;
         $("fc-opts").hidden = !opb;
+        $("fc-cl").hidden = true;
+        if (it.ss) { flipSs(it); showActiveRes(it); return; }
+        if (it.cf) { flipCf(it); return; }
         if (it.sent) { flipSent(it); showActiveRes(it); return; }
         if (it.gram) { flipGram(it); showActiveRes(it); return; }
         if (it.np) { flipNp(it); showActiveRes(it); return; }
@@ -1584,6 +2018,9 @@
                 <div class="zh">${zh}</div>${ex.py ? `<div class="py">${esc(ex.py)}</div>` : ""}${ex.vi ? `<div class="vi">${esc(ex.vi)}</div>` : ""}
                 ${ex.url ? `<div class="sent-src">📖 ${esc(ex.src)} · <a href="${esc(ex.url)}" target="_blank" rel="noopener">Mở lại đoạn ↗</a></div>` : ""}`;
         } else $("fc-ex").innerHTML = "";
+        const clb = clusterBackHTML(g);
+        $("fc-cl").innerHTML = clb;
+        $("fc-cl").hidden = !clb;
         showActiveRes(it);
         const nb = $("fc-note");
         nb.dataset.hz = g.hz;
@@ -1627,6 +2064,8 @@
         if (it.sent) { rateSent(it, r); return; }
         if (it.gram) { rateGram(it, r); return; }
         if (it.np) { rateNp(it, r); return; }
+        if (it.ss) { rateSs(it, r); return; }
+        if (it.cf) { doneCf(it); return; }      // bài phân biệt: không có mức chấm, chỉ "Tiếp tục"
         if (s.practice) {                       // luyện riêng: không ghi gì vào lịch ôn / bộ đếm
             s.rated++;
             if (!it.again) { s.stats[r]++; s.done++; }
@@ -1634,29 +2073,33 @@
             renderCard();
             return;
         }
-        // Lần ôn đầu tiên của từ mới (chưa quên lần nào, chưa ôn quá 1 lần, không chạm tới trong hôm nay): đo tỉ lệ nhớ từ mới
-        const sod0 = startOfDay();
-        const firstRev = !it.again && it.g.cards.some(c => c.card && !c.card.lapses && (c.card.reps || 0) <= 1 && (c.card.iv || 0) <= 1 && (c.card.last || c.card.first || 0) < sod0);
         // chỉ đo tốc độ ở lần hỏi đầu (giống hsk_lotrinh) và chỉ khi mặt trước là chữ Hán
         const ms = it.again || it.mode !== "hz" ? null : s.ms;
+        rateGroup(it.g, r, ms, it.again);
+        s.rated++;
+        if (!it.again) { s.stats[r]++; s.done++; }
+        if (r === 1) s.queue.push({ g: it.g, again: true });      // Quên: hỏi lại cuối hàng đợi trong phiên
+        if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
+        save();
+        renderCard();
+    }
+    // Ghi điểm chấm r cho mọi thẻ của một nhóm (chữ Hán) + bộ đếm ngày. Dùng cho thẻ từ và cho Ôn bằng câu (nhiều nhóm một lúc).
+    function rateGroup(g, r, ms, again) {
+        // Lần ôn đầu tiên của từ mới (chưa quên lần nào, chưa ôn quá 1 lần, không chạm tới trong hôm nay): đo tỉ lệ nhớ từ mới
+        const sod0 = startOfDay();
+        const firstRev = !again && g.cards.some(c => c.card && !c.card.lapses && (c.card.reps || 0) <= 1 && (c.card.iv || 0) <= 1 && (c.card.last || c.card.first || 0) < sod0);
         const touched = new Set();
-        it.g.cards.forEach(c => {
+        g.cards.forEach(c => {
             try {
                 const n = SOURCES[c.src].rate(c.id, r, ms);
                 if (n) { c.card = n; touched.add(c.src); }
             } catch (e) { console.error("Không ghi được thẻ", c, e); }
         });
         touched.forEach(src => SOURCES[src].summary());
-        s.rated++;
-        if (!it.again) { s.stats[r]++; s.done++; }
-        if (r === 1) s.queue.push({ g: it.g, again: true });      // Quên: hỏi lại cuối hàng đợi trong phiên
         const d = today();
         d.r = (d.r || 0) + 1;
         if (r >= 3) d.c = (d.c || 0) + 1;      // số lượt Nhớ/Dễ (tổng kết ngày: nhớ c/r)
         if (firstRev) { d.f1 = (d.f1 || 0) + 1; if (r >= 2) d.f1ok = (d.f1ok || 0) + 1; }      // lần ôn đầu của từ mới: Khó trở lên = còn nhớ
-        if (checkDayOk()) toast(`🔥 Chuỗi ngày học: ${S.streak.count} ngày!`);
-        save();
-        renderCard();
     }
     // ---------------------------------------------------------------------- Thẻ "✂️ Câu của tôi" (điền từ)
     const hanOnly = t => Array.from(String(t || "")).filter(ch => HAN.test(ch)).join("");
@@ -1774,6 +2217,8 @@
     function sayCur(slow) {
         const it = curItem();
         if (!it) return;
+        if (it.ss) { speak(it.ss.zh, slow ? 0.5 : undefined); return; }                 // câu không bị che nên nghe trước cũng được
+        if (it.cf) { if (session.flipped) speak(it.cf.ex ? it.cf.ex.zh : it.cf.t, slow ? 0.5 : undefined); return; }
         if (it.sent) { if (session.flipped) speak(it.sent.zh, slow ? 0.5 : undefined); return; }
         if (it.gram) { if (session.flipped) speak(it.gram.zh, slow ? 0.5 : undefined); return; }
         if (it.np) { if (session.flipped) speak(it.np.e.full, slow ? 0.5 : undefined); return; }
@@ -1995,7 +2440,10 @@
         $("res-score").textContent = t ? pct + "%" : "–";
         $("res-title").textContent = !t ? "Chưa ôn thẻ nào" : quit && remain.length ? "Đã dừng phiên ôn" : "Xong phần ôn tập!";
         $("res-sub").innerHTML = t
-            ? `Đã ôn <b>${fmt(t)}</b> thẻ, nhớ được <b>${pct}%</b>. ${remain.length ? `Còn <b>${fmt(remain.length)}</b> thẻ đến hạn.` : "Không còn thẻ nào đến hạn."}`
+            ? `Đã ôn <b>${fmt(t)}</b> thẻ, nhớ được <b>${pct}%</b>.`
+              + (s.ssN ? ` 🧩 <b>${fmt(s.ssWords)}</b> từ được ôn qua <b>${fmt(s.ssN)}</b> câu.` : "")
+              + (s.cfN ? ` 🔀 Phân biệt đúng <b>${s.cfOk}/${s.cfN}</b> câu.` : "")
+              + ` ${remain.length ? `Còn <b>${fmt(remain.length)}</b> thẻ đến hạn.` : "Không còn thẻ nào đến hạn."}`
             : "Bạn có thể quay lại ôn bất cứ lúc nào.";
         $("res-stats").innerHTML = [
             [s.stats[1], "Quên"], [s.stats[2], "Khó"], [s.stats[3] + s.stats[4], "Nhớ / Dễ"], ["🔥 " + currentStreak(), "ngày liên tiếp"],
@@ -2027,6 +2475,22 @@
     function finishPractice(s, quit) {
         const t = s.stats[1] + s.stats[2] + s.stats[3] + s.stats[4];
         const pct = t ? Math.round((s.stats[3] + s.stats[4]) / t * 100) : 0;
+        if (s.kind === "cf") {
+            const left = window.HocSRS ? HocSRS.allConfused(2).length : 0;
+            $("res-score").textContent = t ? pct + "%" : "–";
+            $("res-title").textContent = !t ? "Chưa làm câu nào" : quit ? "Đã dừng bài phân biệt" : "Xong bài phân biệt!";
+            $("res-sub").innerHTML = (t ? `Phân biệt đúng ngay lần đầu <b>${s.cfOk}/${s.cfN}</b> câu. ` : "")
+                + "Chọn đúng thì cặp đó bớt một lần nhầm, đủ thì tự biến khỏi danh sách. Bài này không thay đổi lịch ôn."
+                + (left ? ` Còn <b>${fmt(left)}</b> cặp hay nhầm.` : " Không còn cặp hay nhầm nào 🎉");
+            $("res-stats").innerHTML = [[s.cfOk, "Đúng ngay"], [s.cfN - s.cfOk, "Phải làm lại"], [fmt(left), "cặp còn lại"], ["🔥 " + currentStreak(), "ngày liên tiếp"]]
+                .map(x => `<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("");
+            $("res-actions").innerHTML = (left ? `<button class="btn btn-primary" id="res-again">🔀 Làm thêm</button>` : "") + `<button class="btn" id="res-home">Về buổi học hôm nay</button>`;
+            if ($("res-again")) $("res-again").onclick = startCfDrill;
+            $("res-home").onclick = () => { session = null; show("home"); renderHome(); };
+            session = null;
+            show("done");
+            return;
+        }
         const noNote = collectHard().filter(g => !(window.HocNotes && HocNotes.get(g.hz))).length;
         $("res-score").textContent = t ? pct + "%" : "–";
         $("res-title").textContent = !t ? "Chưa luyện từ nào" : quit ? "Đã dừng phiên luyện" : "Xong phần luyện từ cứng đầu!";
@@ -2132,7 +2596,8 @@
             cbox.hidden = !conf.length;
             if (conf.length) {
                 cbox.innerHTML = `<div class="confuse-head"><h3>🔀 Cặp hay nhầm của bạn (${conf.length})</h3>
-                    <button class="btn btn-sm" id="btn-confuse" type="button">🎯 Luyện cặp hay nhầm</button></div>
+                    <span><button class="btn btn-sm btn-primary" id="btn-cfdrill2" type="button">🔀 Bài phân biệt</button>
+                    <button class="btn btn-sm" id="btn-confuse" type="button">🎯 Luyện từng từ</button></span></div>
                     <div class="cf-pairs">${conf.slice(0, 12).map(p => `<span class="cf-pair"><b>${zizuHTML(p.a)}</b> ↔ <b>${zizuHTML(p.b)}</b> <small>${p.n}×</small></span>`).join("")}</div>`;
             } else cbox.innerHTML = "";
         }
@@ -2554,6 +3019,24 @@
         const tgt = (ids && ids.length && $(ids[0])) || box;
         setTimeout(() => tgt.scrollIntoView({ block: "center" }), 50);
     }
+    // Dòng "kiểu ôn hôm nay" ở bước 1 + ô đổi riêng cho hôm nay (days[ngày].theme)
+    function renderTheme(nDue) {
+        const box = $("review-theme"), th = themeInfo(), T = THEMES[th.k], wd = new Date().getDay();
+        const on = S.settings.dayTheme !== false || th.pick;
+        box.hidden = !nDue && th.k !== "cf";
+        if (box.hidden) return;
+        const share = sentShare(th), cfN = th.k === "cf" && window.HocSRS ? Math.min(3, HocSRS.allConfused(2).length) : 0;
+        const extra = [share && th.k !== "sent" ? `🧩 khoảng ${Math.round(share * 100)}% từ đã quen ôn qua câu` : "", (th.k === "cluster" || S.settings.cluster) && th.k !== "cluster" ? "🌳 ôn theo chùm" : "",
+            cfN ? `mở đầu bằng ${cfN} cặp hay nhầm` : ""].filter(Boolean).join(" · ");
+        const opts = [`<option value="">${S.settings.dayTheme === false ? "Không đổi (tắt)" : "Theo thứ trong tuần"}</option>`]
+            .concat(Object.keys(THEMES).map(k => `<option value="${k}"${th.pick === k ? " selected" : ""}>${THEMES[k].icon} ${THEMES[k].name}</option>`)).join("");
+        box.innerHTML = `<span class="th-icon">${T.icon}</span><div class="th-body">
+            <b>${on ? `${WD_VI[wd]} · ${esc(T.name)}` : "Cách ôn hôm nay"}</b><span class="muted">: ${esc(T.d)}.</span>
+            ${th.why ? `<small class="muted">(${esc(th.why)})</small>` : ""}
+            ${extra ? `<div class="th-extra">${extra}</div>` : ""}
+            <label class="th-pick">Đổi hôm nay: <select id="opt-theme-today">${opts}</select></label>
+            ${th.k === "cf" ? "" : window.HocSRS && HocSRS.allConfused(2).length ? ` <a href="#" id="btn-cfdrill">🔀 Làm bài phân biệt</a>` : ""}</div>`;
+    }
     function renderHome() {
         const due = collectDue();
         const sdue = sentDue();
@@ -2652,6 +3135,7 @@
             + (sdue.length ? `<span class="src-chip">✂️ ${esc(SENT_LABEL)}<b>${fmt(sdue.length)}</b></span>` : "")
             + (gdue.length ? `<span class="src-chip">📐 Ngữ pháp Boya<b>${fmt(gdue.length)}</b></span>` : "")
             + (npN ? `<span class="src-chip">📐 Ngữ pháp HSK<b>${fmt(npN)}</b></span>` : "");
+        renderTheme(nDue);
         // Dòng nhắc thẻ đang tạm ẩn (chỉnh trong ⚙️ Cài đặt)
         const hideHsk = (S.settings.skipLv || []).length ? `HSK ${S.settings.skipLv.join(", ")}` : "";
         const hideBoya = BT && (S.settings.skipBooks || []).length ? S.settings.skipBooks.map(b => (BT.BOOKS.find(x => x[0] === b) || [b, b])[1]).join(", ") : "";
@@ -2679,6 +3163,9 @@
         renderQt();
         if (window.HocActive) { $("opt-recall").value = HocActive.settings().recall; $("opt-listen").checked = !!HocActive.audio().listen; }
         $("opt-story").checked = !!S.settings.storyEx;
+        $("opt-sent-share").value = String(sentShareBase() >= 0.4 ? 0.4 : sentShareBase() > 0 ? 0.2 : 0);
+        $("opt-day-theme").checked = S.settings.dayTheme !== false;
+        $("opt-cluster").checked = !!S.settings.cluster;
         $("opt-auto-next").checked = !!S.settings.autoNext;
         $("opt-grammar").checked = S.settings.grammar !== false;
         $("opt-np-review").checked = S.settings.npReview !== false;
@@ -2884,6 +3371,18 @@
         if (e.target.closest("[data-accept]") && cur && cur.res) { cancelAuto(); cur.res = { ok: true, typed: "", sugg: cur.hint ? 2 : 3, why: "bạn xác nhận" }; showActiveRes(cur); }
     });
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
+    $("opt-sent-share").onchange = e => { S.settings.sentShare = +e.target.value; save(); renderHome(); };
+    $("opt-day-theme").onchange = e => { S.settings.dayTheme = e.target.checked; save(); renderHome(); };
+    $("opt-cluster").onchange = e => { S.settings.cluster = e.target.checked; save(); renderHome(); };
+    $("review-theme").addEventListener("change", e => {
+        if (e.target.id !== "opt-theme-today") return;
+        const d = today();
+        if (e.target.value) d.theme = e.target.value; else delete d.theme;
+        save(); renderHome();
+    });
+    $("review-theme").addEventListener("click", e => {
+        if (e.target.closest("#btn-cfdrill")) { e.preventDefault(); startCfDrill(); }
+    });
     $("opt-grammar").onchange = e => { S.settings.grammar = e.target.checked; save(); renderHome(); };
     $("opt-np-review").onchange = e => { S.settings.npReview = e.target.checked; save(); renderHome(); };
     $("opt-np-step").onchange = e => { S.settings.npStep = e.target.checked; save(); renderHome(); };
@@ -2928,6 +3427,7 @@
     });
     if ($("confuse-box")) $("confuse-box").addEventListener("click", e => {
         if (e.target.closest("#btn-confuse")) startConfusePractice();
+        if (e.target.closest("#btn-cfdrill2")) startCfDrill();
     });
     $("sent-toggle").onclick = () => { S.settings.sentOpen = S.settings.sentOpen === false; save(); renderSentBox(); };
     $("sent-more").onclick = () => { sentAll = !sentAll; renderSentBox(); };
@@ -2953,6 +3453,8 @@
     if (window.HocNotes) HocNotes.onChange(() => { if (!$("home").hidden && !document.querySelector("#hard-list textarea")) renderHard(); });
     $("btn-flip").onclick = () => {
         const it = curItem();
+        if (it && it.cf) { if (session.flipped) rate(3); return; }                // bài phân biệt: nút "Tiếp tục"
+        if (it && it.ss && !session.flipped) { answerSs(it, -1); return; }         // "Không hiểu câu"
         if (it && (it.gram || it.np) && !session.flipped) { it.res = { ok: false, typed: "", sugg: 1, why: "" }; flip(); return; }
         it && it.q && !it.self ? answerActive(false, "") : flip();
     };
@@ -2972,6 +3474,19 @@
             return;
         }
         if (e.target.closest(".note-box") || e.target.closest("[data-zizu]")) return;   // ghi chú / Họ chữ tự xử lý
+        const cur0 = curItem();
+        if (cur0 && cur0.ss) {
+            const w = e.target.closest("[data-ssw]");
+            if (w && !session.flipped) { ssLook(cur0, +w.dataset.ssw); return; }
+            const so = e.target.closest("[data-ssopt]");
+            if (so && !session.flipped) { answerSs(cur0, +so.dataset.ssopt); return; }
+            const fl = e.target.closest("[data-ssflag]");
+            if (fl && session.flipped) { ssToggle(cur0, +fl.dataset.ssflag); return; }
+        }
+        if (cur0 && cur0.cf) {
+            const co = e.target.closest("[data-cfopt]");
+            if (co && !session.flipped) { answerCf(cur0, +co.dataset.cfopt); return; }
+        }
         const gopt = e.target.closest("[data-gopt]"), cur = curItem();
         if (gopt && cur && cur.gram && !session.flipped) { chooseGramOpt(cur, +gopt.dataset.gopt); return; }
         if (gopt && cur && cur.np && !session.flipped) { chooseNpOpt(cur, +gopt.dataset.gopt); return; }
@@ -3000,7 +3515,7 @@
         const say = e.target.closest("[data-say]");
         if (say) { e.stopPropagation(); speak(say.dataset.say); return; }
         if (e.target.closest("#fc-say")) { e.stopPropagation(); sayCur(); return; }
-        if (cur && ((cur.q && !cur.self) || cur.gram || cur.np)) return;                                          // ôn chủ động / ngữ pháp: phải trả lời, không lật bằng cách chạm thẻ
+        if (cur && ((cur.q && !cur.self) || cur.gram || cur.np || cur.ss || cur.cf)) return;                      // ôn chủ động / ngữ pháp / câu: phải trả lời, không lật bằng cách chạm thẻ
         flip();
     });
     $("rate-row").addEventListener("click", e => { const b = e.target.closest("[data-rate]"); if (b) rate(+b.dataset.rate); });
@@ -3015,6 +3530,17 @@
         const tag = e.target && e.target.tagName;
         if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
         const it0 = curItem(), need = it0 && it0.q && !it0.self && !session.flipped;       // đang chờ trả lời
+        if (it0 && it0.cf) {                    // bài phân biệt: 1–2 chọn; xong thì Enter / Space / số để sang câu sau
+            if (!session.flipped && /^[1-4]$/.test(e.key)) { e.preventDefault(); answerCf(it0, +e.key - 1); }
+            else if (session.flipped && (e.key === "Enter" || e.key === " " || /^[1-4]$/.test(e.key)) && Date.now() - (session.ansAt || 0) > 350) { e.preventDefault(); rate(3); }
+            else if (e.key === "Escape") finishReview(true);
+            return;
+        }
+        if (it0 && it0.ss && !session.flipped) {   // ôn bằng câu: 1–3 chọn bản dịch
+            if (/^[1-3]$/.test(e.key)) { e.preventDefault(); answerSs(it0, +e.key - 1); }
+            else if (e.key === "Escape") finishReview(true);
+            return;
+        }
         if (it0 && it0.gram && !session.flipped && /^[1-4]$/.test(e.key)) {
             e.preventDefault(); chooseGramOpt(it0, +e.key - 1);
         } else if (it0 && it0.np && !session.flipped && /^[1-4]$/.test(e.key)) {

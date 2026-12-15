@@ -95,6 +95,7 @@
                     learnMode: "active",  // cách học từ mới: "active" (Học chủ động) | "classic" (Lật thẻ)
                     recall: "type",       // bước tự nhớ lại: "type" (gõ chữ Hán / pinyin) | "self" (tự chấm)
                     sameDay: true,        // nhớ lại từ mới trong ngày (sau 10 phút + buổi tối)
+                    preRead: true,        // đọc truyện nhỏ / câu ngữ cảnh chứa từ của bài trước khi học (hsk_story_data.js)
                     qtLearn: ["meaning", "pinyin", "hanzi", "listen", "cloze"],     // loại câu hỏi khi học bài mới (luyện tập bài + kiểm tra chặng)
                     qtReview: ["meaning", "pinyin", "hanzi", "listen", "cloze"] },  // loại câu hỏi ở tab Ôn tập (Ôn từ hay sai, Trắc nghiệm nhanh)
         units: {},     // key -> { done, best, stars, at }
@@ -679,7 +680,9 @@
         if (!skipLearn && S.settings.learnMode !== "classic") { startActive(u); return; }
         session = { kind: "unit", unit: u, words: u.words, i: 0, dirty: false };
         openSession(`HSK ${u.level} · Bài ${u.n + 1}`);
-        skipLearn ? startPractice() : renderLearnCard();
+        if (skipLearn) startPractice();
+        else if (u.words.some(w => !S.srs[w.id])) preReadThen(u, () => renderLearnCard());
+        else renderLearnCard();
     }
     function wordCardHTML(w, opts) {
         opts = opts || {};
@@ -741,11 +744,15 @@
         session = { kind: "active", unit: u, words: u.words, todo: relearn ? u.words.slice() : left, relearn,
             known: new Set(), introduced: new Set(), weak: new Set(), dirty: false };
         openSession(`HSK ${u.level} · Bài ${u.n + 1}`);
-        s_mark();
-        renderFilter();
-        // nạp xong dữ liệu Boya thì đánh dấu thêm, trừ các từ người học đã tự chạm
         const s = session;
-        loadOther().then(() => { if (session === s && $("ac-go")) { s_mark(); renderFilter(); } });
+        const go = () => {
+            if (session !== s) return;
+            s_mark();
+            renderFilter();
+            // nạp xong dữ liệu Boya thì đánh dấu thêm, trừ các từ người học đã tự chạm
+            loadOther().then(() => { if (session === s && $("ac-go")) { s_mark(); renderFilter(); } });
+        };
+        relearn ? go() : preReadThen(u, go);
     }
     function s_mark() {
         const s = session, map = otherKnown();
@@ -839,6 +846,7 @@
                 <div class="q-prompt">
                     <div class="q-hz">${esc(w.hz)}</div>
                     ${w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0 ? `<div class="q-sub">Hán Việt: <b>${esc(w.hv)}</b></div>` : ""}
+                    ${storyGuessHTML(w)}
                     ${w.ex ? `<div class="ac-ex">${highlight(w.ex, w.clean)}</div>` : ""}
                 </div>
                 <div class="opts">${s.opts.map((o, i) => `<button class="opt" data-g="${i}"><kbd>${i + 1}</kbd><span>${esc(o.vi)}</span></button>`).join("")}</div>
@@ -1095,6 +1103,148 @@
         };
     }
     function setLearnMode(m) { S.settings.learnMode = m === "classic" ? "classic" : "active"; save(); }
+
+    // ================================================================ ĐỌC TRƯỚC, HỌC SAU (settings.preRead)
+    // Trước khi học một bài: đọc một truyện nhỏ dùng đủ từ của bài (HSK 4–5, hsk_story_data.js, sinh bởi
+    // tools/build_hsk_story.py) hoặc vài câu trong kho Đọc thêm chứa từ của bài (cấp khác, doc_them/doc_sents.js).
+    // Gặp từ trong ngữ cảnh trước → đoán nghĩa ở bước Học chủ động có câu truyện → cuối bài đọc lại cả truyện.
+    const scriptP = {};
+    function loadScript(src, ok) {
+        if (ok()) return Promise.resolve();
+        return scriptP[src] || (scriptP[src] = new Promise(res => {
+            const sc = document.createElement("script");
+            sc.src = src; sc.onload = res;
+            sc.onerror = () => { delete scriptP[src]; res(); };
+            document.head.appendChild(sc);
+        }));
+    }
+    const storyOf = u => (window.HSK_STORIES || {})[u.key] || null;
+    function loadStory(u) {
+        if (u.level === 4 || u.level === 5) return loadScript("hsk_story_data.js", () => !!window.HSK_STORIES).then(() => storyOf(u) || corpusStory(u));
+        return loadScript("../doc_them/doc_sents.js", () => !!window.DOC_SENTS).then(() => corpusStory(u));
+    }
+    // Không có truyện viết riêng: chọn tối đa 6 câu ngắn trong kho Đọc thêm phủ được nhiều từ của bài nhất.
+    // Không lấy truyện dài chưa đọc (tránh lộ tình tiết). Trả về cùng dạng với truyện: {t, tv, p, corpus}
+    function corpusStory(u) {
+        const D = window.DOC_SENTS; if (!D) return null;
+        const read = readKey("doc_them_v1").read || {};
+        const okText = ti => { const t = D.t[ti]; return t && (!t[2] || (read[t[0]] && read[t[0]].done)); };
+        const cand = new Map();     // chỉ số câu -> Set từ của bài có trong câu
+        u.words.forEach(w => {
+            (D.w[w.clean] || []).forEach(si => {
+                const s = D.s[si]; if (!s || !okText(s[2])) return;
+                const n = (s[0].match(/[一-鿿]/g) || []).length;
+                if (n < 6 || n > 32) return;
+                if (!cand.has(si)) cand.set(si, new Set());
+                cand.get(si).add(w.clean);
+            });
+        });
+        const left = new Set(u.words.map(w => w.clean)), pick = [];
+        while (pick.length < 6 && left.size) {
+            let best = -1, bs = 0;
+            cand.forEach((set, si) => {
+                let n = 0; set.forEach(x => { if (left.has(x)) n++; });
+                const sc = n ? n * 100 - D.s[si][0].length + Math.random() * 6 : 0;
+                if (sc > bs) { bs = sc; best = si; }
+            });
+            if (best < 0) break;
+            cand.get(best).forEach(x => left.delete(x));
+            cand.delete(best); pick.push(best);
+        }
+        if (pick.length < 2) return null;
+        return { t: "", tv: "Câu trong kho Đọc thêm", corpus: true,
+            p: pick.map(si => { const s = D.s[si], t = D.t[s[2]]; return [[s[0], s[1] || "", "", t ? t[1] : ""]]; }) };
+    }
+    // Bọc mỗi từ của bài trong câu bằng <mark data-sw="id"> (khớp dài nhất trước)
+    function storyMarkHTML(zh, words) {
+        const list = words.filter(w => w.clean).slice().sort((a, b) => b.clean.length - a.clean.length);
+        let out = "", i = 0;
+        while (i < zh.length) {
+            const w = list.find(x => zh.startsWith(x.clean, i));
+            if (w) { out += `<mark class="sw" data-sw="${esc(w.id)}">${esc(w.clean)}</mark>`; i += w.clean.length; }
+            else { out += esc(zh[i]); i++; }
+        }
+        return out;
+    }
+    // Ở bước đoán nghĩa: câu trong truyện vừa đọc có chứa từ (chưa dịch), để đoán theo ngữ cảnh
+    function storyGuessHTML(w) {
+        const x = storySentence(session && session.story, w);
+        return x ? `<div class="ac-ex ac-story" title="Câu trong truyện vừa đọc">📖 ${highlight(x[0], w.clean)}</div>` : "";
+    }
+    // Câu đầu tiên trong truyện có chứa từ w (dùng ở bước đoán nghĩa)
+    function storySentence(st, w) {
+        if (!st || !w.clean) return null;
+        for (const p of st.p) for (const s of p) if (s[0].indexOf(w.clean) >= 0) return s;
+        return null;
+    }
+    // mode "pre": đọc trước (che bản dịch, chạm từ để xem nghĩa) · "post": đọc lại sau khi học (hiện sẵn dịch nếu bật)
+    function renderStory(u, st, mode, onNext) {
+        const s = session, pre = mode === "pre";
+        s.storyVi = !!s.storyVi; s.storyPy = !!s.storyPy;
+        const n = st.p.reduce((a, p) => a + p.reduce((b, x) => b + (x[0].match(/[一-鿿]/g) || []).length, 0), 0);
+        const draw = () => {
+            setProgress(pre ? 0 : 1, pre ? "Đọc trước" : "Đọc lại");
+            body().innerHTML = `<div class="step-tag">${pre ? "📖 Đọc trước, học sau" : "📖 Đọc lại truyện"}</div>
+                <div class="story ${s.storyPy ? "py-on" : ""} ${s.storyVi ? "vi-on" : ""}">
+                    ${st.t ? `<h3 class="st-title"><span class="hz">${esc(st.t)}</span><small>${esc(st.tv)}</small></h3>` : `<h3 class="st-title"><small>${esc(st.tv)}</small></h3>`}
+                    <p class="ac-lead">${pre
+                        ? `${st.corpus ? "Mấy câu dưới đây" : "Truyện ngắn này"} dùng ${st.corpus ? "nhiều" : "đủ"} từ của bài (<mark class="sw">tô vàng</mark>). Đọc thử, đoán nghĩa từ ngữ cảnh; chạm một từ tô vàng để xem nghĩa, chạm câu để xem dịch.`
+                        : "Bây giờ bạn đã học các từ của bài. Đọc lại xem hiểu được bao nhiêu nhé."}</p>
+                    <div class="st-bar">
+                        ${st.corpus ? "" : `<button type="button" class="btn sm" data-st="py">${s.storyPy ? "Ẩn" : "Hiện"} pinyin</button>`}
+                        <button type="button" class="btn sm" data-st="vi">${s.storyVi ? "Ẩn" : "Hiện"} bản dịch</button>
+                        <button type="button" class="btn sm" data-st="say">🔊 Nghe cả bài</button>
+                        <span class="muted">${n} chữ</span>
+                    </div>
+                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map((x, i) => `<span class="st-s" data-ss="${esc(x[0])}">
+                        <span class="st-zh">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}</div>
+                    <div class="st-word" id="st-word" hidden></div>
+                    <div class="btn-row center">
+                        ${pre ? `<button class="btn" data-st="skip">Bỏ qua</button>` : ""}
+                        <button class="btn btn-primary btn-lg" data-st="next">${pre ? "Bắt đầu học từ →" : "Xong"}</button>
+                    </div>
+                    ${pre ? `<p class="center muted small"><label><input type="checkbox" id="st-off"> Không đọc trước nữa (bật lại trong Cài đặt)</label></p>` : ""}
+                </div>`;
+            $("session").scrollTop = 0;
+        };
+        draw();
+        body().onclick = e => {
+            const b = e.target.closest("[data-st]");
+            if (b) {
+                const a = b.dataset.st;
+                if (a === "py") { s.storyPy = !s.storyPy; draw(); return; }
+                if (a === "vi") { s.storyVi = !s.storyVi; draw(); return; }
+                if (a === "say") { speak(st.p.map(p => p.map(x => x[0]).join("")).join("\n")); return; }
+                if (a === "skip" || a === "next") {
+                    const off = $("st-off");
+                    if (off && off.checked) { S.settings.preRead = false; save(); toast("Đã tắt Đọc trước (bật lại trong Cài đặt)"); }
+                    if (speechSynthesis) speechSynthesis.cancel();
+                    onNext(); return;
+                }
+            }
+            const m = e.target.closest("[data-sw]");
+            if (m) {
+                const w = BY_ID.get(m.dataset.sw), box = $("st-word");
+                box.innerHTML = `<span class="hz">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> <span>${esc(w.vi)}</span>`;
+                box.hidden = false;
+                autoSpeak(w.clean);
+                return;
+            }
+            const sen = e.target.closest(".st-s");
+            if (sen) { sen.classList.toggle("show"); if (S.settings.speak) speak(sen.dataset.ss); }
+        };
+    }
+    // Gọi trước khi học bài: có truyện / câu ngữ cảnh thì đọc trước, không thì vào học luôn
+    function preReadThen(u, go) {
+        if (!S.settings.preRead) { go(null); return; }
+        const s = session;
+        body().innerHTML = `<div class="step-tag">📖 Đọc trước</div><p class="center muted">Đang tìm truyện cho bài…</p>`;
+        loadStory(u).then(st => {
+            if (session !== s) return;
+            s.story = st;
+            st ? renderStory(u, st, "pre", () => go(st)) : go(null);
+        });
+    }
 
     // ================================================================ TỪ ĐÃ BIẾT: nhận ra từ nguồn khác · kiểm chứng · quét nhanh
     const VF_LIMIT = 8000, VF_FAST = 4000;   // kiểm chứng: 8 giây/câu, đúng trong 4 giây là "nhớ chắc" (giống kiểm tra xếp lớp)
@@ -1554,11 +1704,12 @@
                 ? `${newCount ? newCount + " từ mới đã được thêm vào lịch ôn tập. " : ""}Các từ trả lời sai sẽ được hẹn ôn lại sau 10 phút.${S.settings.sameDay && newCount ? " Từ mới còn được hỏi lại trong ngày." : ""}`
                 : `Cần đạt ít nhất ${PASS_UNIT * 100}% để qua bài. Xem lại các từ sai bên dưới rồi luyện lại nhé.`,
             actions: passed
-                ? [act ? { id: "recall", label: "🧾 Thử nhớ lại hết" } : null, next ? { id: "next", label: next.type === "unit" ? `Bài tiếp theo (Bài ${next.u.n + 1}) →` : `Kiểm tra chặng ${next.st.n + 1} →`, primary: true } : null, { id: "home", label: "Về lộ trình" }]
+                ? [s.story ? { id: "story", label: s.story.corpus ? "📖 Đọc lại các câu" : "📖 Đọc lại truyện" } : null, act ? { id: "recall", label: "🧾 Thử nhớ lại hết" } : null, next ? { id: "next", label: next.type === "unit" ? `Bài tiếp theo (Bài ${next.u.n + 1}) →` : `Kiểm tra chặng ${next.st.n + 1} →`, primary: true } : null, { id: "home", label: "Về lộ trình" }]
                 : [{ id: "retry", label: "Luyện lại", primary: true }, { id: "relearn", label: act ? "Học lại từ đầu" : "Học lại thẻ từ" }, { id: "home", label: "Về lộ trình" }],
             onAction: id => {
                 if (id === "home") closeSession(true);
                 if (id === "recall") { renderRecallAll(u); return; }
+                if (id === "story") { const st = s.story; session = { kind: "story", unit: u, dirty: false }; renderStory(u, st, "post", () => closeSession(true)); return; }
                 if (act && id === "relearn") { startUnit(u); return; }
                 if (act && id === "retry") { session = { kind: "active", unit: u, words: u.words, known: new Set(), introduced: new Set(), weak: new Set(), retryAll: !u.words.some(w => !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV) }; startFinal(); return; }
                 if (id === "retry") { session = { kind: "unit", unit: u, words: u.words, i: 0 }; startPractice(); }
@@ -2384,6 +2535,7 @@
         $("set-mode").value = S.settings.learnMode === "classic" ? "classic" : "active";
         $("set-recall").value = S.settings.recall === "self" ? "self" : "type";
         $("set-sameday").checked = !!S.settings.sameDay;
+        $("set-preread").checked = !!S.settings.preRead;
         $("set-listen").checked = listenOn();
         renderQtBoxes();
     }
@@ -2406,6 +2558,7 @@
         $("set-recall").onchange = e => { S.settings.recall = e.target.value; save(); };
         $("set-listen").onchange = e => setListen(e.target.checked);
         $("set-sameday").onchange = e => { S.settings.sameDay = e.target.checked; save(); };
+        $("set-preread").onchange = e => { S.settings.preRead = e.target.checked; save(); };
         $("set-goal").onchange = e => { S.settings.goal = +e.target.value; save(); toast("Đã lưu mục tiêu"); };
         $("set-speak").onchange = e => { S.settings.speak = e.target.checked; save(); };
         $("set-rate").onchange = e => { S.settings.rate = +e.target.value; save(); speak("你好，欢迎学习汉语"); };

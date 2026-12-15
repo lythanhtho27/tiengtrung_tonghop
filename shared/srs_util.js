@@ -307,30 +307,43 @@
         }
         saveConfuse(d);
     }
+    // Số lần nhầm còn hiệu lực = số lần nhầm (m) − số lần đã phân biệt đúng ở bài Phân biệt (k).
+    // Cả hai chỉ tăng (sync.js gộp số bằng cách lấy giá trị lớn hơn, nên không giảm thẳng m được).
+    function effN(d, a, b) { var k = (d.k && d.k[a] && d.k[a][b]) || 0; return Math.max(0, (d.m[a][b] || 0) - k); }
     function getConfused(targetHz, minCount) {
         var a = hzOnly(cleanHz(targetHz)), min = minCount || 1;
         var d = loadConfuse(), row = d.m[a] || {};
-        return Object.keys(row).filter(function (b) { return row[b] >= min; })
-            .map(function (b) { return { hz: b, n: row[b] }; })
+        return Object.keys(row).map(function (b) { return { hz: b, n: effN(d, a, b) }; })
+            .filter(function (x) { return x.n >= min; })
             .sort(function (x, y) { return y.n - x.n; });
     }
     function allConfused(minCount) {
         var min = minCount || 2, d = loadConfuse(), out = [];
         Object.keys(d.m).forEach(function (a) {
             Object.keys(d.m[a]).forEach(function (b) {
-                var n = d.m[a][b];
+                var n = effN(d, a, b);
                 if (n >= min) out.push({ a: a, b: b, n: n });
             });
         });
         out.sort(function (x, y) { return y.n - x.n; });
         return out;
     }
+    // Phân biệt đúng cặp a (từ đúng) / b (từ hay nhầm) ở bài Phân biệt: giảm 1 lần nhầm còn hiệu lực
+    function easeConfusion(targetHz, wrongHz) {
+        var a = hzOnly(cleanHz(targetHz)), b = hzOnly(cleanHz(wrongHz));
+        var d = loadConfuse();
+        if (!a || !b || !d.m[a] || !d.m[a][b] || !effN(d, a, b)) return;
+        d.k = d.k || {};
+        var row = d.k[a] || (d.k[a] = {});
+        row[b] = (row[b] || 0) + 1;
+        saveConfuse(d);
+    }
     function clearConfusion(targetHz, wrongHz) {
         var a = hzOnly(cleanHz(targetHz)), b = wrongHz ? hzOnly(cleanHz(wrongHz)) : "";
         var d = loadConfuse();
         if (!d.m[a]) return;
-        if (b) { delete d.m[a][b]; if (!Object.keys(d.m[a]).length) delete d.m[a]; }
-        else delete d.m[a];
+        if (b) { delete d.m[a][b]; if (!Object.keys(d.m[a]).length) delete d.m[a]; if (d.k && d.k[a]) delete d.k[a][b]; }
+        else { delete d.m[a]; if (d.k) delete d.k[a]; }
         saveConfuse(d);
     }
 
@@ -477,6 +490,7 @@
         getConfused: getConfused,
         allConfused: allConfused,
         clearConfusion: clearConfusion,
+        easeConfusion: easeConfusion,
         grammarDue: grammarDue,
         rateGrammar: rateGrammar,
         grammarIvLabel: grammarIvLabel,

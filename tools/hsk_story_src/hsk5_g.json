@@ -1,0 +1,436 @@
+[
+  {
+    "lv": 5,
+    "unit": 49,
+    "title": "江城来的信",
+    "title_vi": "Lá thư từ Giang Thành",
+    "paras": [
+      [
+        {"zh": "小柚给无数地方打过电话，可一直没有鹿远山的消息。", "vi": "Tiểu Dữu đã gọi điện đến vô số nơi, nhưng mãi vẫn không có tin gì về Lộc Viễn Sơn."},
+        {"zh": "这天下午，她正在整理文件，牛主编把一封信放到了她面前。", "vi": "Chiều hôm ấy, cô đang sắp xếp tài liệu thì Tổng biên tập Ngưu đặt một lá thư trước mặt cô."},
+        {"zh": "信是江城一家文学杂志寄来的，信封上的文字很整齐。", "vi": "Thư do một tạp chí văn học ở Giang Thành gửi tới, chữ trên phong bì rất ngay ngắn."},
+        {"zh": "信上说，他们的老作者鹿远山年轻时在桃溪住过，现在退休了，生活很稳定。", "vi": "Thư viết rằng tác giả lâu năm của họ là Lộc Viễn Sơn hồi trẻ từng sống ở Đào Khê, giờ đã nghỉ hưu, cuộc sống rất ổn định."},
+        {"zh": "他还写过一本讲古代文明的小书。", "vi": "Ông còn viết một cuốn sách nhỏ về các nền văn minh cổ."}
+      ],
+      [
+        {"zh": "小柚高兴得跳了起来，阿杰也做了一个武术动作：“太好了！”", "vi": "Tiểu Dữu mừng đến nhảy cẫng lên, A Kiệt cũng làm luôn một động tác võ thuật: “Tuyệt quá!”"},
+        {"zh": "青松闻了闻她桌上的咖啡：“早凉了，你中午又没吃饭吧？”", "vi": "Thanh Tùng ngửi ly cà phê trên bàn cô: “Nguội từ lâu rồi, trưa nay em lại không ăn cơm phải không?”"},
+        {"zh": "“最近胃口不好。”小柚小声说。", "vi": "“Dạo này em ăn không ngon miệng.” Tiểu Dữu nói nhỏ."},
+        {"zh": "青松把一个面包放在她手边，声音很温柔：“胃不舒服，更要按时吃饭。”", "vi": "Thanh Tùng đặt một chiếc bánh mì cạnh tay cô, giọng rất dịu dàng: “Dạ dày không khỏe thì càng phải ăn đúng giờ.”"},
+        {"zh": "小柚心里很温暖。", "vi": "Trong lòng Tiểu Dữu thấy ấm áp vô cùng."}
+      ],
+      [
+        {"zh": "晚上回到小屋子，米可正在卧室看一部老电影。", "vi": "Tối về căn nhà nhỏ, Mễ Khả đang xem một bộ phim cũ trong phòng ngủ."},
+        {"zh": "电影里，一对年轻人在石桥上接吻。", "vi": "Trong phim, một đôi trẻ hôn nhau trên cây cầu đá."},
+        {"zh": "她拿出文具，在黄色的小本子上写下明天要问的问题。", "vi": "Cô lấy đồ dùng học tập ra, ghi vào cuốn sổ nhỏ màu vàng những câu sẽ hỏi ngày mai."},
+        {"zh": "“累一点无所谓，我要把桃溪的问候带给他。”", "vi": "“Mệt một chút cũng chẳng sao, em muốn mang lời hỏi thăm của Đào Khê đến cho ông ấy.”"},
+        {"zh": "米可无奈地笑了：“好吧，记得替我跟鹿爷爷握手。”", "vi": "Mễ Khả bất lực cười: “Thôi được, nhớ bắt tay ông Lộc giùm mình nhé.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 50,
+    "title": "雾中的火车",
+    "title_vi": "Chuyến tàu trong sương",
+    "paras": [
+      [
+        {"zh": "第二天早上，河边起了大雾，小柚和青松坐上了去江城的火车。", "vi": "Sáng hôm sau, bờ sông phủ sương mù dày đặc, Tiểu Dữu và Thanh Tùng lên chuyến tàu đi Giang Thành."},
+        {"zh": "车上的系统显示，火车会晚到半小时。", "vi": "Hệ thống trên tàu hiển thị rằng tàu sẽ đến trễ nửa tiếng."},
+        {"zh": "小柚系着一条鲜艳的围巾，脸上却显得很紧张。", "vi": "Tiểu Dữu quàng một chiếc khăn màu tươi tắn, nhưng gương mặt lộ rõ vẻ căng thẳng."},
+        {"zh": "青松显然看出来了，就讲起小时候参加夏令营的事：“第一天晚上门外有声音，我吓得一夜没睡，后来才知道是风。”", "vi": "Thanh Tùng rõ ràng đã nhận ra, bèn kể chuyện hồi nhỏ đi trại hè: “Đêm đầu tiên ngoài cửa có tiếng động, anh sợ đến thức trắng, sau này mới biết là do gió.”"}
+      ],
+      [
+        {"zh": "火车经过一个小县城时，手机没有信号，什么也下载不了。", "vi": "Khi tàu đi qua một huyện lỵ nhỏ, điện thoại mất sóng, chẳng tải được gì."},
+        {"zh": "小柚只好又读鹿远山的书，书里很多细节写的都是桃溪的石桥。", "vi": "Tiểu Dữu đành đọc lại cuốn sách của Lộc Viễn Sơn, trong sách có rất nhiều chi tiết viết về cây cầu đá ở Đào Khê."},
+        {"zh": "她好像要把每句话都吸收进心里。", "vi": "Cô như muốn thấm từng câu vào lòng."},
+        {"zh": "最后一页写着：“请勿忘记那座桥。”", "vi": "Trang cuối viết: “Xin đừng quên cây cầu ấy.”"},
+        {"zh": "“他以前是教物理的，怎么能写出这么美的句子？”小柚说。", "vi": "“Trước đây ông ấy dạy vật lý, sao lại viết được những câu đẹp như vậy nhỉ?” Tiểu Dữu nói."},
+        {"zh": "青松说：“物质生活可以简单，可心里放不下的东西，忘不了。”", "vi": "Thanh Tùng nói: “Đời sống vật chất có thể rất giản dị, nhưng những gì trong lòng không buông được thì không quên được đâu.”"}
+      ],
+      [
+        {"zh": "“这次我要吸取上次的教训，多听少说……可万一他不想见我们呢？”", "vi": "“Lần này em phải rút kinh nghiệm lần trước, nghe nhiều nói ít… Nhưng lỡ ông ấy không muốn gặp chúng ta thì sao?”"},
+        {"zh": "“别瞎想了，”青松说，“到了就知道了。”", "vi": "“Đừng nghĩ linh tinh nữa,” Thanh Tùng nói, “đến nơi là biết thôi.”"},
+        {"zh": "窗外的雾慢慢散了，一座座现代的高楼出现在眼前。", "vi": "Sương ngoài cửa sổ dần tan, từng tòa nhà cao tầng hiện đại hiện ra trước mắt."},
+        {"zh": "小柚觉得自己像走进了一部戏剧。", "vi": "Tiểu Dữu cảm thấy mình như đang bước vào một vở kịch."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 51,
+    "title": "阳台上的象棋",
+    "title_vi": "Bàn cờ tướng ngoài ban công",
+    "paras": [
+      [
+        {"zh": "鹿远山住在江城一条安静的老街上。", "vi": "Lộc Viễn Sơn sống trên một con phố cũ yên tĩnh ở Giang Thành."},
+        {"zh": "开门的是一位白发老人，现实中的他跟小柚想象的差不多。", "vi": "Người mở cửa là một ông cụ tóc bạc; ngoài đời thật, ông cũng gần giống như Tiểu Dữu tưởng tượng."},
+        {"zh": "他刚才在阳台上一个人下象棋。", "vi": "Lúc nãy ông đang ngồi một mình chơi cờ tướng ngoài ban công."},
+        {"zh": "小柚拿出老照片，老人看了很久：“这么多年，我一直很想念桃溪。”", "vi": "Tiểu Dữu lấy tấm ảnh cũ ra, ông cụ nhìn rất lâu: “Bao nhiêu năm nay, tôi lúc nào cũng nhớ Đào Khê.”"}
+      ],
+      [
+        {"zh": "他拿出一条旧项链，上面有一片银叶子：“这是当年想送给她的，叶子象征桃溪的春天，可惜一直没送出去。”", "vi": "Ông lấy ra một sợi dây chuyền cũ, trên có một chiếc lá bạc: “Đây là thứ năm xưa tôi định tặng cô ấy, chiếc lá tượng trưng cho mùa xuân Đào Khê, tiếc là mãi không trao được.”"},
+        {"zh": "退休前，他参加过一个保护老桥的项目，对桥相当了解。", "vi": "Trước khi nghỉ hưu, ông từng tham gia một dự án bảo tồn cầu cổ, nên hiểu khá rõ về cầu."},
+        {"zh": "他说人老了有一种现象：昨天的事记不住，五十年前的事却记得很清楚。", "vi": "Ông bảo người già có một hiện tượng: chuyện hôm qua không nhớ nổi, còn chuyện năm mươi năm trước lại nhớ rất rõ."}
+      ],
+      [
+        {"zh": "中午，老人留他们吃自己做的香肠。", "vi": "Buổi trưa, ông cụ giữ họ lại ăn món xúc xích ông tự làm."},
+        {"zh": "“我的胃消化不好，医生限制我吃肉，平时吃得相对简单。”", "vi": "“Dạ dày tôi tiêu hóa kém, bác sĩ hạn chế tôi ăn thịt, bình thường tôi ăn tương đối đơn giản.”"},
+        {"zh": "他退休后很少消费，每天给自己定一项任务：写一页日记，然后享受安静的下午。", "vi": "Từ khi nghỉ hưu ông rất ít tiêu xài, mỗi ngày tự đặt cho mình một việc: viết một trang nhật ký, rồi tận hưởng buổi chiều yên tĩnh."},
+        {"zh": "小柚怕他心情消极，就聊起了桃溪的新变化。", "vi": "Tiểu Dữu sợ ông buồn lòng, bèn kể về những đổi thay mới ở Đào Khê."},
+        {"zh": "相处了一下午，老人送给她一些跟桃溪相关的旧资料。", "vi": "Ở bên nhau cả buổi chiều, ông cụ tặng cô ít tư liệu cũ liên quan đến Đào Khê."},
+        {"zh": "他笑起来的样子，跟照片上的年轻人还很相似。", "vi": "Lúc ông cười, trông vẫn rất giống chàng trai trong ảnh."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 52,
+    "title": "江边的椅子",
+    "title_vi": "Chiếc ghế bên sông",
+    "paras": [
+      [
+        {"zh": "第二天，鹿远山的儿子鹿明来了。", "vi": "Hôm sau, con trai của Lộc Viễn Sơn là Lộc Minh đến."},
+        {"zh": "他负责一家公司的小麦销售，工作效率很高。", "vi": "Anh phụ trách bán lúa mạch cho một công ty, làm việc rất năng suất."},
+        {"zh": "鹿明很孝顺，每个周末都来看父亲。", "vi": "Lộc Minh rất hiếu thảo, cuối tuần nào cũng đến thăm cha."},
+        {"zh": "“我爸心脏不好，不能太激动，”他小声说，“他说不想回桃溪，其实是心理问题，他害怕。”", "vi": "“Tim bố tôi không tốt, không được xúc động quá,” anh nói nhỏ, “ông bảo không muốn về Đào Khê, thật ra là vấn đề tâm lý, ông sợ.”"}
+      ],
+      [
+        {"zh": "下午，老人带他们去江边走走。", "vi": "Buổi chiều, ông cụ dẫn họ ra bờ sông đi dạo."},
+        {"zh": "太阳斜斜地照在水面上，路上行人不多。", "vi": "Nắng chiếu xiên xiên trên mặt nước, người đi đường thưa thớt."},
+        {"zh": "走累了，他说要歇一歇，就在椅子上坐了下来。", "vi": "Đi mỏi chân, ông bảo muốn nghỉ chút, rồi ngồi xuống ghế."},
+        {"zh": "“很多事不是一天形成的。当年分开，是因为一场误会，也是因为那时的环境。现在突然回去，算什么行为呢？”", "vi": "“Nhiều chuyện không phải một ngày mà thành. Năm xưa chia tay là vì một sự hiểu lầm, cũng vì hoàn cảnh lúc ấy. Giờ bỗng dưng quay về, như thế thì ra làm sao?”"},
+        {"zh": "小柚不知道怎么形容自己的心情。", "vi": "Tiểu Dữu không biết phải diễn tả tâm trạng mình thế nào."}
+      ],
+      [
+        {"zh": "她拿出几份报纸：“这是我写的‘桃溪往事’，您看看。”", "vi": "Cô lấy ra mấy tờ báo: “Đây là chuyên mục ‘Chuyện cũ Đào Khê’ cháu viết, ông xem thử ạ.”"},
+        {"zh": "老人越读越欣赏：“你的写作很有感情。”", "vi": "Ông cụ càng đọc càng tâm đắc: “Cháu viết rất có cảm xúc.”"},
+        {"zh": "“柳家茶馆还开着，门口的老树也没有消失。”小柚说。", "vi": "“Quán trà nhà họ Liễu vẫn còn mở, cây già trước cửa cũng vẫn còn đó.” Tiểu Dữu nói."},
+        {"zh": "老人轻声说：“桃溪的水，好像一直流在我的血里。”", "vi": "Ông cụ khẽ nói: “Nước Đào Khê, hình như vẫn luôn chảy trong máu tôi.”"},
+        {"zh": "回去的路上，阿杰打来电话，信号不太好：“别小气，给鹿爷爷买点好吃的！先让他信任你们。”", "vi": "Trên đường về, A Kiệt gọi điện tới, sóng không tốt lắm: “Đừng keo kiệt, mua gì ngon ngon cho ông Lộc đi! Trước tiên để ông tin tưởng hai người đã.”"},
+        {"zh": "小柚想：下一步该怎么行动呢？", "vi": "Tiểu Dữu nghĩ: bước tiếp theo nên hành động thế nào đây?"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 53,
+    "title": "怎么开口",
+    "title_vi": "Mở lời thế nào",
+    "paras": [
+      [
+        {"zh": "回到桃溪后，小柚把寻找鹿远山的经过写成了一篇长文章。", "vi": "Về lại Đào Khê, Tiểu Dữu viết hành trình tìm Lộc Viễn Sơn thành một bài báo dài."},
+        {"zh": "牛主编看完，把她叫进了办公室。", "vi": "Tổng biên tập Ngưu đọc xong thì gọi cô vào phòng."},
+        {"zh": "“写得不错，可这件事的性质变了，它不是学术资料，是两位老人自己的事。”", "vi": "“Viết được đấy, nhưng tính chất chuyện này đã khác rồi, nó không phải tư liệu học thuật, mà là chuyện riêng của hai ông bà.”"},
+        {"zh": "“柳奶奶点头以前，我们不能宣布任何消息，更不能拿去宣传。”", "vi": "“Trước khi bà Liễu đồng ý, chúng ta không được công bố bất cứ tin gì, càng không được đem ra quảng bá.”"},
+        {"zh": "小柚虚心地点点头，回去把文章修改了三遍。", "vi": "Tiểu Dữu khiêm tốn gật đầu, về sửa bài ba lần."}
+      ],
+      [
+        {"zh": "晚上，她来到柳家茶馆。", "vi": "Buổi tối, cô đến quán trà nhà họ Liễu."},
+        {"zh": "柳奶奶正用花朵形状的小杯子倒茶，笑着问：“江城好玩吗？”", "vi": "Bà Liễu đang rót trà vào mấy chiếc chén nhỏ hình bông hoa, cười hỏi: “Giang Thành có vui không cháu?”"},
+        {"zh": "小柚不知道该用什么形式开口，最后只好拿出那张老照片，慢慢叙述了这几天的事。", "vi": "Tiểu Dữu không biết nên mở lời theo cách nào, cuối cùng đành lấy tấm ảnh cũ ra, chậm rãi kể lại chuyện mấy hôm nay."},
+        {"zh": "柳奶奶听着听着，把手放在胸口上，很久没有说话。", "vi": "Bà Liễu nghe mãi, đặt tay lên ngực, rất lâu không nói gì."}
+      ],
+      [
+        {"zh": "“他……还好吗？”她终于询问道。", "vi": "“Ông ấy… vẫn khỏe chứ?” Cuối cùng bà cũng hỏi."},
+        {"zh": "“身体还可以，现在退休在家，过着很休闲的日子。”", "vi": "“Sức khỏe cũng ổn ạ, giờ ông nghỉ hưu ở nhà, sống rất thong thả.”"},
+        {"zh": "“幸亏他还好。”柳奶奶擦了擦眼睛，“当年他是镇上学历最高的年轻人，很有学问，形象也好，大家都把他当兄弟。”", "vi": "“May mà ông ấy vẫn khỏe.” Bà Liễu lau mắt, “Hồi đó ông ấy là chàng trai học cao nhất trấn, rất có học vấn, hình ảnh cũng đẹp, ai cũng coi như anh em.”"},
+        {"zh": "“我真幸运，这把年纪还能听到他的消息。”", "vi": "“Bà thật may mắn, đến tuổi này rồi còn được nghe tin về ông ấy.”"},
+        {"zh": "小柚松了一口气，看来形势不错。", "vi": "Tiểu Dữu thở phào, xem ra tình hình cũng ổn."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 54,
+    "title": "柳奶奶的决定",
+    "title_vi": "Quyết định của bà Liễu",
+    "paras": [
+      [
+        {"zh": "那天夜里，柳奶奶几乎没睡。", "vi": "Đêm ấy, bà Liễu gần như không ngủ."},
+        {"zh": "第二天一早，她把小柚叫到阳台上，样子很严肃。", "vi": "Sáng sớm hôm sau, bà gọi Tiểu Dữu lên ban công, vẻ mặt rất nghiêm túc."},
+        {"zh": "“我想了一夜，一辈子能有几次这样的机会？我想见他。”", "vi": "“Bà nghĩ cả đêm rồi, một đời người có mấy lần cơ hội như thế? Bà muốn gặp ông ấy.”"},
+        {"zh": "“可我的腰不好，坐不了那么久的火车。要不，请他来桃溪？”", "vi": "“Nhưng lưng bà không tốt, không ngồi tàu lâu thế được. Hay là mời ông ấy về Đào Khê?”"},
+        {"zh": "小柚迅速给鹿明打了电话，鹿爷爷沉默了很久，只说了一个字：“好。”", "vi": "Tiểu Dữu lập tức gọi cho Lộc Minh, ông Lộc im lặng rất lâu, chỉ nói một chữ: “Được.”"}
+      ],
+      [
+        {"zh": "接下来几天，茶馆里忙了起来。", "vi": "Mấy ngày tiếp theo, quán trà bận rộn hẳn lên."},
+        {"zh": "阿杰把饭馆的业务交给别人，说要用业余时间办一个小宴会。", "vi": "A Kiệt giao việc kinh doanh của quán ăn cho người khác, bảo sẽ dùng thời gian rảnh để tổ chức một bữa tiệc nhỏ."},
+        {"zh": "柳奶奶买了一件新衣服，样式简单，是她年轻时最喜欢的蓝色。", "vi": "Bà Liễu mua một bộ đồ mới, kiểu dáng đơn giản, màu xanh lam mà hồi trẻ bà thích nhất."},
+        {"zh": "米可陪她去看牙，医生说她的牙齿比很多年轻人还好。", "vi": "Mễ Khả đưa bà đi khám răng, bác sĩ bảo răng bà còn tốt hơn nhiều người trẻ."},
+        {"zh": "她每晚对着镜子训练要说的话，像要参加演讲比赛。", "vi": "Tối nào bà cũng tập trước gương những lời định nói, cứ như sắp đi thi diễn thuyết."}
+      ],
+      [
+        {"zh": "“奶奶，您紧张吗？”小柚问。", "vi": "“Bà ơi, bà có hồi hộp không?” Tiểu Dữu hỏi."},
+        {"zh": "“不紧张。”柳奶奶一边摇头，一边这里抓抓那里抓抓，好像被什么咬了，全身都痒。", "vi": "“Không hồi hộp.” Bà Liễu vừa lắc đầu vừa gãi chỗ này chỗ kia, như bị con gì cắn, ngứa khắp người."},
+        {"zh": "鹿明在镇上的宾馆交了押金，订了三天的房间。", "vi": "Lộc Minh đặt cọc ở một khách sạn trong trấn, đặt phòng ba ngày."},
+        {"zh": "柳奶奶说：“三天太短了，能不能延长一点？”", "vi": "Bà Liễu nói: “Ba ngày ngắn quá, có thể kéo dài thêm chút không?”"},
+        {"zh": "小柚笑了：“一旦见了面，你们肯定有说不完的话。”", "vi": "Tiểu Dữu cười: “Một khi đã gặp nhau rồi, chắc chắn hai người sẽ có nói mãi không hết chuyện.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 55,
+    "title": "五十年后的茶",
+    "title_vi": "Chén trà sau năm mươi năm",
+    "paras": [
+      [
+        {"zh": "星期六，柳家茶馆门口贴了一张纸：“今天休息，一律不卖茶。”", "vi": "Thứ Bảy, trước cửa quán trà nhà họ Liễu dán một tờ giấy: “Hôm nay nghỉ, không bán trà cho bất kỳ ai.”"},
+        {"zh": "可还是来了不少人，站在路边小声议论。", "vi": "Thế nhưng vẫn có khá đông người kéo đến, đứng bên đường xì xào bàn tán."},
+        {"zh": "有人说鹿远山早就移民去了国外，有人说他的钱多到上亿。", "vi": "Người thì bảo Lộc Viễn Sơn đã di cư ra nước ngoài từ lâu, người lại bảo ông có đến cả trăm triệu."},
+        {"zh": "小柚一再请大家：“给两位老人一点安静吧。”", "vi": "Tiểu Dữu hết lần này đến lần khác xin mọi người: “Hãy để hai ông bà được yên tĩnh một chút.”"}
+      ],
+      [
+        {"zh": "十点，一辆车慢慢移动到门口，鹿爷爷下了车。", "vi": "Mười giờ, một chiếc xe chầm chậm tiến đến trước quán trà, ông Lộc bước xuống."},
+        {"zh": "两个人看着对方，谁都没有说话。", "vi": "Hai người nhìn nhau, chẳng ai nói câu nào."},
+        {"zh": "过了很久，鹿爷爷才说：“你依然喜欢穿蓝色。”", "vi": "Hồi lâu sau, ông Lộc mới nói: “Bà vẫn thích mặc màu xanh như xưa.”"},
+        {"zh": "他拿出那条银项链：“五十年以来，我一直想送给你。我们错过这么久，有误会，也有别的因素。”", "vi": "Ông lấy ra sợi dây chuyền bạc: “Năm mươi năm nay, tôi vẫn luôn muốn tặng bà thứ này. Chúng ta lỡ nhau lâu như vậy, có hiểu lầm, cũng có những nguyên nhân khác.”"},
+        {"zh": "柳奶奶流着泪说：“我没有疑问了，只遗憾我们都老了。”", "vi": "Bà Liễu rơi nước mắt nói: “Tôi không còn thắc mắc gì nữa, chỉ tiếc là chúng ta đều đã già.”"}
+      ],
+      [
+        {"zh": "小柚觉得，这次寻找的意义就在这一刻。", "vi": "Tiểu Dữu cảm thấy ý nghĩa của chuyến tìm kiếm này nằm trọn trong khoảnh khắc ấy."},
+        {"zh": "记者的义务是写出真实的故事，以及保护故事里的人，因而她今天一张照片也没拍。", "vi": "Nghĩa vụ của phóng viên là viết nên những câu chuyện chân thực và bảo vệ những người trong câu chuyện, cho nên hôm nay cô không chụp một tấm ảnh nào."},
+        {"zh": "她在本子上写：甲，鹿爷爷；乙，柳奶奶……写到一半自己笑了，这又不是合同。", "vi": "Cô ghi vào sổ: Bên A, ông Lộc; bên B, bà Liễu… viết được nửa chừng thì tự bật cười, có phải hợp đồng đâu."},
+        {"zh": "报纸印刷出来后，读者很意外：这期“桃溪往事”只有一句话。", "vi": "Về sau khi báo in ra, độc giả đều bất ngờ: kỳ này mục “Chuyện cũ Đào Khê” chỉ có đúng một câu."},
+        {"zh": "大家却一致认为这期最好。", "vi": "Thế nhưng mọi người đều nhất trí rằng đó là kỳ hay nhất."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 56,
+    "title": "桥上的影子",
+    "title_vi": "Những chiếc bóng trên cầu",
+    "paras": [
+      [
+        {"zh": "鹿爷爷住下以后，镇上的人都热情地迎接他。", "vi": "Ông Lộc ở lại rồi, người trong trấn ai cũng nhiệt tình đón tiếp ông."},
+        {"zh": "阿杰的饭馆营业还不到一年，这几天对老人有优惠，他还给两位老人做了一锅很有营养的汤。", "vi": "Quán ăn của A Kiệt mở cửa chưa được một năm, mấy hôm nay có ưu đãi cho người già, cậu còn nấu cho hai ông bà một nồi canh rất bổ dưỡng."},
+        {"zh": "“鹿爷爷，听说您年轻时特别英俊？”阿杰问。", "vi": "“Ông Lộc ơi, nghe nói hồi trẻ ông đẹp trai lắm phải không?” A Kiệt hỏi."},
+        {"zh": "“哪里，我只是读书比较用功。”", "vi": "“Đâu có, tôi chỉ chăm học hơn người ta một chút thôi.”"},
+        {"zh": "柳奶奶说：“他是我们的英雄，那年发大水，是他带大家修好了老桥。”", "vi": "Bà Liễu nói: “Ông ấy là anh hùng của bọn ta, năm lũ lớn, chính ông dẫn mọi người sửa lại cây cầu cũ.”"}
+      ],
+      [
+        {"zh": "下午，两个人慢慢走到那座历史悠久的石桥。", "vi": "Buổi chiều, hai người chậm rãi đi đến cây cầu đá có lịch sử lâu đời ấy."},
+        {"zh": "周末的老街有些拥挤，桥上却很安静，河水在阳光下非常优美。", "vi": "Phố cổ cuối tuần hơi đông đúc, trên cầu lại rất yên tĩnh, dòng sông dưới nắng đẹp vô cùng."},
+        {"zh": "青松在远处拍照，桥上留下了两个长长的影子。", "vi": "Thanh Tùng chụp ảnh từ xa, trên cầu in hai chiếc bóng dài."},
+        {"zh": "鹿爷爷犹豫了一下，问：“当年我没有勇气留下来，你怪过我吗？”", "vi": "Ông Lộc ngập ngừng một chút rồi hỏi: “Năm xưa tôi không đủ can đảm ở lại, bà có trách tôi không?”"},
+        {"zh": "柳奶奶没有回答，只是轻轻地拥抱了他。", "vi": "Bà Liễu không trả lời, chỉ nhẹ nhàng ôm lấy ông."}
+      ],
+      [
+        {"zh": "晚上，鹿明给父亲的手机装了一个聊天应用。", "vi": "Buổi tối, Lộc Minh cài cho cha một ứng dụng nhắn tin trên điện thoại."},
+        {"zh": "“这手机硬件太老了，要不换个新的？”", "vi": "“Phần cứng cái điện thoại này cũ quá rồi, hay là đổi cái mới đi bố?”"},
+        {"zh": "“不用，能打电话就行，手机的用途不就是这个吗？”", "vi": "“Không cần, gọi được điện là được, công dụng của điện thoại chẳng phải là thế sao?”"},
+        {"zh": "柳奶奶笑着说：“他呀，嘴硬心软。学新东西是年轻人的优势，不过我们慢慢来，也能应付。”", "vi": "Bà Liễu cười nói: “Ông ấy ấy à, miệng cứng mà lòng mềm. Học cái mới là lợi thế của người trẻ, nhưng bọn ta cứ từ từ, cũng xoay xở được.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 57,
+    "title": "山里的一天",
+    "title_vi": "Một ngày trên núi",
+    "paras": [
+      [
+        {"zh": "鹿爷爷回江城的前一天，大家决定一起去附近的山里游览。", "vi": "Một ngày trước khi ông Lộc về Giang Thành, mọi người quyết định cùng nhau đi chơi núi gần đó."},
+        {"zh": "天气预报说那天是晴天，阿杰早早预订了一辆小车。", "vi": "Dự báo thời tiết nói hôm ấy trời nắng, A Kiệt đã đặt trước một chiếc xe nhỏ từ sớm."},
+        {"zh": "山路弯弯的，米可怕鹿爷爷晕车，出发前就让他吃了预防的药。", "vi": "Đường núi quanh co, Mễ Khả sợ ông Lộc say xe nên trước khi đi đã cho ông uống thuốc phòng."},
+        {"zh": "“运气真好，一路都是太阳。”小柚说。", "vi": "“May thật, cả đường đều có nắng.” Tiểu Dữu nói."}
+      ],
+      [
+        {"zh": "中午，他们在山里一家小饭馆吃饭，老板刚从地里摘了新鲜的玉米。", "vi": "Buổi trưa, họ ăn ở một quán nhỏ trên núi, ông chủ vừa hái ngô tươi ngoài ruộng về."},
+        {"zh": "阿杰马上做了一盘油炸玉米饼，说好吃的原则很简单：原料一定要新鲜。", "vi": "A Kiệt lập tức làm một đĩa bánh ngô chiên giòn, nói nguyên tắc để món ăn ngon rất đơn giản: nguyên liệu nhất định phải tươi."},
+        {"zh": "饭馆的员工都跑来学，阿杰说话的语气得意极了。", "vi": "Nhân viên của quán đều chạy đến học, giọng A Kiệt đắc ý hết sức."},
+        {"zh": "饭馆旁边是村里的幼儿园，孩子们坐成一个圆，拿着各种乐器唱歌。", "vi": "Cạnh quán là nhà trẻ của làng, bọn trẻ ngồi thành một vòng tròn, cầm đủ loại nhạc cụ ca hát."}
+      ],
+      [
+        {"zh": "鹿爷爷听着歌，突然说：“与其一个人在江城看电视里的娱乐节目，不如搬回桃溪来，每天去茶馆喝杯茶。”", "vi": "Ông Lộc nghe hát, bỗng nói: “Thay vì ở một mình ở Giang Thành xem mấy chương trình giải trí trên tivi, chi bằng dọn về Đào Khê, ngày nào cũng ra quán trà uống chén trà.”"},
+        {"zh": "大家都很吃惊，鹿明第一个说：“桃溪空气好，对您的身体有利，我同意。”", "vi": "Mọi người đều sửng sốt, Lộc Minh là người lên tiếng đầu tiên: “Đào Khê không khí trong lành, tốt cho sức khỏe của bố, con đồng ý.”"},
+        {"zh": "柳奶奶低着头笑了：“今年元旦，我的愿望只是身体健康。现在，我又多了一个愿望。”", "vi": "Bà Liễu cúi đầu cười: “Tết Dương lịch năm nay, điều ước của tôi chỉ là có sức khỏe. Giờ thì tôi lại có thêm một điều ước nữa.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 58,
+    "title": "老照片展览",
+    "title_vi": "Triển lãm ảnh cũ",
+    "paras": [
+      [
+        {"zh": "鹿爷爷决定搬回桃溪后，小柚有了一个新主意：把那盒老照片办成展览。", "vi": "Sau khi ông Lộc quyết định dọn về Đào Khê, Tiểu Dữu nảy ra ý mới: biến hộp ảnh cũ thành một cuộc triển lãm."},
+        {"zh": "牛主编非常赞成。", "vi": "Tổng biên tập Ngưu rất tán thành."},
+        {"zh": "展览放在图书馆一楼，地方有点窄，照片却有两百多张。", "vi": "Triển lãm đặt ở tầng một thư viện, chỗ hơi hẹp mà ảnh thì có hơn hai trăm tấm."},
+        {"zh": "青松把学过的办法都运用上了：大照片挂在墙上，小照片粘贴在长长的板子上，一点也不占地方。", "vi": "Thanh Tùng vận dụng hết những cách đã học: ảnh lớn treo lên tường, ảnh nhỏ dán lên những tấm bảng dài, chẳng chiếm chỗ chút nào."}
+      ],
+      [
+        {"zh": "为了运输照片，阿杰开来了饭馆运菜的小车。", "vi": "Để chở ảnh, A Kiệt lái đến chiếc xe nhỏ chở rau của quán."},
+        {"zh": "“糟糕！”他一不小心，一箱照片全掉在了地上。", "vi": "“Chết rồi!” Cậu sơ ý một cái, cả thùng ảnh rơi hết xuống đất."},
+        {"zh": "小柚没有责备他，再三检查后，发现没有造成什么损失。", "vi": "Tiểu Dữu không trách cậu, kiểm tra đi kiểm tra lại thì thấy không gây hư hại gì."},
+        {"zh": "倒是有几张照片，早在当年的一场灾害里就被大水弄坏了。", "vi": "Có điều vài tấm ảnh đã bị nước lũ làm hỏng từ trận thiên tai năm xưa."}
+      ],
+      [
+        {"zh": "展览那天，柳奶奶摘下眼镜，和鹿爷爷一起展开一张长长的老照片，那是全镇的人五十年前一起拍的。", "vi": "Hôm triển lãm, bà Liễu tháo kính, cùng ông Lộc trải ra một tấm ảnh cũ thật dài, đó là ảnh cả trấn chụp chung năm mươi năm trước."},
+        {"zh": "鹿爷爷说，照片后面的老房子是战争结束后大家一起盖的。", "vi": "Ông Lộc nói, dãy nhà cũ phía sau trong ảnh là nhà mọi người cùng nhau dựng sau khi chiến tranh kết thúc."},
+        {"zh": "长辈们指着照片说个不停，年轻人则拿出手机拍照。", "vi": "Các bậc cao niên chỉ vào ảnh kể mãi không thôi, còn người trẻ thì rút điện thoại ra chụp."},
+        {"zh": "有人赞美小柚，她却说：“我不在乎别人夸不夸我。这个展览的意义在于让大家记住桃溪。”", "vi": "Có người khen ngợi Tiểu Dữu, cô lại nói: “Em không để tâm người ta có khen em hay không. Ý nghĩa của triển lãm này là ở chỗ giúp mọi người nhớ về Đào Khê.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 59,
+    "title": "星期一的会议",
+    "title_vi": "Cuộc họp sáng thứ Hai",
+    "paras": [
+      [
+        {"zh": "展览结束后的星期一，牛主编突然召开了一个会议。", "vi": "Thứ Hai sau khi triển lãm kết thúc, Tổng biên tập Ngưu bất ngờ triệu tập một cuộc họp."},
+        {"zh": "整个报社的人都来了，小柚的手机在口袋里振动了好几下，她也不敢看。", "vi": "Cả tòa soạn đều có mặt, điện thoại trong túi Tiểu Dữu rung mấy lần mà cô cũng không dám xem."},
+        {"zh": "“我要告诉大家一件事，”牛主编说，“下个月，我就退休了。”", "vi": "“Tôi có một chuyện muốn báo với mọi người,” Tổng biên tập Ngưu nói, “tháng sau tôi nghỉ hưu.”"},
+        {"zh": "大家都睁大了眼睛，会议室里一阵安静。", "vi": "Ai nấy đều trợn tròn mắt, phòng họp lặng đi một hồi."}
+      ],
+      [
+        {"zh": "原来，前些天她着凉了，去医院检查，医生诊断说没有大问题，但要多注意身体。", "vi": "Hóa ra mấy hôm trước bà bị nhiễm lạnh, đi bệnh viện khám, bác sĩ chẩn đoán không có gì nghiêm trọng nhưng phải chú ý sức khỏe hơn."},
+        {"zh": "“我想珍惜以后的时间，多陪陪家人。”", "vi": "“Tôi muốn trân trọng quãng thời gian sau này, dành nhiều thời gian cho gia đình.”"},
+        {"zh": "接着，大家针对报纸以后的发展争论了起来。", "vi": "Sau đó, mọi người tranh luận về hướng phát triển sau này của tờ báo."},
+        {"zh": "有人说要多写新闻，有人说要多写“桃溪往事”这样真实的故事。", "vi": "Người bảo nên viết nhiều tin tức hơn, người bảo nên viết nhiều những câu chuyện chân thực như “Chuyện cũ Đào Khê”."},
+        {"zh": "牛主编说：“我会征求每个人的意见，走以前也会争取给大家涨一点工资。”", "vi": "Tổng biên tập Ngưu nói: “Tôi sẽ hỏi ý kiến từng người, trước khi đi cũng sẽ cố gắng tăng lương cho mọi người một chút.”"}
+      ],
+      [
+        {"zh": "最后她说：“做报纸没有什么复杂的哲学，只要掌握一点：说真话。”", "vi": "Cuối cùng bà nói: “Làm báo chẳng có triết lý gì phức tạp, chỉ cần nắm vững một điều: nói thật.”"},
+        {"zh": "会后，她把报社的账户、钥匙和一本厚厚的笔记都整理好了。", "vi": "Họp xong, bà sắp xếp gọn gàng tài khoản của tòa soạn, chìa khóa và một cuốn sổ ghi chép dày cộp."},
+        {"zh": "大家照常工作，晚上阿杰说要在饭馆招待大家。", "vi": "Mọi người vẫn làm việc như thường lệ, buổi tối A Kiệt nói sẽ chiêu đãi mọi người ở quán."},
+        {"zh": "结果他心里太难过，炒菜时没注意，锅里的油差点儿着火。", "vi": "Kết quả là cậu buồn quá, lúc xào rau không để ý, dầu trong chảo suýt bắt lửa."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 60,
+    "title": "一支旧笔",
+    "title_vi": "Một cây bút cũ",
+    "paras": [
+      [
+        {"zh": "牛主编的办公室一直很整齐，可这几天，桌上堆满了旧报纸和各种证件。", "vi": "Phòng làm việc của Tổng biên tập Ngưu xưa nay luôn ngăn nắp, nhưng mấy hôm nay trên bàn chất đầy báo cũ và đủ loại giấy tờ."},
+        {"zh": "她把小柚叫进来，给了她一支旧笔：“这支笔我用了三十年，至今还能写字，送给你。”", "vi": "Bà gọi Tiểu Dữu vào, đưa cho cô một cây bút cũ: “Cây bút này tôi dùng ba mươi năm rồi, đến giờ vẫn viết được, tặng cô.”"},
+        {"zh": "“镇政府想跟我们一起办老照片活动，需要很多志愿者，我想让你来指挥。”", "vi": "“Chính quyền trấn muốn cùng chúng ta làm một hoạt động về ảnh cũ, cần nhiều tình nguyện viên, tôi muốn cô chỉ huy.”"}
+      ],
+      [
+        {"zh": "小柚吓了一跳：“我？我连开车的执照都考了三次才过……”", "vi": "Tiểu Dữu giật mình: “Em ạ? Đến bằng lái xe em còn thi ba lần mới đỗ…”"},
+        {"zh": "牛主编笑了：“我刚来报社的时候，连一篇政治新闻都写不好，被老主编骂哭过。”", "vi": "Tổng biên tập Ngưu bật cười: “Hồi mới vào tòa soạn, tôi đến một bài tin chính trị cũng viết không xong, từng bị tổng biên tập cũ mắng đến phát khóc.”"},
+        {"zh": "“不信？这就是证据。”她拿出一张旧旧的支票，“这是我写文章第一次挣到的钱，一直没舍得拿去用。”", "vi": "“Không tin à? Đây là bằng chứng.” Bà lấy ra một tờ ngân phiếu cũ, “Đây là số tiền đầu tiên tôi kiếm được nhờ viết bài, mãi không nỡ đem đi tiêu.”"}
+      ],
+      [
+        {"zh": "“至于报社以后的工作，我已经制定了一个新制度：每周一开会，大家一起讨论写什么。”", "vi": "“Còn về công việc của tòa soạn sau này, tôi đã đặt ra một quy định mới: thứ Hai hằng tuần họp, mọi người cùng bàn xem viết gì.”"},
+        {"zh": "“你还年轻，看问题要从整体出发，有不懂的，随时来问我，我还可以指导你。”", "vi": "“Cô còn trẻ, nhìn vấn đề phải xuất phát từ tổng thể, có gì không hiểu cứ đến hỏi tôi, tôi vẫn có thể hướng dẫn cô.”"},
+        {"zh": "小柚坐直了身子，认真地点头。", "vi": "Tiểu Dữu ngồi thẳng người, nghiêm túc gật đầu."},
+        {"zh": "牛主编站起来，把墙上那张有点歪的照片挂正，又说：“还有，别给自己制造太多压力。”", "vi": "Tổng biên tập Ngưu đứng dậy, chỉnh lại tấm ảnh hơi lệch trên tường cho ngay, rồi nói thêm: “Còn nữa, đừng tự tạo cho mình quá nhiều áp lực.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 61,
+    "title": "告别晚会",
+    "title_vi": "Buổi tiệc chia tay",
+    "paras": [
+      [
+        {"zh": "这个月中旬，报社在阿杰的饭馆给牛主编办了一个告别晚会。", "vi": "Giữa tháng này, tòa soạn tổ chức một buổi tiệc chia tay Tổng biên tập Ngưu tại quán của A Kiệt."},
+        {"zh": "阿杰是今天的主人，菜的种类多得数不过来，还有一大盘猪肉。", "vi": "A Kiệt là chủ nhà hôm nay, món ăn nhiều loại đếm không xuể, còn có cả một đĩa thịt heo to."},
+        {"zh": "晚会由青松主持，平时话最少的他，今天说得最多。", "vi": "Thanh Tùng dẫn chương trình buổi tiệc, anh vốn ít nói nhất, hôm nay lại nói nhiều nhất."},
+        {"zh": "米可最近在医院学习治疗，忙得不得了，下班后也赶来了。", "vi": "Mễ Khả dạo này học điều trị ở bệnh viện, bận tối mắt, tan ca cũng vội chạy tới."}
+      ],
+      [
+        {"zh": "大家一起制作了一本照片书，第一页是青松画的竹子，因为牛主编最喜欢竹子。", "vi": "Mọi người cùng làm một cuốn sách ảnh, trang đầu là khóm trúc do Thanh Tùng vẽ, vì Tổng biên tập Ngưu thích trúc nhất."},
+        {"zh": "牛主编说：“它的重量不大，可在我心里最重。”", "vi": "Tổng biên tập Ngưu nói: “Nó không nặng mấy, nhưng trong lòng tôi nó nặng nhất.”"},
+        {"zh": "接着，她宣布了一个重大的决定：小柚以后做新闻部的主任。", "vi": "Tiếp đó, bà công bố một quyết định quan trọng: từ nay Tiểu Dữu làm trưởng ban tin tức."},
+        {"zh": "饭馆里一下子没了秩序，大家都站起来拍手。", "vi": "Quán ăn bỗng chốc hết trật tự, mọi người đứng cả dậy vỗ tay."}
+      ],
+      [
+        {"zh": "小柚紧张地说：“我经验不多，有时候还太主观。”", "vi": "Tiểu Dữu hồi hộp nói: “Em chưa nhiều kinh nghiệm, có lúc còn quá chủ quan.”"},
+        {"zh": "牛主编说：“当主任需要的是智慧，还要主动听别人的意见。工作逐步来，别着急。”", "vi": "Tổng biên tập Ngưu nói: “Làm trưởng ban cần sự sáng suốt, và phải chủ động lắng nghe ý kiến người khác. Công việc cứ từng bước một, đừng vội.”"},
+        {"zh": "鹿爷爷说，他已经通过中介在镇中心租到了房子，下个月就搬回来。", "vi": "Ông Lộc nói đã nhờ môi giới thuê được nhà ở trung tâm trấn, tháng sau là dọn về."},
+        {"zh": "柳奶奶说：“小柚做事这么周到，一定能当好主任。”", "vi": "Bà Liễu nói: “Tiểu Dữu làm việc chu đáo thế, nhất định sẽ làm tốt chức trưởng ban.”"},
+        {"zh": "夜深了，客人逐渐离开，饭馆里只剩下温暖的灯光。", "vi": "Đêm đã khuya, khách dần dần ra về, trong quán chỉ còn lại ánh đèn ấm áp."}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 62,
+    "title": "奇怪的青松",
+    "title_vi": "Thanh Tùng kỳ lạ",
+    "paras": [
+      [
+        {"zh": "当了主任以后，小柚的生活有了很大的转变，常常忙到晚上。", "vi": "Từ khi làm trưởng ban, cuộc sống của Tiểu Dữu thay đổi rất nhiều, thường bận đến tối mịt."},
+        {"zh": "这个月报纸的主题是“回家”，她请了一位研究老房子的专家来写文章。", "vi": "Chủ đề của báo tháng này là “Về nhà”, cô mời một chuyên gia nghiên cứu nhà cổ viết bài."},
+        {"zh": "鹿爷爷的新家正在装修，他一回来，就被老人们选为读书会的主席。", "vi": "Nhà mới của ông Lộc đang sửa sang, ông vừa về đã được các cụ bầu làm chủ tịch câu lạc bộ đọc sách."}
+      ],
+      [
+        {"zh": "他主张简单，不要太多装饰，只在墙上挂那张石桥的老照片。", "vi": "Ông chủ trương đơn giản, không cần trang trí nhiều, chỉ treo tấm ảnh cũ chụp cây cầu đá lên tường."},
+        {"zh": "柳奶奶每天煮好茶，装进壶里给他送过去。", "vi": "Ngày nào bà Liễu cũng nấu trà, rót vào ấm mang sang cho ông."},
+        {"zh": "米可说，两位老人的身体状况不错，精神状态更好。", "vi": "Mễ Khả bảo tình trạng sức khỏe của hai ông bà khá tốt, còn tinh thần thì càng tốt hơn."}
+      ],
+      [
+        {"zh": "可这几天，小柚发现青松有点奇怪。", "vi": "Thế nhưng mấy hôm nay, Tiểu Dữu thấy Thanh Tùng hơi lạ."},
+        {"zh": "他工作时总是不专心，有一次走路还撞到了门上。", "vi": "Lúc làm việc anh cứ không tập trung, có lần đang đi còn đâm sầm vào cửa."},
+        {"zh": "有一天，她看见他在手机上注册什么，一看到她，他就马上关了手机。", "vi": "Có hôm, cô thấy anh đang đăng ký cái gì đó trên điện thoại, vừa thấy cô là anh tắt máy ngay."},
+        {"zh": "小柚追着问，他只说：“没什么，你抓紧时间写文章吧。”", "vi": "Tiểu Dữu đuổi theo hỏi, anh chỉ nói: “Không có gì đâu, em tranh thủ viết bài đi.”"},
+        {"zh": "第二天，阿杰来转告：“青松想请你周末去老桥边散步。”", "vi": "Hôm sau, A Kiệt đến chuyển lời: “Thanh Tùng muốn mời cậu cuối tuần ra cây cầu cũ đi dạo.”"},
+        {"zh": "小柚抓着那支旧笔想：当初他追求我的时候都没这么紧张，到底怎么了？", "vi": "Tiểu Dữu nắm chặt cây bút cũ mà nghĩ: hồi anh ấy theo đuổi mình còn chẳng căng thẳng như vậy, rốt cuộc là sao đây?"},
+        {"zh": "柳奶奶只是笑：“放心吧，大家都在祝福你们呢。”", "vi": "Bà Liễu chỉ cười: “Yên tâm đi, mọi người đều đang chúc phúc cho hai đứa mà.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 63,
+    "title": "秘密计划",
+    "title_vi": "Kế hoạch bí mật",
+    "paras": [
+      [
+        {"zh": "原来，青松想请小柚嫁给他。", "vi": "Hóa ra Thanh Tùng muốn hỏi cưới Tiểu Dữu."},
+        {"zh": "自从鹿爷爷和柳奶奶重新见面，他就一直在想这件事。", "vi": "Từ khi ông Lộc và bà Liễu gặp lại nhau, anh cứ nghĩ mãi về chuyện này."},
+        {"zh": "他先去咨询米可，米可查了很多资料，综合了阿杰的主意，写了一页计划。", "vi": "Anh đến hỏi ý Mễ Khả trước, Mễ Khả tra rất nhiều tư liệu, lại tổng hợp thêm ý của A Kiệt, viết ra một trang kế hoạch."},
+        {"zh": "阿杰自愿当这次计划的“总裁”，管理全部资金：总共三百块。", "vi": "A Kiệt tình nguyện làm “giám đốc” của kế hoạch lần này, quản lý toàn bộ vốn liếng: tổng cộng ba trăm đồng."}
+      ],
+      [
+        {"zh": "他们在茶馆开会，电视里正在放新闻，总理在讲话，下面有一行行字幕。", "vi": "Họ họp ở quán trà, tivi đang phát thời sự, thủ tướng đang phát biểu, bên dưới chạy từng dòng phụ đề."},
+        {"zh": "青松把两年来给小柚拍的照片洗了出来，在每张背面用拼音字母写了一句话。", "vi": "Thanh Tùng rửa hết những tấm ảnh anh chụp Tiểu Dữu suốt hai năm qua, sau mỗi tấm dùng chữ cái phiên âm viết một câu."},
+        {"zh": "柳奶奶拿来一把紫色的花：“桃溪最好的资源就是花，小柚最喜欢紫色。”", "vi": "Bà Liễu mang đến một bó hoa màu tím: “Thứ quý nhất của Đào Khê là hoa, mà Tiểu Dữu thích màu tím nhất.”"},
+        {"zh": "阿杰还拉着青松练习拿花的姿势，练得他脸都红了。", "vi": "A Kiệt còn kéo Thanh Tùng tập tư thế cầm hoa, tập đến mức mặt anh đỏ bừng."}
+      ],
+      [
+        {"zh": "青松突然担心：“她刚当上主任，这么忙，我现在问她，是不是太自私了？我有资格让她幸福吗？”", "vi": "Thanh Tùng bỗng lo lắng: “Cô ấy vừa làm trưởng ban, bận như vậy, giờ anh hỏi có phải ích kỷ quá không? Anh có đủ tư cách mang lại hạnh phúc cho cô ấy không?”"},
+        {"zh": "鹿爷爷说：“爱一个人，不是替她做决定。你问她，她是自由的，她会自己选择。”", "vi": "Ông Lộc nói: “Yêu một người không phải là quyết định thay người ta. Cháu cứ hỏi, con bé được tự do, nó sẽ tự lựa chọn.”"},
+        {"zh": "柳奶奶说：“你每天自觉送她回家，下雨就自动多带一把伞。有你这样的年轻人，桃溪很自豪。”", "vi": "Bà Liễu nói: “Ngày nào cháu cũng tự giác đưa con bé về nhà, trời mưa là tự động mang thêm một cây dù. Có người trẻ như cháu, Đào Khê rất tự hào.”"}
+      ]
+    ]
+  },
+  {
+    "lv": 5,
+    "unit": 64,
+    "title": "石桥上",
+    "title_vi": "Trên cây cầu đá",
+    "paras": [
+      [
+        {"zh": "星期六傍晚，小柚总算写完了最后一篇文章。", "vi": "Chiều tối thứ Bảy, Tiểu Dữu rốt cuộc cũng viết xong bài cuối cùng."},
+        {"zh": "青松陪她走到老石桥，那是这个故事最初开始的地方。", "vi": "Thanh Tùng cùng cô đi đến cây cầu đá cũ, nơi câu chuyện này bắt đầu từ thuở ban đầu."},
+        {"zh": "桥两边放着一组照片，组成了一个大大的心。", "vi": "Hai bên cầu bày một loạt ảnh, xếp thành một trái tim thật lớn."},
+        {"zh": "这些都是青松的作品，有一张是她第一次交文章时紧张的样子，牛主编说那篇像小学生作文。", "vi": "Tất cả đều là tác phẩm của Thanh Tùng, có một tấm chụp dáng vẻ căng thẳng của cô lần đầu nộp bài, bài mà Tổng biên tập Ngưu chê là giống bài văn của học sinh tiểu học."}
+      ],
+      [
+        {"zh": "阿杰和米可组织了镇上的朋友，大家安静地站在桥头。", "vi": "A Kiệt và Mễ Khả tập hợp bạn bè trong trấn, ai nấy lặng lẽ đứng ở đầu cầu."},
+        {"zh": "青松拿出一个小盒子：“作为一个摄影记者，我拍过很多桥，可我只想和你一起走这一座。你愿意嫁给我吗？”", "vi": "Thanh Tùng lấy ra một chiếc hộp nhỏ: “Là một phóng viên ảnh, anh đã chụp rất nhiều cây cầu, nhưng anh chỉ muốn cùng em đi qua cây cầu này. Em có đồng ý lấy anh không?”"},
+        {"zh": "小柚的眼泪一下子流了下来：“我愿意！”", "vi": "Nước mắt Tiểu Dữu lập tức trào ra: “Em đồng ý!”"},
+        {"zh": "阿杰哭得最厉害：“就算总统来了，也阻止不了我今天哭！”", "vi": "A Kiệt khóc dữ nhất: “Hôm nay đến tổng thống tới cũng không cản được tôi khóc!”"}
+      ],
+      [
+        {"zh": "米可笑着说：“一个会写，一个会拍，你们真是最好的组合。”", "vi": "Mễ Khả cười nói: “Một người giỏi viết, một người giỏi chụp, hai người đúng là cặp đôi hoàn hảo nhất.”"},
+        {"zh": "青松走到两位老人面前，尊敬地说：“谢谢你们让我们知道，有些爱可以等五十年。”", "vi": "Thanh Tùng bước đến trước hai ông bà, kính cẩn nói: “Cảm ơn ông bà đã cho chúng cháu biết có những tình yêu có thể chờ đợi năm mươi năm.”"},
+        {"zh": "“那你们要遵守今天说过的话。”柳奶奶说。", "vi": "“Thế thì các cháu phải giữ đúng lời đã nói hôm nay đấy.” Bà Liễu nói."},
+        {"zh": "晚风很温柔，小柚觉得自己像喝醉了。", "vi": "Gió đêm hôm ấy thật dịu dàng, Tiểu Dữu thấy mình như say."},
+        {"zh": "总之，这是她一辈子最幸福的一天。", "vi": "Tóm lại, đó là ngày hạnh phúc nhất cuộc đời cô."}
+      ]
+    ]
+  }
+]

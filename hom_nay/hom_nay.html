@@ -57,6 +57,7 @@
                         </div>
                         <p class="muted" id="review-note">Đang đọc lịch ôn…</p>
                         <div class="src-chips" id="review-src"></div>
+                        <div class="theme-line" id="review-theme" hidden></div>
                         <p class="step-hint" id="review-hide" hidden></p>
                         <p class="step-hint" id="review-young" hidden></p>
                         <div class="lesson-list" id="fresh-list" hidden></div>
@@ -148,6 +149,15 @@
                                 <option value="listen">Nghe → nghĩa</option>
                             </select>
                         </label>
+                        <label class="field-inline">🧩 Ôn bằng câu
+                            <select id="opt-sent-share">
+                                <option value="0">Tắt</option>
+                                <option value="0.2">Ít (~20% số từ)</option>
+                                <option value="0.4">Vừa (~40% số từ)</option>
+                            </select>
+                        </label>
+                        <label class="check"><input type="checkbox" id="opt-day-theme"> 📅 Mỗi ngày một kiểu ôn <small class="muted">(T2 nghe · T3 câu · T4 nhớ ngược · T5 phân biệt · T6 chùm từ · T7 truyện · CN trộn)</small></label>
+                        <label class="check"><input type="checkbox" id="opt-cluster"> 🌳 Ngày nào cũng ôn theo chùm <small class="muted">(từ có chung chữ đứng liền nhau)</small></label>
                         <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
                         <label class="check"><input type="checkbox" id="opt-speak"> Tự đọc khi lật thẻ</label>
                         <label class="check"><input type="checkbox" id="opt-auto-next"> ⏩ Trả lời đúng và nhanh thì tự sang thẻ sau (1,5 giây, chạm thẻ để dừng)</label>
@@ -246,6 +256,7 @@
                     <span class="fc-again" id="fc-again" hidden>Ôn lại</span>
                     <span class="fc-hard" id="fc-hard" hidden></span>
                     <span class="fc-rare" id="fc-rare" hidden>văn viết ít gặp</span>
+                    <span class="fc-clchip" id="fc-clchip" hidden></span>
                 </div>
                 <div class="fc-front" id="fc-front"></div>
                 <div class="fc-back" id="fc-back" hidden>
@@ -256,6 +267,7 @@
                     <div class="fc-wrong" id="fc-wrong" hidden></div>
                     <div class="fc-ex" id="fc-ex"></div>
                     <div class="fc-opts" id="fc-opts" hidden></div>
+                    <div class="fc-cl" id="fc-cl" hidden></div>
                     <div class="fc-twins" id="fc-twins" hidden></div>
                     <div class="fc-confuse" id="fc-confuse" hidden></div>
                     <div class="fc-extra" id="fc-extra"></div>

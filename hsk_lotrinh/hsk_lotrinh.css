@@ -722,3 +722,29 @@ a.btn { text-decoration: none; }
     .tab { font-size: 12px; }
     .method-card > summary { padding: 10px 14px; }
 }
+
+/* ---------- Đọc trước, học sau (truyện nhỏ cho từng bài) */
+.story { max-width: 760px; margin: 0 auto; }
+.st-title { text-align: center; margin: 4px 0 6px; }
+.st-title .hz { font-family: var(--font-cn); font-size: 26px; display: block; }
+.st-title small { color: var(--ui-muted); font-weight: 500; font-size: 14px; }
+.st-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin: 8px 0 14px; }
+.st-bar .btn.sm { padding: 6px 12px; font-size: 13px; }
+.st-body { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: 14px; padding: 16px 18px; }
+.st-p { margin: 0 0 14px; line-height: 2; }
+.st-p:last-child { margin-bottom: 0; }
+.st-s { cursor: pointer; }
+.st-s:hover .st-zh { background: color-mix(in srgb, var(--ui-primary) 8%, transparent); border-radius: 4px; }
+.st-zh { font-family: var(--font-cn); font-size: 21px; }
+.st-py, .st-vi, .st-src { display: none; }
+.story.py-on .st-py, .st-s.show .st-py { display: block; font-size: 14px; color: var(--ui-pinyin, var(--ui-primary)); line-height: 1.5; }
+.story.vi-on .st-vi, .st-s.show .st-vi { display: block; font-size: 15px; color: var(--ui-muted); line-height: 1.5; margin-bottom: 6px; }
+.story.vi-on .st-src, .st-s.show .st-src { display: block; font-size: 12px; color: var(--ui-muted); }
+.story.py-on .st-s, .story.vi-on .st-s, .st-s.show { display: block; margin-bottom: 6px; }
+mark.sw { background: color-mix(in srgb, var(--ui-warning, #f5b301) 30%, transparent); color: inherit; border-radius: 4px; padding: 0 1px; cursor: pointer; }
+.st-word { position: sticky; bottom: 8px; margin: 12px auto 0; max-width: 520px; text-align: center; padding: 10px 14px; border-radius: 12px;
+  background: var(--ui-surface-2, var(--ui-surface)); border: 1px solid var(--ui-primary); box-shadow: 0 6px 20px rgba(0,0,0,.18); }
+.st-word .hz { font-family: var(--font-cn); font-size: 22px; font-weight: 600; }
+.st-word .py { color: var(--ui-pinyin, var(--ui-primary)); margin: 0 6px; }
+.ac-story { font-size: 19px; opacity: .95; border-left: 3px solid var(--ui-warning, #f5b301); padding-left: 10px; text-align: left; }
+.story .small { font-size: 13px; }
