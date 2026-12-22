@@ -402,7 +402,7 @@
     const SRC_KEYS = Object.keys(SOURCES);
 
     // ====================================================================== Trạng thái trang
-    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: false, freqTier: true, npReview: false, npStep: false, npGoal: 8, boyaTier: true, skipBooks: [], sentShare: 0.2, dayTheme: true, cluster: false }, days: {}, streak: { count: 0, last: "", best: 0 } };
+    const DEFAULT = { settings: { limit: 50, speak: true, review: "active", answer: "choose", qtOff: [], storyEx: true, autoNext: false, cardMode: "mix", skipLv: [], readGoal: 3, grammar: false, freqTier: true, npReview: false, npStep: false, npGoal: 8, boyaTier: true, skipBooks: [], sentShare: 0.2, dayTheme: true, cluster: false, boss: true }, days: {}, streak: { count: 0, last: "", best: 0 } };
     let S = loadState();
     function loadState() {
         const o = readJSON(STORE, {}) || {};
@@ -1119,6 +1119,7 @@
     }
     function showActiveRes(it) {
         const box = $("fc-res"), r = it && it.res, wb = $("fc-wrong");
+        if (r) bossAnswer(it, !!r.ok);
         box.hidden = !r;
         // Chọn / gõ sai: hiện lựa chọn sai ngay dưới chữ ở đầu thẻ (kèm nghĩa của từ đã chọn) để so ngay với đáp án
         // đã có khối "Các lựa chọn" (đánh dấu ✗ bạn chọn) thì không lặp lại ở đây
@@ -1137,6 +1138,11 @@
             + (it.q === "tf" ? `<small>Câu hỏi: ${esc(it.g.hz)} = ${esc(it.tfShow)} → ${it.tfTrue ? "Đúng" : "Sai"}</small>` : "")
             + (!r.ok && r.typed && TYPED_Q.has(it.q) ? ` <button class="btn btn-sm" type="button" data-accept>Từ tôi gõ cũng đúng nghĩa</button>` : "")
             + `<small>Gợi ý: <b>${["", "Quên", "Khó", "Nhớ", "Dễ"][r.sugg]}</b><span class="kb-only"> · Enter để nhận</span></small>`;
+    }
+    // ⚔️ Đấu trùm (game.js): chỉ là lớp hiển thị, không đổi mức chấm / lịch ôn
+    function bossAnswer(it, ok) {
+        const msg = window.HNGame ? HNGame.answer(it, ok) : "";
+        if (msg) toast(msg);
     }
     // Tự sang thẻ sau khi trả lời đúng và nhanh (settings.autoNext, mặc định tắt)
     let autoT = 0;
@@ -1698,6 +1704,7 @@
         readDone = null;
         if (groups.some(g => g.cards.some(c => c.src === "wl"))) ensureWLSents();
         ensureSents();
+        if (window.HNGame) HNGame.start(!practice && S.settings.boss !== false);
         document.body.classList.add("in-review");
         $("practice-note").hidden = !practice;
         if (practice) $("practice-note").innerHTML = extra.note || "🎯 Luyện riêng từ cứng đầu · <b>không thay đổi lịch ôn</b> (chấm “Quên” cũng không sao)";
@@ -2061,6 +2068,7 @@
         const s = session;
         if (!s || !s.flipped || !s.queue.length) return;
         const it = s.queue.shift();
+        bossAnswer(it, it.res ? !!it.res.ok : r >= 2);      // thẻ lật / tự chấm: Khó trở lên là nhớ được
         if (it.sent) { rateSent(it, r); return; }
         if (it.gram) { rateGram(it, r); return; }
         if (it.np) { rateNp(it, r); return; }
@@ -2091,7 +2099,9 @@
         const touched = new Set();
         g.cards.forEach(c => {
             try {
+                const iv0 = (c.card && c.card.iv) || 0;
                 const n = SOURCES[c.src].rate(c.id, r, ms);
+                if (n && c.src === "hsk" && window.HNGame) HNGame.cardMoved(c.id, g.hz, iv0, n.iv);      // album: thẻ lên màu / viền vàng
                 if (n) { c.card = n; touched.add(c.src); }
             } catch (e) { console.error("Không ghi được thẻ", c, e); }
         });
@@ -2429,7 +2439,8 @@
         document.body.classList.remove("in-review");
         $("practice-note").hidden = true;
         if ("speechSynthesis" in window) speechSynthesis.cancel();
-        if (s.practice) { finishPractice(s, quit); return; }
+        $("res-game").innerHTML = "";
+        if (s.practice) { if (window.HNGame) HNGame.end(); finishPractice(s, quit); return; }
         const remain = collectDue().concat(sentDue(), gramDueList(), npDueList());
         lastDueCount = remain.length;
         if (!quit || !remain.length) { today().steps.review = true; }
@@ -2465,11 +2476,25 @@
         acts.push(`<button class="btn" id="res-home">Về buổi học hôm nay</button>`);
         if (yLeft) for (let i = 0; i < acts.length; i++) if (acts[i].indexOf('id="res-young"') < 0) acts[i] = acts[i].replace("btn btn-primary", "btn");
         $("res-actions").innerHTML = acts.join("");
+        if (window.HNGame) { renderResGame(); HNGame.end(); }
         if ($("res-more")) $("res-more").onclick = startReview;
         if ($("res-young")) $("res-young").onclick = startYoung;
         $("res-home").onclick = () => { session = null; show("home"); };
         session = null;
         show("done");
+    }
+
+    // Màn kết quả: tổng kết trận đấu, thẻ album vừa đổi màu, manh mối mới của vụ án
+    function renderResGame() {
+        const cs = HNGame.caseState();
+        $("res-game").innerHTML = HNGame.resultHTML()
+            + (cs.c && (cs.can || cs.full) ? `<div class="card g-res" id="res-case"><h3>🕵️ ${esc(cs.c.tv)}</h3><p>${cs.full ? "Đã đủ 7 manh mối." : "Bạn đã ôn xong, có manh mối mới!"}</p>
+                <button class="btn btn-primary" type="button" data-case="${cs.c.id}" ${cs.can ? "data-clue" : ""}>${cs.full ? "🔎 Phá án" : `🔎 Mở manh mối ${cs.n + 1}`}</button></div>` : "");
+    }
+    // Được mở manh mối khi: xong bước ôn, hoặc đã ôn ≥ 20 lượt, hoặc hôm nay không có thẻ nào đến hạn
+    function clueReady() {
+        const d = S.days[dayKey()] || { steps: {} };
+        return !!(d.steps && d.steps.review) || (d.r || 0) >= 20 || !lastDueCount;
     }
 
     function finishPractice(s, quit) {
@@ -3178,6 +3203,8 @@
             + `${st.gram.on ? ` · ngữ pháp ${st.gram.goal} câu` : ""} · đọc ${st.read.goal} bài/ngày`;
         renderHard();
         renderSentBox();
+        $("opt-boss").checked = S.settings.boss !== false;
+        if (window.HNGame) HNGame.renderCard();
 
         // Bước 2
         setTag("learn-tag", st.learn.done, st.learn.done ? `${fmt(st.learn.n)} từ mới` : "Chưa học");
@@ -3373,6 +3400,9 @@
     $("opt-story").onchange = e => { S.settings.storyEx = e.target.checked; save(); ensureSents(); };
     $("opt-sent-share").onchange = e => { S.settings.sentShare = +e.target.value; save(); renderHome(); };
     $("opt-day-theme").onchange = e => { S.settings.dayTheme = e.target.checked; save(); renderHome(); };
+    $("opt-boss").onchange = e => { S.settings.boss = e.target.checked; save(); };
+    if (window.HNGame) HNGame.init({ ready: clueReady, today: () => dayKey(), speak: t => speak(t) });
+    document.addEventListener("hngame:case", () => { const b = $("res-case"), cs = HNGame.caseState(); if (b && !cs.can && !cs.full) b.remove(); });
     $("opt-cluster").onchange = e => { S.settings.cluster = e.target.checked; save(); renderHome(); };
     $("review-theme").addEventListener("change", e => {
         if (e.target.id !== "opt-theme-today") return;

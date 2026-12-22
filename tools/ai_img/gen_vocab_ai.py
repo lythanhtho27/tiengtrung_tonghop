@@ -16,6 +16,13 @@ Cách làm mặc định (người dùng chọn 12/2026: mỗi từ 1 ảnh, kh�
              WebP 360×270 vào shared/vocab_img/, ghi tools/vocab_img_meta.json, dựng lại shared/vocab_img_map.js.
   Ảnh nào sai nghĩa: sửa prompt rồi vẽ lại bằng --seed 2 (accept --auto tự lấy seed mới hơn), hoặc đặt null.
 
+Máy yếu (GTX 1660 Super 6GB, ~30–40 giây/ảnh 640×480, không cần ComfyUI): stable-diffusion.cpp bản Vulkan + Z-Image Turbo Q4,
+đặt trong tools/ai_img/local/ (không commit): bin/ (sd-server.exe), zit-q4.gguf (leejet/Z-Image-Turbo-GGUF Q4_K),
+qwen3-4b-q4.gguf (unsloth/Qwen3-4B-GGUF Q4_K_M), ae.safetensors (Comfy-Org/z_image_turbo). Mở máy chủ rồi vẽ:
+  cd tools/ai_img/local && bin/sd-server.exe --listen-port 1234 --diffusion-model zit-q4.gguf --vae ae.safetensors --llm qwen3-4b-q4.gguf --offload-to-cpu --attn-type off,diffusion=flash --vae-tiling
+  python tools/ai_img/gen_vocab_ai.py draw PROMPTS.json --backend sd
+  python tools/ai_img/gen_vocab_ai.py accept --auto PROMPTS.json --src "AI HSK 6" --model "Z-Image Turbo"
+
 Khi muốn tự chọn trong nhiều bản: draw --n 4, rồi `review PROMPTS.json` → mở tools/scratch/review_ai_img.html,
 bấm chọn, "Tải ai_picks.json", rồi `accept ai_picks.json`.
 
@@ -23,6 +30,7 @@ File prompt: {"words": {"từ": "mô tả cảnh bằng tiếng Anh", ...}}. Pho
 Ảnh bị loại thì vẽ lại với --seed khác (seed cũ vẫn giữ tên file khác nhau nhờ --seed).
 """
 import argparse
+import base64
 import json
 import sys
 import time
@@ -53,6 +61,26 @@ STYLE = ("Flat vector illustration, full-bleed scene filling the entire image ed
          "Clean simple shapes, soft warm pastel colors, gentle shading, light cream background, one clear focal scene, "
          "expressive friendly characters, East Asian people. Absolutely no text, no letters, no numbers, "
          "no captions, no watermark. Scene: ")
+
+# Z-Image hay để nền trống nếu ghi "light cream background" nên dùng câu phong cách riêng
+STYLE_SD = ("Flat vector illustration, close-up composition, the scene fills the entire image edge to edge with a colorful "
+            "detailed background, no border, no frame. Clean simple shapes, soft warm pastel colors, gentle shading, "
+            "expressive friendly characters, East Asian people. No text, no letters, no numbers. Scene: ")
+
+
+# ------------------------------------------------------------------ stable-diffusion.cpp (máy 6GB VRAM)
+def sd_run(server, prompt, seed, w, h, steps, dest):
+    body = json.dumps({"prompt": prompt, "seed": seed, "steps": steps, "cfg_scale": 1.0, "width": w, "height": h}).encode()
+    req = urllib.request.Request(server + "/sdapi/v1/txt2img", data=body, headers={"Content-Type": "application/json"})
+    try:
+        imgs = json.load(urllib.request.urlopen(req, timeout=600)).get("images") or []
+    except urllib.error.HTTPError as e:
+        print("  ✗ lỗi:", e.read().decode("utf-8", "replace")[:300])
+        return False
+    if not imgs:
+        return False
+    dest.write_bytes(base64.b64decode(imgs[0]))
+    return True
 
 
 # ------------------------------------------------------------------ ComfyUI
@@ -142,21 +170,30 @@ def cmd_draw(a):
     if a.only:
         keep = set(a.only.split(","))
         words = {k: v for k, v in words.items() if k in keep}
-    server = find_server(a.server)
+    sd = a.backend == "sd"
+    if sd:
+        server = (a.server or "http://127.0.0.1:1234").rstrip("/")
+        a.width, a.height = a.width or 640, a.height or 480
+    else:
+        server = find_server(a.server)
+        a.width, a.height = a.width or 768, a.height or 576
     RAW.mkdir(parents=True, exist_ok=True)
     jobs = [(w, k) for w in words for k in range(a.n)]
     todo = [(w, k) for w, k in jobs if not (RAW / f"{stem(w)}_s{a.seed}k{k}.png").exists()]
-    print(f"{len(words)} từ × {a.n} ảnh = {len(jobs)} ảnh, cần vẽ {len(todo)}. ComfyUI: {server}")
+    print(f"{len(words)} từ × {a.n} ảnh = {len(jobs)} ảnh, cần vẽ {len(todo)}. Máy chủ: {server}")
     t0, done = time.time(), 0
     for w, k in todo:
         seed = (a.seed * 1000003 + zlib.crc32(f"{w}#{k}".encode())) % (2 ** 31)
         t = time.time()
-        ok = comfy_run(server, workflow(STYLE + words[w], seed, a.width, a.height, a.steps, not a.no_lora),
-                       RAW / f"{stem(w)}_s{a.seed}k{k}.png")
+        dest = RAW / f"{stem(w)}_s{a.seed}k{k}.png"
+        if sd:
+            ok = sd_run(server, STYLE_SD + words[w], seed, a.width, a.height, a.steps, dest)
+        else:
+            ok = comfy_run(server, workflow(STYLE + words[w], seed, a.width, a.height, a.steps, not a.no_lora), dest)
         done += ok
         avg = (time.time() - t0) / max(1, done)
         left = (len(todo) - done) * avg
-        print(f"  {'✓' if ok else '✗'} {w} #{k}  {time.time() - t:.0f}s  (TB {avg:.0f}s/ảnh, còn ~{left / 60:.0f} phút)")
+        print(f"  {'✓' if ok else '✗'} {w} #{k}  {time.time() - t:.0f}s  (TB {avg:.0f}s/ảnh, còn ~{left / 60:.0f} phút)", flush=True)
     print(f"Xong {done}/{len(todo)} ảnh trong {(time.time() - t0) / 60:.1f} phút. Tiếp: lệnh review.")
 
 
@@ -244,7 +281,7 @@ def cmd_accept(a):
         fn = fv.make_filename(w)
         im.save(fv.IMG_DIR / fn, "WEBP", quality=78, method=6)
         i = info.get(w, {})
-        meta[w] = {"file": fn, "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)", "page": "",
+        meta[w] = {"file": fn, "title": f"Ảnh vẽ bằng AI ({a.model})", "page": "",
                    "py": i.get("py", ""), "vi": i.get("vi", ""), "src": a.src or i.get("src", "AI"), "ai": True}
         added += 1
     total = fv.rebuild_outputs(meta)
@@ -259,17 +296,19 @@ def main():
     d.add_argument("--n", type=int, default=1, help="số ảnh mỗi từ (mặc định 1)")
     d.add_argument("--only", help="chỉ vẽ các từ này, ngăn bằng dấu phẩy")
     d.add_argument("--seed", type=int, default=1)
-    d.add_argument("--width", type=int, default=768)
-    d.add_argument("--height", type=int, default=576)
+    d.add_argument("--width", type=int, help="mặc định 768 (comfy) / 640 (sd)")
+    d.add_argument("--height", type=int, help="mặc định 576 (comfy) / 480 (sd)")
     d.add_argument("--steps", type=int, default=8)
     d.add_argument("--no-lora", action="store_true", help="không dùng Lightning (chậm hơn nhiều, nên --steps 25)")
     d.add_argument("--server")
+    d.add_argument("--backend", choices=["comfy", "sd"], default="comfy", help="sd = stable-diffusion.cpp (máy 6GB VRAM)")
     r = sub.add_parser("review")
     r.add_argument("prompts")
     c = sub.add_parser("accept")
     c.add_argument("picks", nargs="?")
     c.add_argument("--auto", metavar="PROMPTS.json", help="tự lấy ảnh k0 mới nhất của mỗi từ, không cần duyệt")
     c.add_argument("--src", help='nhãn nguồn trong meta, ví dụ "AI HSK 4"')
+    c.add_argument("--model", default="Qwen-Image 2512", help="tên model ghi vào meta")
     c.add_argument("--force", action="store_true")
     a = ap.parse_args()
     {"draw": cmd_draw, "review": cmd_review, "accept": cmd_accept}[a.cmd](a)

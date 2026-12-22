@@ -1,0 +1,17 @@
+{
+ "_note": "12 con trùm của Đấu trùm (hom_nay/game.js, BOSSES cùng thứ tự). Vẽ: draw --backend sd --width 448 --height 448; nhập: python tools/ai_img/boss_img.py",
+ "words": {
+  "瞌睡虫": "one cute sleepy green caterpillar monster with a nightcap yawning, funny game boss character, no people, plain soft blue background",
+  "健忘鱼": "one cute confused orange fish monster with question-mark shaped bubbles, scratching its head with a fin, funny game boss character, no people, plain soft teal background",
+  "拖延龟": "one cute lazy turtle monster lying on a sofa-shaped shell with an hourglass, funny game boss character, no people, plain soft green background",
+  "马虎虎": "one cute sloppy tiger monster with mismatched socks and messy fur, funny game boss character, no people, plain soft yellow background",
+  "迷糊熊": "one cute dizzy brown bear monster with swirly eyes and honey on its head, funny game boss character, no people, plain soft orange background",
+  "捣蛋猴": "one cute mischievous monkey monster sticking out its tongue and juggling bananas, funny game boss character, no people, plain soft pink background",
+  "谐音狐": "one cute sly fox monster with big headphones and a megaphone, funny game boss character, no people, plain soft purple background",
+  "错字蛛": "one cute purple spider monster holding ink brushes in its many legs, ink splashes, funny game boss character, no people, plain soft lavender background",
+  "懒惰龙": "one cute chubby lazy blue dragon monster lying on a pile of pillows, tiny smoke from nose, funny game boss character, no people, plain soft sky background",
+  "偷词蝠": "one cute bat monster wearing a thief mask carrying a big sack, funny game boss character, no people, plain soft dark blue night background",
+  "乱调章鱼": "one cute red octopus monster conducting music wildly with batons in its tentacles, music notes, funny game boss character, no people, plain soft aqua background",
+  "遗忘王": "one big cute shadowy fog monster king with a golden crown and a cape, glowing eyes, funny game final boss character, no people, plain soft dark purple background"
+ }
+}

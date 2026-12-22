@@ -13,6 +13,7 @@
     <script src="../shared/sync.js"></script>
     <script src="../shared/tts.js"></script>
     <link rel="stylesheet" href="hom_nay.css">
+    <link rel="stylesheet" href="game.css">
 </head>
 <body>
     <header class="topbar">
@@ -109,6 +110,9 @@
                 </li>
             </ol>
 
+            <!-- Hồ sơ vụ án: mỗi ngày ôn xong mở một manh mối (game.js + case_data.js) -->
+            <div class="card case-box" id="case-box" hidden></div>
+
             <!-- Cài đặt buổi học (gom từ các bước; chỉnh một lần rồi thôi) -->
             <details class="card settings-box" id="settings-box">
                 <summary>⚙️ Cài đặt buổi học <small class="muted" id="settings-sum"></small></summary>
@@ -156,6 +160,7 @@
                                 <option value="0.4">Vừa (~40% số từ)</option>
                             </select>
                         </label>
+                        <label class="check"><input type="checkbox" id="opt-boss"> ⚔️ Đấu trùm khi ôn <small class="muted">(đúng thì trùm mất máu, sai thì mất tim; không đổi lịch ôn)</small></label>
                         <label class="check"><input type="checkbox" id="opt-day-theme"> 📅 Mỗi ngày một kiểu ôn <small class="muted">(T2 nghe · T3 câu · T4 nhớ ngược · T5 phân biệt · T6 chùm từ · T7 truyện · CN trộn)</small></label>
                         <label class="check"><input type="checkbox" id="opt-cluster"> 🌳 Ngày nào cũng ôn theo chùm <small class="muted">(từ có chung chữ đứng liền nhau)</small></label>
                         <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
@@ -248,6 +253,7 @@
                 <div class="progress"><i id="prog-bar"></i></div>
                 <span class="prog-text" id="prog-text">0/0</span>
             </div>
+            <div class="boss-bar" id="boss-bar" hidden></div>
             <div class="practice-note" id="practice-note" hidden>🎯 Luyện riêng từ cứng đầu · <b>không thay đổi lịch ôn</b> (chấm “Quên” cũng không sao)</div>
             <div class="fcard" id="fcard" tabindex="0">
                 <div class="fc-meta">
@@ -303,6 +309,7 @@
                 <div class="res-stats" id="res-stats"></div>
             </div>
             <div class="actions" id="res-actions"></div>
+            <div id="res-game"></div>
         </section>
     </main>
 
@@ -321,6 +328,9 @@
     <script src="../shared/active.js"></script>
     <script src="../luyen_tap/lt_data.js"></script>
     <script src="../shared/dict_vi.js"></script>
+    <script src="../shared/lookup.js"></script>
+    <script src="case_data.js"></script>
+    <script src="game.js"></script>
     <script src="hom_nay.js"></script>
 </body>
 </html>

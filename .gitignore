@@ -6,3 +6,5 @@ __pycache__/
 tools/ai_img/raw/
 tools/ai_img/*.log
 tools/ai_img/QUEUE_DONE
+# Bộ vẽ ảnh chạy ở máy 6GB VRAM (stable-diffusion.cpp + model, ~6,5GB)
+tools/ai_img/local/

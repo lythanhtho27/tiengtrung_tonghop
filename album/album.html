@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Album từ vựng HSK</title>
+    <meta name="description" content="Bộ sưu tập thẻ ảnh từ vựng HSK 1–6: học thì có thẻ xám, nhớ được 7 ngày thẻ lên màu, 21 ngày thẻ viền vàng.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../shared/theme.css">
+    <script src="../shared/theme.js"></script>
+    <script src="../shared/sync.js"></script>
+    <script src="../shared/tts.js"></script>
+    <link rel="stylesheet" href="album.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a class="back" href="../index.html" title="Về trang chủ" aria-label="Về trang chủ">←</a>
+            <strong>Album từ vựng HSK</strong>
+            <span class="sp"></span>
+            <button class="ui-voice-btn" data-hoc-voice type="button" title="Giọng đọc" aria-label="Giọng đọc">🔊</button>
+            <button class="ui-theme-toggle" data-ui-theme-toggle type="button" title="Sáng / tối" aria-label="Sáng / tối"></button>
+        </div>
+    </header>
+    <main class="container">
+        <section class="legend" id="legend"></section>
+        <section id="recent" hidden></section>
+        <nav class="levels" id="levels" aria-label="Cấp HSK"></nav>
+        <div class="bar">
+            <select id="stage" aria-label="Chặng"></select>
+            <select id="filter" aria-label="Lọc thẻ">
+                <option value="all">Mọi thẻ</option>
+                <option value="have">Thẻ đã có</option>
+                <option value="soon">Sắp lên mốc</option>
+                <option value="s1">Thẻ xám</option>
+                <option value="s2">Thẻ màu</option>
+                <option value="s3">Thẻ vàng</option>
+            </select>
+        </div>
+        <p class="muted" id="note"></p>
+        <section class="grid" id="grid"></section>
+        <div class="more"><button class="btn" id="more" type="button" hidden></button></div>
+    </main>
+    <dialog id="dlg" aria-label="Chi tiết thẻ"></dialog>
+
+    <script src="../shared/notes.js"></script>
+    <script src="../shared/mywords.js"></script>
+    <script src="../shared/zizu.js"></script>
+    <script src="../shared/emoji_map.js"></script>
+    <script src="../shared/vocab_img_map.js"></script>
+    <script src="../shared/visual.js"></script>
+    <script src="../hsk_lotrinh/hsk_vocab_data.js"></script>
+    <script src="album.js"></script>
+</body>
+</html>

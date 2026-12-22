@@ -62,7 +62,7 @@
             var b = baseOf(ch), res = [];
             // mọi cách tách hợp lệ, ưu tiên âm tiết dài trước (tìm theo chiều sâu, giới hạn số kết quả)
             (function go(pos, acc) {
-                if (res.length > 12) return;
+                if (res.length > 40) return;
                 if (pos === b.length) { res.push(acc.slice()); return; }
                 for (var len = Math.min(6, b.length - pos); len >= 1; len--) {
                     var piece = b.substr(pos, len);
@@ -71,6 +71,10 @@
                     acc.push(ch.substr(pos, len)); go(pos + len, acc); acc.pop();
                 }
             })(0, []);
+            // Chính tả pinyin: âm tiết sau mở đầu bằng a/o/e phải có dấu ' → ưu tiên cách tách không có âm tiết như vậy
+            // (dàngāo = dàn·gāo, kěnéng = kě·néng); "r" đứng riêng chỉ dùng khi không còn cách khác (nǚér = nǚ·ér)
+            var cost = function (o) { return o.reduce(function (t, x, k) { return t + (/^(m|n|ng)$/.test(x) ? 3 : k && x === "r" ? 2 : k && /^[aoeāáǎàōóǒòēéěè]/.test(x) ? 1 : 0); }, 0); };
+            res = res.map(function (o, k) { return { o: o, c: cost(o), k: k }; }).sort(function (x, y) { return x.c - y.c || x.k - y.k; }).map(function (x) { return x.o; });
             return (memo[ch] = res);
         }
         var options = parts.map(splitChunk);
