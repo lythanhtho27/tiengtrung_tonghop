@@ -608,7 +608,11 @@
         return { html: h, pyUsed: k - pyOffset };
     }
 
-    function renderComicText(p, pys, doc, kIdx) {
+    // Câu thoại ngắn (≤ ON_MAX chữ) nổi lên trên tranh AI, tối đa 2 câu mỗi khung: câu 1 góc trái, câu 2 góc phải;
+    // câu dài vẫn nằm dưới tranh để không che nhân vật. Câu ≤ ON_SHORT chữ nổi cả trên màn hình hẹp.
+    var ON_MAX = 20, ON_SHORT = 12;
+
+    function renderComicText(p, pys, doc, kIdx, useAI) {
         var text = String(p.text || "");
         if (!pys) pys = window.HocLookup && HocLookup.ready() ? HocLookup.pinyinOf(text) : [];
 
@@ -650,7 +654,9 @@
         if (narBuf) blocks.push({ type: "nar", raw: narBuf, at: narAt });
 
         // Đánh số ký tự liên tục từ 0 đến text.length - 1
-        var pyPos = 0, spkRoleMap = {}, spkRoleNext = 0;
+        var pyPos = 0, spkRoleMap = {}, spkRoleNext = 0, onCount = 0;
+        var onArt = useAI !== false && doc && !!getAIFrame(doc.id, kIdx);
+        var pair = blocks.filter(function (b) { return b.type === "bub" && b.raw.length - 2 <= ON_MAX; }).length > 1;
         return blocks.map(function (b) {
             if (b.type === "nar") {
                 var rNar = rubySlice(b.raw, b.at, pys, pyPos);
@@ -666,7 +672,9 @@
             if (spkRoleMap[b.speaker] == null) spkRoleMap[b.speaker] = spkRoleNext++;
             var roleIdx = spkRoleMap[b.speaker];
             var side = roleIdx % 2 === 0 ? "left" : "right";
-            return '<div class="cm-bubble cm-side-' + side + ' spk-' + (roleIdx % 4) + '">' +
+            var on = "";
+            if (onArt && onCount < 2 && inner.length <= ON_MAX) on = " cm-on cm-on-" + (++onCount) + (pair ? " cm-on-pair" : "") + (inner.length <= ON_SHORT ? " cm-on-s" : "");
+            return '<div class="cm-bubble cm-side-' + side + ' spk-' + (roleIdx % 4) + on + '">' +
                 '<div class="cm-spk">' + esc(b.speaker) + ' <button type="button" class="cm-say-bubble" data-say="' + esc(inner) + '" title="Nghe câu thoại">🔊</button></div>' +
                 '<div class="cm-btxt"><span class="cm-q" aria-hidden="true">' + esc(openQ) + "</span>" + rBub.html + '<span class="cm-q" aria-hidden="true">' + esc(closeQ) + "</span></div></div>";
         }).join("");

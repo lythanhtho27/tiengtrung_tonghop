@@ -19,6 +19,7 @@ Ba cách dùng:
 Tùy chọn chung: --only s10-01,s10-02   --seed 1   --width 1664 --height 928
 """
 import argparse
+import base64
 import json
 import os
 import re
@@ -107,12 +108,26 @@ def comfy_run(server, wf, dest):
     return False
 
 
+# ------------------------------------------------------------------ stable-diffusion.cpp + Z-Image Turbo
+# (mở sd-server như hướng dẫn ở đầu tools/ai_img/gen_vocab_ai.py; model này không dùng negative prompt)
+def sd_run(server, prompt, seed, w, h, dest):
+    body = json.dumps({"prompt": prompt, "seed": seed, "steps": 8, "cfg_scale": 1.0, "width": w, "height": h}).encode()
+    req = urllib.request.Request(server + "/sdapi/v1/txt2img", data=body, headers={"Content-Type": "application/json"})
+    imgs = json.load(urllib.request.urlopen(req, timeout=900)).get("images") or []
+    if not imgs:
+        return False
+    with open(dest, "wb") as f:
+        f.write(base64.b64decode(imgs[0].split(",")[-1]))
+    return True
+
+
 # ------------------------------------------------------------------ main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("series")
     ap.add_argument("--comfy", metavar="WORKFLOW_API.json")
     ap.add_argument("--server", default="http://127.0.0.1:8188")
+    ap.add_argument("--sd", metavar="URL", nargs="?", const="http://127.0.0.1:1234", help="sd-server (Z-Image Turbo)")
     ap.add_argument("--diffusers", action="store_true")
     ap.add_argument("--model", default="Qwen/Qwen-Image")
     ap.add_argument("--steps", type=int, default=50)
@@ -152,6 +167,11 @@ def main():
             patched = comfy_patch(wf, p, chars["negative"], panel_seed(a.seed, name), a.width, a.height)
             ok = comfy_run(a.server.rstrip("/"), patched, os.path.join(outdir, name + ".png"))
             print("[%d/%d] %s %s (%.0fs)" % (i, len(pending), name, "OK" if ok else "KHÔNG CÓ ẢNH", time.time() - t0))
+    elif a.sd:
+        for i, (name, p) in enumerate(pending, 1):
+            t0 = time.time()
+            ok = sd_run(a.sd.rstrip("/"), p, panel_seed(a.seed, name), a.width, a.height, os.path.join(outdir, name + ".png"))
+            print("[%d/%d] %s %s (%.0fs)" % (i, len(pending), name, "OK" if ok else "KHÔNG CÓ ẢNH", time.time() - t0), flush=True)
     elif a.diffusers:
         import torch
         from diffusers import DiffusionPipeline
@@ -170,7 +190,7 @@ def main():
             img.save(os.path.join(outdir, name + ".png"))
             print("[%d/%d] %s OK (%.0fs)" % (i, len(pending), name, time.time() - t0))
     else:
-        ap.error("Chọn một cách: --comfy WORKFLOW.json, --diffusers hoặc --export")
+        ap.error("Chọn một cách: --sd, --comfy WORKFLOW.json, --diffusers hoặc --export")
     print("Xong. Chạy tiếp: python tools/comics/build_comics.py", a.series)
 
 

@@ -61,7 +61,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, series_s19_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, furry_hsk4e/5e.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
                       recap/sN.json (tóm tắt từng chương truyện dài + manh mối, quy cách ở recap/README.md), world/world.json (tab Thế giới Lục Lâm)
                       + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S19.md (dàn ý bộ truyện s6–s19), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
-  comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md
+  comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md. Vẽ bằng Z-Image Turbo (12/2026, người dùng thấy đẹp): `gen_comics.py s10 --sd --width 960 --height 544`; **mô tả không dùng câu phủ định** (model vẽ ra cả thứ ghi "no …"). Chữ thoại là HTML: câu ≤ 20 chữ nổi trên tranh (`.cm-on`), câu dài nằm dưới
   scratch/            Script xử lý một lần (OCR, kiểm tra, sửa dữ liệu), chỉ để tham khảo
 ```
 

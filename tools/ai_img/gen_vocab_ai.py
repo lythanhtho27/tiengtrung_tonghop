@@ -62,10 +62,11 @@ STYLE = ("Flat vector illustration, full-bleed scene filling the entire image ed
          "expressive friendly characters, East Asian people. Absolutely no text, no letters, no numbers, "
          "no captions, no watermark. Scene: ")
 
-# Z-Image hay để nền trống nếu ghi "light cream background" nên dùng câu phong cách riêng
-STYLE_SD = ("Flat vector illustration, close-up composition, the scene fills the entire image edge to edge with a colorful "
-            "detailed background, no border, no frame. Clean simple shapes, soft warm pastel colors, gentle shading, "
-            "expressive friendly characters, East Asian people. No text, no letters, no numbers. Scene: ")
+# Z-Image hay để nền trống nếu ghi "light cream background" nên dùng câu phong cách riêng.
+# Đừng ghi "characters / people" ở đây: model sẽ chèn thêm người thừa vào mọi cảnh (đã thử 12/2026).
+STYLE_SD = ("Flat vector illustration, close-up composition, one clear focal subject, the scene fills the entire image edge to "
+            "edge with a simple colorful background, no border, no frame. Clean simple shapes, soft warm pastel colors, "
+            "gentle shading. Asian setting. No text, no letters, no numbers. Show only what the scene describes. Scene: ")
 
 
 # ------------------------------------------------------------------ stable-diffusion.cpp (máy 6GB VRAM)

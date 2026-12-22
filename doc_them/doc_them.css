@@ -441,6 +441,22 @@ a { color: inherit; }
 .cm-btxt { line-height: 2; }
 .cm-q { display: none; }
 
+/* Câu thoại ngắn nổi trên tranh (chỉ khung có tranh AI). Vị trí tính theo bề rộng khung (cqw) */
+.para.comic-panel { container-type: inline-size; position: relative; }
+/* Khung rộng: 1 câu thì gần như một dòng sát mép trên; 2 câu thì chia hai góc */
+@container (min-width: 520px) {
+    .cm-bubble.cm-on { position: absolute; z-index: 3; top: 2cqw; left: 8cqw; max-width: 88cqw; margin: 0; padding: 4px 11px 6px; background: var(--surface); }
+    .cm-bubble.cm-on .cm-btxt { font-size: .86em; line-height: 1.85; }
+    .cm-bubble.cm-on.cm-on-pair { max-width: 44cqw; }
+    .cm-bubble.cm-on-2 { left: auto; right: 2cqw; }
+}
+/* Khung hẹp (điện thoại, lưới 2 cột): chỉ câu ngắn đầu tiên nổi lên, trên một dòng */
+@container (max-width: 519.9px) {
+    .cm-bubble.cm-on-s.cm-on-1 { position: absolute; z-index: 3; top: 2cqw; left: 11cqw; max-width: 87cqw; margin: 0; padding: 2px 9px 4px; background: var(--surface); }
+    .cm-bubble.cm-on-s.cm-on-1 .cm-btxt { font-size: .76em; line-height: 1.75; }
+    .cm-bubble.cm-on-s.cm-on-1 .cm-spk { font-size: 10.5px; }
+}
+
 .para.comic-panel .ptools { padding: 0 10px 8px; margin-top: 0; }
 .para.comic-panel .ptr { margin: 0 10px 10px; }
 .para.comic-panel.cm-banner { padding: 10px 14px; text-align: center; background: var(--surface-2); border-style: dashed; }

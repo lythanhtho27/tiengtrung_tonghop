@@ -97,7 +97,7 @@
     }
 
     // ====================================================================== Trạng thái
-    var DEFAULT_SETTINGS = { tab: "lib", kind: "all", level: 0, examLv: 0, examPy: false, py: true, pyNew: false, size: 22, hl: false, rv: true, tr: "para", lookup: true, rate: 0.9, autoHide: true, comic: false, comicLayout: "grid", comicUseAI: true, cmOpen: true, cmOpen2: false, libSort: "fit" };
+    var DEFAULT_SETTINGS = { tab: "lib", kind: "all", level: 0, examLv: 0, examPy: false, py: true, pyNew: false, size: 22, hl: false, rv: true, tr: "para", lookup: true, rate: 0.9, autoHide: true, comic: false, comicLay: "", comicUseAI: true, cmOpen: true, cmOpen2: false, libSort: "fit" };
     var S = (function () {
         var v = readJSON(KEY, null) || {};
         return {
@@ -1287,7 +1287,7 @@
         var useComic = !!S.settings.comic && !!window.HocComicArt;
         if (useComic) {
             var hasAI = HocComicArt.hasAI(d.id), useAI = S.settings.comicUseAI !== false;
-            var lay = S.settings.comicLayout === "webtoon" ? "webtoon" : "grid";
+            var lay = S.settings.comicLay || (hasAI ? "webtoon" : "grid");   // có tranh AI thì mặc định một cột cho tranh to
             var bar = '<div class="cm-bar">' +
                 '<div class="cm-bar-left"><span>🎨 <b>Chế độ Truyện tranh</b> · ' + d.paras.length + " khung" + (hasAI ? " · ✨ Có tranh AI" : "") + "</span></div>" +
                 '<div class="cm-bar-right">' +
@@ -1317,7 +1317,7 @@
                 var curP = panelIdx++;
                 var isWide = curP === 0 || (curP === bodyCount - 1 && bodyCount % 2 === 0);
                 var art = HocComicArt.renderPanelArt(p, i, d, useAI);
-                var cHtml = HocComicArt.renderComicText(p, pys, d, i);
+                var cHtml = HocComicArt.renderComicText(p, pys, d, i, useAI);
                 return '<div class="para ' + p.kind + ' comic-panel' + (isWide ? " cm-panel-wide" : "") + (p.name ? " dlg spk-" + spkIdx(p.name) : "") + '" data-k="' + i + '"' + (p.name ? ' data-name="' + esc(p.name) + '"' : "") + ">" +
                     art +
                     '<div class="cm-body"><div class="ptext" data-lk-text="' + esc(p.text) + '">' + cHtml + "</div></div>" +
@@ -2516,7 +2516,7 @@
         var body = $("doc-body");
         body.addEventListener("click", function (e) {
             var layBtn = e.target.closest("[data-cm-layout]");
-            if (layBtn) { setSetting("comicLayout", layBtn.dataset.cmLayout); if (doc) renderBody(); return; }
+            if (layBtn) { setSetting("comicLay", layBtn.dataset.cmLayout); if (doc) renderBody(); return; }
             var aiBtn = e.target.closest("[data-cm-ai]");
             if (aiBtn) { setSetting("comicUseAI", aiBtn.dataset.cmAi === "1"); if (doc) renderBody(); return; }
             var sayBub = e.target.closest(".cm-say-bubble");
