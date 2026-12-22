@@ -10,3 +10,9 @@ tools/ai_img/QUEUE_DONE
 tools/ai_img/local/
 # Audio gốc trước khi nén (giữ ở máy / Google Drive)
 audio_goc/
+tools/audio_gen/.venv/
+tools/audio_gen/.venv_vi/
+tools/audio_gen/cache/
+tools/audio_gen/models/
+tools/audio_gen/voices/*.wav
+tools/audio_gen/*.log

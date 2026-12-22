@@ -1,0 +1,16 @@
+{
+  "f": {
+    "wav": "d:\\Tho\\Chinese\\tiengtrung_tonghop\\tools\\audio_gen\\voices\\zh_f.wav",
+    "ref_text": "希望我们能明白这些菜是什么他一边做着奇怪的动作一边在桌子上画画",
+    "src": "Trung cap 1/第03课 Bai Khoa.mp3",
+    "t0": 32.89,
+    "t1": 40.12
+  },
+  "m": {
+    "wav": "d:\\Tho\\Chinese\\tiengtrung_tonghop\\tools\\audio_gen\\voices\\zh_m.wav",
+    "ref_text": "大王你好真对不起前一段时间因为要来中国留学很忙",
+    "src": "Trung cap 1/第01课 Bai Khoa.mp3",
+    "t0": 6.499,
+    "t1": 14.07
+  }
+}

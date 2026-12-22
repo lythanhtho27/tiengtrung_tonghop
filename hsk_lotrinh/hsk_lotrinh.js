@@ -525,6 +525,8 @@
     // Xem trước bài (danh sách từ) trước khi học
     function openUnitPreview(u) {
         const r = S.units[u.key];
+        const hasAudio = window.NGHE_TUVUNG_DATA && Array.isArray(NGHE_TUVUNG_DATA.episodes)
+            && NGHE_TUVUNG_DATA.episodes.some(ep => Number(ep.level) === u.level && Number(ep.unit) === u.n + 1);
         const rows = u.words.map(w => `<tr data-id="${esc(w.id)}">
             <td class="hz">${esc(w.hz)}</td><td class="py">${esc(w.py)}</td><td>${esc(w.vi)}</td>
             <td><span class="chip chip-${status(w.id)}">${statusLabel(status(w.id))}</span></td></tr>`).join("");
@@ -536,6 +538,7 @@
                 <label><input type="radio" name="learn-mode" value="classic" ${S.settings.learnMode === "classic" ? "checked" : ""}><span><b>🃏 Lật thẻ</b><small>Xem hết thẻ rồi làm trắc nghiệm</small></span></label>
             </div>
             <div class="btn-row end">
+                ${hasAudio ? `<a class="btn" href="../nghe_tuvung/nghe_tuvung.html?level=${u.level}&unit=${u.n + 1}">🎧 Nghe bài này</a>` : ""}
                 ${r && (r.done || r.best) ? `<button class="btn btn-ghost-danger" data-go="reset" title="Bỏ đánh dấu hoàn thành bài này">↺ Đặt lại bài</button>` : ""}
                 ${r && r.done ? `<button class="btn" data-go="practice">Chỉ luyện tập</button>` : ""}
                 <button class="btn btn-primary" data-go="learn">${r && r.done ? "Học lại" : "Bắt đầu học"}</button>

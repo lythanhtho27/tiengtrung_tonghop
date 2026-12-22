@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nghe Từ Vựng HSK — Phản Xạ &amp; Podcast</title>
+    <meta name="description" content="Luyện nghe từ vựng HSK offline với chế độ phản xạ Active Recall và Mini-Podcast hội thoại hai vai, kèm lời thoại đồng bộ và tải MP3 + LRC.">
+    <link rel="stylesheet" href="../shared/theme.css">
+    <script src="../shared/theme.js"></script>
+    <script src="../shared/sync.js"></script>
+    <script src="../shared/tts.js"></script>
+    <link rel="stylesheet" href="nghe_tuvung.css">
+</head>
+<body>
+    <header class="topbar">
+        <div class="topbar-inner">
+            <a href="../index.html" class="brand" title="Về trang chủ">
+                <span class="brand-mark">🎧</span>
+                <span class="brand-text">
+                    <strong>Nghe từ vựng HSK</strong>
+                    <small>Phản xạ &amp; Podcast · AI local 100% offline</small>
+                </span>
+            </a>
+            <div class="topbar-right">
+                <a class="btn-back" href="../hsk_lotrinh/hsk_lotrinh.html">🗺️ Lộ trình HSK</a>
+                <button class="account-btn" data-hoc-account type="button">Đăng nhập</button>
+                <button class="icon-btn ui-voice-btn" data-hoc-voice title="Giọng đọc" aria-label="Giọng đọc">🔊</button>
+                <button class="icon-btn ui-theme-toggle" data-ui-theme-toggle title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng / tối"></button>
+            </div>
+        </div>
+    </header>
+
+    <main class="layout">
+        <!-- Cột trái: Danh sách tập nghe -->
+        <aside class="sidebar card" id="ep-sidebar">
+            <div class="sb-head">
+                <h2>Danh sách tập nghe</h2>
+                <span class="muted" id="ep-count">0 tập</span>
+            </div>
+            <input type="search" id="ep-search" class="input" placeholder="Tìm theo bài, tiêu đề, chữ Hán, nghĩa..." aria-label="Tìm tập nghe">
+            <div class="filter-row" id="filter-mode">
+                <button class="pill active" data-mode="all" type="button">Tất cả</button>
+                <button class="pill" data-mode="phanxa" type="button">⚡ Phản xạ</button>
+                <button class="pill" data-mode="podcast" type="button">🎙️ Podcast</button>
+            </div>
+            <div class="filter-row" id="filter-lv">
+                <button class="pill active" data-lv="0" type="button">Mọi cấp</button>
+                <button class="pill" data-lv="1" type="button">HSK 1</button>
+                <button class="pill" data-lv="2" type="button">HSK 2</button>
+                <button class="pill" data-lv="3" type="button">HSK 3</button>
+                <button class="pill" data-lv="4" type="button">HSK 4</button>
+                <button class="pill" data-lv="5" type="button">HSK 5</button>
+                <button class="pill" data-lv="6" type="button">HSK 6</button>
+            </div>
+            <div class="ep-list" id="ep-list"></div>
+            <details class="sb-help">
+                <summary>📱 Chép sang điện thoại &amp; tạo thêm tập</summary>
+                <p>Mỗi tập đã xuất sẵn cặp file <code>.mp3</code> và <code>.lrc</code> (lời bài hát chạy theo từng câu) trong thư mục <code>audio/hsk_nghe/</code>.</p>
+                <p>Để tạo thêm bài mới bằng AI trên máy, chạy lệnh:<br><code>tools\audio_gen\.venv\Scripts\python.exe tools\audio_gen\gen_hsk_audio.py --level 4 --units 1-5 --mode both</code></p>
+            </details>
+        </aside>
+
+        <!-- Cột phải: Trình phát & Lời thoại đồng bộ -->
+        <section class="player-pane" id="player-pane">
+            <div class="card empty-state" id="empty-state" hidden>
+                <div class="empty-ic">🎧</div>
+                <h3>Chưa có tập nghe nào khớp bộ lọc</h3>
+                <p class="muted">Hãy đổi bộ lọc hoặc chạy công cụ tạo file nghe <code>tools/audio_gen/gen_hsk_audio.py</code>.</p>
+            </div>
+
+            <div id="ep-active" hidden>
+                <div class="card ep-header">
+                    <div class="ep-badges">
+                        <span class="badge" id="ep-badge-lv">HSK 4</span>
+                        <span class="badge badge-mode" id="ep-badge-mode">⚡ Phản xạ</span>
+                        <span class="muted" id="ep-meta"></span>
+                    </div>
+                    <h1 id="ep-title">HSK 4 · Bài 1</h1>
+                    <p class="muted" id="ep-scene" hidden></p>
+                    <div class="ep-actions">
+                        <button class="btn btn-primary" id="btn-mark-done" type="button">✓ Đánh dấu đã nghe</button>
+                        <a class="btn" id="dl-mp3" download>⬇ Tải MP3</a>
+                        <a class="btn" id="dl-lrc" download>⬇ Tải LRC</a>
+                    </div>
+                    <details class="words-box" open>
+                        <summary>Danh sách từ trong tập (<span id="words-n">0</span> từ · bấm để nhảy tới đoạn giảng)</summary>
+                        <div class="word-chips" id="word-chips"></div>
+                    </details>
+                </div>
+
+                <div class="card player-bar" id="player-bar">
+                    <audio id="audio-el" preload="metadata"></audio>
+                    <div class="seek-row">
+                        <span class="time" id="t-cur">00:00</span>
+                        <input type="range" id="seek-bar" min="0" max="1000" value="0" aria-label="Tiến độ phát">
+                        <span class="time" id="t-dur">00:00</span>
+                    </div>
+                    <div class="ctrl-row">
+                        <div class="ctrl-main">
+                            <button class="ctrl-btn" id="btn-prev" type="button" title="Câu trước">⏮</button>
+                            <button class="ctrl-btn" id="btn-rew" type="button" title="Lùi 5 giây (←)">⏪ 5s</button>
+                            <button class="ctrl-btn play" id="btn-play" type="button" title="Phát / Tạm dừng (Space)">▶ Phát</button>
+                            <button class="ctrl-btn" id="btn-fwd" type="button" title="Tiến 5 giây (→)">5s ⏩</button>
+                            <button class="ctrl-btn" id="btn-next" type="button" title="Câu sau">⏭</button>
+                        </div>
+                        <div class="ctrl-opts">
+                            <select id="sel-rate" class="select" aria-label="Tốc độ phát">
+                                <option value="0.75">0.75x</option>
+                                <option value="0.85">0.85x</option>
+                                <option value="1" selected>1.0x</option>
+                                <option value="1.15">1.15x</option>
+                                <option value="1.25">1.25x</option>
+                            </select>
+                            <button class="pill" id="btn-loop-cue" type="button" title="Lặp lại câu đang phát (R)">🔁 Lặp câu</button>
+                            <button class="pill" id="btn-loop-ep" type="button" title="Lặp lại cả tập">🔁 Lặp tập</button>
+                            <select id="sel-sleep" class="select" aria-label="Hẹn giờ tắt">
+                                <option value="0">🌙 Hẹn giờ: Tắt</option>
+                                <option value="15">🌙 15 phút</option>
+                                <option value="30">🌙 30 phút</option>
+                                <option value="45">🌙 45 phút</option>
+                            </select>
+                            <span class="sleep-left muted" id="sleep-left" hidden></span>
+                        </div>
+                    </div>
+                    <div class="view-toggles">
+                        <label class="tog"><input type="checkbox" id="tog-hz" checked><span>Chữ Hán</span></label>
+                        <label class="tog"><input type="checkbox" id="tog-py" checked><span>Pinyin</span></label>
+                        <label class="tog"><input type="checkbox" id="tog-vi" checked><span>Nghĩa Việt</span></label>
+                        <label class="tog"><input type="checkbox" id="tog-lookup"><span>🔍 Chạm tra từ</span></label>
+                        <span class="muted kb-hint">Phím tắt: Space phát/dừng · ←/→ ±5s · R lặp câu</span>
+                    </div>
+                </div>
+
+                <div class="card cue-card">
+                    <div class="cue-list" id="cue-list"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="../shared/progress.js"></script>
+    <script src="../shared/mywords.js"></script>
+    <script src="../shared/notes.js"></script>
+    <script src="../shared/sentences.js"></script>
+    <script src="../shared/lookups.js"></script>
+    <script src="../shared/lookup.js"></script>
+    <script src="audio_data.js"></script>
+    <script src="nghe_tuvung.js"></script>
+</body>
+</html>
