@@ -1,0 +1,11 @@
+# Cấu hình GitHub Pages (Jekyll): những thứ có trong kho nhưng KHÔNG đăng lên trang web,
+# để trang nhẹ và không vượt giới hạn 1 GB. Thêm thư mục/file trang cần thì đừng để ở đây.
+title: Lộ Trình Học Tiếng Trung
+exclude:
+  - tools
+  - pdf
+  - audio_goc
+  - CLAUDE.md
+  - boya_learning/boya_data.json
+  - tuvung/vocab_data.json
+  - word_learning/json_data/*.json

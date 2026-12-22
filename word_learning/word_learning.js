@@ -219,19 +219,7 @@
         if (!meta) return null;
 
         loadingBookPromises[bookId] = (async () => {
-            if (window.location.protocol !== 'file:' && meta.json_file) {
-                try {
-                    const res = await fetch(meta.json_file);
-                    if (res.ok) {
-                        const data = await res.json();
-                        window.HSK_BOOK_JSON[bookId] = data;
-                        return data;
-                    }
-                } catch (err) {
-                    // Fallback to .js script injection below
-                }
-            }
-
+            // Luôn nạp bản .js (chạy được cả file:// lẫn trên mạng); bản .json không đăng lên web
             return new Promise((resolve, reject) => {
                 const script = document.createElement('script');
                 script.src = meta.js_file;

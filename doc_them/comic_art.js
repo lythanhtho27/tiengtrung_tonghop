@@ -25,7 +25,7 @@
             title_vi: "Bao lì xì của ông nội",
             level: 4,
             kind: "article",
-            thumb: "comics/h4-01_s4.png",
+            thumb: "comics/h4-01_s4.webp",
             tag: "Gia đình · Tết"
         },
         {
@@ -34,28 +34,28 @@
             title_vi: "Chú cáo ở phòng đồ thất lạc · Ch.1",
             level: 4,
             kind: "series",
-            thumb: "comics/s6-01_s3.png",
+            thumb: "comics/s6-01_s3.webp",
             tag: "Furry · Bí ẩn"
         }
     ];
 
     var AI_PANELS = {
         "h4-01": {
-            0: { src: "comics/h4-01_s1.png", pos: "50% 45%", zoom: 1, tag: "Đêm giao thừa · Sum họp" },
-            1: { src: "comics/h4-01_s1.png", pos: "62% 38%", zoom: 1.12, tag: "Phong bao lì xì đỏ" },
-            2: { src: "comics/h4-01_s1.png", pos: "32% 40%", zoom: 1.14, tag: "Kỷ niệm tuổi thơ" },
-            3: { src: "comics/h4-01_s2.png", pos: "72% 48%", zoom: 1.1, tag: "Giật lì xì WeChat" },
-            4: { src: "comics/h4-01_s2.png", pos: "24% 46%", zoom: 1.14, tag: "Ông ngồi trên sofa" },
-            5: { src: "comics/h4-01_s3.png", pos: "50% 45%", zoom: 1, tag: "Chỉ ông bấm điện thoại" },
-            6: { src: "comics/h4-01_s4.png", pos: "46% 42%", zoom: 1.06, tag: "Lì xì đầu tiên của ông" },
-            7: { src: "comics/h4-01_s4.png", pos: "50% 48%", zoom: 1, tag: "Tấm lòng gia đình" }
+            0: { src: "comics/h4-01_s1.webp", pos: "50% 45%", zoom: 1, tag: "Đêm giao thừa · Sum họp" },
+            1: { src: "comics/h4-01_s1.webp", pos: "62% 38%", zoom: 1.12, tag: "Phong bao lì xì đỏ" },
+            2: { src: "comics/h4-01_s1.webp", pos: "32% 40%", zoom: 1.14, tag: "Kỷ niệm tuổi thơ" },
+            3: { src: "comics/h4-01_s2.webp", pos: "72% 48%", zoom: 1.1, tag: "Giật lì xì WeChat" },
+            4: { src: "comics/h4-01_s2.webp", pos: "24% 46%", zoom: 1.14, tag: "Ông ngồi trên sofa" },
+            5: { src: "comics/h4-01_s3.webp", pos: "50% 45%", zoom: 1, tag: "Chỉ ông bấm điện thoại" },
+            6: { src: "comics/h4-01_s4.webp", pos: "46% 42%", zoom: 1.06, tag: "Lì xì đầu tiên của ông" },
+            7: { src: "comics/h4-01_s4.webp", pos: "50% 48%", zoom: 1, tag: "Tấm lòng gia đình" }
         },
         "s6-01": {
-            0: { src: "comics/s6-01_s1.png", pos: "52% 40%", zoom: 1.04, tag: "Ga Trung tâm Lục Lâm" },
-            1: { src: "comics/s6-01_s1.png", pos: "76% 36%", zoom: 1.14, tag: "Đại sảnh nhộn nhịp" },
-            2: { src: "comics/s6-01_s1.png", pos: "36% 52%", zoom: 1.12, tag: "Ba lô biến mất!" },
-            6: { src: "comics/s6-01_s3.png", pos: "42% 40%", zoom: 1.08, tag: "Hộp nhạc khắc đuôi cáo" },
-            7: { src: "comics/s6-01_s3.png", pos: "62% 48%", zoom: 1.06, tag: "Bí mật mười bốn năm" }
+            0: { src: "comics/s6-01_s1.webp", pos: "52% 40%", zoom: 1.04, tag: "Ga Trung tâm Lục Lâm" },
+            1: { src: "comics/s6-01_s1.webp", pos: "76% 36%", zoom: 1.14, tag: "Đại sảnh nhộn nhịp" },
+            2: { src: "comics/s6-01_s1.webp", pos: "36% 52%", zoom: 1.12, tag: "Ba lô biến mất!" },
+            6: { src: "comics/s6-01_s3.webp", pos: "42% 40%", zoom: 1.08, tag: "Hộp nhạc khắc đuôi cáo" },
+            7: { src: "comics/s6-01_s3.webp", pos: "62% 48%", zoom: 1.06, tag: "Bí mật mười bốn năm" }
         }
     };
 

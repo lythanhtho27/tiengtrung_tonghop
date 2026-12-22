@@ -6,8 +6,9 @@ Hướng dẫn cho Claude Code khi làm việc với project này.
 
 Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK**) dành cho người Việt. Giao diện, comment code và commit message đều viết **bằng tiếng Việt**, khi trả lời người dùng cũng dùng tiếng Việt.
 
-- Repo: `https://github.com/lythanhtho27/boya_web.git` (nhánh `main`)
+- Repo: `https://github.com/lythanhtho27/tiengtrung_tonghop.git` (nhánh `main`)
 - **Chỉ có HTML/CSS/JS thuần, không có backend, không có bước build.** Mở trực tiếp file `.html` là chạy (cả qua `file://`). Phần PHP/MariaDB cũ đã bị xóa (vẫn còn trong lịch sử git), đừng thêm lại.
+- **Bản trên mạng:** GitHub Pages (`https://lythanhtho27.github.io/tiengtrung_tonghop/`, tự dựng khi push `main`), giới hạn 1 GB. `_config.yml` loại `tools/`, `pdf/`, `CLAUDE.md` và các bản dữ liệu `.json` khỏi trang, nên **trang không được `fetch` file `.json`**, chỉ dùng bản `.js`.
 - Dữ liệu được sinh sẵn thành file `.js` (gán vào `window.*`) để chạy được qua `file://`, vì `fetch` không hoạt động trên `file://`.
 - Tiến độ học lưu trong `localStorage`. Mỗi trang dùng key riêng. Khi người dùng đăng nhập, `shared/sync.js` đồng bộ các key này lên Supabase (xem mục "Tài khoản & đồng bộ"). Đây là dịch vụ ngoài, không phải backend tự dựng.
 
@@ -20,7 +21,8 @@ hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp
   game.js/.css, case_data.js, boss/*.webp   Đấu trùm + Hồ sơ vụ án (xem mục "Trò chơi khi ôn")
 album/                Album từ vựng HSK 1–6: mỗi từ một thẻ ảnh, xám → màu (iv ≥ 7) → viền vàng (iv ≥ 21); chỉ đọc localStorage
   album.html/.css/.js
-audio/                MP3 bài khóa Boya (Trung cap 1–4, Cao cap 1–3), DÙNG CHUNG
+audio/                MP3 bài khóa Boya (Trung cap 1–4, Cao cap 1–3), DÙNG CHUNG; đã nén (mono 64 kbps, Cao cap 3 48 kbps), thêm audio mới cũng nén như vậy
+audio_goc/            Audio gốc trước khi nén (không commit); pdf/ cũng không commit
 boya_learning/        Boya Learning: bài khóa 7 quyển + audio + từ vựng
   boya_learning.html/.css/.js, boya_data.js (+ .json)
 sach_boya/            [ĐÃ ẨN] Sách Boya TC1–4 bản đọc tĩnh (trùng boya_learning), có dải thông báo chuyển trang
