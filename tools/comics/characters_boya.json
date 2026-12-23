@@ -1,0 +1,8 @@
+{
+ "_note": "Phong cách tranh minh họa bài khóa Boya (người thật, Trung Quốc hiện đại). Nhân vật từng bài khai báo trong panels_boya_<quyển>.json (\"characters\"), khóa có tiền tố bài để không trùng. CHỈ tả thứ CÓ trong tranh: Z-Image vẽ cả những thứ ghi \"no …\".",
+ "style": "Warm storybook webtoon illustration, clean line art, soft cel shading, gentle warm lighting, richly detailed background that fills the whole frame with the real objects of the place, cinematic 16:9 composition, wordless picture-book art.",
+ "suffix": "Ultra HD, cinematic composition.",
+ "negative": "text, letters, words, chinese characters, watermark, signature, speech bubble, caption, extra limbs, extra fingers, deformed, blurry, low quality",
+ "characters": {},
+ "places": {}
+}

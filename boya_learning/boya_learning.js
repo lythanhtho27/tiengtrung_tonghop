@@ -51,6 +51,7 @@
         shadow: null,              // nghe-nhại: { el, round, timer }
         roleplay: null,            // đọc nhập vai: { key, handle, para, role, moved }
         lookupOn: true,            // chạm vào chữ Hán trong bài khóa để tra từ
+        artOn: true,               // tranh minh họa bài khóa (boya_art.js, sinh bởi tools/comics/build_boya_art.py)
 
         // Filters
         sidebarFilter: 'all',      // 'all' | 'todo' | 'done'
@@ -182,6 +183,7 @@
                 state.pinyinNew = !!parsed.pinyinNew;
                 if (parsed.quizSubMode) state.quizSubMode = parsed.quizSubMode;
                 if (parsed.lookupOn !== undefined) state.lookupOn = !!parsed.lookupOn;
+                if (parsed.artOn !== undefined) state.artOn = !!parsed.artOn;
                 if (parsed.learnMode === 'classic' || parsed.learnMode === 'active') state.learnMode = parsed.learnMode;
                 // Mặc định bản dịch luôn thu gọn để người học tự luyện đọc trước
                 state.transVisible = false;
@@ -244,6 +246,7 @@
                 transVisible: state.transVisible,
                 quizSubMode: state.quizSubMode,
                 lookupOn: state.lookupOn,
+                artOn: state.artOn,
                 learnMode: state.learnMode
             };
             localStorage.setItem(STORAGE_KEY_SETTINGS, JSON.stringify(sett));
@@ -925,6 +928,33 @@
     // ==========================================================================
     // 6. MODE 1: BÀI KHÓA (READING STUDIO)
     // ==========================================================================
+    // ---------- Tranh minh họa bài khóa (window.BOYA_ART: lesson_id → phần → chỉ số đoạn → {src, tag, first})
+    // Chỉ số đoạn = thứ tự các span.block không rỗng (giống parseBoyaReading của Đọc thêm). Chỉ đoạn đầu của mỗi khung hiện tranh.
+    function readingArt(lesson, ri) {
+        const a = window.BOYA_ART && lesson && window.BOYA_ART[lesson.lesson_id];
+        return (a && a[ri]) || null;
+    }
+    function insertReadingArt(lesson, ri) {
+        const map = readingArt(lesson, ri);
+        const box = document.getElementById('chineseTextContent');
+        if (!map || !box || !state.artOn || state.timed) return;
+        const blocks = Array.prototype.filter.call(box.querySelectorAll('span.block'), b => {
+            if (b.parentElement && b.parentElement.closest('span.block')) return false;
+            const c = b.cloneNode(true);
+            c.querySelectorAll('rt, rp').forEach(x => x.remove());
+            return c.textContent.replace(/\s/g, '') !== '';
+        });
+        blocks.forEach((b, i) => {
+            const f = map[i];
+            if (!f || !f.first) return;
+            const fig = document.createElement('figure');
+            fig.className = 'bl-art';
+            fig.innerHTML = `<img src="${escapeHtml(f.src)}" alt="${escapeHtml(f.tag)}" loading="lazy"><figcaption>🎨 ${escapeHtml(f.tag)}</figcaption>`;
+            const anchor = b.closest('.para-card') || b;
+            anchor.parentNode.insertBefore(fig, anchor);
+        });
+    }
+
     function buildInterlinearReadingHtml(html, translations) {
         // Split HTML into blocks based on <span class="block"
         const blockMatches = [...html.matchAll(/<span class="block"[^>]*>/g)];
@@ -1342,6 +1372,9 @@
                             <summary class="rt-btn" title="Đọc nhập vai, che từ vựng, cách hiện bản dịch, kiểu chữ, cỡ chữ">Aa Tùy chọn${state.clozeMode ? ' · đang che từ' : ''}</summary>
                             <div class="rt-more-pop">
                                 <div class="rt-more-row">${rpHtml}</div>
+                                ${readingArt(lesson, state.activeReadingIdx) ? `<div class="rt-more-row">
+                                    <button class="rt-btn ${state.artOn ? 'active' : ''}" id="btnToggleArt" title="Tranh minh họa chen giữa các đoạn bài khóa">🎨 Tranh minh họa: <strong>${state.artOn ? 'Bật' : 'Tắt'}</strong></button>
+                                </div>` : ''}
                                 <div class="rt-more-row">
                                     <button class="rt-btn ${state.clozeMode ? 'active' : ''}" id="btnToggleCloze" title="Ôn bài khóa: che các từ vựng của bài, chạm vào ô để hiện lại">
                                         🙈 Che từ vựng${state.clozeMode ? `: ${clozeCount}` : ''}
@@ -1433,6 +1466,14 @@
 
         const rtMore = document.getElementById('rtMore');
         if (rtMore) rtMore.addEventListener('toggle', () => { state.rtMoreOpen = rtMore.open; });
+
+        insertReadingArt(lesson, state.activeReadingIdx);
+        const btnArt = document.getElementById('btnToggleArt');
+        if (btnArt) btnArt.addEventListener('click', () => {
+            state.artOn = !state.artOn;
+            saveSettings();
+            renderReadingStudio();
+        });
 
         // Bind Sub-reading buttons
         dom.modeContainer.querySelectorAll('.sub-reading-btn').forEach(btn => {

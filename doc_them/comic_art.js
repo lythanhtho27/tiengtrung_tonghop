@@ -71,6 +71,21 @@
             Object.keys(g.speakers || {}).forEach(function (docId) { SPEAKERS[docId] = g.speakers[docId]; });
         });
     })();
+    // Tranh minh họa bài khóa Boya (../boya_learning/boya_art.js): bài "boya:<lesson_id>:<phần>", ảnh tính từ boya_learning/
+    (function mergeBoya() {
+        var art = window.BOYA_ART;
+        if (!art) return;
+        Object.keys(art).forEach(function (lid) {
+            Object.keys(art[lid]).forEach(function (ri) {
+                var m = {}, src = art[lid][ri];
+                Object.keys(src).forEach(function (pi) {
+                    var f = src[pi];
+                    m[pi] = { src: "../boya_learning/" + f.src, pos: f.pos, zoom: f.zoom, tag: f.tag };
+                });
+                AI_PANELS["boya:" + lid + ":" + ri] = m;
+            });
+        });
+    })();
 
     // Tên người nói của câu thoại `inner` ở đoạn `pIdx` (khớp theo nội dung câu, không theo thứ tự)
     function knownSpeaker(doc, pIdx, inner) {

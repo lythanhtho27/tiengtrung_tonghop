@@ -1,0 +1,1053 @@
+{
+ "title": "Boya Cao cấp 2",
+ "chars_file": "characters_boya.json",
+ "_note": "Tranh minh họa bài khóa Boya quyển gc2. Khóa chương = <lesson_id>_r<phần>; paras = chỉ số đoạn (span.block không rỗng).",
+ "characters": {
+  "f1_me": "a Chinese woman writer in her forties with short hair and a canvas tote bag",
+  "f1_doc": "a young Chinese doctor in a white coat with a stethoscope and short hair",
+  "f2_dad": "a small Chinese village boy of the 1950s with a shaved head and a padded cotton jacket",
+  "f2_gramp": "a stubborn old Chinese village doctor with a white beard in a long dark padded gown and a fur hat",
+  "f2_dog": "a small fluffy white and golden Pekingese dog",
+  "f3_girl": "a stylish young Chinese woman with dyed streaked hair and a trendy cropped jacket",
+  "f3_old": "a Chinese writer in his sixties with grey hair and glasses in a cardigan",
+  "f5_zhou": "a shy Chinese male teacher in his late twenties with glasses and a neat shirt",
+  "f5_liu": "a sweet young Chinese female teacher with a short ponytail and a light blue blouse",
+  "f5_doc": "a young Chinese woman doctor with neat shoulder-length hair",
+  "f5_girl": "a Chinese high school girl with a ponytail in a sports uniform",
+  "f5_mom": "a thin hardworking Chinese mother in her forties with her hair tied back",
+  "f6_me": "an ordinary Chinese office man in his forties with a slightly tired face and a grey jacket",
+  "f8_boy": "a thin frail Chinese schoolboy of 1911 with a big forehead and a long braided queue, in a long cotton gown",
+  "f8_dad": "a strict Chinese father of 1911 with a queue, a moustache and a dark mandarin jacket",
+  "f8_mom": "a Taiwanese woman writer in her forties with short hair and glasses",
+  "f9_wang": "a cheerful Chinese writer in his sixties with thinning hair and glasses, writing with a brush"
+ },
+ "chapters": {
+  "gc2_bai1_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "\"Mỗi ngày mạo hiểm một chút\"",
+    "prompt": "{f1_me} reading a small psychology booklet on a bench at a university campus in Beijing, raising her eyebrows with interest"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Nguy hiểm xưa và nay",
+    "prompt": "A primitive hunter in animal skins holding a spear, facing a tiger in a dense ancient jungle"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "tag": "Đổi tuyến xe buýt",
+    "prompt": "{f1_me} running excitedly to catch a different city bus in the early morning, other passengers crowding at the bus stop"
+   },
+   {
+    "n": 4,
+    "paras": [
+     11,
+     12
+    ],
+    "tag": "Gọi món lạ",
+    "prompt": "{f1_me} and three classmates at a canteen table sharing dishes, she bravely tastes an unfamiliar dish"
+   },
+   {
+    "n": 5,
+    "paras": [
+     13,
+     14,
+     15
+    ],
+    "tag": "Váy xanh ngọc",
+    "prompt": "{f1_me} walking into a classroom shyly in a bright sapphire-blue dress, classmates looking up and smiling"
+   }
+  ],
+  "gc2_bai1_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Thời sinh viên y",
+    "prompt": "Two Chinese medical students of the 1960s sitting on a wooden board in an anatomy lab talking quietly"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6
+    ],
+    "tag": "Ông bố ngồi trên bậc thềm",
+    "prompt": "An old Chinese father sitting silently on the steps of a hospital building at dusk, staring at a brilliant red sunset"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Người chồng lặng lẽ ra đi",
+    "prompt": "A young Chinese husband walking slowly out of a hospital gate alone, seen from behind, grey afternoon"
+   },
+   {
+    "n": 4,
+    "paras": [
+     10,
+     11,
+     12
+    ],
+    "tag": "Người con trai và bữa trưa đổ",
+    "prompt": "A spilled lunch box on the floor of a hospital corridor, a young man rushing toward a ward door"
+   },
+   {
+    "n": 5,
+    "paras": [
+     13,
+     14
+    ],
+    "tag": "Cậu bé sáu tuổi",
+    "prompt": "{f1_doc} gently changing a bandage on a brave 6-year-old boy in a hospital bed, his mother crying outside the door"
+   },
+   {
+    "n": 6,
+    "paras": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tag": "Lời hứa với bà cụ",
+    "prompt": "{f1_doc} sitting beside the bed of an elderly woman at night holding her hand, rain on the window"
+   }
+  ],
+  "gc2_bai2_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Chú chó Sư Tử Nhỏ",
+    "prompt": "{f2_dad} playing with {f2_dog} in the yard of a northern Chinese farmhouse in summer, {f2_gramp} smoking a pipe on the doorstep"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Bỏ chó lên xe ngựa",
+    "prompt": "{f2_gramp} secretly putting a cloth sack on a horse-drawn cart loaded for coal on a misty autumn morning"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Ngày 28 Tết",
+    "prompt": "{f2_gramp} with red couplets under his arm walking through deep snow in a village, finding {f2_dog} thin and dirty at the door"
+   },
+   {
+    "n": 4,
+    "paras": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Bỏ trên tàu hỏa",
+    "prompt": "A steam train stopped at night at a small station, {f2_gramp} setting {f2_dog} down on the platform, {f2_dad} looking back sadly from the window"
+   },
+   {
+    "n": 5,
+    "paras": [
+     13,
+     14,
+     15,
+     16
+    ],
+    "tag": "Đêm tuyết tìm về",
+    "prompt": "{f2_gramp} and {f2_dad} at a village school gatehouse at night, an old caretaker showing them {f2_dog} curled in straw with an injured leg"
+   },
+   {
+    "n": 6,
+    "paras": [
+     17,
+     18,
+     19
+    ],
+    "tag": "Ba bóng trên đường",
+    "prompt": "{f2_gramp} and {f2_dad} walking home on a snowy road at dawn, {f2_dog} limping happily behind them"
+   },
+   {
+    "n": 7,
+    "paras": [
+     20,
+     21,
+     22
+    ],
+    "tag": "Hiến thân cho y học",
+    "prompt": "{f2_gramp} as a very old man stroking {f2_dog} sadly in the farmhouse yard, a truck from a medical institute waiting at the gate"
+   }
+  ],
+  "gc2_bai2_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Vitamin M là tiền",
+    "prompt": "A banquet table after a sports award ceremony, a Taiwanese businesswoman talking seriously to a Chinese editor"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "Vitamin M là âm nhạc",
+    "prompt": "Two friends listening to a record player in a small cozy apartment, music notes floating in warm lamplight"
+   }
+  ],
+  "gc2_bai3_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Cô gái thời thượng",
+    "prompt": "{f3_girl} visiting {f3_old} in his book-filled study, he frowns at her trendy outfit while she smiles politely"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Trong sáng và \"ngầu\"",
+    "prompt": "{f3_old} alone by a window after a visitor leaves, thinking, a city street with fashionable young people below"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6
+    ],
+    "tag": "Chiếc quần cũ 40 năm",
+    "prompt": "{f3_old} kneeling by a wardrobe holding up an old faded blue cotton trousers, smiling nostalgically"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Người trong gió",
+    "prompt": "People in different clothes walking along a windy street with leaves blowing, a man holding his hat"
+   }
+  ],
+  "gc2_bai3_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Nhặt rác ở hành lang",
+    "prompt": "A young job applicant picking up a piece of paper in an office corridor while an interviewer watches approvingly"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Hôm nay mẹ không giận",
+    "prompt": "A little child hugging a smiling mother in a sunny kitchen"
+   },
+   {
+    "n": 3,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Tìm bóng trong cỏ",
+    "prompt": "A tennis coach and students searching a grassy field in neat rows for a lost tennis ball"
+   },
+   {
+    "n": 4,
+    "paras": [
+     12,
+     13,
+     14,
+     15
+    ],
+    "tag": "Chú gà mang vỏ trứng",
+    "prompt": "A small chick walking with half an eggshell still on its back past a turtle, a frog beside a road, gentle fable illustration"
+   },
+   {
+    "n": 5,
+    "paras": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "tag": "Người đi đãi vàng vui vẻ",
+    "prompt": "A line of tired gold seekers trudging through a desert, one man walking happily with a light bag"
+   },
+   {
+    "n": 6,
+    "paras": [
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "tag": "Ánh sáng của đời người",
+    "prompt": "A smiling person stretching on a balcony at sunrise, city rooftops glowing in the morning light"
+   }
+  ],
+  "gc2_bai4_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "tag": "\"Bận lắm!\"",
+    "prompt": "Two Chinese office workers greeting each other in a busy street, one with a phone and a briefcase rushing past"
+   },
+   {
+    "n": 2,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Vội vã mọi lúc",
+    "prompt": "People rushing out of a cinema before the film ends, a crowded subway platform, everyone looking at their watches"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Tiêu dùng không ngừng",
+    "prompt": "A tired Chinese couple carrying many shopping bags through a glittering luxury mall at night"
+   },
+   {
+    "n": 4,
+    "paras": [
+     12,
+     13,
+     14
+    ],
+    "tag": "Phong trào sống chậm",
+    "prompt": "A calm Italian town square with people eating slowly at outdoor tables, a snail on a stone wall in the foreground"
+   },
+   {
+    "n": 5,
+    "paras": [
+     15,
+     16,
+     17
+    ],
+    "tag": "Bữa tối thong thả",
+    "prompt": "A Chinese family eating home-cooked dishes slowly around a table, chatting and smiling in warm light"
+   }
+  ],
+  "gc2_bai4_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Ruộng lúa và cao ốc",
+    "prompt": "A wide countryside view at sunset: golden rice fields and a white village house with a red roof in front, a busy highway and skyscrapers in the far distance"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Sống giản dị",
+    "prompt": "An American couple in a simple wooden cabin with a vegetable garden, reading on the porch"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Rẽ sang lối khác",
+    "prompt": "A Chinese woman stepping off a busy city road onto a quiet garden path lined with flowers"
+   }
+  ],
+  "gc2_bai5_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "\"Chú chim nhỏ\"",
+    "prompt": "{f5_zhou} at his office desk secretly glancing at {f5_liu} who is reading at the desk opposite, a small bird on the windowsill"
+   },
+   {
+    "n": 2,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Tập thơ Tagore",
+    "prompt": "{f5_zhou} alone in a staff room picking up a poetry book from {f5_liu}'s desk, smiling"
+   },
+   {
+    "n": 3,
+    "paras": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "tag": "Tiệc sinh nhật",
+    "prompt": "A cheerful birthday gathering of teachers in {f5_zhou}'s small apartment, {f5_zhou} showing a photo album to {f5_liu}"
+   },
+   {
+    "n": 4,
+    "paras": [
+     23,
+     24,
+     25
+    ],
+    "tag": "Tờ giấy trong tập thơ",
+    "prompt": "{f5_zhou} nervously slipping a folded note into a book on {f5_liu}'s desk"
+   },
+   {
+    "n": 5,
+    "paras": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33
+    ],
+    "tag": "Chờ từ hai giờ",
+    "prompt": "{f5_zhou} sitting alone on a sofa in a darkening apartment, a table full of untouched dishes, the clock showing evening"
+   },
+   {
+    "n": 6,
+    "paras": [
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44,
+     45
+    ],
+    "tag": "Người bạn cũ ghé chơi",
+    "prompt": "{f5_zhou} and an old male classmate eating and drinking at the table full of dishes, laughing"
+   },
+   {
+    "n": 7,
+    "paras": [
+     46,
+     47,
+     48,
+     49,
+     50,
+     51,
+     52,
+     53,
+     54,
+     55,
+     56
+    ],
+    "tag": "Gặp cô bác sĩ",
+    "prompt": "{f5_zhou} and his friend riding bicycles at night, then sitting and chatting happily with {f5_doc} in a small living room"
+   },
+   {
+    "n": 8,
+    "paras": [
+     57,
+     58,
+     59,
+     60,
+     61,
+     62
+    ],
+    "tag": "Yêu và chuẩn bị cưới",
+    "prompt": "{f5_zhou} and {f5_doc} walking in a park holding hands, {f5_liu} watching quietly from a distance"
+   },
+   {
+    "n": 9,
+    "paras": [
+     63,
+     64,
+     65,
+     66,
+     67,
+     68,
+     69,
+     70
+    ],
+    "tag": "Lời thú nhận ngày cưới",
+    "prompt": "{f5_zhou} in a wedding suit with a red flower receiving a gift from {f5_liu} at the door, tears in his eyes"
+   }
+  ],
+  "gc2_bai5_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Chai nước tinh khiết",
+    "prompt": "{f5_girl} drinking from a plastic water bottle on a school sports field, classmates around her with bottles"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "\"Là nước đun sôi để nguội!\"",
+    "prompt": "Classmates laughing around {f5_girl} holding up her water bottle, she looks embarrassed"
+   },
+   {
+    "n": 3,
+    "paras": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tag": "Lời mẹ dạy",
+    "prompt": "{f5_mom} talking calmly to {f5_girl} at a small kitchen table in a modest home, filling a bottle with boiled water"
+   },
+   {
+    "n": 4,
+    "paras": [
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "tag": "Thản nhiên trả lời \"Phải\"",
+    "prompt": "{f5_girl} standing confidently on the sports field holding her water bottle, calmly answering a classmate"
+   }
+  ],
+  "gc2_bai6_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Cổ động viên đáng yêu",
+    "prompt": "Football fans in a stadium shouting, singing and jumping, waving scarves and flags"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Thích náo nhiệt, xả cảm xúc",
+    "prompt": "A Chinese man yelling passionately at a TV showing a football match in a crowded bar"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Đua đòi và hiếu chiến",
+    "prompt": "A wealthy man in a suit pretending to watch football in a luxury box, next to fans arguing loudly"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10
+    ],
+    "tag": "Gửi gắm cả đời",
+    "prompt": "An old man alone in a small room watching football on an old television, his walls covered with team posters"
+   }
+  ],
+  "gc2_bai6_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Buổi sáng nói dối",
+    "prompt": "{f6_me} bargaining with a vegetable seller at a morning market, holding a bunch of garlic shoots"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Khen đồng nghiệp",
+    "prompt": "{f6_me} in an office forcing a smile as a female colleague puts on makeup with a small mirror"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Họp bình bầu",
+    "prompt": "{f6_me} at a meeting table nodding reluctantly while a boss speaks, colleagues exchanging glances"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Câu thật duy nhất",
+    "prompt": "{f6_me} walking home holding his crying son's hand on an evening street, muttering to himself"
+   }
+  ],
+  "gc2_bai7_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Khuôn mặt",
+    "prompt": "A wall covered with many framed portrait photographs of different faces, young and old, smiling and serious"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Diễn viên hóa trang",
+    "prompt": "A young actor in a dressing room being made up as an old emperor with a long beard, looking into a mirror"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Gương mặt một thời đại",
+    "prompt": "An old faded group photograph of young Chinese women in 1970s work clothes in a countryside field, tanned smiling faces"
+   }
+  ],
+  "gc2_bai7_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Lincoln và khuôn mặt",
+    "prompt": "President Abraham Lincoln sitting at a desk in the White House studying a visiting man with an arrogant expression"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "Khuôn mặt nói lên tính cách",
+    "prompt": "A row of portraits showing a kind face, a wise face and a calculating face, drawn in warm storybook style"
+   }
+  ],
+  "gc2_bai8_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Cậu bé yếu ớt thi vào trường",
+    "prompt": "{f8_boy} standing beside {f8_dad} in front of the gate of an old Shaoxing school in 1911, students in long gowns"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Phong trào cắt bím tóc",
+    "prompt": "Students in a 1911 Chinese school courtyard cheerfully cutting off each other's long queues with scissors"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Bị chế giễu \"đuôi lợn\"",
+    "prompt": "{f8_boy} with his long queue being teased by classmates with short hair, looking down in shame"
+   },
+   {
+    "n": 4,
+    "paras": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Ốm nặng giữa lúc cách mạng",
+    "prompt": "{f8_boy} lying sick in bed in an old Chinese house, a boat on a river outside the window, a servant bringing medicine"
+   },
+   {
+    "n": 5,
+    "paras": [
+     13,
+     14,
+     15
+    ],
+    "tag": "Tin cách mạng thắng lợi",
+    "prompt": "{f8_boy} in bed excitedly talking to visitors about news, {f8_dad} holding a newspaper away from him"
+   },
+   {
+    "n": 6,
+    "paras": [
+     16,
+     17,
+     18
+    ],
+    "tag": "Bím tóc tự rụng",
+    "prompt": "{f8_boy}, thin and recovered, looking into a mirror in surprise at his thin, sparse queue, scissors in his hand"
+   }
+  ],
+  "gc2_bai8_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "\"Hoa hồng sa mạc\"",
+    "prompt": "{f8_mom} and her two young sons looking at a dry tumbleweed-like plant in a glass bowl of water on a kitchen counter"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Ngày thứ tám",
+    "prompt": "The dry plant in the glass bowl unfolded into a beautiful green rosette, {f8_mom} and her sons amazed, a neighbour looking puzzled"
+   },
+   {
+    "n": 3,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Hiểu quá khứ",
+    "prompt": "{f8_mom} sitting at a desk with old history books and a green plant beside her, thinking"
+   }
+  ],
+  "gc2_bai9_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tag": "Vô vi",
+    "prompt": "{f9_wang} sitting peacefully in a quiet study, writing two big characters on blank paper with a brush"
+   },
+   {
+    "n": 2,
+    "paras": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Tiêu dao",
+    "prompt": "{f9_wang} strolling freely on a mountain path among clouds and pines, hands behind his back"
+   },
+   {
+    "n": 3,
+    "paras": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "tag": "Không phòng bị",
+    "prompt": "{f9_wang} laughing openly with readers at a book signing, his door wide open in the background"
+   }
+  ],
+  "gc2_bai9_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Bạn bè tùy duyên",
+    "prompt": "Two old friends talking happily over tea in a garden pavilion"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Tình bạn tự nhiên",
+    "prompt": "Two strangers on a train smiling as they discover a shared interest in a book"
+   }
+  ],
+  "gc2_bai10_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Âm nhạc như người mẹ",
+    "prompt": "A Chinese mother singing a lullaby to a baby in a cradle, soft moonlight through the window"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Âm nhạc tuổi trẻ",
+    "prompt": "A Chinese teenage girl lying on her bed at night listening to music with headphones, eyes closed and smiling"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Tuổi trung niên bận rộn",
+    "prompt": "A busy Chinese woman in her forties pausing in a kitchen to listen to music from an old radio"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Âm nhạc của tuổi già",
+    "prompt": "An elderly Chinese man sitting quietly in a courtyard with his eyes closed, an erhu resting on his knees"
+   }
+  ],
+  "gc2_bai10_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "tag": "Nghe nhạc đoán lòng người",
+    "prompt": "Two young people on a first date at a cafe looking at a shelf full of music CDs and vinyl records"
+   },
+   {
+    "n": 2,
+    "paras": [
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "tag": "Người thích nhạc pop",
+    "prompt": "A group of cheerful friends singing pop songs together in a karaoke room with colourful lights"
+   },
+   {
+    "n": 3,
+    "paras": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "tag": "Người thích nhạc cổ điển",
+    "prompt": "A thoughtful young architect listening to classical music in a minimalist apartment, a violin and art books on the shelf"
+   },
+   {
+    "n": 4,
+    "paras": [
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "tag": "Người thích nhạc nhẹ",
+    "prompt": "A young woman working at a desk by a window with candles and soft music, a cup of tea and a plant beside her"
+   },
+   {
+    "n": 5,
+    "paras": [
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38
+    ],
+    "tag": "Người thích rock",
+    "prompt": "A crowd of young fans jumping and waving their hands at a rock concert with bright stage lights"
+   }
+  ]
+ }
+}

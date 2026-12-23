@@ -1,0 +1,766 @@
+{
+ "title": "Boya Trung cấp 2",
+ "chars_file": "characters_boya.json",
+ "_note": "Tranh minh họa bài khóa Boya quyển tc4. Khóa chương = <lesson_id>_r<phần>; paras = chỉ số đoạn (span.block không rỗng).",
+ "characters": {
+  "d1_hu": "a distinguished Chinese scholar of the 1930s with round glasses, neat side-parted hair and a long dark scholar's gown",
+  "d1_son": "a Chinese man in his forties with short greying hair in a casual sweater",
+  "d2_me": "a thoughtful Chinese man in his thirties with short hair in a dark coat",
+  "d2_sis": "a 13-year-old Chinese girl with short hair, eyes red from crying",
+  "d2_mom": "a gentle grey-haired Chinese mother in a dark padded jacket",
+  "d2_hus": "a cheerful Chinese office worker in his forties with a round face in a grey jacket",
+  "d4_girl": "a Taiwanese teenage girl with long straight hair in a school uniform",
+  "d4_black": "a sleek black cat with bright golden eyes",
+  "d4_red": "a fluffy ginger orange cat with big round eyes",
+  "d4_old": "a very old thin grey tabby cat with tired eyes",
+  "d6_he": "a thin Chinese gentleman of the 1940s with a long gown and yellowed fingers",
+  "d6_lao": "a Chinese writer of the 1940s with a round face, short hair and a padded long gown",
+  "d7_mom": "a frail elderly Chinese countrywoman with grey hair tied back, in a simple blue cotton jacket",
+  "d7_me": "a Chinese man in his forties with neat hair, in pyjamas",
+  "d9_lao": "a Chinese writer of the 1940s in a long grey gown and a scholar's cap, with a gentle smile",
+  "d9_girl": "a young Malaysian Chinese female student with a short bob, bundled in a puffy down coat, scarf and hat",
+  "d10_qian": "a Chinese boy of the 1920s with a shaved head and round face in a cotton gown",
+  "d10_ku": "an eccentric old Chinese scholar with a long braided queue, a round silk cap and a traditional long gown"
+ },
+ "chapters": {
+  "tc4_bai1_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Lời tặng sinh viên tốt nghiệp",
+    "prompt": "{d1_hu} speaking at a podium in a 1930s Chinese university hall to rows of graduating students in gowns"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Không có thư viện vẫn học được",
+    "prompt": "A young Chinese graduate of the 1930s reading a book by oil lamp light in a small rented room after work"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Mỗi ngày một giờ",
+    "prompt": "On one side a young man reading books quietly at night, on the other side men playing mahjong in a smoky room, split composition"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Đúc mình thành khí cụ",
+    "prompt": "{d1_hu} waving goodbye at the gate of an old Chinese university as graduates walk out into the world, autumn leaves"
+   }
+  ],
+  "tc4_bai1_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cầm lấy hóa đơn",
+    "prompt": "{d1_son} reaching for the bill at a family restaurant table while his elderly father sits back quietly, his wife and son watching"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Đường hầm thời gian",
+    "prompt": "{d1_son} looking at a very young-looking policeman on a street corner with a nostalgic smile"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4
+    ],
+    "tag": "Ngủ gật trước TV",
+    "prompt": "{d1_son} dozing in a cozy armchair in a warmly lit living room in the evening, a folded newspaper on his lap, a television glowing on a cabinet"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Lên chức bố",
+    "prompt": "{d1_son} as a young father holding his newborn baby in front of a new house, his own father smiling beside him"
+   }
+  ],
+  "tc4_bai2_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Sợ bóng tối",
+    "prompt": "{d2_me} walking alone on a dark country road at night, a single small light glowing far away"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Ngọn đèn cho bố",
+    "prompt": "{d2_mom} lighting an oil lamp on a wooden table in a simple home at night while {d2_me} holds {d2_sis} who is crying"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Mỗi năm về thắp đèn",
+    "prompt": "A Chinese family of adult siblings sitting around a table at night with {d2_mom}, a warm oil lamp glowing in the middle, talking and smiling"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Ngọn đèn trong lòng",
+    "prompt": "{d2_me} standing by a window at night holding a small lit lamp, looking out at the dark with a calm face"
+   }
+  ],
+  "tc4_bai2_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Thưởng cuối năm",
+    "prompt": "{d2_hus} sitting among colleagues in an office meeting hall listening to a director speak at a podium, smiling and counting on his fingers"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "Bốn phong bao đỏ",
+    "prompt": "{d2_hus} at a table filling four red envelopes with money at Chinese New Year, red decorations on the wall"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Lén dúi tiền cho mẹ",
+    "prompt": "{d2_hus} secretly slipping a red envelope into his old mother's hand in a small kitchen, glancing over his shoulder"
+   }
+  ],
+  "tc4_bai3_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Vịt quay Bắc Kinh",
+    "prompt": "A golden Peking roast duck being sliced at a table in an old Beijing restaurant, thin pancakes and scallions beside it"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Đậu phụ thối, gan xào",
+    "prompt": "An old Beijing street food stall with stinky tofu and a bowl of braised liver stew, customers on small stools"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Nước đậu xanh lên men",
+    "prompt": "Old Beijing rickshaw pullers in 1930s clothes eating steamed cornbread and drinking douzhi from bowls at a street stall"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Thành phố của dân nhập cư",
+    "prompt": "A busy Beijing hutong lane with people from all over China, old grey courtyard houses and a modern tower in the distance"
+   }
+  ],
+  "tc4_bai3_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Tìm đất sống ở Đông Bắc",
+    "prompt": "Migrant families with carts and bundles walking through a snowy northeast Chinese plain toward a small village of mud houses"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Nhớ nhà",
+    "prompt": "A young northeast Chinese man working at a southern construction site, looking homesick at a photo of his family"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Khói bếp và tiếng gà",
+    "prompt": "A northeast Chinese farmer walking home from black-soil fields at dusk, smoke rising from the chimney of his house, chickens and a dog in the yard"
+   }
+  ],
+  "tc4_bai4_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "tag": "Hai chị em mèo",
+    "prompt": "Two happy Taiwanese children carrying {d4_black} and {d4_red} home from a pet shop into a dim apartment"
+   },
+   {
+    "n": 2,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Đỏ hồn nhiên, Đen lạnh lùng",
+    "prompt": "{d4_red} eagerly chasing a feather toy while {d4_black} sits aloof on a shelf watching, in a cozy living room"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Cả nhà chỉ chơi với Đỏ",
+    "prompt": "A Taiwanese family laughing and hugging {d4_red} on the sofa, {d4_black} alone in the corner"
+   },
+   {
+    "n": 4,
+    "paras": [
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Ngồi cạnh bàn học",
+    "prompt": "{d4_girl} doing homework at a desk at night, {d4_black} sitting on the desk attentively watching her write, {d4_red} asleep on the floor"
+   },
+   {
+    "n": 5,
+    "paras": [
+     13
+    ],
+    "tag": "Đôi mắt nhìn chủ",
+    "prompt": "{d4_girl} standing by a window at midnight hugging {d4_black}, she gazes at the trees outside while the cat gazes up at her"
+   }
+  ],
+  "tc4_bai4_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Con mèo già",
+    "prompt": "{d4_old} resting on a windowsill of an old Chinese house in soft light"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Những ngày vui",
+    "prompt": "A Chinese family playing with a kitten rolling on the floor in a warm old home"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Nằm chờ dưới mái hiên",
+    "prompt": "{d4_old} lying quietly under the eaves of a courtyard house, weak and still"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Giọt nước mắt",
+    "prompt": "{d4_old} with a single tear in its eye looking up at an elderly Chinese mother kneeling to comfort it"
+   }
+  ],
+  "tc4_bai5_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Thế giới của người thuận tay phải",
+    "prompt": "A left-handed man struggling to use right-handed scissors and a can opener at a kitchen table"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Đồ dùng cho người thuận tay trái",
+    "prompt": "A shop shelf with special left-handed scissors, guitars and notebooks, a left-handed woman smiling"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Em bé chọn tay",
+    "prompt": "A baby sitting on a rug reaching for a toy with its left hand while a parent watches"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Bên trái xui xẻo",
+    "prompt": "Ancient Romans looking up fearfully at lightning on the left side of a stormy sky"
+   },
+   {
+    "n": 5,
+    "paras": [
+     8,
+     9
+    ],
+    "tag": "Danh nhân thuận tay trái",
+    "prompt": "A Renaissance artist painting a large canvas with his left hand in a sunlit studio"
+   }
+  ],
+  "tc4_bai5_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Mắt một mí, mắt hai mí",
+    "prompt": "Close-up portraits of two smiling young East Asian women side by side, one with monolid eyes and one with double eyelids"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Phẫu thuật mí mắt",
+    "prompt": "A friendly doctor in a clean clinic showing a young woman a diagram of the eye"
+   }
+  ],
+  "tc4_bai6_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Hút thuốc như diễn kịch",
+    "prompt": "A Chinese gentleman of the 1940s tapping a cigarette on a table and lighting a match with theatrical gestures"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Điếu thuốc làm bạn",
+    "prompt": "A lonely Chinese man in an empty Beijing room at night smoking by a window, wisps of smoke curling up"
+   }
+  ],
+  "tc4_bai6_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Hai người chung phòng",
+    "prompt": "{d6_lao} and {d6_he} sharing a shabby room in 1940s Chongqing, both smoking at desks covered with papers"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4,
+     5
+    ],
+    "tag": "Lần cai thuốc thứ nhất",
+    "prompt": "{d6_he} sleeping in bed while {d6_lao} tiptoes away hiding a pack of cigarettes behind his back"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Chuyển sang tẩu",
+    "prompt": "{d6_he} happily puffing on a new wooden pipe with a pouch of tobacco, {d6_lao} shaking his head and laughing"
+   }
+  ],
+  "tc4_bai7_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Mẹ đội mưa đến",
+    "prompt": "{d7_mom} standing at an apartment door in the early morning, her coat wet from drizzle, yellow rapeseed petals on her trousers, {d7_me} surprised"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "\"Mua nhà hết bao nhiêu?\"",
+    "prompt": "{d7_mom} sitting on a stool beside the bed asking a serious question, {d7_me} and his wife listening in surprise"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Lời răn của mẹ",
+    "prompt": "{d7_mom} speaking earnestly to her son and daughter-in-law in a modest bedroom, rainy window behind"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Bóng lưng trong mưa",
+    "prompt": "{d7_mom} walking away along a country road in the rain, her son watching from the doorway, moved"
+   }
+  ],
+  "tc4_bai7_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cho thuê phòng",
+    "prompt": "A Chinese couple showing a spare room to a cheerful young artist tenant in their Beijing apartment"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Anh khách trọ dạy đàn",
+    "prompt": "A thin young man with big eyes sitting sadly on a bed beside a suitcase after his girlfriend has left"
+   }
+  ],
+  "tc4_bai8_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Miếu Thành Hoàng",
+    "prompt": "The old City God Temple and Yu Garden in Shanghai with curved tiled roofs and red lanterns, surrounded by crowds"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Thần bảo hộ thành phố",
+    "prompt": "A Ming dynasty official in robes standing before a temple in old Shanghai, a garden being built next door"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Bánh ú cạnh hamburger",
+    "prompt": "A busy market street near the City God Temple, traditional food stalls next to modern fast-food shops, tourists everywhere"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9
+    ],
+    "tag": "Cầu chín khúc",
+    "prompt": "The zigzag Nine-Turn Bridge leading to the Mid-Lake Pavilion teahouse in Yu Garden, crowds crossing over a lotus pond"
+   },
+   {
+    "n": 5,
+    "paras": [
+     10,
+     11,
+     12
+    ],
+    "tag": "Rước thần đêm Nguyên Tiêu",
+    "prompt": "A colourful lantern festival procession carrying a wooden god statue through old Shanghai streets at night"
+   }
+  ],
+  "tc4_bai8_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cổ trấn Tây Đường",
+    "prompt": "The water town of Xitang with long covered corridors along a canal, white houses and black roofs"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Ngõ đá hẹp",
+    "prompt": "A very narrow stone alley between tall old walls in Xitang, small candle niches in the walls, a person walking with arms at their sides"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Mê cung ngõ nhỏ",
+    "prompt": "A dim covered alley in an old Chinese water town, vines on mottled walls, pomegranate flowers above"
+   },
+   {
+    "n": 4,
+    "paras": [
+     9,
+     10
+    ],
+    "tag": "Khoảng sân bí mật",
+    "prompt": "An old wooden door opening onto a quiet little courtyard where elderly people chat and smile under the eaves"
+   },
+   {
+    "n": 5,
+    "paras": [
+     11,
+     12
+    ],
+    "tag": "Uống trà phân xử",
+    "prompt": "Local people in an old riverside teahouse in Xitang drinking tea and talking, wooden tables and benches"
+   }
+  ],
+  "tc4_bai9_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Mùa xuân ở Hàng Châu",
+    "prompt": "{d9_lao} strolling along West Lake in Hangzhou in spring, fresh willows and yellow rapeseed flowers, misty hills"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Mùa hè ở Thanh Thành Sơn",
+    "prompt": "{d9_lao} sitting in a quiet Taoist pavilion on green misty Qingcheng Mountain"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Mùa thu Bắc Bình",
+    "prompt": "{d9_lao} rowing a small boat on Beihai lake in Beijing in autumn, red leaves on the Western Hills and chrysanthemums on the shore"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Mơ có máy bay riêng",
+    "prompt": "{d9_lao} happily flying a small old propeller plane over Chinese mountains and rivers, dreamy clouds"
+   }
+  ],
+  "tc4_bai9_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Lần đầu gặp mùa đông Bắc Kinh",
+    "prompt": "{d9_girl} shivering at a Beijing street market full of winter coats, choosing gloves and hats"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Quấn như cái bánh ú",
+    "prompt": "{d9_girl} wrapped in many layers meeting a laughing Malaysian friend in a thin jacket outside a university dormitory"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "tag": "Văn hóa chống lạnh",
+    "prompt": "Elderly Beijing residents in thick padded coats chatting in a hutong in late autumn"
+   },
+   {
+    "n": 4,
+    "paras": [
+     10,
+     11,
+     12
+    ],
+    "tag": "Mơ tuyết phủ Cố Cung",
+    "prompt": "The Forbidden City covered in white snow, {d9_girl} standing in awe as the first snowflakes fall"
+   }
+  ],
+  "tc4_bai10_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cậu bé ngơ ngác",
+    "prompt": "{d10_qian} with cloth shoes, reading a book intently in a big traditional family courtyard while cousins play around him"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "\"Hòa thượng trong nhà đá\"",
+    "prompt": "{d10_qian} sitting cross-legged inside a bed's mosquito net wrapped in a sheet, playing monk"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Đọc tiểu thuyết kỳ nghỉ đông",
+    "prompt": "{d10_qian} as a teenager lying on a bed surrounded by piles of old magazines, reading happily"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Viết thư thay cha",
+    "prompt": "{d10_qian} writing a letter with a brush at a desk while his strict father watches over his shoulder"
+   },
+   {
+    "n": 5,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Mê đọc sách",
+    "prompt": "A young Chinese scholar laughing while reading a book in a study piled high with books, a small daughter peeking from behind the door"
+   }
+  ],
+  "tc4_bai10_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Ông già tóc đuôi sam",
+    "prompt": "{d10_ku} reading an English newspaper upside down on a European bus, passengers staring"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Học Tây mà mê Nho",
+    "prompt": "{d10_ku} in a study with Western books and Confucian classics side by side, writing with a brush"
+   }
+  ]
+ }
+}

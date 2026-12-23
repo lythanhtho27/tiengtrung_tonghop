@@ -34,8 +34,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def load(series):
-    chars = json.load(open(os.path.join(HERE, "characters.json"), encoding="utf-8"))
     panels = json.load(open(os.path.join(HERE, "panels_%s.json" % series), encoding="utf-8"))
+    # panels có thể chọn bộ phong cách riêng ("chars_file", ví dụ characters_boya.json) và thêm nhân vật /
+    # bối cảnh của riêng file ("characters", "places"), ghép đè lên bộ chung
+    chars = json.load(open(os.path.join(HERE, panels.get("chars_file", "characters.json")), encoding="utf-8"))
+    for k in ("characters", "places"):
+        chars.setdefault(k, {}).update(panels.get(k, {}))
     return chars, panels
 
 

@@ -1,0 +1,749 @@
+{
+ "title": "Boya Chuẩn Trung cấp 1",
+ "chars_file": "characters_boya.json",
+ "_note": "Tranh minh họa bài khóa Boya quyển tc1. Khóa chương = <lesson_id>_r<phần>; paras = chỉ số đoạn (span.block không rỗng).",
+ "characters": {
+  "t1_mao": "a young Western exchange student with curly brown hair and a green hoodie",
+  "t1_wen": "a young woman with a short bob haircut and a red jacket",
+  "t2_stu": "a young foreign student girl with blonde hair in a ponytail and a yellow backpack",
+  "t5_ximei": "a young woman with fair skin and wavy golden hair",
+  "t5_husband": "a fair-skinned young man with curly golden hair",
+  "t7_me": "a young man with round glasses and a white sweater",
+  "t7_li": "a young man with short spiky hair wearing a work apron",
+  "t8_me": "a young man with messy hair in a band t-shirt",
+  "t8_girl": "a pretty young Chinese woman with long black hair and a white blouse",
+  "t15_boy": "a heartbroken young man in a white shirt",
+  "t15_girl": "a beautiful mysterious young woman in a flowing white dress",
+  "t16_qi": "a heavily pregnant young Chinese woman with a ponytail in a loose pink dress"
+ },
+ "chapters": {
+  "tc1_bai1_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Thư gửi Đại Vương",
+    "prompt": "{t1_mao} sits at a desk in a small university dormitory room in China typing an email on a laptop with a blank screen, textbooks piled beside him, early morning light"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3
+    ],
+    "tag": "Người Trung Quốc thú vị",
+    "prompt": "{t1_mao} in a busy Chinese shopping mall smiling and nodding at friendly shop assistants who smile back warmly"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4
+    ],
+    "tag": "Món cà tím ngon tuyệt",
+    "prompt": "{t1_mao} happily eating braised eggplant and many colourful vegetable dishes at a small Chinese restaurant"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Đi Cáp Nhĩ Tân",
+    "prompt": "{t1_mao} in a thick down jacket and fur hat standing among giant glowing ice sculptures in Harbin at night, snow falling"
+   }
+  ],
+  "tc1_bai1_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Bố mẹ ở nhà",
+    "prompt": "An elderly Chinese couple walking slowly together arm in arm in a park at sunset, the old man looking healthier"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Anh cả đổi việc",
+    "prompt": "A young Chinese man carrying a cardboard box of office things out of a company building, frowning, his girlfriend waiting for him outside"
+   }
+  ],
+  "tc1_bai1_r2": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Leo Trường Thành",
+    "prompt": "{t1_wen} and her husband, a young man in a blue jacket, waving happily on the Great Wall of China, green mountains behind"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Gặp Mao Mao ở Tây An",
+    "prompt": "{t1_wen} and her husband meeting {t1_mao} in front of the terracotta warriors in Xi'an, all three surprised and laughing"
+   }
+  ],
+  "tc1_bai2_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Làm thủ tục nhập học",
+    "prompt": "{t2_stu} filling in forms at a university registration desk in China, a line of new foreign students behind her, sunny autumn day"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Dậy lúc 7 giờ",
+    "prompt": "{t2_stu} groaning in bed as an alarm clock rings in a dormitory room at dawn"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Nghe không hiểu",
+    "prompt": "{t2_stu} confused at a fruit stall while the Chinese seller talks quickly and gestures"
+   },
+   {
+    "n": 4,
+    "paras": [
+     4
+    ],
+    "tag": "Quen dần cuộc sống",
+    "prompt": "{t2_stu} walking across a beautiful campus with a lake and willow trees, holding a tray of cheap canteen food, smiling"
+   },
+   {
+    "n": 5,
+    "paras": [
+     5
+    ],
+    "tag": "Hai người bạn Trung Quốc",
+    "prompt": "{t2_stu} laughing with two young Chinese friends, a boy and a girl, bargaining at a street market stall"
+   }
+  ],
+  "tc1_bai3_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Học qua trò chuyện",
+    "prompt": "A foreign student chatting happily with an old Chinese man on a park bench under a tree"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1
+    ],
+    "tag": "Không đọc được thực đơn",
+    "prompt": "Four foreign students at a small Chinese restaurant puzzled by a menu, the owner acting out a duck by flapping his arms"
+   },
+   {
+    "n": 3,
+    "paras": [
+     2
+    ],
+    "tag": "Cô gái giúp giải thích",
+    "prompt": "A kind young Chinese woman at the next table explaining the menu to four foreign students, everyone laughing"
+   },
+   {
+    "n": 4,
+    "paras": [
+     3
+    ],
+    "tag": "Tài xế nói tiếng Anh",
+    "prompt": "A Beijing taxi driver turning around and chatting in English to a foreign student who looks slightly disappointed"
+   }
+  ],
+  "tc1_bai4_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Nghiên cứu ngôn ngữ trẻ em",
+    "prompt": "Researchers in white coats with clipboards watching babies from different countries playing and babbling in a bright nursery"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1
+    ],
+    "tag": "Khác nhau nhiều hơn giống",
+    "prompt": "Toddlers of different nationalities each pointing at different toys and picture cards on a colourful play mat"
+   },
+   {
+    "n": 3,
+    "paras": [
+     2
+    ],
+    "tag": "Vừa giống vừa khác",
+    "prompt": "A smiling mother holding up a picture book to her toddler who points at it and tries to speak"
+   }
+  ],
+  "tc1_bai5_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Đứa con đầu lòng",
+    "prompt": "{t5_ximei} holding her baby girl who has dark curly hair and darker skin, kissing her cheek, then looking at her thoughtfully"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Không giống bố mẹ",
+    "prompt": "Relatives in a living room looking surprised at the dark-haired baby held by {t5_ximei} and {t5_husband}"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Hỏi bệnh viện",
+    "prompt": "{t5_ximei} and {t5_husband} with their baby talking to a nurse in a hospital corridor, the nurse checking a folder"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5
+    ],
+    "tag": "Tìm được gia đình kia",
+    "prompt": "A dark-haired woman with deep brown skin opening her front door and bursting into tears at the sight of the baby in {t5_ximei}'s arms"
+   },
+   {
+    "n": 5,
+    "paras": [
+     6
+    ],
+    "tag": "Đổi lại con",
+    "prompt": "Two families in a living room exchanging babies, clothes and toys, smiling with emotion"
+   }
+  ],
+  "tc1_bai6_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Màu đỏ: nhiệt tình",
+    "prompt": "A confident woman in a red dress winning a race and raising a trophy"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1
+    ],
+    "tag": "Màu vàng: vui vẻ",
+    "prompt": "A cheerful relaxed man in a yellow shirt lying in a hammock in the sun, smiling"
+   },
+   {
+    "n": 3,
+    "paras": [
+     2
+    ],
+    "tag": "Màu nâu: lo lắng",
+    "prompt": "A nervous man in a brown sweater counting coins at a table with a worried face"
+   },
+   {
+    "n": 4,
+    "paras": [
+     3
+    ],
+    "tag": "Màu xanh lá: thành công",
+    "prompt": "A successful man in a green suit standing proudly in front of a big house and a shiny car"
+   },
+   {
+    "n": 5,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Tím mơ mộng, xám độc lập",
+    "prompt": "A dreamy girl in a purple dress gazing at the starry sky, and a calm man in a grey coat reading alone on a bench nearby"
+   },
+   {
+    "n": 6,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Xanh dương bình tĩnh",
+    "prompt": "A calm man in a blue sweater sitting peacefully by a quiet lake, a determined woman in a black coat climbing a steep path behind him"
+   }
+  ],
+  "tc1_bai7_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Tiểu Cường khéo tay",
+    "prompt": "{t7_li} at a workbench repairing an old worn book with tools, while {t7_me} watches amazed"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Mê nhạc cổ điển",
+    "prompt": "{t7_me} sitting with big headphones in front of shelves full of vinyl records, eyes closed, listening to a symphony"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Chiếc đĩa mới",
+    "prompt": "{t7_me} carefully putting a new vinyl record on a turntable while {t7_li} sits on the sofa, a small ceramic monkey figurine broken on the floor"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Tiểu Cường thích đĩa?",
+    "prompt": "{t7_li} staring at the vinyl record with a smile and shining eyes, {t7_me} coming out of the kitchen with two cups of coffee, delighted"
+   },
+   {
+    "n": 5,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Tặng bạn chiếc đĩa",
+    "prompt": "{t7_me} handing the vinyl record to a surprised {t7_li}"
+   },
+   {
+    "n": 6,
+    "paras": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "tag": "Con khỉ \"nhân bản\"",
+    "prompt": "{t7_me} opening a pretty small box that holds a glossy black monkey figurine, shocked, while {t7_li} grins proudly"
+   }
+  ],
+  "tc1_bai8_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Cô hàng xóm xinh đẹp",
+    "prompt": "{t8_me} in his small rented room with big speakers playing loud music happily, glancing at {t8_girl} passing in the hallway"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1,
+     2
+    ],
+    "tag": "Cô gái gõ cửa",
+    "prompt": "{t8_girl} standing shyly at his door while {t8_me} eagerly invites her in"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "Ái Lạc hay Ái Nhạc?",
+    "prompt": "{t8_me} serving tea and fruit to {t8_girl} at a small table, she blushes and smiles"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Lời phàn nàn",
+    "prompt": "{t8_girl} speaking frankly with tired eyes and her hands over her ears, {t8_me} frozen in shock"
+   },
+   {
+    "n": 5,
+    "paras": [
+     10,
+     11
+    ],
+    "tag": "Vặn nhỏ âm lượng",
+    "prompt": "{t8_me} turning the volume knob of his speaker down very low, smiling awkwardly"
+   }
+  ],
+  "tc1_bai9_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cậu bé ham đọc sách",
+    "prompt": "A quiet Chinese boy in late Qing dynasty clothes reading books and maps by lamplight in a village house in Guangdong"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Từ thầy thuốc đến cách mạng",
+    "prompt": "A young Chinese doctor in a late Qing dynasty clinic treating a patient, a large map of China on the wall behind"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Tưởng nhớ Tôn Trung Sơn",
+    "prompt": "A grand memorial hall on a hill with wide stone steps and blue roof tiles, visitors climbing the steps respectfully"
+   }
+  ],
+  "tc1_bai10_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Cô gái 14 tuổi vào cung",
+    "prompt": "A beautiful young girl in Tang dynasty palace robes entering a grand palace hall with red pillars"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Tàn nhẫn vô tình",
+    "prompt": "A Tang dynasty empress with a cold stern expression in a palace, court ladies bowing in fear"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Nữ hoàng đế duy nhất",
+    "prompt": "An empress in golden Tang dynasty robes on a dragon throne giving orders, officials bowing in a grand hall"
+   }
+  ],
+  "tc1_bai11_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Mỗi vùng một khẩu vị",
+    "prompt": "A table with a bottle of dark vinegar, fiery red chili dishes and sweet glazed dishes side by side"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1,
+     2
+    ],
+    "tag": "Bắc Kinh: vịt quay",
+    "prompt": "A chef slicing a glossy Peking roast duck at a Beijing restaurant table while tourists watch excitedly"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Quảng Châu: mê ăn uống",
+    "prompt": "A crowded Cantonese teahouse at night full of people eating dim sum from steaming bamboo baskets"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9
+    ],
+    "tag": "Đông Bắc: món hầm",
+    "prompt": "A family in a snowy Northeast Chinese farmhouse eating big pots of stew with potatoes, beef and cabbage, steam rising"
+   }
+  ],
+  "tc1_bai12_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Xếp chỗ ngồi",
+    "prompt": "Guests politely inviting an elderly man to take the seat of honour at a square table in a traditional Chinese dining room"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Gắp thức ăn cho khách",
+    "prompt": "A host using chopsticks to put food into a guest's bowl, cold dishes and hot dishes on the table"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Mời rượu",
+    "prompt": "A host and guests raising small glasses of liquor in a toast, cheeks red, laughing"
+   },
+   {
+    "n": 4,
+    "paras": [
+     4
+    ],
+    "tag": "Ăn xong ngồi chuyện trò",
+    "prompt": "Guests chatting over tea after the meal, the host walking the oldest guest to the door"
+   }
+  ],
+  "tc1_bai13_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Nhập gia tùy tục",
+    "prompt": "Two Pakistani men hugging warmly in greeting on a street, a woman nearby smiling and bowing slightly"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Dùng tay phải",
+    "prompt": "A traveller at a dining table in India eating with his right hand, his left hand resting on his lap"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Cởi giày vào chùa",
+    "prompt": "Visitors taking off their shoes at the entrance of a temple in Japan"
+   },
+   {
+    "n": 4,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Tôn trọng người già",
+    "prompt": "In Thailand a young man sitting on the floor, lower than an elderly man sitting on a chair, listening respectfully"
+   },
+   {
+    "n": 5,
+    "paras": [
+     6
+    ],
+    "tag": "Ăn bốc ở châu Phi",
+    "prompt": "An African family sitting in a circle eating from shared bowls with their right hands"
+   }
+  ],
+  "tc1_bai14_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Không mở ô trong nhà",
+    "prompt": "A child opening an umbrella in a Chinese living room while his grandmother hurries to stop him"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Mùng Một không quét nhà",
+    "prompt": "A Chinese family home on New Year's Day decorated with red lanterns, a broom leaning untouched in the corner"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Cô dâu khóc khi về nhà chồng",
+    "prompt": "A Chinese bride in a red wedding dress crying as she leaves her parents' home, her parents waving"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Pháp: không đi dưới thang",
+    "prompt": "A man on a Paris street walking around a ladder leaning against a wall instead of under it, a broken mirror on the pavement"
+   },
+   {
+    "n": 5,
+    "paras": [
+     12,
+     13,
+     14
+    ],
+    "tag": "Mỹ: đồng hồ dừng",
+    "prompt": "A man in America staring with worry at his wristwatch that has suddenly stopped"
+   },
+   {
+    "n": 6,
+    "paras": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tag": "Nga: ngồi lặng trước khi đi",
+    "prompt": "A Russian family sitting silently on suitcases in their hallway for a minute before a long trip"
+   },
+   {
+    "n": 7,
+    "paras": [
+     20,
+     21,
+     22
+    ],
+    "tag": "Thái Lan và khoa học",
+    "prompt": "A Thai bedroom at night with the pillow placed toward the window where the sun rises"
+   }
+  ],
+  "tc1_bai15_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Chàng trai thất tình",
+    "prompt": "{t15_boy} lying drunk on a seaside bench at night with empty bottles around, {t15_girl} appearing before him in the moonlight holding roses"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "tag": "Hoa hồng trắng",
+    "prompt": "{t15_girl} offering a white rose to {t15_boy}, who hesitates with his hands at his sides"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Hoa hồng vàng",
+    "prompt": "{t15_girl} holding out a yellow rose while a flash of lightning streaks over the sea behind them"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10
+    ],
+    "tag": "Hoa hồng đỏ",
+    "prompt": "{t15_girl} holding out a red rose, {t15_boy} shaking his head with disappointment"
+   }
+  ],
+  "tc1_bai16_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Một mình về nhà mẹ",
+    "prompt": "{t16_qi} at home, her husband helping her put on her coat before she goes out holding a birthday gift bag"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tag": "Cô gái nhường ghế",
+    "prompt": "At a bus stop a pretty young woman points at the bench inviting {t16_qi} to sit, people stepping aside for her"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Nhường chỗ trên xe buýt",
+    "prompt": "On a crowded bus a young man stands up to give his seat to {t16_qi}, who smiles gratefully"
+   },
+   {
+    "n": 4,
+    "paras": [
+     9,
+     10,
+     11
+    ],
+    "tag": "Mọi người vẫy chào",
+    "prompt": "A kind woman helping {t16_qi} off the bus while the passengers wave goodbye with smiles"
+   },
+   {
+    "n": 5,
+    "paras": [
+     12,
+     13,
+     14
+    ],
+    "tag": "Mảnh giấy sau lưng",
+    "prompt": "At her mother's home a younger sister carefully peels a small paper note off {t16_qi}'s back, the family gathered around, {t16_qi} moved to tears"
+   }
+  ]
+ }
+}

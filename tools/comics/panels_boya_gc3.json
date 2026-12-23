@@ -1,0 +1,877 @@
+{
+ "title": "Boya Cao cấp 3",
+ "chars_file": "characters_boya.json",
+ "_note": "Tranh minh họa bài khóa Boya quyển gc3 (phần lớn là bài nghị luận nên ít tranh hơn, chọn cảnh cụ thể). Khóa chương = <lesson_id>_r<phần>; paras = chỉ số đoạn (span.block không rỗng).",
+ "characters": {
+  "g5_long": "a Taiwanese woman official in her forties with short hair and glasses in a dark blazer"
+ },
+ "chapters": {
+  "gc3_bai1_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Thời đại mạng",
+    "prompt": "Young Chinese people in a busy internet cafe typing on computers with blank glowing screens, a teacher-like old man watching from the doorway"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Làm giàu nhờ mạng",
+    "prompt": "A young Chinese entrepreneur in a hoodie standing in front of a modern glass office tower in a tech park"
+   },
+   {
+    "n": 3,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "tag": "Thế giới mới không biên giới",
+    "prompt": "A glowing network of light lines connecting many tiny houses and people across a night landscape, dreamlike"
+   }
+  ],
+  "gc3_bai1_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Công cụ tìm kiếm",
+    "prompt": "Two young university students working on computers in a cluttered dormitory room full of cables in the 1990s"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Thương mại điện tử",
+    "prompt": "A Chinese woman receiving a delivery parcel at her door from a courier, a laptop open on the table behind her"
+   },
+   {
+    "n": 3,
+    "paras": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "tag": "Chat trực tuyến",
+    "prompt": "Chinese teenagers in an internet cafe in the 1990s, laughing and typing on old beige desktop computers, cables and keyboards on the desks"
+   },
+   {
+    "n": 4,
+    "paras": [
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "tag": "Blog",
+    "prompt": "A young man writing an online diary on a laptop late at night in a small room lit by a desk lamp"
+   },
+   {
+    "n": 5,
+    "paras": [
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "tag": "WiFi miễn phí",
+    "prompt": "People using laptops on benches in a sunny city park, a wireless signal symbol softly glowing in the air"
+   }
+  ],
+  "gc3_bai2_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Các thành phố cạnh tranh",
+    "prompt": "A map-like illustration of China with glowing modern cities along rivers and the coast, tiny skyscrapers rising"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Thượng Hải",
+    "prompt": "The Shanghai Bund at dusk with historic buildings, the Huangpu River and the Pudong skyscrapers lit up across the water"
+   },
+   {
+    "n": 3,
+    "paras": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "tag": "Thâm Quyến",
+    "prompt": "The modern Shenzhen skyline with high-tech towers, busy young workers crossing a wide street in the morning"
+   },
+   {
+    "n": 4,
+    "paras": [
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35,
+     36,
+     37,
+     38,
+     39,
+     40
+    ],
+    "tag": "Bắc Kinh",
+    "prompt": "Beijing with the Forbidden City roofs in the foreground and the modern central business district towers behind"
+   }
+  ],
+  "gc3_bai2_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "tag": "Bắc Kinh, Thượng Hải, Quảng Châu",
+    "prompt": "A narrow old Beijing hutong lane with grey brick walls, red lanterns, bicycles and an old man walking, warm afternoon light"
+   },
+   {
+    "n": 2,
+    "paras": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "tag": "Thành phố mình yêu",
+    "prompt": "Residents of a Chinese city chatting happily in a neighbourhood park with trees and an apartment complex behind"
+   },
+   {
+    "n": 3,
+    "paras": [
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30,
+     31,
+     32,
+     33,
+     34,
+     35
+    ],
+    "tag": "Người Thượng Hải hài lòng",
+    "prompt": "A smiling Shanghai family moving into a bright new apartment, boxes and plants, city view through the window"
+   },
+   {
+    "n": 4,
+    "paras": [
+     36,
+     37,
+     38,
+     39,
+     40,
+     41,
+     42,
+     43,
+     44
+    ],
+    "tag": "Sách xanh năng lực cạnh tranh",
+    "prompt": "Experts at a press conference holding up a blue report book in a modern hall in Beijing"
+   }
+  ],
+  "gc3_bai3_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Dòng người di cư",
+    "prompt": "Crowds of migrant workers with luggage at a huge Chinese railway station during the Spring Festival travel season"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Đô thị hóa",
+    "prompt": "A Chinese town transforming, old farmland in the foreground with cranes building new apartment towers behind"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Lối sống đa dạng",
+    "prompt": "Young Chinese people with different styles shopping, jogging and drinking coffee on a lively modern street"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "tag": "Trung Quốc và thế giới",
+    "prompt": "A globe on a desk with Chinese and foreign business people shaking hands in a bright meeting room"
+   },
+   {
+    "n": 5,
+    "paras": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24
+    ],
+    "tag": "Những vấn đề cần giải quyết",
+    "prompt": "A migrant worker in a hard hat looking at a city skyline from a construction site at dusk, thoughtful"
+   }
+  ],
+  "gc3_bai3_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Nước Anh nhìn Trung Quốc",
+    "prompt": "London's Tower Bridge on the Thames on a clear day, a Chinese diplomat being interviewed by a British journalist nearby"
+   },
+   {
+    "n": 2,
+    "paras": [
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18
+    ],
+    "tag": "Phát triển cùng thắng",
+    "prompt": "A busy container port with ships and cranes loading containers, sunrise over the sea"
+   }
+  ],
+  "gc3_bai4_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Khí hậu đô thị",
+    "prompt": "A hot hazy big city of concrete and glass under a pale sky, heat shimmering above the roads"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Bắc Kinh ít mưa",
+    "prompt": "Beijing residents looking up at a dry cloudless summer sky, cracked earth in a small park, an empty umbrella stand"
+   },
+   {
+    "n": 3,
+    "paras": [
+     8,
+     9
+    ],
+    "tag": "Phủ xanh thành phố",
+    "prompt": "A green European city with tree-lined streets, parks and soft dirt paths, people strolling"
+   },
+   {
+    "n": 4,
+    "paras": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "tag": "Đường vành đai mở rộng",
+    "prompt": "A huge highway interchange of concrete ramps spreading across a city, a few small trees beside it"
+   },
+   {
+    "n": 5,
+    "paras": [
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "tag": "Thành phố cổ biến mất",
+    "prompt": "Ruins of an ancient city overgrown with sand and vines under a vast sky, a lone traveller looking at them"
+   }
+  ],
+  "gc3_bai4_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Trại hè trên dãy Alps",
+    "prompt": "A youth summer camp in a forest high in the Alps, children building small shelters among huge old trees"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4
+    ],
+    "tag": "Hoa dại không ai hái",
+    "prompt": "Alpine meadows covered with colourful wildflowers, hikers walking carefully along the path admiring them"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Công viên hoang dã Canada",
+    "prompt": "A tent beside a calm lake in a Canadian forest at dusk, a camper looking at fallen branches left on the ground"
+   }
+  ],
+  "gc3_bai5_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Văn hóa là cách sống",
+    "prompt": "An old Chinese scholar drinking tea calmly in a garden pavilion beside a pond with lotus flowers"
+   },
+   {
+    "n": 2,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Thung dung tự tại",
+    "prompt": "Elderly Chinese people playing music and chess under a big tree in a village square, relaxed and smiling"
+   },
+   {
+    "n": 3,
+    "paras": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "tag": "Viêm Đế và Hoàng Đế",
+    "prompt": "Legendary ancient Chinese tribal leaders meeting on a plain beside the Yellow River, banners and tribespeople"
+   },
+   {
+    "n": 4,
+    "paras": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26
+    ],
+    "tag": "Năm mươi sáu dân tộc",
+    "prompt": "People of many Chinese ethnic groups in colourful traditional costumes dancing together at a festival"
+   },
+   {
+    "n": 5,
+    "paras": [
+     27,
+     28,
+     29,
+     30
+    ],
+    "tag": "Phật giáo hòa vào văn hóa",
+    "prompt": "An ancient Chinese Buddhist temple on a misty mountain, monks walking up stone steps"
+   }
+  ],
+  "gc3_bai5_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "\"Văn hóa là gì?\"",
+    "prompt": "{g5_long} standing at a podium in a nearly empty assembly hall at three in the morning, tired but composed"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Văn hóa trong cử chỉ",
+    "prompt": "A man walking along a street gently lifting a low tree branch aside, people around him behaving politely"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Người quê Giang Nam và Hy Lạp",
+    "prompt": "An old Greek farmer leading a donkey under olive trees toward a simple whitewashed house with flowers on the windowsill"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10,
+     11
+    ],
+    "tag": "Ông lão bên ao sen",
+    "prompt": "{g5_long} sitting by a lotus pond in front of a southern Taiwanese temple, an old man in a straw hat offering his towel"
+   }
+  ],
+  "gc3_bai6_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Thời đại xây dựng kinh tế",
+    "prompt": "Chinese factories and new highways under construction in the 1980s, workers in blue uniforms, a sense of optimism"
+   },
+   {
+    "n": 2,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "tag": "Thời đại xây dựng thể chế",
+    "prompt": "A modern Chinese city hall with people lining up politely at service windows, bright and orderly"
+   }
+  ],
+  "gc3_bai6_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "tag": "\"Người đàn ông mới\"",
+    "prompt": "A stylish young Chinese man in a tailored suit trying on a luxury watch in an upscale shop"
+   },
+   {
+    "n": 2,
+    "paras": [
+     11,
+     12,
+     13,
+     14
+    ],
+    "tag": "Phụ nữ mua sắm",
+    "prompt": "Young Chinese women happily shopping for cosmetics in a bright department store"
+   },
+   {
+    "n": 3,
+    "paras": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "tag": "Công nhân tiêu dùng thực tế",
+    "prompt": "A Chinese factory worker in sportswear choosing a mobile phone at an electronics shop, a motorbike parked outside"
+   }
+  ],
+  "gc3_bai7_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Hà Lan hợp pháp hóa",
+    "prompt": "The Dutch parliament building in The Hague with windmills in the distance on a grey day"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Người bệnh và bác sĩ",
+    "prompt": "A Chinese doctor sitting gently at the bedside of a frail elderly patient in a quiet hospital room, soft window light"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "tag": "Tranh luận pháp lý",
+    "prompt": "Chinese judges and lawyers in a meeting room debating around a table with law books"
+   },
+   {
+    "n": 4,
+    "paras": [
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "tag": "Có nên lập pháp?",
+    "prompt": "A large modern legislative hall in China with delegates reading documents"
+   }
+  ],
+  "gc3_bai7_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "tag": "Quyền được chết?",
+    "prompt": "A young Chinese lawyer writing an article at a desk at night beside a stack of law books"
+   },
+   {
+    "n": 2,
+    "paras": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "tag": "Pháp luật và lương tâm",
+    "prompt": "A courtroom in China with a doctor standing before the judges, family members in the gallery"
+   }
+  ],
+  "gc3_bai8_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "tag": "Thực phẩm biến đổi gen",
+    "prompt": "A Chinese supermarket shopper reading the label on a bottle of soybean oil, rows of shelves around"
+   },
+   {
+    "n": 2,
+    "paras": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "tag": "\"Gạo vàng\"",
+    "prompt": "Golden-yellow rice grains in a bowl beside healthy rice paddies, a scientist holding a rice plant"
+   },
+   {
+    "n": 3,
+    "paras": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "tag": "Đừng sợ nhân bản người",
+    "prompt": "Identical twin toddlers playing together on a rug, each with different toys and expressions"
+   },
+   {
+    "n": 4,
+    "paras": [
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "tag": "Đúng sai của công nghệ sinh học",
+    "prompt": "A farmer with ducks, chickens and pigs in a farmyard, wheat and vegetables growing behind"
+   },
+   {
+    "n": 5,
+    "paras": [
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27
+    ],
+    "tag": "Di truyền hay môi trường?",
+    "prompt": "Children of many different ethnic backgrounds laughing and playing together in a schoolyard"
+   }
+  ],
+  "gc3_bai8_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Thực phẩm biến đổi gen là gì?",
+    "prompt": "A scientist in a white lab coat examining green seedlings in small pots in a bright laboratory"
+   }
+  ],
+  "gc3_bai8_r2": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "tag": "Năm mối lo",
+    "prompt": "A worried Chinese family at a dinner table looking at a plate of corn, a news report playing on television behind them"
+   }
+  ],
+  "gc3_bai8_r3": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Kế hoạch nhân bản người",
+    "prompt": "Scientists at a microscope in a high-tech laboratory, a petri dish under a glowing light"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "tag": "Những ngộ nhận về nhân bản",
+    "prompt": "A father and his young son who looks just like him walking hand in hand along a beach"
+   },
+   {
+    "n": 3,
+    "paras": [
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     26,
+     27,
+     28,
+     29,
+     30
+    ],
+    "tag": "Cừu Dolly",
+    "prompt": "A fluffy white sheep standing in a green Scottish pasture with stone walls under a cloudy sky"
+   }
+  ]
+ }
+}

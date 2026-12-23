@@ -1,0 +1,826 @@
+{
+ "title": "Boya Trung cấp 1",
+ "chars_file": "characters_boya.json",
+ "_note": "Tranh minh họa bài khóa Boya quyển tc3. Khóa chương = <lesson_id>_r<phần>; paras = chỉ số đoạn (span.block không rỗng). Bài 8 không có đoạn văn nên không vẽ.",
+ "characters": {
+  "c1_xu": "a young Chinese woman with long straight black hair in a navy cardigan",
+  "c1_ya": "a chubby smiling Chinese baby girl with two tiny pigtails",
+  "c2_ma": "a jolly Chinese gentleman in his forties in a 1940s long grey scholar's gown, carrying a thick wooden walking stick",
+  "c3_writer": "an elderly Chinese writer with white hair and glasses in a simple dark jacket",
+  "c3_photo": "a young Chinese woman photographer with a camera around her neck and a denim jacket",
+  "c6_me": "a young Chinese man in a wheelchair with short hair and a sports jersey",
+  "c6_runner": "a tall muscular black American sprinter in a red, white and blue running suit",
+  "c6_friend": "a Chinese teenage boy with a limp in his right leg, in a white school tracksuit",
+  "c7_cha": "a cheerful round-faced Chinese man in an old-fashioned long blue gown and a small round cap, with a vague easygoing smile",
+  "c9_girl": "a 6-year-old Chinese schoolgirl with a bob haircut and a red scarf around her neck",
+  "c11_me": "a calm slim Chinese woman in her thirties in a linen shirt"
+ },
+ "chapters": {
+  "tc3_bai1_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Ngày đầu đến Mỹ",
+    "prompt": "{c1_xu} newly arrived at an American school office handing an admission letter to a puzzled white male teacher behind a desk"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4,
+     5,
+     6
+    ],
+    "tag": "\"Cô Trần ơi!\"",
+    "prompt": "{c1_xu} in a nursing home corridor in Manhattan, confused, while a laughing elderly American nurse calls to her from down the hall"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Đặt tên cho con gái",
+    "prompt": "{c1_xu}, heavily pregnant, sitting on a sofa with her husband watching television, a baby name book on her lap, cozy evening apartment"
+   }
+  ],
+  "tc3_bai1_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Bé Nha Nha họ Giả",
+    "prompt": "{c1_ya} sitting in a crib smiling, her young Chinese parents leaning over her looking worried and thoughtful"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Cả văn phòng nghĩ tên",
+    "prompt": "A pregnant young Chinese woman in an office surrounded by eager colleagues all suggesting names, one aunt counting on her fingers"
+   },
+   {
+    "n": 3,
+    "paras": [
+     6,
+     7
+    ],
+    "tag": "Chào đời",
+    "prompt": "A young Chinese mother in a hospital bed gently holding newborn {c1_ya}, the father beaming beside her, soft morning light"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9,
+     10
+    ],
+    "tag": "Tra từ điển tìm chữ \"Nguyên\"",
+    "prompt": "Young Chinese parents at a table piled with thick dictionaries searching through pages, {c1_ya} sitting happily in a high chair eating"
+   }
+  ],
+  "tc3_bai2_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Ai cũng cần bạn bè",
+    "prompt": "A lonely shipwrecked man on a small desert island with a palm tree, waving happily to a friend walking toward him along the beach"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Cao cấp mà thú vị",
+    "prompt": "Two Chinese gentlemen laughing over tea and books in a scholarly study, one telling a witty story"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3
+    ],
+    "tag": "Cao cấp mà nhạt nhẽo",
+    "prompt": "A stiff serious Chinese scholar in glasses lecturing at a dinner table while his friend yawns politely"
+   },
+   {
+    "n": 4,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Tầm thường mà vui",
+    "prompt": "A loud funny Chinese man telling jokes at a noisy street food stall, friends around him laughing with beer glasses"
+   }
+  ],
+  "tc3_bai2_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Ông Mã nói chuyện thâu đêm",
+    "prompt": "{c2_ma} talking enthusiastically late at night in a 1940s Chongqing bookshop room lit by an oil lamp while sleepy friends nod off"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Đi họp mà dừng tán gẫu",
+    "prompt": "{c2_ma} with his walking stick stopping at a doorway on an old Chongqing street to chat happily with an old woman and two schoolchildren"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5
+    ],
+    "tag": "Nhảy dây ở chỗ họp",
+    "prompt": "{c2_ma} skipping rope cheerfully in a room after a meeting has ended, a few people watching and laughing"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "\"Giờ ông Mã\"",
+    "prompt": "{c2_ma} arriving home late in the evening, sweating and smiling, on a lantern-lit old Chongqing street"
+   }
+  ],
+  "tc3_bai3_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Nhà cao tầng ở Hồng Kông",
+    "prompt": "Dense glass and black marble skyscrapers of Central Hong Kong, busy narrow streets with red taxis and double-decker trams"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6
+    ],
+    "tag": "Công viên Hải Dương",
+    "prompt": "{c3_writer} sitting on a bench drinking a cola, watching young people screaming on a roller coaster in a seaside amusement park with tropical flowers"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8,
+     9,
+     10
+    ],
+    "tag": "Đảo không có cây lớn",
+    "prompt": "{c3_writer} and another writer walking on a quiet beach of Lantau Island looking at bare green hills with only small trees"
+   },
+   {
+    "n": 4,
+    "paras": [
+     11,
+     12,
+     13
+    ],
+    "tag": "Cây cổ thụ Bắc Kinh",
+    "prompt": "Huge ancient cypress trees in front of the red walls of an old Beijing temple, an old man resting in the shade"
+   }
+  ],
+  "tc3_bai3_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Cây đa trên đường Di Đôn",
+    "prompt": "{c3_photo} walking with a friend along a Hong Kong avenue shaded by enormous old banyan trees with hanging aerial roots"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6
+    ],
+    "tag": "Chụp ảnh cây lớn",
+    "prompt": "{c3_photo} taking a photo of tall palm trees standing between modern office towers in Hong Kong"
+   },
+   {
+    "n": 3,
+    "paras": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Bắc Kinh mất bóng cây",
+    "prompt": "A wide hot Beijing boulevard in summer full of cars and glaring sunlight, newly planted thin trees along the side, skyscrapers behind"
+   },
+   {
+    "n": 4,
+    "paras": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "tag": "Cây lớn chỉ còn trong công viên",
+    "prompt": "{c3_photo} standing under ancient trees near the Temple of Heaven in Beijing, looking up thoughtfully"
+   }
+  ],
+  "tc3_bai4_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Di sản: chiến tranh",
+    "prompt": "A somber field of countless white grave markers under a grey sky, a lone wilted flower in front"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Bom hạt nhân và rừng thành sa mạc",
+    "prompt": "A dry cracked desert full of tree stumps where a forest used to be, a distant mushroom-shaped cloud on the horizon"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5
+    ],
+    "tag": "Sông hồ ô nhiễm",
+    "prompt": "A polluted grey river with foam and dead fish flowing past factories with smoking chimneys"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Rác vũ trụ",
+    "prompt": "Earth seen from space surrounded by floating pieces of broken satellites and rocket debris"
+   }
+  ],
+  "tc3_bai4_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Thị trấn tươi đẹp",
+    "prompt": "A beautiful small Chinese town surrounded by green rice fields, a clear river and a lotus pond with fish, mountains covered in forest"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Nhà máy giấy mọc lên",
+    "prompt": "The same small town with a new paper factory and tall chimneys, grey smoke filling the sky and logs piled by the river"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Không còn ong bướm",
+    "prompt": "An orchard of blossoming fruit trees under a grey hazy sky, silent and empty, a worried farmer looking up at the still flowers"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Ai gây ra tất cả?",
+    "prompt": "Townspeople in face masks standing in front of new tall buildings and cars under a smoggy sky"
+   }
+  ],
+  "tc3_bai5_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Ghi âm lúc bình minh",
+    "prompt": "A Chinese man holding a small tape recorder in a seaside forest at sunrise, birds waking up in the branches"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3
+    ],
+    "tag": "Tiếng ve buổi trưa",
+    "prompt": "A dense summer forest beside a sparkling stream, cicadas on tree trunks, a tape recorder placed on a rock"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4
+    ],
+    "tag": "Sóng biển lúc hoàng hôn",
+    "prompt": "Gentle waves on a beach at sunset with seagulls flying, a tape recorder resting on the sand"
+   },
+   {
+    "n": 4,
+    "paras": [
+     5
+    ],
+    "tag": "Ếch kêu đêm sao",
+    "prompt": "Green frogs sitting on lily pads at the edge of a calm lake at night, fireflies glowing over tall reeds, a sky full of stars reflected in the water"
+   },
+   {
+    "n": 5,
+    "paras": [
+     6,
+     7,
+     8
+    ],
+    "tag": "Ngủ giữa tiếng chim",
+    "prompt": "A man sleeping peacefully in bed beside a tape recorder in the early morning, an illusion of trees and birds surrounding the bed"
+   }
+  ],
+  "tc3_bai5_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "tag": "Mùa xuân trong công viên",
+    "prompt": "A Chinese park in spring with a bamboo grove, green willows sprouting, blue lake, red flowers and people walking"
+   },
+   {
+    "n": 2,
+    "paras": [
+     4,
+     5,
+     6,
+     7
+    ],
+    "tag": "Mùa hè",
+    "prompt": "A lake in a Chinese park in summer covered with water lilies, thick weeping willows like long hair, a schoolchild with a backpack walking past"
+   },
+   {
+    "n": 3,
+    "paras": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "tag": "Mùa thu",
+    "prompt": "A Chinese girl and her mother walking in an autumn park, golden ginkgo leaves carpeting the ground and yellow chrysanthemums by the gate"
+   },
+   {
+    "n": 4,
+    "paras": [
+     13,
+     14,
+     15
+    ],
+    "tag": "Mùa đông",
+    "prompt": "A Chinese park covered in fresh white snow, snow sitting on green pine branches, seen from an apartment balcony"
+   }
+  ],
+  "tc3_bai6_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Mê thể thao",
+    "prompt": "{c6_me} watching an athletics competition on a television in his small room, sports posters on the walls"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3
+    ],
+    "tag": "Thần tượng",
+    "prompt": "{c6_runner} sprinting powerfully on a stadium track, crowds cheering in the stands"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Thua cuộc",
+    "prompt": "{c6_runner} standing alone at the finish line of a stadium looking lost, while in the background crowds cheer another runner"
+   },
+   {
+    "n": 4,
+    "paras": [
+     6
+    ],
+    "tag": "Cú nhảy 8m72",
+    "prompt": "{c6_runner} soaring through the air in a long jump at an Olympic stadium, the Olympic flame burning above"
+   }
+  ],
+  "tc3_bai6_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Lời viết trong cuốn sổ",
+    "prompt": "A Chinese high school student writing a message in a classmate's notebook on graduation day, classmates in the schoolyard"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2
+    ],
+    "tag": "Bóng lưng chạy quanh trường",
+    "prompt": "{c6_friend} running alone around the school track at dusk, limping but determined, other students watching"
+   },
+   {
+    "n": 3,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Sáu năm sau",
+    "prompt": "A young Chinese man reading an old letter by a window at night, looking moved"
+   }
+  ],
+  "tc3_bai7_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Người Trung Quốc mê làm việc",
+    "prompt": "Chinese farmers working hard in green terraced fields under the sun"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Có tiền là mua đất",
+    "prompt": "A Chinese man in a modern suit planting vegetables in a small garden in front of a skyscraper"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Khiêm tốn",
+    "prompt": "A Chinese host bowing humbly while showing a guest into a simple but elegant traditional living room"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8
+    ],
+    "tag": "Đi đâu cũng giữ chất Hoa",
+    "prompt": "A Hong Kong apartment kitchen with a brown clay pot simmering on a shiny stove"
+   },
+   {
+    "n": 5,
+    "paras": [
+     9,
+     10,
+     11,
+     12,
+     13
+    ],
+    "tag": "Răng và lưỡi",
+    "prompt": "An ancient Chinese philosopher lying in bed with his mouth open, a student kneeling beside him, then elderly people practising tai chi in a park"
+   }
+  ],
+  "tc3_bai7_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Ông Na Ná",
+    "prompt": "{c7_cha} standing in the middle of an old Chinese street with a vague smile, passers-by in traditional clothes"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4
+    ],
+    "tag": "Đường đỏ hay đường trắng",
+    "prompt": "Young {c7_cha} as a boy holding a bag of white sugar while his mother scolds him at the door of their home"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Trễ tàu hai phút",
+    "prompt": "{c7_cha} standing on a railway platform watching a steam train leave, shrugging calmly"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Mời nhầm bác sĩ thú y",
+    "prompt": "{c7_cha} lying sick in bed while a country veterinarian holding a horse bridle examines him, family members looking worried"
+   },
+   {
+    "n": 5,
+    "paras": [
+     9,
+     10
+    ],
+    "tag": "Ai cũng thành ông Na Ná",
+    "prompt": "A crowd of people on an old Chinese street all with the same vague easygoing smile, bowing in front of a portrait of {c7_cha}"
+   }
+  ],
+  "tc3_bai9_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0
+    ],
+    "tag": "Trăm năm trước",
+    "prompt": "Old China a hundred years ago: a scholar in a long gown reading Confucian classics by an oil lamp in a traditional study"
+   },
+   {
+    "n": 2,
+    "paras": [
+     1
+    ],
+    "tag": "Cưới hỏi, cúng tổ tiên",
+    "prompt": "A traditional Chinese family in old-fashioned clothes offering incense before ancestor tablets in a courtyard during a festival, red lanterns"
+   }
+  ],
+  "tc3_bai9_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "\"Ngói là gì hả mẹ?\"",
+    "prompt": "{c9_girl} showing a test paper to her surprised mother in a modern apartment, puzzled"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Khổng Dung nhường lê",
+    "prompt": "{c9_girl} and classmates laughing and arguing in a classroom, a picture of pears and a large water jar on the blackboard"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4
+    ],
+    "tag": "Trẻ con thời mới",
+    "prompt": "{c9_girl} happily using a computer in a cozy living room, a plain red paper box of french fries on the desk beside her"
+   }
+  ],
+  "tc3_bai10_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Mê tín ở khắp nơi",
+    "prompt": "A Chinese man looking nervously at a black crow cawing on a branch above him, his hand on his twitching eye"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Thể thao và sân khấu",
+    "prompt": "Backstage at a Chinese opera, an actor in red-faced Guan Yu makeup lighting incense before a small shrine"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5,
+     6
+    ],
+    "tag": "Con số 13 và số 4",
+    "prompt": "A hotel elevator panel and a hospital corridor with room doors, a calendar showing Friday, a worried guest"
+   },
+   {
+    "n": 4,
+    "paras": [
+     7,
+     8
+    ],
+    "tag": "Đi dưới thang",
+    "prompt": "A man stepping around a ladder where a painter is working on a wall above, a paint can tilting dangerously"
+   },
+   {
+    "n": 5,
+    "paras": [
+     9,
+     10
+    ],
+    "tag": "Đánh rơi đũa",
+    "prompt": "A pair of chopsticks falling onto the floor beside a dinner table, a Chinese family smiling"
+   }
+  ],
+  "tc3_bai10_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Số 12 khắp nơi",
+    "prompt": "A clock face and a ring of the twelve Chinese zodiac animals painted around it on a wall"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Thần thoại Hy Lạp",
+    "prompt": "Twelve ancient Greek city walls on hills by the sea at sunset, marble columns"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6
+    ],
+    "tag": "Bí ẩn của con số",
+    "prompt": "A scientist looking through a telescope at planets in a starry night sky from an old observatory"
+   }
+  ],
+  "tc3_bai11_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Ăn chay từ năm 30 tuổi",
+    "prompt": "{c11_me} sitting at a table with colourful vegetable dishes, tofu and fruit, smiling at curious friends"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Răng người, móng hổ",
+    "prompt": "A tiger with sharp claws and teeth next to a Chinese woman calmly eating a salad, picture-book comparison"
+   },
+   {
+    "n": 3,
+    "paras": [
+     4,
+     5
+    ],
+    "tag": "Ăn chay vì môi trường",
+    "prompt": "{c11_me} walking through a soybean field on a sunny day, a small herd of cattle in a distant fenced pasture"
+   }
+  ],
+  "tc3_bai11_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1,
+     2
+    ],
+    "tag": "Người ăn chay",
+    "prompt": "A colourful vegetarian table with grains, beans, nuts, vegetables and fruit in a bright modern kitchen"
+   },
+   {
+    "n": 2,
+    "paras": [
+     3,
+     4,
+     5
+    ],
+    "tag": "Nấu món chay",
+    "prompt": "A young Chinese man cooking a tofu clay pot dish in his kitchen, then serving it to smiling friends"
+   }
+  ],
+  "tc3_bai12_r0": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Văn hóa Đông – Tây",
+    "prompt": "An ancient Greek temple on one side and a Chinese pagoda on the other side of a wide river, a sunrise between them"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3
+    ],
+    "tag": "Thiên nhân hợp nhất",
+    "prompt": "A traditional Chinese landscape of mountains, mist and a small house beside a river, a scholar sitting in harmony with nature"
+   }
+  ],
+  "tc3_bai12_r1": [
+   {
+    "n": 1,
+    "paras": [
+     0,
+     1
+    ],
+    "tag": "Người trí yêu nước, người nhân yêu núi",
+    "prompt": "An ancient Chinese sage gazing at a waterfall and another sitting calmly on a mountain, misty ink-painting mood"
+   },
+   {
+    "n": 2,
+    "paras": [
+     2,
+     3,
+     4
+    ],
+    "tag": "Đất nước nông nghiệp",
+    "prompt": "Ancient Chinese farmers ploughing fields with oxen across a vast plain, a walled village in the distance"
+   },
+   {
+    "n": 3,
+    "paras": [
+     5,
+     6,
+     7
+    ],
+    "tag": "Sĩ, nông, công, thương",
+    "prompt": "Several generations of an ancient Chinese family living together in a large courtyard house"
+   },
+   {
+    "n": 4,
+    "paras": [
+     8,
+     9
+    ],
+    "tag": "Thờ cúng tổ tiên",
+    "prompt": "An ancient Chinese clan gathered in an ancestral hall bowing before ancestor tablets lit by candles"
+   }
+  ]
+ }
+}

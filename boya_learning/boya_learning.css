@@ -4356,3 +4356,24 @@ html[data-theme="dark"] .sp-btn-stop { color: var(--ui-bg); }
     .more-wrap { margin-right: 6px; }
     .more-tab-btn { padding: 6px 9px; }
 }
+
+/* Tranh minh họa bài khóa (boya_art.js) */
+.bl-art {
+    max-width: 640px;
+    margin: 6px auto 16px;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: var(--bg-subtle);
+}
+.bl-art img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 960 / 544;
+    object-fit: cover;
+}
+.bl-art figcaption {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
