@@ -1,0 +1,23 @@
+{
+  "id": "./",
+  "name": "Học Tiếng Trung",
+  "short_name": "Tiếng Trung",
+  "description": "Giáo trình Boya và từ vựng HSK cho người Việt",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#4f46e5",
+  "theme_color": "#4f46e5",
+  "icons": [
+    { "src": "shared/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "shared/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "shared/icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Buổi học hôm nay", "url": "./hom_nay/hom_nay.html" },
+    { "name": "Boya Learning", "url": "./boya_learning/boya_learning.html" },
+    { "name": "Lộ trình HSK", "url": "./hsk_lotrinh/hsk_lotrinh.html" },
+    { "name": "Đọc thêm", "url": "./doc_them/doc_them.html" }
+  ]
+}

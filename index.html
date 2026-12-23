@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="shared/theme.css">
     <script src="shared/theme.js"></script>
     <script src="shared/sync.js"></script>
+    <script src="shared/pwa.js" defer></script>
     <script src="shared/tts.js"></script>
     <style>
         * { box-sizing: border-box; }
@@ -203,6 +204,9 @@
 
         <h2 class="section-title">Công cụ bổ trợ</h2>
         <div class="tools" id="tools"></div>
+
+        <!-- Cài thành app + tải dữ liệu học offline (shared/pwa.js vẽ; chỉ hiện khi mở qua https) -->
+        <section id="pwa-box" hidden></section>
 
         <footer>Tiến độ được lưu trong trình duyệt này. Xuất hoặc nhập tiến độ trong phần Cài đặt của từng trang.</footer>
     </main>

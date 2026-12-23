@@ -2,8 +2,11 @@
    SHARED/SYNC.JS — Tài khoản & đồng bộ tiến độ học qua Supabase
    - Nạp ĐỒNG BỘ trong <head>, ngay sau theme.js, TRƯỚC script của trang:
        <script src="../shared/sync.js"></script>
-     Khi đã đăng nhập, file này tải tiến độ mới nhất từ máy chủ (XHR đồng bộ, chỉ vài trăm ms)
-     rồi mới để trang khởi tạo từ localStorage -> trang luôn đọc dữ liệu mới nhất.
+     Trang KHÔNG phải chờ mạng: hiện ngay bằng localStorage, còn sync.js hỏi máy chủ ở nền (checkRemote).
+   - Có tiến độ mới từ máy khác: KHÔNG ghi vào localStorage khi trang đang mở, vì trang giữ trạng thái trong
+     bộ nhớ và sẽ ghi đè cả cục. Dữ liệu tải về nằm chờ ở sessionStorage (INBOX_KEY), lần tải trang kế tiếp
+     sync.js áp dụng TRƯỚC khi trang khởi tạo. Vừa mở trang, chưa thao tác gì thì tự tải lại; không thì hiện banner.
+   - Trước khi đẩy lên luôn so updated_at: máy chủ có bản mới hơn bản máy này biết thì gộp rồi mới đẩy.
    - localStorage vẫn là bộ nhớ chính (chạy được khi mất mạng). Mỗi lần trang ghi một key
      thuộc danh sách SYNC_KEYS, key đó được đánh dấu "bẩn" và đẩy lên sau vài giây.
      Chưa đẩy được (mất mạng, đóng tab) thì lần mở trang sau sẽ đẩy tiếp.
@@ -13,7 +16,7 @@
      của mình. SQL tạo bảng: xem CLAUDE.md (mục "Tài khoản & đồng bộ").
    - Giao diện: phần tử có [data-hoc-account] tự thành nút tài khoản (mở hộp đăng nhập / thông tin).
    - API: HocSync.user()  HocSync.signIn(email, pw)  HocSync.signUp(email, pw)  HocSync.signOut()
-          HocSync.syncNow()  HocSync.open()  HocSync.onChange(fn)
+          HocSync.syncNow() (có thay đổi thì phải tải lại trang)  HocSync.open()  HocSync.onChange(fn)
    ========================================================================== */
 (function () {
     "use strict";
@@ -35,15 +38,28 @@
     var SYNC_PREFIXES = ["hoc_summary_v1:"];
 
     var SESSION_KEY = "hoc_sync_session";   // { access_token, refresh_token, expires_at (giây), user: {id, email} }
-    var META_KEY = "hoc_sync_meta";         // { keys: { key: { rv: thời điểm bản trên máy chủ đã biết, d: 1 nếu bẩn, t: ms ghi } }, lastPull, lastPush, error }
+    var META_KEY = "hoc_sync_meta";         // { keys: { key: { rv: thời điểm bản trên máy chủ đã biết, d: 1 nếu bẩn, t: ms ghi, a: 1 nếu chỉ do trang tự ghi lúc mở (người học chưa thao tác) } }, lastPull, lastPush, error }
+    var LAST_UID_KEY = "hoc_sync_last_uid"; // tài khoản đăng nhập gần nhất trên máy này
+    var INBOX_KEY = "hoc_sync_inbox";       // sessionStorage: { uid, at, rows } tải về nhưng chưa áp dụng
+    var RELOAD_KEY = "hoc_sync_reloaded";   // sessionStorage: lần tự tải lại gần nhất (chống lặp)
     var PUSH_DELAY = 3000;
-    var PULL_ON_LOAD_MIN_GAP = 10000;       // mở trang liên tiếp trong 10 giây thì không tải lại
+    var PULL_ON_LOAD_MIN_GAP = 10000;       // mở trang liên tiếp trong 10 giây thì không hỏi lại máy chủ
+    var AUTO_RELOAD_MS = 15000;             // chỉ tự tải lại trong 15 giây đầu, khi người học chưa thao tác
 
     var store = window.localStorage;
     var rawGet = Storage.prototype.getItem, rawSet = Storage.prototype.setItem, rawRemove = Storage.prototype.removeItem;
     var applying = false;                   // đang ghi dữ liệu tải về -> không đánh dấu bẩn
     var listeners = [];
     var pushTimer = null, pushing = false;
+    var frozen = false;                     // sắp tải lại trang: chặn trang ghi đè dữ liệu vừa áp dụng
+    var pendingRows = null;                 // dự phòng khi sessionStorage không ghi được
+
+    // Người học đã thao tác trên trang này chưa
+    var touched = false, startedAt = Date.now();
+    ["pointerdown", "keydown", "touchstart", "wheel", "input"].forEach(function (ev) {
+        window.addEventListener(ev, function () { touched = true; }, { capture: true, passive: true });
+    });
+    function isIdleStart() { return !touched && Date.now() - startedAt < AUTO_RELOAD_MS; }
 
     function isTracked(k) {
         if (!k) return false;
@@ -66,47 +82,44 @@
     // ---------- Bắt mọi lần ghi localStorage của trang ----------
     function markDirty(k) {
         var m = meta.keys[k] || (meta.keys[k] = {});
+        if (!isIdleStart()) delete m.a; else if (!m.d) m.a = 1;
         m.d = 1; m.t = Date.now();
         saveMeta();
         schedulePush();
     }
     Storage.prototype.setItem = function (k, v) {
         if (this !== store || applying || !isTracked(k)) return rawSet.call(this, k, v);
+        if (frozen) return;
         var old = lsGet(k);
         rawSet.call(this, k, v);
         if (String(v) !== old) markDirty(k);
     };
     Storage.prototype.removeItem = function (k) {
         if (this !== store || applying || !isTracked(k)) return rawRemove.call(this, k);
+        if (frozen) return;
         var had = lsGet(k) !== null;
         rawRemove.call(this, k);
         if (had) markDirty(k);
     };
 
-    // ---------- HTTP (XHR: dùng được cả đồng bộ lẫn bất đồng bộ, chạy được qua file://) ----------
+    // ---------- HTTP (XHR: chạy được qua file://) ----------
     function request(method, path, body, opts) {
         opts = opts || {};
-        var xhr = new XMLHttpRequest();
-        xhr.open(method, SUPABASE_URL + path, !opts.sync);
-        xhr.setRequestHeader("apikey", SUPABASE_ANON);
-        xhr.setRequestHeader("Authorization", "Bearer " + (opts.token || SUPABASE_ANON));
-        if (body !== undefined) xhr.setRequestHeader("Content-Type", "application/json");
-        if (opts.prefer) xhr.setRequestHeader("Prefer", opts.prefer);
-        if (!opts.sync) xhr.timeout = 20000;
-        function result() {
-            var data = null;
-            try { data = xhr.responseText ? JSON.parse(xhr.responseText) : null; } catch (e) { data = xhr.responseText; }
-            return { ok: xhr.status >= 200 && xhr.status < 300, status: xhr.status, data: data };
-        }
-        var payload = body === undefined ? null : JSON.stringify(body);
-        if (opts.sync) {
-            try { xhr.send(payload); } catch (e) { return { ok: false, status: 0, data: null }; }
-            return result();
-        }
         return new Promise(function (resolve) {
-            xhr.onload = function () { resolve(result()); };
+            var xhr = new XMLHttpRequest();
+            xhr.open(method, SUPABASE_URL + path, true);
+            xhr.setRequestHeader("apikey", SUPABASE_ANON);
+            xhr.setRequestHeader("Authorization", "Bearer " + (opts.token || SUPABASE_ANON));
+            if (body !== undefined) xhr.setRequestHeader("Content-Type", "application/json");
+            if (opts.prefer) xhr.setRequestHeader("Prefer", opts.prefer);
+            xhr.timeout = 20000;
+            xhr.onload = function () {
+                var data = null;
+                try { data = xhr.responseText ? JSON.parse(xhr.responseText) : null; } catch (e) { data = xhr.responseText; }
+                resolve({ ok: xhr.status >= 200 && xhr.status < 300, status: xhr.status, data: data });
+            };
             xhr.onerror = xhr.ontimeout = function () { resolve({ ok: false, status: 0, data: null }); };
-            xhr.send(payload);
+            xhr.send(body === undefined ? null : JSON.stringify(body));
         });
     }
     function errMsg(r) {
@@ -134,20 +147,26 @@
         return true;
     }
     function tokenFresh() { return session && session.expires_at - 60 > Date.now() / 1000; }
-    function refreshSync() {
-        var r = request("POST", "/auth/v1/token?grant_type=refresh_token", { refresh_token: session.refresh_token }, { sync: true });
-        if (r.ok) return setSession(r.data);
-        if (r.status === 400 || r.status === 401) { session = null; saveSession(); }
-        return false;
-    }
+    var refreshing = null;
     function ensureToken() {
         if (!session) return Promise.resolve(false);
         if (tokenFresh()) return Promise.resolve(true);
-        return request("POST", "/auth/v1/token?grant_type=refresh_token", { refresh_token: session.refresh_token }).then(function (r) {
+        if (refreshing) return refreshing;                       // chỉ làm mới một lần dù nhiều nơi cùng cần
+        var saved = readJSON(SESSION_KEY, null);                 // tab khác có thể đã làm mới rồi
+        if (saved && saved.user && session.user && saved.user.id === session.user.id) { session = saved; if (tokenFresh()) return Promise.resolve(true); }
+        var used = session.refresh_token;
+        refreshing = request("POST", "/auth/v1/token?grant_type=refresh_token", { refresh_token: used }).then(function (r) {
+            refreshing = null;
+            if (!session) return false;
             if (r.ok) return setSession(r.data);
-            if (r.status === 400 || r.status === 401) { session = null; saveSession(); notify(); }
+            if (r.status === 400 || r.status === 401) {
+                var now = readJSON(SESSION_KEY, null);
+                if (now && now.refresh_token !== used) { session = now; return !!tokenFresh(); }
+                session = null; saveSession(); notify();
+            }
             return false;
         });
+        return refreshing;
     }
 
     // ---------- Gộp dữ liệu khi cả hai phía cùng thay đổi ----------
@@ -161,13 +180,18 @@
         }
         return best;
     }
+    // Cài đặt: lấy theo bản mới hơn (không OR / hợp như tiến độ, kẻo bật lại thứ người học đã tắt)
+    function mergeSettings(a, b, preferA) {
+        if (!isObj(a) || !isObj(b)) return preferA ? a : b;
+        return preferA ? Object.assign({}, b, a) : Object.assign({}, a, b);
+    }
     function mergeAny(a, b, preferA, depth) {
         if (isObj(a) && isObj(b)) {
             var ra = recency(a), rb = recency(b);
             if (depth >= 1 && (ra || rb)) return ra >= rb ? a : b;   // một bản ghi (thẻ SRS, tiến độ bài…): lấy bản mới hơn
             var out = {}, k;
             for (k in b) out[k] = b[k];
-            for (k in a) out[k] = (k in b) ? mergeAny(a[k], b[k], preferA, depth + 1) : a[k];
+            for (k in a) out[k] = !(k in b) ? a[k] : k === "settings" ? mergeSettings(a[k], b[k], preferA) : mergeAny(a[k], b[k], preferA, depth + 1);
             return out;
         }
         if (Array.isArray(a) && Array.isArray(b)) {
@@ -181,15 +205,27 @@
         if (b === undefined || b === null) return a;
         return preferA ? a : b;
     }
-    function mergeValues(local, remote, localTime, remoteTime) {
+    function mergeValues(local, remote, localTime, remoteTime, key) {
         var A, B;
         try { A = JSON.parse(local); B = JSON.parse(remote); } catch (e) { return localTime > remoteTime ? local : remote; }
         if (!isObj(A) || !isObj(B)) return localTime > remoteTime ? local : remote;
+        if (/settings/.test(key || "")) return JSON.stringify(mergeSettings(A, B, localTime > remoteTime));
         return JSON.stringify(mergeAny(A, B, localTime > remoteTime, 0));
     }
 
     // ---------- Tải về (pull) ----------
-    function applyRows(rows) {
+    // Key có trên máy này mà máy chủ chưa có (vd. lần đầu đăng nhập) -> đánh dấu để đẩy lên
+    function markMissing(remoteKeys) {
+        for (var i = 0; i < store.length; i++) {
+            var k = store.key(i);
+            if (isTracked(k) && !remoteKeys[k]) {
+                var m = meta.keys[k] || (meta.keys[k] = {});
+                if (!m.rv) { m.d = 1; m.t = m.t || Date.now(); }
+            }
+        }
+    }
+    // Ghi dữ liệu máy chủ vào localStorage. partial: rows chỉ là một phần các key; at: lúc tải về
+    function applyRows(rows, partial, at) {
         var changed = [];
         var remoteKeys = {};
         applying = true;
@@ -202,34 +238,80 @@
                 var remoteChanged = !m.rv || rt > (Date.parse(m.rv) || 0);
                 if (!remoteChanged) return;
                 var local = lsGet(row.key);
-                if (local === null || !m.d || local === row.value) {
+                if (local === null || !m.d || m.a || local === row.value) {   // m.a: chỉ trang tự ghi lúc mở -> bản máy chủ thắng
                     if (local !== row.value) { lsSet(row.key, row.value); changed.push(row.key); }
                     meta.keys[row.key] = { rv: row.updated_at };
                 } else {
-                    var merged = mergeValues(local, row.value, m.t || 0, rt);
+                    var merged = mergeValues(local, row.value, m.t || 0, rt, row.key);
                     if (merged !== local) { lsSet(row.key, merged); changed.push(row.key); }
                     meta.keys[row.key] = { rv: row.updated_at, d: 1, t: Date.now() };   // cần đẩy bản đã gộp lên
                 }
             });
-            // Key có trên máy này mà máy chủ chưa có (vd. lần đầu đăng nhập) -> đẩy lên
-            for (var i = 0; i < store.length; i++) {
-                var k = store.key(i);
-                if (isTracked(k) && !remoteKeys[k]) {
-                    var m2 = meta.keys[k] || (meta.keys[k] = {});
-                    if (!m2.rv) { m2.d = 1; m2.t = m2.t || Date.now(); }
-                }
-            }
+            if (!partial) markMissing(remoteKeys);
         } finally { applying = false; }
-        meta.lastPull = Date.now();
+        meta.lastPull = at || Date.now();
         meta.error = null;
         saveMeta();
         return changed;
     }
     var SELECT = "/rest/v1/progress?select=key,value,updated_at";
-    function pullSync() {     // dùng khi tải trang: chặn trang vài trăm ms để trang khởi tạo bằng dữ liệu mới nhất
-        if (!tokenFresh() && !refreshSync()) return;
-        var r = request("GET", SELECT, undefined, { sync: true, token: session.access_token });
-        if (r.ok) applyRows(r.data); else { meta.error = errMsg(r); saveMeta(); }
+    function inKeys(keys) { return "&key=in." + encodeURIComponent("(" + keys.map(function (k) { return '"' + k + '"'; }).join(",") + ")"); }
+    function isNewer(row) {
+        var m = meta.keys[row.key];
+        return isTracked(row.key) && (!m || !m.rv || Date.parse(row.updated_at) > Date.parse(m.rv));
+    }
+
+    // Hộp chờ: dữ liệu mới từ máy khác, áp dụng ở lần tải trang kế tiếp
+    function readInbox() {
+        try { var b = JSON.parse(sessionStorage.getItem(INBOX_KEY) || "null"); return b && session && session.user && b.uid === session.user.id ? b : null; } catch (e) { return null; }
+    }
+    function clearInbox() { pendingRows = null; try { sessionStorage.removeItem(INBOX_KEY); } catch (e) {} }
+    function stage(rows) {
+        var by = {}, old = readInbox();
+        (old ? old.rows : pendingRows || []).concat(rows).forEach(function (r) { by[r.key] = r; });
+        var all = Object.keys(by).map(function (k) { return by[k]; });
+        try { sessionStorage.setItem(INBOX_KEY, JSON.stringify({ uid: session.user.id, at: Date.now(), rows: all })); pendingRows = null; }
+        catch (e) { pendingRows = all; try { sessionStorage.removeItem(INBOX_KEY); } catch (e2) {} }
+    }
+    function reloadPage() {
+        if (pendingRows) { applyRows(pendingRows, true); pendingRows = null; }
+        frozen = true;
+        location.reload();
+    }
+    function offerReload() {
+        var last = 0;
+        try { last = +sessionStorage.getItem(RELOAD_KEY) || 0; } catch (e) { last = Date.now(); }
+        if (isIdleStart() && Date.now() - last > 30000) {
+            try { sessionStorage.setItem(RELOAD_KEY, String(Date.now())); reloadPage(); return; } catch (e) {}
+        }
+        if (document.body) showBanner(); else document.addEventListener("DOMContentLoaded", showBanner);
+    }
+
+    // Hỏi máy chủ ở nền xem máy khác có học thêm không; chỉ tải giá trị của những key mới hơn
+    var checking = null;
+    function checkRemote() {
+        if (checking) return checking;
+        checking = ensureToken().then(function (ok) {
+            if (!ok) return;
+            return request("GET", "/rest/v1/progress?select=key,updated_at", undefined, { token: session.access_token }).then(function (r) {
+                if (!r.ok) throw r;
+                var remoteKeys = {};
+                r.data.forEach(function (row) { remoteKeys[row.key] = 1; });
+                markMissing(remoteKeys);
+                var keys = r.data.filter(isNewer).map(function (row) { return row.key; });
+                if (!keys.length) { meta.lastPull = Date.now(); meta.error = null; saveMeta(); return; }
+                return request("GET", SELECT + inKeys(keys), undefined, { token: session.access_token }).then(function (r2) {
+                    if (!r2.ok) throw r2;
+                    if (!session) return;
+                    var rows = r2.data.filter(isNewer), diff = [], same = [];
+                    rows.forEach(function (row) { (lsGet(row.key) === row.value ? same : diff).push(row); });
+                    if (same.length) applyRows(same, true);      // giống hệt: chỉ ghi nhận mốc, trang không cần biết
+                    if (diff.length) { stage(diff); offerReload(); }
+                });
+            });
+        }).catch(function (r) { meta.error = errMsg(r && "status" in r ? r : { status: -1, data: { message: String(r) } }); saveMeta(); })
+          .then(function () { checking = null; notify(); });
+        return checking;
     }
     function pull() {
         return ensureToken().then(function (ok) {
@@ -254,41 +336,77 @@
         var dirty = Object.keys(meta.keys).filter(function (k) { return meta.keys[k].d && isTracked(k); });
         if (!dirty.length) return Promise.resolve(true);
         pushing = true;
-        var sentAt = Date.now();
+        var sentAt, merged = {};
+        var auth = function () { return { token: session.access_token }; };
         return ensureToken().then(function (ok) {
             if (!ok) return false;
-            // updated_at do máy chủ đặt (trigger) để không phụ thuộc đồng hồ của từng máy
-            var upserts = [], deletes = [];
-            dirty.forEach(function (k) { var v = lsGet(k); if (v === null) deletes.push(k); else upserts.push({ user_id: session.user.id, key: k, value: v }); });
-            var jobs = [];
-            if (upserts.length) jobs.push(request("POST", "/rest/v1/progress?on_conflict=user_id,key", upserts,
-                { token: session.access_token, prefer: "resolution=merge-duplicates,return=representation" }).then(function (r) {
+            // 1. Máy khác có ghi các key này sau lần cuối máy này biết không?
+            return request("GET", "/rest/v1/progress?select=key,updated_at" + inKeys(dirty), undefined, auth()).then(function (r) {
                 if (!r.ok) throw r;
-                (r.data || []).forEach(function (row) {
-                    var m = meta.keys[row.key] || {};
-                    // Chỉ xóa cờ bẩn nếu không có lần ghi mới hơn trong lúc đang gửi
-                    meta.keys[row.key] = (m.t && m.t > sentAt) ? { rv: row.updated_at, d: 1, t: m.t } : { rv: row.updated_at };
+                var newer = r.data.filter(isNewer).map(function (row) { return row.key; });
+                if (!newer.length) return [];
+                return request("GET", SELECT + inKeys(newer), undefined, auth()).then(function (r2) { if (!r2.ok) throw r2; return r2.data; });
+            }).then(function (conflicts) {
+                sentAt = Date.now();
+                // 2. Có thì gộp rồi đẩy bản gộp. localStorage giữ nguyên (trang đang mở), bản gộp vào hộp chờ.
+                var upserts = [], deletes = [], keep = {};
+                conflicts.forEach(function (row) {
+                    var m = meta.keys[row.key] || {}, local = lsGet(row.key);
+                    if (local === null || m.a) { keep[row.key] = 1; return; }     // bản máy chủ thắng, không đẩy
+                    merged[row.key] = local === row.value ? local : mergeValues(local, row.value, m.t || 0, Date.parse(row.updated_at) || 0, row.key);
                 });
-            }));
-            deletes.forEach(function (k) {
-                jobs.push(request("DELETE", "/rest/v1/progress?key=eq." + encodeURIComponent(k), undefined, { token: session.access_token }).then(function (r) {
+                // updated_at do máy chủ đặt (trigger) để không phụ thuộc đồng hồ của từng máy
+                dirty.forEach(function (k) {
+                    if (keep[k]) return;
+                    var v = k in merged ? merged[k] : lsGet(k);
+                    if (v === null) deletes.push(k); else upserts.push({ user_id: session.user.id, key: k, value: v });
+                });
+                var staged = conflicts.filter(function (row) { return keep[row.key]; });
+                var jobs = [];
+                if (upserts.length) jobs.push(request("POST", "/rest/v1/progress?on_conflict=user_id,key", upserts,
+                    { token: session.access_token, prefer: "resolution=merge-duplicates,return=representation" }).then(function (r) {
                     if (!r.ok) throw r;
-                    delete meta.keys[k];
+                    (r.data || []).forEach(function (row) {
+                        var m = meta.keys[row.key] || {};
+                        var again = m.t && m.t > sentAt;     // có lần ghi mới trong lúc đang gửi -> vẫn bẩn
+                        // Máy này chưa có phần của máy kia thì GIỮ mốc rv cũ, để lần đẩy sau vẫn gộp tiếp
+                        var foreign = row.key in merged && lsGet(row.key) !== row.value;
+                        var n = { rv: foreign ? m.rv : row.updated_at };
+                        if (again) { n.d = 1; n.t = m.t; }
+                        meta.keys[row.key] = n;
+                        if (foreign) staged.push(row);
+                    });
                 }));
-            });
-            return Promise.all(jobs).then(function () {
-                meta.lastPush = Date.now(); meta.error = null; saveMeta(); notify(); return true;
+                deletes.forEach(function (k) {
+                    jobs.push(request("DELETE", "/rest/v1/progress?key=eq." + encodeURIComponent(k), undefined, auth()).then(function (r) {
+                        if (!r.ok) throw r;
+                        delete meta.keys[k];
+                    }));
+                });
+                return Promise.all(jobs).then(function () {
+                    Object.keys(keep).forEach(function (k) { var m = meta.keys[k]; if (m && !(m.t > sentAt)) { delete m.d; delete m.a; } });
+                    meta.lastPush = Date.now(); meta.error = null; saveMeta(); notify();
+                    if (staged.length) { stage(staged); offerReload(); }
+                    return true;
+                });
             });
         }).catch(function (r) {
-            meta.error = errMsg(r); saveMeta(); notify(); return false;
+            meta.error = errMsg(r && "status" in r ? r : { status: -1, data: { message: String(r) } }); saveMeta(); notify(); return false;
         }).then(function (res) { pushing = false; return res; });
     }
 
     // ---------- Đăng ký / đăng nhập / đăng xuất ----------
     function afterLogin() {
+        clearInbox();
         meta = { keys: {} };     // tài khoản mới trên máy này: gộp toàn bộ với dữ liệu trên máy chủ
+        // Đánh dấu bẩn mọi key đang có để applyRows gộp chứ không ghi đè (t = 1: chỗ nào không gộp được thì lấy bản
+        // máy chủ). Dữ liệu trên máy là của tài khoản khác thì không trộn vào: bản máy chủ thắng.
+        var last = lsGet(LAST_UID_KEY);
+        if (!last || last === session.user.id)
+            for (var i = 0; i < store.length; i++) { var k = store.key(i); if (isTracked(k)) meta.keys[k] = { d: 1, t: 1 }; }
+        lsSet(LAST_UID_KEY, session.user.id);
         saveMeta();
-        return pull().then(function () { return push(); }).then(function () {
+        return pull().then(function () { frozen = true; return push(); }).then(function () {   // hộp đăng nhập sẽ tải lại trang ngay sau đó
             notify();
             return { ok: true };
         });
@@ -314,13 +432,13 @@
             var s = session;
             return push().then(function () {
                 if (s) request("POST", "/auth/v1/logout", {}, { token: s.access_token });
-                session = null; saveSession();
+                session = null; saveSession(); clearInbox();
                 meta = { keys: {} }; saveMeta();
                 notify();
             });
         },
         syncNow: function () {
-            return pull().then(function (changed) { return push().then(function () { return changed || []; }); });
+            return pull().then(function (changed) { if (changed && changed.length) frozen = true; return push().then(function () { return changed || []; }); });
         },
         onChange: function (fn) { if (typeof fn === "function") listeners.push(fn); },
         open: function () { openDialog(); },
@@ -330,28 +448,26 @@
 
     // ---------- Khi tải trang ----------
     if (session) {
+        if (session.user && session.user.id && !lsGet(LAST_UID_KEY)) lsSet(LAST_UID_KEY, session.user.id);
+        var box = readInbox();                  // tiến độ mới đã tải ở trang trước: áp dụng trước khi trang khởi tạo
+        if (box) { try { applyRows(box.rows, true, box.at); } catch (e) { console.warn("[sync]", e); } }
+        clearInbox();
         var online = !("onLine" in navigator) || navigator.onLine;
-        if (online && Date.now() - (meta.lastPull || 0) > PULL_ON_LOAD_MIN_GAP) {
-            try { pullSync(); } catch (e) { console.warn("[sync]", e); }
-        }
+        if (online && Date.now() - (meta.lastPull || 0) > PULL_ON_LOAD_MIN_GAP) checkRemote();
     }
     window.addEventListener("load", function () { if (session) setTimeout(push, 1500); });
+    // Quay lại bằng nút Back (trang lấy từ bộ nhớ đệm của trình duyệt): đọc lại mốc đồng bộ các trang khác đã ghi
+    window.addEventListener("pageshow", function (e) {
+        if (!e.persisted) return;
+        session = readJSON(SESSION_KEY, null);
+        meta = readJSON(META_KEY, null) || { keys: {} };
+        if (!meta.keys) meta.keys = {};
+    });
     // Quay lại tab sau một lúc: kiểm tra máy khác có học thêm không
     document.addEventListener("visibilitychange", function () {
         if (!session) return;
         if (document.visibilityState === "hidden") { push(); return; }
-        if (Date.now() - (meta.lastPull || 0) < 60000) return;
-        ensureToken().then(function (ok) {
-            if (!ok) return;
-            request("GET", "/rest/v1/progress?select=key,updated_at", undefined, { token: session.access_token }).then(function (r) {
-                if (!r.ok) return;
-                var newer = (r.data || []).some(function (row) {
-                    var m = meta.keys[row.key];
-                    return isTracked(row.key) && (!m || !m.rv || Date.parse(row.updated_at) > Date.parse(m.rv));
-                });
-                if (newer) showBanner();
-            });
-        });
+        if (Date.now() - (meta.lastPull || 0) >= 60000) checkRemote();
     });
     window.addEventListener("online", function () { if (session) push(); });
 
@@ -433,7 +549,7 @@
             if (a === "sync") {
                 e.target.disabled = true; say("Đang đồng bộ…");
                 api.syncNow().then(function (changed) {
-                    if (api.status().error) { say(api.status().error, "err"); e.target.disabled = false; return; }
+                    if (!changed.length && api.status().error) { say(api.status().error, "err"); e.target.disabled = false; return; }
                     if (changed.length) { say("Đã tải tiến độ mới, đang tải lại trang…", "ok"); setTimeout(function () { location.reload(); }, 600); }
                     else { say("Đã đồng bộ.", "ok"); e.target.disabled = false; }
                 });
@@ -467,7 +583,7 @@
         var b = document.createElement("div");
         b.className = "hs-banner"; b.id = "hs-banner";
         b.innerHTML = '<span>☁️ Có tiến độ mới từ máy khác.</span><button class="hs-btn pri" style="flex:none">Tải lại</button><button class="hs-x" aria-label="Đóng" style="float:none">×</button>';
-        b.querySelector(".pri").onclick = function () { location.reload(); };
+        b.querySelector(".pri").onclick = reloadPage;
         b.querySelector(".hs-x").onclick = function () { b.remove(); };
         document.body.appendChild(b);
     }

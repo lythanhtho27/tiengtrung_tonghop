@@ -8,7 +8,7 @@ Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK*
 
 - Repo: `https://github.com/lythanhtho27/tiengtrung_tonghop.git` (nhánh `main`)
 - **Chỉ có HTML/CSS/JS thuần, không có backend, không có bước build.** Mở trực tiếp file `.html` là chạy (cả qua `file://`). Phần PHP/MariaDB cũ đã bị xóa (vẫn còn trong lịch sử git), đừng thêm lại.
-- **Bản trên mạng:** GitHub Pages (`https://lythanhtho27.github.io/tiengtrung_tonghop/`, tự dựng khi push `main`), giới hạn 1 GB. `_config.yml` loại `tools/`, `pdf/`, `CLAUDE.md` và các bản dữ liệu `.json` khỏi trang, nên **trang không được `fetch` file `.json`**, chỉ dùng bản `.js`.
+- **Bản trên mạng:** GitHub Pages (`https://lythanhtho27.github.io/tiengtrung_tonghop/`, tự dựng khi push `main`), giới hạn 1 GB. `_config.yml` loại `tools/`, `pdf/`, `CLAUDE.md` và các bản dữ liệu `.json` khỏi trang, nên **trang không được `fetch` file `.json`**, chỉ dùng bản `.js`. Trang cài được thành app và chạy offline (xem mục "PWA").
 - Dữ liệu được sinh sẵn thành file `.js` (gán vào `window.*`) để chạy được qua `file://`, vì `fetch` không hoạt động trên `file://`.
 - Tiến độ học lưu trong `localStorage`. Mỗi trang dùng key riêng. Khi người dùng đăng nhập, `shared/sync.js` đồng bộ các key này lên Supabase (xem mục "Tài khoản & đồng bộ"). Đây là dịch vụ ngoài, không phải backend tự dựng.
 
@@ -16,6 +16,7 @@ Bộ trang web học tiếng Trung (giáo trình **Boya** và từ vựng **HSK*
 
 ```
 index.html            Trang chủ: banner "Buổi học hôm nay" + hai lộ trình (Boya / từ vựng HSK) + công cụ
+sw.js, manifest.webmanifest, version.txt   PWA (xem mục "PWA"); version.txt do Jekyll điền thời điểm dựng trang, đừng sửa tay
 hom_nay/              Buổi học hôm nay: ôn mọi thẻ đến hạn (gộp trùng) → bài mới → đọc bài (bước ngữ pháp tắt mặc định)
   hom_nay.html/.css/.js
   game.js/.css, case_data.js, boss/*.webp   Đấu trùm + Hồ sơ vụ án (xem mục "Trò chơi khi ôn")
@@ -47,7 +48,7 @@ luyen_tap/            Luyện tập: sắp xếp câu (Việt→Trung), nghe –
 ngu_phap/             Luyện ngữ pháp HSK 3–5: 184 điểm (giải thích, lỗi người Việt hay mắc, ví dụ) + 2.464 câu luyện 5 dạng, ôn theo lịch từng điểm
   ngu_phap.html/.css/.js, np_data.js (sinh tự động từ tools/ngu_phap_src/np_*.json)
 anh_ngu_3/            Bài luyện tiếng Anh HUTECH (an3*.html), trang độc lập, không liên quan tiếng Trung
-shared/               Tài nguyên dùng chung: theme, progress, sync, mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
+shared/               Tài nguyên dùng chung: theme, progress, sync, pwa (cài app + tải offline), icons/ (biểu tượng app), mywords (sổ Từ của tôi), lookup (tách từ/pinyin/tra từ), lookups (đếm lần tra), active (Học chủ động), dict_vi.js (từ điển, sinh tự động),
                       srs_util.js (fuzzing ngày ôn, nối đọc→SRS, cặp nhầm cá nhân, ngữ pháp Boya, chia tầng + ẩn quyển Boya), boya_tier.js (tầng từ Boya, sinh tự động), vocab_extra.js (đa âm, collocation, trái nghĩa, Hán Việt lệch nghĩa, ly hợp, lượng từ, tần suất, ngữ pháp, chùm từ — sinh tự động), extra_ui.js (`HocExtra`),
                       visual.js (emoji · ảnh · nét viết), emoji_map.js (viết tay), hanzi_parts.js (tách bộ, sinh tự động),
                       vocab_img/*.webp + vocab_img_map.js (ảnh minh họa, sinh bởi tools/fetch_vocab_img.py)
@@ -136,12 +137,16 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
 - **Cách hoạt động:** gọi REST bằng XHR, không dùng thư viện ngoài, chạy được qua `file://`.
   - `localStorage` vẫn là bộ nhớ chính.
   - `sync.js` bọc `Storage.prototype.setItem/removeItem`. Khi ghi một key trong `SYNC_KEYS` (hoặc có tiền tố `hoc_summary_v1:`), key đó được đánh dấu bẩn (`hoc_sync_meta`) và đẩy lên sau 3 giây. Chưa đẩy được thì lần mở trang sau đẩy tiếp.
-  - Khi tải trang mà đã đăng nhập, file **tải về bằng XHR đồng bộ** trước khi trang khởi tạo, nên trang luôn đọc dữ liệu mới nhất. Lần tải trước cách dưới 10 giây thì bỏ qua.
-  - Quay lại tab sau hơn 1 phút: nếu máy khác có tiến độ mới thì hiện banner "Tải lại". Không tự ghi đè, vì trang đang giữ trạng thái trong bộ nhớ.
+  - **Trang không chờ mạng** (12/2026; trước đó dùng XHR đồng bộ, chặn trang): hiện ngay bằng `localStorage`, `checkRemote()` hỏi `updated_at` ở nền rồi chỉ tải giá trị của key mới hơn. Lần kiểm tra trước cách dưới 10 giây thì bỏ qua; quay lại tab sau hơn 1 phút thì kiểm tra lại.
+  - **Không ghi dữ liệu máy chủ vào `localStorage` khi trang đang mở**, vì trang giữ trạng thái trong bộ nhớ và ghi đè cả cục. Dữ liệu mới nằm ở hộp chờ `hoc_sync_inbox` (sessionStorage), lần tải trang kế tiếp được áp dụng trước khi trang khởi tạo. Trong 15 giây đầu mà người học chưa thao tác thì tự tải lại một lần, không thì hiện banner "Tải lại".
+  - **Trước khi đẩy, `push()` so `updated_at`:** máy chủ có bản mới hơn `rv` thì đẩy bản đã gộp, giữ nguyên `rv` cũ (vì trang đang mở vẫn thiếu phần của máy kia) và cho bản gộp vào hộp chờ.
+  - Cờ `a` trong `hoc_sync_meta`: key chỉ do trang tự ghi lúc mở (người học chưa thao tác); khi xung đột thì bản máy chủ thắng, không gộp.
 - **Khi hai máy cùng sửa một key:** dùng `mergeValues()`.
   - Hợp các khóa.
   - Bản ghi con có mốc thời gian (thẻ SRS…) lấy bản mới hơn.
   - Số lấy giá trị lớn hơn, boolean lấy OR, mảng giá trị đơn lấy hợp.
+  - Cài đặt (trường `settings`, key có chữ `settings`) lấy theo bản mới hơn, không OR/hợp.
+  - Đăng nhập trên máy đã học sẵn thì gộp (cài đặt theo bản máy chủ); nếu lần trước máy này dùng tài khoản khác (`hoc_sync_last_uid`) thì bản máy chủ thắng.
 - **Khi thêm key tiến độ mới ở một trang:** thêm key đó vào `SYNC_KEYS`. Không đồng bộ các tùy chọn giao diện vặt.
 - **Phiên đăng nhập** lưu ở `hoc_sync_session` (tự làm mới token). Phần tử có `[data-hoc-account]` tự thành nút tài khoản; trang chủ có nút này trên topbar.
 - **SQL tạo bảng** (chạy một lần trong Supabase → SQL Editor):
@@ -166,6 +171,13 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
     for each row execute function public.progress_touch();
   ```
 - **Supabase → Authentication → Email:** tắt "Confirm email", vì link xác nhận trỏ về `localhost`, không dùng được khi mở trang bằng file.
+
+## PWA (`sw.js`, `shared/pwa.js`)
+
+- `pwa.js` nạp `defer` sau `sync.js` ở mọi trang tiếng Trung (trừ `sach_boya`): gắn manifest, đăng ký `sw.js`, vẽ khối "Ứng dụng & học offline" ở trang chủ (`#pwa-box`: cài app, tải sẵn bài đọc / ảnh / audio từng quyển; `PACKS`, danh sách file đọc từ dữ liệu của trang). **Chỉ chạy qua https**; `file://` và `localhost` không lưu gì nên sửa mã luôn thấy ngay (thử ở localhost: `localStorage.hoc_pwa_dev = "1"`).
+- **Không có danh sách file phải bảo trì:** `sw.js` đọc các trang trong `PAGES` để biết js/css cần lưu; file nạp lười hay dùng thì nằm ở `EXTRA`. Thêm trang mới thì thêm vào `PAGES`.
+- **Cập nhật:** mỗi lần push, `version.txt` đổi → `sw.js` tải lại mọi html/js/css đã lưu sang bộ nhớ mới, đủ hết mới chuyển và báo "Đã tải bản mới". Vì vậy sau khi push, lần mở đầu tiên có thể vẫn là bản cũ trong chốc lát.
+- Bộ nhớ (Cache Storage, tiền tố `htt-`): `core-<phiên bản>`, `img` (lưu khi xem), `audio` (chỉ khi bấm tải; `fromAudio` tự cắt đoạn cho yêu cầu Range), `font` (Google Fonts, jsDelivr). Supabase không đi qua bộ nhớ này.
 
 ## Trang chủ (`index.html`): hai lộ trình độc lập
 
@@ -493,4 +505,4 @@ Khi sửa logic SRS ở một trang, cân nhắc sửa đồng bộ ở các tra
 - Viết UI, comment và commit message bằng tiếng Việt. Commit message ngắn gọn, mô tả thay đổi (xem `git log`).
 - Giữ phong cách: JS thuần trong IIFE, không thêm framework hay bước build. Font dùng Google Fonts (`Noto Serif SC` cho chữ Hán, `Work Sans` cho chữ Latin).
 - Mỗi trang dùng **key localStorage riêng** cho tiến độ.
-- Khi thêm trang mới: tạo thư mục riêng, thêm banner vào `index.html`, cập nhật mục "Cấu trúc thư mục" ở trên.
+- Khi thêm trang mới: tạo thư mục riêng, thêm banner vào `index.html`, nạp `shared/pwa.js` và thêm vào `PAGES` của `sw.js`, cập nhật mục "Cấu trúc thư mục" ở trên.
