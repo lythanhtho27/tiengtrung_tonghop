@@ -17,6 +17,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "一共": {
+    "file": "v_4e00_5171_af2bbb62.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yīgòng",
+    "vi": "tổng cộng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "一再": {
     "file": "v_4e00_518d_f60b52cb.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -53,6 +62,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "一样": {
+    "file": "v_4e00_6837_2e8626c4.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yīyàng",
+    "vi": "giống nhau",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "一流": {
     "file": "v_4e00_6d41_0ed08ecd.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -80,6 +98,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "一起": {
+    "file": "v_4e00_8d77_3efffd5f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yìqǐ",
+    "vi": "cùng nhau",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "一辈子": {
     "file": "v_4e00_8f88_5b50_dbabc4ef.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -87,6 +114,15 @@
     "py": "yí bèi zi",
     "vi": "một đời người",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "一边": {
+    "file": "v_4e00_8fb9_d6967327.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yībiān",
+    "vi": "vừa ... vừa ...",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "万一": {
@@ -129,6 +165,15 @@
     "py": "shàngrèn",
     "vi": "Nhậm chức",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "上午": {
+    "file": "v_4e0a_5348_f8fbeae1.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shàngwǔ",
+    "vi": "buổi sáng",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "上当": {
@@ -191,6 +236,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "下午": {
+    "file": "v_4e0b_5348_e2eb289c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiàwǔ",
+    "vi": "buổi chiều",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "下属": {
     "file": "v_4e0b_5c5e_54d471d7.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -249,6 +303,15 @@
     "vi": "mưa",
     "src": "HSK 1"
   },
+  "不": {
+    "file": "v_4e0d_9eba1ab6.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bù",
+    "vi": "không",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "不像话": {
     "file": "v_4e0d_50cf_8bdd_f9ac12fe.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -292,6 +355,15 @@
     "py": "bú ān",
     "vi": "bất an",
     "src": "HSK 5"
+  },
+  "不客气": {
+    "file": "v_4e0d_5ba2_6c14_be672ad5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bú kèqì",
+    "vi": "không có gì (đáp lại lời cảm ơn)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "不屑一顾": {
     "file": "v_4e0d_5c51_4e00_987e_0a56479a.webp",
@@ -587,6 +659,15 @@
     "vi": "TÙNG LÂM (rừng rậm)",
     "src": "Boya gc1"
   },
+  "东": {
+    "file": "v_4e1c_d9ca5d6e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dōng",
+    "vi": "đông (hướng đông)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "东张西望": {
     "file": "v_4e1c_5f20_897f_671b_aa2ca33e.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -594,6 +675,15 @@
     "py": "dōng zhāng xī wàng",
     "vi": "nhìn đông nhìn tây",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "东西": {
+    "file": "v_4e1c_897f_a026c722.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dōngxī",
+    "vi": "đồ vật, thứ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "东道主": {
@@ -647,6 +737,15 @@
     "py": "diū rén",
     "vi": "mất mặt",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "两": {
+    "file": "v_4e24_0bff8e5c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "liǎng",
+    "vi": "hai (khi đếm số lượng)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "严厉": {
@@ -834,6 +933,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "中间": {
+    "file": "v_4e2d_95f4_5cb0f002.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhōngjiān",
+    "vi": "ở giữa",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "丰富": {
     "file": "v_4e30_5bcc_cb597779.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -902,6 +1010,15 @@
     "py": "wán",
     "vi": "Viên, hoàn",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "为什么": {
+    "file": "v_4e3a_4ec0_4e48_cf9e9911.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wèishénme",
+    "vi": "tại sao",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "为难": {
@@ -1079,6 +1196,15 @@
     "py": "jǔ zú qīng zhòng",
     "vi": "có vai trò quan trọng",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "久": {
+    "file": "v_4e45_1a2c7266.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiǔ",
+    "vi": "lâu",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "义务": {
@@ -1306,6 +1432,15 @@
     "py": "shūmiàn",
     "vi": "Văn bản",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "买": {
+    "file": "v_4e70_8be34d50.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "mǎi",
+    "vi": "mua",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "买卖": {
@@ -1928,6 +2063,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "什么": {
+    "file": "v_4ec0_4e48_736ccbe5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shénme",
+    "vi": "cái gì",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "仁慈": {
     "file": "v_4ec1_6148_cb424142.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -1935,6 +2079,24 @@
     "py": "réncí",
     "vi": "Nhân từ, nhân hậu",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "今天": {
+    "file": "v_4eca_5929_800dfdd9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jīntiān",
+    "vi": "hôm nay",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "介绍": {
+    "file": "v_4ecb_7ecd_61a3ec66.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jièshào",
+    "vi": "giới thiệu",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "仍然": {
@@ -2007,6 +2169,15 @@
     "py": "cāngkù",
     "vi": "kho",
     "src": "Boya tc2"
+  },
+  "他": {
+    "file": "v_4ed6_5fe86c60.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tā",
+    "vi": "anh ấy, ông ấy",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "付款": {
     "file": "v_4ed8_6b3e_474cd02d.webp",
@@ -2110,6 +2281,15 @@
     "py": "yíshì",
     "vi": "Nghi thức",
     "src": "HSK 6"
+  },
+  "件": {
+    "file": "v_4ef6_f7edf5ac.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiàn",
+    "vi": "cái (dùng cho sự việc, quần áo)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "价值": {
     "file": "v_4ef7_503c_021ac975.webp",
@@ -2312,6 +2492,15 @@
     "py": "huǒ bàn",
     "vi": "bạn đồng hành",
     "src": "HSK 5"
+  },
+  "会": {
+    "file": "v_4f1a_647477bb.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "huì",
+    "vi": "sẽ, biết (kỹ năng)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "会晤": {
     "file": "v_4f1a_6664_c5085e53.webp",
@@ -2552,6 +2741,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "位": {
+    "file": "v_4f4d_cf10dcb8.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wèi",
+    "vi": "vị, ngài",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "位于": {
     "file": "v_4f4d_4e8e_87029649.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -2612,6 +2810,15 @@
     "py": "tǐxì",
     "vi": "Hệ thống",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "体育": {
+    "file": "v_4f53_80b2_b0dc2f50.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tǐyù",
+    "vi": "thể dục, thể thao",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "体谅": {
@@ -2775,6 +2982,15 @@
     "py": "zuò zhě",
     "vi": "tác giả",
     "src": "HSK 4"
+  },
+  "你": {
+    "file": "v_4f60_df1fd910.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nǐ",
+    "vi": "bạn",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "佩服": {
     "file": "v_4f69_670d_4c131da9.webp",
@@ -2941,6 +3157,15 @@
     "py": "biàn lì",
     "vi": "tiện lợi",
     "src": "HSK 6"
+  },
+  "便宜": {
+    "file": "v_4fbf_5b9c_86194bae.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "piányí",
+    "vi": "rẻ",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "便条": {
     "file": "v_4fbf_6761_40a00f50.webp",
@@ -3481,6 +3706,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "做": {
+    "file": "v_505a_7105106a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zuò",
+    "vi": "làm",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "做东": {
     "file": "v_505a_4e1c_042f93e7.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -3533,6 +3767,15 @@
     "py": "jiàn quán",
     "vi": "kiện toàn, hoàn thiện",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "健康": {
+    "file": "v_5065_5eb7_fbc026c9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiànkāng",
+    "vi": "khỏe mạnh",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "健美": {
@@ -3644,6 +3887,15 @@
     "vi": "ngốc nghếch",
     "src": "HSK 5"
   },
+  "像": {
+    "file": "v_50cf_2774eb21.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiàng",
+    "vi": "giống",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "僵硬": {
     "file": "v_50f5_786c_0d69f0dc.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -3676,6 +3928,15 @@
     "py": "yǔn xǔ",
     "vi": "cho phép",
     "src": "AI HSK 4",
+    "ai": true
+  },
+  "元": {
+    "file": "v_5143_c16655df.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yuán",
+    "vi": "Đồng (đơn vị tiền tệ)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "元宵节": {
@@ -4098,6 +4359,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "公斤": {
+    "file": "v_516c_65a4_cb8c7f5d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gōngjīn",
+    "vi": "kilogram (kg)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "公正": {
     "file": "v_516c_6b63_ef2a10a8.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -4195,6 +4465,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "关": {
+    "file": "v_5173_d58a55bc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guān",
+    "vi": "đóng, tắt",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "关公": {
     "file": "v_5173_516c_5f4629eb.webp",
     "title": "关羽",
@@ -4202,6 +4481,15 @@
     "py": "Guāngōng",
     "vi": "Quan Công (Quan Vũ, một vị anh hùng trọng nghĩa khí thời Trung Quốc cổ đại, sau này được thần thánh hóa)",
     "src": "Boya tc3"
+  },
+  "关心": {
+    "file": "v_5173_5fc3_5fae3455.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guānxīn",
+    "vi": "quan tâm",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "关照": {
     "file": "v_5173_7167_8aed447f.webp",
@@ -4254,6 +4542,15 @@
     "py": "xìngzhì bóbó",
     "vi": "Hăng hái, say mê",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "兴趣": {
+    "file": "v_5174_8da3_12081dbd.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xìngqù",
+    "vi": "hứng thú",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "兴隆": {
@@ -4574,6 +4871,15 @@
     "vi": "xung đột, va chạm",
     "src": "HSK 6"
   },
+  "决定": {
+    "file": "v_51b3_5b9a_243dc73e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "juédìng",
+    "vi": "quyết định",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "决心": {
     "file": "v_51b3_5fc3_2aa038d7.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -4652,6 +4958,15 @@
     "py": "qīliáng",
     "vi": "Thê lương, buồn bã",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "准备": {
+    "file": "v_51c6_5907_424a2ad8.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhǔnbèi",
+    "vi": "chuẩn bị",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "准时": {
@@ -4767,6 +5082,15 @@
     "py": "āo tū",
     "vi": "lồi lõm",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "出": {
+    "file": "v_51fa_58f02106.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "chū",
+    "vi": "ra ngoài",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "出卖": {
@@ -5082,6 +5406,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "分钟": {
+    "file": "v_5206_949f_3a17b735.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fēnzhōng",
+    "vi": "phút",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "切": {
     "file": "v_5207_0229764a.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -5300,6 +5633,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "别": {
+    "file": "v_522b_994f48ba.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bié",
+    "vi": "đừng, khác biệt",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "别墅": {
     "file": "v_522b_5885_9a5760d9.webp",
     "title": "别墅",
@@ -5324,6 +5666,15 @@
     "py": "bié zhì",
     "vi": "độc đáo",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "到": {
+    "file": "v_5230_d716f1e8.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dào",
+    "vi": "đến",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "到达": {
@@ -5503,6 +5854,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "前面": {
+    "file": "v_524d_9762_0c3ea1e0.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qiánmiàn",
+    "vi": "phía trước",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "前额": {
     "file": "v_524d_989d_876c0282.webp",
     "title": "前额",
@@ -5658,6 +6018,15 @@
     "py": "bàngōngshì",
     "vi": "văn phòng",
     "src": "HSK 3"
+  },
+  "办法": {
+    "file": "v_529e_6cd5_e131ab6c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bànfǎ",
+    "vi": "biện pháp",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "办理": {
     "file": "v_529e_7406_d4f0939a.webp",
@@ -5876,6 +6245,15 @@
     "py": "zhùlǐ",
     "vi": "Trợ lý",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "努力": {
+    "file": "v_52aa_529b_72065f8e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nǔlì",
+    "vi": "nỗ lực, chăm chỉ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "劲头": {
@@ -6129,6 +6507,15 @@
     "vi": "Bắc Kinh",
     "src": "HSK 1"
   },
+  "北方": {
+    "file": "v_5317_65b9_06a358a3.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "běifāng",
+    "vi": "miền Bắc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "北极": {
     "file": "v_5317_6781_e41f4044.webp",
     "title": "北极点",
@@ -6254,6 +6641,15 @@
     "py": "shēnghuá",
     "vi": "THĂNG HOA (thăng hoa)",
     "src": "Boya gc1"
+  },
+  "半": {
+    "file": "v_534a_2475dea6.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bàn",
+    "vi": "một nửa",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "半夜": {
     "file": "v_534a_591c_13c587d8.webp",
@@ -6400,6 +6796,15 @@
     "py": "dān diào",
     "vi": "đơn điệu",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "卖": {
+    "file": "v_5356_821d5fce.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "mài",
+    "vi": "bán",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "博士": {
@@ -6786,6 +7191,15 @@
     "vi": "nhà bếp",
     "src": "HSK 3"
   },
+  "去": {
+    "file": "v_53bb_dfb9366c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qù",
+    "vi": "đi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "去世": {
     "file": "v_53bb_4e16_14bc3639.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -6811,6 +7225,15 @@
     "py": "cān yù",
     "vi": "tham gia",
     "src": "HSK 5"
+  },
+  "参加": {
+    "file": "v_53c2_52a0_fe0d7a79.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "cānjiā",
+    "vi": "tham gia",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "参照": {
     "file": "v_53c2_7167_d9f6c4cf.webp",
@@ -6908,6 +7331,15 @@
     "py": "yǒu yì",
     "vi": "hữu nghị",
     "src": "HSK 4"
+  },
+  "双": {
+    "file": "v_53cc_ff8f4688.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shuāng",
+    "vi": "đôi",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "双方": {
     "file": "v_53cc_65b9_f593770b.webp",
@@ -7174,6 +7606,15 @@
     "vi": "sốt",
     "src": "HSK 3"
   },
+  "发现": {
+    "file": "v_53d1_73b0_fc4d75f6.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fāxiàn",
+    "vi": "phát hiện",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "发生": {
     "file": "v_53d1_751f_d2de53e3.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -7242,6 +7683,15 @@
     "py": "fā dá",
     "vi": "phát đạt, phát triển",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "叔叔": {
+    "file": "v_53d4_53d4_b25d7865.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shūshu",
+    "vi": "chú",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "取": {
@@ -7484,6 +7934,15 @@
     "src": "AI HSK 4",
     "ai": true
   },
+  "叫": {
+    "file": "v_53eb_27ead3ff.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiào",
+    "vi": "gọi, tên gọi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "召开": {
     "file": "v_53ec_5f00_88f6f118.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -7536,6 +7995,15 @@
     "py": "kě xī",
     "vi": "đáng tiếc",
     "src": "AI HSK 4",
+    "ai": true
+  },
+  "可爱": {
+    "file": "v_53ef_7231_c8ea8eb5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kě'ài",
+    "vi": "đáng yêu",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "可笑": {
@@ -7885,6 +8353,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "名字": {
+    "file": "v_540d_5b57_689fad20.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "míngzi",
+    "vi": "tên",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "名次": {
     "file": "v_540d_6b21_02bd8fd5.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -7989,6 +8466,15 @@
     "py": "tǔ/tù",
     "vi": "nhổ, nôn",
     "src": "HSK 5"
+  },
+  "向": {
+    "file": "v_5411_a510ac9d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiàng",
+    "vi": "hướng về, đối với",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "向导": {
     "file": "v_5411_5bfc_5acec913.webp",
@@ -8237,6 +8723,15 @@
     "py": "gào bié",
     "vi": "từ biệt",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "告诉": {
+    "file": "v_544a_8bc9_79b197ab.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gàosù",
+    "vi": "nói cho, thông báo",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "告诫": {
@@ -8687,6 +9182,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "哪里": {
+    "file": "v_54ea_91cc_f5189dc5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nǎlǐ (nǎr)",
+    "vi": "đâu, chỗ nào",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "哭": {
     "file": "v_54ed_03464325.webp",
     "title": "哭",
@@ -8915,6 +9419,15 @@
     "py": "luōsuo",
     "vi": "Lắm lời, lằng nhằng",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "喂": {
+    "file": "v_5582_367c9508.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wèi",
+    "vi": "alo",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "善于": {
@@ -9307,6 +9820,15 @@
     "vi": "quốc vụ viện",
     "src": "HSK 6"
   },
+  "国家": {
+    "file": "v_56fd_5bb6_ee3f5585.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guójiā",
+    "vi": "quốc gia",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "国庆节": {
     "file": "v_56fd_5e86_8282_6d3f1938.webp",
     "title": "National Day of the People's Republic of China (Q1145566)",
@@ -9669,6 +10191,15 @@
     "py": "kēng",
     "vi": "hố, hố sâu",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "块": {
+    "file": "v_5757_7084eb1b.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kuài",
+    "vi": "miếng, đồng (tiền)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "坚决": {
@@ -10309,6 +10840,15 @@
     "vi": "Hoàng hôn",
     "src": "HSK 6"
   },
+  "外": {
+    "file": "v_5916_0e0e0111.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wài",
+    "vi": "ngoài",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "外交": {
     "file": "v_5916_4ea4_f9ec0be9.webp",
     "title": "外交",
@@ -10369,6 +10909,24 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "多": {
+    "file": "v_591a_7b1568e6.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "duō",
+    "vi": "nhiều",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "多么": {
+    "file": "v_591a_4e48_f5fc15b5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "duōme",
+    "vi": "bao nhiêu, biết bao",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "多亏": {
     "file": "v_591a_4e8f_ed66b474.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -10396,6 +10954,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "多少": {
+    "file": "v_591a_5c11_22266fe1.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "duōshǎo",
+    "vi": "bao nhiêu",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "够": {
     "file": "v_591f_1901fd70.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -10403,6 +10970,15 @@
     "py": "gòu",
     "vi": "đủ",
     "src": "AI HSK 4",
+    "ai": true
+  },
+  "大": {
+    "file": "v_5927_ab18e30c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dà",
+    "vi": "lớn, to",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "大伙儿": {
@@ -10455,6 +11031,15 @@
     "py": "dài fū",
     "vi": "bác sĩ, đại phu",
     "src": "HSK 4"
+  },
+  "大家": {
+    "file": "v_5927_5bb6_f40c1277.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dàjiā",
+    "vi": "mọi người",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "大意": {
     "file": "v_5927_610f_235e2d19.webp",
@@ -10633,6 +11218,15 @@
     "vi": "bầu trời",
     "src": "HSK 5"
   },
+  "太": {
+    "file": "v_592a_2b2daab2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tài",
+    "vi": "quá",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "太太": {
     "file": "v_592a_592a_49e30567.webp",
     "title": "妻子 (Wife)",
@@ -10756,6 +11350,15 @@
     "vi": "Mất tích",
     "src": "HSK 6"
   },
+  "头发": {
+    "file": "v_5934_53d1_d75cf770.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tóufa",
+    "vi": "tóc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "夸": {
     "file": "v_5938_c75ada78.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -10799,6 +11402,15 @@
     "py": "qímiào",
     "vi": "Kỳ diệu",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "奇怪": {
+    "file": "v_5947_602a_ee59918b.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qíguài",
+    "vi": "kỳ lạ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "奇迹": {
@@ -10946,6 +11558,15 @@
     "py": "núlì",
     "vi": "Nô lệ",
     "src": "HSK 6"
+  },
+  "她": {
+    "file": "v_5979_92f3ca76.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tā",
+    "vi": "cô ấy, bà ấy",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "好像": {
     "file": "v_597d_50cf_d169d980.webp",
@@ -11367,6 +11988,24 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "字": {
+    "file": "v_5b57_a95dbb0e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zì",
+    "vi": "chữ",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "字典": {
+    "file": "v_5b57_5178_ad552573.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zìdiǎn",
+    "vi": "từ điển",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "字幕": {
     "file": "v_5b57_5e55_a8c3cc44.webp",
     "title": "Subtitles (Q204028)",
@@ -11451,6 +12090,15 @@
     "py": "jì jūn",
     "vi": "hạng ba, giải ba",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "季节": {
+    "file": "v_5b63_8282_9f57202e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jìjié",
+    "vi": "mùa",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "孤独": {
@@ -11587,6 +12235,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "它": {
+    "file": "v_5b83_3c1400fb.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tā",
+    "vi": "nó (cho vật, động vật)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "宇宙": {
     "file": "v_5b87_5b99_348838ac.webp",
     "title": "宇宙",
@@ -11656,6 +12313,15 @@
     "py": "Sòng(cháo)",
     "vi": "Nhà Tống",
     "src": "Boya tc2"
+  },
+  "完": {
+    "file": "v_5b8c_68b6c810.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wán",
+    "vi": "xong, hoàn thành",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "完善": {
     "file": "v_5b8c_5584_9954ee67.webp",
@@ -12275,6 +12941,15 @@
     "vi": "Ngụ ngôn",
     "src": "HSK 6"
   },
+  "对不起": {
+    "file": "v_5bf9_4e0d_8d77_cd51c8c9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "duìbùqǐ",
+    "vi": "xin lỗi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "对付": {
     "file": "v_5bf9_4ed8_c6895f5d.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -12553,6 +13228,15 @@
     "vi": "tôn trọng",
     "src": "HSK 4"
   },
+  "小": {
+    "file": "v_5c0f_391b8fa9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiǎo",
+    "vi": "nhỏ",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "小伙子": {
     "file": "v_5c0f_4f19_5b50_4089a2bb.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -12586,6 +13270,24 @@
     "vi": "đồ ăn vặt",
     "src": "HSK 4"
   },
+  "小姐": {
+    "file": "v_5c0f_59d0_832c2de2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiǎojiě",
+    "vi": "cô (trong cách gọi)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "小心": {
+    "file": "v_5c0f_5fc3_1f5e5856.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiǎoxīn",
+    "vi": "cẩn thận",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "小心翼翼": {
     "file": "v_5c0f_5fc3_7ffc_7ffc_db46b3c9.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -12593,6 +13295,15 @@
     "py": "xiǎoxīn yìyì",
     "vi": "Cẩn thận từng chút",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "小时": {
+    "file": "v_5c0f_65f6_2de0d491.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiǎoshí",
+    "vi": "tiếng đồng hồ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "小朋友": {
@@ -12627,6 +13338,15 @@
     "py": "xiǎo mài",
     "vi": "lúa mạch",
     "src": "HSK 5"
+  },
+  "少": {
+    "file": "v_5c11_bd2282db.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shǎo",
+    "vi": "ít",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "尖端": {
     "file": "v_5c16_7aef_2d756ac3.webp",
@@ -12758,6 +13478,15 @@
     "py": "pìgu",
     "vi": "Mông, đít",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "层": {
+    "file": "v_5c42_37252d3a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "céng",
+    "vi": "tầng",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "层出不穷": {
@@ -12942,6 +13671,15 @@
     "py": "Shānxī",
     "vi": "Sơn Tây",
     "src": "Boya tc1"
+  },
+  "岁": {
+    "file": "v_5c81_2854fa1c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "suì",
+    "vi": "tuổi",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "岁月": {
     "file": "v_5c81_6708_2bf440b0.webp",
@@ -13289,6 +14027,15 @@
     "vi": "LIÊM (rèm, màn)",
     "src": "Boya gc1"
   },
+  "带": {
+    "file": "v_5e26_66e2b6ac.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dài",
+    "vi": "mang theo, dẫn theo",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "带领": {
     "file": "v_5e26_9886_cd580860.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -13296,6 +14043,15 @@
     "py": "dài lǐng",
     "vi": "dẫn dắt, lãnh đạo",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "帮忙": {
+    "file": "v_5e2e_5fd9_e21730cb.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bāngmáng",
+    "vi": "giúp đỡ (động từ li hợp)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "常年": {
@@ -13349,6 +14105,15 @@
     "py": "gān",
     "vi": "khô",
     "src": "AI HSK 4",
+    "ai": true
+  },
+  "干净": {
+    "file": "v_5e72_51c0_a00d04d2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gānjìng",
+    "vi": "sạch sẽ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "干劲": {
@@ -13534,6 +14299,15 @@
     "py": "nián jì",
     "vi": "tuổi tác",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "年轻": {
+    "file": "v_5e74_8f7b_0e2120d4.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "niánqīng",
+    "vi": "trẻ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "年龄": {
@@ -13972,6 +14746,15 @@
     "vi": "dựng xây, xây dựng",
     "src": "HSK 5"
   },
+  "开": {
+    "file": "v_5f00_84932056.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kāi",
+    "vi": "mở, khởi động",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "开发": {
     "file": "v_5f00_53d1_3ff3c3e2.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -13979,6 +14762,15 @@
     "py": "kāi fā",
     "vi": "phát triển (hệ thống, ngành nghề, kĩ thuật, sản phẩm)",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "开始": {
+    "file": "v_5f00_59cb_a3e3b883.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kāishǐ",
+    "vi": "bắt đầu",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "开幕式": {
@@ -14163,6 +14955,15 @@
     "py": "dìdì",
     "vi": "em trai",
     "src": "HSK 2"
+  },
+  "张": {
+    "file": "v_5f20_6499fc74.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhāng",
+    "vi": "tờ, bức (dùng cho vật phẳng, giấy, tranh, bàn)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "弥漫": {
     "file": "v_5f25_6f2b_fc8e73f8.webp",
@@ -14835,6 +15636,24 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "忘记": {
+    "file": "v_5fd8_8bb0_459b2580.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wàngjì",
+    "vi": "quên",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "忙": {
+    "file": "v_5fd9_1c0a089e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "máng",
+    "vi": "bận",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "忙碌": {
     "file": "v_5fd9_788c_0f187d38.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -14877,6 +15696,15 @@
     "py": "yōuyù",
     "vi": "Buồn rầu",
     "src": "HSK 6"
+  },
+  "快": {
+    "file": "v_5feb_8fcedbfd.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kuài",
+    "vi": "nhanh",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "快活": {
     "file": "v_5feb_6d3b_4605d0c2.webp",
@@ -15070,6 +15898,15 @@
     "py": "jí zào",
     "vi": "nóng nảy, vội vàng",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "性别": {
+    "file": "v_6027_522b_787b5677.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xìng bié",
+    "vi": "giới tính",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "性命": {
@@ -15420,6 +16257,15 @@
     "py": "huàn zhě",
     "vi": "bệnh nhân",
     "src": "HSK 6"
+  },
+  "您": {
+    "file": "v_60a8_6e2d1fbf.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nín",
+    "vi": "bạn (dùng lịch sự)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "悬崖峭壁": {
     "file": "v_60ac_5d16_5ced_58c1_af0acd24.webp",
@@ -15819,6 +16665,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "慢": {
+    "file": "v_6162_e0b665f2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "màn",
+    "vi": "chậm",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "慢性": {
     "file": "v_6162_6027_db37d543.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -15852,6 +16707,15 @@
     "py": "biē",
     "vi": "nén, nhịn",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "懂": {
+    "file": "v_61c2_d5ceb848.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dǒng",
+    "vi": "hiểu",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "懊悔": {
@@ -16019,6 +16883,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "成绩": {
+    "file": "v_6210_7ee9_38c1268c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "chéngjì",
+    "vi": "thành tích",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "成语": {
     "file": "v_6210_8bed_aa251990.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -16035,6 +16908,24 @@
     "py": "chéng zhǎng",
     "vi": "trưởng thành",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "我": {
+    "file": "v_6211_16815254.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wǒ",
+    "vi": "tôi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "我们": {
+    "file": "v_6211_4eec_ab4a85fc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "wǒmen",
+    "vi": "chúng tôi",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "戒": {
@@ -16062,6 +16953,15 @@
     "py": "jiè zhǐ",
     "vi": "nhẫn",
     "src": "HSK 5"
+  },
+  "或者": {
+    "file": "v_6216_8005_072ca6da.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "huòzhě",
+    "vi": "hoặc là",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "或许": {
     "file": "v_6216_8bb8_8732c258.webp",
@@ -16452,6 +17352,15 @@
     "py": "dǎ liè",
     "vi": "săn bắn",
     "src": "HSK 6"
+  },
+  "打算": {
+    "file": "v_6253_7b97_19682b44.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dǎsuàn",
+    "vi": "dự định",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "打篮球": {
     "file": "v_6253_7bee_7403_1453844b.webp",
@@ -17495,6 +18404,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "拿": {
+    "file": "v_62ff_c7f7acf5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "ná",
+    "vi": "cầm, lấy",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "拿手": {
     "file": "v_62ff_624b_fa9adf84.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -18086,6 +19004,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "接": {
+    "file": "v_63a5_60efc071.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiē",
+    "vi": "nhận, tiếp",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "接受": {
     "file": "v_63a5_53d7_c8f94003.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -18503,6 +19430,15 @@
     "py": "gǎo",
     "vi": "làm",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "搬": {
+    "file": "v_642c_8d65adc4.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bān",
+    "vi": "chuyển, dời",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "搭": {
@@ -19071,6 +20007,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "放": {
+    "file": "v_653e_cedaabc9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fàng",
+    "vi": "đặt, để",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "放大": {
     "file": "v_653e_5927_4f9b192c.webp",
     "title": "放大",
@@ -19095,6 +20040,15 @@
     "py": "fàng qì",
     "vi": "vứt bỏ, từ bỏ",
     "src": "AI HSK 4",
+    "ai": true
+  },
+  "放心": {
+    "file": "v_653e_5fc3_a62c8861.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fàngxīn",
+    "vi": "yên tâm",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "放手": {
@@ -19138,6 +20092,15 @@
     "py": "gù xiāng",
     "vi": "cố hương, quê hương",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "故事": {
+    "file": "v_6545_4e8b_a014c4d5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gùshì",
+    "vi": "câu chuyện",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "故宫": {
@@ -19260,6 +20223,15 @@
     "py": "jiù jì",
     "vi": "cứu trợ",
     "src": "HSK 6"
+  },
+  "教": {
+    "file": "v_6559_d3db75fc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiāo",
+    "vi": "dạy",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "教会": {
     "file": "v_6559_4f1a_13213394.webp",
@@ -19755,6 +20727,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "新鲜": {
+    "file": "v_65b0_9c9c_0ec6e913.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xīnxiān",
+    "vi": "tươi mới",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "方": {
     "file": "v_65b9_c26236c2.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -19771,6 +20752,15 @@
     "py": "fāng wèi",
     "vi": "phương vị, vị trí",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "方便": {
+    "file": "v_65b9_4fbf_e6af86c7.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fāngbiàn",
+    "vi": "thuận tiện",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "方式": {
@@ -19816,6 +20806,15 @@
     "py": "shīzhǎn",
     "vi": "Phát huy, thực hiện",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "旁边": {
+    "file": "v_65c1_8fb9_0a50d8e5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "pángbiān",
+    "vi": "bên cạnh",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "旅游": {
@@ -20000,6 +20999,15 @@
     "vi": "Vô Tích",
     "src": "Boya tc1"
   },
+  "日": {
+    "file": "v_65e5_3edddd85.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "rì",
+    "vi": "ngày",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "日历": {
     "file": "v_65e5_5386_f8c3feb4.webp",
     "title": "曆 (用品)",
@@ -20041,6 +21049,24 @@
     "py": "rì jì",
     "vi": "nhật kí",
     "src": "HSK 4"
+  },
+  "旧": {
+    "file": "v_65e7_fdfeb111.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiù",
+    "vi": "cũ",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
+  "早上": {
+    "file": "v_65e9_4e0a_c8c0ba48.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zǎoshàng",
+    "vi": "buổi sáng",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "时事": {
     "file": "v_65f6_4e8b_9d5875b1.webp",
@@ -20527,6 +21553,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "最": {
+    "file": "v_6700_084fa77f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zuì",
+    "vi": "nhất (so sánh nhất)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "最初": {
     "file": "v_6700_521d_a11ba3c2.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -20534,6 +21569,15 @@
     "py": "zuì chū",
     "vi": "ban đầu",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "月": {
+    "file": "v_6708_e42b99d5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yuè",
+    "vi": "tháng, mặt trăng",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "月亮": {
@@ -20551,6 +21595,15 @@
     "py": "yǒu lì",
     "vi": "có lợi",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "有名": {
+    "file": "v_6709_540d_5b30eb2c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yǒumíng",
+    "vi": "nổi tiếng",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "有条不紊": {
@@ -20698,6 +21751,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "本": {
+    "file": "v_672c_a4fb8425.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "běn",
+    "vi": "cuốn (dùng cho sách)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "本事": {
     "file": "v_672c_4e8b_e644c2ea.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -20768,6 +21830,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "机会": {
+    "file": "v_673a_4f1a_31c91e1f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jīhuì",
+    "vi": "cơ hội",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "机动": {
     "file": "v_673a_52a8_a1388a8e.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -20784,6 +21855,15 @@
     "py": "jī qì",
     "vi": "máy móc",
     "src": "HSK 5"
+  },
+  "机场": {
+    "file": "v_673a_573a_9fb66e93.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jīchǎng",
+    "vi": "sân bay",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "机密": {
     "file": "v_673a_5bc6_b170d227.webp",
@@ -20966,6 +22046,15 @@
     "vi": "đòn bẩy",
     "src": "HSK 6"
   },
+  "条": {
+    "file": "v_6761_cc1bacb5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tiáo",
+    "vi": "sợi, cái",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "条件": {
     "file": "v_6761_4ef6_69fbb2e5.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -20991,6 +22080,15 @@
     "py": "tiáoyuē",
     "vi": "Hiệp ước",
     "src": "HSK 6"
+  },
+  "来": {
+    "file": "v_6765_f7b0a3bd.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "lái",
+    "vi": "đến",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "来不及": {
     "file": "v_6765_4e0d_53ca_a47640d3.webp",
@@ -21734,6 +22832,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "楼": {
+    "file": "v_697c_302a1f43.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "lóu",
+    "vi": "tòa nhà",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "楼梯": {
     "file": "v_697c_68af_95a6af54.webp",
     "title": "楼梯",
@@ -21890,6 +22997,15 @@
     "vi": "vui vẻ, hoan lạc",
     "src": "HSK 6"
   },
+  "欢迎": {
+    "file": "v_6b22_8fce_47781b8a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "huānyíng",
+    "vi": "hoan nghênh, chào mừng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "欣慰": {
     "file": "v_6b23_6170_8f126b9f.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -22003,6 +23119,15 @@
     "py": "zhèngyì",
     "vi": "Chính nghĩa",
     "src": "HSK 6"
+  },
+  "正在": {
+    "file": "v_6b63_5728_e7c3012c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhèngzài",
+    "vi": "đang",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "正好": {
     "file": "v_6b63_597d_63f9f67e.webp",
@@ -22171,6 +23296,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "死": {
+    "file": "v_6b7b_093a1a45.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "sǐ",
+    "vi": "chết",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "残忍": {
     "file": "v_6b8b_5fcd_46d90854.webp",
     "title": "残忍",
@@ -22274,6 +23408,15 @@
     "vi": "ĐỘC TỐ (độc tố)",
     "src": "Boya gc3"
   },
+  "比": {
+    "file": "v_6bd4_d6eea357.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bǐ",
+    "vi": "so sánh",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "比例": {
     "file": "v_6bd4_4f8b_15007537.webp",
     "title": "比例",
@@ -22281,6 +23424,15 @@
     "py": "bǐ lì",
     "vi": "tỉ lệ",
     "src": "HSK 5"
+  },
+  "比赛": {
+    "file": "v_6bd4_8d5b_a5c5d0dc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bǐsài",
+    "vi": "cuộc thi, thi đấu",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "比重": {
     "file": "v_6bd4_91cd_89817b75.webp",
@@ -22551,6 +23703,15 @@
     "vi": "tỷ giá",
     "src": "HSK 5"
   },
+  "汉语": {
+    "file": "v_6c49_8bed_25cf9626.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "Hànyǔ",
+    "vi": "tiếng Hán",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "汗": {
     "file": "v_6c57_a009caa7.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -22710,6 +23871,15 @@
     "py": "gōu tōng",
     "vi": "trao đổi, thấu hiểu",
     "src": "HSK 5"
+  },
+  "没关系": {
+    "file": "v_6ca1_5173_7cfb_ac85b378.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "méi guānxi",
+    "vi": "không sao, không có gì",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "没辙": {
     "file": "v_6ca1_8f99_e6c2a8f5.webp",
@@ -23670,6 +24840,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "清楚": {
+    "file": "v_6e05_695a_ab7d1add.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qīngchǔ",
+    "vi": "rõ ràng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "清洁": {
     "file": "v_6e05_6d01_efd702c3.webp",
     "title": "清洁",
@@ -24480,6 +25659,15 @@
     "vi": "hầm, ninh",
     "src": "Boya tc1"
   },
+  "点": {
+    "file": "v_70b9_be604f8b.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "diǎn",
+    "vi": "giờ (trong thời gian)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "点心": {
     "file": "v_70b9_5fc3_1fb711ff.webp",
     "title": "dim sum (Q339836)",
@@ -24564,6 +25752,15 @@
     "py": "rè xīn",
     "vi": "nhiệt tình (người, người bạn), nhiệt huyết",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "热情": {
+    "file": "v_70ed_60c5_f840bd14.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "rèqíng",
+    "vi": "nhiệt tình",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "热泪盈眶": {
@@ -24702,6 +25899,15 @@
     "py": "zhàoyào",
     "vi": "Chiếu sáng",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "照顾": {
+    "file": "v_7167_987e_7cede61e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhàogu",
+    "vi": "chăm sóc",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "煮": {
@@ -24847,6 +26053,15 @@
     "py": "ài bù shì shǒu",
     "vi": "yêu không rời tay",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "爱好": {
+    "file": "v_7231_597d_1d32ab89.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "àihào",
+    "vi": "sở thích",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "爱心": {
@@ -25413,6 +26628,15 @@
     "vi": "HOÀN BẢO (bảo vệ môi trường)",
     "src": "Boya gc3"
   },
+  "环境": {
+    "file": "v_73af_5883_fa405f59.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "huánjìng",
+    "vi": "môi trường",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "环节": {
     "file": "v_73af_8282_4f12c022.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -25438,6 +26662,15 @@
     "py": "xiàndàihuà",
     "vi": "hiện đại hóa",
     "src": "Boya tc2"
+  },
+  "现在": {
+    "file": "v_73b0_5728_505ccfb0.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiànzài",
+    "vi": "bây giờ",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "现场": {
     "file": "v_73b0_573a_498bd05e.webp",
@@ -25516,6 +26749,15 @@
     "py": "zhēnguì",
     "vi": "Quý báu",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "班": {
+    "file": "v_73ed_043aaa71.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bān",
+    "vi": "lớp, ca (làm việc)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "球迷": {
@@ -25776,6 +27018,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "用": {
+    "file": "v_7528_2f791991.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yòng",
+    "vi": "dùng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "用功": {
     "file": "v_7528_529f_9432a97e.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -25862,6 +27113,15 @@
     "py": "diàn tái",
     "vi": "đài truyền hình",
     "src": "HSK 5"
+  },
+  "电子邮箱": {
+    "file": "v_7535_5b50_90ae_7bb1_7148d5d9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "diànzǐ yóuxiāng",
+    "vi": "hộp thư điện tử (email)",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "电梯": {
     "file": "v_7535_68af_61be0b04.webp",
@@ -26089,6 +27349,15 @@
     "py": "pí láo",
     "vi": "mệt mỏi",
     "src": "HSK 5"
+  },
+  "疼": {
+    "file": "v_75bc_47f18cd9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "téng",
+    "vi": "đau",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "疼爱": {
     "file": "v_75bc_7231_9e289805.webp",
@@ -26559,6 +27828,15 @@
     "vi": "giống",
     "src": "HSK 5"
   },
+  "相信": {
+    "file": "v_76f8_4fe1_24c7b1d7.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xiāngxìn",
+    "vi": "tin tưởng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "相关": {
     "file": "v_76f8_5173_ec0bce08.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -26655,6 +27933,15 @@
     "py": "pàn wàng",
     "vi": "mong chờ",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "省": {
+    "file": "v_7701_3d14d1a1.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shěng",
+    "vi": "tỉnh thành",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "省会": {
@@ -26994,6 +28281,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "知道": {
+    "file": "v_77e5_9053_5dd93697.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhīdào",
+    "vi": "biết",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "短促": {
     "file": "v_77ed_4fc3_d2a38c44.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -27010,6 +28306,15 @@
     "py": "duǎn xìn",
     "vi": "tin nhắn",
     "src": "HSK 4"
+  },
+  "矮": {
+    "file": "v_77ee_839cef97.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "ǎi",
+    "vi": "thấp, lùn",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "石头": {
     "file": "v_77f3_5934_452d1576.webp",
@@ -27542,6 +28847,15 @@
     "vi": "li hôn",
     "src": "HSK 5"
   },
+  "离开": {
+    "file": "v_79bb_5f00_0a5ada90.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "líkāi",
+    "vi": "rời khỏi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "秀": {
     "file": "v_79c0_7daa0ff9.webp",
     "title": "表演 (Performance)",
@@ -27592,6 +28906,15 @@
     "py": "qiū",
     "vi": "mùa thu",
     "src": "HSK 3"
+  },
+  "种": {
+    "file": "v_79cd_b13903ce.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhǒng",
+    "vi": "loại, hạt giống",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "种子": {
     "file": "v_79cd_5b50_74204906.webp",
@@ -27973,6 +29296,15 @@
     "vi": "tai nạn máy bay, tai nạn hàng không (tai họa do máy bay gặp sự cố hoặc thiên tai, tai nạn bất ngờ khi đang bay)",
     "src": "Boya tc3"
   },
+  "穿": {
+    "file": "v_7a7f_355af532.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "chuān",
+    "vi": "mặc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "穿越": {
     "file": "v_7a7f_8d8a_72d8c9c1.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -27989,6 +29321,15 @@
     "py": "tū chū",
     "vi": "làm nổi bật",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "突然": {
+    "file": "v_7a81_7136_4f51c626.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tūrán",
+    "vi": "đột nhiên",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "突破": {
@@ -28265,6 +29606,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "等": {
+    "file": "v_7b49_11ccee3a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "děng",
+    "vi": "đợi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "等级": {
     "file": "v_7b49_7ea7_95e0d70d.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -28524,6 +29874,15 @@
     "py": "jí guàn",
     "vi": "quê quán",
     "src": "HSK 6"
+  },
+  "米": {
+    "file": "v_7c73_8227e17a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "mǐ",
+    "vi": "gạo, mét",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "米饭": {
     "file": "v_7c73_996d_edfec00f.webp",
@@ -29117,6 +30476,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "练习": {
+    "file": "v_7ec3_4e60_1ce039c9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "liànxí",
+    "vi": "luyện tập",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "组": {
     "file": "v_7ec4_442c6ae2.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -29194,6 +30562,15 @@
     "vi": "Vi khuẩn",
     "src": "HSK 6"
   },
+  "终于": {
+    "file": "v_7ec8_4e8e_48338467.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhōngyú",
+    "vi": "cuối cùng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "终年": {
     "file": "v_7ec8_5e74_d1b81bc6.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -29270,6 +30647,15 @@
     "py": "jīng yíng",
     "vi": "kinh doanh (cửa hàng), vận hành (công ty)",
     "src": "HSK 5"
+  },
+  "经过": {
+    "file": "v_7ecf_8fc7_de88372c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jīngguò",
+    "vi": "trải qua",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "经验": {
     "file": "v_7ecf_9a8c_32a8e000.webp",
@@ -29383,6 +30769,15 @@
     "py": "rào",
     "vi": "vòng vèo",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "给": {
+    "file": "v_7ed9_37186b95.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gěi",
+    "vi": "đưa cho, cho",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "给予": {
@@ -29690,6 +31085,15 @@
     "py": "yángmáo",
     "vi": "lông cừu",
     "src": "Boya tc2"
+  },
+  "羊肉": {
+    "file": "v_7f8a_8089_a757443d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yángròu",
+    "vi": "thịt cừu",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "美丽": {
     "file": "v_7f8e_4e3d_a84ce0c3.webp",
@@ -30342,6 +31746,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "胖": {
+    "file": "v_80d6_2200ae7c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "pàng",
+    "vi": "béo",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "胜负": {
     "file": "v_80dc_8d1f_a1816bf7.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -30538,6 +31951,15 @@
     "vi": "CƯỚC ẤN (dấu chân)",
     "src": "Boya gc1"
   },
+  "脱": {
+    "file": "v_8131_ed57ee4e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tuō",
+    "vi": "cởi",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "脱离": {
     "file": "v_8131_79bb_b52059cb.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -30545,6 +31967,15 @@
     "py": "tuōlí",
     "vi": "Thoát ly",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "脸": {
+    "file": "v_8138_390eddf6.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "liǎn",
+    "vi": "mặt",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "脾气": {
@@ -30722,6 +32153,15 @@
     "py": "zìfā",
     "vi": "Tự phát",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "自己": {
+    "file": "v_81ea_5df1_0c105e7c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zìjǐ",
+    "vi": "bản thân",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "自愿": {
@@ -31101,6 +32541,15 @@
     "vi": "ngày lễ",
     "src": "HSK 3"
   },
+  "节目": {
+    "file": "v_8282_76ee_bb2ca1fa.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiémù",
+    "vi": "chương trình",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "节省": {
     "file": "v_8282_7701_8690ee2e.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -31465,6 +32914,15 @@
     "py": "júhuā",
     "vi": "hoa cúc",
     "src": "Boya tc4"
+  },
+  "菜": {
+    "file": "v_83dc_3ee77c8e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "cài",
+    "vi": "món ăn, rau củ",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "菜单": {
     "file": "v_83dc_5355_4ccbdc53.webp",
@@ -32321,6 +33779,15 @@
     "vi": "tã lót, bọc trẻ sơ sinh",
     "src": "Boya tc4"
   },
+  "西": {
+    "file": "v_897f_d62cb2a2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xī",
+    "vi": "phía tây",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "西周": {
     "file": "v_897f_5468_1acf5ac6.webp",
     "title": "西周",
@@ -32360,6 +33827,15 @@
     "py": "Xīzàng",
     "vi": "Tây Tạng",
     "src": "Boya tc2"
+  },
+  "要": {
+    "file": "v_8981_5438c873.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yào",
+    "vi": "muốn, cần",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "要不": {
     "file": "v_8981_4e0d_5301f882.webp",
@@ -32422,6 +33898,15 @@
     "py": "jiàn wén",
     "vi": "hiểu biết, sự từng trải",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "见面": {
+    "file": "v_89c1_9762_6132bbb9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiànmiàn",
+    "vi": "gặp mặt",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "观众": {
@@ -32583,6 +34068,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "角": {
+    "file": "v_89d2_2f11f44f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiǎo",
+    "vi": "góc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "角力": {
     "file": "v_89d2_529b_c19b3462.webp",
     "title": "摔跤",
@@ -32625,6 +34119,15 @@
     "py": "jiě tǐ",
     "vi": "phân hủy, tan rã",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "解决": {
+    "file": "v_89e3_51b3_4b86211f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiějué",
+    "vi": "giải quyết",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "解剖": {
@@ -32730,6 +34233,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "认真": {
+    "file": "v_8ba4_771f_b653b5a0.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "rènzhēn",
+    "vi": "nghiêm túc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "认知": {
     "file": "v_8ba4_77e5_2351d792.webp",
     "title": "認知",
@@ -32737,6 +34249,15 @@
     "py": "rènzhī",
     "vi": "NHẬN TRI (nhận thức)",
     "src": "Boya gc3"
+  },
+  "认识": {
+    "file": "v_8ba4_8bc6_dad2ab08.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "rènshi",
+    "vi": "quen biết",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "讥笑": {
     "file": "v_8ba5_7b11_a547bdb1.webp",
@@ -32772,6 +34293,15 @@
     "vi": "thảo luận",
     "src": "HSK 4"
   },
+  "让": {
+    "file": "v_8ba9_167bb5dc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "ràng",
+    "vi": "để, làm cho, nhường",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "让步": {
     "file": "v_8ba9_6b65_45788d3f.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -32805,6 +34335,15 @@
     "py": "xùnxī",
     "vi": "thông điệp, tin tức, thông tin (tương đương 消息、信息)",
     "src": "Boya tc4"
+  },
+  "记得": {
+    "file": "v_8bb0_5f97_bb351527.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jìdé",
+    "vi": "nhớ, nhớ đến",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "记性": {
     "file": "v_8bb0_6027_1fdc0373.webp",
@@ -33260,6 +34799,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "请": {
+    "file": "v_8bf7_d1a34a57.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qǐng",
+    "vi": "xin vui lòng, mời",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "请帖": {
     "file": "v_8bf7_5e16_725ecdc4.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -33296,6 +34844,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "读": {
+    "file": "v_8bfb_75769d1a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dú",
+    "vi": "đọc",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "读书": {
     "file": "v_8bfb_4e66_a25661f0.webp",
     "title": "閱讀",
@@ -33313,6 +34870,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "课": {
+    "file": "v_8bfe_dbbd6d48.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "kè",
+    "vi": "bài học",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "课堂": {
     "file": "v_8bfe_5802_3182eb3c.webp",
     "title": "教室",
@@ -33328,6 +34894,15 @@
     "py": "kè chéng",
     "vi": "môn học",
     "src": "HSK 5"
+  },
+  "谁": {
+    "file": "v_8c01_cfbafdf1.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shuí/ shéi",
+    "vi": "ai",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "调剂": {
     "file": "v_8c03_5242_65fd3eaf.webp",
@@ -33443,6 +35018,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "谢谢": {
+    "file": "v_8c22_8c22_a34490b5.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xièxiè",
+    "vi": "cảm ơn",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "谣言": {
     "file": "v_8c23_8a00_8db2bba8.webp",
     "title": "谣言",
@@ -33553,6 +35137,15 @@
     "py": "fù dān",
     "vi": "gánh nặng, chịu trách nhiệm",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "负责": {
+    "file": "v_8d1f_8d23_3715303d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fù zé",
+    "vi": "phụ trách",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "贡献": {
@@ -33743,6 +35336,15 @@
     "py": "gòu wù",
     "vi": "mua sắm",
     "src": "HSK 4"
+  },
+  "贵": {
+    "file": "v_8d35_0a0f0a13.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guì",
+    "vi": "đắt, quý",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "贵族": {
     "file": "v_8d35_65cf_196bda1e.webp",
@@ -34212,6 +35814,15 @@
     "vi": "khoảng cách",
     "src": "HSK 4"
   },
+  "跟": {
+    "file": "v_8ddf_3e040f81.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gēn",
+    "vi": "cùng với",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "跟前": {
     "file": "v_8ddf_524d_2c638e36.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -34255,6 +35866,15 @@
     "py": "guì",
     "vi": "quỳ",
     "src": "HSK 6"
+  },
+  "路": {
+    "file": "v_8def_d047a27f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "lù",
+    "vi": "đường",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "跳舞": {
     "file": "v_8df3_821e_fad50bfd.webp",
@@ -34366,6 +35986,15 @@
     "py": "shēn fèn",
     "vi": "thân phận",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "身体": {
+    "file": "v_8eab_4f53_7be627cc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "shēntǐ",
+    "vi": "cơ thể",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "身材": {
@@ -34587,6 +36216,15 @@
     "py": "fǔ dǎo",
     "vi": "phụ đạo, bổ trợ",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "辆": {
+    "file": "v_8f86_3d3fc501.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "liàng",
+    "vi": "chiếc (xe)",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "辉煌": {
@@ -34815,6 +36453,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "过": {
+    "file": "v_8fc7_a4c566f8.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guò",
+    "vi": "qua, đi qua",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "过分": {
     "file": "v_8fc7_5206_8df793cd.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -34822,6 +36469,15 @@
     "py": "guò fèn",
     "vi": "quá đáng",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "过去": {
+    "file": "v_8fc7_53bb_69a4361f.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guòqù",
+    "vi": "quá khứ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "过失": {
@@ -34982,6 +36638,15 @@
     "vi": "vận tải",
     "src": "HSK 5"
   },
+  "近": {
+    "file": "v_8fd1_c68a31cb.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jìn",
+    "vi": "gần",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "近代": {
     "file": "v_8fd1_4ee3_7e19a23b.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -35007,6 +36672,15 @@
     "py": "huán yuán",
     "vi": "hoàn nguyên, trở lại",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "进": {
+    "file": "v_8fdb_0b1b3058.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jìn",
+    "vi": "vào",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "进化": {
@@ -35061,6 +36735,15 @@
     "src": "AI HSK 4",
     "ai": true
   },
+  "远": {
+    "file": "v_8fdc_6619176b.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yuǎn",
+    "vi": "xa",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "违反": {
     "file": "v_8fdd_53cd_baff5b65.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -35113,6 +36796,15 @@
     "py": "liánsuǒ",
     "vi": "Chuỗi, liên tiếp",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "迟到": {
+    "file": "v_8fdf_5230_0a4fd7e2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "chídào",
+    "vi": "đến trễ",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "迟早": {
@@ -35284,6 +36976,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "送": {
+    "file": "v_9001_040f3943.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "sòng",
+    "vi": "tặng",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "适合": {
     "file": "v_9002_5408_6a0f6716.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -35343,6 +37044,15 @@
     "py": "xuǎnbá",
     "vi": "Tuyển chọn",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "选择": {
+    "file": "v_9009_62e9_153fa67a.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xuǎnzé",
+    "vi": "lựa chọn",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "选美": {
@@ -35554,6 +37264,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "遇到": {
+    "file": "v_9047_5230_6b17c5c2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yùdào",
+    "vi": "gặp phải",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "遍": {
     "file": "v_904d_10262768.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -35756,6 +37475,15 @@
     "src": "AI HSK 4",
     "ai": true
   },
+  "那": {
+    "file": "v_90a3_995c3ec9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nà",
+    "vi": "đó, kia",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "邮局": {
     "file": "v_90ae_5c40_ed44bc36.webp",
     "title": "post office (Q35054)",
@@ -35806,6 +37534,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "部分": {
+    "file": "v_90e8_5206_45274498.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bù fèn",
+    "vi": "bộ phận, phần",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "部族": {
     "file": "v_90e8_65cf_21b95d46.webp",
     "title": "部落",
@@ -35838,6 +37575,15 @@
     "py": "bù mén",
     "vi": "ban ngành, bộ phận",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "都": {
+    "file": "v_90fd_de44f194.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dōu",
+    "vi": "đều",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "都会": {
@@ -36036,6 +37782,15 @@
     "py": "shìfàng",
     "vi": "Giải phóng",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "里": {
+    "file": "v_91cc_ff875e90.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "lǐ",
+    "vi": "trong",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "里程碑": {
@@ -36523,6 +38278,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "长": {
+    "file": "v_957f_092acb9c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "cháng",
+    "vi": "dài",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "长城": {
     "file": "v_957f_57ce_592c5cd9.webp",
     "title": "长城",
@@ -36853,6 +38617,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "阿姨": {
+    "file": "v_963f_59e8_d0160f65.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "āyí",
+    "vi": "dì, cô",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "附件": {
     "file": "v_9644_4ef6_c9a6ee90.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -36869,6 +38642,15 @@
     "py": "fù hè",
     "vi": "phụ họa, theo",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "附近": {
+    "file": "v_9644_8fd1_6688f226.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fùjìn",
+    "vi": "gần đây, vùng lân cận",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "陆地": {
@@ -37177,6 +38959,15 @@
     "vi": "Đường hầm",
     "src": "HSK 6"
   },
+  "难": {
+    "file": "v_96be_9455dd20.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nán",
+    "vi": "khó",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "难免": {
     "file": "v_96be_514d_2427f1e9.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -37397,6 +39188,15 @@
     "py": "xūqiú",
     "vi": "Nhu cầu",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "需要": {
+    "file": "v_9700_8981_df16ffce.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "xūyào",
+    "vi": "cần",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "霓虹灯": {
@@ -38003,6 +39803,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "题": {
+    "file": "v_9898_c571208c.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tí",
+    "vi": "câu hỏi, đề bài",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "题目": {
     "file": "v_9898_76ee_5f5f8ea7.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -38286,6 +40095,15 @@
     "vi": "Ăn uống",
     "src": "HSK 6"
   },
+  "饱": {
+    "file": "v_9971_bc4abfbc.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bǎo",
+    "vi": "no",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "饱和": {
     "file": "v_9971_548c_9f0e7274.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -38337,6 +40155,15 @@
     "py": "bǐng gān",
     "vi": "bánh",
     "src": "HSK 4"
+  },
+  "饿": {
+    "file": "v_997f_0e112cdd.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "è",
+    "vi": "đói",
+    "src": "AI HSK 1-4",
+    "ai": true
   },
   "馄饨": {
     "file": "v_9984_9968_cd4ecbdf.webp",
@@ -38489,6 +40316,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "骑": {
+    "file": "v_9a91_53f4a0ec.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "qí",
+    "vi": "cưỡi, đi (xe đạp, xe máy)",
+    "src": "AI HSK 1-4",
+    "ai": true
+  },
   "骑士": {
     "file": "v_9a91_58eb_777bd240.webp",
     "title": "骑士",
@@ -38513,6 +40349,15 @@
     "py": "gǔ gàn",
     "vi": "nòng cốt, trụ cột",
     "src": "AI HSK 6",
+    "ai": true
+  },
+  "高": {
+    "file": "v_9ad8_4296d7d2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "gāo",
+    "vi": "cao",
+    "src": "AI HSK 1-4",
     "ai": true
   },
   "高中": {
