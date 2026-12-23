@@ -62,6 +62,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "一目了然": {
+    "file": "v_4e00_76ee_4e86_7136_68012761.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "yīmù liǎorán",
+    "vi": "Rõ ràng trong nháy mắt",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "一致": {
     "file": "v_4e00_81f4_21901b16.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -293,6 +302,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "不得已": {
+    "file": "v_4e0d_5f97_5df2_3473ef9d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bù dé yǐ",
+    "vi": "bất đắc dĩ",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "不择手段": {
     "file": "v_4e0d_62e9_624b_6bb5_5f078f68.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -308,6 +326,15 @@
     "page": "",
     "py": "bù gǎn dāng",
     "vi": "không dám nhận",
+    "src": "AI HSK 6",
+    "ai": true
+  },
+  "不料": {
+    "file": "v_4e0d_6599_e1a55ea2.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "bù liào",
+    "vi": "không ngờ",
     "src": "AI HSK 6",
     "ai": true
   },
@@ -11551,6 +11578,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "宁愿": {
+    "file": "v_5b81_613f_40d3a201.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "nìngyuàn",
+    "vi": "Thà, thà rằng",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "宇宙": {
     "file": "v_5b87_5b99_348838ac.webp",
     "title": "宇宙",
@@ -13850,6 +13886,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "廉洁": {
+    "file": "v_5ec9_6d01_84b51127.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "liánjié",
+    "vi": "Liêm khiết",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "延伸": {
     "file": "v_5ef6_4f38_b6f87b79.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -14954,6 +14999,15 @@
     "py": "sī kǎo",
     "vi": "suy nghĩ",
     "src": "HSK 5"
+  },
+  "怠慢": {
+    "file": "v_6020_6162_8eb6813b.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dài màn",
+    "vi": "lơ là, không nhiệt tình",
+    "src": "AI HSK 6",
+    "ai": true
   },
   "急于求成": {
     "file": "v_6025_4e8e_6c42_6210_ad1827ba.webp",
@@ -16234,6 +16288,15 @@
     "page": "",
     "py": "zhā",
     "vi": "Cắm vào",
+    "src": "AI HSK 6",
+    "ai": true
+  },
+  "扎实": {
+    "file": "v_624e_5b9e_fded915d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhāshi",
+    "vi": "Chắc chắn",
     "src": "AI HSK 6",
     "ai": true
   },
@@ -18580,6 +18643,15 @@
     "py": "zhāi",
     "vi": "hái",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "摧残": {
+    "file": "v_6467_6b8b_cca25ed7.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "cuī cán",
+    "vi": "tàn phá, phá hoại",
+    "src": "AI HSK 6",
     "ai": true
   },
   "摩托车": {
@@ -29545,6 +29617,15 @@
     "src": "AI HSK 6",
     "ai": true
   },
+  "缺陷": {
+    "file": "v_7f3a_9677_615ae134.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "quēxiàn",
+    "vi": "Khiếm khuyết, khuyết điểm",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "罐": {
     "file": "v_7f50_21427cf5.webp",
     "title": "罐子",
@@ -32448,6 +32529,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "规范": {
+    "file": "v_89c4_8303_8ba16db9.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "guī fàn",
+    "vi": "quy phạm, quy tắc",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "视力": {
     "file": "v_89c6_529b_c8686cc8.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -32525,6 +32615,15 @@
     "page": "",
     "py": "jiǎo luò",
     "vi": "góc, xó xỉnh",
+    "src": "AI HSK 6",
+    "ai": true
+  },
+  "解体": {
+    "file": "v_89e3_4f53_38778c1d.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "jiě tǐ",
+    "vi": "phân hủy, tan rã",
     "src": "AI HSK 6",
     "ai": true
   },
@@ -33230,6 +33329,15 @@
     "vi": "môn học",
     "src": "HSK 5"
   },
+  "调剂": {
+    "file": "v_8c03_5242_65fd3eaf.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "tiáojì",
+    "vi": "Điều chỉnh",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "调动": {
     "file": "v_8c03_52a8_d4818778.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -33744,6 +33852,15 @@
     "py": "zī jīn",
     "vi": "vốn (tiền)",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "赋予": {
+    "file": "v_8d4b_4e88_0375c9a7.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "fù yǔ",
+    "vi": "trao cho, giao cho",
+    "src": "AI HSK 6",
     "ai": true
   },
   "赌博": {
@@ -35007,6 +35124,15 @@
     "src": "AI HSK 5",
     "ai": true
   },
+  "迟疑": {
+    "file": "v_8fdf_7591_8afe5789.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "chí yí",
+    "vi": "do dự, lưỡng lự",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "迟缓": {
     "file": "v_8fdf_7f13_06511543.webp",
     "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
@@ -35250,6 +35376,15 @@
     "py": "tòuxī",
     "vi": "THẤU TÍCH (lọc máu, thẩm tách)",
     "src": "Boya gc3"
+  },
+  "逐年": {
+    "file": "v_9010_5e74_bb608c6e.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "zhúnián",
+    "vi": "Hằng năm",
+    "src": "AI HSK 6",
+    "ai": true
   },
   "逐步": {
     "file": "v_9010_6b65_fdabcb8d.webp",
@@ -37377,6 +37512,15 @@
     "vi": "bánh mì",
     "src": "HSK 3"
   },
+  "面子": {
+    "file": "v_9762_5b50_6566fba7.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "miànzi",
+    "vi": "Thể diện",
+    "src": "AI HSK 6",
+    "ai": true
+  },
   "面对": {
     "file": "v_9762_5bf9_9a07196b.webp",
     "title": "Ảnh vẽ bằng AI (Qwen-Image 2512)",
@@ -37606,6 +37750,15 @@
     "py": "dùn",
     "vi": "bữa",
     "src": "AI HSK 5",
+    "ai": true
+  },
+  "顿时": {
+    "file": "v_987f_65f6_c92628a8.webp",
+    "title": "Ảnh vẽ bằng AI (Z-Image Turbo)",
+    "page": "",
+    "py": "dùn shí",
+    "vi": "ngay lập tức",
+    "src": "AI HSK 6",
     "ai": true
   },
   "颁发": {
