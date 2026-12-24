@@ -30,12 +30,12 @@
    {
     "hz": "比",
     "py": "bǐ",
-    "vi": "so sánh"
+    "vi": "so với, hơn (dùng để so sánh)"
    },
    {
     "hz": "别",
     "py": "bié",
-    "vi": "đừng, khác biệt"
+    "vi": "đừng, chớ"
    },
    {
     "hz": "长",
@@ -60,7 +60,7 @@
    {
     "hz": "穿",
     "py": "chuān",
-    "vi": "mặc"
+    "vi": "mặc (áo quần), đi (giày)"
    },
    {
     "hz": "船",
@@ -105,7 +105,7 @@
    {
     "hz": "得",
     "py": "děi",
-    "vi": "phải, đạt được"
+    "vi": "phải, cần phải"
    }
   ]
  },
@@ -119,7 +119,7 @@
    },
    {
     "hz": "弟弟",
-    "py": "dìdì",
+    "py": "dìdi",
     "vi": "em trai"
    },
    {
@@ -159,7 +159,7 @@
    },
    {
     "hz": "告诉",
-    "py": "gàosù",
+    "py": "gàosu",
     "vi": "nói cho, thông báo"
    }
   ]
@@ -200,7 +200,7 @@
    {
     "hz": "过",
     "py": "guò",
-    "vi": "qua, đi qua"
+    "vi": "qua, trôi qua, đã từng"
    },
    {
     "hz": "还",
@@ -225,7 +225,7 @@
    {
     "hz": "号",
     "py": "hào",
-    "vi": "số (như số điện thoại, số nhà)"
+    "vi": "số, ngày (trong tháng)"
    },
    {
     "hz": "黑",
@@ -320,12 +320,12 @@
    {
     "hz": "可能",
     "py": "kěnéng",
-    "vi": "có thể"
+    "vi": "có lẽ, có thể (khả năng)"
    },
    {
     "hz": "可以",
     "py": "kěyǐ",
-    "vi": "có thể"
+    "vi": "có thể, được phép"
    }
   ]
  },
@@ -335,7 +335,7 @@
    {
     "hz": "课",
     "py": "kè",
-    "vi": "bài học"
+    "vi": "bài học, tiết học"
    },
    {
     "hz": "快",
@@ -415,7 +415,7 @@
    {
     "hz": "您",
     "py": "nín",
-    "vi": "bạn (dùng lịch sự)"
+    "vi": "ông, bà, ngài (cách gọi kính trọng)"
    },
    {
     "hz": "牛奶",
@@ -444,7 +444,7 @@
   "words": [
    {
     "hz": "便宜",
-    "py": "piányí",
+    "py": "piányi",
     "vi": "rẻ"
    },
    {
@@ -490,7 +490,7 @@
    {
     "hz": "身体",
     "py": "shēntǐ",
-    "vi": "cơ thể"
+    "vi": "cơ thể, sức khỏe"
    }
   ]
  },
@@ -514,13 +514,13 @@
    },
    {
     "hz": "事情",
-    "py": "shìqíng",
+    "py": "shìqing",
     "vi": "việc"
    },
    {
     "hz": "手表",
     "py": "shǒubiǎo",
-    "vi": "đồng hồ"
+    "vi": "đồng hồ đeo tay"
    },
    {
     "hz": "手机",
@@ -530,7 +530,7 @@
    {
     "hz": "送",
     "py": "sòng",
-    "vi": "tặng"
+    "vi": "tặng, tiễn, giao (hàng)"
    },
    {
     "hz": "所以",
@@ -579,7 +579,7 @@
    },
    {
     "hz": "晚上",
-    "py": "wǎnshàng",
+    "py": "wǎnshang",
     "vi": "buổi tối"
    },
    {
@@ -595,7 +595,7 @@
    {
     "hz": "问题",
     "py": "wèntí",
-    "vi": "vấn đề"
+    "vi": "câu hỏi, vấn đề"
    },
    {
     "hz": "西瓜",
@@ -615,7 +615,7 @@
    {
     "hz": "洗",
     "py": "xǐ",
-    "vi": "rửa"
+    "vi": "rửa, giặt"
    },
    {
     "hz": "向",
@@ -735,7 +735,7 @@
    {
     "hz": "元",
     "py": "yuán",
-    "vi": "Đồng (đơn vị tiền tệ)"
+    "vi": "đồng, tệ (đơn vị tiền Trung Quốc)"
    },
    {
     "hz": "远",
@@ -745,7 +745,7 @@
    {
     "hz": "运动",
     "py": "yùndòng",
-    "vi": "vận"
+    "vi": "vận động, thể thao, tập thể dục"
    },
    {
     "hz": "再",
@@ -754,7 +754,7 @@
    },
    {
     "hz": "早上",
-    "py": "zǎoshàng",
+    "py": "zǎoshang",
     "vi": "buổi sáng"
    },
    {
@@ -780,7 +780,7 @@
    {
     "hz": "着",
     "py": "zhe",
-    "vi": "đang (dùng để chỉ trạng thái hiện tại)"
+    "vi": "đang (trợ từ chỉ trạng thái kéo dài)"
    },
    {
     "hz": "真",

@@ -50,7 +50,7 @@
    {
     "hz": "办法",
     "py": "bànfǎ",
-    "vi": "biện pháp"
+    "vi": "cách, biện pháp"
    }
   ]
  },
@@ -185,7 +185,7 @@
    {
     "hz": "成绩",
     "py": "chéngjì",
-    "vi": "thành tích"
+    "vi": "thành tích, điểm số"
    },
    {
     "hz": "城市",
@@ -210,7 +210,7 @@
    {
     "hz": "除了",
     "py": "chúle",
-    "vi": "ngoài ra, trừ ra"
+    "vi": "ngoài ... ra, trừ"
    },
    {
     "hz": "春",
@@ -229,7 +229,7 @@
    },
    {
     "hz": "聪明",
-    "py": "cōngmíng",
+    "py": "cōngming",
     "vi": "thông minh"
    },
    {
@@ -265,7 +265,7 @@
    {
     "hz": "地",
     "py": "de",
-    "vi": "trợ từ của động từ"
+    "vi": "một cách (trợ từ nối trạng ngữ)"
    },
    {
     "hz": "灯",
@@ -284,7 +284,7 @@
    },
    {
     "hz": "地方",
-    "py": "dìfāng",
+    "py": "dìfang",
     "vi": "nơi, chỗ"
    },
    {
@@ -345,7 +345,7 @@
    {
     "hz": "多么",
     "py": "duōme",
-    "vi": "bao nhiêu, biết bao"
+    "vi": "biết bao, thật là (cảm thán)"
    },
    {
     "hz": "饿",
@@ -395,7 +395,7 @@
    {
     "hz": "分",
     "py": "fēn",
-    "vi": "phút, phân"
+    "vi": "phút, điểm, xu (tiền)"
    },
    {
     "hz": "附近",
@@ -425,7 +425,7 @@
    {
     "hz": "刚才",
     "py": "gāngcái",
-    "vi": "vừa mới"
+    "vi": "vừa nãy, lúc nãy"
    },
    {
     "hz": "跟",
@@ -454,7 +454,7 @@
    },
    {
     "hz": "故事",
-    "py": "gùshì",
+    "py": "gùshi",
     "vi": "câu chuyện"
    },
    {
@@ -469,7 +469,7 @@
    },
    {
     "hz": "关系",
-    "py": "guānxì",
+    "py": "guānxi",
     "vi": "quan hệ"
    },
    {
@@ -599,7 +599,7 @@
    },
    {
     "hz": "记得",
-    "py": "jìdé",
+    "py": "jìde",
     "vi": "nhớ, nhớ đến"
    }
   ]
@@ -625,7 +625,7 @@
    {
     "hz": "健康",
     "py": "jiànkāng",
-    "vi": "khỏe mạnh"
+    "vi": "khỏe mạnh, sức khỏe"
    },
    {
     "hz": "见面",
@@ -645,17 +645,17 @@
    {
     "hz": "角",
     "py": "jiǎo",
-    "vi": "góc"
+    "vi": "góc, hào (0,1 tệ)"
    },
    {
     "hz": "脚",
     "py": "jiǎo",
-    "vi": "chân"
+    "vi": "bàn chân"
    },
    {
     "hz": "接",
     "py": "jiē",
-    "vi": "nhận, tiếp"
+    "vi": "đón, nhận, nghe (điện thoại)"
    }
   ]
  },
@@ -695,7 +695,7 @@
    {
     "hz": "借",
     "py": "jiè",
-    "vi": "mượn"
+    "vi": "mượn, cho mượn"
    },
    {
     "hz": "经常",
@@ -705,12 +705,12 @@
    {
     "hz": "经过",
     "py": "jīngguò",
-    "vi": "trải qua"
+    "vi": "đi qua, trải qua"
    },
    {
     "hz": "经历",
     "py": "jīnglì",
-    "vi": "kinh nghiệm"
+    "vi": "trải nghiệm, trải qua"
    }
   ]
  },
@@ -765,7 +765,7 @@
    {
     "hz": "口",
     "py": "kǒu",
-    "vi": "miệng, khẩu"
+    "vi": "miệng, lượng từ cho người trong nhà"
    }
   ]
  },
@@ -790,7 +790,7 @@
    {
     "hz": "蓝",
     "py": "lán",
-    "vi": "màu xanh"
+    "vi": "màu xanh dương, xanh lam"
    },
    {
     "hz": "老",
@@ -835,7 +835,7 @@
    {
     "hz": "了解",
     "py": "liǎojiě",
-    "vi": "hiểu rõ"
+    "vi": "hiểu rõ, tìm hiểu"
    },
    {
     "hz": "邻居",
@@ -845,7 +845,7 @@
    {
     "hz": "楼",
     "py": "lóu",
-    "vi": "tòa nhà"
+    "vi": "tòa nhà, tầng"
    },
    {
     "hz": "马",
@@ -889,8 +889,8 @@
    },
    {
     "hz": "明白",
-    "py": "míngbái",
-    "vi": "hiểu rõ"
+    "py": "míngbai",
+    "vi": "hiểu, rõ ràng"
    },
    {
     "hz": "拿",
@@ -1004,7 +1004,7 @@
    },
    {
     "hz": "清楚",
-    "py": "qīngchǔ",
+    "py": "qīngchu",
     "vi": "rõ ràng"
    },
    {
@@ -1180,7 +1180,7 @@
    {
     "hz": "条",
     "py": "tiáo",
-    "vi": "sợi, cái"
+    "vi": "sợi, chiếc (lượng từ cho vật dài)"
    },
    {
     "hz": "同事",
@@ -1215,7 +1215,7 @@
    {
     "hz": "腿",
     "py": "tuǐ",
-    "vi": "chân"
+    "vi": "chân (từ đùi đến cổ chân)"
    },
    {
     "hz": "完成",
@@ -1240,12 +1240,12 @@
    {
     "hz": "位",
     "py": "wèi",
-    "vi": "vị, ngài"
+    "vi": "vị (lượng từ cho người, lịch sự)"
    },
    {
     "hz": "为",
     "py": "wèi",
-    "vi": "vì"
+    "vi": "vì, cho"
    },
    {
     "hz": "为了",
@@ -1270,7 +1270,7 @@
    {
     "hz": "习惯",
     "py": "xíguàn",
-    "vi": "thói quen"
+    "vi": "thói quen, quen với"
    },
    {
     "hz": "洗手间",
@@ -1284,13 +1284,13 @@
    },
    {
     "hz": "喜欢",
-    "py": "xǐhuān",
+    "py": "xǐhuan",
     "vi": "thích"
    },
    {
     "hz": "现在",
     "py": "xiànzài",
-    "vi": "hiện"
+    "vi": "bây giờ, hiện tại"
    },
    {
     "hz": "香蕉",
@@ -1380,7 +1380,7 @@
    {
     "hz": "眼镜",
     "py": "yǎnjìng",
-    "vi": "kính"
+    "vi": "kính mắt"
    },
    {
     "hz": "要求",
@@ -1425,7 +1425,7 @@
    {
     "hz": "以为",
     "py": "yǐwéi",
-    "vi": "cho rằng"
+    "vi": "tưởng rằng, cứ ngỡ"
    }
   ]
  },
@@ -1435,7 +1435,7 @@
    {
     "hz": "一般",
     "py": "yībān",
-    "vi": "thông thường"
+    "vi": "bình thường, thông thường"
    },
    {
     "hz": "一边",
@@ -1445,7 +1445,7 @@
    {
     "hz": "一直",
     "py": "yīzhí",
-    "vi": "luôn luôn"
+    "vi": "suốt, liên tục, thẳng (hướng đi)"
    },
    {
     "hz": "音乐",
@@ -1515,12 +1515,12 @@
    {
     "hz": "长",
     "py": "zhǎng",
-    "vi": "dài"
+    "vi": "lớn lên, trông (có vẻ)"
    },
    {
     "hz": "着急",
     "py": "zhāojí",
-    "vi": "lo lắng"
+    "vi": "sốt ruột, lo lắng"
    },
    {
     "hz": "照顾",
@@ -1545,7 +1545,7 @@
    {
     "hz": "只",
     "py": "zhǐ",
-    "vi": "chỉ"
+    "vi": "chỉ, chỉ có"
    },
    {
     "hz": "中间",
@@ -1570,7 +1570,7 @@
    {
     "hz": "主要",
     "py": "zhǔyào",
-    "vi": "chủ yếu"
+    "vi": "chủ yếu, chính"
    },
    {
     "hz": "周末",

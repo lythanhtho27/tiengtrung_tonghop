@@ -13,7 +13,7 @@
       {"zh": "大家更关心的是罗总：三十年前的阴谋，他会承认吗？", "vi": "Mọi người quan tâm đến sếp La hơn: âm mưu ba mươi năm trước, liệu ông ta có thừa nhận không?"},
       {"zh": "以往，一提到那个晚上，他总是马上换个话题。", "vi": "Trước đây, hễ nhắc đến đêm đó là ông ta lập tức chuyển chủ đề."},
       {"zh": "阿杰听说他有出国的意向，着急地说：“他的意图很清楚，就是想跑！”", "vi": "A Kiệt nghe nói ông ta có ý định ra nước ngoài, sốt ruột nói: “Ý đồ của ông ta rõ quá rồi, là muốn chạy trốn!”"},
-      {"zh": "灰羽收起灰色的双翼，低声说：“当年我没有证据，又很害怕，以致沉默了这么久。”", "vi": "Khôi Vũ khép đôi cánh xám lại, khẽ nói: “Năm đó tôi không có bằng chứng, lại rất sợ, kết quả là im lặng lâu đến vậy.”"},
+      {"zh": "灰羽收起灰色的双翼，低声说：“当年我没有证据，又很害怕，以致沉默了这么久。”", "vi": "Khôi Vũ khép đôi cánh xám lại, khẽ nói: “Năm đó bà không có bằng chứng, lại rất sợ, kết quả là im lặng lâu đến vậy.”"},
       {"zh": "“您一个人坚持了三十年，这需要多么坚强的意志和毅力啊！”小柚说。", "vi": "“Một mình bà kiên trì suốt ba mươi năm, việc đó cần ý chí và nghị lực mạnh mẽ biết bao!” Tiểu Dữu nói."}
     ],
     [
@@ -72,21 +72,21 @@
       {"zh": "“爷爷，”小石说，“您那边没刷匀。”", "vi": "“Ông ơi,” Tiểu Thạch nói, “bên ông quét chưa đều kìa.”"}
     ]
   ]},
-  {"lv": 6, "unit": 111, "title": "父亲的西装", "title_vi": "Bộ vest của cha", "paras": [
+  {"lv": 6, "unit": 111, "title": "父亲的西装", "title_vi": "Bộ vest của bố", "paras": [
     [
       {"zh": "天愈冷，顾先生穿得愈整齐。", "vi": "Trời càng lạnh, ông Cố càng ăn mặc chỉnh tề."},
-      {"zh": "这天下着雪，别人都裹着厚厚的羽绒服，他却只穿了一套熨得很平的旧西装：那是父亲留下的。", "vi": "Hôm ấy trời đổ tuyết, người khác đều quấn áo lông vũ dày cộp, riêng ông chỉ mặc một bộ vest cũ là phẳng phiu: đó là bộ đồ cha ông để lại."},
-      {"zh": "今天，镇上要为他父亲开会。", "vi": "Hôm nay, trấn sẽ họp vì cha ông."}
+      {"zh": "这天下着雪，别人都裹着厚厚的羽绒服，他却只穿了一套熨得很平的旧西装：那是父亲留下的。", "vi": "Hôm ấy trời đổ tuyết, người khác đều quấn áo lông vũ dày cộp, riêng ông chỉ mặc một bộ vest cũ là phẳng phiu: đó là bộ đồ bố ông để lại."},
+      {"zh": "今天，镇上要为他父亲开会。", "vi": "Hôm nay, trấn sẽ họp vì bố ông."}
     ],
     [
-      {"zh": "当年，父亲不知道罗总要干什么，替他画了一张《春江图》。", "vi": "Năm xưa, cha ông không biết sếp La định làm gì, đã vẽ giúp ông ta một bức “Xuân Giang Đồ”."},
+      {"zh": "当年，父亲不知道罗总要干什么，替他画了一张《春江图》。", "vi": "Năm xưa, bố ông không biết sếp La định làm gì, đã vẽ giúp ông ta một bức “Xuân Giang Đồ”."},
       {"zh": "后来，有人说他靠画假画发财，流言与日俱增，老人很冤枉，却不敢解释。", "vi": "Về sau, có người nói ông cụ phát tài nhờ vẽ tranh giả, lời đồn ngày một nhiều, ông cụ rất oan ức mà không dám giải thích."}
     ],
     [
       {"zh": "罗总在会上说明了一切，何镇长宣布，对这件事予以公开更正。", "vi": "Tại cuộc họp, sếp La nói rõ mọi chuyện, trấn trưởng Hà tuyên bố sẽ đính chính công khai việc này."},
       {"zh": "“您想去法院告他吗？您可以当原告。”秦朗问。", "vi": "“Ông có muốn ra tòa kiện ông ta không? Ông có thể làm nguyên cáo.” Tần Lãng hỏi."},
       {"zh": "顾先生预先准备了三页发言稿，这时却把它收了起来。", "vi": "Ông Cố đã chuẩn bị trước ba trang phát biểu, lúc này lại cất chúng đi."},
-      {"zh": "“父亲给我讲过一个寓言：一只鸟画了个太阳，有人拿它去骗钱。错的不是画，是人的欲望。”", "vi": "“Cha từng kể cho tôi một câu chuyện ngụ ngôn: một con chim vẽ mặt trời, có người đem đi lừa tiền. Cái sai không phải ở bức tranh, mà ở lòng tham của con người.”"}
+      {"zh": "“父亲给我讲过一个寓言：一只鸟画了个太阳，有人拿它去骗钱。错的不是画，是人的欲望。”", "vi": "“Bố tôi từng kể cho tôi nghe một câu chuyện ngụ ngôn: một con chim vẽ mặt trời, có người đem đi lừa tiền. Cái sai không phải ở bức tranh, mà ở lòng tham của con người.”"}
     ],
     [
       {"zh": "谁也没预料到他会这样说，屋里安静极了。", "vi": "Không ai dự đoán được ông sẽ nói như vậy, trong phòng im phăng phắc."},
@@ -98,7 +98,7 @@
     [
       {"zh": "出门时，雪停了。", "vi": "Lúc ra cửa, tuyết đã ngừng."},
       {"zh": "“这是个好预兆。”小柚说。", "vi": "“Đây là một điềm lành.” Tiểu Dữu nói."},
-      {"zh": "顾先生摸了摸旧西装：“父亲预言过，总有一天，会有人认真数一数船上的人。”", "vi": "Ông Cố vuốt bộ vest cũ: “Cha tôi từng tiên đoán, rồi sẽ có một ngày có người chịu đếm kỹ số người trên thuyền.”"}
+      {"zh": "顾先生摸了摸旧西装：“父亲预言过，总有一天，会有人认真数一数船上的人。”", "vi": "Ông Cố vuốt bộ vest cũ: “Bố tôi từng tiên đoán, rồi sẽ có một ngày có người chịu đếm kỹ số người trên thuyền.”"}
     ]
   ]},
   {"lv": 6, "unit": 112, "title": "鱼和旧乐谱", "title_vi": "Con cá và bản nhạc cũ", "paras": [
@@ -116,7 +116,7 @@
     ],
     [
       {"zh": "“这盒子原先是我爷爷的，他叫柳春，会拉二胡。”柳奶奶很吃惊。", "vi": "“Chiếc hộp này trước kia là của ông nội bà, ông tên Liễu Xuân, biết kéo đàn nhị.” Bà Liễu rất ngạc nhiên."},
-      {"zh": "乐谱叫《三人船》，旁边写着：“大水那年，我们三个人，一条船。”", "vi": "Bản nhạc tên là “Thuyền ba người”, bên cạnh viết: “Năm nước lớn, ba chúng tôi, một con thuyền.”"},
+      {"zh": "乐谱叫《三人船》，旁边写着：“大水那年，我们三个人，一条船。”", "vi": "Bản nhạc tên là “Thuyền ba người”, bên cạnh viết: “Năm lụt lớn, ba chúng tôi, một con thuyền.”"},
       {"zh": "秦朗做了个简单的运算：那场大水，正好是在剧院建成的前一年。", "vi": "Tần Lãng làm một phép tính đơn giản: trận lụt ấy vừa đúng một năm trước khi nhà hát xây xong."},
       {"zh": "鹿爷爷试着弹了几句，曲子的节奏很原始，又有热闹的杂技音乐的元素。", "vi": "Ông Lộc đàn thử mấy câu, tiết tấu khúc nhạc rất nguyên sơ, lại có yếu tố rộn ràng của nhạc xiếc."},
       {"zh": "“这条河孕育了我们的镇子，”鹿爷爷说，“也不知蕴藏着多少故事。”", "vi": "“Con sông này đã nuôi dưỡng trấn chúng ta,” ông Lộc nói, “cũng chẳng biết còn ẩn chứa bao nhiêu câu chuyện.”"}
@@ -161,13 +161,13 @@
     [
       {"zh": "中午，阿杰来送饭，看见她脸上有饼干渣，手指还被针扎了一下。", "vi": "Buổi trưa, A Kiệt mang cơm đến, thấy trên mặt cô dính vụn bánh quy, ngón tay còn bị kim đâm một cái."},
       {"zh": "“你战斗了一上午，只吃了一块饼干？”他很心疼。", "vi": "“Em chiến đấu cả buổi sáng mà chỉ ăn một cái bánh quy thôi à?” Anh xót xa."},
-      {"zh": "“我的基本功很扎实，饿着也不会出错。”苏棠连眼睛都没眨。", "vi": "“Kỹ năng cơ bản của em vững lắm, đói cũng không làm sai đâu.” Tô Đường còn chẳng buồn chớp mắt."},
+      {"zh": "“我的基本功很扎实，饿着也不会出错。”苏棠连眼睛都没眨。", "vi": "“Kỹ năng cơ bản của em vững lắm, đói cũng không làm sai đâu.” Tô Đường mắt chẳng hề chớp."},
       {"zh": "这时，阿杰的手机响了：“先生，您买的债券到期了，请告诉我您的密码……”", "vi": "Lúc này điện thoại A Kiệt reo: “Thưa anh, trái phiếu anh mua đã đến hạn, xin cho tôi biết mật khẩu của anh…”"},
       {"zh": "苏棠一把拿过手机，斩钉截铁地说：“他只有锅，没有钱！这是诈骗，我要报警了！”", "vi": "Tô Đường giật lấy điện thoại, dứt khoát nói: “Anh ấy chỉ có nồi, không có tiền! Đây là lừa đảo, tôi báo cảnh sát đấy!”"},
       {"zh": "阿杰看着她，心跳得厉害：从来没有人这样保护过他的锅。", "vi": "A Kiệt nhìn cô, tim đập thình thịch: chưa từng có ai bảo vệ cái nồi của anh như thế."}
     ],
     [
-      {"zh": "很多人想来瞻仰这幅名画，苏棠一律不同意，只每天给小柚发一份工作摘要。", "vi": "Rất nhiều người muốn đến chiêm ngưỡng bức danh họa này, Tô Đường nhất loạt không đồng ý, chỉ mỗi ngày gửi cho Tiểu Dữu một bản tóm tắt công việc."},
+      {"zh": "很多人想来瞻仰这幅名画，苏棠一律不同意，只每天给小柚发一份工作摘要。", "vi": "Rất nhiều người muốn đến chiêm ngưỡng bức tranh nổi tiếng này, Tô Đường nhất loạt không đồng ý, chỉ mỗi ngày gửi cho Tiểu Dữu một bản tóm tắt công việc."},
       {"zh": "“那我算不算沾光？”阿杰小声问，“别人都看不到。”", "vi": "“Vậy anh có tính là được hưởng ké không?” A Kiệt khẽ hỏi. “Người khác đâu có được xem.”"},
       {"zh": "苏棠没回答，轻轻擦掉最后一层灰。", "vi": "Tô Đường không trả lời, nhẹ nhàng lau đi lớp bụi cuối cùng."},
       {"zh": "一片崭新的蓝色慢慢展现出来，像昨天才画上去的一样。", "vi": "Một mảng xanh mới tinh dần dần hiện ra, như thể mới được vẽ hôm qua."},
@@ -209,7 +209,7 @@
     [
       {"zh": "苏棠把工作台叫作自己的“阵地”，谁也不许靠近。", "vi": "Tô Đường gọi bàn làm việc là “trận địa” của mình, không ai được đến gần."},
       {"zh": "补好的纸要等水分慢慢蒸发，才能进行最后一步。", "vi": "Giấy đã vá phải đợi hơi nước bốc hơi từ từ mới làm được bước cuối cùng."},
-      {"zh": "“真争气！”她轻轻摸着画，“一百年了，这么薄的纸都没有断。”", "vi": "“Giỏi lắm, không phụ lòng ta!” Cô khẽ vuốt bức tranh. “Một trăm năm rồi, giấy mỏng thế này mà không đứt.”"}
+      {"zh": "“真争气！”她轻轻摸着画，“一百年了，这么薄的纸都没有破。”", "vi": "“Giỏi lắm, thật không phụ lòng người!” Cô khẽ vuốt bức tranh. “Một trăm năm rồi, giấy mỏng thế này mà không rách.”"}
     ],
     [
       {"zh": "消息传出去，江城一家大博物馆派人来了，阵容强大，光专家就有六位。", "vi": "Tin truyền ra ngoài, một bảo tàng lớn ở Giang Thành cử người đến, đội hình hùng hậu, riêng chuyên gia đã có sáu vị."},
@@ -221,7 +221,7 @@
       {"zh": "只有苏棠很镇定。", "vi": "Chỉ có Tô Đường là rất bình tĩnh."},
       {"zh": "她斟酌了一下，说：“解决争端以前，请先看看这个。”", "vi": "Cô cân nhắc một chút rồi nói: “Trước khi giải quyết tranh chấp, xin mời xem cái này đã.”"},
       {"zh": "屏幕上出现了船上的第三个人，放大了三十倍。", "vi": "Trên màn hình hiện ra người thứ ba trên thuyền, phóng to ba mươi lần."},
-      {"zh": "以前大家以为那是个小孩，现在才看清：她是个年轻的燕子姑娘，头上戴着一颗小小的珍珠。", "vi": "Trước đây mọi người tưởng đó là một đứa trẻ, giờ mới nhìn rõ: cô là một cô én trẻ, trên đầu cài một hạt ngọc trai nhỏ xíu."},
+      {"zh": "以前大家以为那是个小孩，现在才看清：她是个年轻的燕子姑娘，头上戴着一颗小小的珍珠。", "vi": "Trước đây mọi người tưởng đó là một đứa trẻ, giờ mới nhìn rõ: đó là một cô én trẻ, trên đầu cài một hạt ngọc trai nhỏ xíu."},
       {"zh": "全场震惊，江城的专家也不能保持镇静了：“这种珍稀的画法，我们从来没见过！”", "vi": "Cả hội trường sửng sốt, chuyên gia Giang Thành cũng không giữ nổi điềm tĩnh: “Lối vẽ quý hiếm thế này, chúng tôi chưa từng thấy!”"},
       {"zh": "“一百年前，有人认真地画下了她。”苏棠真挚地说，“只有在桃溪，我们才能找到真相。”", "vi": "“Một trăm năm trước, có người đã nghiêm túc vẽ lại cô ấy.” Tô Đường chân thành nói. “Chỉ ở Đào Khê, chúng ta mới tìm được sự thật.”"}
     ],
@@ -271,7 +271,7 @@
     [
       {"zh": "他马上发出指令，请渔船支援。", "vi": "Anh lập tức ra lệnh, xin thuyền cá đến hỗ trợ."},
       {"zh": "罗总也来了，急得声音都变了：“孩子是我们家的支柱啊！”", "vi": "Sếp La cũng tới, lo đến lạc cả giọng: “Thằng bé là trụ cột của nhà tôi đấy!”"},
-      {"zh": "“别让害怕支配你，”米可握住他的手，“听秦朗的指示，他很可靠。”", "vi": "“Đừng để nỗi sợ chi phối bác,” Mễ Khả nắm tay ông, “hãy nghe chỉ thị của Tần Lãng, anh ấy rất đáng tin.”"}
+      {"zh": "“别让害怕支配你，”米可握住他的手，“听秦朗的指示，他很可靠。”", "vi": "“Ông đừng để nỗi sợ chi phối mình,” Mễ Khả nắm tay sếp La, “hãy nghe chỉ thị của Tần Lãng, anh ấy rất đáng tin.”"}
     ],
     [
       {"zh": "半夜，他们在一个小岛上看见了火光。", "vi": "Nửa đêm, họ nhìn thấy ánh lửa trên một hòn đảo nhỏ."},
@@ -287,14 +287,14 @@
   ]},
   {"lv": 6, "unit": 119, "title": "终点站", "title_vi": "Ga cuối", "paras": [
     [
-      {"zh": "秦朗穿着新制服去江城开会，会上宣布了他的新工作。", "vi": "Tần Lãng mặc bộ đồng phục mới đi Giang Thành họp, trong cuộc họp người ta công bố công việc mới của anh."},
-      {"zh": "他还要上台致辞，谈谈怎样治理小镇的安全问题。", "vi": "Anh còn phải lên phát biểu, nói về cách quản lý vấn đề an toàn ở thị trấn nhỏ."},
+      {"zh": "秦朗穿着新制服去江城开会，会上宣布了他的新工作。", "vi": "Tần Lãng mặc bộ đồng phục cảnh sát mới đi Giang Thành họp, trong cuộc họp người ta công bố công việc mới của anh."},
+      {"zh": "他还要上台致辞，谈谈怎样治理小镇的安全问题。", "vi": "Anh còn phải lên phát biểu, nói về cách quản lý an toàn, trật tự ở một thị trấn nhỏ."},
       {"zh": "“当警察，靠的不只是智力，还有对居民的忠诚。”他说到这儿，突然想起了一个人。", "vi": "“Làm cảnh sát không chỉ dựa vào trí lực, mà còn dựa vào lòng trung thành với người dân.” Nói đến đây, anh chợt nhớ tới một người."}
     ],
     [
       {"zh": "晚上下起了大雪，致使火车全部停开，几百名乘客滞留在车站里。", "vi": "Buổi tối tuyết rơi dày, khiến toàn bộ tàu hỏa ngừng chạy, mấy trăm hành khách mắc kẹt trong nhà ga."},
       {"zh": "有两个人为了座位吵起来，秦朗上前制止：“我保持中立，不过，这位奶奶应该先坐。”", "vi": "Có hai người cãi nhau vì chỗ ngồi, Tần Lãng bước tới ngăn lại: “Tôi giữ trung lập, nhưng bà cụ đây phải được ngồi trước.”"},
-      {"zh": "“说得好！”后面传来熟悉的声音，是来江城学习的米可。", "vi": "“Nói hay lắm!” Phía sau vang lên giọng nói quen thuộc, là Mễ Khả đến Giang Thành học tập."}
+      {"zh": "“说得好！”后面传来熟悉的声音，是来江城学习的米可。", "vi": "“Nói hay lắm!” Phía sau vang lên giọng nói quen thuộc, là Mễ Khả, cô sang Giang Thành học."}
     ],
     [
       {"zh": "手机信号中断了，车站的智能机器人也不说话了，两个人只好坐在地上聊天。", "vi": "Sóng điện thoại bị gián đoạn, con robot thông minh của nhà ga cũng im bặt, hai người đành ngồi dưới đất trò chuyện."},
@@ -319,7 +319,7 @@
       {"zh": "支流的小岛上有块石头，中央刻着一个大字，已经坏了一半。", "vi": "Trên hòn đảo nhỏ ở nhánh sông có một tảng đá, chính giữa khắc một chữ lớn, đã hỏng mất một nửa."},
       {"zh": "大家都说是“州”，秦朗把周边几个州的历史都查遍了，什么也没找到。", "vi": "Mọi người đều bảo là chữ “châu”, Tần Lãng đã tra hết lịch sử mấy châu ở vùng lân cận mà chẳng tìm được gì."},
       {"zh": "灰羽戴上眼镜：“你们把重心放错了。他们是坐船来的，这是‘舟’，就是小船。”", "vi": "Khôi Vũ đeo kính vào: “Các cháu đặt sai trọng tâm rồi. Họ đi thuyền đến, đây là chữ ‘chu’, tức là con thuyền nhỏ.”"},
-      {"zh": "字的下面还有一行：“不分种族，同坐一舟。大水退了，种子留下。”", "vi": "Dưới chữ ấy còn một dòng: “Không phân chủng tộc, cùng ngồi một thuyền. Nước lớn rút đi, hạt giống ở lại.”"},
+      {"zh": "字的下面还有一行：“不分种族，同坐一舟。大水退了，种子留下。”", "vi": "Dưới chữ ấy còn một dòng: “Không phân chủng tộc, cùng ngồi một thuyền. Nước lũ rút đi, hạt giống ở lại.”"},
       {"zh": "“是桃树的种子！”小柚叫起来，“原来镇上最早的桃树，是他们三个人种的！”", "vi": "“Là hạt giống cây đào!” Tiểu Dữu reo lên. “Thì ra những cây đào đầu tiên của trấn là do ba người họ trồng!”"}
     ],
     [
@@ -336,7 +336,7 @@
   ]},
   {"lv": 6, "unit": 121, "title": "第三个人", "title_vi": "Người thứ ba", "paras": [
     [
-      {"zh": "春天，园林里的几株桃树开花了，顾先生父亲的画展也开幕了，主题是“第三个人”。", "vi": "Mùa xuân, mấy cây đào trong vườn nở hoa, triển lãm tranh của cha ông Cố cũng khai mạc, chủ đề là “Người thứ ba”."},
+      {"zh": "春天，园林里的几株桃树开花了，顾先生父亲的画展也开幕了，主题是“第三个人”。", "vi": "Mùa xuân, mấy cây đào trong vườn nở hoa, triển lãm tranh của bố ông Cố cũng khai mạc, chủ đề là “Người thứ ba”."},
       {"zh": "画展由博物馆主办，苏棠主管布置。", "vi": "Triển lãm do bảo tàng đứng ra tổ chức, Tô Đường phụ trách bài trí."},
       {"zh": "她昼夜不停地忙了一个星期，小石给她当助手。", "vi": "Cô bận rộn ngày đêm suốt một tuần, Tiểu Thạch làm phụ tá cho cô."}
     ],
@@ -345,18 +345,18 @@
       {"zh": "两个小朋友抢一把椅子：“这把椅子的主权是我的！”", "vi": "Hai bạn nhỏ giành nhau một chiếc ghế: “Chủ quyền chiếc ghế này là của tớ!”"},
       {"zh": "米可说，谁再吵，就给谁注射一针，椅子马上空了出来，鹿爷爷拄着拐杖坐下了。", "vi": "Mễ Khả bảo đứa nào còn cãi nhau thì tiêm cho đứa ấy một mũi, chiếc ghế lập tức trống ra, ông Lộc chống gậy ngồi xuống."},
       {"zh": "院子里有一条铜船，是罗总请人铸造的。", "vi": "Trong sân có một con thuyền đồng, do sếp La thuê người đúc."},
-      {"zh": "这块地他本来要盖住宅，现在留给了桃树，欠顾家的钱，他也会逐年还清。", "vi": "Mảnh đất này ông vốn định xây nhà ở, giờ để lại cho những cây đào, tiền nợ nhà họ Cố ông cũng sẽ trả dần từng năm cho hết."}
+      {"zh": "旁边那块地他本来要盖住宅，现在留给了桃树，欠顾家的钱，他也会逐年还清。", "vi": "Mảnh đất bên cạnh ông vốn định xây nhà ở, giờ để lại cho những cây đào, tiền nợ nhà họ Cố ông cũng sẽ trả dần từng năm cho hết."}
     ],
     [
-      {"zh": "“诸位，我父亲的画从来不是主流。”顾先生说，“他注重的是水和光，还有诚实。”", "vi": "“Thưa các vị, tranh của cha tôi chưa bao giờ thuộc dòng chính.” Ông Cố nói. “Điều cụ chú trọng là nước và ánh sáng, và cả sự trung thực.”"},
-      {"zh": "他打开父亲的笔记本：有两页粘在了一起，苏棠昨天才把它们分开。", "vi": "Ông mở cuốn sổ tay của cha: có hai trang bị dính vào nhau, hôm qua Tô Đường mới tách ra được."},
+      {"zh": "“诸位，我父亲的画从来不是主流。”顾先生说，“他注重的是水和光，还有诚实。”", "vi": "“Thưa các vị, tranh của bố tôi chưa bao giờ thuộc dòng chính.” Ông Cố nói. “Điều cụ chú trọng là nước và ánh sáng, và cả sự trung thực.”"},
+      {"zh": "他打开父亲的笔记本：有两页粘在了一起，苏棠昨天才把它们分开。", "vi": "Ông mở cuốn sổ tay của bố: có hai trang bị dính vào nhau, hôm qua Tô Đường mới tách ra được."},
       {"zh": "里面藏着一条注释，说明了少画一个人的另一个原因：“船上的三个人，就是这幅画的签名。", "vi": "Bên trong giấu một dòng chú thích, nói rõ một lý do khác của việc vẽ thiếu một người: “Ba người trên thuyền chính là chữ ký của bức tranh này."},
       {"zh": "我可以学他们的画，但不能替他们签名，所以少画了一个。”", "vi": "Tôi có thể học theo tranh của họ, nhưng không thể ký tên thay họ, nên đã vẽ thiếu một người.”"},
       {"zh": "原来《春江图》没有主导的画家，它是三个人一起画的！", "vi": "Thì ra “Xuân Giang Đồ” không có họa sĩ chủ đạo nào, nó do ba người cùng vẽ!"}
     ],
     [
-      {"zh": "顾先生久久地注视着父亲的照片：“爸，现在大家都知道，您没有骗人。”", "vi": "Ông Cố nhìn mãi vào tấm ảnh của cha: “Cha ơi, bây giờ mọi người đều biết cha không lừa ai cả.”"},
-      {"zh": "小柚翻开本子，在“柳春”和“陶江”下面写道：第三个签名的人，叫什么月？", "vi": "Tiểu Dữu mở sổ, viết bên dưới “Liễu Xuân” và “Đào Giang”: Người ký tên thứ ba, tên là gì Nguyệt?"}
+      {"zh": "顾先生久久地注视着父亲的照片：“爸，现在大家都知道，您没有骗人。”", "vi": "Ông Cố nhìn mãi vào tấm ảnh của bố: “Bố ơi, bây giờ mọi người đều biết bố không lừa ai cả.”"},
+      {"zh": "小柚翻开本子，在“柳春”和“陶江”下面写道：第三个签名的人，叫什么月？", "vi": "Tiểu Dữu mở sổ, viết bên dưới “Liễu Xuân” và “Đào Giang”: Người ký tên thứ ba, họ gì tên Nguyệt?"}
     ]
   ]},
   {"lv": 6, "unit": 122, "title": "拉住月亮", "title_vi": "Giữ lấy mặt trăng", "paras": [
@@ -364,7 +364,7 @@
       {"zh": "剧院终于修好了，新的砖瓦在阳光下发亮，大厅又恢复了当年的庄严。", "vi": "Nhà hát cuối cùng đã sửa xong, gạch ngói mới sáng lên dưới nắng, đại sảnh lấy lại vẻ trang nghiêm năm nào."},
       {"zh": "为了付清费用，罗总把自己的一幢大楼转让了出去。", "vi": "Để trả hết chi phí, sếp La đã sang nhượng một tòa nhà lớn của mình."},
       {"zh": "许多老观众专程从外地赶来，小柚每天写一篇专题报道，牛主编也出版了她的第一本著作。", "vi": "Nhiều khán giả cũ cất công từ xa về, mỗi ngày Tiểu Dữu viết một bài chuyên đề, Tổng biên tập Ngưu cũng xuất bản tác phẩm đầu tay của mình."},
-      {"zh": "顾先生最忙，他要给父亲写一部传记。", "vi": "Ông Cố là người bận nhất, ông muốn viết một cuốn tiểu sử về cha."}
+      {"zh": "顾先生最忙，他要给父亲写一部传记。", "vi": "Ông Cố là người bận nhất, ông muốn viết một cuốn tiểu sử về bố."}
     ],
     [
       {"zh": "开门前一天，工人们忙着装卸道具和旧幕布，准备把月亮升上去。", "vi": "Một ngày trước khi mở cửa, công nhân bận bốc dỡ đạo cụ và tấm phông cũ, chuẩn bị kéo mặt trăng lên."},
@@ -379,7 +379,7 @@
       {"zh": "“你的专长是做菜，不是发呆！”她喊。", "vi": "“Sở trường của anh là nấu ăn, không phải ngẩn người!” Cô hét lên."}
     ],
     [
-      {"zh": "月亮又慢慢升了起来，照着幕布上壮丽的春江，灰羽庄重地向它鞠了一躬。", "vi": "Mặt trăng lại từ từ lên cao, soi xuống dòng xuân giang tráng lệ trên phông, Khôi Vũ trịnh trọng cúi chào nó."},
+      {"zh": "月亮又慢慢升了起来，照着幕布上壮丽的春江，灰羽庄重地向它鞠了一躬。", "vi": "Mặt trăng lại từ từ lên cao, soi xuống dòng sông xuân tráng lệ trên tấm phông, Khôi Vũ trịnh trọng cúi chào nó."},
       {"zh": "阿杰却没有抬头：“我是不是该去专科医院看看？这里疼。”他指着自己的心。", "vi": "A Kiệt lại chẳng ngẩng đầu: “Có phải anh nên đến bệnh viện chuyên khoa khám không? Chỗ này đau.” Anh chỉ vào tim mình."},
       {"zh": "苏棠握着绳子，想了很久：“这件事还可能有转折。明天演出结束，你在台上等我。”", "vi": "Tô Đường nắm sợi dây, nghĩ rất lâu: “Chuyện này có thể còn chuyển biến. Ngày mai diễn xong, anh đợi em trên sân khấu.”"}
     ]
@@ -390,7 +390,7 @@
       {"zh": "灰羽琢磨了一个冬天才写完它，着重写的不是谁错了，而是大家怎样互相原谅。", "vi": "Khôi Vũ nghiền ngẫm cả mùa đông mới viết xong, bà nhấn mạnh không phải ai sai, mà là mọi người tha thứ cho nhau thế nào."}
     ],
     [
-      {"zh": "演出以前，全场先为顾先生的父亲举行了一分钟的追悼。", "vi": "Trước buổi diễn, cả khán phòng dành một phút tưởng niệm cha của ông Cố."},
+      {"zh": "演出以前，全场先为顾先生的父亲举行了一分钟的追悼。", "vi": "Trước buổi diễn, cả khán phòng dành một phút tưởng niệm bố của ông Cố."},
       {"zh": "“他的画那么卓越，做人也有自己的准则。”何镇长说。", "vi": "“Tranh của ông cụ xuất sắc như thế, mà cách làm người cũng có chuẩn mực riêng.” Trấn trưởng Hà nói."}
     ],
     [
@@ -398,7 +398,7 @@
       {"zh": "他要替朋友挡一颗子弹，然后壮烈地倒下。", "vi": "Anh phải đỡ một viên đạn thay bạn, rồi oanh liệt ngã xuống."},
       {"zh": "谁知那颗子弹是巧克力做的，正好飞进他嘴里。", "vi": "Nào ngờ viên đạn ấy làm bằng sô cô la, bay trúng ngay vào miệng anh."},
       {"zh": "他保持着倒下的姿态，忍不住说：“滋味不错！”", "vi": "Anh giữ nguyên tư thế ngã xuống, không nhịn được nói: “Mùi vị khá lắm!”"},
-      {"zh": "观众笑得停不下来，最后全场自发地站起来鼓掌。", "vi": "Khán giả cười không dứt, cuối cùng cả khán phòng tự động đứng dậy vỗ tay."}
+      {"zh": "观众笑得停不下来，最后全场自发地站起来鼓掌。", "vi": "Khán giả cười không dứt, cuối cùng cả khán phòng tự phát đứng dậy vỗ tay."}
     ],
     [
       {"zh": "罗总坐在最后一排，灰羽走过去说：“过去的事，我不追究了。”", "vi": "Sếp La ngồi ở hàng cuối, Khôi Vũ đi tới nói: “Chuyện cũ, tôi không truy cứu nữa.”"},
@@ -420,7 +420,7 @@
     ],
     [
       {"zh": "青松穿着租赁来的西装，满头是汗。", "vi": "Thanh Tùng mặc bộ vest đi thuê, mồ hôi đầy đầu."},
-      {"zh": "“第一题：你在照片背面用拼音字母写过什么？”", "vi": "“Câu một: anh từng viết gì bằng chữ cái phiên âm ở mặt sau những tấm ảnh?”"},
+      {"zh": "“第一题：你在照片背面用拼音字母写过什么？”", "vi": "“Câu một: cậu từng viết gì bằng chữ cái phiên âm ở mặt sau những tấm ảnh?”"},
       {"zh": "“‘你笑的时候，我忘了按快门。’”", "vi": "“‘Khi em cười, anh quên cả bấm máy.’”"},
       {"zh": "“第二题：小柚用过的本子，总和是多少？”", "vi": "“Câu hai: tổng cộng Tiểu Dữu đã dùng bao nhiêu cuốn sổ?”"},
       {"zh": "“二十七本！”", "vi": "“Hai mươi bảy cuốn!”"},
@@ -439,13 +439,13 @@
     ],
     [
       {"zh": "门开了，小柚自己走了出来：“婚姻自主，谁也阻碍不了！不过，先让我看看照片！”", "vi": "Cửa mở, Tiểu Dữu tự bước ra: “Hôn nhân là do mình tự chủ, không ai cản được đâu! Nhưng mà cho em xem ảnh trước đã!”"},
-      {"zh": "灰羽接过照片，手抖了起来：“这位燕月……是教我画月亮的师傅。她从没告诉过我她的名字。”", "vi": "Khôi Vũ đón tấm ảnh, tay run lên: “Cô Yến Nguyệt này… là sư phụ đã dạy tôi vẽ mặt trăng. Bà chưa từng cho tôi biết tên mình.”"}
+      {"zh": "灰羽接过照片，手抖了起来：“这位燕月……是教我画月亮的师傅。她从没告诉过我她的名字。”", "vi": "Khôi Vũ đón tấm ảnh, tay run lên: “Cụ Yến Nguyệt này… là sư phụ đã dạy bà vẽ mặt trăng. Cụ chưa từng cho bà biết tên mình.”"}
     ]
   ]},
   {"lv": 6, "unit": 125, "title": "月在，船亦在", "title_vi": "Trăng còn, thuyền cũng còn", "paras": [
     [
       {"zh": "婚礼在旧月亮下面开始了，剧院里坐了两百人左右。", "vi": "Lễ cưới bắt đầu dưới mặt trăng cũ, trong nhà hát có khoảng hai trăm người ngồi dự."},
-      {"zh": "牛主编当主持人，她的作风一点儿没变：“遵循桃溪的老规矩，新郎先说话，看纸条算作弊！”", "vi": "Tổng biên tập Ngưu làm chủ hôn, phong cách của bà chẳng thay đổi chút nào: “Tuân theo lệ cũ của Đào Khê, chú rể nói trước, nhìn giấy là gian lận!”"},
+      {"zh": "牛主编当主持人，她的作风一点儿没变：“遵循桃溪的老规矩，新郎先说话，看纸条算作弊！”", "vi": "Tổng biên tập Ngưu làm người dẫn chương trình, phong cách của bà chẳng thay đổi chút nào: “Tuân theo lệ cũ của Đào Khê, chú rể nói trước, nhìn giấy là gian lận!”"},
       {"zh": "青松的嘴唇动了几下：“我不会说话，只会看你。我想看一辈子。”", "vi": "Môi Thanh Tùng mấp máy mấy cái: “Anh không khéo nói, chỉ biết ngắm em. Anh muốn ngắm cả đời.”"},
       {"zh": "戒指上没有钻石，只有一个小小的月亮，小柚却哭了很久。", "vi": "Trên nhẫn không có kim cương, chỉ có một mặt trăng nhỏ xíu, vậy mà Tiểu Dữu khóc rất lâu."}
     ],
@@ -457,7 +457,7 @@
       {"zh": "画的名字是我师傅燕月起的，她没有写自己。", "vi": "Tên bức tranh là do sư phụ Yến Nguyệt của tôi đặt, bà không viết mình vào đó."},
       {"zh": "我钻研了一辈子怎么画月亮，今天才明白，她就是月亮。”", "vi": "Tôi nghiên cứu cả đời cách vẽ mặt trăng, hôm nay mới hiểu, bà chính là mặt trăng.”"},
       {"zh": "大家抬起头，月亮静静地照着台上的《春江图》：月在，船亦在。", "vi": "Mọi người ngẩng đầu, mặt trăng lặng lẽ soi xuống “Xuân Giang Đồ” trên sân khấu: trăng còn, thuyền cũng còn."},
-      {"zh": "顾先生擦了擦眼睛：“父亲守住了他们的签名，也守住了自己的尊严。”", "vi": "Ông Cố lau mắt: “Cha tôi đã giữ được chữ ký của họ, cũng giữ được tôn nghiêm của chính mình.”"}
+      {"zh": "顾先生擦了擦眼睛：“父亲守住了他们的签名，也守住了自己的尊严。”", "vi": "Ông Cố lau mắt: “Bố tôi đã giữ được chữ ký của họ, cũng giữ được tôn nghiêm của chính mình.”"}
     ],
     [
       {"zh": "晚饭由阿杰做东，苏棠管着他，不许他偷吃。", "vi": "Bữa tối do A Kiệt đứng ra chiêu đãi, Tô Đường ở bên canh chừng, không cho anh ăn vụng."},

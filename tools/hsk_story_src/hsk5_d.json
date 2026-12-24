@@ -21,8 +21,8 @@
           "vi": "Chiều muộn hôm sau, có người mang đến một bưu kiện, là Thanh Tùng gửi."
         },
         {
-          "zh": "打开一看，里面是一个白色的小台灯，包括一张很薄的卡片。",
-          "vi": "Mở ra xem, bên trong là một chiếc đèn bàn nhỏ màu trắng, kèm theo một tấm thiệp rất mỏng."
+          "zh": "打开一看，里面的东西不多，包括一个白色的小台灯和一张很薄的卡片。",
+          "vi": "Mở ra xem, đồ bên trong không nhiều, bao gồm một chiếc đèn bàn nhỏ màu trắng và một tấm thiệp rất mỏng."
         },
         {
           "zh": "卡片上写着：“送给总是熬夜的人。”",
@@ -30,7 +30,7 @@
         },
         {
           "zh": "没过多久，青松就来了，说要帮她安装。",
-          "vi": "Chẳng bao lâu sau, Thanh Tùng tới, bảo là để lắp giúp cô."
+          "vi": "Chẳng bao lâu sau, Thanh Tùng tới, bảo là đến lắp đèn giúp cô."
         },
         {
           "zh": "他把台灯摆在书桌左边，房间一下子亮了。",
@@ -74,7 +74,7 @@
       [
         {
           "zh": "第二天一早，小柚第一个到报社报到。",
-          "vi": "Sáng sớm hôm sau, Tiểu Dữu là người đầu tiên có mặt ở tòa soạn."
+          "vi": "Sáng sớm hôm sau, Tiểu Dữu là người đầu tiên đến tòa soạn điểm danh."
         },
         {
           "zh": "牛主编把一份报告放在桌上：“你看，我们的读者里，六十岁以上的比例越来越高。”",
@@ -96,13 +96,13 @@
         },
         {
           "zh": "她还说，资料室里保留着很多老东西，有必要去整理一下，让青松帮忙。",
-          "vi": "Bà còn nói, phòng tư liệu còn giữ lại rất nhiều đồ cũ, cần phải dọn dẹp một chút, để Thanh Tùng phụ giúp."
+          "vi": "Bà còn nói, phòng tư liệu vẫn giữ lại rất nhiều đồ cũ, cần phải vào sắp xếp lại một chút, để Thanh Tùng phụ giúp."
         }
       ],
       [
         {
           "zh": "阿杰在旁边抱怨：“资料室又冷又湿，上次我去找东西，回家盖了两床被子还感冒了。”",
-          "vi": "A Kiệt ở bên cạnh than thở: “Phòng tư liệu vừa lạnh vừa ẩm, lần trước tôi vào tìm đồ, về nhà đắp hai cái chăn mà vẫn bị cảm.”"
+          "vi": "A Kiệt ở bên cạnh than phiền: “Phòng tư liệu vừa lạnh vừa ẩm, lần trước tôi vào tìm đồ, về nhà đắp hai cái chăn mà vẫn bị cảm.”"
         },
         {
           "zh": "当了这么多年编辑，他最想避免的事，就是去资料室。",
@@ -188,7 +188,7 @@
         },
         {
           "zh": "青松没表现出什么，便把照片放回了盒子。",
-          "vi": "Thanh Tùng không tỏ thái độ gì, liền đặt tấm ảnh trở lại hộp."
+          "vi": "Thanh Tùng không biểu lộ gì, liền đặt tấm ảnh trở lại hộp."
         },
         {
           "zh": "小柚不知道怎么表达，只在本子上写下“他们是谁”，标点是一个大大的问号。",
@@ -201,12 +201,12 @@
     "lv": 5,
     "unit": 3,
     "title": "一块蓝布",
-    "title_vi": "Tấm vải xanh",
+    "title_vi": "Tấm vải xanh lam",
     "paras": [
       [
         {
           "zh": "小柚发现，铁盒子底下还有一块蓝布，照片原来都包在布里。",
-          "vi": "Tiểu Dữu phát hiện dưới đáy hộp sắt còn có một tấm vải xanh, hóa ra ảnh vốn được gói trong tấm vải đó."
+          "vi": "Tiểu Dữu phát hiện dưới đáy hộp sắt còn có một tấm vải xanh lam, hóa ra ảnh vốn được gói trong tấm vải đó."
         },
         {
           "zh": "她去问牛主编，这个盒子是哪个部门的。",
@@ -254,7 +254,7 @@
         },
         {
           "zh": "小柚不耐烦地踩了一下地：“我睡不着嘛！”",
-          "vi": "Tiểu Dữu sốt ruột giậm chân một cái: “Tớ không ngủ được mà!”"
+          "vi": "Tiểu Dữu mất kiên nhẫn, giậm chân một cái: “Tớ không ngủ được mà!”"
         },
         {
           "zh": "最后，她还是决定采取青松的办法。",
@@ -286,7 +286,7 @@
         },
         {
           "zh": "阿杰看着照片说：“这是老车站！以前的长途汽车就停在这儿，车厢超级小。现在那里变成车库了。”",
-          "vi": "A Kiệt nhìn ảnh nói: “Đây là bến xe cũ! Hồi trước xe đường dài đỗ ở đây, toa xe bé tí. Giờ chỗ đó thành nhà xe rồi.”"
+          "vi": "A Kiệt nhìn ảnh nói: “Đây là bến xe cũ! Hồi trước xe đường dài đỗ ở đây, khoang xe bé tí. Giờ chỗ đó thành nhà xe rồi.”"
         },
         {
           "zh": "“那时候纸厂的产品卖到很多地方，桃溪可热闹了。”",
@@ -294,7 +294,7 @@
         },
         {
           "zh": "小柚说：“五十年的差距真大，很多老房子都拆了。”",
-          "vi": "Tiểu Dữu nói: “Năm mươi năm khác nhau nhiều thật, bao nhiêu nhà cũ đều bị dỡ cả rồi.”"
+          "vi": "Tiểu Dữu nói: “Khoảng cách năm mươi năm lớn thật, bao nhiêu nhà cũ đều bị dỡ cả rồi.”"
         },
         {
           "zh": "隔壁有两个人在吵架，声音很吵，可她一点也没注意。",
@@ -312,7 +312,7 @@
         },
         {
           "zh": "“这座桥朝东，照片是早上拍的。”他说，“这是常识，太阳在他们后面。”",
-          "vi": "“Cây cầu này quay về hướng đông, ảnh chụp vào buổi sáng.” Anh nói. “Chuyện đó dễ thôi, mặt trời ở sau lưng họ.”"
+          "vi": "“Cây cầu này quay về hướng đông, ảnh chụp vào buổi sáng.” Anh nói. “Đây là kiến thức cơ bản thôi, mặt trời ở sau lưng họ.”"
         },
         {
           "zh": "小柚笑了：“你曾经说你不爱说话，可一说到照片，就停不下来。”",
@@ -320,7 +320,7 @@
         },
         {
           "zh": "她决定彻底弄清楚，照片上的两个人到底是谁。",
-          "vi": "Cô quyết định phải tìm hiểu cho bằng được hai người trong ảnh rốt cuộc là ai."
+          "vi": "Cô quyết định phải làm rõ đến cùng xem hai người trong ảnh rốt cuộc là ai."
         }
       ]
     ]
@@ -341,8 +341,8 @@
           "vi": "Dưới cầu có một cái ao nhỏ, mấy chú vịt con đang chơi bên cạnh."
         },
         {
-          "zh": "一位鸭奶奶告诉他们，大家都称这座桥为“老石桥”，它比报社成立的时间还早一百年。",
-          "vi": "Một bà vịt kể với họ rằng mọi người gọi cây cầu này là “cầu đá cũ”, nó còn có trước ngày tòa soạn thành lập cả trăm năm."
+          "zh": "一位鸭奶奶告诉他们，大家都称这座桥为“老石桥”，它比报社成立的时间还早几百年。",
+          "vi": "Một bà vịt kể với họ rằng mọi người gọi cây cầu này là “cầu đá cũ”, nó còn có trước ngày tòa soạn thành lập mấy trăm năm."
         },
         {
           "zh": "小柚不知道该怎么称呼她，青松小声说：“叫奶奶就行。”",
@@ -435,12 +435,12 @@
           "vi": "Thanh Tùng lấy thước đo tấm ảnh cũ, rồi lật lại xem mặt sau."
         },
         {
-          "zh": "除了日期，那里还有一个很抽象的小画，像一对翅膀，又像一片叶子。",
-          "vi": "Ngoài ngày tháng, ở đó còn vẽ một hình nhỏ rất trừu tượng, trông như một đôi cánh, lại giống một chiếc lá."
+          "zh": "除了日期和一行看不清的字，还有一个抽象的小画，像一对翅膀，又像一片叶子。",
+          "vi": "Ngoài ngày tháng và một dòng chữ không đọc rõ, còn có một hình vẽ nhỏ trừu tượng, trông như một đôi cánh, lại giống một chiếc lá."
         },
         {
           "zh": "“这是很初级的画法，不像画家画的。”他说。",
-          "vi": "“Nét vẽ rất đơn giản, không giống họa sĩ vẽ.” Anh nói."
+          "vi": "“Cách vẽ này rất sơ đẳng, không giống họa sĩ vẽ.” Anh nói."
         },
         {
           "zh": "下班时，楼下宠物店的小狗冲出来，对着他们叫个不停。",
@@ -452,7 +452,7 @@
         },
         {
           "zh": "牛主编说，下个月要带她出席一个记者交流会，让她先出示一份充分的计划，好把故事持续写下去。",
-          "vi": "Tổng biên tập Ngưu còn nói tháng sau sẽ dẫn cô đi dự một buổi giao lưu phóng viên, bảo cô trình trước một bản kế hoạch đầy đủ để câu chuyện này được viết tiếp lâu dài."
+          "vi": "Tổng biên tập Ngưu nói tháng sau sẽ dẫn cô đi dự một buổi giao lưu phóng viên, bảo cô trình trước một bản kế hoạch đầy đủ để câu chuyện này được viết tiếp lâu dài."
         },
         {
           "zh": "出口的灯亮着，小柚心里也亮了一点。",
@@ -514,7 +514,7 @@
         },
         {
           "zh": "她想起铁盒子里那张有彩虹的照片，心里一阵刺激，可今晚她没带照片来。",
-          "vi": "Cô nhớ ra tấm ảnh có cầu vồng trong hộp sắt, trong lòng chợt xao động, nhưng tối nay cô không mang ảnh theo."
+          "vi": "Cô nhớ ra tấm ảnh có cầu vồng trong hộp sắt, trong lòng bỗng rộn lên phấn khích, nhưng tối nay cô không mang ảnh theo."
         },
         {
           "zh": "窗外响起了新年的鞭炮声，青松在桌子下面轻轻拉住了她的手。",
@@ -540,7 +540,7 @@
         },
         {
           "zh": "镇东有一座新大厦，一楼有一家大型超市，老板是一头大象，大家叫他大象伯伯。",
-          "vi": "Phía đông trấn có một tòa nhà mới, tầng một là một siêu thị lớn, chủ là một chú voi, mọi người gọi là bác Voi."
+          "vi": "Phía đông trấn có một tòa nhà lớn mới xây, tầng một là một siêu thị lớn, ông chủ là voi, mọi người gọi là bác Voi."
         }
       ],
       [
@@ -554,7 +554,7 @@
         },
         {
           "zh": "“那时候，纸厂是桃溪的代表，促进了整个小镇的发展。”",
-          "vi": "“Hồi đó nhà máy giấy là bộ mặt của Đào Khê, thúc đẩy cả thị trấn phát triển.”"
+          "vi": "“Hồi đó nhà máy giấy là đại diện tiêu biểu của Đào Khê, thúc đẩy cả thị trấn phát triển.”"
         },
         {
           "zh": "小柚问：“那您认识这两个人吗？”",
@@ -602,7 +602,7 @@
         },
         {
           "zh": "听说他以前在当地电影队工作，担任过导演，拍过很多桃溪的风景。",
-          "vi": "Nghe nói cụ từng làm ở đội chiếu phim địa phương, từng đảm nhiệm vai trò đạo diễn, quay rất nhiều cảnh Đào Khê."
+          "vi": "Nghe nói cụ từng làm ở đội làm phim địa phương, từng đảm nhiệm vai trò đạo diễn, quay rất nhiều phong cảnh Đào Khê."
         },
         {
           "zh": "可是她太倒霉了：先是船晚了半小时，耽误了时间；到达小岛时，又下起了大雨。",
@@ -612,7 +612,7 @@
       [
         {
           "zh": "老导演住在一个旧楼的三单元，屋里很简单，生活看起来有点单调。",
-          "vi": "Ông đạo diễn già sống ở cụm nhà số ba của một tòa nhà cũ, trong nhà rất đơn sơ, cuộc sống trông có vẻ hơi đơn điệu."
+          "vi": "Cụ đạo diễn sống ở đơn nguyên ba của một tòa nhà cũ, trong nhà rất đơn sơ, cuộc sống trông có vẻ hơi đơn điệu."
         },
         {
           "zh": "他给小柚倒了一杯淡茶，说：“我年轻时很单纯，单位给的待遇不高，可大家都很开心。”",
@@ -620,7 +620,7 @@
         },
         {
           "zh": "“后来家里买房，贷款压力太大，导致我只好离开桃溪。”",
-          "vi": "“Về sau nhà mua nhà, áp lực khoản vay lớn quá, khiến tôi đành phải rời Đào Khê.”"
+          "vi": "“Về sau gia đình tôi mua nhà, áp lực khoản vay lớn quá, khiến tôi đành phải rời Đào Khê.”"
         },
         {
           "zh": "他看了照片，摇摇头，说不认识，只说这座桥以前是年轻人最爱去的地方。",
@@ -638,7 +638,7 @@
         },
         {
           "zh": "小柚说：“你让我一个人在雨里等，不太道德吧？”",
-          "vi": "Tiểu Dữu nói: “Anh để em đứng đợi một mình trong mưa thế này, không có đạo đức lắm đâu nhé?”"
+          "vi": "Tiểu Dữu nói: “Anh để em một mình đứng đợi trong mưa, thế có hơi thiếu đạo đức không đấy?”"
         },
         {
           "zh": "青松笑了：“所以我来了啊。”",
@@ -678,7 +678,7 @@
         },
         {
           "zh": "“所以在镇上人心里，它的地位很高。”",
-          "vi": "“Thế nên trong lòng người dân trấn này, nó có vị trí rất cao.”"
+          "vi": "“Thế nên trong lòng người dân trấn này, nó có địa vị rất cao.”"
         },
         {
           "zh": "他又说：“做人的道理也一样，站得稳，才能等待。”",
@@ -696,7 +696,7 @@
         },
         {
           "zh": "小柚想去镇政府登记，查一查当年纸厂的人，可是手机的电池却没电了。",
-          "vi": "Tiểu Dữu muốn lên ủy ban trấn đăng ký tra cứu những người làm ở nhà máy giấy năm đó, nhưng pin điện thoại lại hết sạch."
+          "vi": "Tiểu Dữu muốn lên ủy ban trấn đăng ký, tra xem những ai từng làm ở nhà máy giấy năm đó, nhưng pin điện thoại lại hết sạch."
         },
         {
           "zh": "她觉得自己像动画片里的人物，越着急越出错。",
@@ -744,7 +744,7 @@
         },
         {
           "zh": "她逗他：“你对待照片，比对待我还认真。”",
-          "vi": "Cô trêu anh: “Anh đối xử với ảnh còn chu đáo hơn với em.”"
+          "vi": "Cô trêu anh: “Anh đối xử với ảnh còn nghiêm túc hơn với em.”"
         },
         {
           "zh": "青松说：“你又不是我的对手，你是我的对象。”",
@@ -766,7 +766,7 @@
         },
         {
           "zh": "她觉得这座桥很独特，它独立地度过了五十个冬天，看过太多的故事。",
-          "vi": "Cô thấy cây cầu này thật đặc biệt, nó đã một mình trải qua năm mươi mùa đông, chứng kiến biết bao câu chuyện."
+          "vi": "Cô thấy cây cầu này rất độc đáo, nó đã một mình trải qua năm mươi mùa đông, chứng kiến biết bao câu chuyện."
         },
         {
           "zh": "阿杰说要把存的零钱都拿去银行兑换，下次请大家吃更好的，小柚说这顿已经够好了，再请就多余了。",
@@ -802,7 +802,7 @@
       [
         {
           "zh": "可是小柚反而发愁了：信越来越多，答案却还是没有。",
-          "vi": "Thế nhưng Tiểu Dữu lại thấy buồn rầu: thư ngày càng nhiều mà đáp án thì vẫn chưa có."
+          "vi": "Thế nhưng Tiểu Dữu ngược lại đâm ra lo lắng: thư ngày càng nhiều mà đáp án thì vẫn chưa có."
         },
         {
           "zh": "她反复翻着那张照片，忽然发现，山羊姑娘的耳朵上戴着一只小耳环，形状像一朵桃花。",
@@ -898,7 +898,7 @@
         },
         {
           "zh": "牛主编点点头：“对，记者就要这样奋斗。非要等答案自己来，是等不到的。”",
-          "vi": "Tổng biên tập Ngưu gật đầu: “Đúng, làm phóng viên là phải nỗ lực như vậy. Cứ nhất định chờ đáp án tự tìm đến thì sẽ chẳng bao giờ có.”"
+          "vi": "Tổng biên tập Ngưu gật đầu: “Đúng, làm phóng viên là phải phấn đấu như vậy. Cứ nhất định chờ đáp án tự tìm đến thì sẽ chẳng bao giờ có.”"
         },
         {
           "zh": "窗外的风景慢慢暗了，小柚觉得，答案离她越来越近了。",
@@ -945,8 +945,8 @@
           "vi": "Vị độc giả là một bà Thỏ, mùa đông trời hanh khô, cổ họng bà không tốt, Tiểu Dữu bèn dìu bà đi từng bước."
         },
         {
-          "zh": "兔奶奶说，那个年代刚开始改革，镇上的妇女都去纸厂上班，生活改善了很多。",
-          "vi": "Bà Thỏ kể, thời ấy vừa bắt đầu cải cách, phụ nữ trong trấn đều vào nhà máy giấy làm việc, đời sống được cải thiện nhiều."
+          "zh": "兔奶奶说，后来国家开始改革，镇上的妇女都去纸厂上班，生活改善了很多。",
+          "vi": "Bà Thỏ kể, về sau đất nước bắt đầu cải cách, phụ nữ trong trấn đều vào nhà máy giấy làm việc, đời sống được cải thiện nhiều."
         },
         {
           "zh": "她还说，照片里姑娘们穿的服装，就是当时最流行的样子。",
@@ -1008,13 +1008,13 @@
         },
         {
           "zh": "信里说：“个别人以为照片上的两个人是一家人，其实根本不是。那座桥，是我们年轻人告别的地方。”",
-          "vi": "Thư viết: “Có vài người tưởng hai người trong ảnh là người một nhà, thực ra hoàn toàn không phải. Cây cầu ấy là nơi tụi trẻ chúng tôi chia tay nhau.”"
+          "vi": "Thư viết: “Có vài người tưởng hai người trong ảnh là người một nhà, thực ra hoàn toàn không phải. Cây cầu ấy là nơi đám trẻ chúng tôi từ biệt nhau.”"
         }
       ],
       [
         {
           "zh": "“告别？谁要走？”小柚赶快把信读了两遍，可后面没有再写。",
-          "vi": "“Chia tay? Ai phải đi?” Tiểu Dữu vội đọc lại lá thư hai lần, nhưng phía sau không viết gì thêm."
+          "vi": "“Từ biệt? Ai phải đi?” Tiểu Dữu vội đọc lá thư hai lượt, nhưng phía sau không viết gì thêm."
         },
         {
           "zh": "大家看完各自说了感想：阿杰觉得很浪漫，青松觉得要赶紧去看看那位老人。",
@@ -1062,7 +1062,7 @@
         },
         {
           "zh": "“这件事不该由我来公开，对她不公平。”",
-          "vi": "“Chuyện này không nên để tôi nói ra, như vậy không công bằng với cô ấy.”"
+          "vi": "“Chuyện này không nên do tôi công khai, như vậy không công bằng với cô ấy.”"
         },
         {
           "zh": "屋里放着古典音乐，羊大叔小声说，他姑姑以前也在纸厂上班。",
@@ -1080,7 +1080,7 @@
         },
         {
           "zh": "大家都说：“恭喜你！”只有在看股票的阿杰没听见。",
-          "vi": "Mọi người đều nói: “Chúc mừng em!” Chỉ có A Kiệt đang mải xem cổ phiếu là không nghe thấy."
+          "vi": "Mọi người đều nói: “Chúc mừng nhé!” Chỉ có A Kiệt đang mải xem cổ phiếu là không nghe thấy."
         },
         {
           "zh": "第二天一早，报社的电话响了，一个很轻的声音问能不能看看原照片，却不肯留名字。",

@@ -8,7 +8,7 @@
       [
         {
           "zh": "随着年底越来越近，桃溪镇的人都开始准备河灯节了。",
-          "vi": "Cuối năm càng đến gần, người dân trấn Đào Khê đều bắt đầu chuẩn bị cho lễ hội đèn sông."
+          "vi": "Cùng với những ngày cuối năm đang đến gần, người dân trấn Đào Khê đều bắt đầu chuẩn bị cho lễ hội đèn sông."
         },
         {
           "zh": "牛主编把小柚叫到办公室，说明了今年的任务：“所有关于河灯节的新闻，都交给你来写。”",
@@ -25,15 +25,15 @@
           "vi": "Tiểu Dữu cầm cuốn sổ nhỏ màu vàng, đến quán trà nhà họ Liễu trước."
         },
         {
-          "zh": "柳奶奶的孙子小山正在门口抬一台旧电视。",
-          "vi": "Cháu trai của bà Liễu là Tiểu Sơn đang khiêng một chiếc tivi cũ ở cửa."
+          "zh": "柳奶奶的小孙子小山正在门口抬一台旧电视。",
+          "vi": "Cháu trai út của bà Liễu là Tiểu Sơn đang khiêng một chiếc tivi cũ ở cửa."
         },
         {
           "zh": "他是硕士，刚从城里回来过年。",
           "vi": "Cậu ấy là thạc sĩ, vừa từ thành phố về ăn Tết."
         },
         {
-          "zh": "“奶奶说，做河灯要按顺序来，先做灯，再写想说的话。”小山笑着说。",
+          "zh": "“奶奶说，做河灯要按顺序来，先做灯，再写想说的话。”他笑着说。",
           "vi": "“Bà tôi bảo làm đèn sông phải theo thứ tự, làm đèn trước rồi mới viết lời muốn nói.” Tiểu Sơn cười nói."
         }
       ],
@@ -62,7 +62,7 @@
       [
         {
           "zh": "周一早上，牛主编提前半小时到了报社，要和大家讨论河灯节的新闻。",
-          "vi": "Sáng thứ Hai, tổng biên tập Ngưu đến tòa soạn sớm nửa tiếng để cùng mọi người thảo luận về tin tức lễ hội đèn sông."
+          "vi": "Sáng thứ Hai, Tổng biên tập Ngưu đến tòa soạn sớm nửa tiếng để cùng mọi người thảo luận về tin tức lễ hội đèn sông."
         },
         {
           "zh": "阿杰第一个提了想法：“我想写节日的小吃，特点是又便宜又好吃，比如放了很多糖的红豆汤。”",
@@ -180,7 +180,7 @@
         },
         {
           "zh": "小柚喝了一口：“今天的汤味道有点儿咸。”",
-          "vi": "Tiểu Dữu húp một ngụm: “Canh hôm nay hơi mặn.”"
+          "vi": "Tiểu Dữu húp một ngụm: “Canh hôm nay vị hơi mặn.”"
         },
         {
           "zh": "“不是汤咸，是你心里不舒服。”米可说，“你是不是误会青松了？”",
@@ -319,7 +319,7 @@
     "lv": 4,
     "unit": 33,
     "title": "节目单上的名字",
-    "title_vi": "Cái tên trên chương trình",
+    "title_vi": "Cái tên trên tờ chương trình",
     "paras": [
       [
         {
@@ -350,7 +350,7 @@
         },
         {
           "zh": "“没那么严重吧？要是你想知道，就去问他呀。”阿杰说。",
-          "vi": "“Làm gì nghiêm trọng thế? Nếu muốn biết thì cứ đi hỏi anh ấy.” A Kiệt nói."
+          "vi": "“Làm gì nghiêm trọng thế? Nếu em muốn biết thì cứ đi hỏi cậu ấy.” A Kiệt nói."
         },
         {
           "zh": "可小柚从小就养成了一个习惯：心里有事，就不说出来。",
@@ -385,20 +385,20 @@
     "paras": [
       [
         {
-          "zh": "河灯节的晚上，桥边站满了人，一切都很热闹。",
+          "zh": "河灯节晚上，桥边站满了人，一切都很热闹。",
           "vi": "Tối lễ hội đèn sông, bên cầu chật kín người, mọi thứ đều rất náo nhiệt."
         },
         {
           "zh": "介绍节目的熊大叔很幽默，引起了很多笑声。",
-          "vi": "Chú Gấu dẫn chương trình rất hài hước, khiến mọi người cười không ngớt."
+          "vi": "Bác Gấu dẫn chương trình rất hài hước, khiến mọi người cười không ngớt."
         },
         {
           "zh": "到了青松的节目，白兰走上台说：“这位优秀的学生只学了两个月。”",
           "vi": "Đến tiết mục của Thanh Tùng, Bạch Lan bước lên sân khấu nói: “Cậu học trò xuất sắc này mới học có hai tháng.”"
         },
         {
-          "zh": "“他想以这首《永远的桃溪》，送给一个对他很重要的人。”",
-          "vi": "“Cậu ấy muốn dùng bài 《Đào Khê mãi mãi》 này để tặng một người rất quan trọng với mình.”"
+          "zh": "“他想以这首《永远的桃溪》，感谢一个对他很重要的人。”",
+          "vi": "“Cậu ấy muốn dùng bài ‘Đào Khê mãi mãi’ này để cảm ơn một người rất quan trọng với mình.”"
         },
         {
           "zh": "“还有，我和大熊下个月就要结婚了，欢迎大家来！”",
@@ -407,8 +407,8 @@
       ],
       [
         {
-          "zh": "小柚这才明白，是自己以为错了。",
-          "vi": "Lúc này Tiểu Dữu mới hiểu ra, là mình đã tưởng sai."
+          "zh": "小柚这才明白，她以为的都不是真的。",
+          "vi": "Lúc này Tiểu Dữu mới hiểu ra, những điều cô tưởng đều không phải là thật."
         },
         {
           "zh": "她想起对青松的第一印象：一只不爱说话的狐狸。",
@@ -416,7 +416,7 @@
         },
         {
           "zh": "现在她才知道，他的优点就是把关心都放在心里。",
-          "vi": "Giờ cô đã biết, ưu điểm của anh là để hết sự quan tâm trong lòng."
+          "vi": "Giờ cô mới biết, ưu điểm của anh là để hết sự quan tâm trong lòng."
         }
       ],
       [
@@ -498,7 +498,7 @@
         },
         {
           "zh": "第二天，牛主编说，报社的工作增加了，正在招聘新的记者，青松暂时要一个人拍所有的照片。",
-          "vi": "Hôm sau, tổng biên tập Ngưu nói công việc của tòa soạn tăng lên, đang tuyển phóng viên mới, tạm thời Thanh Tùng phải một mình chụp hết ảnh."
+          "vi": "Hôm sau, Tổng biên tập Ngưu nói công việc của tòa soạn tăng lên, đang tuyển phóng viên mới, tạm thời Thanh Tùng phải một mình chụp hết ảnh."
         }
       ],
       [
@@ -512,7 +512,7 @@
         },
         {
           "zh": "青松笑了：“这是我的责任，我应该早点儿告诉你。你打开信封了吗？”",
-          "vi": "Thanh Tùng cười: “Là lỗi của anh, lẽ ra anh phải nói với em sớm hơn. Em mở phong thư chưa?”"
+          "vi": "Thanh Tùng cười: “Đây là trách nhiệm của anh, lẽ ra anh phải nói với em sớm hơn. Em mở phong thư chưa?”"
         }
       ],
       [
@@ -526,7 +526,7 @@
         },
         {
           "zh": "“要是你允许的话，咱们一起去？”青松问。",
-          "vi": "“Nếu em đồng ý thì mình cùng đi nhé?” Thanh Tùng hỏi."
+          "vi": "“Nếu em cho phép thì mình cùng đi nhé?” Thanh Tùng hỏi."
         },
         {
           "zh": "“这是约会吗？”“是。”",
@@ -562,7 +562,7 @@
         },
         {
           "zh": "她还把林小雨的小说放在床头，想多学一点儿知识。",
-          "vi": "Cô còn để tiểu thuyết của Lâm Tiểu Vũ ở đầu giường, muốn tìm hiểu thêm một chút."
+          "vi": "Cô còn để tiểu thuyết của Lâm Tiểu Vũ ở đầu giường, muốn học thêm chút kiến thức."
         },
         {
           "zh": "“这又不是考试！”米可笑了，“第一次约会紧张很正常，你直接做你自己就行。”",
@@ -606,7 +606,7 @@
         },
         {
           "zh": "他指着窗外说：“那家店很著名，专门卖帽子，质量特别好。”",
-          "vi": "Anh ta chỉ ra ngoài cửa sổ nói: “Cửa hàng kia nổi tiếng lắm, chuyên bán mũ, chất lượng cực tốt.”"
+          "vi": "Anh chỉ ra ngoài cửa sổ nói: “Cửa hàng kia nổi tiếng lắm, chuyên bán mũ, chất lượng cực tốt.”"
         }
       ],
       [
@@ -672,7 +672,7 @@
       [
         {
           "zh": "结束后，他们租了两辆自行车，在河边慢慢骑。",
-          "vi": "Kết thúc, họ thuê hai chiếc xe đạp, chậm rãi đạp xe bên bờ sông."
+          "vi": "Buổi giao lưu kết thúc, họ thuê hai chiếc xe đạp, thong thả đạp bên bờ sông."
         },
         {
           "zh": "晚上回到家，小柚在黄色的小本子上写下了一句总结：“过去这一年，最好的事就是认识了你。”",

@@ -26,7 +26,7 @@
    [
     {
      "zh": "小柚去采访那天，秦朗正在医院里挨米可的骂。",
-     "vi": "Hôm Tiểu Dữu đến phỏng vấn, Tần Lãng đang ở bệnh viện chịu trận nghe Mễ Khả mắng."
+     "vi": "Hôm Tiểu Dữu đến phỏng vấn, Tần Lãng đang ở bệnh viện, bị Mễ Khả mắng cho một trận."
     },
     {
      "zh": "“哎哟，轻一点！”原来他搬家时伤了腰，米可正在给他按摩。",
@@ -92,7 +92,7 @@
    [
     {
      "zh": "看报纸的人比去年又少了五个百分点，小柚决定把《桃溪晚报》搬到网上。",
-     "vi": "Số người đọc báo lại giảm năm điểm phần trăm so với năm ngoái, Tiểu Dữu quyết định đưa “Đào Khê vãn báo” lên mạng."
+     "vi": "Số người đọc báo lại giảm năm điểm phần trăm so với năm ngoái, Tiểu Dữu quyết định đưa “Báo chiều Đào Khê” lên mạng."
     },
     {
      "zh": "她颁布了一条新规定：每人每天要为网上的版本多写三篇文章。",
@@ -154,11 +154,11 @@
     },
     {
      "zh": "回去的路上，他突然问：“过年的时候，我去给她拜年，合适吗？”",
-     "vi": "Trên đường về, anh bỗng hỏi: “Đến Tết tôi sang chúc Tết cô ấy, có tiện không nhỉ?”"
+     "vi": "Trên đường về, anh bỗng hỏi: “Đến Tết anh sang chúc Tết cô ấy, có tiện không nhỉ?”"
     },
     {
      "zh": "“现在才九月！”小柚大笑，“你到底是想拜年，还是想找伴侣？”",
-     "vi": "“Bây giờ mới tháng Chín!” Tiểu Dữu cười to, “Rốt cuộc cậu muốn chúc Tết hay muốn tìm bạn đời đấy?”"
+     "vi": "“Bây giờ mới tháng Chín!” Tiểu Dữu cười to, “Rốt cuộc anh muốn chúc Tết hay muốn tìm bạn đời đấy?”"
     }
    ]
   ]
@@ -172,7 +172,7 @@
    [
     {
      "zh": "“我的工作，就是给老画当保姆。”苏棠对小柚说。",
-     "vi": "“Công việc của tôi là làm bảo mẫu cho những bức tranh cổ.” Tô Đường nói với Tiểu Dữu."
+     "vi": "“Công việc của chị là làm bảo mẫu cho những bức tranh cổ.” Tô Đường nói với Tiểu Dữu."
     },
     {
      "zh": "画怕光、怕水、怕热，需要天天保养。",
@@ -376,7 +376,7 @@
     },
     {
      "zh": "“您甭哭了。”苏棠说话一直很直。",
-     "vi": "“Bác khỏi khóc nữa.” Tô Đường xưa nay nói thẳng."
+     "vi": "“Bác không cần khóc nữa đâu.” Tô Đường xưa nay nói thẳng."
     },
     {
      "zh": "“画本身会告诉我们答案，这点本事我还是有的。”",
@@ -440,7 +440,7 @@
     },
     {
      "zh": "“以前的桃溪很闭塞，没有大路，这幅画当时必定花了很多钱。”",
-     "vi": "“Đào Khê ngày trước rất bế tắc, cách biệt, không có đường lớn, bức tranh này hồi ấy nhất định tốn rất nhiều tiền.”"
+     "vi": "“Đào Khê ngày trước rất hẻo lánh, gần như tách biệt với bên ngoài, không có đường lớn, bức tranh này hồi ấy nhất định tốn rất nhiều tiền.”"
     }
    ],
    [
@@ -512,11 +512,11 @@
     },
     {
      "zh": "奇怪的是，门窗都锁着，《春江图》还在墙上，一件东西也没少。",
-     "vi": "Lạ một điều, cửa ngõ đều khóa, “Xuân Giang Đồ” vẫn trên tường, không mất món đồ nào."
+     "vi": "Lạ một điều, cửa ra vào và cửa sổ đều khóa, “Xuân Giang Đồ” vẫn trên tường, không mất món đồ nào."
     },
     {
      "zh": "守夜的丁叔憋红了脸，不停地辩解：“我真的没睡着！晚上馆里没有别人进来过！”",
-     "vi": "Chú Đinh gác đêm nín nhịn đến đỏ cả mặt, luôn miệng thanh minh: “Tôi thật sự không ngủ quên! Ban đêm không có người nào khác vào đây cả!”"
+     "vi": "Chú Đinh gác đêm nghẹn đến đỏ cả mặt, luôn miệng thanh minh: “Tôi thật sự không ngủ quên! Ban đêm không có người nào khác vào đây cả!”"
     }
    ],
    [
@@ -551,8 +551,8 @@
      "vi": "Tần Lãng đánh dấu lên từng ô cửa sổ để buổi tối tiện kiểm tra."
     },
     {
-     "zh": "“住在博物馆对面真便利，”他说，“我跑过来只要五分钟。”",
-     "vi": "“Sống đối diện bảo tàng tiện thật,” anh nói, “tôi chạy sang chỉ mất năm phút.”"
+     "zh": "“住在博物馆附近真便利，”他说，“我跑过来只要五分钟。”",
+     "vi": "“Sống gần bảo tàng tiện thật,” anh nói, “anh chạy sang chỉ mất năm phút.”"
     }
    ],
    [
@@ -562,7 +562,7 @@
     },
     {
      "zh": "字写得歪歪的，她辨认了半天，才看出是一个数字：2。",
-     "vi": "Chữ viết xiêu vẹo, cô nhận mặt chữ mãi mới nhìn ra đó là một con số: 2."
+     "vi": "Chữ viết xiêu vẹo, cô cố nhận diện mãi mới nhìn ra đó là một con số: 2."
     },
     {
      "zh": "“两点？两个人？还是第二次？”秦朗皱起了眉头。",
@@ -636,11 +636,11 @@
     },
     {
      "zh": "“挺别致的。”她忍着笑说，“喝点姜汤吧，我妈妈熬的。”",
-     "vi": "“Độc đáo đấy chứ.” cô nhịn cười nói, “Uống chút canh gừng đi, mẹ em nấu đấy.”"
+     "vi": "“Độc đáo đấy chứ,” cô nhịn cười nói, “uống chút canh gừng đi, mẹ tôi nấu đấy.”"
     },
     {
      "zh": "秦朗浑身别扭，小声说：“替我谢谢伯母。”",
-     "vi": "Tần Lãng ngượng ngập cả người, lí nhí: “Cho anh gửi lời cảm ơn bác gái.”"
+     "vi": "Tần Lãng ngượng ngập cả người, lí nhí: “Cho tôi gửi lời cảm ơn bác gái.”"
     }
    ],
    [
@@ -788,11 +788,11 @@
     },
     {
      "zh": "他把采集来的脚印画在纸上，请镇上的老裁缝熊大妈当参谋。",
-     "vi": "Anh vẽ lại lên giấy những dấu chân đã thu thập được, nhờ bác Hùng, thợ may lâu năm của trấn, làm cố vấn."
+     "vi": "Anh vẽ lại lên giấy những dấu chân đã thu thập được, nhờ bà Hùng, thợ may lâu năm của trấn, làm cố vấn."
     },
     {
      "zh": "熊大妈参照自己的本子看了看：“脚这么小，也就六七岁。”",
-     "vi": "Bác Hùng đối chiếu với cuốn sổ của mình rồi xem: “Chân nhỏ thế này thì cũng chỉ sáu, bảy tuổi thôi.”"
+     "vi": "Bà Hùng đối chiếu với cuốn sổ của mình rồi xem: “Chân nhỏ thế này thì cũng chỉ sáu, bảy tuổi thôi.”"
     },
     {
      "zh": "秦朗不由得想起了那块没吃完的饼干。",
@@ -832,7 +832,7 @@
    [
     {
      "zh": "这天白天，博物馆里很嘈杂，人人都在猜“小偷”是谁。",
-     "vi": "Ban ngày hôm ấy, bảo tàng rất ồn ào, ai cũng đoán “kẻ trộm” là người thế nào."
+     "vi": "Ban ngày hôm ấy, bảo tàng rất ồn ào, ai cũng đoán xem “kẻ trộm” là ai."
     },
     {
      "zh": "网上的故事更是层出不穷：有人说他从飞船的舱里来，有人说警报被一台电脑操纵了。",
@@ -920,7 +920,7 @@
     },
     {
      "zh": "秦朗本来准备了一句“猖狂的小偷，不许动”，现在却蹲了下来：“还馋吗？这里有饼干。”",
-     "vi": "Tần Lãng vốn chuẩn bị sẵn câu “Tên trộm ngông cuồng kia, đứng im”, giờ lại ngồi xổm xuống: “Còn thèm không? Chỗ chú có bánh quy đây.”"
+     "vi": "Tần Lãng vốn chuẩn bị sẵn câu “Tên trộm ngông cuồng kia, đứng im”, giờ lại ngồi xổm xuống: “Còn thèm không? Chỗ anh có bánh quy đây.”"
     }
    ],
    [
@@ -934,17 +934,17 @@
     },
     {
      "zh": "可是走廊在前面岔成两条路，他尝试了三次，每次都走错，碰响了警报。",
-     "vi": "Nhưng phía trước hành lang rẽ thành hai lối, cậu thử ba lần, lần nào cũng đi nhầm, chạm phải chuông báo."
+     "vi": "Nhưng hành lang phía trước rẽ thành hai lối, cậu thử ba lần, lần nào cũng đi nhầm, chạm phải chuông báo."
     }
    ],
    [
     {
      "zh": "“你为什么要半夜来看画呢？”苏棠问。",
-     "vi": "“Sao cháu lại đến xem tranh lúc nửa đêm?” Tô Đường hỏi."
+     "vi": "“Sao em lại đến xem tranh lúc nửa đêm?” Tô Đường hỏi."
     },
     {
      "zh": "“妈妈在船上工作，常年不在家。”豆豆小声说，“她衣服上有柴油的味道。画里也有一条船，我看着它，就不想哭了。”",
-     "vi": "“Mẹ cháu làm việc trên tàu, quanh năm không ở nhà.” Đậu Đậu nói nhỏ, “Quần áo mẹ có mùi dầu diesel. Trong tranh cũng có một con thuyền, cháu nhìn nó thì không muốn khóc nữa.”"
+     "vi": "“Mẹ em làm việc trên tàu, quanh năm không ở nhà.” Đậu Đậu nói nhỏ, “Quần áo mẹ có mùi dầu diesel. Trong tranh cũng có một con thuyền, em nhìn nó thì không muốn khóc nữa.”"
     },
     {
      "zh": "大厅里安静极了。",
@@ -952,11 +952,11 @@
     },
     {
      "zh": "“这就是差距。”苏棠擦了擦眼睛，“我看到的是颜色和层次，他看到的是妈妈。”",
-     "vi": "“Khác biệt là ở đó.” Tô Đường lau mắt, “Tôi nhìn thấy màu sắc và tầng lớp, còn cậu bé nhìn thấy mẹ.”"
+     "vi": "“Khác biệt là ở đó.” Tô Đường lau mắt, “Tôi nhìn thấy màu sắc và các tầng lớp đậm nhạt, còn cậu bé nhìn thấy mẹ.”"
     },
     {
      "zh": "豆豆拿出一块钱：“这个偿还你们的牛奶，够吗？”",
-     "vi": "Đậu Đậu lấy ra một đồng: “Cháu trả tiền sữa cho các cô chú, có đủ không ạ?”"
+     "vi": "Đậu Đậu lấy ra một đồng: “Em trả tiền sữa cho anh chị, có đủ không ạ?”"
     }
    ],
    [
@@ -1042,7 +1042,7 @@
     },
     {
      "zh": "每张照片的角落里，都站着同一只鹤，穿着灰色的大衣。",
-     "vi": "Ở góc mỗi tấm ảnh đều có cùng một người hạc đứng đó, mặc áo khoác màu xám."
+     "vi": "Ở góc mỗi tấm ảnh đều có cùng một ông hạc đứng đó, mặc áo khoác màu xám."
     },
     {
      "zh": "七点、八点、九点，别人来来去去，他却一直站在《春江图》前面，一步也没有动。",
@@ -1106,11 +1106,11 @@
    [
     {
      "zh": "“那两张写着‘2’的纸条，是你的吗？”秦朗问。",
-     "vi": "“Hai mẩu giấy ghi số ‘2’ là của cháu à?” Tần Lãng hỏi."
+     "vi": "“Hai mẩu giấy ghi số ‘2’ là của em à?” Tần Lãng hỏi."
     },
     {
      "zh": "豆豆点点头：“妈妈说船上有三个人，可是我数来数去，只有两个。”",
-     "vi": "Đậu Đậu gật đầu: “Mẹ bảo trên thuyền có ba người, nhưng cháu đếm đi đếm lại chỉ có hai.”"
+     "vi": "Đậu Đậu gật đầu: “Mẹ bảo trên thuyền có ba người, nhưng em đếm đi đếm lại chỉ có hai.”"
     },
     {
      "zh": "妈妈不好意思地澄清：“我是五岁时看的，也许记错了。”",
@@ -1190,7 +1190,7 @@
     },
     {
      "zh": "后来他天天去图书馆查旧报纸，用知识充实自己。",
-     "vi": "Sau đó ngày nào cậu cũng đến thư viện tra báo cũ, dùng kiến thức làm giàu cho bản thân."
+     "vi": "Sau đó ngày nào cậu cũng đến thư viện tra báo cũ, trau dồi kiến thức để làm phong phú bản thân."
     },
     {
      "zh": "秦朗却在想另一件事：“今天有八十个人退票，只有一个人反而买了十张。”",
@@ -1198,7 +1198,7 @@
     },
     {
      "zh": "“谁？”“一只穿灰大衣的鹤。”",
-     "vi": "“Ai vậy?” “Một người hạc mặc áo khoác xám.”"
+     "vi": "“Ai vậy?” “Một ông hạc mặc áo khoác xám.”"
     }
    ]
   ]
@@ -1244,7 +1244,7 @@
    [
     {
      "zh": "人群后面，那只穿灰大衣的鹤又来了，正看着《春江图》出神。",
-     "vi": "Phía sau đám đông, người hạc mặc áo khoác xám lại đến, đang ngẩn ngơ nhìn “Xuân Giang Đồ”."
+     "vi": "Phía sau đám đông, ông hạc mặc áo khoác xám lại đến, đang ngẩn ngơ nhìn “Xuân Giang Đồ”."
     },
     {
      "zh": "玻璃上，他的影子跟画里的小船重叠在一起。",
@@ -1344,7 +1344,7 @@
     },
     {
      "zh": "“剧院创立以后，一直不让拍画。”鹿爷爷小声说，“我触犯了规定，偷偷拍的，当时全镇只有这一张。”",
-     "vi": "“Từ khi nhà hát thành lập, xưa nay không cho chụp bức tranh.” Ông Lộc nói nhỏ, “Ông phạm quy định, chụp lén đấy, hồi ấy cả trấn chỉ có mỗi tấm này.”"
+     "vi": "“Từ ngày thành lập, nhà hát không bao giờ cho chụp bức tranh này.” Ông Lộc nói nhỏ, “Ông phạm quy định, chụp lén đấy, hồi ấy cả trấn chỉ có mỗi tấm này.”"
     },
     {
      "zh": "小柚看了又看，画里的船太小了，还没有一粒米大。",
@@ -1418,7 +1418,7 @@
     },
     {
      "zh": "“会不会照片是次品？”小北问。",
-     "vi": "“Hay là tấm ảnh bị lỗi?” Tiểu Bắc hỏi."
+     "vi": "“Hay tấm ảnh này là hàng lỗi?” Tiểu Bắc hỏi."
     },
     {
      "zh": "“照片不会多出一个人。”苏棠说，“墙上这张，纯粹是假的。”",

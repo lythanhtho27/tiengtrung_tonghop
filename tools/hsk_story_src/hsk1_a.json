@@ -98,11 +98,11 @@
     },
     {
      "zh": "爸爸打电话：“你在学校吗？”",
-     "vi": "Bố gọi điện thoại: “Con ở trường chưa?”"
+     "vi": "Bố gọi điện thoại: “Con đang ở trường à?”"
     },
     {
      "zh": "“没有，我在出租车里吃饭！”",
-     "vi": "“Chưa ạ, con đang ăn cơm trong taxi!”"
+     "vi": "“Dạ không, con đang ăn cơm trong taxi!”"
     }
    ]
   ]
@@ -120,7 +120,7 @@
     },
     {
      "zh": "菜很多，安安都不认识。",
-     "vi": "Món ăn rất nhiều, An An đều không biết món nào."
+     "vi": "Món ăn rất nhiều, An An chẳng biết món nào cả."
     },
     {
      "zh": "她读菜的名字，读了十分钟。",
@@ -163,7 +163,7 @@
   "lv": 1,
   "unit": 3,
   "title": "我不在这里",
-  "title_vi": "Tôi không có ở đây",
+  "title_vi": "Tớ không có ở đây",
   "paras": [
    [
     {
@@ -189,8 +189,8 @@
    ],
    [
     {
-     "zh": "狗先生的后面有一个椅子。",
-     "vi": "Phía sau bác Chó có một cái ghế."
+     "zh": "狗先生的后面有椅子。",
+     "vi": "Phía sau bác Chó có ghế."
     },
     {
      "zh": "椅子后面有一个人！",
@@ -202,7 +202,7 @@
     },
     {
      "zh": "“他是谁？”安安说。",
-     "vi": "“Anh ấy là ai ạ?” An An nói."
+     "vi": "“Cậu ấy là ai ạ?” An An nói."
     },
     {
      "zh": "“他是学生，不爱和人说话。”",
@@ -210,7 +210,7 @@
     },
     {
      "zh": "那个人说：“我……我不在这里！”",
-     "vi": "Người đó nói: “Tôi… tôi không có ở đây!”"
+     "vi": "Người đó nói: “Tớ… tớ không có ở đây!”"
     }
    ]
   ]
@@ -344,7 +344,7 @@
     },
     {
      "zh": "“米饭在哪里？”",
-     "vi": "“Cơm đâu hết rồi ạ?”"
+     "vi": "“Cơm ở đâu rồi ạ?”"
     },
     {
      "zh": "猫小姐说：“你看，在那里。”",
@@ -353,16 +353,16 @@
    ],
    [
     {
-     "zh": "那个人很大，买了九个米饭！",
-     "vi": "Người đó rất to, đã mua chín suất cơm!"
+     "zh": "那个人很大，买了九碗米饭！",
+     "vi": "Người đó rất to, đã mua chín bát cơm!"
     },
     {
      "zh": "“你是椅子后面的人！你叫什么名字？”",
-     "vi": "“Anh là người đứng sau cái ghế! Anh tên là gì?”"
+     "vi": "“Cậu là người ở sau cái ghế! Cậu tên là gì?”"
     },
     {
      "zh": "“我……我叫米饭。”",
-     "vi": "“Tôi… tôi tên là Cơm.”"
+     "vi": "“Tớ… tớ tên là Cơm.”"
     },
     {
      "zh": "猫小姐说：“他叫大山。”",
@@ -608,15 +608,15 @@
     },
     {
      "zh": "“喂，我是……米饭先生。”",
-     "vi": "“Alo, tôi là… anh Cơm đây.”"
+     "vi": "“Alo, tớ là… anh Cơm đây.”"
     },
     {
      "zh": "“大山！你现在在哪里？”",
-     "vi": "“Đại Sơn! Bây giờ anh ở đâu?”"
+     "vi": "“Đại Sơn! Bây giờ cậu ở đâu?”"
     },
     {
      "zh": "“在学校前面。请下来！”",
-     "vi": "“Ở trước trường. Mời bạn xuống!”"
+     "vi": "“Ở trước trường. Mời cậu xuống!”"
     }
    ],
    [
@@ -626,15 +626,15 @@
     },
     {
      "zh": "“你喜欢下雨吗？”",
-     "vi": "“Anh thích mưa à?”"
+     "vi": "“Cậu thích mưa à?”"
     },
     {
      "zh": "“不喜欢。我很大，你很小。”",
-     "vi": "“Không thích. Tôi thì to, bạn thì nhỏ.”"
+     "vi": "“Không thích. Tớ thì to, cậu thì nhỏ.”"
     },
     {
      "zh": "“你在我后面，我们回家。”",
-     "vi": "“Bạn đi sau tôi, chúng ta về nhà.”"
+     "vi": "“Cậu đi sau tớ, chúng ta về nhà.”"
     },
     {
      "zh": "大山的后面没有雨！",
@@ -726,11 +726,11 @@
     },
     {
      "zh": "他坐在椅子上，衣服很多。",
-     "vi": "Anh ngồi trên ghế, mặc rất nhiều quần áo."
+     "vi": "Cậu ngồi trên ghế, mặc rất nhiều quần áo."
     },
     {
      "zh": "“你怎么样？”",
-     "vi": "“Anh thế nào rồi?”"
+     "vi": "“Cậu thế nào rồi?”"
     },
     {
      "zh": "医生说：“他很好，能回家了。”",
@@ -776,25 +776,25 @@
     },
     {
      "zh": "“大山！你在做什么？”",
-     "vi": "“Đại Sơn! Anh đang làm gì thế?”"
+     "vi": "“Đại Sơn! Cậu đang làm gì thế?”"
     },
     {
      "zh": "“我……我不在这里！”",
-     "vi": "“Tôi… tôi không có ở đây!”"
+     "vi": "“Tớ… tớ không có ở đây!”"
     }
    ],
    [
     {
      "zh": "“这是你的苹果，这是你写的字！”",
-     "vi": "“Đây là táo của anh, đây là chữ anh viết!”"
+     "vi": "“Đây là táo của cậu, đây là chữ cậu viết!”"
     },
     {
      "zh": "“是。你来中国，住在这里……”",
-     "vi": "“Ừ. Bạn đến Trung Quốc, sống ở đây…”"
+     "vi": "“Ừ. Cậu đến Trung Quốc, sống ở đây…”"
     },
     {
      "zh": "“你来的时候没有朋友，我不会说话。”",
-     "vi": "“Lúc đến bạn chưa có bạn bè, còn tôi thì không biết nói chuyện.”"
+     "vi": "“Lúc cậu mới đến thì chưa có bạn bè, còn tớ thì không biết nói chuyện.”"
     },
     {
      "zh": "安安说：“昨天没有，今天有了！”",

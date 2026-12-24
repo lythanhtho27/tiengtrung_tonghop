@@ -5,12 +5,12 @@
    {
     "hz": "哎",
     "py": "āi",
-    "vi": "thán từ"
+    "vi": "ơ, ôi, này (thán từ ngạc nhiên, gọi)"
    },
    {
     "hz": "唉",
-    "py": "āi",
-    "vi": "thán từ"
+    "py": "ài",
+    "vi": "haiz, ôi (thán từ than thở, tiếc nuối)"
    },
    {
     "hz": "爱护",
@@ -25,12 +25,12 @@
    {
     "hz": "爱心",
     "py": "ài xīn",
-    "vi": "lòng tốt"
+    "vi": "lòng yêu thương, lòng nhân ái"
    },
    {
     "hz": "安装",
     "py": "ān zhuāng",
-    "vi": "lắp đặt"
+    "vi": "lắp đặt, cài đặt"
    },
    {
     "hz": "岸",
@@ -50,7 +50,7 @@
    {
     "hz": "把握",
     "py": "bǎ wò",
-    "vi": "nắm chắc"
+    "vi": "nắm bắt, nắm chắc, sự chắc chắn"
    },
    {
     "hz": "摆",
@@ -90,7 +90,7 @@
    {
     "hz": "宝贝",
     "py": "bǎo bèi",
-    "vi": "bảo bối"
+    "vi": "cục cưng, bảo bối"
    },
    {
     "hz": "宝贵",
@@ -110,7 +110,7 @@
    {
     "hz": "保留",
     "py": "bǎo liú",
-    "vi": "bảo lưu"
+    "vi": "giữ lại, bảo lưu"
    },
    {
     "hz": "保险",
@@ -120,7 +120,7 @@
    {
     "hz": "报到",
     "py": "bào dào",
-    "vi": "điểm danh"
+    "vi": "trình diện, báo có mặt (nhận việc, nhập học)"
    },
    {
     "hz": "报道",
@@ -140,12 +140,12 @@
    {
     "hz": "抱怨",
     "py": "bào yuàn",
-    "vi": "trách móc"
+    "vi": "phàn nàn, than phiền"
    },
    {
     "hz": "背",
     "py": "bèi",
-    "vi": "học thuộc, cõng"
+    "vi": "học thuộc lòng, lưng"
    },
    {
     "hz": "悲观",
@@ -155,7 +155,7 @@
    {
     "hz": "背景",
     "py": "bèi jǐng",
-    "vi": "bối cảnh"
+    "vi": "bối cảnh, phông nền"
    },
    {
     "hz": "被子",
@@ -170,7 +170,7 @@
    {
     "hz": "本领",
     "py": "běn lǐng",
-    "vi": "bản lĩnh"
+    "vi": "tài năng, bản lĩnh, kỹ năng"
    },
    {
     "hz": "本质",
@@ -205,7 +205,7 @@
    {
     "hz": "编辑",
     "py": "biān jí",
-    "vi": "biên tập"
+    "vi": "biên tập, biên tập viên"
    }
   ]
  },
@@ -220,22 +220,22 @@
    {
     "hz": "便",
     "py": "biàn",
-    "vi": "liền"
+    "vi": "thì, liền, bèn"
    },
    {
     "hz": "辩论",
     "py": "biàn lùn",
-    "vi": "biện luận"
+    "vi": "tranh luận, biện luận"
    },
    {
     "hz": "标点",
     "py": "biāo diǎn",
-    "vi": "dấu"
+    "vi": "dấu câu"
    },
    {
     "hz": "标志",
     "py": "biāo zhì",
-    "vi": "đánh dấu, ký hiệu"
+    "vi": "ký hiệu, dấu hiệu, biểu tượng"
    },
    {
     "hz": "表达",
@@ -260,7 +260,7 @@
    {
     "hz": "表现",
     "py": "biǎo xiàn",
-    "vi": "biểu hiện"
+    "vi": "thể hiện, biểu hiện"
    },
    {
     "hz": "冰淇淋",
@@ -275,12 +275,12 @@
    {
     "hz": "玻璃",
     "py": "bō lí",
-    "vi": "thủy tinh"
+    "vi": "kính, thủy tinh"
    },
    {
     "hz": "播放",
     "py": "bō fàng",
-    "vi": "phát sóng"
+    "vi": "phát (nhạc, phim), phát sóng"
    },
    {
     "hz": "脖子",
@@ -299,8 +299,8 @@
    },
    {
     "hz": "不安",
-    "py": "bú ān",
-    "vi": "bất an"
+    "py": "bù ān",
+    "vi": "bất an, lo lắng"
    },
    {
     "hz": "不断",
@@ -320,27 +320,27 @@
    {
     "hz": "不耐烦",
     "py": "bú nài fán",
-    "vi": "chán nản, không kiên nhẫn"
+    "vi": "mất kiên nhẫn, sốt ruột"
    },
    {
     "hz": "不然",
-    "py": "bú rán",
+    "py": "bù rán",
     "vi": "nếu không thì"
    },
    {
     "hz": "不如",
-    "py": "bú rú",
+    "py": "bù rú",
     "vi": "không bằng"
    },
    {
     "hz": "不要紧",
     "py": "bú yào jǐn",
-    "vi": "không quan trọng"
+    "vi": "không sao, không quan trọng"
    },
    {
     "hz": "不足",
-    "py": "bú zú",
-    "vi": "không đủ"
+    "py": "bù zú",
+    "vi": "không đủ, thiếu sót"
    },
    {
     "hz": "布",
@@ -370,7 +370,7 @@
    {
     "hz": "采取",
     "py": "cǎi qǔ",
-    "vi": "chọn, dùng"
+    "vi": "áp dụng, thực hiện (biện pháp)"
    },
    {
     "hz": "彩虹",
@@ -400,22 +400,22 @@
    {
     "hz": "操场",
     "py": "cāo chǎng",
-    "vi": "sân vận động"
+    "vi": "sân tập, sân trường"
    },
    {
     "hz": "操心",
     "py": "cāo xīn",
-    "vi": "lo lắng"
+    "vi": "bận tâm, lo lắng"
    },
    {
     "hz": "册",
     "py": "cè",
-    "vi": "quyển, sổ"
+    "vi": "quyển, tập (lượng từ cho sách), sổ"
    },
    {
     "hz": "测验",
     "py": "cè yàn",
-    "vi": "thí nghiệm"
+    "vi": "bài kiểm tra, kiểm tra"
    }
   ]
  },
@@ -435,7 +435,7 @@
    {
     "hz": "差距",
     "py": "chā jù",
-    "vi": "sự khác biệt"
+    "vi": "khoảng cách, sự chênh lệch"
    },
    {
     "hz": "插",
@@ -445,7 +445,7 @@
    {
     "hz": "拆",
     "py": "chāi",
-    "vi": "gỡ, dỡ"
+    "vi": "tháo, dỡ, mở (gói hàng)"
    },
    {
     "hz": "产品",
@@ -465,7 +465,7 @@
    {
     "hz": "常识",
     "py": "cháng shí",
-    "vi": "kiến thức cơ bản"
+    "vi": "thường thức, kiến thức thông thường"
    },
    {
     "hz": "抄",
@@ -490,7 +490,7 @@
    {
     "hz": "吵",
     "py": "chǎo",
-    "vi": "ồn ào"
+    "vi": "ồn ào, cãi nhau"
    },
    {
     "hz": "吵架",
@@ -505,7 +505,7 @@
    {
     "hz": "车库",
     "py": "chē kù",
-    "vi": "nhà xe"
+    "vi": "ga ra, nhà để xe"
    },
    {
     "hz": "车厢",
@@ -530,12 +530,12 @@
    {
     "hz": "趁",
     "py": "chèn",
-    "vi": "nhân"
+    "vi": "nhân lúc, tranh thủ"
    },
    {
     "hz": "称",
     "py": "chēng",
-    "vi": "gọi là"
+    "vi": "gọi là, xưng là"
    },
    {
     "hz": "称呼",
@@ -545,7 +545,7 @@
    {
     "hz": "称赞",
     "py": "chēng zàn",
-    "vi": "tán thưởng"
+    "vi": "khen ngợi, tán thưởng"
    },
    {
     "hz": "成分",
@@ -575,7 +575,7 @@
    {
     "hz": "成熟",
     "py": "chéng shú",
-    "vi": "thành thục"
+    "vi": "trưởng thành, chín chắn, chín (quả)"
    },
    {
     "hz": "成语",
@@ -585,7 +585,7 @@
    {
     "hz": "成长",
     "py": "chéng zhǎng",
-    "vi": "trưởng thành"
+    "vi": "lớn lên, trưởng thành"
    },
    {
     "hz": "诚恳",
@@ -595,7 +595,7 @@
    {
     "hz": "承担",
     "py": "chéng dān",
-    "vi": "chịu trách nhiệm"
+    "vi": "gánh vác, đảm đương, chịu (trách nhiệm)"
    },
    {
     "hz": "承认",
@@ -610,22 +610,22 @@
    {
     "hz": "程度",
     "py": "chéng dù",
-    "vi": "trình độ"
+    "vi": "mức độ, trình độ"
    },
    {
     "hz": "程序",
     "py": "chéng xù",
-    "vi": "trình tự"
+    "vi": "chương trình (máy tính), trình tự"
    },
    {
     "hz": "吃亏",
     "py": "chī kuī",
-    "vi": "thiệt thòi"
+    "vi": "chịu thiệt, thiệt thòi"
    },
    {
     "hz": "池塘",
     "py": "chí táng",
-    "vi": "ao hồ"
+    "vi": "cái ao"
    }
   ]
  },
@@ -640,7 +640,7 @@
    {
     "hz": "持续",
     "py": "chí xù",
-    "vi": "kéo dài, tiêp tục"
+    "vi": "kéo dài, tiếp tục"
    },
    {
     "hz": "尺子",
@@ -655,7 +655,7 @@
    {
     "hz": "冲",
     "py": "chōng",
-    "vi": "xông, xô đẩy"
+    "vi": "lao, xông tới, xối (nước), pha (trà)"
    },
    {
     "hz": "充分",
@@ -690,7 +690,7 @@
    {
     "hz": "丑",
     "py": "chǒu",
-    "vi": "xấu"
+    "vi": "xấu xí"
    },
    {
     "hz": "臭",
@@ -705,7 +705,7 @@
    {
     "hz": "出口",
     "py": "chū kǒu",
-    "vi": "lối ra, cửa ra"
+    "vi": "lối ra, xuất khẩu"
    },
    {
     "hz": "出色",
@@ -755,7 +755,7 @@
    {
     "hz": "传染",
     "py": "chuán rǎn",
-    "vi": "nhiễm"
+    "vi": "lây, truyền nhiễm"
    },
    {
     "hz": "传说",
@@ -825,17 +825,17 @@
    {
     "hz": "从而",
     "py": "cóng ér",
-    "vi": "cho nên"
+    "vi": "từ đó, do đó, nhờ đó"
    },
    {
     "hz": "从前",
     "py": "cóng qián",
-    "vi": "từ trước"
+    "vi": "ngày xưa, trước kia"
    },
    {
     "hz": "从事",
     "py": "cóng shì",
-    "vi": "theo đuổi"
+    "vi": "làm, hoạt động (trong một nghề)"
    }
   ]
  },
@@ -850,12 +850,12 @@
    {
     "hz": "促进",
     "py": "cù jìn",
-    "vi": "xúc tiến"
+    "vi": "thúc đẩy, xúc tiến"
    },
    {
     "hz": "促使",
     "py": "cù shǐ",
-    "vi": "thúc đẩy"
+    "vi": "khiến, thúc đẩy"
    },
    {
     "hz": "醋",
@@ -875,7 +875,7 @@
    {
     "hz": "措施",
     "py": "cuò shī",
-    "vi": "sách lược, chính sách"
+    "vi": "biện pháp"
    },
    {
     "hz": "答应",
@@ -895,7 +895,7 @@
    {
     "hz": "打交道",
     "py": "dǎ jiāo dào",
-    "vi": "kết bạn"
+    "vi": "giao thiệp, qua lại, làm việc với"
    },
    {
     "hz": "打喷嚏",
@@ -910,7 +910,7 @@
    {
     "hz": "大方",
     "py": "dà fāng",
-    "vi": "phóng khoáng"
+    "vi": "hào phóng, rộng rãi, tự nhiên"
    },
    {
     "hz": "大厦",
@@ -930,7 +930,7 @@
    {
     "hz": "呆",
     "py": "dāi",
-    "vi": "ở lì, ở"
+    "vi": "ngốc, đờ đẫn, ở lại"
    },
    {
     "hz": "代表",
@@ -950,7 +950,7 @@
    {
     "hz": "贷款",
     "py": "dài kuǎn",
-    "vi": "vay tiền"
+    "vi": "vay tiền, khoản vay"
    },
    {
     "hz": "待遇",
@@ -965,7 +965,7 @@
    {
     "hz": "单纯",
     "py": "dān chún",
-    "vi": "đơn thuần,ngây thơ"
+    "vi": "đơn thuần, ngây thơ"
    },
    {
     "hz": "单调",
@@ -975,22 +975,22 @@
    {
     "hz": "单独",
     "py": "dān dú",
-    "vi": "đơn độc"
+    "vi": "một mình, riêng"
    },
    {
     "hz": "单位",
     "py": "dān wèi",
-    "vi": "đơn vị"
+    "vi": "cơ quan, đơn vị"
    },
    {
     "hz": "单元",
     "py": "dān yuán",
-    "vi": "đơn nguyên, cụm"
+    "vi": "bài (trong sách), đơn nguyên (tòa nhà)"
    },
    {
     "hz": "耽误",
     "py": "dān wù",
-    "vi": "bỏ lỡ"
+    "vi": "làm lỡ, làm chậm trễ"
    },
    {
     "hz": "胆小鬼",
@@ -1010,12 +1010,12 @@
    {
     "hz": "当心",
     "py": "dāng xīn",
-    "vi": "để tâm, lưu tâm"
+    "vi": "cẩn thận, coi chừng"
    },
    {
     "hz": "挡",
     "py": "dǎng",
-    "vi": "chắn"
+    "vi": "chắn, che, cản"
    },
    {
     "hz": "导演",
@@ -1055,7 +1055,7 @@
    {
     "hz": "道理",
     "py": "dào lǐ",
-    "vi": "đạo lí, bài học"
+    "vi": "lý lẽ, đạo lý"
    },
    {
     "hz": "登记",
@@ -1075,12 +1075,12 @@
    {
     "hz": "滴",
     "py": "dī",
-    "vi": "giọt"
+    "vi": "giọt, nhỏ giọt"
    },
    {
     "hz": "的确",
     "py": "dí què",
-    "vi": "đúng, thật (phó từ)"
+    "vi": "quả thật, đúng là"
    },
    {
     "hz": "敌人",
@@ -1090,7 +1090,7 @@
    {
     "hz": "地道",
     "py": "dì dào",
-    "vi": "chuẩn bản địa (ngôn ngữ, món ăn)"
+    "vi": "chuẩn, đúng gốc (giọng nói, món ăn)"
    },
    {
     "hz": "地理",
@@ -1120,12 +1120,12 @@
    {
     "hz": "递",
     "py": "dì",
-    "vi": "truyền"
+    "vi": "đưa, chuyển (tận tay)"
    },
    {
     "hz": "点心",
     "py": "diǎn xīn",
-    "vi": "điểm tâm"
+    "vi": "bánh ngọt, món điểm tâm"
    },
    {
     "hz": "电池",
@@ -1135,7 +1135,7 @@
    {
     "hz": "电台",
     "py": "diàn tái",
-    "vi": "đài truyền hình"
+    "vi": "đài phát thanh"
    },
    {
     "hz": "钓",
@@ -1145,7 +1145,7 @@
    {
     "hz": "顶",
     "py": "dǐng",
-    "vi": "đội, cái (lượng từ cho mũ)"
+    "vi": "đỉnh, đội (trên đầu), lượng từ cho mũ"
    },
    {
     "hz": "动画片",
@@ -1165,7 +1165,7 @@
    {
     "hz": "洞",
     "py": "dòng",
-    "vi": "hang động"
+    "vi": "hang, lỗ, cái động"
    },
    {
     "hz": "豆腐",
@@ -1175,7 +1175,7 @@
    {
     "hz": "逗",
     "py": "dòu",
-    "vi": "trêu"
+    "vi": "trêu, chọc cười"
    },
    {
     "hz": "独立",
@@ -1195,22 +1195,22 @@
    {
     "hz": "断",
     "py": "duàn",
-    "vi": "đoạn, đứt"
+    "vi": "đứt, gãy, cắt đứt"
    },
    {
     "hz": "堆",
     "py": "duī",
-    "vi": "đống"
+    "vi": "chất đống, đống"
    },
    {
     "hz": "对比",
     "py": "duì bǐ",
-    "vi": "đối chiếu"
+    "vi": "so sánh, đối chiếu"
    },
    {
     "hz": "对待",
     "py": "duì dài",
-    "vi": "đối đãi"
+    "vi": "đối xử, đối đãi"
    },
    {
     "hz": "对方",
@@ -1225,17 +1225,17 @@
    {
     "hz": "对象",
     "py": "duì xiàng",
-    "vi": "đối tượng"
+    "vi": "đối tượng, người yêu"
    },
    {
     "hz": "兑换",
     "py": "duì huàn",
-    "vi": "đổi"
+    "vi": "đổi (tiền)"
    },
    {
     "hz": "吨",
     "py": "dūn",
-    "vi": "tấn"
+    "vi": "tấn (1.000 kg)"
    },
    {
     "hz": "蹲",
@@ -1245,7 +1245,7 @@
    {
     "hz": "顿",
     "py": "dùn",
-    "vi": "bữa"
+    "vi": "bữa, trận (lượng từ cho bữa ăn, trận mắng)"
    },
    {
     "hz": "多亏",
@@ -1265,7 +1265,7 @@
    {
     "hz": "朵",
     "py": "duǒ",
-    "vi": "bông"
+    "vi": "bông, đóa (lượng từ cho hoa, mây)"
    },
    {
     "hz": "躲藏",
@@ -1275,7 +1275,7 @@
    {
     "hz": "恶劣",
     "py": "è liè",
-    "vi": "khắc nghiệt, hà khắc"
+    "vi": "tồi tệ, khắc nghiệt"
    },
    {
     "hz": "耳环",
@@ -1290,7 +1290,7 @@
    {
     "hz": "发愁",
     "py": "fā chóu",
-    "vi": "phát buồn, chán"
+    "vi": "lo lắng, buồn lo"
    },
    {
     "hz": "发达",
@@ -1315,7 +1315,7 @@
    {
     "hz": "发票",
     "py": "fā piào",
-    "vi": "hóa đơn giá trị gia tăng"
+    "vi": "hóa đơn"
    },
    {
     "hz": "发言",
@@ -1345,7 +1345,7 @@
    {
     "hz": "反而",
     "py": "fǎn ér",
-    "vi": "ngược lại"
+    "vi": "ngược lại, trái lại"
    },
    {
     "hz": "反复",
@@ -1380,7 +1380,7 @@
    {
     "hz": "方",
     "py": "fāng",
-    "vi": "phương"
+    "vi": "vuông, phía, bên"
    },
    {
     "hz": "方案",
@@ -1405,7 +1405,7 @@
    {
     "hz": "非",
     "py": "fēi",
-    "vi": "phi, không"
+    "vi": "không phải, phi, nhất định phải"
    },
    {
     "hz": "肥皂",
@@ -1420,7 +1420,7 @@
    {
     "hz": "分别",
     "py": "fēn bié",
-    "vi": "phân biệt, lần lượt, xa nhau"
+    "vi": "chia tay, phân biệt, lần lượt"
    },
    {
     "hz": "分布",
@@ -1430,7 +1430,7 @@
    {
     "hz": "分配",
     "py": "fēn pèi",
-    "vi": "chia sẻ, phân chia, phân công"
+    "vi": "phân phối, phân chia, phân công"
    },
    {
     "hz": "分手",
@@ -1445,7 +1445,7 @@
    {
     "hz": "纷纷",
     "py": "fēn fēn",
-    "vi": "lũ lượt"
+    "vi": "tới tấp, lần lượt (nhiều người, nhiều vật)"
    },
    {
     "hz": "奋斗",
@@ -1475,12 +1475,12 @@
    {
     "hz": "风险",
     "py": "fēng xiǎn",
-    "vi": "mạo hiểm, hiểm nguy"
+    "vi": "rủi ro, nguy cơ"
    },
    {
     "hz": "疯狂",
     "py": "fēng kuáng",
-    "vi": "điên rồ"
+    "vi": "điên cuồng, điên rồ"
    },
    {
     "hz": "讽刺",
@@ -1500,12 +1500,12 @@
    {
     "hz": "扶",
     "py": "fú",
-    "vi": "vịn"
+    "vi": "đỡ, dìu, vịn"
    },
    {
     "hz": "服装",
     "py": "fú zhuāng",
-    "vi": "phục trang, quần áo"
+    "vi": "trang phục, quần áo"
    },
    {
     "hz": "幅",
@@ -1525,7 +1525,7 @@
    {
     "hz": "复制",
     "py": "fù zhì",
-    "vi": "copy"
+    "vi": "sao chép"
    },
    {
     "hz": "改革",
@@ -1545,12 +1545,12 @@
    {
     "hz": "改正",
     "py": "gǎi zhèng",
-    "vi": "đính chính"
+    "vi": "sửa (lỗi sai)"
    },
    {
     "hz": "盖",
     "py": "gài",
-    "vi": "đậy, bao phủ"
+    "vi": "đậy, đắp, xây (nhà)"
    },
    {
     "hz": "概括",
@@ -1604,13 +1604,13 @@
    },
    {
     "hz": "干活儿",
-    "py": "gàn huó ér",
-    "vi": "lao động"
+    "py": "gàn huór",
+    "vi": "làm việc, lao động"
    },
    {
     "hz": "钢铁",
     "py": "gāng tiě",
-    "vi": "sắt thép"
+    "vi": "gang thép, sắt thép"
    },
    {
     "hz": "高档",
@@ -1660,17 +1660,17 @@
    {
     "hz": "各自",
     "py": "gè zì",
-    "vi": "tự, mỗi"
+    "vi": "ai nấy, mỗi người, riêng từng người"
    },
    {
     "hz": "根",
     "py": "gēn",
-    "vi": "lượng từ: sợi, cành, khúc, ngón"
+    "vi": "lượng từ cho vật dài (sợi, cây, que), rễ"
    },
    {
     "hz": "根本",
     "py": "gēn běn",
-    "vi": "vốn"
+    "vi": "hoàn toàn (không), căn bản, gốc rễ"
    },
    {
     "hz": "工厂",
@@ -1720,7 +1720,7 @@
    {
     "hz": "公寓",
     "py": "gōng yù",
-    "vi": "chung cư"
+    "vi": "căn hộ, chung cư"
    },
    {
     "hz": "公元",
@@ -1735,7 +1735,7 @@
    {
     "hz": "功能",
     "py": "gōng néng",
-    "vi": "công năng"
+    "vi": "chức năng, công dụng"
    },
    {
     "hz": "恭喜",
@@ -1750,7 +1750,7 @@
    {
     "hz": "沟通",
     "py": "gōu tōng",
-    "vi": "trao đổi, thấu hiểu"
+    "vi": "giao tiếp, trao đổi"
    },
    {
     "hz": "构成",
@@ -1760,7 +1760,7 @@
    {
     "hz": "姑姑",
     "py": "gū gu",
-    "vi": "cô"
+    "vi": "cô (chị em gái của bố)"
    },
    {
     "hz": "姑娘",
@@ -1810,7 +1810,7 @@
    {
     "hz": "挂号",
     "py": "guà hào",
-    "vi": "xếp số"
+    "vi": "lấy số, đăng ký khám bệnh"
    },
    {
     "hz": "乖",
@@ -1850,7 +1850,7 @@
    {
     "hz": "官",
     "py": "guān",
-    "vi": "quan"
+    "vi": "quan chức, quan"
    },
    {
     "hz": "管子",
@@ -1865,17 +1865,17 @@
    {
     "hz": "光滑",
     "py": "guāng huá",
-    "vi": "bóng mượt"
+    "vi": "nhẵn, trơn bóng"
    },
    {
     "hz": "光临",
     "py": "guāng lín",
-    "vi": "đến, có mặt"
+    "vi": "ghé thăm (lời kính trọng với khách)"
    },
    {
     "hz": "光明",
     "py": "guāng míng",
-    "vi": "quang minh, sáng sủa"
+    "vi": "sáng sủa, tươi sáng"
    },
    {
     "hz": "光盘",
@@ -1895,7 +1895,7 @@
    {
     "hz": "广大",
     "py": "guǎng dà",
-    "vi": "quảng đại, rộng lớn"
+    "vi": "đông đảo, rộng lớn"
    },
    {
     "hz": "广泛",
@@ -1905,17 +1905,17 @@
    {
     "hz": "归纳",
     "py": "guī nà",
-    "vi": "tóm tắt"
+    "vi": "tổng hợp, khái quát lại, quy nạp"
    },
    {
     "hz": "规矩",
     "py": "guī ju",
-    "vi": "qui tắc"
+    "vi": "quy tắc, phép tắc"
    },
    {
     "hz": "规律",
     "py": "guī lǜ",
-    "vi": "qui luật"
+    "vi": "quy luật"
    },
    {
     "hz": "规模",
@@ -1925,7 +1925,7 @@
    {
     "hz": "规则",
     "py": "guī zé",
-    "vi": "nội qui"
+    "vi": "quy tắc, luật (chơi, giao thông)"
    },
    {
     "hz": "柜台",
@@ -1960,7 +1960,7 @@
    {
     "hz": "果实",
     "py": "guǒ shí",
-    "vi": "quả thật"
+    "vi": "quả, trái cây, thành quả"
    },
    {
     "hz": "过分",
@@ -1970,7 +1970,7 @@
    {
     "hz": "过敏",
     "py": "guò mǐn",
-    "vi": "mẫn cảm, dị ứng"
+    "vi": "dị ứng"
    },
    {
     "hz": "过期",
@@ -1980,7 +1980,7 @@
    {
     "hz": "哈",
     "py": "hā",
-    "vi": "ha ha"
+    "vi": "ha, ha ha (tiếng cười)"
    },
    {
     "hz": "海关",
@@ -2050,12 +2050,12 @@
    {
     "hz": "何必",
     "py": "hé bì",
-    "vi": "hà tất"
+    "vi": "hà tất, cần gì phải"
    },
    {
     "hz": "何况",
     "py": "hé kuàng",
-    "vi": "huống hồ, hơn nữa"
+    "vi": "huống hồ, huống chi"
    },
    {
     "hz": "和平",
@@ -2065,7 +2065,7 @@
    {
     "hz": "核心",
     "py": "hé xīn",
-    "vi": "trọng tâm"
+    "vi": "cốt lõi, hạt nhân"
    },
    {
     "hz": "恨",
@@ -2080,7 +2080,7 @@
    {
     "hz": "后背",
     "py": "hòu bèi",
-    "vi": "phía sau"
+    "vi": "lưng"
    },
    {
     "hz": "后果",
@@ -2105,12 +2105,12 @@
    {
     "hz": "忽视",
     "py": "hū shì",
-    "vi": "không coi trọng (kinh tế, ngành nghề, vấn đề nhỏ, nghiên cứu)"
+    "vi": "xem nhẹ, bỏ qua, lơ là"
    },
    {
     "hz": "胡说",
     "py": "hú shuō",
-    "vi": "nói nhăng quậy"
+    "vi": "nói bậy, nói linh tinh"
    },
    {
     "hz": "胡同",
@@ -2130,7 +2130,7 @@
    {
     "hz": "糊涂",
     "py": "hú tú",
-    "vi": "hồ đồ"
+    "vi": "hồ đồ, lú lẫn"
    },
    {
     "hz": "花生",
@@ -2145,7 +2145,7 @@
    {
     "hz": "华裔",
     "py": "huá yì",
-    "vi": "hoa kiều"
+    "vi": "người gốc Hoa"
    },
    {
     "hz": "滑",
@@ -2175,17 +2175,17 @@
    {
     "hz": "缓解",
     "py": "huǎn jiě",
-    "vi": "thả lỏng, giảm"
+    "vi": "làm dịu, giảm bớt"
    },
    {
     "hz": "幻想",
     "py": "huàn xiǎng",
-    "vi": "ảo tưởng, giả tưởng"
+    "vi": "ảo tưởng, mơ mộng"
    },
    {
     "hz": "慌张",
     "py": "huāng zhāng",
-    "vi": "hoảng sợ, rối rắm, rối"
+    "vi": "hoảng hốt, luống cuống"
    },
    {
     "hz": "黄金",
@@ -2195,12 +2195,12 @@
    {
     "hz": "灰",
     "py": "huī",
-    "vi": "màu xám"
+    "vi": "màu xám, tro, bụi"
    },
    {
     "hz": "灰尘",
     "py": "huī chén",
-    "vi": "tro bụi"
+    "vi": "bụi, bụi bặm"
    }
   ]
  },
@@ -2215,7 +2215,7 @@
    {
     "hz": "挥",
     "py": "huī",
-    "vi": "vẫy"
+    "vi": "vẫy, vung"
    },
    {
     "hz": "恢复",
@@ -2280,7 +2280,7 @@
    {
     "hz": "及格",
     "py": "jí gé",
-    "vi": "đạt điểm qua"
+    "vi": "đủ điểm đỗ, đạt yêu cầu"
    },
    {
     "hz": "极其",
@@ -2295,7 +2295,7 @@
    {
     "hz": "急诊",
     "py": "jí zhěn",
-    "vi": "cấp cứu"
+    "vi": "cấp cứu, khám cấp cứu"
    },
    {
     "hz": "集合",
@@ -2330,7 +2330,7 @@
    {
     "hz": "记忆",
     "py": "jì yì",
-    "vi": "ký ức"
+    "vi": "trí nhớ, ký ức"
    },
    {
     "hz": "纪录",
@@ -2385,17 +2385,17 @@
    {
     "hz": "甲",
     "py": "jiǎ",
-    "vi": "giáp"
+    "vi": "giáp (can thứ nhất), bên A, hạng nhất"
    },
    {
     "hz": "假如",
     "py": "jiǎ rú",
-    "vi": "giả dụ"
+    "vi": "nếu, giả sử"
    },
    {
     "hz": "假设",
     "py": "jiǎ shè",
-    "vi": "giả thuyết"
+    "vi": "giả sử, giả thiết"
    },
    {
     "hz": "假装",
@@ -2420,7 +2420,7 @@
    {
     "hz": "嫁",
     "py": "jià",
-    "vi": "gả chồng"
+    "vi": "lấy chồng, gả"
    },
    {
     "hz": "坚决",
@@ -2435,22 +2435,22 @@
    {
     "hz": "肩膀",
     "py": "jiān bǎng",
-    "vi": "bờ vai"
+    "vi": "vai, bờ vai"
    },
    {
     "hz": "艰巨",
     "py": "jiān jù",
-    "vi": "khó khăn (công việc, nhiệm vụ)"
+    "vi": "gian nan, nặng nề (nhiệm vụ)"
    },
    {
     "hz": "艰苦",
     "py": "jiān kǔ",
-    "vi": "gian khổ, gian khóa"
+    "vi": "gian khổ, vất vả"
    },
    {
     "hz": "兼职",
     "py": "jiān zhí",
-    "vi": "kiêm nhiệm"
+    "vi": "làm thêm, việc bán thời gian"
    },
    {
     "hz": "捡",
@@ -2470,12 +2470,12 @@
    {
     "hz": "简直",
     "py": "jiǎn zhí",
-    "vi": "gần như"
+    "vi": "quả thực, đúng là, cứ như là"
    },
    {
     "hz": "建立",
     "py": "jiàn lì",
-    "vi": "thành lập (tổ chức, trường học), thiết lập (quan hệ)"
+    "vi": "thành lập, thiết lập, xây dựng"
    },
    {
     "hz": "建设",
@@ -2485,7 +2485,7 @@
    {
     "hz": "建筑",
     "py": "jiàn zhù",
-    "vi": "công trình xây dưng, (công ty) xây dựng, (ngành) xây dựng"
+    "vi": "công trình kiến trúc, xây dựng"
    },
    {
     "hz": "健身",
@@ -2500,7 +2500,7 @@
    {
     "hz": "讲究",
     "py": "jiǎng jiū",
-    "vi": "coi trọng"
+    "vi": "cầu kỳ, coi trọng"
    },
    {
     "hz": "讲座",
@@ -2530,7 +2530,7 @@
    {
     "hz": "交往",
     "py": "jiāo wǎng",
-    "vi": "đi lại, giao thiệp"
+    "vi": "qua lại, kết giao, hẹn hò"
    },
    {
     "hz": "浇",
@@ -2550,12 +2550,12 @@
    {
     "hz": "狡猾",
     "py": "jiǎo huá",
-    "vi": "giảo hoạt"
+    "vi": "xảo quyệt, gian xảo"
    },
    {
     "hz": "教材",
     "py": "jiào cái",
-    "vi": "giao trình"
+    "vi": "giáo trình, tài liệu giảng dạy"
    },
    {
     "hz": "教练",
@@ -2565,7 +2565,7 @@
    {
     "hz": "教训",
     "py": "jiào xùn",
-    "vi": "giáo huấn, bài học"
+    "vi": "bài học (từ sai lầm), răn dạy"
    },
    {
     "hz": "阶段",
@@ -2575,7 +2575,7 @@
    {
     "hz": "结实",
     "py": "jiē shi",
-    "vi": "chắc chắn"
+    "vi": "chắc chắn, bền, rắn chắc"
    },
    {
     "hz": "接触",
@@ -2585,12 +2585,12 @@
    {
     "hz": "接待",
     "py": "jiē dài",
-    "vi": "tiếp đãi"
+    "vi": "tiếp đón, tiếp đãi"
    },
    {
     "hz": "接近",
     "py": "jiē jìn",
-    "vi": "tiếp cận"
+    "vi": "đến gần, tiếp cận, gần với"
    },
    {
     "hz": "节省",
@@ -2635,12 +2635,12 @@
    {
     "hz": "届",
     "py": "jiè",
-    "vi": "khóa"
+    "vi": "khóa, kỳ, lần (lượng từ)"
    },
    {
     "hz": "借口",
     "py": "jiè kǒu",
-    "vi": "cớ, lí do"
+    "vi": "cái cớ, viện cớ"
    },
    {
     "hz": "金属",
@@ -2650,12 +2650,12 @@
    {
     "hz": "尽快",
     "py": "jǐn kuài",
-    "vi": "mau chóng"
+    "vi": "càng sớm càng tốt, nhanh nhất có thể"
    },
    {
     "hz": "尽量",
     "py": "jǐn liàng",
-    "vi": "cố gắng"
+    "vi": "cố gắng hết mức, hết sức có thể"
    },
    {
     "hz": "紧急",
@@ -2695,7 +2695,7 @@
    {
     "hz": "经商",
     "py": "jīng shāng",
-    "vi": "kinh doanh"
+    "vi": "buôn bán, kinh doanh"
    },
    {
     "hz": "经营",
@@ -2705,7 +2705,7 @@
    {
     "hz": "精力",
     "py": "jīng lì",
-    "vi": "tinh lực"
+    "vi": "sức lực, năng lượng (của người)"
    },
    {
     "hz": "精神",
@@ -2715,7 +2715,7 @@
    {
     "hz": "酒吧",
     "py": "jiǔ bā",
-    "vi": "quán ba"
+    "vi": "quán bar"
    },
    {
     "hz": "救",
@@ -2734,13 +2734,13 @@
   "words": [
    {
     "hz": "舅舅",
-    "py": "jiù jiù",
-    "vi": "cậu (em mẹ)"
+    "py": "jiù jiu",
+    "vi": "cậu (anh em trai của mẹ)"
    },
    {
     "hz": "居然",
     "py": "jū rán",
-    "vi": "không ngờ lại"
+    "vi": "không ngờ, vậy mà lại"
    },
    {
     "hz": "桔子",
@@ -2750,12 +2750,12 @@
    {
     "hz": "巨大",
     "py": "jù dà",
-    "vi": "lớn (thành tựu, thay đổi, ảnh hưởng, tác hại)"
+    "vi": "to lớn, khổng lồ"
    },
    {
     "hz": "具备",
     "py": "jù bèi",
-    "vi": "chuẩn bị đủ, có đủ (tư cách, điều kiện, tinh lực)"
+    "vi": "có đủ (điều kiện, năng lực)"
    },
    {
     "hz": "具体",
@@ -2790,7 +2790,7 @@
    {
     "hz": "角色",
     "py": "jué sè",
-    "vi": "nhân vật"
+    "vi": "vai diễn, nhân vật, vai trò"
    },
    {
     "hz": "绝对",
@@ -2805,7 +2805,7 @@
    {
     "hz": "均匀",
     "py": "jūn yún",
-    "vi": "bình quân, trung bình"
+    "vi": "đều, đều đặn"
    },
    {
     "hz": "卡车",
@@ -2815,12 +2815,12 @@
    {
     "hz": "开发",
     "py": "kāi fā",
-    "vi": "phát triển (hệ thống, ngành nghề, kĩ thuật, sản phẩm)"
+    "vi": "phát triển (sản phẩm), khai thác"
    },
    {
     "hz": "开放",
     "py": "kāi fàng",
-    "vi": "mở cửa"
+    "vi": "mở cửa, cởi mở"
    },
    {
     "hz": "开幕式",
@@ -2855,17 +2855,17 @@
    {
     "hz": "靠",
     "py": "kào",
-    "vi": "dựa dẫm, dựa vào"
+    "vi": "dựa vào, tựa vào, nhờ"
    },
    {
     "hz": "颗",
     "py": "kē",
-    "vi": "quả (lượng từ)"
+    "vi": "hạt, viên, ngôi (lượng từ cho vật nhỏ, tròn, sao)"
    },
    {
     "hz": "可见",
     "py": "kě jiàn",
-    "vi": "cho thấy (đứng đầu vế câu thứ hai)"
+    "vi": "có thể thấy, cho thấy"
    },
    {
     "hz": "可靠",
@@ -2890,7 +2890,7 @@
    {
     "hz": "刻苦",
     "py": "kè kǔ",
-    "vi": "khắc khổ, chịu khó"
+    "vi": "chăm chỉ, chịu khó"
    },
    {
     "hz": "客观",
@@ -2900,7 +2900,7 @@
    {
     "hz": "课程",
     "py": "kè chéng",
-    "vi": "môn học"
+    "vi": "khóa học, chương trình học"
    },
    {
     "hz": "空间",
@@ -2915,12 +2915,12 @@
    {
     "hz": "控制",
     "py": "kòng zhì",
-    "vi": "kiềm chế (cảm xúc, tình cảm), kiểm soát"
+    "vi": "kiểm soát, khống chế, kiềm chế"
    },
    {
     "hz": "口味",
     "py": "kǒu wèi",
-    "vi": "khẩu vị"
+    "vi": "khẩu vị, hương vị"
    },
    {
     "hz": "夸",
@@ -2930,11 +2930,11 @@
    {
     "hz": "夸张",
     "py": "kuā zhāng",
-    "vi": "phóng đại"
+    "vi": "phóng đại, cường điệu, khoa trương"
    },
    {
     "hz": "会计",
-    "py": "kuàì jì",
+    "py": "kuài jì",
     "vi": "kế toán"
    }
   ]
@@ -2970,7 +2970,7 @@
    {
     "hz": "烂",
     "py": "làn",
-    "vi": "nát, loét, rách, thối rữa"
+    "vi": "thối, hỏng, nát, nhừ"
    },
    {
     "hz": "朗读",
@@ -2990,7 +2990,7 @@
    {
     "hz": "老百姓",
     "py": "lǎo bǎi xìng",
-    "vi": "lão bách tính"
+    "vi": "người dân, dân thường"
    },
    {
     "hz": "老板",
@@ -3000,7 +3000,7 @@
    {
     "hz": "老婆",
     "py": "lǎo pó",
-    "vi": "bà xã"
+    "vi": "vợ, bà xã"
    },
    {
     "hz": "老实",
@@ -3014,7 +3014,7 @@
    },
    {
     "hz": "姥姥",
-    "py": "lǎo lǎo",
+    "py": "lǎo lao",
     "vi": "bà ngoại"
    },
    {
@@ -3025,12 +3025,12 @@
    {
     "hz": "雷",
     "py": "léi",
-    "vi": "sấm"
+    "vi": "sấm, sét"
    },
    {
     "hz": "类型",
     "py": "lèi xíng",
-    "vi": "loại hình"
+    "vi": "loại, loại hình, kiểu"
    },
    {
     "hz": "冷淡",
@@ -3060,7 +3060,7 @@
    {
     "hz": "理论",
     "py": "lǐ lùn",
-    "vi": "lý luận"
+    "vi": "lý luận, lý thuyết"
    },
    {
     "hz": "理由",
@@ -3090,7 +3090,7 @@
    {
     "hz": "利息",
     "py": "lì xī",
-    "vi": "lợi tức"
+    "vi": "tiền lãi"
    },
    {
     "hz": "利益",
@@ -3105,7 +3105,7 @@
    {
     "hz": "连忙",
     "py": "lián máng",
-    "vi": "vội vã"
+    "vi": "vội vàng, vội vã"
    },
    {
     "hz": "连续",
@@ -3115,7 +3115,7 @@
    {
     "hz": "联合",
     "py": "lián hé",
-    "vi": "liên hiệp"
+    "vi": "liên hợp, liên kết, cùng nhau"
    },
    {
     "hz": "恋爱",
@@ -3140,12 +3140,12 @@
    {
     "hz": "了不起",
     "py": "liǎo bù qǐ",
-    "vi": "giỏi giang"
+    "vi": "giỏi lắm, phi thường, tuyệt vời"
    },
    {
     "hz": "列车",
     "py": "liè chē",
-    "vi": "tàu hỏa"
+    "vi": "đoàn tàu"
    }
   ]
  },
@@ -3190,7 +3190,7 @@
    {
     "hz": "浏览",
     "py": "liú lǎn",
-    "vi": "đọc lướt"
+    "vi": "xem lướt, duyệt (web)"
    },
    {
     "hz": "流传",
@@ -3210,22 +3210,22 @@
    {
     "hz": "漏",
     "py": "lòu",
-    "vi": "dột"
+    "vi": "rò rỉ, dột, để sót"
    },
    {
     "hz": "陆地",
     "py": "lù dì",
-    "vi": "lục địa, đất liền"
+    "vi": "đất liền, lục địa"
    },
    {
     "hz": "陆续",
     "py": "lù xù",
-    "vi": "lục tục, liên tiếp"
+    "vi": "lần lượt, nối tiếp nhau"
    },
    {
     "hz": "录取",
     "py": "lù qǔ",
-    "vi": "tuyển chọn"
+    "vi": "trúng tuyển, tuyển nhận"
    },
    {
     "hz": "录音",
@@ -3235,7 +3235,7 @@
    {
     "hz": "轮流",
     "py": "lún liú",
-    "vi": "luân lưu, thay phiên"
+    "vi": "thay phiên, luân phiên"
    },
    {
     "hz": "论文",
@@ -3250,7 +3250,7 @@
    {
     "hz": "落后",
     "py": "luò hòu",
-    "vi": "lạc hậu"
+    "vi": "lạc hậu, tụt hậu"
    }
   ]
  },
@@ -3275,12 +3275,12 @@
    {
     "hz": "满足",
     "py": "mǎn zú",
-    "vi": "đáp ứng (yêu cầu, điều kiện, tính tò mò, lòng tham)"
+    "vi": "thỏa mãn, hài lòng, đáp ứng"
    },
    {
     "hz": "毛病",
     "py": "máo bìng",
-    "vi": "tật xấu, lỗi"
+    "vi": "lỗi, trục trặc, tật xấu, bệnh"
    },
    {
     "hz": "矛盾",
@@ -3345,12 +3345,12 @@
    {
     "hz": "蜜蜂",
     "py": "mì fēng",
-    "vi": "con ong"
+    "vi": "ong mật"
    },
    {
     "hz": "面对",
     "py": "miàn duì",
-    "vi": "đối mặt (chứng cứ, tương lai, khủng hoảng, thách thức), đối diện"
+    "vi": "đối mặt, đối diện với"
    },
    {
     "hz": "面积",
@@ -3365,7 +3365,7 @@
    {
     "hz": "面临",
     "py": "miàn lín",
-    "vi": "đứng trước (khó khăn, nguy hiểm, thách thức)"
+    "vi": "đứng trước, phải đối mặt (khó khăn)"
    },
    {
     "hz": "苗条",
@@ -3385,7 +3385,7 @@
    {
     "hz": "名牌",
     "py": "míng pái",
-    "vi": "thương hiệu nổi tiếng"
+    "vi": "hàng hiệu, thương hiệu nổi tiếng"
    },
    {
     "hz": "名片",
@@ -3400,7 +3400,7 @@
    {
     "hz": "明确",
     "py": "míng què",
-    "vi": "rõ ràng, rành mạch"
+    "vi": "rõ ràng, làm rõ"
    },
    {
     "hz": "明显",
@@ -3410,7 +3410,7 @@
    {
     "hz": "明星",
     "py": "míng xīng",
-    "vi": "minh tinh"
+    "vi": "ngôi sao (ca nhạc, điện ảnh), minh tinh"
    },
    {
     "hz": "命令",
@@ -3435,7 +3435,7 @@
    {
     "hz": "模糊",
     "py": "mó hu",
-    "vi": "mơ hồ"
+    "vi": "mờ, không rõ, mơ hồ"
    },
    {
     "hz": "模特",
@@ -3459,8 +3459,8 @@
    },
    {
     "hz": "木头",
-    "py": "mù tóu",
-    "vi": "khúc gỗ"
+    "py": "mù tou",
+    "vi": "gỗ, khúc gỗ"
    }
   ]
  },
@@ -3499,13 +3499,13 @@
    },
    {
     "hz": "脑袋",
-    "py": "nǎo dài",
-    "vi": "não"
+    "py": "nǎo dai",
+    "vi": "đầu, cái đầu"
    },
    {
     "hz": "内部",
     "py": "nèi bù",
-    "vi": "nội bộ"
+    "vi": "nội bộ, bên trong"
    },
    {
     "hz": "内科",
@@ -3525,7 +3525,7 @@
    {
     "hz": "能源",
     "py": "néng yuán",
-    "vi": "tài nguyên"
+    "vi": "năng lượng, nguồn năng lượng"
    },
    {
     "hz": "嗯",
@@ -3535,7 +3535,7 @@
    {
     "hz": "年代",
     "py": "nián dài",
-    "vi": "thời đại"
+    "vi": "thập niên, thời đại"
    },
    {
     "hz": "年纪",
@@ -3545,7 +3545,7 @@
    {
     "hz": "念",
     "py": "niàn",
-    "vi": "đọc"
+    "vi": "đọc (thành tiếng), học (ở trường)"
    },
    {
     "hz": "宁可",
@@ -3595,12 +3595,12 @@
    {
     "hz": "偶然",
     "py": "ǒu rán",
-    "vi": "ngẫu nhiên"
+    "vi": "tình cờ, ngẫu nhiên"
    },
    {
     "hz": "拍",
     "py": "pāi",
-    "vi": "vỗ"
+    "vi": "vỗ, chụp (ảnh), quay (phim)"
    },
    {
     "hz": "派",
@@ -3620,7 +3620,7 @@
    {
     "hz": "培养",
     "py": "péi yǎng",
-    "vi": "nuôi dưỡng, hình thành"
+    "vi": "bồi dưỡng, đào tạo, nuôi dưỡng"
    },
    {
     "hz": "赔偿",
@@ -3680,7 +3680,7 @@
    {
     "hz": "片",
     "py": "piàn",
-    "vi": "chiếc, lát, mảnh (lượng từ cho lá, bánh mì, đất đai )"
+    "vi": "lát, viên, mảnh (lượng từ cho vật mỏng, dẹt)"
    },
    {
     "hz": "片面",
@@ -3690,7 +3690,7 @@
    {
     "hz": "飘",
     "py": "piāo",
-    "vi": "bay"
+    "vi": "bay phất phơ, bay lơ lửng"
    },
    {
     "hz": "拼音",
@@ -3705,7 +3705,7 @@
    {
     "hz": "平",
     "py": "píng",
-    "vi": "bằng, đều"
+    "vi": "bằng phẳng, hòa (tỉ số)"
    },
    {
     "hz": "平安",
@@ -3715,7 +3715,7 @@
    {
     "hz": "平常",
     "py": "píng cháng",
-    "vi": "bình thường"
+    "vi": "ngày thường, bình thường"
    },
    {
     "hz": "平等",
@@ -3725,7 +3725,7 @@
    {
     "hz": "平方",
     "py": "píng fāng",
-    "vi": "bình phương"
+    "vi": "mét vuông, bình phương"
    },
    {
     "hz": "平衡",
@@ -3765,17 +3765,17 @@
    {
     "hz": "破坏",
     "py": "pò huài",
-    "vi": "phá hoại"
+    "vi": "phá hoại, phá hủy, làm hỏng"
    },
    {
     "hz": "期待",
     "py": "qī dài",
-    "vi": "kỳ vọng"
+    "vi": "mong đợi, trông chờ"
    },
    {
     "hz": "期间",
     "py": "qī jiān",
-    "vi": "khoảng thời gian"
+    "vi": "thời gian, trong khoảng thời gian"
    }
   ]
  },
@@ -3795,12 +3795,12 @@
    {
     "hz": "企业",
     "py": "qǐ yè",
-    "vi": "nhà máy, xí nghiệp"
+    "vi": "doanh nghiệp, xí nghiệp"
    },
    {
     "hz": "启发",
     "py": "qǐ fā",
-    "vi": "gợi mở, gợi ý"
+    "vi": "gợi mở, gợi ý, sự gợi mở"
    },
    {
     "hz": "气氛",
@@ -3825,12 +3825,12 @@
    {
     "hz": "前途",
     "py": "qián tú",
-    "vi": "tiền đồ"
+    "vi": "tương lai, tiền đồ"
    },
    {
     "hz": "浅",
     "py": "qiǎn",
-    "vi": "nông"
+    "vi": "nông, cạn, nhạt (màu)"
    },
    {
     "hz": "欠",
@@ -3860,7 +3860,7 @@
    {
     "hz": "抢",
     "py": "qiǎng",
-    "vi": "cướp"
+    "vi": "cướp, tranh giành"
    },
    {
     "hz": "悄悄",
@@ -3870,7 +3870,7 @@
    {
     "hz": "瞧",
     "py": "qiáo",
-    "vi": "liếc nhìn"
+    "vi": "nhìn, xem"
    },
    {
     "hz": "巧妙",
@@ -3879,7 +3879,7 @@
    },
    {
     "hz": "切",
-    "py": "qiè",
+    "py": "qiē",
     "vi": "cắt"
    }
   ]
@@ -3895,12 +3895,12 @@
    {
     "hz": "亲切",
     "py": "qīn qiè",
-    "vi": "thân thiết"
+    "vi": "thân thiện, gần gũi, thân thiết"
    },
    {
     "hz": "亲自",
     "py": "qīn zì",
-    "vi": "tự thân"
+    "vi": "đích thân, tự mình"
    },
    {
     "hz": "勤奋",
@@ -3910,7 +3910,7 @@
    {
     "hz": "青",
     "py": "qīng",
-    "vi": "màu xanh non"
+    "vi": "xanh (cây cỏ, núi)"
    },
    {
     "hz": "青春",
@@ -3950,12 +3950,12 @@
    {
     "hz": "请求",
     "py": "qǐng qiú",
-    "vi": "thỉnh cầu"
+    "vi": "thỉnh cầu, xin, lời đề nghị"
    },
    {
     "hz": "庆祝",
     "py": "qìng zhù",
-    "vi": "chúc mừng"
+    "vi": "ăn mừng, chào mừng (ngày lễ)"
    },
    {
     "hz": "球迷",
@@ -3980,12 +3980,12 @@
    {
     "hz": "去世",
     "py": "qù shì",
-    "vi": "tạ thế"
+    "vi": "qua đời, mất"
    },
    {
     "hz": "圈",
     "py": "quān",
-    "vi": "vòng"
+    "vi": "vòng, vòng tròn"
    }
   ]
  },
@@ -4020,7 +4020,7 @@
    {
     "hz": "确定",
     "py": "què dìng",
-    "vi": "xác định"
+    "vi": "xác định, chắc chắn"
    },
    {
     "hz": "确认",
@@ -4030,32 +4030,32 @@
    {
     "hz": "群",
     "py": "qún",
-    "vi": "đám, nhóm"
+    "vi": "đám, nhóm, đàn (lượng từ)"
    },
    {
     "hz": "燃烧",
     "py": "rán shāo",
-    "vi": "đốt cháy"
+    "vi": "cháy, bốc cháy"
    },
    {
     "hz": "绕",
     "py": "rào",
-    "vi": "vòng vèo"
+    "vi": "đi vòng, vòng quanh, quấn"
    },
    {
     "hz": "热爱",
     "py": "rè ài",
-    "vi": "yêu (cuộc sống, học sinh, thiên nhiên, âm nhạc, bạn bè, người thân)"
+    "vi": "yêu tha thiết (cuộc sống, công việc, đất nước)"
    },
    {
     "hz": "热烈",
     "py": "rè liè",
-    "vi": "nhiệt liệt"
+    "vi": "nhiệt liệt, sôi nổi"
    },
    {
     "hz": "热心",
     "py": "rè xīn",
-    "vi": "nhiệt tình (người, người bạn), nhiệt huyết"
+    "vi": "nhiệt tình, sốt sắng giúp người"
    },
    {
     "hz": "人才",
@@ -4130,12 +4130,12 @@
    {
     "hz": "日用品",
     "py": "rì yòng pǐn",
-    "vi": "đồ dùng"
+    "vi": "đồ dùng hằng ngày"
    },
    {
     "hz": "日子",
     "py": "rì zi",
-    "vi": "ngày"
+    "vi": "ngày, cuộc sống"
    },
    {
     "hz": "如何",
@@ -4165,12 +4165,12 @@
    {
     "hz": "洒",
     "py": "sǎ",
-    "vi": "vãi, vung"
+    "vi": "vẩy, rắc, làm đổ (nước)"
    },
    {
     "hz": "嗓子",
     "py": "sǎng zi",
-    "vi": "cổ họng"
+    "vi": "cổ họng, giọng"
    },
    {
     "hz": "色彩",
@@ -4215,7 +4215,7 @@
    {
     "hz": "闪电",
     "py": "shǎn diàn",
-    "vi": "chớp"
+    "vi": "tia chớp, chớp"
    },
    {
     "hz": "扇子",
@@ -4240,12 +4240,12 @@
    {
     "hz": "商品",
     "py": "shāng pǐn",
-    "vi": "sản phẩm"
+    "vi": "hàng hóa, sản phẩm"
    },
    {
     "hz": "商务",
     "py": "shāng wù",
-    "vi": "thương gia (hạng, khoang),"
+    "vi": "thương mại, việc kinh doanh"
    },
    {
     "hz": "商业",
@@ -4265,7 +4265,7 @@
    {
     "hz": "舍不得",
     "py": "shě bù dé",
-    "vi": "không nỡ lòng"
+    "vi": "không nỡ, tiếc (không muốn rời, dùng)"
    },
    {
     "hz": "设备",
@@ -4300,7 +4300,7 @@
    {
     "hz": "身材",
     "py": "shēn cái",
-    "vi": "cơ thể, dáng"
+    "vi": "vóc dáng, dáng người"
    }
   ]
  },
@@ -4310,7 +4310,7 @@
    {
     "hz": "身份",
     "py": "shēn fèn",
-    "vi": "thân phận"
+    "vi": "thân phận, danh tính, tư cách"
    },
    {
     "hz": "深刻",
@@ -4330,7 +4330,7 @@
    {
     "hz": "升",
     "py": "shēng",
-    "vi": "thăng, lên, lít (đơn vị đo thể tích)"
+    "vi": "lên cao, thăng (chức), lít"
    },
    {
     "hz": "生产",
@@ -4360,7 +4360,7 @@
    {
     "hz": "省略",
     "py": "shěng lüè",
-    "vi": "tỉnh lược"
+    "vi": "lược bỏ, tỉnh lược"
    },
    {
     "hz": "胜利",
@@ -4420,12 +4420,12 @@
    {
     "hz": "时刻",
     "py": "shí kè",
-    "vi": "khoảnh khắc"
+    "vi": "khoảnh khắc, thời khắc"
    },
    {
     "hz": "时髦",
     "py": "shí máo",
-    "vi": "mốt"
+    "vi": "hợp mốt, thời trang"
    },
    {
     "hz": "时期",
@@ -4445,7 +4445,7 @@
    {
     "hz": "实践",
     "py": "shí jiàn",
-    "vi": "thực tiễn"
+    "vi": "thực tiễn, thực hành"
    },
    {
     "hz": "实习",
@@ -4465,7 +4465,7 @@
    {
     "hz": "实用",
     "py": "shí yòng",
-    "vi": "hữu ích"
+    "vi": "thiết thực, tiện dụng, hữu ích"
    },
    {
     "hz": "食物",
@@ -4474,7 +4474,7 @@
    },
    {
     "hz": "使劲儿",
-    "py": "shǐ jìn ér",
+    "py": "shǐ jìnr",
     "vi": "ra sức, lấy sức"
    },
    {
@@ -4490,12 +4490,12 @@
    {
     "hz": "市场",
     "py": "shì chǎng",
-    "vi": "chợ"
+    "vi": "chợ, thị trường"
    },
    {
     "hz": "似的",
     "py": "shì de",
-    "vi": "giống như…."
+    "vi": "giống như, cứ như"
    },
    {
     "hz": "事实",
@@ -4510,7 +4510,7 @@
    {
     "hz": "事先",
     "py": "shì xiān",
-    "vi": "trước khi việc xảy ra"
+    "vi": "trước, từ trước"
    }
   ]
  },
@@ -4525,7 +4525,7 @@
    {
     "hz": "收获",
     "py": "shōu huò",
-    "vi": "thu hoạch"
+    "vi": "thu hoạch, điều gặt hái được"
    },
    {
     "hz": "收据",
@@ -4560,7 +4560,7 @@
    {
     "hz": "首",
     "py": "shǒu",
-    "vi": "đầu"
+    "vi": "bài (lượng từ cho thơ, bài hát), đầu, thứ nhất"
    },
    {
     "hz": "寿命",
@@ -4600,7 +4600,7 @@
    {
     "hz": "熟练",
     "py": "shú liàn",
-    "vi": "thành thục"
+    "vi": "thành thạo, thuần thục"
    },
    {
     "hz": "属于",
@@ -4635,7 +4635,7 @@
    {
     "hz": "摔倒",
     "py": "shuāi dǎo",
-    "vi": "ngã nhào"
+    "vi": "ngã, bị ngã"
    },
    {
     "hz": "甩",
@@ -4675,7 +4675,7 @@
    {
     "hz": "私人",
     "py": "sī rén",
-    "vi": "tư nhân"
+    "vi": "riêng tư, cá nhân, tư nhân"
    },
    {
     "hz": "思考",
@@ -4740,17 +4740,17 @@
    {
     "hz": "缩短",
     "py": "suō duǎn",
-    "vi": "thu hẹp (khoảng cách), rút ngắn (thời gian), cắt ngắn (câu chuyện)"
+    "vi": "rút ngắn, thu ngắn (thời gian, khoảng cách)"
    },
    {
     "hz": "所",
     "py": "suǒ",
-    "vi": "trợ từ"
+    "vi": "cái mà, điều mà (trợ từ), ngôi (trường, bệnh viện)"
    },
    {
     "hz": "锁",
     "py": "suǒ",
-    "vi": "khóa"
+    "vi": "khóa, ổ khóa"
    },
    {
     "hz": "台阶",
@@ -4765,7 +4765,7 @@
    {
     "hz": "太太",
     "py": "tài tai",
-    "vi": "vợ"
+    "vi": "vợ, bà (gọi phụ nữ đã có chồng)"
    },
    {
     "hz": "谈判",
@@ -4780,7 +4780,7 @@
    {
     "hz": "烫",
     "py": "tàng",
-    "vi": "bỏng, là, ủi"
+    "vi": "nóng bỏng, làm bỏng, là ủi (quần áo)"
    },
    {
     "hz": "逃",
@@ -4795,7 +4795,7 @@
    {
     "hz": "桃",
     "py": "táo",
-    "vi": "đào"
+    "vi": "quả đào"
    },
    {
     "hz": "淘气",
@@ -4815,12 +4815,12 @@
    {
     "hz": "特色",
     "py": "tè sè",
-    "vi": "đặc sắc, đặc điểm đặc sắc"
+    "vi": "nét đặc sắc, nét riêng"
    },
    {
     "hz": "特殊",
     "py": "tè shū",
-    "vi": "đặc biệt, đặc thù (quan hệ, nghi lễ, yêu cầu, đãi ngộ)"
+    "vi": "đặc biệt, đặc thù"
    },
    {
     "hz": "特征",
@@ -4835,7 +4835,7 @@
    {
     "hz": "疼爱",
     "py": "téng ài",
-    "vi": "chiều chuộng, yêu chiều"
+    "vi": "yêu thương, cưng chiều"
    },
    {
     "hz": "提倡",
@@ -4855,7 +4855,7 @@
    {
     "hz": "题目",
     "py": "tí mù",
-    "vi": "đề mục"
+    "vi": "đề bài, đầu đề, tiêu đề"
    },
    {
     "hz": "体会",
@@ -4920,7 +4920,7 @@
    {
     "hz": "痛快",
     "py": "tòng kuài",
-    "vi": "sung sướng"
+    "vi": "sảng khoái, thỏa thích, thẳng thắn"
    },
    {
     "hz": "偷",
@@ -4930,7 +4930,7 @@
    {
     "hz": "投入",
     "py": "tóu rù",
-    "vi": "đút vào, đầu tư vào,"
+    "vi": "đầu tư vào, dồn (sức, tâm trí) vào"
    }
   ]
  },
@@ -4950,7 +4950,7 @@
    {
     "hz": "突出",
     "py": "tū chū",
-    "vi": "làm nổi bật"
+    "vi": "nổi bật, làm nổi bật"
    },
    {
     "hz": "土地",
@@ -4975,7 +4975,7 @@
    {
     "hz": "团",
     "py": "tuán",
-    "vi": "cuộn (danh từ)"
+    "vi": "đoàn, nhóm, cuộn, nắm"
    },
    {
     "hz": "推辞",
@@ -4985,22 +4985,22 @@
    {
     "hz": "推广",
     "py": "tuī guǎng",
-    "vi": "quảng bá"
+    "vi": "quảng bá, phổ biến rộng rãi"
    },
    {
     "hz": "推荐",
     "py": "tuī jiàn",
-    "vi": "tiến cử"
+    "vi": "giới thiệu, đề cử, tiến cử"
    },
    {
     "hz": "退",
     "py": "tuì",
-    "vi": "lùi"
+    "vi": "lùi, rút lui, trả lại"
    },
    {
     "hz": "退步",
     "py": "tuì bù",
-    "vi": "lùi bước"
+    "vi": "thụt lùi, sa sút, kém đi"
    },
    {
     "hz": "退休",
@@ -5035,7 +5035,7 @@
    {
     "hz": "完整",
     "py": "wán zhěng",
-    "vi": "hoàn chỉnh"
+    "vi": "hoàn chỉnh, đầy đủ, trọn vẹn"
    }
   ]
  },
@@ -5055,7 +5055,7 @@
    {
     "hz": "王子",
     "py": "wáng zǐ",
-    "vi": "vua"
+    "vi": "hoàng tử"
    },
    {
     "hz": "网络",
@@ -5070,7 +5070,7 @@
    {
     "hz": "危害",
     "py": "wēi hài",
-    "vi": "nguy hại"
+    "vi": "gây hại, tác hại, nguy hại"
    },
    {
     "hz": "威胁",
@@ -5090,7 +5090,7 @@
    {
     "hz": "围巾",
     "py": "wéi jīn",
-    "vi": "khăn"
+    "vi": "khăn quàng cổ"
    },
    {
     "hz": "围绕",
@@ -5114,7 +5114,7 @@
    },
    {
     "hz": "尾巴",
-    "py": "wěi bā",
+    "py": "wěi ba",
     "vi": "cái đuôi"
    },
    {
@@ -5155,7 +5155,7 @@
    {
     "hz": "胃口",
     "py": "wèi kǒu",
-    "vi": "khẩu vị"
+    "vi": "cảm giác thèm ăn, khẩu vị"
    },
    {
     "hz": "温暖",
@@ -5165,12 +5165,12 @@
    {
     "hz": "温柔",
     "py": "wēn róu",
-    "vi": "hiền dịu"
+    "vi": "dịu dàng, hiền dịu"
    },
    {
     "hz": "文件",
     "py": "wén jiàn",
-    "vi": "tài liệu"
+    "vi": "tài liệu, giấy tờ, tệp (máy tính)"
    },
    {
     "hz": "文具",
@@ -5190,7 +5190,7 @@
    {
     "hz": "文字",
     "py": "wén zì",
-    "vi": "văn tự"
+    "vi": "chữ viết, câu chữ"
    },
    {
     "hz": "闻",
@@ -5225,7 +5225,7 @@
    {
     "hz": "屋子",
     "py": "wū zi",
-    "vi": "căn nhà"
+    "vi": "căn phòng, gian phòng"
    },
    {
     "hz": "无奈",
@@ -5240,7 +5240,7 @@
    {
     "hz": "无所谓",
     "py": "wú suǒ wèi",
-    "vi": "không quan tâm, không để ý"
+    "vi": "sao cũng được, không quan trọng"
    },
    {
     "hz": "武术",
@@ -5265,7 +5265,7 @@
    {
     "hz": "物质",
     "py": "wù zhì",
-    "vi": "vật chất"
+    "vi": "vật chất, chất"
    },
    {
     "hz": "雾",
@@ -5280,7 +5280,7 @@
    {
     "hz": "吸收",
     "py": "xī shōu",
-    "vi": "thẩm thấu, ngấm"
+    "vi": "hấp thụ, hấp thu, tiếp thu"
    },
    {
     "hz": "戏剧",
@@ -5289,7 +5289,7 @@
    },
    {
     "hz": "系",
-    "py": "xì",
+    "py": "jì",
     "vi": "thắt, buộc"
    },
    {
@@ -5300,7 +5300,7 @@
    {
     "hz": "细节",
     "py": "xì jié",
-    "vi": "tình tiết"
+    "vi": "chi tiết"
    },
    {
     "hz": "瞎",
@@ -5310,27 +5310,27 @@
    {
     "hz": "下载",
     "py": "xià zǎi",
-    "vi": "tải"
+    "vi": "tải xuống, tải về"
    },
    {
     "hz": "吓",
     "py": "xià",
-    "vi": "dọa"
+    "vi": "dọa, làm giật mình"
    },
    {
     "hz": "夏令营",
     "py": "xià lìng yíng",
-    "vi": "trại"
+    "vi": "trại hè"
    },
    {
     "hz": "鲜艳",
     "py": "xiān yàn",
-    "vi": "tươi tắn"
+    "vi": "tươi sáng, rực rỡ (màu sắc)"
    },
    {
     "hz": "显得",
     "py": "xiǎn dé",
-    "vi": "lộ rõ"
+    "vi": "có vẻ, trông có vẻ"
    },
    {
     "hz": "显然",
@@ -5340,7 +5340,7 @@
    {
     "hz": "显示",
     "py": "xiǎn shì",
-    "vi": "hiển thị, cho thấy, tôn lên"
+    "vi": "hiển thị, cho thấy"
    },
    {
     "hz": "县",
@@ -5375,12 +5375,12 @@
    {
     "hz": "相处",
     "py": "xiāng chǔ",
-    "vi": "ở cùng nhau, tiếp xúc nhiều"
+    "vi": "chung sống, đối xử với nhau"
    },
    {
     "hz": "相当",
     "py": "xiāng dāng",
-    "vi": "tương đối"
+    "vi": "khá, tương đối, tương đương"
    },
    {
     "hz": "相对",
@@ -5395,7 +5395,7 @@
    {
     "hz": "相似",
     "py": "xiāng sì",
-    "vi": "giống"
+    "vi": "giống nhau, tương tự"
    },
    {
     "hz": "香肠",
@@ -5420,7 +5420,7 @@
    {
     "hz": "项",
     "py": "xiàng",
-    "vi": "hạng, môn (thể thao)"
+    "vi": "mục, môn (lượng từ cho nhiệm vụ, môn thể thao)"
    },
    {
     "hz": "项链",
@@ -5430,7 +5430,7 @@
    {
     "hz": "项目",
     "py": "xiàng mù",
-    "vi": "hạng mục"
+    "vi": "dự án, hạng mục, môn (thi đấu)"
    },
    {
     "hz": "象棋",
@@ -5455,7 +5455,7 @@
    {
     "hz": "消极",
     "py": "xiāo jí",
-    "vi": "tiêu cực"
+    "vi": "tiêu cực, bi quan, thụ động"
    }
   ]
  },
@@ -5475,7 +5475,7 @@
    {
     "hz": "小麦",
     "py": "xiǎo mài",
-    "vi": "lúa mạch"
+    "vi": "lúa mì"
    },
    {
     "hz": "小气",
@@ -5505,11 +5505,11 @@
    {
     "hz": "写作",
     "py": "xiě zuò",
-    "vi": "viết"
+    "vi": "viết văn, sáng tác"
    },
    {
     "hz": "血",
-    "py": "xiě",
+    "py": "xuè",
     "vi": "máu"
    },
    {
@@ -5535,7 +5535,7 @@
    {
     "hz": "信任",
     "py": "xìn rèn",
-    "vi": "tín nhiệm"
+    "vi": "tin tưởng, tín nhiệm"
    },
    {
     "hz": "行动",
@@ -5560,7 +5560,7 @@
    {
     "hz": "形容",
     "py": "xíng róng",
-    "vi": "hình dung"
+    "vi": "miêu tả, diễn tả"
    }
   ]
  },
@@ -5580,7 +5580,7 @@
    {
     "hz": "形象",
     "py": "xíng xiàng",
-    "vi": "hình tượng"
+    "vi": "hình ảnh, hình tượng"
    },
    {
     "hz": "形状",
@@ -5605,7 +5605,7 @@
    {
     "hz": "兄弟",
     "py": "xiōng dì",
-    "vi": "huynh đệ"
+    "vi": "anh em trai"
    },
    {
     "hz": "胸",
@@ -5615,12 +5615,12 @@
    {
     "hz": "休闲",
     "py": "xiū xián",
-    "vi": "nhàn hạ, thoải mái"
+    "vi": "giải trí, thư giãn, thoải mái"
    },
    {
     "hz": "修改",
     "py": "xiū gǎi",
-    "vi": "sửa lỗi (văn bản)"
+    "vi": "sửa, chỉnh sửa (văn bản, kế hoạch)"
    },
    {
     "hz": "虚心",
@@ -5640,12 +5640,12 @@
    {
     "hz": "宣传",
     "py": "xuān chuán",
-    "vi": "tuyên truyền"
+    "vi": "tuyên truyền, quảng bá"
    },
    {
     "hz": "学历",
     "py": "xué lì",
-    "vi": "trình độ"
+    "vi": "trình độ học vấn, bằng cấp"
    },
    {
     "hz": "学术",
@@ -5655,7 +5655,7 @@
    {
     "hz": "学问",
     "py": "xué wèn",
-    "vi": "học vấn"
+    "vi": "học vấn, kiến thức"
    },
    {
     "hz": "寻找",
@@ -5665,7 +5665,7 @@
    {
     "hz": "询问",
     "py": "xún wèn",
-    "vi": "hỏi han"
+    "vi": "hỏi, hỏi thông tin"
    }
   ]
  },
@@ -5675,7 +5675,7 @@
    {
     "hz": "训练",
     "py": "xùn liàn",
-    "vi": "huấn luyện"
+    "vi": "huấn luyện, tập luyện"
    },
    {
     "hz": "迅速",
@@ -5730,7 +5730,7 @@
    {
     "hz": "腰",
     "py": "yāo",
-    "vi": "lưng"
+    "vi": "eo, thắt lưng"
    },
    {
     "hz": "摇",
@@ -5745,17 +5745,17 @@
    {
     "hz": "要不",
     "py": "yào bù",
-    "vi": "nếu không thì"
+    "vi": "nếu không thì, hay là"
    },
    {
     "hz": "业务",
     "py": "yè wù",
-    "vi": "nghiệp vụ"
+    "vi": "nghiệp vụ, công việc kinh doanh"
    },
    {
     "hz": "业余",
     "py": "yè yú",
-    "vi": "nghiệp dư"
+    "vi": "ngoài giờ làm, nghiệp dư"
    },
    {
     "hz": "夜",
@@ -5765,7 +5765,7 @@
    {
     "hz": "一辈子",
     "py": "yí bèi zi",
-    "vi": "một đời người"
+    "vi": "cả đời, một đời"
    },
    {
     "hz": "一旦",
@@ -5780,7 +5780,7 @@
    {
     "hz": "一律",
     "py": "yí lǜ",
-    "vi": "nhất loạt"
+    "vi": "nhất loạt, tất cả đều"
    },
    {
     "hz": "一再",
@@ -5790,27 +5790,27 @@
    {
     "hz": "一致",
     "py": "yí zhì",
-    "vi": "thống nhất"
+    "vi": "nhất trí, giống nhau"
    },
    {
     "hz": "依然",
     "py": "yī rán",
-    "vi": "vẫn như xưa"
+    "vi": "vẫn, vẫn như cũ"
    },
    {
     "hz": "移动",
     "py": "yí dòng",
-    "vi": "di động"
+    "vi": "di chuyển, dời"
    },
    {
     "hz": "移民",
     "py": "yí mín",
-    "vi": "di dân"
+    "vi": "di dân, di cư, người nhập cư"
    },
    {
     "hz": "遗憾",
     "py": "yí hàn",
-    "vi": "hối tiếc"
+    "vi": "đáng tiếc, tiếc nuối"
    },
    {
     "hz": "疑问",
@@ -5820,7 +5820,7 @@
    {
     "hz": "乙",
     "py": "yǐ",
-    "vi": "ất"
+    "vi": "ất (thứ hai, sau giáp), bên B"
    },
    {
     "hz": "以及",
@@ -5845,12 +5845,12 @@
    {
     "hz": "议论",
     "py": "yì lùn",
-    "vi": "nghị luận"
+    "vi": "bàn tán, bàn luận"
    },
    {
     "hz": "意外",
     "py": "yì wài",
-    "vi": "ngoài ý muốn"
+    "vi": "bất ngờ, ngoài ý muốn, sự cố"
    },
    {
     "hz": "意义",
@@ -5895,7 +5895,7 @@
    {
     "hz": "迎接",
     "py": "yíng jiē",
-    "vi": "nghênh đón"
+    "vi": "đón, chào đón"
    },
    {
     "hz": "营养",
@@ -5905,7 +5905,7 @@
    {
     "hz": "营业",
     "py": "yíng yè",
-    "vi": "kinh doanh"
+    "vi": "mở cửa kinh doanh, buôn bán"
    },
    {
     "hz": "影子",
@@ -5950,12 +5950,12 @@
    {
     "hz": "用功",
     "py": "yòng gōng",
-    "vi": "dụng công, công phu"
+    "vi": "chăm chỉ (học tập)"
    },
    {
     "hz": "用途",
     "py": "yòng tú",
-    "vi": "cách dùng"
+    "vi": "công dụng, mục đích sử dụng"
    },
    {
     "hz": "优惠",
@@ -5965,7 +5965,7 @@
    {
     "hz": "优美",
     "py": "yōu měi",
-    "vi": "trang nhã, thanh lịch, thanh nhã, đẹp, xinh xắn"
+    "vi": "đẹp, duyên dáng, tao nhã"
    },
    {
     "hz": "优势",
@@ -5990,7 +5990,7 @@
    {
     "hz": "油炸",
     "py": "yóu zhá",
-    "vi": "chiên giòn"
+    "vi": "chiên, rán (ngập dầu)"
    },
    {
     "hz": "游览",
@@ -6005,7 +6005,7 @@
    {
     "hz": "幼儿园",
     "py": "yòu ér yuán",
-    "vi": "nhà trẻ"
+    "vi": "trường mẫu giáo, nhà trẻ"
    },
    {
     "hz": "娱乐",
@@ -6020,7 +6020,7 @@
    {
     "hz": "语气",
     "py": "yǔ qì",
-    "vi": "ngữ khí"
+    "vi": "giọng điệu, ngữ khí"
    },
    {
     "hz": "玉米",
@@ -6035,7 +6035,7 @@
    {
     "hz": "预订",
     "py": "yù dìng",
-    "vi": "đặt trước, dự định trước"
+    "vi": "đặt trước (vé, phòng, bàn)"
    },
    {
     "hz": "预防",
@@ -6045,12 +6045,12 @@
    {
     "hz": "元旦",
     "py": "yuán dàn",
-    "vi": "nguyên đán"
+    "vi": "Tết Dương lịch, ngày 1 tháng 1"
    },
    {
     "hz": "员工",
     "py": "yuán gōng",
-    "vi": "nhân công"
+    "vi": "nhân viên, công nhân viên"
    },
    {
     "hz": "原料",
@@ -6065,7 +6065,7 @@
    {
     "hz": "圆",
     "py": "yuán",
-    "vi": "hình tròn"
+    "vi": "tròn, hình tròn"
    },
    {
     "hz": "愿望",
@@ -6079,8 +6079,8 @@
    },
    {
     "hz": "晕",
-    "py": "yūn",
-    "vi": "say (xe)"
+    "py": "yūn/yùn",
+    "vi": "chóng mặt, choáng, say (tàu xe)"
    },
    {
     "hz": "运气",
@@ -6095,7 +6095,7 @@
    {
     "hz": "运输",
     "py": "yùn shū",
-    "vi": "vận tải"
+    "vi": "vận chuyển, vận tải"
    },
    {
     "hz": "运用",
@@ -6145,7 +6145,7 @@
    {
     "hz": "则",
     "py": "zé",
-    "vi": "nhưng"
+    "vi": "thì, còn thì, lại"
    },
    {
     "hz": "责备",
@@ -6155,7 +6155,7 @@
    {
     "hz": "摘",
     "py": "zhāi",
-    "vi": "hái"
+    "vi": "hái, tháo, bỏ (kính, mũ)"
    },
    {
     "hz": "窄",
@@ -6170,7 +6170,7 @@
    {
     "hz": "展开",
     "py": "zhǎn kāi",
-    "vi": "xòe ra, triển khai"
+    "vi": "mở ra, triển khai, tiến hành"
    },
    {
     "hz": "展览",
@@ -6190,7 +6190,7 @@
    {
     "hz": "长辈",
     "py": "zhǎng bèi",
-    "vi": "tiền bối"
+    "vi": "người bề trên, bậc cha chú"
    }
   ]
  },
@@ -6199,7 +6199,7 @@
   "words": [
    {
     "hz": "涨",
-    "py": "zhàng",
+    "py": "zhǎng",
     "vi": "tăng lên (giá cả, lương)"
    },
    {
@@ -6220,7 +6220,7 @@
    {
     "hz": "着火",
     "py": "zháo huǒ",
-    "vi": "bắt lửa, bén lửa"
+    "vi": "cháy, bốc cháy, bén lửa"
    },
    {
     "hz": "着凉",
@@ -6255,7 +6255,7 @@
    {
     "hz": "真实",
     "py": "zhēn shí",
-    "vi": "chân thực"
+    "vi": "chân thực, có thật"
    },
    {
     "hz": "诊断",
@@ -6265,12 +6265,12 @@
    {
     "hz": "阵",
     "py": "zhèn",
-    "vi": "trận (chiến đấu, chiến tranh), khoảng thời gian, mùi hương"
+    "vi": "cơn, trận, hồi (lượng từ cho mưa, gió)"
    },
    {
     "hz": "振动",
     "py": "zhèn dòng",
-    "vi": "trấn động"
+    "vi": "rung, rung động, chấn động"
    },
    {
     "hz": "争论",
@@ -6280,12 +6280,12 @@
    {
     "hz": "争取",
     "py": "zhēng qǔ",
-    "vi": "tranh thủ (ủng hộ, ý kiến)"
+    "vi": "giành lấy, cố gắng giành, tranh thủ"
    },
    {
     "hz": "征求",
     "py": "zhēng qiú",
-    "vi": "trưng cầu (ý kiến, ý kiến phản hồi), xin (ý kiến lãnh đạo, đồng ý)"
+    "vi": "trưng cầu, xin, hỏi (ý kiến)"
    },
    {
     "hz": "睁",
@@ -6315,7 +6315,7 @@
    {
     "hz": "正",
     "py": "zhèng",
-    "vi": "đứng (trái )"
+    "vi": "ngay ngắn, thẳng, chính, đang"
    },
    {
     "hz": "证件",
@@ -6340,7 +6340,7 @@
    {
     "hz": "挣",
     "py": "zhèng",
-    "vi": "tranh, giành"
+    "vi": "kiếm (tiền)"
    },
    {
     "hz": "支",
@@ -6350,7 +6350,7 @@
    {
     "hz": "支票",
     "py": "zhī piào",
-    "vi": "ngân phiếu"
+    "vi": "séc, chi phiếu"
    },
    {
     "hz": "执照",
@@ -6365,7 +6365,7 @@
    {
     "hz": "指导",
     "py": "zhǐ dǎo",
-    "vi": "chỉ đạo"
+    "vi": "hướng dẫn, chỉ đạo"
    },
    {
     "hz": "指挥",
@@ -6380,7 +6380,7 @@
    {
     "hz": "至于",
     "py": "zhì yú",
-    "vi": "còn như….."
+    "vi": "còn về, còn như, đến mức"
    },
    {
     "hz": "志愿者",
@@ -6390,7 +6390,7 @@
    {
     "hz": "制定",
     "py": "zhì dìng",
-    "vi": "lập ra, thiết lập, xây dựng, lập (chính sách, qui định, kế hoạch, sách lược, phương án)"
+    "vi": "lập ra, xây dựng (kế hoạch, chính sách)"
    },
    {
     "hz": "制度",
@@ -6440,7 +6440,7 @@
    {
     "hz": "中旬",
     "py": "zhōng xún",
-    "vi": "trung tuần"
+    "vi": "giữa tháng, trung tuần"
    },
    {
     "hz": "种类",
@@ -6470,7 +6470,7 @@
    {
     "hz": "竹子",
     "py": "zhú zi",
-    "vi": "cây trúc"
+    "vi": "cây tre, cây trúc"
    },
    {
     "hz": "逐步",
@@ -6485,7 +6485,7 @@
    {
     "hz": "主持",
     "py": "zhǔ chí",
-    "vi": "dẫn (chương trình),"
+    "vi": "dẫn chương trình, chủ trì"
    },
    {
     "hz": "主动",
@@ -6500,12 +6500,12 @@
    {
     "hz": "主人",
     "py": "zhǔ rén",
-    "vi": "chủ nhân"
+    "vi": "chủ nhà, chủ nhân"
    },
    {
     "hz": "主任",
     "py": "zhǔ rèn",
-    "vi": "chủ nhiệm"
+    "vi": "chủ nhiệm, trưởng (phòng, khoa)"
    }
   ]
  },
@@ -6525,12 +6525,12 @@
    {
     "hz": "主张",
     "py": "zhǔ zhāng",
-    "vi": "ý tưởng, ý kiến"
+    "vi": "chủ trương, quan điểm"
    },
    {
     "hz": "煮",
     "py": "zhǔ",
-    "vi": "luộc, đun"
+    "vi": "nấu, luộc, đun"
    },
    {
     "hz": "注册",
@@ -6545,7 +6545,7 @@
    {
     "hz": "抓",
     "py": "zhuā",
-    "vi": "bắt, véo"
+    "vi": "nắm, túm, bắt"
    },
    {
     "hz": "抓紧",
@@ -6575,7 +6575,7 @@
    {
     "hz": "装",
     "py": "zhuāng",
-    "vi": "đựng, chứa"
+    "vi": "đựng, xếp vào, lắp đặt, giả vờ"
    },
    {
     "hz": "装饰",
@@ -6585,7 +6585,7 @@
    {
     "hz": "装修",
     "py": "zhuāng xiū",
-    "vi": "sửa nội thất"
+    "vi": "sửa sang, hoàn thiện nội thất (nhà)"
    },
    {
     "hz": "状况",
@@ -6620,7 +6620,7 @@
    {
     "hz": "咨询",
     "py": "zī xún",
-    "vi": "tư vấn"
+    "vi": "hỏi ý kiến, xin tư vấn"
    },
    {
     "hz": "姿势",
@@ -6630,7 +6630,7 @@
    {
     "hz": "资格",
     "py": "zī gé",
-    "vi": "tư cách"
+    "vi": "tư cách, điều kiện (để làm gì)"
    },
    {
     "hz": "资金",
@@ -6640,7 +6640,7 @@
    {
     "hz": "资料",
     "py": "zī liào",
-    "vi": "tư liệu"
+    "vi": "tài liệu, tư liệu"
    },
    {
     "hz": "资源",
@@ -6655,7 +6655,7 @@
    {
     "hz": "自从",
     "py": "zì cóng",
-    "vi": "từ khi…."
+    "vi": "từ khi, kể từ"
    },
    {
     "hz": "自动",
@@ -6665,7 +6665,7 @@
    {
     "hz": "自豪",
     "py": "zì háo",
-    "vi": "tự hào, kiêu ngạo"
+    "vi": "tự hào"
    },
    {
     "hz": "自觉",
@@ -6705,7 +6705,7 @@
    {
     "hz": "总裁",
     "py": "zǒng cái",
-    "vi": "giám đốc"
+    "vi": "tổng giám đốc, chủ tịch (tập đoàn)"
    },
    {
     "hz": "总共",
@@ -6725,7 +6725,7 @@
    {
     "hz": "总算",
     "py": "zǒng suàn",
-    "vi": "rốt cuộc"
+    "vi": "cuối cùng cũng, rốt cuộc cũng"
    },
    {
     "hz": "总统",
@@ -6739,7 +6739,7 @@
    },
    {
     "hz": "阻止",
-    "py": "zǔ zhī",
+    "py": "zǔ zhǐ",
     "vi": "ngăn chặn, ngăn cản"
    },
    {
@@ -6750,12 +6750,12 @@
    {
     "hz": "组成",
     "py": "zǔ chéng",
-    "vi": "tổ thành"
+    "vi": "tạo thành, cấu thành, hợp thành"
    },
    {
     "hz": "组合",
     "py": "zǔ hé",
-    "vi": "tổ hợp, tổ hợp thành, nhóm"
+    "vi": "kết hợp, tổ hợp, nhóm (nhạc)"
    },
    {
     "hz": "组织",
@@ -6790,12 +6790,12 @@
    {
     "hz": "作为",
     "py": "zuò wéi",
-    "vi": "coi là, làm, là"
+    "vi": "với tư cách là, coi như, làm"
    },
    {
     "hz": "作文",
     "py": "zuò wén",
-    "vi": "bài viết"
+    "vi": "bài văn, bài tập làm văn"
    }
   ]
  }

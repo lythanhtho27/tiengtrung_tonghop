@@ -34,7 +34,7 @@
    },
    {
     "hz": "不客气",
-    "py": "bú kèqì",
+    "py": "bú kèqi",
     "vi": "không có gì (đáp lại lời cảm ơn)"
    },
    {
@@ -104,7 +104,7 @@
    },
    {
     "hz": "东西",
-    "py": "dōngxī",
+    "py": "dōngxi",
     "vi": "đồ vật, thứ"
    }
   ]
@@ -139,8 +139,8 @@
    },
    {
     "hz": "儿子/女儿",
-    "py": "érzi",
-    "vi": "con trai"
+    "py": "érzi / nǚ'ér",
+    "vi": "con trai / con gái"
    },
    {
     "hz": "二",
@@ -180,7 +180,7 @@
    {
     "hz": "工作",
     "py": "gōngzuò",
-    "vi": "công việc"
+    "vi": "công việc, làm việc"
    },
    {
     "hz": "狗",
@@ -265,12 +265,12 @@
    {
     "hz": "开",
     "py": "kāi",
-    "vi": "mở, khởi động"
+    "vi": "mở, bật, lái (xe)"
    },
    {
     "hz": "看",
     "py": "kàn",
-    "vi": "xem"
+    "vi": "nhìn, xem, đọc"
    }
   ]
  },
@@ -300,7 +300,7 @@
    {
     "hz": "了",
     "py": "le",
-    "vi": "đã (dùng để chỉ sự thay đổi)"
+    "vi": "đã, rồi (trợ từ hoàn thành, thay đổi)"
    },
    {
     "hz": "冷",
@@ -490,7 +490,7 @@
    {
     "hz": "上",
     "py": "shàng",
-    "vi": "lên"
+    "vi": "trên, lên"
    }
   ]
  },
@@ -524,7 +524,7 @@
    },
    {
     "hz": "时候",
-    "py": "shíhòu",
+    "py": "shíhou",
     "vi": "lúc, khi"
    },
    {
@@ -620,7 +620,7 @@
    {
     "hz": "我们",
     "py": "wǒmen",
-    "vi": "chúng tôi"
+    "vi": "chúng tôi, chúng ta"
    },
    {
     "hz": "五",
@@ -629,13 +629,13 @@
    },
    {
     "hz": "喜欢",
-    "py": "xǐhuān",
+    "py": "xǐhuan",
     "vi": "thích"
    },
    {
     "hz": "下",
     "py": "xià",
-    "vi": "xuống"
+    "vi": "dưới, xuống"
    },
    {
     "hz": "下午",
@@ -649,7 +649,7 @@
    },
    {
     "hz": "先生",
-    "py": "xiānshēng",
+    "py": "xiānsheng",
     "vi": "ông, ngài"
    },
    {
@@ -680,7 +680,7 @@
    {
     "hz": "些",
     "py": "xiē",
-    "vi": "vài"
+    "vi": "một ít, vài, những"
    },
    {
     "hz": "写",
@@ -689,7 +689,7 @@
    },
    {
     "hz": "谢谢",
-    "py": "xièxiè",
+    "py": "xièxie",
     "vi": "cảm ơn"
    },
    {
@@ -699,7 +699,7 @@
    },
    {
     "hz": "学生",
-    "py": "xuéshēng",
+    "py": "xuésheng",
     "vi": "học sinh"
    },
    {
@@ -775,7 +775,7 @@
    {
     "hz": "这",
     "py": "zhè",
-    "vi": "Đây, này"
+    "vi": "này, đây"
    },
    {
     "hz": "中国",
@@ -795,7 +795,7 @@
    {
     "hz": "桌子",
     "py": "zhuōzi",
-    "vi": "bàn 张"
+    "vi": "bàn"
    },
    {
     "hz": "字",
