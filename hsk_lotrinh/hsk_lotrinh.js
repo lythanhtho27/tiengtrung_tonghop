@@ -92,7 +92,7 @@
     // ---------------------------------------------------------------- Lưu trữ
     const DEFAULT_STATE = {
         settings: { goal: 20, speak: true, rate: 0.8, dir: "mix", free: false,
-                    learnMode: "active",  // cách học từ mới: "active" (Học chủ động) | "classic" (Lật thẻ)
+                    learnMode: "active",  // cách học từ mới: "active" (Học chủ động) | "story" (Học trong truyện) | "classic" (Lật thẻ)
                     recall: "type",       // bước tự nhớ lại: "type" (gõ chữ Hán / pinyin) | "self" (tự chấm)
                     sameDay: true,        // nhớ lại từ mới trong ngày (sau 10 phút + buổi tối)
                     preRead: true,        // đọc truyện nhỏ / câu ngữ cảnh chứa từ của bài trước khi học (hsk_story_data.js)
@@ -107,6 +107,7 @@
         lastLevel: 1,
         fresh: {},       // wordId -> { at, s, u } từ học hôm nay chờ nhớ lại (xem NHỚ LẠI TRONG NGÀY)
         scan: {},        // wordId -> { v: 0 chưa biết | 1 hơi quen, at } kết quả Quét nhanh (từ chưa có thẻ)
+        tale: {},        // unitKey -> { sc: cảnh kế tiếp, done, re: đang học lại, at } chỗ đọc dở của Học trong truyện
         placement: null, // kết quả kiểm tra xếp lớp gần nhất: { at, range, result }
     };
     let S = load();
@@ -524,7 +525,7 @@
 
     // Xem trước bài (danh sách từ) trước khi học
     function openUnitPreview(u) {
-        const r = S.units[u.key];
+        const r = S.units[u.key], mode = modeFor(u);
         const hasAudio = window.NGHE_TUVUNG_DATA && Array.isArray(NGHE_TUVUNG_DATA.episodes)
             && NGHE_TUVUNG_DATA.episodes.some(ep => Number(ep.level) === u.level && Number(ep.unit) === u.n + 1);
         const rows = u.words.map(w => `<tr data-id="${esc(w.id)}">
@@ -534,8 +535,9 @@
             <p class="muted">${u.words.length} từ${r ? ` · Điểm cao nhất ${r.best}%` : ""}. Bấm vào từ để nghe phát âm.</p>
             <div class="table-wrap"><table class="wtable">${rows}</table></div>
             <div class="mode-pick" role="radiogroup" aria-label="Cách học">
-                <label><input type="radio" name="learn-mode" value="active" ${S.settings.learnMode !== "classic" ? "checked" : ""}><span><b>🧠 Học chủ động</b><small>Đoán nghĩa, tự nhớ lại, từng lượt 5 từ</small></span></label>
-                <label><input type="radio" name="learn-mode" value="classic" ${S.settings.learnMode === "classic" ? "checked" : ""}><span><b>🃏 Lật thẻ</b><small>Xem hết thẻ rồi làm trắc nghiệm</small></span></label>
+                ${hasTale(u) ? `<label><input type="radio" name="learn-mode" value="story" ${mode === "story" ? "checked" : ""}><span><b>📖 Học trong truyện</b><small>${talePos(u) ? `Đang dở, đọc tiếp cảnh ${talePos(u) + 1}` : "Đọc từng cảnh, nhớ từ để mở cảnh sau"}</small></span></label>` : ""}
+                <label><input type="radio" name="learn-mode" value="active" ${mode === "active" ? "checked" : ""}><span><b>🧠 Học chủ động</b><small>Đoán nghĩa, tự nhớ lại, từng lượt 5 từ</small></span></label>
+                <label><input type="radio" name="learn-mode" value="classic" ${mode === "classic" ? "checked" : ""}><span><b>🃏 Lật thẻ</b><small>Xem hết thẻ rồi làm trắc nghiệm</small></span></label>
             </div>
             <div class="btn-row end">
                 ${hasAudio ? `<a class="btn" href="../nghe_tuvung/nghe_tuvung.html?level=${u.level}&unit=${u.n + 1}">🎧 Nghe bài này</a>` : ""}
@@ -562,6 +564,7 @@
         units.forEach(u => {
             if (S.units[u.key] && (S.units[u.key].done || S.units[u.key].best)) nu++;
             S.units[u.key] = { done: false, best: 0, stars: 0, at: now, reset: true };
+            if (S.tale[u.key]) S.tale[u.key] = { sc: 0, done: true, at: now };
             if (mode === "placed" || mode === "all") u.words.forEach(w => {
                 const c = S.srs[w.id];
                 if (c && (mode === "all" || untouchedPlacedCard(c))) { delete S.srs[w.id]; nc++; }
@@ -640,6 +643,7 @@
                 ? (session.stage === "result" ? "Thoát mà không áp dụng kết quả kiểm tra xếp lớp?" : "Thoát bài kiểm tra xếp lớp? Các câu đã làm sẽ không được lưu.")
                 : session.vf ? "Thoát khi đang kiểm chứng? Kết quả kiểm chứng của lần này sẽ không được lưu."
                 : session.kind === "scan" ? "Thoát quét nhanh? Các từ vừa chọn sẽ không được lưu (bấm “Dừng” để lưu)."
+                : session.kind === "tale" ? `Thoát giữa cảnh?${session.sc > 0 ? " Các cảnh trước đã lưu;" : ""} lần sau đọc lại từ đầu cảnh này.`
                 : session.kind === "active" && session.batches && session.bi > 0
                     ? `Thoát phiên học? ${session.bi} lượt đã xong vẫn được lưu, phần đang làm thì không.`
                     : "Thoát phiên học? Kết quả của phần đang làm sẽ không được lưu.";
@@ -681,7 +685,7 @@
     // ---------- Học bài: bước 1 - thẻ từ
     function startUnit(u, skipLearn) {
         S.lastLevel = u.level; save();
-        if (!skipLearn && S.settings.learnMode !== "classic") { startActive(u); return; }
+        if (!skipLearn && modeFor(u) !== "classic") { modeFor(u) === "story" ? startTale(u) : startActive(u); return; }
         session = { kind: "unit", unit: u, words: u.words, i: 0, dirty: false };
         openSession(`HSK ${u.level} · Bài ${u.n + 1}`);
         if (skipLearn) startPractice();
@@ -1106,10 +1110,13 @@
             if (e.target.closest(".ra-q")) { row.querySelector(".ra-a").hidden = false; autoSpeak(w.clean); }
         };
     }
-    function setLearnMode(m) { S.settings.learnMode = m === "classic" ? "classic" : "active"; save(); }
+    const LEARN_MODES = { active: "Học chủ động", story: "Học trong truyện", classic: "Lật thẻ" };
+    function setLearnMode(m) { S.settings.learnMode = LEARN_MODES[m] ? m : "active"; save(); }
+    // Cách học áp dụng cho một bài: bài không có truyện (HSK 1–3, 6) thì "story" thành Học chủ động
+    function modeFor(u) { const m = S.settings.learnMode; return m === "classic" ? m : m === "story" && hasTale(u) ? m : "active"; }
 
     // ================================================================ ĐỌC TRƯỚC, HỌC SAU (settings.preRead)
-    // Trước khi học một bài: đọc một truyện nhỏ dùng đủ từ của bài (HSK 4–5, hsk_story_data.js, sinh bởi
+    // Trước khi học một bài: đọc một truyện nhỏ dùng đủ từ của bài (hsk_story_data.js, sinh bởi
     // tools/build_hsk_story.py) hoặc vài câu trong kho Đọc thêm chứa từ của bài (cấp khác, doc_them/doc_sents.js).
     // Gặp từ trong ngữ cảnh trước → đoán nghĩa ở bước Học chủ động có câu truyện → cuối bài đọc lại cả truyện.
     const scriptP = {};
@@ -1124,8 +1131,8 @@
     }
     const storyOf = u => (window.HSK_STORIES || {})[u.key] || null;
     function loadStory(u) {
-        if (u.level === 4 || u.level === 5) return loadScript("hsk_story_data.js", () => !!window.HSK_STORIES).then(() => storyOf(u) || corpusStory(u));
-        return loadScript("../doc_them/doc_sents.js", () => !!window.DOC_SENTS).then(() => corpusStory(u));
+        return loadScript("hsk_story_data.js", () => !!window.HSK_STORIES).then(() => storyOf(u)
+            || loadScript("../doc_them/doc_sents.js", () => !!window.DOC_SENTS).then(() => corpusStory(u)));
     }
     // Không có truyện viết riêng: chọn tối đa 6 câu ngắn trong kho Đọc thêm phủ được nhiều từ của bài nhất.
     // Không lấy truyện dài chưa đọc (tránh lộ tình tiết). Trả về cùng dạng với truyện: {t, tv, p, corpus}
@@ -1161,15 +1168,8 @@
     }
     // Mỗi chữ Hán thành .lk-c[data-i] để chạm-tra (shared/lookup.js); từ của bài bọc thêm <mark class="sw"> (khớp dài nhất trước)
     function storyMarkHTML(zh, words) {
-        const list = words.filter(w => w.clean).slice().sort((a, b) => b.clean.length - a.clean.length);
         const ch = (c, i) => /[㐀-鿿]/.test(c) ? `<span class="lk-c" data-i="${i}">${esc(c)}</span>` : esc(c);
-        let out = "", i = 0;
-        while (i < zh.length) {
-            const w = list.find(x => zh.startsWith(x.clean, i));
-            if (w) { out += `<mark class="sw">${Array.from(w.clean).map((c, k) => ch(c, i + k)).join("")}</mark>`; i += w.clean.length; }
-            else { out += ch(zh[i], i); i++; }
-        }
-        return out;
+        return taleTokens(zh, words).map(t => t.w ? `<mark class="sw">${Array.from(t.t).map((c, k) => ch(c, t.i + k)).join("")}</mark>` : ch(t.t, t.i)).join("");
     }
     // Chạm chữ trong truyện để tra (gắn một lần vào khung phiên học)
     function attachStoryLookup() {
@@ -1254,6 +1254,354 @@
             s.story = st;
             st ? renderStory(u, st, "pre", () => go(st)) : go(null);
         });
+    }
+
+    // ================================================================ HỌC TRONG TRUYỆN (settings.learnMode = "story")
+    // Truyện của bài hiện từng câu; gặp từ mới thì dừng để đoán nghĩa theo câu. Truyện chia thành cảnh (~5 từ mới),
+    // hết cảnh phải nhớ lại từ của cảnh (điền vào câu truyện / ghép chữ) mới mở cảnh sau; trước cảnh cuối hỏi lại từ các
+    // cảnh trước bằng câu khác. Cuối cùng đọc lại cả truyện không pinyin. Qua cảnh nào lưu cảnh đó (S.tale), nghỉ lúc nào cũng được.
+    const TALE_WORDS = 5, TALE_KEY_MAX = 8;
+    const hasTale = u => !window.HSK_STORIES || !!storyOf(u);   // chưa nạp dữ liệu truyện thì cứ cho chọn, startTale tự chuyển nếu thiếu
+    const wordForms = w => w.clean.split("/").filter(Boolean);  // "儿子/女儿" → hai dạng
+    // Cắt câu theo từ của bài, khớp dài nhất trước: ["chữ thường", word, …]
+    function taleTokens(zh, words) {
+        const list = [].concat(...words.map(w => wordForms(w).map(f => ({ w, f })))).sort((a, b) => b.f.length - a.f.length), out = [];
+        let i = 0;
+        while (i < zh.length) {
+            const x = list.find(y => zh.startsWith(y.f, i));
+            out.push({ i, w: x ? x.w : null, t: x ? x.f : zh[i] });
+            i += x ? x.f.length : 1;
+        }
+        return out;
+    }
+    // Chia truyện thành cảnh. Chỉ phụ thuộc dữ liệu của bài nên lần mở sau vẫn chia y như cũ (S.tale lưu số cảnh)
+    function buildTale(u, st) {
+        const sents = [], seen = new Set();
+        st.p.forEach((p, pi) => p.forEach(x => {
+            const toks = taleTokens(x[0], u.words), news = [];
+            toks.forEach(t => { if (t.w && !seen.has(t.w.id)) { seen.add(t.w.id); news.push(t.w); } });
+            sents.push({ zh: x[0], vi: x[1] || "", py: x[2] || "", p: pi, toks, news });
+        }));
+        // từ chỉ nằm trong một từ dài hơn (退 trong 退步): học ở câu đó, không có thì ở câu cuối
+        u.words.filter(w => !seen.has(w.id)).forEach(w => (sents.find(x => x.zh.indexOf(w.clean) >= 0) || sents[sents.length - 1]).news.push(w));
+        const scenes = [];
+        let from = 0, words = [];
+        sents.forEach((x, i) => {
+            words = words.concat(x.news);
+            const rest = sents.slice(i + 1).reduce((a, y) => a + y.news.length, 0);
+            if (i === sents.length - 1 || (words.length >= TALE_WORDS && rest >= 3)) { scenes.push({ from, to: i, words }); from = i + 1; words = []; }
+        });
+        return { sents, scenes };
+    }
+    // Cảnh đang đọc dở của một bài (0 nếu chưa bắt đầu hoặc đã xong)
+    function talePos(u) { const p = S.tale[u.key]; return p && !p.done ? p.sc : 0; }
+    function startTale(u) {
+        const pos = talePos(u), saved = S.tale[u.key] || {};
+        const relearn = pos ? !!saved.re : u.words.every(w => S.srs[w.id]);
+        session = { kind: "tale", unit: u, words: u.words, relearn, known: new Set(), introduced: new Set(), weak: new Set(), failed: new Set(), skip: new Set(), dirty: false };
+        openSession(`HSK ${u.level} · Bài ${u.n + 1}`);
+        body().onclick = null;
+        body().innerHTML = `<p class="center muted">Đang mở truyện…</p>`;
+        const s = session;
+        loadStory(u).then(st => {
+            if (session !== s) return;
+            if (!st || st.corpus) { toast("Bài này chưa có truyện, chuyển sang Học chủ động"); startActive(u); return; }
+            s.story = st;
+            s.tale = buildTale(u, st);
+            s.sc = Math.min(pos, s.tale.scenes.length);
+            // học tiếp: từ của các cảnh trước còn iv 0 là từ chưa nhớ
+            s.tale.scenes.slice(0, s.sc).forEach(c => c.words.forEach(w => { if (S.srs[w.id] && S.srs[w.id].iv === 0) s.weak.add(w.id); }));
+            attachStoryLookup();
+            s.sc >= s.tale.scenes.length ? taleReread() : taleEnter();
+        });
+    }
+    function taleSave(sc, done) {
+        const s = session;
+        S.tale[s.unit.key] = { sc, done: !!done, re: s.relearn, at: Date.now() };
+        save();
+    }
+    const taleLabel = s => `Cảnh ${Math.min(s.sc + 1, s.tale.scenes.length)}/${s.tale.scenes.length}`;
+    function taleProgress(extra) { const s = session, n = s.tale.scenes.length; setProgress((s.sc + extra) / (n + 0.3), taleLabel(s)); }
+    // Vào một cảnh; trước cảnh cuối phải nhớ lại từ của các cảnh trước ("chìa khóa mở đoạn kết")
+    function taleEnter() {
+        const s = session, T = s.tale, scene = T.scenes[s.sc];
+        const read = () => { s.si = scene.from; s.wi = 0; taleRead(); };
+        if (s.sc === 0 || s.sc !== T.scenes.length - 1) { read(); return; }
+        const old = [].concat(...T.scenes.slice(0, s.sc).map(c => c.words)).filter(w => !s.skip.has(w.id) && (s.relearn || !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV));
+        const words = shuffle(old).sort((a, b) => (s.weak.has(b.id) ? 1 : 0) - (s.weak.has(a.id) ? 1 : 0)).slice(0, TALE_KEY_MAX);
+        if (!words.length) { read(); return; }
+        taleGate({ words, key: true, title: "🗝️ Chìa khóa mở đoạn kết", lead: "Nhớ lại từ của các cảnh trước để đọc đoạn kết.", onDone: res => { taleRecord(words, res); save(); read(); } });
+    }
+    function taleRecord(words, res) {
+        const s = session;
+        words.forEach(w => {
+            const ok = !!res.get(w.id);
+            if (!S.srs[w.id]) { introduce(w.id, ok); s.introduced.add(w.id); }
+            else if (!ok && !s.failed.has(w.id)) softFail(w.id);
+            if (ok) s.weak.delete(w.id); else { s.weak.add(w.id); s.failed.add(w.id); }
+        });
+    }
+    // Chữ của một câu; plain = các từ chưa hỏi (không cho chạm-tra để khỏi lộ nghĩa), ask = từ đang hỏi
+    function taleZhHTML(x, plain, ask) {
+        const ch = (c, i) => /[㐀-鿿]/.test(c) ? `<span class="lk-c" data-i="${i}">${esc(c)}</span>` : esc(c);
+        return x.toks.map(t => {
+            if (!t.w) return ch(t.t, t.i);
+            const hide = plain && plain.has(t.w.id);
+            const inner = hide ? esc(t.t) : Array.from(t.t).map((c, k) => ch(c, t.i + k)).join("");
+            return `<mark class="sw${hide ? " wait" : ""}${ask === t.w ? " ask" : ""}">${inner}</mark>`;
+        }).join("");
+    }
+    function taleFeedHTML(ask, plain) {
+        const s = session, T = s.tale;
+        let html = "", p = -1;
+        for (let i = 0; i <= s.si; i++) {
+            const x = T.sents[i], now = i === s.si, k = T.scenes.findIndex(c => c.from === i);
+            if (k >= 0) { html += `${p >= 0 ? "</p>" : ""}<div class="tale-scene">${k === T.scenes.length - 1 ? "Đoạn kết" : "Cảnh " + (k + 1)}</div>`; p = -1; }
+            if (x.p !== p) { html += `${p >= 0 ? "</p>" : ""}<p class="st-p">`; p = x.p; }
+            html += `<span class="st-s${now ? " now" : ""}"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${now && ask ? "" : esc(x.vi)}">${taleZhHTML(x, now ? plain : null, now ? ask : null)}</span>${x.py ? `<span class="st-py">${esc(x.py)}</span>` : ""}${now && ask ? "" : `<span class="st-vi">${esc(x.vi)}</span>`}</span>`;
+        }
+        return html + "</p>";
+    }
+    // Đọc: vẽ truyện đến câu hiện tại + khung bên dưới (đoán nghĩa hoặc nút đọc tiếp)
+    function taleRead() {
+        const s = session, T = s.tale, scene = T.scenes[s.sc], x = T.sents[s.si];
+        const todo = x.news.filter(w => !S.srs[w.id] && !s.skip.has(w.id));
+        const w = todo[s.wi] || null, plain = new Set(todo.slice(s.wi).map(y => y.id));
+        const first = s.wi === 0 && s.spoken !== s.si;
+        s.guess = w; s.shownAt = Date.now();
+        taleProgress((s.si - scene.from) / (scene.to - scene.from + 1) * 0.7);
+        const end = s.si === scene.to, lastScene = s.sc === T.scenes.length - 1;
+        if (w) s.opts = shuffle([w].concat(pickDistractors(w, 3, LEVELS[w.level].words, "vi")));
+        body().innerHTML = `<div class="story tale ${s.storyPy ? "py-on" : ""} ${s.storyVi ? "vi-on" : ""}">
+            <h3 class="st-title"><span class="hz">${esc(s.story.t)}</span></h3>
+            <div class="st-bar"><button type="button" class="btn sm" data-tl="py">${s.storyPy ? "Ẩn" : "Hiện"} pinyin</button>
+                <button type="button" class="btn sm" data-tl="vi">${s.storyVi ? "Ẩn" : "Hiện"} bản dịch</button>
+                <button type="button" class="btn sm" data-tl="say">🔊 Nghe câu này</button></div>
+            <div class="st-body">${taleFeedHTML(w, plain)}</div>
+            <div class="tale-dock" id="tale-dock">${w ? `
+                <div class="tale-ask"><b class="hz">${esc(w.hz)}</b> trong câu này nghĩa là gì?${w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0 ? ` <small>Hán Việt: ${esc(w.hv)}</small>` : ""}</div>
+                <div class="opts">${s.opts.map((o, i) => `<button class="opt" data-g="${i}"><kbd>${i + 1}</kbd><span>${esc(o.vi)}</span></button>`).join("")}</div>
+                <div class="btn-row center"><button class="btn" data-g="-1">Chưa đoán được <kbd class="kbd-only">0</kbd></button></div>`
+            : `<div class="btn-row center"><button class="btn btn-primary btn-lg" data-tl="go">${!end ? "Đọc tiếp ▾" : lastScene ? "Nhớ lại đoạn kết →" : "🔒 Mở cảnh tiếp theo →"}</button></div>`}</div>
+        </div>`;
+        taleScroll();
+        if (first) { s.spoken = s.si; autoSpeak(x.zh); }
+        body().onclick = e => {
+            const say = e.target.closest("[data-say]"); if (say) { speak(say.dataset.say); return; }
+            const g = e.target.closest("[data-g]"); if (g) { taleReveal(+g.dataset.g); return; }
+            const b = e.target.closest("[data-tl]"); if (!b) return;
+            const a = b.dataset.tl;
+            if (a === "say") speak(x.zh);
+            if (a === "py" || a === "vi") {     // chỉ đổi lớp hiển thị để không xáo lại phương án
+                const k = a === "py" ? "storyPy" : "storyVi", box = body().querySelector(".story");
+                s[k] = !s[k]; box.classList.toggle(a + "-on", s[k]);
+                b.textContent = `${s[k] ? "Ẩn" : "Hiện"} ${a === "py" ? "pinyin" : "bản dịch"}`;
+            }
+            if (a === "known") { addKnown(s.last.id, "slow"); today().n++; s.skip.add(s.last.id); save(); s.dirty = true; taleRead(); }
+            if (a === "word") { taleNote(); s.wi++; taleRead(); }
+            if (a === "go") {
+                if (window.HocLookup) HocLookup.close();
+                s.dirty = true;
+                if (end) { taleSceneGate(); return; }
+                s.si++; s.wi = 0; taleRead();
+            }
+        };
+    }
+    function taleScroll() {
+        const box = $("session"), d = $("tale-dock"), now = body().querySelector(".st-s.now");
+        if (!d) { box.scrollTop = 0; return; }
+        d.scrollIntoView({ block: "end" });
+        // khung dưới quá cao thì ưu tiên thấy câu đang đọc
+        if (now) { const off = now.getBoundingClientRect().top - box.getBoundingClientRect().top - 70; if (off < 0) box.scrollTop += off; }
+    }
+    function taleNote() {
+        const n = $("ac-note"), w = session.last;
+        if (n && w && window.HocNotes && HocNotes.get(w.clean) !== n.value.trim()) HocNotes.set(w.clean, n.value);
+    }
+    function taleReveal(i) {
+        const s = session, w = s.guess; if (!w) return;
+        const ok = i >= 0 && s.opts[i] === w;
+        s.guess = null; s.last = w; s.shownAt = Date.now(); s.dirty = true;
+        if ("speechSynthesis" in window) speechSynthesis.cancel();
+        $("tale-dock").innerHTML = `
+            <div class="ac-verdict ${ok ? "ok" : "bad"}">${ok ? "✓ Đoán đúng!" : i < 0 ? "Nghĩa đây, đọc lại câu xem khớp không nhé" : `✗ Bạn đoán: ${esc(s.opts[i].vi)}`}</div>
+            <div class="tale-card"><div><span class="hz" data-say="${esc(w.clean)}">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> <button class="say-btn sm" type="button" data-say="${esc(w.clean)}" title="Nghe">🔊</button>${w.hv ? ` <small>${esc(w.hv)}</small>` : ""}</div>
+                <div class="vi">${esc(w.vi)}</div></div>
+            <details class="tale-more" ${ok ? "" : "open"}><summary>🧠 Cách nhớ và ví dụ</summary>
+                ${w.ex ? `<div class="tale-ex">${highlight(w.ex, w.clean)} <button class="say-btn sm" type="button" data-say="${esc(w.ex)}">🔊</button><small>${esc(w.exvi)}</small></div>` : ""}
+                ${hooksHTML(w)}</details>
+            <div class="btn-row center">${ok ? `<button class="btn" type="button" data-tl="known" title="Không hỏi ở cửa cảnh, hẹn ôn sau 3–7 ngày">Từ này tôi biết từ trước</button>` : ""}
+                <button class="btn btn-primary btn-lg" type="button" data-tl="word">Tiếp →</button></div>`;
+        fillParts(w);
+        taleScroll();
+        autoSpeak(w.clean);
+    }
+    // Cửa cuối cảnh
+    function taleSceneGate() {
+        const s = session, T = s.tale, scene = T.scenes[s.sc];
+        const words = scene.words.filter(w => !s.skip.has(w.id) && (s.relearn || !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV));
+        const pass = res => {
+            taleRecord(words, res);
+            s.sc++; s.dirty = false;
+            taleSave(s.sc);
+            s.sc >= T.scenes.length ? taleReread() : taleBreak(words.length);
+        };
+        if (!words.length) { pass(new Map()); return; }
+        const last = s.sc === T.scenes.length - 1;
+        taleGate({ words, title: last ? "🔓 Nhớ lại đoạn kết" : "🔒 Cửa sang cảnh " + (s.sc + 2), lead: "Câu truyện vừa đọc bị mất một từ. Từ nào nhỉ?", onDone: pass });
+    }
+    // cfg: { words, key, title, lead, onDone(Map id -> đúng ngay lần đầu) }. Câu sai hỏi lại đến khi đúng
+    function taleGate(cfg) {
+        const s = session;
+        s.guess = null;
+        s.gate = { cfg, res: new Map(), total: cfg.words.length, queue: shuffle(cfg.words).map((w, i) => ({ w, build: i % 2 === (cfg.key ? 1 : 0) })) };
+        taleGateQ();
+    }
+    const BLANK = t => `<span class="blank">${"＿".repeat(t.length)}</span>`;
+    function taleClozeOf(w, key) {
+        const x = session.tale.sents.find(y => y.toks.some(t => t.w === w));
+        const story = x && { html: x.toks.map(t => t.w === w ? BLANK(t.t) : esc(t.t)).join(""), vi: x.vi };
+        const ex = w.ex && w.ex.indexOf(w.clean) >= 0 && { html: esc(w.ex).split(esc(w.clean)).join(BLANK(w.clean)), vi: w.exvi };
+        return (key ? ex || story : story || ex) || { html: "", vi: "" };
+    }
+    function taleGateQ() {
+        const s = session, g = s.gate;
+        if (!g.queue.length) { s.gate = null; g.cfg.onDone(g.res); return; }
+        const it = g.queue[0], w = it.w, c = taleClozeOf(w, g.cfg.key), chars = Array.from(w.clean);
+        const build = it.build && chars.length >= 2 && chars.length <= 5 && chars.every(x => /[㐀-鿿]/.test(x));
+        g.open = true; g.pick = [];
+        if (g.cfg.key) setProgress(s.sc / (s.tale.scenes.length + 0.3), "🗝️"); else taleProgress(0.7 + 0.3 * g.res.size / g.total);
+        if (build) {
+            const extra = [];
+            shuffle(s.unit.words.filter(x => x !== w)).forEach(x => Array.from(x.clean).forEach(k => { if (/[㐀-鿿]/.test(k) && chars.indexOf(k) < 0 && extra.indexOf(k) < 0) extra.push(k); }));
+            g.tiles = shuffle(chars.concat(shuffle(extra).slice(0, Math.max(3, 6 - chars.length))));
+        } else { g.tiles = null; g.opts = shuffle([w].concat(pickDistractors(w, 3, s.unit.words, "clean"))); }
+        body().innerHTML = `<div class="step-tag">${g.cfg.title}${it.retry ? " · <em>hỏi lại</em>" : ""} · còn ${g.queue.length}</div>
+            <div class="quiz tale-gate"><p class="ac-lead muted">${g.cfg.lead}</p>
+                <div class="q-prompt">${c.html ? `<div class="q-cloze">${c.html}</div>` : ""}<div class="q-sub">${esc(c.vi)}</div>${build || g.cfg.key || !c.html ? `<div class="tale-mean">Từ cần tìm: <b>${esc(w.vi)}</b></div>` : ""}</div>
+                ${build ? `<div class="tale-slots" id="tale-slots" aria-live="polite"></div>
+                    <div class="tale-tiles">${g.tiles.map((t, i) => `<button type="button" class="tale-tile" data-t="${i}">${esc(t)}</button>`).join("")}</div>`
+                : `<div class="opts">${g.opts.map((o, i) => `<button class="opt" data-o="${i}"><kbd>${i + 1}</kbd><span class="opt-hz">${esc(o.clean)}</span></button>`).join("")}</div>`}
+                <div class="btn-row center" id="tale-dkrow">${build ? `<button class="btn" type="button" data-tl="undo">⌫ Xóa</button>` : ""}<button class="btn" type="button" data-tl="dk">Không nhớ <kbd class="kbd-only">0</kbd></button></div>
+                <div id="tale-fb"></div></div>`;
+        $("session").scrollTop = 0;
+        if (build) taleSlots();
+        body().onclick = e => {
+            const say = e.target.closest("[data-say]"); if (say) { speak(say.dataset.say); return; }
+            const b = e.target.closest("[data-tl]"), a = b && b.dataset.tl;
+            if (a === "go") { taleGateNext(); return; }
+            if (!g.open) return;
+            const o = e.target.closest("[data-o]"), t = e.target.closest("[data-t]");
+            if (o) taleGateAnswer(g.opts[+o.dataset.o] === w, +o.dataset.o);
+            else if (t && g.pick.indexOf(+t.dataset.t) < 0) {
+                g.pick.push(+t.dataset.t); taleSlots();
+                if (g.pick.length === chars.length) taleGateAnswer(g.pick.map(i => g.tiles[i]).join("") === w.clean, -1);
+            }
+            else if (a === "undo") { g.pick.pop(); taleSlots(); }
+            else if (a === "dk") taleGateAnswer(false, -1);
+        };
+    }
+    function taleSlots() {
+        const g = session.gate, n = Array.from(g.queue[0].w.clean).length;
+        $("tale-slots").innerHTML = Array.from({ length: n }, (_, i) => `<span class="tale-slot">${g.pick[i] === undefined ? "" : esc(g.tiles[g.pick[i]])}</span>`).join("");
+        body().querySelectorAll(".tale-tile").forEach((b, i) => { b.disabled = g.pick.indexOf(i) >= 0; });
+    }
+    function taleGateAnswer(ok, i) {
+        const s = session, g = s.gate, it = g.queue[0], w = it.w;
+        g.open = false; g.ok = ok; s.shownAt = Date.now();
+        if (!it.retry) { logAnswer(ok); g.res.set(w.id, ok); }
+        body().querySelectorAll(".opt").forEach((b, k) => { b.disabled = true; if (g.opts[k] === w) b.classList.add("correct"); else if (k === i) b.classList.add("wrong"); });
+        body().querySelectorAll(".tale-tile").forEach(b => { b.disabled = true; });
+        const sl = $("tale-slots"); if (sl) sl.classList.add(ok ? "ok" : "bad");
+        $("tale-dkrow").remove();
+        $("tale-fb").innerHTML = `<div class="fb ${ok ? "fb-ok" : "fb-bad"}"><div class="fb-title">${ok ? "Chính xác! 🎉" : "Chưa đúng, lát nữa hỏi lại"}</div>
+            <div class="fb-word"><span class="fb-hz">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> — ${esc(w.vi)} <button class="say-btn sm" type="button" data-say="${esc(w.clean)}">🔊</button></div>
+            <button class="btn btn-primary" type="button" data-tl="go">Tiếp tục <span class="kbd-only">(Enter)</span></button></div>`;
+        $("tale-fb").scrollIntoView({ block: "nearest" });
+        autoSpeak(w.clean);
+    }
+    function taleGateNext() {
+        const s = session, g = s.gate;
+        if (!g || g.open || Date.now() - s.shownAt < 300) return;
+        const it = g.queue.shift();
+        if (!g.ok) g.queue.splice(Math.min(g.queue.length, 2), 0, { w: it.w, build: it.build, retry: true });
+        taleGateQ();
+    }
+    // Nghỉ giữa hai cảnh: đã lưu, hé câu đầu của cảnh sau
+    function taleBreak(n) {
+        const s = session, T = s.tale, x = T.sents[T.scenes[s.sc].from], last = s.sc === T.scenes.length - 1;
+        s.shownAt = Date.now();
+        setProgress(s.sc / (T.scenes.length + 0.3), taleLabel(s));
+        const tease = (x.zh.match(/^.*?[，：。！？,]/) || [x.zh])[0].replace(/[，：。,]$/, "");
+        body().innerHTML = `<div class="result pass tale-break"><h2>🔓 ${last ? "Còn đoạn kết!" : `Đã mở cảnh ${s.sc + 1}`}</h2>
+            <p class="muted">${n ? `Đã lưu ${n} từ của cảnh vừa rồi. ` : ""}Nghỉ bây giờ thì lần sau đọc tiếp từ đây.</p>
+            <div class="tale-tease">${esc(tease)}……</div>
+            <div class="btn-row center"><button class="btn" type="button" data-tl="rest">☕ Nghỉ ở đây</button><button class="btn btn-primary btn-lg" type="button" data-tl="go">${last ? "🗝️ Mở đoạn kết →" : "Xem tiếp →"}</button></div></div>`;
+        $("session").scrollTop = 0;
+        body().onclick = e => {
+            const b = e.target.closest("[data-tl]"); if (!b) return;
+            b.dataset.tl === "rest" ? closeSession(true) : taleEnter();
+        };
+    }
+    // Bước cuối: đọc lại cả truyện không pinyin; chạm từ tô vàng nào chưa nhớ
+    function taleReread() {
+        const s = session, T = s.tale, miss = new Set();
+        s.guess = null; s.shownAt = Date.now();
+        setProgress(0.95, "Đọc lại");
+        let html = "", p = -1;
+        T.sents.forEach(x => {
+            if (x.p !== p) { html += `${p >= 0 ? "</p>" : ""}<p class="st-p">`; p = x.p; }
+            html += `<span class="st-s"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${esc(x.vi)}">${x.toks.map(t => t.w ? `<mark class="sw" role="button" tabindex="0" data-miss="${esc(t.w.id)}">${esc(t.t)}</mark>` : /[㐀-鿿]/.test(t.t) ? `<span class="lk-c" data-i="${t.i}">${esc(t.t)}</span>` : esc(t.t)).join("")}</span><span class="st-vi">${esc(x.vi)}</span></span>`;
+        });
+        body().innerHTML = `<div class="step-tag">📖 Đọc trọn truyện</div><div class="story tale">
+            <h3 class="st-title"><span class="hz">${esc(s.story.t)}</span><small>${esc(s.story.tv)}</small></h3>
+            <p class="ac-lead">Đọc lại một mạch, không pinyin. Chạm từ <mark class="sw">tô vàng</mark> nào bạn chưa nhớ nghĩa để đưa vào ôn lại.</p>
+            <div class="st-bar"><button type="button" class="btn sm" data-tl="vi">Hiện bản dịch</button><button type="button" class="btn sm" data-tl="say">🔊 Nghe cả truyện</button></div>
+            <div class="st-body">${html}</p></div>
+            <div class="tale-miss" id="tale-miss"></div>
+            <div class="btn-row center"><button class="btn btn-primary btn-lg" type="button" data-tl="go">Hoàn thành bài ✓</button></div></div>`;
+        $("session").scrollTop = 0;
+        const box = body().querySelector(".story");
+        body().onclick = e => {
+            const m = e.target.closest("[data-miss]");
+            if (m) {
+                const id = m.dataset.miss;
+                miss.has(id) ? miss.delete(id) : miss.add(id);
+                box.querySelectorAll("[data-miss]").forEach(y => y.classList.toggle("miss", miss.has(y.dataset.miss)));
+                $("tale-miss").innerHTML = [...miss].map(k => BY_ID.get(k)).map(w => `<span><b class="hz">${esc(w.clean)}</b> ${esc(w.py)} · ${esc(w.vi)}</span>`).join("");
+                if (miss.has(id)) autoSpeak(BY_ID.get(id).clean);
+                return;
+            }
+            const b = e.target.closest("[data-tl]"); if (!b) return;
+            const a = b.dataset.tl;
+            if (a === "vi") { const on = box.classList.toggle("vi-on"); b.textContent = `${on ? "Ẩn" : "Hiện"} bản dịch`; }
+            if (a === "say") speak(s.story.p.map(q => q.map(y => y[0]).join("")).join("\n"));
+            if (a === "go") {
+                if ("speechSynthesis" in window) speechSynthesis.cancel();
+                if (window.HocLookup) HocLookup.close();
+                miss.forEach(id => { if (!s.failed.has(id)) softFail(id); });
+                const wrong = s.words.filter(w => miss.has(w.id) || s.weak.has(w.id)), ok = s.words.length - wrong.length;
+                taleSave(0, true);
+                finishUnit({ score: Math.round(ok / s.words.length * 100), correct: ok, total: s.words.length, wrong });
+            }
+        };
+    }
+    function taleKey(e) {
+        const s = session, el = body(), click = q => { const b = el.querySelector(q); if (b && !b.disabled) { e.preventDefault(); b.click(); } };
+        if (/^[0-9]$/.test(e.key)) {
+            const k = +e.key;
+            if (k === 0) click('[data-g="-1"], [data-tl="dk"]');
+            else click(`[data-g="${k - 1}"], [data-o="${k - 1}"], [data-t="${k - 1}"]`);
+            return;
+        }
+        if (e.key === "Backspace") { click('[data-tl="undo"]'); return; }
+        if (e.key !== "Enter" && e.key !== " ") return;
+        const m = e.target.closest && e.target.closest("[data-miss]"); if (m) { e.preventDefault(); m.click(); return; }
+        const go = el.querySelector('[data-tl="word"], [data-tl="go"]');
+        if (e.target !== go && /^(BUTTON|SUMMARY)$/.test(e.target.tagName) && el.contains(e.target)) return;   // Enter trên nút khác: để nút đó xử lý
+        if (!go) return;
+        e.preventDefault();
+        if (Date.now() - (s.shownAt || 0) > 300) go.click();
     }
 
     // ================================================================ TỪ ĐÃ BIẾT: nhận ra từ nguồn khác · kiểm chứng · quét nhanh
@@ -1692,7 +2040,7 @@
         const passed = res.score >= PASS_UNIT * 100;
         const wrongIds = new Set(res.wrong.map(w => w.id));
         let newCount = 0;
-        const act = s.kind === "active", known = s.known || new Set(), intro = s.introduced || new Set();
+        const act = s.kind === "active" || s.kind === "tale", known = s.known || new Set(), intro = s.introduced || new Set();
         u.words.forEach(w => {
             const ok = !wrongIds.has(w.id);
             if (!S.srs[w.id]) {
@@ -1708,7 +2056,7 @@
         setProgress(1);
         const next = passed ? nextStep() : null;
         renderResult({
-            passed, res, stars,
+            passed, res, stars, line: s.kind === "tale" ? `Nhớ ${res.correct}/${res.total} từ của bài` : "",
             title: allKnown ? "Bạn đã biết cả bài!" : passed ? "Hoàn thành bài học!" : "Chưa đạt — hãy thử lại",
             note: allKnown ? "Mọi từ của bài đều đã nhớ chắc nên không cần làm bài chốt. Các từ vẫn được hẹn ôn theo lịch." : passed
                 ? `${newCount ? newCount + " từ mới đã được thêm vào lịch ôn tập. " : ""}Các từ trả lời sai sẽ được hẹn ôn lại sau 10 phút.${S.settings.sameDay && newCount ? " Từ mới còn được hỏi lại trong ngày." : ""}`
@@ -1736,7 +2084,7 @@
             ${starsHtml}
             <h2>${o.title}</h2>
             <div class="score-big">${r.score}%</div>
-            <div class="muted">${r.correct}/${r.total} câu đúng ngay lần đầu</div>
+            <div class="muted">${o.line || `${r.correct}/${r.total} câu đúng ngay lần đầu`}</div>
             <p>${o.note}</p>
             ${r.wrong.length ? `<div class="wrong-list"><h4>Từ cần chú ý (${r.wrong.length})</h4>${r.wrong.map(w => `<div class="wl-item" data-say="${esc(w.clean)}"><span class="hz">${esc(w.hz)}</span><span class="py">${esc(w.py)}</span><span>${esc(w.vi)}</span></div>`).join("")}</div>` : ""}
             <div class="btn-row center">${o.actions.filter(Boolean).map(a => `<button class="btn ${a.primary ? "btn-primary" : ""}" data-res="${a.id}">${a.label}</button>`).join("")}</div>
@@ -2542,7 +2890,7 @@
         $("set-rate").value = String(S.settings.rate);
         $("set-dir").value = S.settings.dir;
         $("set-free").checked = !!S.settings.free;
-        $("set-mode").value = S.settings.learnMode === "classic" ? "classic" : "active";
+        $("set-mode").value = LEARN_MODES[S.settings.learnMode] ? S.settings.learnMode : "active";
         $("set-recall").value = S.settings.recall === "self" ? "self" : "type";
         $("set-sameday").checked = !!S.settings.sameDay;
         $("set-preread").checked = !!S.settings.preRead;
@@ -2564,7 +2912,7 @@
         });
         // Cách học từ mới: chọn ở Cài đặt hoặc ngay trong hộp xem trước bài
         document.addEventListener("change", e => { if (e.target.name === "learn-mode") setLearnMode(e.target.value); });
-        $("set-mode").onchange = e => { setLearnMode(e.target.value); toast(S.settings.learnMode === "classic" ? "Đã chọn Lật thẻ" : "Đã chọn Học chủ động"); };
+        $("set-mode").onchange = e => { setLearnMode(e.target.value); toast("Đã chọn " + LEARN_MODES[S.settings.learnMode]); };
         $("set-recall").onchange = e => { S.settings.recall = e.target.value; save(); };
         $("set-listen").onchange = e => setListen(e.target.checked);
         $("set-sameday").onchange = e => { S.settings.sameDay = e.target.checked; save(); };
@@ -2632,6 +2980,7 @@
             } else if (e.key === "Enter") { const b = body().querySelector('[data-ac="next"]'); if (b && e.target.tagName !== "BUTTON") { e.preventDefault(); b.click(); } }
             return;
         }
+        if (session.kind === "tale") { taleKey(e); return; }
         if (session.kind === "active" || session.kind === "fresh") {
             if (session.guess) { if (/^[0-4]$/.test(e.key)) { e.preventDefault(); revealGuess(+e.key - 1); } return; }
             const self1 = body().querySelector('[data-rc="self1"]');

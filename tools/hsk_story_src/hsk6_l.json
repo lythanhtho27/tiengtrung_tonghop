@@ -1,0 +1,1480 @@
+[
+ {
+  "lv": 6,
+  "unit": 72,
+  "title": "进山",
+  "title_vi": "Vào núi",
+  "paras": [
+   [
+    {
+     "zh": "小柚和青松一早坐车进山，去找演皮影戏的影子婆婆。",
+     "vi": "Sáng sớm, Tiểu Dữu và Thanh Tùng bắt xe vào núi, đi tìm bà lão Bóng diễn rối bóng."
+    },
+    {
+     "zh": "月亮山又高又陡，很有气势。",
+     "vi": "Núi Mặt Trăng vừa cao vừa dốc, rất có khí thế."
+    },
+    {
+     "zh": "车里坐满了人，青菜和咸鱼的气味混在一起。",
+     "vi": "Trên xe chật kín người, mùi rau và mùi cá mặn trộn lẫn vào nhau."
+    },
+    {
+     "zh": "越往上走，气压越低，小柚的耳朵很难受，像在海底潜水一样。",
+     "vi": "Càng lên cao áp suất không khí càng thấp, tai Tiểu Dữu khó chịu như đang lặn dưới đáy biển."
+    },
+    {
+     "zh": "青松让她掐住鼻子，轻轻吹气，果然舒服多了。",
+     "vi": "Thanh Tùng bảo cô bóp mũi rồi thổi nhẹ, quả nhiên dễ chịu hơn hẳn."
+    }
+   ],
+   [
+    {
+     "zh": "车到云口村，他们恰巧碰上村长老熊在送客人。",
+     "vi": "Xe đến làng Vân Khẩu, hai người đúng lúc gặp trưởng làng Lão Hùng đang tiễn khách."
+    },
+    {
+     "zh": "原来，有家公司正在跟村里洽谈，想在山下盖酒店，明天就要签订合同。",
+     "vi": "Thì ra có một công ty đang bàn bạc với làng, muốn xây khách sạn dưới chân núi, ngày mai là ký hợp đồng."
+    },
+    {
+     "zh": "“他们说这里有潜力，将来的前景一定不错。”老熊说。",
+     "vi": "“Họ bảo nơi này có tiềm năng, triển vọng sau này chắc chắn tốt.” Lão Hùng nói."
+    },
+    {
+     "zh": "小柚看了一眼，公司那边已经签署了，老板正是桃溪镇的罗总。",
+     "vi": "Tiểu Dữu liếc qua, phía công ty đã ký rồi, ông chủ chính là sếp La ở trấn Đào Khê."
+    },
+    {
+     "zh": "“他不是当年剧院的经理吗？”青松小声说，“怎么山里的事也牵扯到他？”",
+     "vi": "“Chẳng phải ông ta là quản lý nhà hát năm xưa sao?” Thanh Tùng nói nhỏ. “Sao chuyện trong núi cũng dính líu đến ông ta?”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚没有多说，只向老熊打听那位婆婆。",
+     "vi": "Tiểu Dữu không nói gì thêm, chỉ hỏi thăm Lão Hùng về bà cụ kia."
+    },
+    {
+     "zh": "老熊很谦逊，先说自己不懂艺术，又指着天上的鸟：“你说影子婆婆啊，她的戏班就像它们，天气一变就要迁徙。”",
+     "vi": "Lão Hùng rất khiêm tốn, trước hết nói mình không hiểu nghệ thuật, rồi chỉ lên đàn chim trên trời: “Cô nói bà lão Bóng à, gánh hát của bà giống hệt chúng, trời vừa đổi là lại chuyển chỗ.”"
+    },
+    {
+     "zh": "“我们千方百计想留住她，可她从不迁就别人，说走就走。”",
+     "vi": "“Chúng tôi tìm trăm phương ngàn kế để giữ bà lại, nhưng bà chẳng bao giờ chiều theo ai, nói đi là đi.”"
+    }
+   ],
+   [
+    {
+     "zh": "“合同先别急着签，”青松的提醒恰到好处，“别以后被人牵制。”",
+     "vi": "“Hợp đồng khoan vội ký đã.” Lời nhắc của Thanh Tùng rất đúng lúc đúng chỗ. “Đừng để sau này bị người ta kìm giữ.”"
+    },
+    {
+     "zh": "老熊觉得这话很恰当，就把笔收了起来。",
+     "vi": "Lão Hùng thấy lời này rất hợp lý, bèn cất bút đi."
+    },
+    {
+     "zh": "气象信息说晚上有雨，两人准备马上出发。",
+     "vi": "Tin khí tượng báo tối có mưa, hai người định lên đường ngay."
+    },
+    {
+     "zh": "“对了，”老熊又说，“她每次演戏，都要先挂上一个大月亮。”",
+     "vi": "“À phải rồi.” Lão Hùng lại nói. “Lần nào diễn, bà ấy cũng phải treo một mặt trăng lớn lên trước.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 73,
+  "title": "过河",
+  "title_vi": "Qua sông",
+  "paras": [
+   [
+    {
+     "zh": "清晨，太阳还没出来，小柚和青松就来到河边，要去对岸找影子婆婆的皮影戏班。",
+     "vi": "Sáng sớm, mặt trời còn chưa mọc, Tiểu Dữu và Thanh Tùng đã ra bờ sông, định sang bờ bên kia tìm gánh rối bóng của bà lão Bóng."
+    },
+    {
+     "zh": "河水很清澈，连水底的石头都看得见，可是桥被大水冲坏了。",
+     "vi": "Nước sông trong vắt, nhìn thấy cả đá dưới đáy, nhưng cây cầu đã bị lũ cuốn hỏng."
+    },
+    {
+     "zh": "划船的羊大爷很勤俭，一件衣服穿了二十年；他也很勤恳，每天天不亮就来接人。",
+     "vi": "Ông Dương chèo đò rất cần kiệm, một chiếc áo mặc hai mươi năm; ông cũng rất chăm chỉ, ngày nào trời chưa sáng đã ra đón khách."
+    },
+    {
+     "zh": "他胡子一翘：“上船可以，前提是别乱动。”",
+     "vi": "Ông vểnh râu lên: “Lên thuyền thì được, với điều kiện là đừng có ngọ nguậy.”"
+    }
+   ],
+   [
+    {
+     "zh": "船到河中间，忽然有人喊：“抢劫啦！我的东西没了！”",
+     "vi": "Thuyền ra đến giữa sông, bỗng có người kêu lên: “Cướp! Mất đồ của tôi rồi!”"
+    },
+    {
+     "zh": "原来是个卖气球的大叔。",
+     "vi": "Hóa ra là một ông chú bán bóng bay."
+    },
+    {
+     "zh": "气球里装的是氢，比空气轻得多，风一来就全飞了。",
+     "vi": "Trong bóng bơm khí hydro, nhẹ hơn không khí nhiều, gió vừa thổi là bay sạch."
+    },
+    {
+     "zh": "一只小羊为了抓气球，掉进了水里，羊大爷马上跳下去抢救。",
+     "vi": "Một chú dê con vì với theo quả bóng mà rơi xuống nước, ông Dương lập tức nhảy xuống cứu."
+    },
+    {
+     "zh": "“毛毛！”他又急又气，“我从不强迫你读书，可过河必须有大人陪，这是强制的规定！”",
+     "vi": "“Mao Mao!” Ông vừa lo vừa giận. “Ông chưa bao giờ ép cháu học, nhưng qua sông phải có người lớn đi cùng, đó là quy định bắt buộc!”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚很钦佩这位老人。",
+     "vi": "Tiểu Dữu rất khâm phục ông cụ."
+    },
+    {
+     "zh": "为了修桥，他锲而不舍，写了三年的信。",
+     "vi": "Để sửa cầu, ông kiên trì không bỏ cuộc, viết thư suốt ba năm liền."
+    },
+    {
+     "zh": "“有人想借修桥占村民的地，这是侵犯我们的利益，我公开谴责过他们！”他说，“我们要切实的办法，不要漂亮话。”",
+     "vi": "“Có kẻ muốn lấy cớ sửa cầu để chiếm đất của dân làng, đó là xâm phạm lợi ích của chúng tôi, tôi đã công khai lên án họ!” Ông nói. “Chúng tôi cần cách làm thiết thực, chứ không cần lời hay ý đẹp.”"
+    },
+    {
+     "zh": "小柚答应写一篇报道：“我亲身走过这条路，知道有多难。报纸也是桥梁，能把山里和山外连起来。”",
+     "vi": "Tiểu Dữu hứa sẽ viết một bài: “Cháu đã tự mình đi con đường này, biết nó khó đến mức nào. Tờ báo cũng là cầu nối, có thể nối trong núi với ngoài núi.”"
+    }
+   ],
+   [
+    {
+     "zh": "上岸以后，毛毛跟青松已经很亲热了，一直拉着他的手。",
+     "vi": "Lên bờ, Mao Mao đã rất thân thiết với Thanh Tùng, nắm tay anh không buông."
+    },
+    {
+     "zh": "他边走边唱戏，像真的演员一样。",
+     "vi": "Cậu bé vừa đi vừa hát tuồng, y như diễn viên thật."
+    },
+    {
+     "zh": "“谁教你的？”小柚问。",
+     "vi": "“Ai dạy em thế?” Tiểu Dữu hỏi."
+    },
+    {
+     "zh": "“没人教，”毛毛说，“我天天看影子婆婆演戏，潜移默化就会了！”",
+     "vi": "“Không ai dạy cả.” Mao Mao nói. “Ngày nào em cũng xem bà lão Bóng diễn, ngấm dần rồi tự biết thôi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 74,
+  "title": "一张旧请帖",
+  "title_vi": "Tấm thiệp mời cũ",
+  "paras": [
+   [
+    {
+     "zh": "天气晴朗，毛毛带着小柚和青松翻过一片不高的丘陵，来到青石村，找影子婆婆。",
+     "vi": "Trời quang đãng, Mao Mao dẫn Tiểu Dữu và Thanh Tùng vượt qua một vùng đồi thấp, đến làng Thanh Thạch tìm bà lão Bóng."
+    },
+    {
+     "zh": "村口有一家清真饭馆，不卖猪肉也不卖酒，牛肉面最有名。",
+     "vi": "Đầu làng có một quán ăn Hồi giáo, không bán thịt lợn cũng không bán rượu, nổi tiếng nhất là mì bò."
+    },
+    {
+     "zh": "店里非常清洁，桌子擦得能照出人来。",
+     "vi": "Trong quán rất sạch sẽ, bàn lau bóng đến mức soi được mặt người."
+    },
+    {
+     "zh": "青松倾向于先吃面，小柚却急着打听情报。",
+     "vi": "Thanh Tùng thiên về ăn mì trước, còn Tiểu Dữu lại sốt ruột dò hỏi tin tức."
+    },
+    {
+     "zh": "“影子婆婆？她昨天还在这儿演戏呢。”老板说。",
+     "vi": "“Bà lão Bóng à? Hôm qua bà còn diễn ở đây mà.” Chủ quán nói."
+    }
+   ],
+   [
+    {
+     "zh": "戏台在一间老房子里，屋顶已经倾斜了，左边高，右边低。",
+     "vi": "Sân khấu nằm trong một căn nhà cũ, mái đã nghiêng, bên trái cao, bên phải thấp."
+    },
+    {
+     "zh": "昨晚的情形，老板记得很清晰。",
+     "vi": "Tình hình tối qua chủ quán nhớ rất rõ."
+    },
+    {
+     "zh": "大家走了以后，影子婆婆一个人清理戏台，把地上的纸清除干净，天没亮就走了。",
+     "vi": "Sau khi mọi người về, bà lão Bóng một mình dọn dẹp sân khấu, quét sạch hết giấy vụn dưới đất, trời chưa sáng đã đi."
+    },
+    {
+     "zh": "“按情理，演完戏应该高兴，可她一直在擦眼泪。”",
+     "vi": "“Lẽ thường diễn xong phải vui, thế mà bà cứ lau nước mắt mãi.”"
+    },
+    {
+     "zh": "小柚向他请教那出戏的情节。",
+     "vi": "Tiểu Dữu nhờ ông kể cho tình tiết của vở diễn ấy."
+    },
+    {
+     "zh": "“一座剧院忽然停电，月亮却自己亮了。”",
+     "vi": "“Một nhà hát bỗng mất điện, vậy mà mặt trăng lại tự sáng lên.”"
+    },
+    {
+     "zh": "小柚本来有点儿困，这下完全清醒了。",
+     "vi": "Tiểu Dữu vốn hơi buồn ngủ, nghe xong thì tỉnh táo hẳn."
+    }
+   ],
+   [
+    {
+     "zh": "看来，找到真相不是轻而易举的事。",
+     "vi": "Xem ra tìm được sự thật không phải chuyện dễ như trở bàn tay."
+    },
+    {
+     "zh": "小柚坐下来，倾听老人们聊天，青松却在木箱后面发现了一张发黄的请帖。",
+     "vi": "Tiểu Dữu ngồi xuống, lắng nghe các cụ trò chuyện, còn Thanh Tùng lại phát hiện sau thùng gỗ một tấm thiệp mời ố vàng."
+    },
+    {
+     "zh": "“桃溪剧院开幕之夜”，日期正是三十年前。",
+     "vi": "“Đêm khai mạc Nhà hát Đào Khê”, ngày tháng đúng là ba mươi năm trước."
+    },
+    {
+     "zh": "“普通观众只有票，”青松说，“只有客人和剧院的人才会有这种请柬。”",
+     "vi": "“Khán giả bình thường chỉ có vé.” Thanh Tùng nói. “Chỉ khách quý và người của nhà hát mới có loại thiệp mời này.”"
+    },
+    {
+     "zh": "他们打电话给秦朗，秦朗说，这算不算证据，他得先请示领导。",
+     "vi": "Họ gọi điện cho Tần Lãng, Tần Lãng bảo thứ này có tính là chứng cứ hay không, anh phải xin ý kiến lãnh đạo trước."
+    },
+    {
+     "zh": "“把背面也拍给我看看。”他又说。",
+     "vi": "“Chụp cả mặt sau cho tôi xem nữa.” Anh nói thêm."
+    },
+    {
+     "zh": "小柚翻过来，背面画着一根灰色的羽毛，跟那三封信上的一模一样。",
+     "vi": "Tiểu Dữu lật lại, mặt sau vẽ một chiếc lông vũ xám, giống hệt trên ba bức thư kia."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 75,
+  "title": "跟着曲子走",
+  "title_vi": "Đi theo khúc nhạc",
+  "paras": [
+   [
+    {
+     "zh": "山路很曲折，一会儿向左，一会儿向右，小柚和青松跟着毛毛走了半天，还是没找到影子婆婆。",
+     "vi": "Đường núi quanh co, lúc rẽ trái, lúc rẽ phải, Tiểu Dữu và Thanh Tùng theo Mao Mao đi cả buổi vẫn chưa tìm thấy bà lão Bóng."
+    },
+    {
+     "zh": "“这片区域有七个村子，她每晚换一个地方。”毛毛说。",
+     "vi": "“Vùng này có bảy ngôi làng, mỗi tối bà đổi một chỗ.” Mao Mao nói."
+    },
+    {
+     "zh": "他们只好换个渠道打听，去拜访山里最权威的皮影专家龟先生。",
+     "vi": "Họ đành đổi kênh dò hỏi, đến thăm ông Quy, chuyên gia rối bóng uy tín nhất vùng núi."
+    },
+    {
+     "zh": "龟先生拿出两个皮影月亮，请他们区分哪个是影子婆婆做的。",
+     "vi": "Ông Quy lấy ra hai mặt trăng rối bóng, mời họ phân biệt cái nào do bà lão Bóng làm."
+    },
+    {
+     "zh": "“看，这个有点儿缺陷，边上少了一小块。她做的月亮，总有这么一个缺口。”",
+     "vi": "“Xem này, cái này hơi có khiếm khuyết, rìa thiếu mất một miếng nhỏ. Mặt trăng bà ấy làm lúc nào cũng có một chỗ khuyết như thế.”"
+    }
+   ],
+   [
+    {
+     "zh": "说到从前，龟先生握紧了拳头。",
+     "vi": "Nhắc đến ngày trước, ông Quy nắm chặt nắm đấm."
+    },
+    {
+     "zh": "“那时候，有人要取缔皮影戏，不许演，还想把演员都驱逐出村子。”",
+     "vi": "“Hồi ấy có kẻ muốn cấm rối bóng, không cho diễn, còn định đuổi hết diễn viên ra khỏi làng.”"
+    },
+    {
+     "zh": "“影子婆婆没有屈服，她带着大家争取自己的权益。”",
+     "vi": "“Bà lão Bóng không chịu khuất phục, bà dẫn mọi người đi đòi quyền lợi của mình.”"
+    },
+    {
+     "zh": "“可是成功以后，全村开会感谢她，只有她缺席。她说，她最怕别人问从前的事。”",
+     "vi": "“Nhưng khi thành công rồi, cả làng mở cuộc họp cảm ơn bà thì chỉ mình bà vắng mặt. Bà bảo bà sợ nhất là người ta hỏi chuyện ngày xưa.”"
+    }
+   ],
+   [
+    {
+     "zh": "晚上，远处传来一首曲子，又轻又慢。",
+     "vi": "Buổi tối, từ xa vọng lại một khúc nhạc, vừa khẽ vừa chậm."
+    },
+    {
+     "zh": "青松权衡了一下：跑过去，怕吓走她；不去，又怕错过。",
+     "vi": "Thanh Tùng cân nhắc: chạy tới thì sợ làm bà hoảng bỏ đi; không tới thì lại sợ lỡ mất."
+    },
+    {
+     "zh": "“先看全局，”他在地上画了张地图，“村里只有两条路，我们分开走。”",
+     "vi": "“Phải nhìn toàn cục trước đã.” Anh vẽ một tấm bản đồ xuống đất. “Trong làng chỉ có hai con đường, ta chia nhau đi.”"
+    },
+    {
+     "zh": "“像给小偷设的圈套！”毛毛觉得很有趣味，表示要全力以赴。",
+     "vi": "“Giống cái bẫy giăng bắt trộm ghê!” Mao Mao thấy rất thú vị, tuyên bố sẽ dốc hết sức."
+    }
+   ],
+   [
+    {
+     "zh": "他们悄悄走到戏台后面，看见门上写着：“内有大犬，小心！”",
+     "vi": "Họ rón rén đi ra sau sân khấu, thấy trên cửa viết: “Có chó lớn, cẩn thận!”"
+    },
+    {
+     "zh": "三个人都不敢动了。",
+     "vi": "Cả ba đều không dám nhúc nhích."
+    },
+    {
+     "zh": "门慢慢打开，出来的是一只比毛毛还矮的小狗。",
+     "vi": "Cánh cửa từ từ mở, bước ra là một chú chó con còn thấp hơn cả Mao Mao."
+    },
+    {
+     "zh": "“看戏请先买票。”他认真地说。",
+     "vi": "“Muốn xem xin mời mua vé trước.” Chú nghiêm túc nói."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 76,
+  "title": "月亮下的猫头鹰",
+  "title_vi": "Bà cú dưới ánh trăng",
+  "paras": [
+   [
+    {
+     "zh": "小柚和青松终于坐到了影子婆婆的戏台前。",
+     "vi": "Cuối cùng Tiểu Dữu và Thanh Tùng cũng được ngồi trước sân khấu của bà lão Bóng."
+    },
+    {
+     "zh": "她的皮影戏在山里很热门，附近几十户人家都来了，票一会儿就卖完了。",
+     "vi": "Rối bóng của bà rất ăn khách trong vùng núi, mấy chục nhà quanh đó đều đến, vé loáng cái đã bán hết."
+    },
+    {
+     "zh": "她早就确立了自己的规矩：不许拍照，也不谈从前。",
+     "vi": "Bà đã đặt ra quy tắc của mình từ lâu: không được chụp ảnh, cũng không nói chuyện ngày xưa."
+    },
+    {
+     "zh": "这里没有机器，点灯、打鼓全靠人工；布是用花草染的，红得像火。",
+     "vi": "Ở đây không có máy móc, thắp đèn, đánh trống đều dùng sức người; vải nhuộm bằng hoa cỏ, đỏ như lửa."
+    }
+   ],
+   [
+    {
+     "zh": "戏里有个瘸腿的小工人，走路一高一低。",
+     "vi": "Trong vở có một chú thợ nhỏ bị què chân, bước đi khập khiễng."
+    },
+    {
+     "zh": "他惹祸了，不小心打破了国王的灯，国王说他是小偷。",
+     "vi": "Chú gây họa, lỡ làm vỡ chiếc đèn của nhà vua, vua bảo chú là kẻ trộm."
+    },
+    {
+     "zh": "“你承认了，我就仁慈一点儿，饶恕你，放你回家。”",
+     "vi": "“Ngươi nhận tội thì ta sẽ nhân từ một chút, tha cho ngươi, thả ngươi về nhà.”"
+    },
+    {
+     "zh": "“我可以没有家，但不能没有人格。没做过的事，我绝不让步！”",
+     "vi": "“Tôi có thể không có nhà, nhưng không thể không có nhân cách. Việc tôi không làm, tôi quyết không nhượng bộ!”"
+    },
+    {
+     "zh": "台下的群众都站了起来：“没有证据就赶人走，太不人道了！”",
+     "vi": "Quần chúng bên dưới đều đứng cả dậy: “Không có chứng cứ mà đuổi người ta đi, thật quá vô nhân đạo!”"
+    },
+    {
+     "zh": "最后，小工人一个人走向月亮，离热闹的人间越来越远。",
+     "vi": "Cuối cùng, chú thợ nhỏ một mình đi về phía mặt trăng, mỗi lúc một xa nhân gian náo nhiệt."
+    },
+    {
+     "zh": "小柚看得热泪盈眶。",
+     "vi": "Tiểu Dữu xem mà nước mắt rưng rưng."
+    }
+   ],
+   [
+    {
+     "zh": "演出结束后，青松守在门外，确保没有人进去扰乱老人休息。",
+     "vi": "Buổi diễn kết thúc, Thanh Tùng đứng canh ngoài cửa, đảm bảo không ai vào quấy rầy bà cụ nghỉ ngơi."
+    },
+    {
+     "zh": "小柚轻轻走到后台，灯下坐着一只灰色的猫头鹰。",
+     "vi": "Tiểu Dữu khẽ bước vào hậu trường, dưới ánh đèn là một bà cú mèo lông xám đang ngồi."
+    },
+    {
+     "zh": "“请问，您是灰羽老师吗？”",
+     "vi": "“Xin hỏi, bà có phải là nghệ sĩ Khôi Vũ không ạ?”"
+    },
+    {
+     "zh": "老人的手停了一下：“你认错人了。我一个山里人，不认识桃溪的文化人士。”",
+     "vi": "Tay bà cụ khựng lại một chút: “Cô nhận nhầm người rồi. Tôi là người trong núi, chẳng quen nhân sĩ văn hóa nào ở Đào Khê.”"
+    },
+    {
+     "zh": "小柚虽然没有确切的证据，却确信自己找对了。",
+     "vi": "Tiểu Dữu tuy không có chứng cứ xác thực, nhưng tin chắc mình đã tìm đúng."
+    },
+    {
+     "zh": "因为她还没说过，自己是从桃溪来的。",
+     "vi": "Bởi cô còn chưa hề nói mình đến từ Đào Khê."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 77,
+  "title": "糖和水",
+  "title_vi": "Đường và nước",
+  "paras": [
+   [
+    {
+     "zh": "小柚在山里住了三天，影子婆婆仍旧不承认自己就是灰羽。",
+     "vi": "Tiểu Dữu đã ở trong núi ba ngày, bà lão Bóng vẫn không thừa nhận mình chính là Khôi Vũ."
+    },
+    {
+     "zh": "小柚拿着剧院的老照片比了又比：三十年过去，老人的容貌变了，眼睛却没变。",
+     "vi": "Tiểu Dữu cầm tấm ảnh cũ của nhà hát so đi so lại: ba mươi năm trôi qua, dung mạo bà cụ đã đổi, nhưng đôi mắt thì không."
+    },
+    {
+     "zh": "“忍耐一下，别着急，”青松说，“她想说的时候，自然会说。”",
+     "vi": "“Nhẫn nại một chút, đừng nóng vội.” Thanh Tùng nói. “Khi nào bà muốn nói, tự nhiên bà sẽ nói.”"
+    },
+    {
+     "zh": "于是他们不再提问，每天帮老人搬箱子、扫院子。",
+     "vi": "Thế là họ thôi không hỏi nữa, ngày ngày giúp bà cụ khiêng thùng, quét sân."
+    },
+    {
+     "zh": "小院子只能容纳十几个人，却天天坐满了孩子，大家相处得很融洽。",
+     "vi": "Mảnh sân nhỏ chỉ chứa được mười mấy người, vậy mà ngày nào cũng đầy trẻ con, ai nấy rất hòa hợp."
+    }
+   ],
+   [
+    {
+     "zh": "这天，老人拿来一个玻璃容器，倒上热水，放进一块糖。",
+     "vi": "Hôm ấy, bà cụ lấy ra một cái lọ thủy tinh, rót nước nóng rồi thả vào một viên đường."
+    },
+    {
+     "zh": "“你看，糖溶解了，看不见了，可水是甜的。有些事不说，不等于没有。”",
+     "vi": "“Cô xem, đường tan rồi, không thấy nữa, nhưng nước lại ngọt. Có những chuyện không nói ra, không có nghĩa là không có.”"
+    },
+    {
+     "zh": "小柚小心地问：“剧院那次停电，是人为的吗？”",
+     "vi": "Tiểu Dữu dè dặt hỏi: “Lần mất điện ở nhà hát ấy, là do có người gây ra ạ?”"
+    },
+    {
+     "zh": "老人不回答，只说：“戏里的坏人抓了人质，谁都知道该恨他。可是真正的人性，没那么简单。”",
+     "vi": "Bà cụ không trả lời, chỉ nói: “Kẻ xấu trong kịch bắt con tin thì ai cũng biết phải ghét hắn. Nhưng nhân tính ngoài đời đâu có đơn giản thế.”"
+    },
+    {
+     "zh": "“这么大的委屈，您为什么要一个人忍受？”",
+     "vi": "“Nỗi oan ức lớn như vậy, sao bà phải chịu đựng một mình?”"
+    },
+    {
+     "zh": "“姑娘，别太任性。别人的过去，不能任意打开。”",
+     "vi": "“Cô gái, đừng bướng bỉnh quá. Quá khứ của người khác không thể tùy ý mở ra được.”"
+    }
+   ],
+   [
+    {
+     "zh": "晚上，毛毛高兴地跑来：“影子婆婆任命我当队长，负责看箱子！她终于认可我了！”",
+     "vi": "Buổi tối, Mao Mao hớn hở chạy tới: “Bà lão Bóng bổ nhiệm em làm đội trưởng, phụ trách trông thùng! Cuối cùng bà cũng công nhận em rồi!”"
+    },
+    {
+     "zh": "“箱子里有什么？”",
+     "vi": "“Trong thùng có gì vậy?”"
+    },
+    {
+     "zh": "“全是《桃溪晚报》！她说外面的世界日新月异，那个剧院却日益破旧，越来越没人管。”",
+     "vi": "“Toàn là Báo chiều Đào Khê! Bà bảo thế giới bên ngoài thay đổi từng ngày, còn nhà hát kia thì ngày càng cũ nát, chẳng mấy ai đoái hoài.”"
+    },
+    {
+     "zh": "小柚更加认定，她就是灰羽。",
+     "vi": "Tiểu Dữu càng nhận định chắc chắn bà chính là Khôi Vũ."
+    },
+    {
+     "zh": "“想让她开口，任重道远啊。”青松笑了。",
+     "vi": "“Muốn bà mở lời thì đường còn xa, gánh còn nặng đấy.” Thanh Tùng cười."
+    },
+    {
+     "zh": "“她还夸你呢，”毛毛说，“她说那只写报道的小猫，绝不容忍假话。”",
+     "vi": "“Bà còn khen chị nữa.” Mao Mao nói. “Bà bảo cô mèo viết báo ấy quyết không dung thứ lời giả dối.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 78,
+  "title": "心软的婆婆",
+  "title_vi": "Bà cụ mềm lòng",
+  "paras": [
+   [
+    {
+     "zh": "影子婆婆不愿意谈从前，却答应教小柚做皮影。",
+     "vi": "Bà lão Bóng không muốn nói chuyện xưa, nhưng lại nhận lời dạy Tiểu Dữu làm con rối bóng."
+    },
+    {
+     "zh": "傍晚的阳光很柔和，一点儿也不热，远处的山脉一座连着一座，茶杯里散发着香气。",
+     "vi": "Nắng chiều dịu dàng, không gắt chút nào, dãy núi xa xa ngọn này nối ngọn kia, chén trà tỏa hương thơm."
+    },
+    {
+     "zh": "老人擅长剪纸，几下就剪出一把扇子，又剪了一顶三角形的帽子。",
+     "vi": "Bà cụ rất giỏi cắt giấy, vài nhát đã cắt ra một chiếc quạt, rồi lại cắt một chiếc mũ hình tam giác."
+    },
+    {
+     "zh": "“色彩不是越多越好，”她说，“要像筛选种子一样，只留下最好的。”",
+     "vi": "“Màu sắc không phải càng nhiều càng hay.” Bà nói. “Phải như sàng hạt giống ấy, chỉ giữ lại cái tốt nhất.”"
+    }
+   ],
+   [
+    {
+     "zh": "隔壁的嫂子来送鸡蛋，好奇地问小柚：“你天天跟着她，到底为了啥？”",
+     "vi": "Chị dâu nhà bên sang biếu trứng, tò mò hỏi Tiểu Dữu: “Ngày nào cô cũng theo bà ấy, rốt cuộc là vì cái gì?”"
+    },
+    {
+     "zh": "“我想请她回桃溪看看。”",
+     "vi": "“Cháu muốn mời bà về thăm Đào Khê ạ.”"
+    },
+    {
+     "zh": "“我可没去过桃溪。”老人马上说。",
+     "vi": "“Tôi đã đến Đào Khê bao giờ đâu.” Bà cụ nói ngay."
+    },
+    {
+     "zh": "毛毛用手托着腮，想了想，说：“婆婆撒谎！小柚姐姐写石桥的那篇散文，您给我们读过，一边读一边哭。”",
+     "vi": "Mao Mao chống tay lên má, nghĩ một lát rồi nói: “Bà nói dối! Bài tản văn chị Tiểu Dữu viết về cây cầu đá, bà đọc cho bọn cháu nghe, vừa đọc vừa khóc mà.”"
+    },
+    {
+     "zh": "院子里一下子安静了。",
+     "vi": "Khoảng sân bỗng lặng đi."
+    }
+   ],
+   [
+    {
+     "zh": "老人揉了揉眼睛，眼里闪烁着泪光。",
+     "vi": "Bà cụ dụi mắt, trong mắt lấp lánh ánh lệ."
+    },
+    {
+     "zh": "“每个人都有弱点，我的弱点就是心软。”她说，“我不是丧失了记忆，我是不敢想。”",
+     "vi": "“Ai cũng có điểm yếu, điểm yếu của tôi là mềm lòng.” Bà nói. “Tôi không mất trí nhớ, tôi chỉ không dám nhớ thôi.”"
+    },
+    {
+     "zh": "她打开箱子，里面有若干张旧戏票，可她看了一眼，又关上了。",
+     "vi": "Bà mở thùng ra, bên trong có vài tấm vé hát cũ, nhưng bà chỉ nhìn một cái rồi lại đóng vào."
+    },
+    {
+     "zh": "“桃溪有一个人，我不想再见到他。”",
+     "vi": "“Ở Đào Khê có một người, tôi không muốn gặp lại.”"
+    },
+    {
+     "zh": "小柚很想知道是谁，但她没有擅自去翻箱子，只是握住了老人的手。",
+     "vi": "Tiểu Dữu rất muốn biết đó là ai, nhưng cô không tự tiện lục thùng, chỉ nắm lấy tay bà cụ."
+    }
+   ],
+   [
+    {
+     "zh": "突然，村口传来一声急刹车。",
+     "vi": "Đột nhiên, từ đầu làng vọng lại một tiếng phanh gấp."
+    },
+    {
+     "zh": "阿杰从车上跳下来，连帽子都掉了：“出大事了！罗总要拆剧院！”",
+     "vi": "A Kiệt nhảy từ trên xe xuống, rơi cả mũ: “Có chuyện lớn rồi! Sếp La sắp phá nhà hát!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 79,
+  "title": "只剩一个月",
+  "title_vi": "Chỉ còn một tháng",
+  "paras": [
+   [
+    {
+     "zh": "小柚和青松从山里赶回桃溪镇，那天气温高达三十八摄氏度，没有一点儿风，连树梢都一动不动。",
+     "vi": "Tiểu Dữu và Thanh Tùng từ trong núi vội về trấn Đào Khê, hôm đó nhiệt độ lên tới ba mươi tám độ C, không một gợn gió, đến ngọn cây cũng đứng im."
+    },
+    {
+     "zh": "剧院门口设置了围栏，工人吹着哨，不让大家靠近。",
+     "vi": "Trước cửa nhà hát đã dựng rào chắn, công nhân thổi còi không cho mọi người đến gần."
+    },
+    {
+     "zh": "墙上写着：“一个月后拆除，建五星级酒店。”",
+     "vi": "Trên tường ghi: “Một tháng nữa phá dỡ, xây khách sạn năm sao.”"
+    },
+    {
+     "zh": "下面印着罗总公司的商标：一座金色的山。",
+     "vi": "Bên dưới in thương hiệu công ty sếp La: một ngọn núi vàng."
+    },
+    {
+     "zh": "“他们已经向上级申报了，材料很全。”社区的羊主任说。",
+     "vi": "“Họ đã trình báo lên cấp trên rồi, hồ sơ đầy đủ lắm.” Chủ nhiệm Dương của khu dân cư nói."
+    },
+    {
+     "zh": "他很年轻，很有上进心，可上任才两个星期，就碰到这么伤脑筋的事。",
+     "vi": "Anh còn trẻ, rất có chí tiến thủ, nhưng nhậm chức mới hai tuần đã gặp ngay chuyện đau đầu thế này."
+    }
+   ],
+   [
+    {
+     "zh": "大家在柳家茶馆开会。",
+     "vi": "Mọi người họp ở quán trà nhà họ Liễu."
+    },
+    {
+     "zh": "阿杰给每人捎来一杯果汁：“先摄取一点儿维生素，再生气！”",
+     "vi": "A Kiệt mang đến cho mỗi người một cốc nước quả: “Nạp ít vitamin đã rồi hẵng tức giận!”"
+    },
+    {
+     "zh": "秦朗把文件看了三遍：“写得很深奥，简单地说，剧院太旧，又不涉及文物保护，所以可以拆。”",
+     "vi": "Tần Lãng đọc văn bản ba lần: “Viết khó hiểu lắm, nói đơn giản là nhà hát quá cũ, lại không liên quan đến bảo vệ di tích, nên được phép phá.”"
+    },
+    {
+     "zh": "苏棠指着地图：“他们还设想在河的上游建码头，船从那里往下开，直接到酒店。”",
+     "vi": "Tô Đường chỉ vào bản đồ: “Họ còn dự tính xây bến tàu ở thượng nguồn, thuyền từ đó xuôi xuống, đến thẳng khách sạn.”"
+    },
+    {
+     "zh": "“我年轻时看戏看上瘾了，一天不去就难受，”柳奶奶说，“那时候，大家都没钱，看戏是我们唯一的奢侈。”",
+     "vi": "“Hồi trẻ tôi nghiện xem hát, một ngày không đi là bứt rứt.” Bà Liễu nói. “Thời ấy ai cũng nghèo, xem hát là thứ xa xỉ duy nhất của chúng tôi.”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚站了起来：“我们在晚报上设立一个专栏，叫‘我和剧院’，每天讲一个故事。”",
+     "vi": "Tiểu Dữu đứng dậy: “Chúng ta lập một chuyên mục trên báo, tên là ‘Tôi và nhà hát’, mỗi ngày kể một câu chuyện.”"
+    },
+    {
+     "zh": "第一天，报社就收到了一百多封信。",
+     "vi": "Ngay ngày đầu, tòa soạn đã nhận được hơn một trăm lá thư."
+    },
+    {
+     "zh": "第三天，报社门口停下一辆黑色的汽车。",
+     "vi": "Ngày thứ ba, một chiếc ô tô đen đỗ trước cửa tòa soạn."
+    },
+    {
+     "zh": "罗总亲自来了。",
+     "vi": "Sếp La đích thân đến."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 80,
+  "title": "白西装的客人",
+  "title_vi": "Vị khách mặc vest trắng",
+  "paras": [
+   [
+    {
+     "zh": "罗总穿着白西装走进报社，先给女士们开门，像一位绅士。",
+     "vi": "Sếp La mặc bộ vest trắng bước vào tòa soạn, mở cửa cho các cô trước, trông như một quý ông."
+    },
+    {
+     "zh": "他的声音又低又深沉，神态也很客气：“我对桃溪有深情厚谊，几十年都没变过。”",
+     "vi": "Giọng ông trầm và sâu, dáng vẻ cũng rất lịch sự: “Tôi có tình cảm sâu nặng với Đào Khê, mấy chục năm nay chưa hề thay đổi.”"
+    },
+    {
+     "zh": "“可是，一个小镇要生存，要活下去，不能只靠回忆。”",
+     "vi": "“Nhưng một thị trấn nhỏ muốn sinh tồn, muốn sống tiếp, thì không thể chỉ dựa vào hồi ức.”"
+    },
+    {
+     "zh": "他拿出酒店的设计图，神气地说：“有了它，桃溪才有生机，才会热闹起来！”",
+     "vi": "Ông lấy bản thiết kế khách sạn ra, nói với vẻ đắc ý: “Có nó, Đào Khê mới có sức sống, mới nhộn nhịp lên được!”"
+    },
+    {
+     "zh": "青松看了看：“我的审美可能有问题，我觉得它像一块肥皂。”",
+     "vi": "Thanh Tùng nhìn một lát: “Có lẽ gu thẩm mỹ của tôi có vấn đề, tôi thấy nó giống một bánh xà phòng.”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚说：“在老人们心里，剧院是个神圣的地方。这件事应该慎重，不能急着决定。”",
+     "vi": "Tiểu Dữu nói: “Trong lòng các cụ, nhà hát là một nơi thiêng liêng. Việc này nên thận trọng, không thể quyết định vội.”"
+    },
+    {
+     "zh": "“文件已经通过了审查。”罗总笑了笑，“有意见可以去法院，让法官审理。报社可不是审判别人的地方。”",
+     "vi": "“Hồ sơ đã qua thẩm tra rồi.” Sếp La mỉm cười. “Có ý kiến thì cứ ra tòa, để thẩm phán xét xử. Tòa soạn đâu phải nơi phán xét người khác.”"
+    },
+    {
+     "zh": "小柚忽然问：“您当过剧院的经理，还记得灰羽吗？”",
+     "vi": "Tiểu Dữu bỗng hỏi: “Ông từng làm quản lý nhà hát, ông còn nhớ Khôi Vũ không?”"
+    },
+    {
+     "zh": "罗总的神色变了，青松马上拍下了他那紧张的神情。",
+     "vi": "Sắc mặt sếp La thay đổi, Thanh Tùng lập tức chụp lại vẻ căng thẳng ấy."
+    }
+   ],
+   [
+    {
+     "zh": "“不记得。”他走到门口，又停住了。",
+     "vi": "“Không nhớ.” Ông đi ra đến cửa rồi lại dừng bước."
+    },
+    {
+     "zh": "“听说，你们在山里过得像神仙一样，不用上班，也没有烦恼。”",
+     "vi": "“Nghe nói các cô cậu ở trong núi sống như thần tiên, không phải đi làm, cũng chẳng có phiền muộn.”"
+    },
+    {
+     "zh": "“不过，山里牲畜多，路上又是牛又是羊，走路要小心。”",
+     "vi": "“Có điều trong núi nhiều gia súc, trên đường nào bò nào dê, đi lại phải cẩn thận.”"
+    },
+    {
+     "zh": "他走了以后，外面下起了大雨，雨水从墙缝里渗透进来，屋里忽然变冷了。",
+     "vi": "Ông ta đi rồi, ngoài trời đổ mưa to, nước mưa thấm qua khe tường, trong phòng bỗng lạnh hẳn."
+    },
+    {
+     "zh": "柜子后面传来痛苦的呻吟：“哎哟，我的腿！”",
+     "vi": "Từ sau tủ vọng ra tiếng rên rỉ đau đớn: “Ối, cái chân tôi!”"
+    },
+    {
+     "zh": "原来牛主编躲在那里，偷听了半个小时。",
+     "vi": "Hóa ra Tổng biên tập Ngưu nấp ở đó, nghe lén suốt nửa tiếng."
+    },
+    {
+     "zh": "“真神奇，”她说，“你们进山的事，我们谁也没告诉，他怎么会知道？”",
+     "vi": "“Kỳ diệu thật.” Bà nói. “Chuyện hai đứa vào núi, chúng ta có kể với ai đâu, sao ông ta lại biết?”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 81,
+  "title": "谣言",
+  "title_vi": "Tin đồn",
+  "paras": [
+   [
+    {
+     "zh": "星期一早上，小柚发现自己成了网上的“名人”。",
+     "vi": "Sáng thứ Hai, Tiểu Dữu phát hiện mình đã thành “người nổi tiếng” trên mạng."
+    },
+    {
+     "zh": "一个叫“桃溪真话”的账号说，她收了钱，三封信也是她自己写的。",
+     "vi": "Một tài khoản tên “Sự thật Đào Khê” nói cô nhận tiền, ba bức thư kia cũng do chính cô viết."
+    },
+    {
+     "zh": "还有人说，剧院地下有一具尸体，报社不敢报道。",
+     "vi": "Lại có người nói dưới tầng hầm nhà hát có một thi thể, tòa soạn không dám đưa tin."
+    },
+    {
+     "zh": "“那是演戏用的假人！”柳奶奶气得胡子直抖。",
+     "vi": "“Đó là hình nộm dùng để diễn kịch!” Bà Liễu tức đến run cả chòm râu."
+    },
+    {
+     "zh": "现在镇上盛行看短视频，人人都看，几千人转发，声势越来越大。",
+     "vi": "Dạo này trong trấn đang thịnh hành xem video ngắn, ai cũng xem, mấy nghìn người chia sẻ, thanh thế mỗi lúc một lớn."
+    }
+   ],
+   [
+    {
+     "zh": "有人退了报纸，有人给报社施加压力，要小柚离开。",
+     "vi": "Có người trả báo, có người gây sức ép với tòa soạn, đòi Tiểu Dữu nghỉ việc."
+    },
+    {
+     "zh": "连她在省会上师范大学、准备当老师的表妹都打来电话问。",
+     "vi": "Ngay cả cô em họ đang học đại học sư phạm trên tỉnh lỵ, sắp thành cô giáo, cũng gọi điện về hỏi."
+    },
+    {
+     "zh": "小柚睡不着，胃也疼。",
+     "vi": "Tiểu Dữu mất ngủ, dạ dày cũng đau."
+    },
+    {
+     "zh": "米可检查以后说：“不是生理上的病，是心里太累。”",
+     "vi": "Mễ Khả khám xong bảo: “Không phải bệnh sinh lý đâu, là trong lòng mệt quá thôi.”"
+    },
+    {
+     "zh": "她放下一瓶盛开的花，又端来一碗面。",
+     "vi": "Cô đặt lên bàn một lọ hoa đang nở rộ, rồi bưng tới một bát mì."
+    },
+    {
+     "zh": "“这么盛情，我哪敢不吃？”小柚笑了。",
+     "vi": "“Thịnh tình thế này, tớ nào dám không ăn?” Tiểu Dữu bật cười."
+    }
+   ],
+   [
+    {
+     "zh": "报社发表了声明：“我们没有收过钱。报道如果有失误，我们一定改正。声誉要靠事实。”",
+     "vi": "Tòa soạn ra tuyên bố: “Chúng tôi chưa từng nhận tiền. Nếu bài viết có sai sót, chúng tôi nhất định sửa. Danh tiếng phải dựa vào sự thật.”"
+    },
+    {
+     "zh": "牛主编也来了：“我年轻时写河水的生态问题，说水里的生物越来越少，也被人骂过。还有人说，女人应该在家生育孩子。”",
+     "vi": "Tổng biên tập Ngưu cũng đến: “Hồi trẻ tôi viết về vấn đề sinh thái của con sông, nói sinh vật dưới nước ngày càng ít đi, cũng bị người ta chửi. Còn có người bảo đàn bà thì nên ở nhà sinh con.”"
+    },
+    {
+     "zh": "她拿出一支生锈的钢笔：“好久不写，手都生疏了。不过，真话不看一天的胜负。”",
+     "vi": "Bà lấy ra một cây bút máy han gỉ: “Lâu không viết, tay cũng ngượng rồi. Nhưng mà lời nói thật không tính thắng thua trong một ngày.”"
+    },
+    {
+     "zh": "“我们桃溪盛产桃子，”阿杰说，“最近又盛产假话！”",
+     "vi": "“Đào Khê mình sản xuất nhiều đào.” A Kiệt nói. “Dạo này lại sản xuất nhiều cả lời bịa đặt!”"
+    },
+    {
+     "zh": "秦朗说，新的网络规定今天刚好生效，说假话害人要负责。",
+     "vi": "Tần Lãng nói quy định mới về mạng vừa khéo có hiệu lực từ hôm nay, nói dối làm hại người khác là phải chịu trách nhiệm."
+    },
+    {
+     "zh": "青松盯着屏幕说：“这张照片是在云口村拍的。那天，有人跟着我们。”",
+     "vi": "Thanh Tùng nhìn chằm chằm vào màn hình nói: “Tấm ảnh này chụp ở làng Vân Khẩu. Hôm đó có người bám theo chúng ta.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 82,
+  "title": "金狮子帽子",
+  "title_vi": "Chiếc mũ sư tử vàng",
+  "paras": [
+   [
+    {
+     "zh": "“桃溪真话”又发了新文章，说三十年前灰羽失踪的事，也是小柚编的。",
+     "vi": "“Sự thật Đào Khê” lại đăng bài mới, nói chuyện Khôi Vũ mất tích ba mươi năm trước cũng là do Tiểu Dữu bịa ra."
+    },
+    {
+     "zh": "秦朗让大家实事求是，把知道的和猜到的分开写。",
+     "vi": "Tần Lãng bảo mọi người phải thực sự cầu thị, viết riêng điều đã biết và điều phỏng đoán."
+    },
+    {
+     "zh": "苏棠终于有机会施展本领了，她修画时，时常要识别看不清的颜色。",
+     "vi": "Tô Đường cuối cùng cũng có dịp trổ tài, vì khi phục chế tranh, cô thường xuyên phải nhận ra những màu đã mờ."
+    },
+    {
+     "zh": "她把那张照片放大：“看，窗户上有个人影，帽子上有一只金狮子。”",
+     "vi": "Cô phóng to tấm ảnh kia: “Nhìn này, trên cửa sổ có bóng người, trên mũ có một con sư tử vàng.”"
+    }
+   ],
+   [
+    {
+     "zh": "“这是金狮时装店的帽子！”阿杰说，“又好又便宜，非常实惠。”",
+     "vi": "“Đây là mũ của cửa hàng thời trang Sư Tử Vàng!” A Kiệt nói. “Vừa tốt vừa rẻ, rất đáng tiền.”"
+    },
+    {
+     "zh": "店主做过石油生意，说话信心十足：“这种帽子我只卖了九顶！”",
+     "vi": "Chủ cửa hàng từng buôn dầu mỏ, nói năng đầy tự tin: “Loại mũ này tôi chỉ bán có chín chiếc!”"
+    },
+    {
+     "zh": "“昨天有个年轻人来问，有没有人拾到他的帽子。他时而看手机，时而看门口，很紧张。”",
+     "vi": "“Hôm qua có một cậu thanh niên đến hỏi có ai nhặt được mũ của cậu ta không. Cậu ta lúc thì nhìn điện thoại, lúc thì ngó ra cửa, căng thẳng lắm.”"
+    },
+    {
+     "zh": "“现在就去抓他？”阿杰问。",
+     "vi": "“Giờ đi bắt cậu ta luôn chứ?” A Kiệt hỏi."
+    },
+    {
+     "zh": "“时机还没到，”秦朗说，“这件事的实质，是谁让他这么做的。”",
+     "vi": "“Chưa đến thời cơ.” Tần Lãng nói. “Thực chất của chuyện này là ai bảo cậu ta làm thế.”"
+    }
+   ],
+   [
+    {
+     "zh": "秦朗有个计划，当天晚上就开始实施。",
+     "vi": "Tần Lãng có một kế hoạch, ngay tối hôm đó đã bắt đầu thực hiện."
+    },
+    {
+     "zh": "青松打电话给国外的朋友，他写时事评论，每天研究各国新闻，查资料很有实力。",
+     "vi": "Thanh Tùng gọi cho người bạn ở nước ngoài, anh này viết bình luận thời sự, ngày nào cũng nghiên cứu tin tức các nước, tra cứu tư liệu rất có thực lực."
+    },
+    {
+     "zh": "因为有时差，那边才早上四点。",
+     "vi": "Vì chênh lệch múi giờ, bên ấy mới bốn giờ sáng."
+    },
+    {
+     "zh": "“找到真相是记者的使命，”朋友说，“不过，能让我先找到眼镜吗？”",
+     "vi": "“Tìm ra sự thật là sứ mệnh của nhà báo.” Người bạn nói. “Nhưng cho tôi tìm ra cái kính trước đã được không?”"
+    }
+   ],
+   [
+    {
+     "zh": "等电话的时候，小柚看着剧院的老照片，想起老人们在那里度过的美好时光。",
+     "vi": "Trong lúc chờ điện thoại, Tiểu Dữu nhìn những tấm ảnh cũ của nhà hát, nghĩ đến quãng thời gian tươi đẹp các cụ đã trải qua ở đó."
+    },
+    {
+     "zh": "半小时后，朋友回信了：文章是从一家咖啡馆发出来的。",
+     "vi": "Nửa tiếng sau, người bạn trả lời: bài viết được gửi đi từ một quán cà phê."
+    },
+    {
+     "zh": "咖啡馆的对面，就是罗总的公司。",
+     "vi": "Đối diện quán cà phê chính là công ty của sếp La."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 83,
+  "title": "第三排第七座",
+  "title_vi": "Hàng ba, ghế số bảy",
+  "paras": [
+   [
+    {
+     "zh": "周末，几百个居民在桃溪剧院门口示威，反对拆楼。",
+     "vi": "Cuối tuần, mấy trăm cư dân biểu tình trước cửa Nhà hát Đào Khê, phản đối việc phá tòa nhà."
+    },
+    {
+     "zh": "牌子上写着：“爷爷在这里看戏，我也在这里看戏，我们世代都爱它！”",
+     "vi": "Trên biển viết: “Ông tôi xem hát ở đây, tôi cũng xem hát ở đây, bao thế hệ chúng tôi đều yêu nó!”"
+    },
+    {
+     "zh": "天热人多，秦朗怕发生事故，早就来了。",
+     "vi": "Trời nóng, người đông, Tần Lãng sợ xảy ra sự cố nên đến từ rất sớm."
+    },
+    {
+     "zh": "羊主任第一次处理这种事务，拿着纸念注意事项：“一，不许推人；二，不许扔鸡蛋！”",
+     "vi": "Chủ nhiệm Dương lần đầu xử lý công việc kiểu này, cầm giấy đọc các điều cần chú ý: “Một, không được xô đẩy; hai, không được ném trứng!”"
+    }
+   ],
+   [
+    {
+     "zh": "一位视力很差、戴着厚眼镜的老象走上来。",
+     "vi": "Một cụ voi thị lực rất kém, đeo cặp kính dày bước lên."
+    },
+    {
+     "zh": "“我不懂什么大势力，我只知道，第三排第七座是我太太的。她五年前逝世了，可我每次来，都觉得她还在。”",
+     "vi": "“Tôi chẳng hiểu thế lực to lớn gì cả, tôi chỉ biết hàng ba, ghế số bảy là của bà nhà tôi. Bà ấy qua đời năm năm trước, nhưng lần nào đến tôi cũng thấy như bà vẫn còn đây.”"
+    },
+    {
+     "zh": "有人说起剧院的感人事迹：那年发大水，演员们打开大门，救了两百多人。",
+     "vi": "Có người kể lại sự tích cảm động của nhà hát: năm ấy lũ lớn, các diễn viên mở toang cửa, cứu hơn hai trăm người."
+    },
+    {
+     "zh": "青松站在高处，视野很宽，整条街都在他的镜头里。",
+     "vi": "Thanh Tùng đứng trên cao, tầm nhìn rất rộng, cả con phố đều nằm trong ống kính của anh."
+    }
+   ],
+   [
+    {
+     "zh": "突然有人喊：“小柚收了钱，别信她！”",
+     "vi": "Bỗng có người hét lên: “Tiểu Dữu nhận tiền đấy, đừng tin cô ta!”"
+    },
+    {
+     "zh": "事态马上紧张起来，几个人试图冲进围栏，再这样下去，势必会打起来。",
+     "vi": "Tình hình lập tức căng thẳng, mấy người định xông vào hàng rào, cứ thế này thì chắc chắn sẽ đánh nhau."
+    },
+    {
+     "zh": "柳奶奶走到最前面，坐了下来：“我给大家做个示范。不同意，也可以坐着说。”",
+     "vi": "Bà Liễu đi lên phía trước nhất rồi ngồi xuống: “Để tôi làm mẫu cho mọi người. Không đồng ý thì cũng có thể ngồi mà nói.”"
+    },
+    {
+     "zh": "一个，两个，三个……大家都坐下了，心里的火气也慢慢释放了出来。",
+     "vi": "Một người, hai người, ba người… mọi người đều ngồi xuống, cơn giận trong lòng cũng dần được trút ra."
+    },
+    {
+     "zh": "阿杰小声说：“这个试验太成功了！奶奶改变了我的世界观，原来坐着也能赢。”",
+     "vi": "A Kiệt nói nhỏ: “Thí nghiệm này thành công quá! Bà đã thay đổi thế giới quan của cháu, hóa ra ngồi cũng thắng được.”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚说：“这场是非，谁对谁错，请大家等证据。这次事件，我会从头到尾写清楚。”",
+     "vi": "Tiểu Dữu nói: “Chuyện thị phi này, ai đúng ai sai, xin mọi người đợi chứng cứ. Sự kiện lần này, cháu sẽ viết rõ từ đầu đến cuối.”"
+    },
+    {
+     "zh": "这时，青松的视线停在人群后面：有个年轻人，正悄悄地往后退。",
+     "vi": "Lúc ấy, ánh mắt Thanh Tùng dừng lại phía sau đám đông: có một cậu thanh niên đang lặng lẽ lùi về sau."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 84,
+  "title": "没写完的信",
+  "title_vi": "Lá thư viết dở",
+  "paras": [
+   [
+    {
+     "zh": "青松向秦朗做了个手势，示意他看剧院门口的那个年轻人。",
+     "vi": "Thanh Tùng ra dấu tay với Tần Lãng, ý bảo anh nhìn cậu thanh niên trước cửa nhà hát."
+    },
+    {
+     "zh": "可是秦朗刚走近，那人就跑了，只掉下一封信。",
+     "vi": "Nhưng Tần Lãng vừa lại gần thì người đó bỏ chạy, chỉ đánh rơi một lá thư."
+    },
+    {
+     "zh": "那是一份书面道歉，用毛笔写的：“小柚主任，对不起，那些文章……”后面没写完。",
+     "vi": "Đó là một lời xin lỗi bằng văn bản, viết bằng bút lông: “Chủ nhiệm Tiểu Dữu, xin lỗi, những bài viết kia…” phía sau chưa viết xong."
+    },
+    {
+     "zh": "“是我疏忽了，忘了守住路口。”秦朗很难过。",
+     "vi": "“Là tôi sơ suất, quên canh đầu ngõ.” Tần Lãng rất buồn."
+    },
+    {
+     "zh": "“首要的事是喝水，”米可说，“这么热还穿制服，真是受罪。”",
+     "vi": "“Việc quan trọng nhất bây giờ là uống nước.” Mễ Khả nói. “Nóng thế này còn mặc đồng phục, khổ thân quá.”"
+    },
+    {
+     "zh": "秦朗的耳朵红了。",
+     "vi": "Tai Tần Lãng đỏ lên."
+    }
+   ],
+   [
+    {
+     "zh": "大家带着信去找顾先生。",
+     "vi": "Mọi người mang lá thư đi tìm ông Cố."
+    },
+    {
+     "zh": "他收藏了很多旧画和书籍，对书法很有研究。",
+     "vi": "Ông sưu tầm rất nhiều tranh cũ và sách vở, lại am hiểu thư pháp."
+    },
+    {
+     "zh": "他的房间永远是二十度，这个温度最适宜保存旧纸；太干了，纸会收缩变小。",
+     "vi": "Phòng ông lúc nào cũng hai mươi độ, nhiệt độ này thích hợp nhất để giữ giấy cũ; khô quá, giấy sẽ co lại."
+    },
+    {
+     "zh": "“最后一笔往上走，这种手法是我教的。”他说。",
+     "vi": "“Nét cuối hất lên, thủ pháp này là tôi dạy.” Ông nói."
+    },
+    {
+     "zh": "三年前，顾先生办过免费的书法班，镇上的老书记还授予他“好老师”的称号。",
+     "vi": "Ba năm trước, ông Cố từng mở lớp thư pháp miễn phí, bí thư cũ của trấn còn trao cho ông danh hiệu “Người thầy tốt”."
+    },
+    {
+     "zh": "“这孩子学得最好，叫小林。他不是坏孩子。”",
+     "vi": "“Đứa này học giỏi nhất, tên là Tiểu Lâm. Nó không phải đứa trẻ hư.”"
+    }
+   ],
+   [
+    {
+     "zh": "回到茶馆，收音机里正在播罗总的声音：“建酒店是为了桃溪的事业，第一年的收益就有三千万！”",
+     "vi": "Về đến quán trà, chiếc radio đang phát giọng sếp La: “Xây khách sạn là vì sự nghiệp của Đào Khê, riêng lợi nhuận năm đầu đã có ba mươi triệu!”"
+    },
+    {
+     "zh": "柳奶奶马上关了它：“关了，心里就舒畅了。”",
+     "vi": "Bà Liễu tắt ngay: “Tắt đi là trong lòng khoan khoái liền.”"
+    },
+    {
+     "zh": "“钱可以再赚，唱戏、做皮影这些手艺没了，就真的没了，”她又说，“总得有人守护它们。”",
+     "vi": "“Tiền còn kiếm lại được, chứ những tay nghề như hát tuồng, làm rối bóng mà mất là mất thật.” Bà nói tiếp. “Phải có người gìn giữ chúng chứ.”"
+    },
+    {
+     "zh": "这时，秦朗查到了小林的地址，也查到了他上班的地方。",
+     "vi": "Đúng lúc ấy, Tần Lãng tra được địa chỉ của Tiểu Lâm, cũng tra được cả nơi cậu làm việc."
+    },
+    {
+     "zh": "“罗总公司，宣传部。”",
+     "vi": "“Công ty sếp La, phòng tuyên truyền.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 85,
+  "title": "两个小林",
+  "title_vi": "Hai Tiểu Lâm",
+  "paras": [
+   [
+    {
+     "zh": "秦朗率领大家去找小林，那个在网上说小柚坏话的年轻人。",
+     "vi": "Tần Lãng dẫn đầu mọi người đi tìm Tiểu Lâm, cậu thanh niên nói xấu Tiểu Dữu trên mạng."
+    },
+    {
+     "zh": "阿杰走在最前面，神气得像一位司令。",
+     "vi": "A Kiệt đi trước nhất, oai như một vị tư lệnh."
+    },
+    {
+     "zh": "那是一栋灰色的水泥楼，小柚数了数，第六个门口竖着一把旧伞，就是这里。",
+     "vi": "Đó là một tòa nhà xi măng xám, Tiểu Dữu đếm đếm, trước cửa thứ sáu có dựng một chiếc ô cũ, chính là chỗ này."
+    },
+    {
+     "zh": "开门的年轻人拿着一束花：“我不是小林，我是他哥哥大林，我们是双胞胎。”",
+     "vi": "Cậu thanh niên ra mở cửa cầm một bó hoa: “Tôi không phải Tiểu Lâm, tôi là anh nó, Đại Lâm, chúng tôi là anh em sinh đôi.”"
+    },
+    {
+     "zh": "他很爽快，马上请大家进屋坐。",
+     "vi": "Anh rất xởi lởi, mời mọi người vào nhà ngồi ngay."
+    }
+   ],
+   [
+    {
+     "zh": "厨房的水龙头坏了，一直在滴水。",
+     "vi": "Vòi nước trong bếp bị hỏng, cứ nhỏ nước mãi."
+    },
+    {
+     "zh": "“我在水利局管水库，却管不好自己家的水。”大林笑着说。",
+     "vi": "“Tôi làm ở cục thủy lợi, quản hồ chứa nước mà không quản nổi nước nhà mình.” Đại Lâm cười nói."
+    },
+    {
+     "zh": "桌上放着医院的账单，数额很大，有十几万。",
+     "vi": "Trên bàn có tờ hóa đơn bệnh viện, số tiền rất lớn, hơn một trăm nghìn tệ."
+    },
+    {
+     "zh": "“爷爷一天天衰老，记忆力也在衰退。弟弟每个月都寄钱回来，数目越来越大，可他不说钱是哪儿来的。”",
+     "vi": "“Ông nội mỗi ngày một già yếu, trí nhớ cũng suy giảm. Tháng nào em tôi cũng gửi tiền về, con số ngày càng lớn, mà nó không chịu nói tiền ở đâu ra.”"
+    },
+    {
+     "zh": "今天是爷爷的生日，他很思念小林，从早上就一直看着门口。",
+     "vi": "Hôm nay là sinh nhật ông, ông rất nhớ Tiểu Lâm, từ sáng cứ nhìn ra cửa mãi."
+    }
+   ],
+   [
+    {
+     "zh": "小柚来的时候很生气，现在却不知道该说什么了。",
+     "vi": "Lúc đến Tiểu Dữu rất giận, giờ lại không biết phải nói gì."
+    },
+    {
+     "zh": "“留下来涮火锅吧！”爷爷说，“我教过这两个孩子，做人要诚实，要给别人树立好榜样。”",
+     "vi": "“Ở lại nhúng lẩu đi!” Ông cụ nói. “Ông đã dạy hai đứa này rồi, làm người phải thành thật, phải nêu gương tốt cho người khác.”"
+    },
+    {
+     "zh": "阿杰去厨房切肉，一把刀耍得像在演戏。",
+     "vi": "A Kiệt vào bếp thái thịt, múa con dao như đang diễn kịch."
+    },
+    {
+     "zh": "秦朗小声说：“从司法的角度看，他得负责。”",
+     "vi": "Tần Lãng nói nhỏ: “Xét về mặt tư pháp, cậu ta phải chịu trách nhiệm.”"
+    },
+    {
+     "zh": "“我知道，”小柚说，“可他也许是被钱束缚住了，走不了。我想先听他说。”",
+     "vi": "“Tôi biết.” Tiểu Dữu nói. “Nhưng có lẽ cậu ấy bị đồng tiền trói buộc, không thoát ra được. Tôi muốn nghe cậu ấy nói trước đã.”"
+    },
+    {
+     "zh": "门忽然开了。",
+     "vi": "Cánh cửa bỗng mở ra."
+    },
+    {
+     "zh": "小林看见一屋子的人，手里的蛋糕掉在了地上。",
+     "vi": "Tiểu Lâm nhìn thấy cả căn phòng đầy người, chiếc bánh kem trên tay rơi xuống đất."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 86,
+  "title": "说话算数",
+  "title_vi": "Nói lời giữ lời",
+  "paras": [
+   [
+    {
+     "zh": "小林戴着细细的眼镜，看起来很斯文，可现在，他的四肢都在发抖。",
+     "vi": "Tiểu Lâm đeo cặp kính gọng mảnh, trông rất nho nhã, nhưng lúc này tay chân cậu đều run lên."
+    },
+    {
+     "zh": "“‘桃溪真话’是我。公司的经理让我写文章，把小柚塑造成一个坏记者。”",
+     "vi": "“‘Sự thật Đào Khê’ là em. Quản lý ở công ty bảo em viết bài, dựng chị Tiểu Dữu thành một nhà báo xấu xa.”"
+    },
+    {
+     "zh": "“我私自跟你们进山拍照，谁也没告诉，后来又把照片交给了公司。”",
+     "vi": "“Em tự ý theo anh chị vào núi chụp ảnh, không nói với ai, sau đó lại đem ảnh nộp cho công ty.”"
+    },
+    {
+     "zh": "“开始只写一句，后来越写越大胆，越来越肆无忌惮。”",
+     "vi": "“Ban đầu chỉ viết một câu, về sau càng viết càng bạo, ngày càng không kiêng nể gì.”"
+    }
+   ],
+   [
+    {
+     "zh": "屋里很安静，只有爷爷饲养的小鱼在水里游来游去。",
+     "vi": "Trong phòng rất yên ắng, chỉ có mấy con cá nhỏ ông nuôi bơi qua bơi lại trong nước."
+    },
+    {
+     "zh": "“爷爷手术那天，医生说有死亡的危险。我等了八个小时，他才苏醒过来。”",
+     "vi": "“Hôm ông phẫu thuật, bác sĩ nói có nguy cơ tử vong. Em đợi tám tiếng ông mới tỉnh lại.”"
+    },
+    {
+     "zh": "“我需要钱。公司像一艘大船，我不敢往下跳。”",
+     "vi": "“Em cần tiền. Công ty giống như một con tàu lớn, em không dám nhảy xuống.”"
+    },
+    {
+     "zh": "“昨晚我在网上搜索你从前的文章，一篇一篇地看，越看越后悔。”",
+     "vi": "“Tối qua em lên mạng tìm những bài cũ của chị, đọc từng bài một, càng đọc càng hối hận.”"
+    },
+    {
+     "zh": "秦朗问：“她可以提出诉讼，跟你在法院见面，你明白吗？”",
+     "vi": "Tần Lãng hỏi: “Cô ấy có thể khởi kiện, gặp cậu ở tòa án, cậu hiểu không?”"
+    },
+    {
+     "zh": "“明白。我会承认，说话算数。”",
+     "vi": "“Em hiểu. Em sẽ nhận, nói lời giữ lời.”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚的思绪很乱，一会儿想到退报纸的读者，一会儿想到那张账单。",
+     "vi": "Tâm tư Tiểu Dữu rối bời, lúc nghĩ đến những độc giả trả báo, lúc nghĩ đến tờ hóa đơn kia."
+    },
+    {
+     "zh": "爷爷说：“俗话说，知错就改，还是好孩子。一个人有没有素质，就看他敢不敢认错。”",
+     "vi": "Ông cụ nói: “Tục ngữ có câu, biết sai mà sửa thì vẫn là đứa trẻ ngoan. Một người có tố chất hay không, cứ xem người đó có dám nhận lỗi không.”"
+    },
+    {
+     "zh": "小柚思索了很久，说：“我不要钱，可也不能说‘算了’，就当什么都没发生。你怎么说的假话，就怎么把真话说出来。”",
+     "vi": "Tiểu Dữu suy nghĩ rất lâu rồi nói: “Tôi không cần tiền, nhưng cũng không thể nói ‘bỏ đi’, coi như chưa có gì xảy ra. Cậu đã nói dối thế nào thì hãy nói ra sự thật như thế.”"
+    },
+    {
+     "zh": "小林哭着点了点头。",
+     "vi": "Tiểu Lâm vừa khóc vừa gật đầu."
+    }
+   ],
+   [
+    {
+     "zh": "阿杰的思维跟别人不一样，他只关心火锅。",
+     "vi": "Tư duy của A Kiệt chẳng giống ai, anh chỉ quan tâm đến nồi lẩu."
+    },
+    {
+     "zh": "“你怎么只吃菜？你相信素食主义？”",
+     "vi": "“Sao cậu chỉ ăn rau thế? Cậu theo chủ nghĩa ăn chay à?”"
+    },
+    {
+     "zh": "小林耸了耸肩：“我是不好意思夹肉。”",
+     "vi": "Tiểu Lâm nhún vai: “Em ngại không dám gắp thịt ạ.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 87,
+  "title": "隧道那边",
+  "title_vi": "Bên kia đường hầm",
+  "paras": [
+   [
+    {
+     "zh": "小林在网上坦白了一切：“小柚没有收钱，那些话都是我编的。”",
+     "vi": "Tiểu Lâm thành thật khai hết trên mạng: “Chị Tiểu Dữu không nhận tiền, những lời đó đều do tôi bịa ra.”"
+    },
+    {
+     "zh": "消息一出，随即就有三千人留言，一分钟也没等。",
+     "vi": "Tin vừa đăng, ngay lập tức có ba nghìn người bình luận, chẳng đợi lấy một phút."
+    },
+    {
+     "zh": "菜市场几个摊儿的老板见到小柚，都不好意思地随手送她一把青菜。",
+     "vi": "Mấy ông bà chủ quầy hàng ngoài chợ gặp Tiểu Dữu đều ngượng ngùng, tiện tay dúi cho cô một mớ rau."
+    },
+    {
+     "zh": "那天晚上，她终于睡了一个踏实觉。",
+     "vi": "Tối hôm đó, cuối cùng cô cũng ngủ được một giấc yên lòng."
+    },
+    {
+     "zh": "罗总却说，那是员工自己做的事，还要向小林索赔十万。",
+     "vi": "Thế nhưng sếp La lại nói đó là việc nhân viên tự làm, còn đòi Tiểu Lâm bồi thường một trăm nghìn tệ."
+    },
+    {
+     "zh": "“连道歉的人他都想赚一笔，太贪婪了！”阿杰说。",
+     "vi": "“Đến người xin lỗi mà ông ta cũng muốn kiếm chác, tham lam quá!” A Kiệt nói."
+    }
+   ],
+   [
+    {
+     "zh": "离拆剧院只剩三个星期，小柚和青松又进山去找影子婆婆，这次小林也来帮忙。",
+     "vi": "Còn ba tuần nữa là phá nhà hát, Tiểu Dữu và Thanh Tùng lại vào núi tìm bà lão Bóng, lần này có cả Tiểu Lâm đi giúp."
+    },
+    {
+     "zh": "台风刚过，有一段路塌了。",
+     "vi": "Bão vừa qua, một đoạn đường bị sập."
+    },
+    {
+     "zh": "交通完全瘫痪，车都不能走，他们只好走进一条旧隧道。",
+     "vi": "Giao thông tê liệt hoàn toàn, xe cộ không đi được, họ đành đi bộ vào một đường hầm cũ."
+    },
+    {
+     "zh": "山洞里又黑又长，青松打开随身带的小灯。",
+     "vi": "Trong lòng núi vừa tối vừa dài, Thanh Tùng bật chiếc đèn nhỏ luôn mang theo người."
+    },
+    {
+     "zh": "“像在太空里走路，一颗星星也没有。”小林说。",
+     "vi": "“Cứ như đi trong vũ trụ mà không có lấy một ngôi sao.” Tiểu Lâm nói."
+    },
+    {
+     "zh": "墙上有工人写的字，经过几十年的岁月，还能看清：“这是大家的钱，谁也不许贪污！”",
+     "vi": "Trên vách có dòng chữ công nhân viết, qua mấy chục năm tháng vẫn còn đọc được: “Đây là tiền của mọi người, không ai được tham ô!”"
+    }
+   ],
+   [
+    {
+     "zh": "隧道那边，影子婆婆的戏台被风损坏了，毛毛正坐在地上哭。",
+     "vi": "Bên kia đường hầm, sân khấu của bà lão Bóng đã bị gió làm hư hỏng, Mao Mao đang ngồi khóc dưới đất."
+    },
+    {
+     "zh": "“我老了，索性不演了。”老人说。",
+     "vi": "“Tôi già rồi, thôi thì dứt khoát nghỉ diễn luôn.” Bà cụ nói."
+    },
+    {
+     "zh": "“山里人都说您是皮影戏的泰斗，没人比您更好。这么大的事，不能随意决定！”小柚说。",
+     "vi": "“Người trong núi đều bảo bà là bậc thầy hàng đầu của rối bóng, không ai giỏi hơn bà. Chuyện lớn thế này không thể tùy tiện quyết định được!” Tiểu Dữu nói."
+    },
+    {
+     "zh": "他们找来有弹性的竹子，怎么弯也不断，一直修到天黑。",
+     "vi": "Họ tìm về những cây tre dẻo dai, uốn thế nào cũng không gãy, sửa mãi đến tối mịt."
+    },
+    {
+     "zh": "老人看了很久，忽然问：“剧院……真的要拆了吗？”",
+     "vi": "Bà cụ nhìn rất lâu rồi bỗng hỏi: “Nhà hát… sắp bị phá thật rồi sao?”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 88,
+  "title": "空着的十分钟",
+  "title_vi": "Mười phút bỏ trống",
+  "paras": [
+   [
+    {
+     "zh": "戏台修好了，影子婆婆却还是坐在门口叹气，不提桃溪，也不提剧院。",
+     "vi": "Sân khấu đã sửa xong, nhưng bà lão Bóng vẫn ngồi trước cửa thở dài, không nhắc đến Đào Khê, cũng chẳng nhắc đến nhà hát."
+    },
+    {
+     "zh": "小柚提议：“婆婆，这次您当观众，我们和孩子们演给您看。”",
+     "vi": "Tiểu Dữu đề nghị: “Bà ơi, lần này bà làm khán giả, cháu và bọn trẻ sẽ diễn cho bà xem.”"
+    },
+    {
+     "zh": "“什么题材？爱情的还是打仗的？”毛毛问。",
+     "vi": "“Đề tài gì ạ? Tình yêu hay đánh trận?” Mao Mao hỏi."
+    },
+    {
+     "zh": "“一座剧院停电的十分钟。”",
+     "vi": "“Mười phút mất điện của một nhà hát.”"
+    },
+    {
+     "zh": "老人手里的陶瓷杯子差点儿掉在地上。",
+     "vi": "Chiếc cốc sứ trên tay bà cụ suýt rơi xuống đất."
+    }
+   ],
+   [
+    {
+     "zh": "孩子们都想参加，小柚一个也没淘汰，按照每个人的特长安排工作。",
+     "vi": "Bọn trẻ đứa nào cũng muốn tham gia, Tiểu Dữu không loại em nào, sắp xếp công việc theo sở trường từng đứa."
+    },
+    {
+     "zh": "淘气的小猴管灯；小鸭滔滔不绝，谁也插不上话，就负责讲故事。",
+     "vi": "Khỉ con nghịch ngợm phụ trách đèn; vịt con nói liên hồi, chẳng ai chen được vào lời nào, thì lo phần kể chuyện."
+    },
+    {
+     "zh": "毛毛被提拔为导演，马上跟小林讨价还价：“你演坏人，一天一串糖葫芦。”",
+     "vi": "Mao Mao được cất nhắc lên làm đạo diễn, lập tức mặc cả với Tiểu Lâm: “Anh đóng vai xấu, mỗi ngày một xiên kẹo hồ lô.”"
+    },
+    {
+     "zh": "“两串！”",
+     "vi": "“Hai xiên!”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚把一大堆资料提炼成一页纸，跟大家探讨：灯灭了以后，到底发生了什么？",
+     "vi": "Tiểu Dữu chắt lọc cả đống tư liệu thành một trang giấy, cùng mọi người bàn luận: sau khi đèn tắt, rốt cuộc đã xảy ra chuyện gì?"
+    },
+    {
+     "zh": "孩子们探索了各种可能，有一个还说，是月亮饿了。",
+     "vi": "Bọn trẻ khám phá đủ mọi khả năng, có đứa còn bảo là do mặt trăng đói bụng."
+    },
+    {
+     "zh": "“我们不知道，所以这里要空着。”小柚说。",
+     "vi": "“Chúng ta không biết, nên chỗ này phải để trống.” Tiểu Dữu nói."
+    }
+   ],
+   [
+    {
+     "zh": "晚上，秦朗和米可来探望大家。",
+     "vi": "Buổi tối, Tần Lãng và Mễ Khả đến thăm mọi người."
+    },
+    {
+     "zh": "秦朗从包里掏出一台小机器，认真地探测戏台下面有没有钉子，怕孩子受伤。",
+     "vi": "Tần Lãng móc trong túi ra một chiếc máy nhỏ, nghiêm túc dò xem dưới sân khấu có đinh không, sợ bọn trẻ bị thương."
+    },
+    {
+     "zh": "皮影戏很有特色，每个人物都有特定的鼓声，小猴总是记错关灯的时间。",
+     "vi": "Rối bóng có nét đặc sắc riêng, mỗi nhân vật đều có tiếng trống nhất định, khỉ con cứ nhớ nhầm lúc tắt đèn."
+    },
+    {
+     "zh": "忽然，黑暗里有人轻声提示：“鼓响三下，再关。”",
+     "vi": "Bỗng trong bóng tối có người khẽ nhắc: “Trống đánh ba tiếng rồi hãy tắt.”"
+    },
+    {
+     "zh": "大家回过头，影子婆婆站在那里，眼睛很亮：“那天晚上，就是这样。”",
+     "vi": "Mọi người ngoảnh lại, bà lão Bóng đứng đó, đôi mắt sáng ngời: “Đêm hôm ấy chính là như vậy.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 6,
+  "unit": 89,
+  "title": "你们找错了月亮",
+  "title_vi": "Các cháu tìm nhầm mặt trăng rồi",
+  "paras": [
+   [
+    {
+     "zh": "演出那天，全村人都来了，等着看小柚和孩子们演的皮影戏。",
+     "vi": "Hôm diễn, cả làng đều đến, chờ xem vở rối bóng của Tiểu Dữu và bọn trẻ."
+    },
+    {
+     "zh": "阿杰用天然气煮了一锅汤，调料放得正好，孩子们连碗都舔干净了。",
+     "vi": "A Kiệt dùng bếp khí thiên nhiên nấu một nồi canh, gia vị nêm vừa khéo, bọn trẻ liếm sạch cả bát."
+    },
+    {
+     "zh": "苏棠很挑剔，先调节了灯光，说太亮；又把红布和蓝布的颜色调和了一下，才肯坐下。",
+     "vi": "Tô Đường rất kỹ tính, trước tiên chỉnh lại ánh đèn vì chê sáng quá, rồi điều hòa màu của tấm vải đỏ với vải xanh, xong mới chịu ngồi xuống."
+    },
+    {
+     "zh": "“工作累了，看戏是最好的调剂。”米可说。",
+     "vi": "“Làm việc mệt rồi, xem kịch là cách thay đổi không khí tốt nhất.” Mễ Khả nói."
+    },
+    {
+     "zh": "小猴和小鸭都想先上台，毛毛来调解，让他们签了“和平条约”，条款只有一条：不许吵架。",
+     "vi": "Khỉ con và vịt con đứa nào cũng muốn lên trước, Mao Mao đứng ra hòa giải, bắt hai đứa ký “hiệp ước hòa bình”, điều khoản chỉ có một: không được cãi nhau."
+    }
+   ],
+   [
+    {
+     "zh": "鼓响三下，灯灭了。",
+     "vi": "Trống đánh ba tiếng, đèn tắt."
+    },
+    {
+     "zh": "毛毛讲得很有条理，先说谁，再说谁，一点儿也不乱。",
+     "vi": "Mao Mao kể rất mạch lạc, ai trước ai sau, không rối chút nào."
+    },
+    {
+     "zh": "“灯又亮了，大家都说什么也没丢。可是，有一个人不见了，没有人去找她。”",
+     "vi": "“Đèn lại sáng, ai cũng bảo chẳng mất gì cả. Thế nhưng có một người biến mất, và không ai đi tìm người ấy.”"
+    },
+    {
+     "zh": "“我们想对她说：对不起，我们来晚了。”",
+     "vi": "“Chúng cháu muốn nói với người ấy: xin lỗi, chúng cháu đến muộn rồi.”"
+    }
+   ],
+   [
+    {
+     "zh": "影子婆婆哭了。",
+     "vi": "Bà lão Bóng bật khóc."
+    },
+    {
+     "zh": "“你们都是天才，灯光、鼓声和影子成了一个体系，配合得真好。”她说，“毛毛，你天生就该演戏。”",
+     "vi": "“Các cháu đều là thiên tài, ánh đèn, tiếng trống và bóng hình thành một hệ thống, phối hợp hay lắm.” Bà nói. “Mao Mao, cháu sinh ra là để diễn kịch.”"
+    },
+    {
+     "zh": "“这里像天堂，孩子们也给了我天伦之乐，像亲孙子一样。”",
+     "vi": "“Nơi này như thiên đường, bọn trẻ cũng cho tôi niềm vui gia đình, như cháu ruột vậy.”"
+    },
+    {
+     "zh": "“可是，我当年走得不体面，像小偷一样。”",
+     "vi": "“Nhưng năm ấy tôi ra đi chẳng thể diện gì, cứ như kẻ trộm.”"
+    },
+    {
+     "zh": "“我们体谅您的难处，不会逼您。”小柚说。",
+     "vi": "“Chúng cháu thông cảm với nỗi khó của bà, sẽ không ép bà đâu.” Tiểu Dữu nói."
+    },
+    {
+     "zh": "“信是我写的，”老人擦干眼泪，“我灰羽，跟你们回桃溪！”",
+     "vi": "“Thư là do tôi viết.” Bà cụ lau khô nước mắt. “Khôi Vũ tôi sẽ cùng các cháu về Đào Khê!”"
+    },
+    {
+     "zh": "毛毛像田径运动员一样冲过去，抱住了她。",
+     "vi": "Mao Mao lao tới như vận động viên điền kinh, ôm chầm lấy bà."
+    }
+   ],
+   [
+    {
+     "zh": "“我们去过月亮山，连天文书都看了，什么也没找到。”秦朗说。",
+     "vi": "“Chúng cháu đã đến núi Mặt Trăng, đọc cả sách thiên văn mà chẳng tìm được gì.” Tần Lãng nói."
+    },
+    {
+     "zh": "老人愣了一下，笑了：“你们找错了月亮。”",
+     "vi": "Bà cụ ngẩn ra một lát rồi cười: “Các cháu tìm nhầm mặt trăng rồi.”"
+    }
+   ]
+  ]
+ }
+]

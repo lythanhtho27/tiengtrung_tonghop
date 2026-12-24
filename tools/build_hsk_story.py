@@ -20,7 +20,9 @@ from check import main as check_main  # noqa: E402  (kiểm tra đủ từ, đ�
 
 # Tên riêng trong truyện: đọc đúng (tránh đa âm) và không tách khi sinh pinyin
 NAMES = {"小柚": "Xiǎo Yòu", "青松": "Qīngsōng", "阿杰": "Ā Jié", "牛主编": "Niú zhǔbiān", "米可": "Mǐ Kě",
-         "柳奶奶": "Liǔ nǎinai", "桃溪": "Táoxī", "鹿远山": "Lù Yuǎnshān", "远山": "Yuǎnshān"}
+         "柳奶奶": "Liǔ nǎinai", "桃溪": "Táoxī", "鹿远山": "Lù Yuǎnshān", "远山": "Yuǎnshān",
+         "秦朗": "Qín Lǎng", "苏棠": "Sū Táng", "顾先生": "Gù xiānsheng", "灰羽": "Huī Yǔ", "罗总": "Luó zǒng",
+         "安安": "Ān'ān", "大山": "Dàshān", "白老师": "Bái lǎoshī", "小雨": "Xiǎo Yǔ"}
 
 
 def pinyin_of(zh, jieba, lazy_pinyin, Style):

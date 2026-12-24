@@ -1,0 +1,746 @@
+[
+ {
+  "lv": 2,
+  "unit": 0,
+  "title": "小柚来了",
+  "title_vi": "Tiểu Dữu đến rồi",
+  "paras": [
+   [
+    {
+     "zh": "小柚来和安安一起住。",
+     "vi": "Tiểu Dữu đến ở cùng An An."
+    },
+    {
+     "zh": "“请帮助我吧，东西太多了！”",
+     "vi": "“Giúp mình với nhé, nhiều đồ quá!”"
+    },
+    {
+     "zh": "她有两件白衣服，一百张报纸。",
+     "vi": "Cô có hai chiếc áo trắng và một trăm tờ báo."
+    },
+    {
+     "zh": "“你的报纸比衣服多！”安安笑了。",
+     "vi": "“Báo của cậu còn nhiều hơn quần áo!” An An cười."
+    },
+    {
+     "zh": "“这张报纸很长，我能看一天。”",
+     "vi": "“Tờ báo này dài lắm, mình đọc được cả ngày.”"
+    }
+   ],
+   [
+    {
+     "zh": "晚上，安安想睡觉，但是有人唱歌。",
+     "vi": "Buổi tối, An An muốn ngủ, nhưng có người hát."
+    },
+    {
+     "zh": "“小柚，别唱了！”",
+     "vi": "“Tiểu Dữu, đừng hát nữa!”"
+    },
+    {
+     "zh": "“我没唱歌，我在看报纸。”",
+     "vi": "“Mình có hát đâu, mình đang đọc báo mà.”"
+    },
+    {
+     "zh": "她们走出房间，看见了大山。",
+     "vi": "Hai cô đi ra khỏi phòng, nhìn thấy Đại Sơn."
+    },
+    {
+     "zh": "“我……我在欢迎小柚。”",
+     "vi": "“Mình… mình đang chào mừng Tiểu Dữu.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 1,
+  "title": "坐船",
+  "title_vi": "Đi thuyền",
+  "paras": [
+   [
+    {
+     "zh": "星期六，大家一起去坐船。",
+     "vi": "Thứ bảy, mọi người cùng đi thuyền."
+    },
+    {
+     "zh": "安安第一次坐船，非常高兴。",
+     "vi": "An An lần đầu đi thuyền, vui vô cùng."
+    },
+    {
+     "zh": "大山从学校跑来，他穿错衣服了。",
+     "vi": "Đại Sơn từ trường chạy đến, anh mặc nhầm quần áo."
+    },
+    {
+     "zh": "“今天不打篮球！”小柚说。",
+     "vi": "“Hôm nay có chơi bóng rổ đâu!” Tiểu Dữu nói."
+    },
+    {
+     "zh": "“啊？今天不是星期天吗？”",
+     "vi": "“Hả? Hôm nay không phải chủ nhật à?”"
+    }
+   ],
+   [
+    {
+     "zh": "船很小，但是大山很大。",
+     "vi": "Thuyền thì nhỏ, nhưng Đại Sơn thì to."
+    },
+    {
+     "zh": "他到了船上，水就进来了！",
+     "vi": "Anh vừa lên thuyền là nước tràn vào!"
+    },
+    {
+     "zh": "“大山，你得下去！”",
+     "vi": "“Đại Sơn, cậu phải xuống thôi!”"
+    },
+    {
+     "zh": "“我不会游泳！”",
+     "vi": "“Mình không biết bơi!”"
+    },
+    {
+     "zh": "安安笑着说：“大家都下去，打篮球吧！”",
+     "vi": "An An cười nói: “Mọi người xuống hết đi, mình chơi bóng rổ thôi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 2,
+  "title": "小弟弟",
+  "title_vi": "Cậu em trai nhỏ",
+  "paras": [
+   [
+    {
+     "zh": "小柚的弟弟今天来北京。",
+     "vi": "Hôm nay em trai của Tiểu Dữu đến Bắc Kinh."
+    },
+    {
+     "zh": "小柚有课，让安安去饭馆等他。",
+     "vi": "Tiểu Dữu có giờ học, nhờ An An đến quán ăn đợi cậu."
+    },
+    {
+     "zh": "安安第一个到，她问服务员：",
+     "vi": "An An là người đến đầu tiên, cô hỏi nhân viên phục vụ:"
+    },
+    {
+     "zh": "“你看见一个小弟弟了吗？”",
+     "vi": "“Anh có thấy một cậu em nhỏ không ạ?”"
+    },
+    {
+     "zh": "“没有，房间里有一个很高的人。”",
+     "vi": "“Không, trong phòng có một người rất cao.”"
+    }
+   ],
+   [
+    {
+     "zh": "那个人说：“你好，我在等姐姐的朋友。”",
+     "vi": "Người đó nói: “Chào chị, em đang đợi bạn của chị gái em.”"
+    },
+    {
+     "zh": "安安懂了：“你是小柚的弟弟！”",
+     "vi": "An An hiểu ra: “Em là em trai của Tiểu Dữu!”"
+    },
+    {
+     "zh": "“对！我每天喝牛奶，所以非常高。”",
+     "vi": "“Đúng ạ! Ngày nào em cũng uống sữa nên cao lắm.”"
+    },
+    {
+     "zh": "安安告诉服务员：“我要十杯牛奶！”",
+     "vi": "An An bảo nhân viên phục vụ: “Cho tôi mười cốc sữa!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 3,
+  "title": "两公斤苹果",
+  "title_vi": "Hai cân táo",
+  "paras": [
+   [
+    {
+     "zh": "大山的哥哥在水果公司上班。",
+     "vi": "Anh trai của Đại Sơn làm ở công ty trái cây."
+    },
+    {
+     "zh": "他给了大山两公斤苹果。",
+     "vi": "Anh ấy cho Đại Sơn hai cân táo."
+    },
+    {
+     "zh": "“这些苹果很贵，非常好吃！”",
+     "vi": "“Táo này đắt lắm, cực kỳ ngon!”"
+    },
+    {
+     "zh": "大山和安安坐公共汽车回家。",
+     "vi": "Đại Sơn và An An đi xe buýt về nhà."
+    }
+   ],
+   [
+    {
+     "zh": "车上有七个孩子，都看着苹果。",
+     "vi": "Trên xe có bảy đứa trẻ, đứa nào cũng nhìn chỗ táo."
+    },
+    {
+     "zh": "“哥哥，能给我一个吗？”",
+     "vi": "“Anh ơi, cho em một quả được không?”"
+    },
+    {
+     "zh": "大山给了他一个，孩子们都来了。",
+     "vi": "Đại Sơn cho cậu bé một quả, thế là bọn trẻ kéo đến hết."
+    },
+    {
+     "zh": "过了十分钟，还有一个苹果。",
+     "vi": "Mười phút trôi qua, còn lại một quả táo."
+    },
+    {
+     "zh": "大山想吃，但是他看了看安安。",
+     "vi": "Đại Sơn muốn ăn, nhưng anh nhìn sang An An."
+    },
+    {
+     "zh": "“这个是你的。”他说。",
+     "vi": "“Quả này là của bạn.” Anh nói."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 4,
+  "title": "欢迎姐姐",
+  "title_vi": "Đón chị gái",
+  "paras": [
+   [
+    {
+     "zh": "三号，安安和小柚去机场等姐姐。",
+     "vi": "Ngày mùng 3, An An và Tiểu Dữu ra sân bay đợi chị gái."
+    },
+    {
+     "zh": "“我姐姐爱穿红衣服。”安安说。",
+     "vi": "“Chị mình thích mặc đồ đỏ.” An An nói."
+    },
+    {
+     "zh": "小柚看见一件红衣服，跑过去：",
+     "vi": "Tiểu Dữu nhìn thấy một chiếc áo đỏ, chạy tới:"
+    },
+    {
+     "zh": "“欢迎您，姐姐！”",
+     "vi": "“Chào mừng chị ạ!”"
+    },
+    {
+     "zh": "那个人没回答。他是一个男人！",
+     "vi": "Người đó không trả lời. Đó là một người đàn ông!"
+    }
+   ],
+   [
+    {
+     "zh": "姐姐在后面笑，她今天穿黑衣服。",
+     "vi": "Chị gái đứng phía sau cười, hôm nay chị mặc đồ đen."
+    },
+    {
+     "zh": "下午，姐姐去教室看大家。",
+     "vi": "Buổi chiều, chị đến lớp thăm mọi người."
+    },
+    {
+     "zh": "她准备了三十个鸡蛋。",
+     "vi": "Chị đã chuẩn bị ba mươi quả trứng gà."
+    },
+    {
+     "zh": "“大山，欢迎你来我家吃饭！”",
+     "vi": "“Đại Sơn, hoan nghênh em đến nhà chị ăn cơm!”"
+    },
+    {
+     "zh": "大山红了，比红衣服还红。",
+     "vi": "Đại Sơn đỏ mặt, còn đỏ hơn cả chiếc áo đỏ."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 5,
+  "title": "六杯咖啡",
+  "title_vi": "Sáu cốc cà phê",
+  "paras": [
+   [
+    {
+     "zh": "明天考试，但是安安想睡觉。",
+     "vi": "Mai thi rồi, mà An An lại buồn ngủ."
+    },
+    {
+     "zh": "小柚说：“我给你介绍一个好东西，咖啡！”",
+     "vi": "Tiểu Dữu nói: “Mình giới thiệu cho cậu một thứ hay lắm, cà phê!”"
+    },
+    {
+     "zh": "咖啡店离家很近，她们走进去。",
+     "vi": "Quán cà phê gần nhà, hai cô đi vào."
+    },
+    {
+     "zh": "“喝一杯，就可以不睡觉。”",
+     "vi": "“Uống một cốc là có thể không cần ngủ.”"
+    },
+    {
+     "zh": "安安喝了六杯。",
+     "vi": "An An uống sáu cốc."
+    }
+   ],
+   [
+    {
+     "zh": "早上九点，考试开始了。",
+     "vi": "Chín giờ sáng, giờ thi bắt đầu."
+    },
+    {
+     "zh": "安安觉得很累，她看着题……",
+     "vi": "An An cảm thấy rất mệt, cô nhìn đề bài…"
+    },
+    {
+     "zh": "“安安，时间到了！”白老师说。",
+     "vi": "“An An, hết giờ rồi!” Cô Bạch nói."
+    },
+    {
+     "zh": "安安可能睡了一个小时！",
+     "vi": "Có lẽ An An đã ngủ một tiếng đồng hồ!"
+    },
+    {
+     "zh": "她就写了两个字：“咖啡”。",
+     "vi": "Cô chỉ viết được hai chữ: “cà phê”."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 6,
+  "title": "快乐的大山",
+  "title_vi": "Đại Sơn vui vẻ",
+  "paras": [
+   [
+    {
+     "zh": "今天没有课，大家去旅游。",
+     "vi": "Hôm nay không có tiết học, mọi người đi du lịch."
+    },
+    {
+     "zh": "那里离学校很远，得走很长的路。",
+     "vi": "Chỗ đó cách trường rất xa, phải đi một quãng đường dài."
+    },
+    {
+     "zh": "安安走得快，大山走得慢。",
+     "vi": "An An đi nhanh, Đại Sơn đi chậm."
+    },
+    {
+     "zh": "“我太累了！”大山说。",
+     "vi": "“Mình mệt quá!” Đại Sơn nói."
+    }
+   ],
+   [
+    {
+     "zh": "过了两个小时，大山不见了！",
+     "vi": "Hai tiếng trôi qua, Đại Sơn biến mất!"
+    },
+    {
+     "zh": "安安和小柚向后跑，去找他。",
+     "vi": "An An và Tiểu Dữu chạy ngược lại tìm anh."
+    },
+    {
+     "zh": "路旁边，有人在卖西瓜。",
+     "vi": "Bên đường có người đang bán dưa hấu."
+    },
+    {
+     "zh": "“西瓜！好吃的西瓜！”",
+     "vi": "“Dưa hấu đây! Dưa hấu ngon đây!”"
+    },
+    {
+     "zh": "卖西瓜的人就是大山！",
+     "vi": "Người bán dưa hấu chính là Đại Sơn!"
+    },
+    {
+     "zh": "“卖一个，吃一个，太快乐了！”",
+     "vi": "“Bán một quả, ăn một quả, vui quá đi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 7,
+  "title": "谁喝了牛奶？",
+  "title_vi": "Ai đã uống sữa?",
+  "paras": [
+   [
+    {
+     "zh": "每天早上，门旁边都有牛奶。",
+     "vi": "Sáng nào bên cạnh cửa cũng có sữa."
+    },
+    {
+     "zh": "但是今天，杯子里没有牛奶了！",
+     "vi": "Nhưng hôm nay, trong cốc không còn sữa nữa!"
+    },
+    {
+     "zh": "“我很忙，但是我要找到那个人！”小柚说。",
+     "vi": "“Mình bận lắm, nhưng mình phải tìm ra người đó!” Tiểu Dữu nói."
+    },
+    {
+     "zh": "一个男人和一个女人在外面跑步。",
+     "vi": "Một người đàn ông và một người phụ nữ đang chạy bộ bên ngoài."
+    }
+   ],
+   [
+    {
+     "zh": "“您好，您看见谁喝牛奶了吗？”",
+     "vi": "“Chào cô chú, cô chú có thấy ai uống sữa không ạ?”"
+    },
+    {
+     "zh": "女人说：“有一个小妹妹来过。”",
+     "vi": "Người phụ nữ nói: “Có một cô em gái nhỏ đã đến đây.”"
+    },
+    {
+     "zh": "小雨在门后面，衣服上都是牛奶！",
+     "vi": "Tiểu Vũ ở sau cánh cửa, trên áo toàn là sữa!"
+    },
+    {
+     "zh": "“小雨，你为什么喝我们的牛奶？”",
+     "vi": "“Tiểu Vũ, sao em uống sữa của bọn chị?”"
+    },
+    {
+     "zh": "“我想比大山高！”",
+     "vi": "“Em muốn cao hơn anh Đại Sơn!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 8,
+  "title": "便宜的票",
+  "title_vi": "Vé rẻ",
+  "paras": [
+   [
+    {
+     "zh": "狗先生每天五点起床，去学校上班。",
+     "vi": "Ngày nào bác Chó cũng dậy lúc năm giờ, đến trường làm việc."
+    },
+    {
+     "zh": "去年他身体不好，现在好了。",
+     "vi": "Năm ngoái sức khỏe bác không tốt, giờ khỏe rồi."
+    },
+    {
+     "zh": "今天是晴天，他想和妻子去看电影。",
+     "vi": "Hôm nay trời nắng đẹp, bác muốn cùng vợ đi xem phim."
+    },
+    {
+     "zh": "“妻子让我买好票，一千块！”",
+     "vi": "“Vợ bác bảo bác mua vé xịn, một nghìn đồng!”"
+    }
+   ],
+   [
+    {
+     "zh": "“太贵了！我帮您找便宜的。”安安说。",
+     "vi": "“Đắt quá! Để cháu tìm vé rẻ giúp bác.” An An nói."
+    },
+    {
+     "zh": "她买了两张票，二十块。",
+     "vi": "Cô mua hai tấm vé, hai mươi đồng."
+    },
+    {
+     "zh": "小柚看了看票：“早上六点的电影？”",
+     "vi": "Tiểu Dữu nhìn tấm vé: “Phim chiếu lúc sáu giờ sáng á?”"
+    },
+    {
+     "zh": "“对不起，我没看时间！”",
+     "vi": "“Cháu xin lỗi, cháu không xem giờ!”"
+    },
+    {
+     "zh": "狗先生笑了：“没关系，我们五点就起床了！”",
+     "vi": "Bác Chó cười: “Không sao, năm giờ là hai bác dậy rồi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 9,
+  "title": "手表在哪里？",
+  "title_vi": "Đồng hồ ở đâu?",
+  "paras": [
+   [
+    {
+     "zh": "今天是大山的生日，安安送他一个手表。",
+     "vi": "Hôm nay là sinh nhật Đại Sơn, An An tặng anh một chiếc đồng hồ."
+    },
+    {
+     "zh": "“它真漂亮！”大山非常高兴。",
+     "vi": "“Nó đẹp thật!” Đại Sơn vui vô cùng."
+    },
+    {
+     "zh": "下午他去踢足球，回来就不说话了。",
+     "vi": "Buổi chiều anh đi đá bóng, về thì chẳng nói gì nữa."
+    },
+    {
+     "zh": "“你生病了吗？”小柚问。",
+     "vi": "“Cậu ốm à?” Tiểu Dữu hỏi."
+    },
+    {
+     "zh": "“手表没有了！这件事情，别告诉安安。”",
+     "vi": "“Mất đồng hồ rồi! Chuyện này đừng nói với An An nhé.”"
+    }
+   ],
+   [
+    {
+     "zh": "小柚看手机，时间是五点。",
+     "vi": "Tiểu Dữu xem điện thoại, giờ là năm giờ."
+    },
+    {
+     "zh": "大山的衣服里有东西在唱歌！",
+     "vi": "Trong áo của Đại Sơn có thứ gì đó đang hát!"
+    },
+    {
+     "zh": "手表就在他手上！",
+     "vi": "Đồng hồ ở ngay trên tay anh!"
+    },
+    {
+     "zh": "他的衣服太长，所以没看见。",
+     "vi": "Áo của anh dài quá nên anh không nhìn thấy."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 10,
+  "title": "西瓜题",
+  "title_vi": "Bài toán dưa hấu",
+  "paras": [
+   [
+    {
+     "zh": "晚上，安安做完题，准备出去玩。",
+     "vi": "Buổi tối, An An làm xong bài, chuẩn bị đi chơi."
+    },
+    {
+     "zh": "小雨来了：“我想问一个问题。”",
+     "vi": "Tiểu Vũ đến: “Em muốn hỏi một câu.”"
+    },
+    {
+     "zh": "“大山有十个西瓜，吃了九个。他还有什么？”",
+     "vi": "“Anh Đại Sơn có mười quả dưa hấu, ăn mất chín quả. Anh ấy còn gì?”"
+    },
+    {
+     "zh": "“这个题太好做了，还有一个西瓜！”",
+     "vi": "“Bài này dễ quá, còn một quả dưa hấu!”"
+    }
+   ],
+   [
+    {
+     "zh": "“错了！”小雨说。",
+     "vi": "“Sai rồi!” Tiểu Vũ nói."
+    },
+    {
+     "zh": "“为什么错了？”",
+     "vi": "“Sao lại sai?”"
+    },
+    {
+     "zh": "“吃了九个，他还有病！”",
+     "vi": "“Ăn chín quả thì anh ấy còn có bệnh nữa!”"
+    },
+    {
+     "zh": "她们向门外看，大山在那里跳舞。",
+     "vi": "Hai chị em nhìn ra ngoài cửa, Đại Sơn đang nhảy múa ở đó."
+    },
+    {
+     "zh": "“我没病！西瓜吃多了，得运动！”",
+     "vi": "“Anh không bệnh! Ăn nhiều dưa hấu quá, phải vận động!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 11,
+  "title": "下雪了",
+  "title_vi": "Tuyết rơi rồi",
+  "paras": [
+   [
+    {
+     "zh": "下雪了！安安第一次看见雪。",
+     "vi": "Tuyết rơi rồi! An An lần đầu nhìn thấy tuyết."
+    },
+    {
+     "zh": "她穿着新的红衣服，向外面跑。",
+     "vi": "Cô mặc chiếc áo đỏ mới, chạy ra ngoài."
+    },
+    {
+     "zh": "大山做了一个大雪人。",
+     "vi": "Đại Sơn làm một người tuyết to."
+    },
+    {
+     "zh": "“它姓什么？”安安问。",
+     "vi": "“Nó họ gì?” An An hỏi."
+    },
+    {
+     "zh": "“它姓白！”大家都笑了。",
+     "vi": "“Nó họ Bạch!” Mọi người đều cười."
+    }
+   ],
+   [
+    {
+     "zh": "玩了两个小时，安安回家洗衣服。",
+     "vi": "Chơi hai tiếng đồng hồ, An An về nhà giặt quần áo."
+    },
+    {
+     "zh": "洗完了，小柚的白衣服是红颜色的！",
+     "vi": "Giặt xong, áo trắng của Tiểu Dữu thành màu đỏ!"
+    },
+    {
+     "zh": "“对不起！希望你喜欢红的……”",
+     "vi": "“Xin lỗi cậu! Hy vọng cậu thích màu đỏ…”"
+    },
+    {
+     "zh": "小柚说：“喜欢！但是你休息吧，别洗了！”",
+     "vi": "Tiểu Dữu nói: “Thích! Nhưng cậu nghỉ đi, đừng giặt nữa!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 12,
+  "title": "“要”和“药”",
+  "title_vi": "“Muốn” và “thuốc”",
+  "paras": [
+   [
+    {
+     "zh": "今天是阴天，很冷，安安想吃羊肉。",
+     "vi": "Hôm nay trời âm u, rất lạnh, An An muốn ăn thịt cừu."
+    },
+    {
+     "zh": "她在手机上写：“大山，我药羊肉！”",
+     "vi": "Cô nhắn trên điện thoại: “Đại Sơn, mình thuốc thịt cừu!”"
+    },
+    {
+     "zh": "过了十分钟，大山跑来了。",
+     "vi": "Mười phút sau, Đại Sơn chạy đến."
+    },
+    {
+     "zh": "“你生病了？我已经买了药！”",
+     "vi": "“Bạn ốm à? Mình mua thuốc rồi đây!”"
+    }
+   ],
+   [
+    {
+     "zh": "“什么意思？我没生病！”",
+     "vi": "“Ý gì vậy? Mình có ốm đâu!”"
+    },
+    {
+     "zh": "小柚看了手机，眼睛都笑没了。",
+     "vi": "Tiểu Dữu xem điện thoại, cười tít cả mắt."
+    },
+    {
+     "zh": "“因为你写错了，是‘要’，不是‘药’！”",
+     "vi": "“Tại cậu viết sai đấy, là ‘muốn’, không phải ‘thuốc’!”"
+    },
+    {
+     "zh": "安安也笑了：“那我们一起去吃羊肉吧！”",
+     "vi": "An An cũng cười: “Thế thì chúng ta cùng đi ăn thịt cừu nhé!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 13,
+  "title": "十元的大鱼",
+  "title_vi": "Con cá to mười đồng",
+  "paras": [
+   [
+    {
+     "zh": "早上，安安和小柚去游泳。",
+     "vi": "Buổi sáng, An An và Tiểu Dữu đi bơi."
+    },
+    {
+     "zh": "“路太远了！走路也是运动。”小柚说。",
+     "vi": "“Đường xa quá! Đi bộ cũng là vận động mà.” Tiểu Dữu nói."
+    },
+    {
+     "zh": "路的右边，一个女人在卖鱼：",
+     "vi": "Bên phải đường, một người phụ nữ đang bán cá:"
+    },
+    {
+     "zh": "“大鱼，十元！”",
+     "vi": "“Cá to đây, mười đồng!”"
+    },
+    {
+     "zh": "安安觉得很便宜，就买了。",
+     "vi": "An An thấy rẻ nên mua luôn."
+    }
+   ],
+   [
+    {
+     "zh": "女人给了她一张票。",
+     "vi": "Người phụ nữ đưa cho cô một tấm phiếu."
+    },
+    {
+     "zh": "“鱼呢？”安安问。",
+     "vi": "“Thế cá đâu ạ?” An An hỏi."
+    },
+    {
+     "zh": "“鱼还在水里，我丈夫还没回来。明天再来吧！”",
+     "vi": "“Cá vẫn còn ở dưới nước, chồng cô chưa về. Mai cháu lại đến nhé!”"
+    },
+    {
+     "zh": "小柚笑了：“快去游泳，找她丈夫！”",
+     "vi": "Tiểu Dữu cười: “Mau đi bơi, tìm chồng cô ấy thôi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 2,
+  "unit": 14,
+  "title": "自行车不见了",
+  "title_vi": "Chiếc xe đạp biến mất",
+  "paras": [
+   [
+    {
+     "zh": "大山的自行车不见了！",
+     "vi": "Xe đạp của Đại Sơn biến mất rồi!"
+    },
+    {
+     "zh": "他找了一个小时，也没找到。",
+     "vi": "Anh tìm suốt một tiếng mà không thấy."
+    },
+    {
+     "zh": "“我知道它在哪里。”小柚笑着说。",
+     "vi": "“Mình biết nó ở đâu.” Tiểu Dữu cười nói."
+    },
+    {
+     "zh": "“你看，路上有水。我们走！”",
+     "vi": "“Cậu nhìn này, trên đường có nước. Đi thôi!”"
+    }
+   ],
+   [
+    {
+     "zh": "教室左边，安安正在洗自行车。",
+     "vi": "Bên trái lớp học, An An đang rửa xe đạp."
+    },
+    {
+     "zh": "“大山，你每天送我回家，它也累了。”",
+     "vi": "“Đại Sơn, ngày nào bạn cũng đưa mình về, nó cũng mệt rồi.”"
+    },
+    {
+     "zh": "“我准备洗完了再告诉你。”",
+     "vi": "“Mình định rửa xong rồi mới nói với bạn.”"
+    },
+    {
+     "zh": "大山看着安安：“真漂亮，最漂亮！”",
+     "vi": "Đại Sơn nhìn An An: “Đẹp thật, đẹp nhất!”"
+    },
+    {
+     "zh": "小柚问：“你说的是自行车吗？”",
+     "vi": "Tiểu Dữu hỏi: “Cậu nói cái xe đạp đấy à?”"
+    },
+    {
+     "zh": "大山没回答。",
+     "vi": "Đại Sơn không trả lời."
+    }
+   ]
+  ]
+ }
+]

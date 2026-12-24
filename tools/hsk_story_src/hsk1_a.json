@@ -1,0 +1,806 @@
+[
+ {
+  "lv": 1,
+  "unit": 0,
+  "title": "我是菜！",
+  "title_vi": "Tôi là món ăn!",
+  "paras": [
+   [
+    {
+     "zh": "安安来北京了。",
+     "vi": "An An đến Bắc Kinh rồi."
+    },
+    {
+     "zh": "她有一个大杯子，是爸爸的。",
+     "vi": "Cô có một cái cốc to, là của bố."
+    },
+    {
+     "zh": "爸爸爱喝茶，安安不爱喝茶。",
+     "vi": "Bố thích uống trà, An An không thích uống trà."
+    },
+    {
+     "zh": "她有一本汉语书，八块钱。",
+     "vi": "Cô có một cuốn sách tiếng Hán, giá tám đồng."
+    }
+   ],
+   [
+    {
+     "zh": "安安去饭馆，她想吃菜。",
+     "vi": "An An đến quán ăn, cô muốn ăn món gì đó."
+    },
+    {
+     "zh": "她看了看书，说：“你好，我是菜！”",
+     "vi": "Cô xem sách một chút rồi nói: “Xin chào, tôi là món ăn!”"
+    },
+    {
+     "zh": "饭馆的人说：“你好，菜小姐！请喝茶。”",
+     "vi": "Người ở quán nói: “Chào cô Món Ăn! Mời cô uống trà.”"
+    },
+    {
+     "zh": "“谢谢！”安安说。",
+     "vi": "“Cảm ơn!” An An nói."
+    },
+    {
+     "zh": "“不客气，菜小姐！”",
+     "vi": "“Không có gì, cô Món Ăn!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 1,
+  "title": "大东西",
+  "title_vi": "Món đồ to",
+  "paras": [
+   [
+    {
+     "zh": "上午九点，安安坐出租车去学校。",
+     "vi": "Chín giờ sáng, An An đi taxi đến trường."
+    },
+    {
+     "zh": "她的东西很多，有一个很大。",
+     "vi": "Đồ của cô rất nhiều, có một món rất to."
+    },
+    {
+     "zh": "“这是电视吗？”开车的先生说。",
+     "vi": "“Đây là ti vi à?” Bác lái xe nói."
+    },
+    {
+     "zh": "“不是电视。”",
+     "vi": "“Không phải ti vi.”"
+    },
+    {
+     "zh": "“是电脑吗？”",
+     "vi": "“Là máy tính à?”"
+    },
+    {
+     "zh": "“不是电脑。”",
+     "vi": "“Không phải máy tính.”"
+    }
+   ],
+   [
+    {
+     "zh": "前面车很多，出租车不能开了。",
+     "vi": "Phía trước nhiều xe quá, taxi không chạy được nữa."
+    },
+    {
+     "zh": "“我不能在车里看电影，做什么呢？”",
+     "vi": "“Tôi không thể xem phim trong xe, làm gì bây giờ?”"
+    },
+    {
+     "zh": "“吃东西！”安安说。",
+     "vi": "“Ăn thôi!” An An nói."
+    },
+    {
+     "zh": "大东西里都是妈妈做的菜！",
+     "vi": "Trong món đồ to toàn là đồ ăn mẹ nấu!"
+    },
+    {
+     "zh": "爸爸打电话：“你在学校吗？”",
+     "vi": "Bố gọi điện thoại: “Con ở trường chưa?”"
+    },
+    {
+     "zh": "“没有，我在出租车里吃饭！”",
+     "vi": "“Chưa ạ, con đang ăn cơm trong taxi!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 2,
+  "title": "飞机来了",
+  "title_vi": "Máy bay đến rồi",
+  "paras": [
+   [
+    {
+     "zh": "学校后面有一个小饭馆。",
+     "vi": "Phía sau trường có một quán ăn nhỏ."
+    },
+    {
+     "zh": "菜很多，安安都不认识。",
+     "vi": "Món ăn rất nhiều, An An đều không biết món nào."
+    },
+    {
+     "zh": "她读菜的名字，读了十分钟。",
+     "vi": "Cô đọc tên các món, đọc mất mười phút."
+    },
+    {
+     "zh": "“先生，这个菜多少钱？”",
+     "vi": "“Bác ơi, món này bao nhiêu tiền?”"
+    }
+   ],
+   [
+    {
+     "zh": "先生有一个儿子，他六岁。",
+     "vi": "Bác chủ quán có một cậu con trai, sáu tuổi."
+    },
+    {
+     "zh": "儿子说：“一、二、三！飞机来了！”",
+     "vi": "Cậu con trai nói: “Một, hai, ba! Máy bay đến đây!”"
+    },
+    {
+     "zh": "小飞机下来了，在安安的茶里！",
+     "vi": "Chiếc máy bay nhỏ rơi xuống, nằm trong cốc trà của An An!"
+    },
+    {
+     "zh": "“对不起！对不起！”先生说。",
+     "vi": "“Xin lỗi! Xin lỗi cô!” Bác chủ quán nói."
+    },
+    {
+     "zh": "“没关系，飞机想喝茶。”",
+     "vi": "“Không sao, máy bay muốn uống trà mà.”"
+    },
+    {
+     "zh": "儿子说：“飞机不喝茶，爱喝水！”",
+     "vi": "Cậu con trai nói: “Máy bay không uống trà, nó thích uống nước!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 3,
+  "title": "我不在这里",
+  "title_vi": "Tôi không có ở đây",
+  "paras": [
+   [
+    {
+     "zh": "今天安安去学校学习汉语。",
+     "vi": "Hôm nay An An đến trường học tiếng Hán."
+    },
+    {
+     "zh": "一个狗先生坐在那里喝茶。",
+     "vi": "Một bác chó đang ngồi uống trà ở đó."
+    },
+    {
+     "zh": "“你好！你在这里工作吗？”",
+     "vi": "“Chào bác! Bác làm việc ở đây ạ?”"
+    },
+    {
+     "zh": "“是。你的汉语很好！”狗先生说。",
+     "vi": "“Đúng vậy. Tiếng Hán của cháu tốt lắm!” Bác Chó nói."
+    },
+    {
+     "zh": "“谢谢！”安安很高兴。",
+     "vi": "“Cháu cảm ơn ạ!” An An rất vui."
+    }
+   ],
+   [
+    {
+     "zh": "狗先生的后面有一个椅子。",
+     "vi": "Phía sau bác Chó có một cái ghế."
+    },
+    {
+     "zh": "椅子后面有一个人！",
+     "vi": "Sau cái ghế có một người!"
+    },
+    {
+     "zh": "椅子很小，那个人很大。",
+     "vi": "Cái ghế thì nhỏ, người đó thì rất to."
+    },
+    {
+     "zh": "“他是谁？”安安说。",
+     "vi": "“Anh ấy là ai ạ?” An An nói."
+    },
+    {
+     "zh": "“他是学生，不爱和人说话。”",
+     "vi": "“Cậu ấy là học sinh, không thích nói chuyện với người khác.”"
+    },
+    {
+     "zh": "那个人说：“我……我不在这里！”",
+     "vi": "Người đó nói: “Tôi… tôi không có ở đây!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 4,
+  "title": "回家",
+  "title_vi": "Về nhà",
+  "paras": [
+   [
+    {
+     "zh": "今天学习太多了，安安想回家。",
+     "vi": "Hôm nay học nhiều quá, An An muốn về nhà."
+    },
+    {
+     "zh": "“先生，请开车，我想回家。”",
+     "vi": "“Bác ơi, bác cho xe chạy nhé, cháu muốn về nhà.”"
+    },
+    {
+     "zh": "“你叫什么名字？家在哪里？”",
+     "vi": "“Cháu tên là gì? Nhà ở đâu?”"
+    },
+    {
+     "zh": "“我叫安安。我家不在中国。”",
+     "vi": "“Cháu tên là An An. Nhà cháu không ở Trung Quốc.”"
+    },
+    {
+     "zh": "“你家有几个人？”",
+     "vi": "“Nhà cháu có mấy người?”"
+    },
+    {
+     "zh": "“九个人，都会做菜！”",
+     "vi": "“Chín người, ai cũng biết nấu ăn!”"
+    }
+   ],
+   [
+    {
+     "zh": "四十分钟了，车不开了。",
+     "vi": "Bốn mươi phút trôi qua, xe dừng lại."
+    },
+    {
+     "zh": "安安看前面，是火车站！",
+     "vi": "An An nhìn phía trước, là ga tàu!"
+    },
+    {
+     "zh": "“先生，我想回学校的家！”",
+     "vi": "“Bác ơi, cháu muốn về cái nhà ở trường cơ!”"
+    },
+    {
+     "zh": "“对不起，你的家太多了！”",
+     "vi": "“Xin lỗi, cháu nhiều nhà quá!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 5,
+  "title": "衣服里有人吗？",
+  "title_vi": "Trong đống quần áo có người không?",
+  "paras": [
+   [
+    {
+     "zh": "今天太冷了。",
+     "vi": "Hôm nay lạnh quá."
+    },
+    {
+     "zh": "妈妈打电话说：“安安，衣服多吗？”",
+     "vi": "Mẹ gọi điện nói: “An An, có nhiều quần áo không con?”"
+    },
+    {
+     "zh": "安安的衣服很多，很大。",
+     "vi": "Quần áo của An An rất nhiều, rất to."
+    },
+    {
+     "zh": "“六零六在哪里？我看不见！”",
+     "vi": "“Phòng 606 ở đâu? Tôi không nhìn thấy gì!”"
+    }
+   ],
+   [
+    {
+     "zh": "老师来了，她是白老师。",
+     "vi": "Cô giáo đến rồi, đó là cô Bạch."
+    },
+    {
+     "zh": "她看见很多衣服，没看见人。",
+     "vi": "Cô nhìn thấy rất nhiều quần áo, không thấy người."
+    },
+    {
+     "zh": "“衣服里有人吗？”",
+     "vi": "“Trong đống quần áo có người không?”"
+    },
+    {
+     "zh": "“有！老师，我在里面！”",
+     "vi": "“Có ạ! Cô ơi, em ở bên trong!”"
+    },
+    {
+     "zh": "白老师说：“这些衣服多少钱？”",
+     "vi": "Cô Bạch nói: “Chỗ quần áo này bao nhiêu tiền?”"
+    },
+    {
+     "zh": "“六十块。”",
+     "vi": "“Sáu mươi đồng ạ.”"
+    },
+    {
+     "zh": "“我想买！老师太冷了！”",
+     "vi": "“Cô muốn mua! Cô lạnh quá!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 6,
+  "title": "米饭先生",
+  "title_vi": "Anh Cơm",
+  "paras": [
+   [
+    {
+     "zh": "中午，安安去饭馆吃饭。",
+     "vi": "Buổi trưa, An An đến quán ăn cơm."
+    },
+    {
+     "zh": "“猫小姐，有米饭吗？”",
+     "vi": "“Cô Mèo ơi, có cơm không ạ?”"
+    },
+    {
+     "zh": "“对不起，米饭没有了。”",
+     "vi": "“Xin lỗi, hết cơm rồi.”"
+    },
+    {
+     "zh": "“米饭在哪里？”",
+     "vi": "“Cơm đâu hết rồi ạ?”"
+    },
+    {
+     "zh": "猫小姐说：“你看，在那里。”",
+     "vi": "Cô Mèo nói: “Cô nhìn kìa, ở đằng kia.”"
+    }
+   ],
+   [
+    {
+     "zh": "那个人很大，买了九个米饭！",
+     "vi": "Người đó rất to, đã mua chín suất cơm!"
+    },
+    {
+     "zh": "“你是椅子后面的人！你叫什么名字？”",
+     "vi": "“Anh là người đứng sau cái ghế! Anh tên là gì?”"
+    },
+    {
+     "zh": "“我……我叫米饭。”",
+     "vi": "“Tôi… tôi tên là Cơm.”"
+    },
+    {
+     "zh": "猫小姐说：“他叫大山。”",
+     "vi": "Cô Mèo nói: “Cậu ấy tên là Đại Sơn.”"
+    },
+    {
+     "zh": "“没关系。米饭先生，明天见！”",
+     "vi": "“Không sao. Anh Cơm, mai gặp nhé!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 7,
+  "title": "谁的苹果？",
+  "title_vi": "Quả táo của ai?",
+  "paras": [
+   [
+    {
+     "zh": "上午七点，安安来学校。",
+     "vi": "Bảy giờ sáng, An An đến trường."
+    },
+    {
+     "zh": "她的桌子上有一个苹果，很漂亮。",
+     "vi": "Trên bàn cô có một quả táo, rất đẹp."
+    },
+    {
+     "zh": "“白老师，这是你的苹果吗？”",
+     "vi": "“Cô Bạch ơi, đây là táo của cô ạ?”"
+    },
+    {
+     "zh": "“不是。我女儿爱吃苹果，我不爱吃。”",
+     "vi": "“Không phải. Con gái cô thích ăn táo, cô thì không.”"
+    },
+    {
+     "zh": "“那是谁的呢？”",
+     "vi": "“Thế thì của ai nhỉ?”"
+    }
+   ],
+   [
+    {
+     "zh": "“我能吃吗？”安安说。",
+     "vi": "“Em ăn được không ạ?” An An nói."
+    },
+    {
+     "zh": "“能！你看，是今年的苹果。”",
+     "vi": "“Được chứ! Em xem, táo của năm nay mà.”"
+    },
+    {
+     "zh": "安安吃了苹果，写了一些字：",
+     "vi": "An An ăn quả táo rồi viết mấy chữ:"
+    },
+    {
+     "zh": "“谢谢！你是谁？多少钱？”",
+     "vi": "“Cảm ơn! Bạn là ai? Bao nhiêu tiền?”"
+    },
+    {
+     "zh": "下午，桌子上有字了：",
+     "vi": "Buổi chiều, trên bàn đã có chữ:"
+    },
+    {
+     "zh": "“没关系，我们是朋友。”",
+     "vi": "“Không sao, chúng ta là bạn.”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 8,
+  "title": "三个人",
+  "title_vi": "Ba người",
+  "paras": [
+   [
+    {
+     "zh": "今天是九月三日，天气很热。",
+     "vi": "Hôm nay là ngày 3 tháng 9, trời rất nóng."
+    },
+    {
+     "zh": "安安去学校前面的商店。",
+     "vi": "An An đi đến cửa hàng phía trước trường."
+    },
+    {
+     "zh": "“你认识买苹果的人吗？”",
+     "vi": "“Cô có quen người mua táo không ạ?”"
+    },
+    {
+     "zh": "“不认识，买苹果的人太多了。”",
+     "vi": "“Không quen, người mua táo nhiều lắm.”"
+    },
+    {
+     "zh": "“我能坐在这里看吗？”",
+     "vi": "“Cháu ngồi đây xem được không ạ?”"
+    },
+    {
+     "zh": "“能，请坐！”",
+     "vi": "“Được, mời cháu ngồi!”"
+    }
+   ],
+   [
+    {
+     "zh": "安安上了椅子，看前面的人。",
+     "vi": "An An trèo lên ghế, nhìn những người phía trước."
+    },
+    {
+     "zh": "来了三个人，都买茶。",
+     "vi": "Có ba người đến, đều mua trà."
+    },
+    {
+     "zh": "太热了，安安睡觉了。",
+     "vi": "Nóng quá, An An ngủ mất."
+    },
+    {
+     "zh": "她下来的时候，苹果少了一个！",
+     "vi": "Lúc cô xuống, táo đã thiếu mất một quả!"
+    },
+    {
+     "zh": "椅子上有一杯水。是谁的呢？",
+     "vi": "Trên ghế có một cốc nước. Của ai nhỉ?"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 9,
+  "title": "我想喝书",
+  "title_vi": "Em muốn uống sách",
+  "paras": [
+   [
+    {
+     "zh": "上午十点，安安想喝水。",
+     "vi": "Mười giờ sáng, An An muốn uống nước."
+    },
+    {
+     "zh": "她说：“老师，我想喝书！”",
+     "vi": "Cô nói: “Cô ơi, em muốn uống sách!”"
+    },
+    {
+     "zh": "“什么？喝书？”白老师说。",
+     "vi": "“Cái gì? Uống sách á?” Cô Bạch nói."
+    },
+    {
+     "zh": "“对不起，是水，不是书。”",
+     "vi": "“Em xin lỗi, là nước, không phải sách.”"
+    },
+    {
+     "zh": "“安安，水能喝，书不能喝。”",
+     "vi": "“An An, nước thì uống được, sách thì không uống được.”"
+    }
+   ],
+   [
+    {
+     "zh": "安安回来的时候，桌子上有水！",
+     "vi": "Lúc An An quay lại, trên bàn đã có nước!"
+    },
+    {
+     "zh": "水的后面有一些水果。",
+     "vi": "Phía sau cốc nước có một ít trái cây."
+    },
+    {
+     "zh": "字很少：“喝水，吃水果，不吃书。”",
+     "vi": "Chữ viết rất ít: “Uống nước, ăn trái cây, đừng ăn sách.”"
+    },
+    {
+     "zh": "“谁写的？”没有人说话。",
+     "vi": "“Ai viết vậy?” Không ai nói gì."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 10,
+  "title": "睡觉的时候",
+  "title_vi": "Lúc đang ngủ",
+  "paras": [
+   [
+    {
+     "zh": "下午四点，天气很好。",
+     "vi": "Bốn giờ chiều, thời tiết rất đẹp."
+    },
+    {
+     "zh": "小雨来安安家，她七岁。",
+     "vi": "Tiểu Vũ sang nhà An An, em bảy tuổi."
+    },
+    {
+     "zh": "安安在睡觉。",
+     "vi": "An An đang ngủ."
+    },
+    {
+     "zh": "小雨坐在椅子上听。",
+     "vi": "Tiểu Vũ ngồi trên ghế lắng nghe."
+    },
+    {
+     "zh": "安安睡觉的时候说话！",
+     "vi": "An An nói chuyện trong lúc ngủ!"
+    }
+   ],
+   [
+    {
+     "zh": "“安安，你睡觉的时候说汉语了！”",
+     "vi": "“Chị An An, lúc ngủ chị nói tiếng Hán đấy!”"
+    },
+    {
+     "zh": "“太好了！我说什么了？”",
+     "vi": "“Tuyệt quá! Chị nói gì?”"
+    },
+    {
+     "zh": "“你说：‘大山，米饭太多了！’他是谁？”",
+     "vi": "“Chị nói: ‘Đại Sơn, nhiều cơm quá!’ Anh ấy là ai?”"
+    },
+    {
+     "zh": "“他是我的同学。”",
+     "vi": "“Anh ấy là bạn học của chị.”"
+    },
+    {
+     "zh": "“你说了四十分钟的米饭！”",
+     "vi": "“Chị nói về cơm suốt bốn mươi phút!”"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 11,
+  "title": "下雨了",
+  "title_vi": "Mưa rồi",
+  "paras": [
+   [
+    {
+     "zh": "下午五点，下雨了。",
+     "vi": "Năm giờ chiều, trời mưa."
+    },
+    {
+     "zh": "安安在学校，不能回家。",
+     "vi": "An An ở trường, không về nhà được."
+    },
+    {
+     "zh": "“喂，你好！”她听电话。",
+     "vi": "“Alo, xin chào!” Cô nghe điện thoại."
+    },
+    {
+     "zh": "“喂，我是……米饭先生。”",
+     "vi": "“Alo, tôi là… anh Cơm đây.”"
+    },
+    {
+     "zh": "“大山！你现在在哪里？”",
+     "vi": "“Đại Sơn! Bây giờ anh ở đâu?”"
+    },
+    {
+     "zh": "“在学校前面。请下来！”",
+     "vi": "“Ở trước trường. Mời bạn xuống!”"
+    }
+   ],
+   [
+    {
+     "zh": "安安下来了，大山在雨里。",
+     "vi": "An An xuống, Đại Sơn đang đứng trong mưa."
+    },
+    {
+     "zh": "“你喜欢下雨吗？”",
+     "vi": "“Anh thích mưa à?”"
+    },
+    {
+     "zh": "“不喜欢。我很大，你很小。”",
+     "vi": "“Không thích. Tôi thì to, bạn thì nhỏ.”"
+    },
+    {
+     "zh": "“你在我后面，我们回家。”",
+     "vi": "“Bạn đi sau tôi, chúng ta về nhà.”"
+    },
+    {
+     "zh": "大山的后面没有雨！",
+     "vi": "Sau lưng Đại Sơn không có mưa!"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 12,
+  "title": "太大的“小”字",
+  "title_vi": "Chữ “nhỏ” quá to",
+  "paras": [
+   [
+    {
+     "zh": "星期一，苹果下面有一些字：",
+     "vi": "Thứ hai, dưới quả táo có mấy chữ:"
+    },
+    {
+     "zh": "“安安小姐，请吃苹果。”",
+     "vi": "“Cô An An, mời cô ăn táo.”"
+    },
+    {
+     "zh": "“谢谢！是谁写的呢？”安安说。",
+     "vi": "“Cảm ơn! Ai viết nhỉ?” An An nói."
+    },
+    {
+     "zh": "她看了看，“小”字太大了！",
+     "vi": "Cô nhìn kỹ, chữ “nhỏ” to quá!"
+    }
+   ],
+   [
+    {
+     "zh": "“老师，我想看同学们写字。”",
+     "vi": "“Cô ơi, em muốn xem các bạn viết chữ.”"
+    },
+    {
+     "zh": "“你太爱学习了！”白老师很高兴。",
+     "vi": "“Em ham học quá!” Cô Bạch rất vui."
+    },
+    {
+     "zh": "学生都写了“小”字。",
+     "vi": "Học sinh đều viết chữ “nhỏ”."
+    },
+    {
+     "zh": "安安看了，他们的“小”字都很小。",
+     "vi": "An An xem, chữ “nhỏ” của họ đều rất nhỏ."
+    },
+    {
+     "zh": "有一个学生没写。",
+     "vi": "Có một học sinh chưa viết."
+    },
+    {
+     "zh": "大山今天没来学校！",
+     "vi": "Hôm nay Đại Sơn không đến trường!"
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 13,
+  "title": "在医院",
+  "title_vi": "Ở bệnh viện",
+  "paras": [
+   [
+    {
+     "zh": "十月了，天气很冷。",
+     "vi": "Tháng mười rồi, trời rất lạnh."
+    },
+    {
+     "zh": "今天桌子上没有苹果。",
+     "vi": "Hôm nay trên bàn không có táo."
+    },
+    {
+     "zh": "“老师，大山怎么没来？”",
+     "vi": "“Cô ơi, sao Đại Sơn không đến ạ?”"
+    },
+    {
+     "zh": "“他在医院。”白老师说。",
+     "vi": "“Cậu ấy ở bệnh viện.” Cô Bạch nói."
+    }
+   ],
+   [
+    {
+     "zh": "安安去医院看大山。",
+     "vi": "An An đến bệnh viện thăm Đại Sơn."
+    },
+    {
+     "zh": "他坐在椅子上，衣服很多。",
+     "vi": "Anh ngồi trên ghế, mặc rất nhiều quần áo."
+    },
+    {
+     "zh": "“你怎么样？”",
+     "vi": "“Anh thế nào rồi?”"
+    },
+    {
+     "zh": "医生说：“他很好，能回家了。”",
+     "vi": "Bác sĩ nói: “Cậu ấy khỏe rồi, về nhà được rồi.”"
+    },
+    {
+     "zh": "“他不想回，他爱吃医院的米饭！”",
+     "vi": "“Cậu ấy không muốn về, cậu ấy thích ăn cơm bệnh viện!”"
+    },
+    {
+     "zh": "“再见，米饭先生！明天见！”",
+     "vi": "“Tạm biệt anh Cơm! Mai gặp nhé!”"
+    },
+    {
+     "zh": "安安看见，椅子下有一个苹果。",
+     "vi": "An An nhìn thấy dưới ghế có một quả táo."
+    }
+   ]
+  ]
+ },
+ {
+  "lv": 1,
+  "unit": 14,
+  "title": "苹果先生",
+  "title_vi": "Anh Táo",
+  "paras": [
+   [
+    {
+     "zh": "中午，学校里没有人。",
+     "vi": "Buổi trưa, trong trường không có ai."
+    },
+    {
+     "zh": "安安坐在椅子后面，不说话。",
+     "vi": "An An ngồi sau cái ghế, không nói gì."
+    },
+    {
+     "zh": "一个人来了，他很大。",
+     "vi": "Một người đến, người đó rất to."
+    },
+    {
+     "zh": "桌子上有苹果了！",
+     "vi": "Trên bàn có táo rồi!"
+    },
+    {
+     "zh": "“大山！你在做什么？”",
+     "vi": "“Đại Sơn! Anh đang làm gì thế?”"
+    },
+    {
+     "zh": "“我……我不在这里！”",
+     "vi": "“Tôi… tôi không có ở đây!”"
+    }
+   ],
+   [
+    {
+     "zh": "“这是你的苹果，这是你写的字！”",
+     "vi": "“Đây là táo của anh, đây là chữ anh viết!”"
+    },
+    {
+     "zh": "“是。你来中国，住在这里……”",
+     "vi": "“Ừ. Bạn đến Trung Quốc, sống ở đây…”"
+    },
+    {
+     "zh": "“你来的时候没有朋友，我不会说话。”",
+     "vi": "“Lúc đến bạn chưa có bạn bè, còn tôi thì không biết nói chuyện.”"
+    },
+    {
+     "zh": "安安说：“昨天没有，今天有了！”",
+     "vi": "An An nói: “Hôm qua chưa có, hôm nay có rồi!”"
+    }
+   ]
+  ]
+ }
+]

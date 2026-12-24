@@ -602,7 +602,7 @@ kbd {
 .settings .qt-row > span:first-child { flex: 1 1 260px; }
 
 /* ---------- Học chủ động + Nhớ lại trong ngày ---------- */
-.mode-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 14px; }
+.mode-pick { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-top: 14px; }
 .mode-pick label { display: flex; gap: 8px; align-items: flex-start; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; cursor: pointer; }
 .mode-pick label:has(input:checked) { border-color: var(--primary); background: var(--primary-soft); }
 .mode-pick input { margin-top: 4px; accent-color: var(--primary); }
@@ -745,3 +745,35 @@ mark.sw { background: color-mix(in srgb, var(--ui-warning, #f5b301) 30%, transpa
 mark.sw .lk-c.lk-hl { background: color-mix(in srgb, var(--ui-primary) 35%, transparent); }
 .ac-story { font-size: 19px; opacity: .95; border-left: 3px solid var(--ui-warning, #f5b301); padding-left: 10px; text-align: left; }
 .story .small { font-size: 13px; }
+
+/* ---------- Học trong truyện ---------- */
+.tale-scene { text-align: center; color: var(--muted); font-size: 13px; font-weight: 600; margin: 6px 0 10px; }
+.tale .st-s.now .st-zh { background: var(--primary-soft); border-radius: 6px; padding: 3px 0; }
+.tale mark.wait { background: transparent; color: inherit; border-bottom: 2px dotted var(--muted); }
+.tale mark.ask { background: transparent; color: var(--primary); border-bottom: 3px solid var(--primary); font-weight: 700; }
+.tale mark[data-miss] { cursor: pointer; }
+.tale mark.miss { background: var(--bad-soft); color: var(--bad); }
+.tale-dock { margin-top: 14px; padding-bottom: 12px; }
+.tale-ask { text-align: center; margin-bottom: 10px; }
+.tale-ask .hz { font-family: var(--font-cn); font-size: 26px; }
+.tale-ask small { color: var(--muted); display: block; }
+.tale-card { text-align: center; background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 12px; }
+.tale-card .hz { font-family: var(--font-cn); font-size: 32px; font-weight: 700; cursor: pointer; }
+.tale-card .py { color: var(--ui-pinyin, var(--ui-primary)); font-size: 18px; }
+.tale-card .vi { font-size: 18px; font-weight: 600; }
+.tale-more { margin-top: 10px; }
+.tale-more > summary { cursor: pointer; color: var(--text-2); font-size: 14px; padding: 6px 0; }
+.tale-ex { font-family: var(--font-cn); font-size: 18px; border-left: 3px solid var(--border); padding-left: 10px; }
+.tale-ex small { display: block; font-family: var(--font); font-size: 14px; color: var(--muted); }
+.tale-mean { margin-top: 10px; }
+.tale-slots, .tale-tiles { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 12px 0; }
+.tale-slot { width: 54px; height: 54px; border-bottom: 3px solid var(--primary); font-family: var(--font-cn); font-size: 32px; text-align: center; line-height: 54px; }
+.tale-slots.ok .tale-slot { border-color: var(--ok); color: var(--ok); }
+.tale-slots.bad .tale-slot { border-color: var(--bad); color: var(--bad); }
+.tale-tile { width: 58px; height: 58px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); font-family: var(--font-cn); font-size: 28px; cursor: pointer; }
+.tale-tile:hover:not(:disabled) { border-color: var(--primary); }
+.tale-tile:disabled { opacity: 0.3; cursor: default; }
+.tale-tease { font-family: var(--font-cn); font-size: 24px; margin: 18px 0; }
+.tale-miss { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.tale-miss span { border: 1px solid var(--bad); border-radius: 99px; padding: 3px 12px; font-size: 14px; }
+.tale-miss .hz { font-family: var(--font-cn); font-size: 17px; }

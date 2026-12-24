@@ -10,8 +10,10 @@ import json, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
-LEN = {4: (140, 220), 5: (200, 300)}
-CAST = ["小柚", "青松", "阿杰", "牛主编", "米可", "柳奶奶", "桃溪镇", "桃溪", "桃溪晚报", "柳家茶馆", "鹿远山", "桃溪往事"]
+LEN = {1: (50, 110), 2: (70, 130), 3: (100, 170), 4: (140, 220), 5: (200, 300), 6: (260, 380)}
+CAST = ["小柚", "青松", "阿杰", "牛主编", "米可", "柳奶奶", "桃溪镇", "桃溪", "桃溪晚报", "柳家茶馆", "鹿远山", "桃溪往事",
+        "秦朗", "苏棠", "顾先生", "灰羽", "罗总", "春江图", "桃溪剧院", "江城",            # HSK 6 (BRIEF_HSK6.md)
+        "安安", "大山", "白老师", "小雨"]                                               # HSK 1–3 (BRIEF_HSK1_3.md)
 HAN = re.compile(r"[㐀-鿿]")
 
 
@@ -59,8 +61,8 @@ def main(files):
         jieba = None
         print("(không có jieba: bỏ qua kiểm tra từ ngoài cấp)")
     rows = hsk_rows()
-    units = {lv: json.load(open(os.path.join(HERE, f"units_hsk{lv}.json"), encoding="utf-8")) for lv in (4, 5)}
-    allowed = {lv: allowed_set(rows, lv) for lv in (4, 5)}
+    units = {lv: json.load(open(os.path.join(HERE, f"units_hsk{lv}.json"), encoding="utf-8")) for lv in LEN}
+    allowed = {lv: allowed_set(rows, lv) for lv in LEN}
     errs = 0
     for f in files:
         try:
@@ -78,8 +80,8 @@ def main(files):
             if not st.get("title") or not st.get("title_vi"):
                 print(f"!! {tag}: thiếu title/title_vi"); errs += 1
             paras = st.get("paras")
-            if not isinstance(paras, list) or not (2 <= len(paras) <= 5):
-                print(f"!! {tag}: paras phải là mảng 2–5 đoạn"); errs += 1; continue
+            if not isinstance(paras, list) or not (2 <= len(paras) <= 6):
+                print(f"!! {tag}: paras phải là mảng 2–6 đoạn"); errs += 1; continue
             text = ""
             bad = False
             for p in paras:
@@ -94,7 +96,7 @@ def main(files):
             n = len(HAN.findall(text))
             lo, hi = LEN[lv]
             words = [w["hz"] for w in units[lv][u]["words"]]
-            miss = [w for w in words if w not in text]
+            miss = [w for w in words if not any(p in text for p in w.split("/"))]
             line = f"   {tag} «{st.get('title','')}» {n} chữ"
             if miss:
                 print(f"!! {tag}: thiếu từ của bài: {' '.join(miss)}"); errs += 1

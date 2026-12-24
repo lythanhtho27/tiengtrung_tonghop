@@ -46,7 +46,7 @@
             <details class="card method-card" id="method-box">
                 <summary>ⓘ Cách học của lộ trình</summary>
                 <div class="method-grid">
-                    <div><b>1 · Học theo bài nhỏ</b><p>Mỗi bài 10–20 từ. Học chủ động (đoán nghĩa, tự nhớ lại từng lượt 5 từ) hoặc lật thẻ, tùy bạn chọn.</p></div>
+                    <div><b>1 · Học theo bài nhỏ</b><p>Mỗi bài 10–20 từ. Học chủ động (đoán nghĩa, tự nhớ lại từng lượt 5 từ), học trong truyện hoặc lật thẻ, tùy bạn chọn.</p></div>
                     <div><b>2 · Luyện ngay</b><p>Trắc nghiệm nghĩa, chọn chữ, nghe chọn từ, điền từ vào câu. Đạt từ 70% mới qua bài.</p></div>
                     <div><b>3 · Kiểm tra chặng</b><p>Cứ 5 bài có một bài kiểm tra tổng hợp. Đạt 80% mới mở chặng tiếp theo.</p></div>
                     <div><b>4 · Ôn lặp ngắt quãng</b><p>Từ đã học được hẹn ôn sau 1, 3, 7, 16… ngày. Ôn đúng lúc sắp quên để nhớ lâu.</p></div>
@@ -171,9 +171,10 @@
             <div class="card settings">
                 <h3>Mục tiêu &amp; học tập</h3>
                 <label class="row">
-                    <span><b>Cách học từ mới</b><small>Học chủ động: đoán nghĩa trước, tự nhớ lại từng lượt 5 từ, rồi chốt bài. Lật thẻ: xem hết thẻ rồi làm trắc nghiệm.</small></span>
+                    <span><b>Cách học từ mới</b><small>Học chủ động: đoán nghĩa trước, tự nhớ lại từng lượt 5 từ, rồi chốt bài. Học trong truyện: đọc truyện của bài theo từng cảnh, nhớ được từ mới thì mở cảnh sau. Lật thẻ: xem hết thẻ rồi làm trắc nghiệm.</small></span>
                     <select id="set-mode" class="select">
                         <option value="active">🧠 Học chủ động</option>
+                        <option value="story">📖 Học trong truyện</option>
                         <option value="classic">🃏 Lật thẻ</option>
                     </select>
                 </label>
@@ -189,11 +190,11 @@
                     <input type="checkbox" id="set-listen" class="switch">
                 </label>
                 <label class="row">
-                    <span><b>Nhớ lại trong ngày</b><small>Từ mới được hỏi lại sau 10 phút và buổi tối (từ 19 giờ). Áp dụng cho cả hai cách học.</small></span>
+                    <span><b>Nhớ lại trong ngày</b><small>Từ mới được hỏi lại sau 10 phút và buổi tối (từ 19 giờ). Áp dụng cho mọi cách học.</small></span>
                     <input type="checkbox" id="set-sameday" class="switch">
                 </label>
                 <label class="row">
-                    <span><b>📖 Đọc trước, học sau</b><small>Trước khi học bài mới, đọc một truyện nhỏ dùng đủ từ của bài (HSK 4–5) hoặc vài câu trong kho Đọc thêm có chứa từ của bài. Câu truyện hiện lại ở bước đoán nghĩa; học xong đọc lại cả truyện.</small></span>
+                    <span><b>📖 Đọc trước, học sau</b><small>Trước khi học bài mới, đọc một truyện nhỏ dùng đủ từ của bài. Câu truyện hiện lại ở bước đoán nghĩa; học xong đọc lại cả truyện.</small></span>
                     <input type="checkbox" id="set-preread" class="switch">
                 </label>
                 <label class="row">

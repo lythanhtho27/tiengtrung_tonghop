@@ -1,0 +1,827 @@
+[
+ {
+  "unit": 0,
+  "words": [
+   {
+    "hz": "吧",
+    "py": "ba",
+    "vi": "đi, nhé, nhỉ (đứng cuối câu)"
+   },
+   {
+    "hz": "白",
+    "py": "bái",
+    "vi": "trắng"
+   },
+   {
+    "hz": "百",
+    "py": "bǎi",
+    "vi": "trăm"
+   },
+   {
+    "hz": "帮助",
+    "py": "bāngzhù",
+    "vi": "giúp đỡ"
+   },
+   {
+    "hz": "报纸",
+    "py": "bàozhǐ",
+    "vi": "báo"
+   },
+   {
+    "hz": "比",
+    "py": "bǐ",
+    "vi": "so sánh"
+   },
+   {
+    "hz": "别",
+    "py": "bié",
+    "vi": "đừng, khác biệt"
+   },
+   {
+    "hz": "长",
+    "py": "cháng",
+    "vi": "dài"
+   },
+   {
+    "hz": "唱歌",
+    "py": "chànggē",
+    "vi": "hát"
+   },
+   {
+    "hz": "出",
+    "py": "chū",
+    "vi": "ra ngoài"
+   }
+  ]
+ },
+ {
+  "unit": 1,
+  "words": [
+   {
+    "hz": "穿",
+    "py": "chuān",
+    "vi": "mặc"
+   },
+   {
+    "hz": "船",
+    "py": "chuán",
+    "vi": "thuyền"
+   },
+   {
+    "hz": "次",
+    "py": "cì",
+    "vi": "lần"
+   },
+   {
+    "hz": "从",
+    "py": "cóng",
+    "vi": "từ, theo"
+   },
+   {
+    "hz": "错",
+    "py": "cuò",
+    "vi": "sai"
+   },
+   {
+    "hz": "打篮球",
+    "py": "dǎ lánqiú",
+    "vi": "chơi bóng rổ"
+   },
+   {
+    "hz": "大家",
+    "py": "dàjiā",
+    "vi": "mọi người"
+   },
+   {
+    "hz": "但是",
+    "py": "dànshì",
+    "vi": "nhưng"
+   },
+   {
+    "hz": "到",
+    "py": "dào",
+    "vi": "đến"
+   },
+   {
+    "hz": "得",
+    "py": "děi",
+    "vi": "phải, đạt được"
+   }
+  ]
+ },
+ {
+  "unit": 2,
+  "words": [
+   {
+    "hz": "等",
+    "py": "děng",
+    "vi": "đợi"
+   },
+   {
+    "hz": "弟弟",
+    "py": "dìdì",
+    "vi": "em trai"
+   },
+   {
+    "hz": "第一",
+    "py": "dì yī",
+    "vi": "đầu tiên"
+   },
+   {
+    "hz": "懂",
+    "py": "dǒng",
+    "vi": "hiểu"
+   },
+   {
+    "hz": "对",
+    "py": "duì",
+    "vi": "đúng, đối với"
+   },
+   {
+    "hz": "房间",
+    "py": "fángjiān",
+    "vi": "phòng"
+   },
+   {
+    "hz": "非常",
+    "py": "fēicháng",
+    "vi": "rất, cực kỳ"
+   },
+   {
+    "hz": "服务员",
+    "py": "fúwùyuán",
+    "vi": "nhân viên phục vụ"
+   },
+   {
+    "hz": "高",
+    "py": "gāo",
+    "vi": "cao"
+   },
+   {
+    "hz": "告诉",
+    "py": "gàosù",
+    "vi": "nói cho, thông báo"
+   }
+  ]
+ },
+ {
+  "unit": 3,
+  "words": [
+   {
+    "hz": "哥哥",
+    "py": "gēge",
+    "vi": "anh trai"
+   },
+   {
+    "hz": "给",
+    "py": "gěi",
+    "vi": "đưa cho, cho"
+   },
+   {
+    "hz": "公共汽车",
+    "py": "gōnggòng qìchē",
+    "vi": "xe buýt"
+   },
+   {
+    "hz": "公斤",
+    "py": "gōngjīn",
+    "vi": "kilogram (kg)"
+   },
+   {
+    "hz": "公司",
+    "py": "gōngsī",
+    "vi": "công ty"
+   },
+   {
+    "hz": "贵",
+    "py": "guì",
+    "vi": "đắt, quý"
+   },
+   {
+    "hz": "过",
+    "py": "guò",
+    "vi": "qua, đi qua"
+   },
+   {
+    "hz": "还",
+    "py": "hái",
+    "vi": "vẫn, còn"
+   },
+   {
+    "hz": "孩子",
+    "py": "háizi",
+    "vi": "trẻ con"
+   },
+   {
+    "hz": "好吃",
+    "py": "hǎochī",
+    "vi": "ngon"
+   }
+  ]
+ },
+ {
+  "unit": 4,
+  "words": [
+   {
+    "hz": "号",
+    "py": "hào",
+    "vi": "số (như số điện thoại, số nhà)"
+   },
+   {
+    "hz": "黑",
+    "py": "hēi",
+    "vi": "đen"
+   },
+   {
+    "hz": "红",
+    "py": "hóng",
+    "vi": "đỏ"
+   },
+   {
+    "hz": "欢迎",
+    "py": "huānyíng",
+    "vi": "hoan nghênh, chào mừng"
+   },
+   {
+    "hz": "回答",
+    "py": "huídá",
+    "vi": "trả lời"
+   },
+   {
+    "hz": "机场",
+    "py": "jīchǎng",
+    "vi": "sân bay"
+   },
+   {
+    "hz": "鸡蛋",
+    "py": "jīdàn",
+    "vi": "trứng gà"
+   },
+   {
+    "hz": "件",
+    "py": "jiàn",
+    "vi": "cái (dùng cho sự việc, quần áo)"
+   },
+   {
+    "hz": "教室",
+    "py": "jiàoshì",
+    "vi": "lớp học"
+   },
+   {
+    "hz": "姐姐",
+    "py": "jiějie",
+    "vi": "chị gái"
+   }
+  ]
+ },
+ {
+  "unit": 5,
+  "words": [
+   {
+    "hz": "介绍",
+    "py": "jièshào",
+    "vi": "giới thiệu"
+   },
+   {
+    "hz": "进",
+    "py": "jìn",
+    "vi": "vào"
+   },
+   {
+    "hz": "近",
+    "py": "jìn",
+    "vi": "gần"
+   },
+   {
+    "hz": "就",
+    "py": "jiù",
+    "vi": "thì, ngay"
+   },
+   {
+    "hz": "觉得",
+    "py": "juéde",
+    "vi": "cảm thấy"
+   },
+   {
+    "hz": "咖啡",
+    "py": "kāfēi",
+    "vi": "cà phê"
+   },
+   {
+    "hz": "开始",
+    "py": "kāishǐ",
+    "vi": "bắt đầu"
+   },
+   {
+    "hz": "考试",
+    "py": "kǎoshì",
+    "vi": "thi"
+   },
+   {
+    "hz": "可能",
+    "py": "kěnéng",
+    "vi": "có thể"
+   },
+   {
+    "hz": "可以",
+    "py": "kěyǐ",
+    "vi": "có thể"
+   }
+  ]
+ },
+ {
+  "unit": 6,
+  "words": [
+   {
+    "hz": "课",
+    "py": "kè",
+    "vi": "bài học"
+   },
+   {
+    "hz": "快",
+    "py": "kuài",
+    "vi": "nhanh"
+   },
+   {
+    "hz": "快乐",
+    "py": "kuàilè",
+    "vi": "vui vẻ"
+   },
+   {
+    "hz": "累",
+    "py": "lèi",
+    "vi": "mệt"
+   },
+   {
+    "hz": "离",
+    "py": "lí",
+    "vi": "cách (khoảng cách), rời"
+   },
+   {
+    "hz": "两",
+    "py": "liǎng",
+    "vi": "hai (khi đếm số lượng)"
+   },
+   {
+    "hz": "路",
+    "py": "lù",
+    "vi": "đường"
+   },
+   {
+    "hz": "旅游",
+    "py": "lǚyóu",
+    "vi": "du lịch"
+   },
+   {
+    "hz": "卖",
+    "py": "mài",
+    "vi": "bán"
+   },
+   {
+    "hz": "慢",
+    "py": "màn",
+    "vi": "chậm"
+   }
+  ]
+ },
+ {
+  "unit": 7,
+  "words": [
+   {
+    "hz": "忙",
+    "py": "máng",
+    "vi": "bận"
+   },
+   {
+    "hz": "每",
+    "py": "měi",
+    "vi": "mỗi"
+   },
+   {
+    "hz": "妹妹",
+    "py": "mèimei",
+    "vi": "em gái"
+   },
+   {
+    "hz": "门",
+    "py": "mén",
+    "vi": "cửa"
+   },
+   {
+    "hz": "男人",
+    "py": "nánrén",
+    "vi": "đàn ông"
+   },
+   {
+    "hz": "您",
+    "py": "nín",
+    "vi": "bạn (dùng lịch sự)"
+   },
+   {
+    "hz": "牛奶",
+    "py": "niúnǎi",
+    "vi": "sữa bò"
+   },
+   {
+    "hz": "女人",
+    "py": "nǚrén",
+    "vi": "phụ nữ"
+   },
+   {
+    "hz": "旁边",
+    "py": "pángbiān",
+    "vi": "bên cạnh"
+   },
+   {
+    "hz": "跑步",
+    "py": "pǎobù",
+    "vi": "chạy bộ"
+   }
+  ]
+ },
+ {
+  "unit": 8,
+  "words": [
+   {
+    "hz": "便宜",
+    "py": "piányí",
+    "vi": "rẻ"
+   },
+   {
+    "hz": "票",
+    "py": "piào",
+    "vi": "vé"
+   },
+   {
+    "hz": "妻子",
+    "py": "qīzi",
+    "vi": "vợ"
+   },
+   {
+    "hz": "起床",
+    "py": "qǐchuáng",
+    "vi": "dậy (rời khỏi giường)"
+   },
+   {
+    "hz": "千",
+    "py": "qiān",
+    "vi": "nghìn"
+   },
+   {
+    "hz": "晴",
+    "py": "qíng",
+    "vi": "nắng, quang đãng"
+   },
+   {
+    "hz": "去年",
+    "py": "qùnián",
+    "vi": "năm ngoái"
+   },
+   {
+    "hz": "让",
+    "py": "ràng",
+    "vi": "để, làm cho, nhường"
+   },
+   {
+    "hz": "上班",
+    "py": "shàngbān",
+    "vi": "đi làm"
+   },
+   {
+    "hz": "身体",
+    "py": "shēntǐ",
+    "vi": "cơ thể"
+   }
+  ]
+ },
+ {
+  "unit": 9,
+  "words": [
+   {
+    "hz": "生病",
+    "py": "shēngbìng",
+    "vi": "bị bệnh"
+   },
+   {
+    "hz": "生日",
+    "py": "shēngrì",
+    "vi": "sinh nhật"
+   },
+   {
+    "hz": "时间",
+    "py": "shíjiān",
+    "vi": "thời gian"
+   },
+   {
+    "hz": "事情",
+    "py": "shìqíng",
+    "vi": "việc"
+   },
+   {
+    "hz": "手表",
+    "py": "shǒubiǎo",
+    "vi": "đồng hồ"
+   },
+   {
+    "hz": "手机",
+    "py": "shǒujī",
+    "vi": "điện thoại di động"
+   },
+   {
+    "hz": "送",
+    "py": "sòng",
+    "vi": "tặng"
+   },
+   {
+    "hz": "所以",
+    "py": "suǒyǐ",
+    "vi": "vì vậy"
+   },
+   {
+    "hz": "它",
+    "py": "tā",
+    "vi": "nó (cho vật, động vật)"
+   },
+   {
+    "hz": "踢足球",
+    "py": "tī zúqiú",
+    "vi": "đá bóng"
+   }
+  ]
+ },
+ {
+  "unit": 10,
+  "words": [
+   {
+    "hz": "题",
+    "py": "tí",
+    "vi": "câu hỏi, đề bài"
+   },
+   {
+    "hz": "跳舞",
+    "py": "tiàowǔ",
+    "vi": "nhảy múa"
+   },
+   {
+    "hz": "外",
+    "py": "wài",
+    "vi": "ngoài"
+   },
+   {
+    "hz": "玩",
+    "py": "wán",
+    "vi": "chơi"
+   },
+   {
+    "hz": "完",
+    "py": "wán",
+    "vi": "xong, hoàn thành"
+   },
+   {
+    "hz": "晚上",
+    "py": "wǎnshàng",
+    "vi": "buổi tối"
+   },
+   {
+    "hz": "为什么",
+    "py": "wèishénme",
+    "vi": "tại sao"
+   },
+   {
+    "hz": "问",
+    "py": "wèn",
+    "vi": "hỏi"
+   },
+   {
+    "hz": "问题",
+    "py": "wèntí",
+    "vi": "vấn đề"
+   },
+   {
+    "hz": "西瓜",
+    "py": "xīguā",
+    "vi": "dưa hấu"
+   }
+  ]
+ },
+ {
+  "unit": 11,
+  "words": [
+   {
+    "hz": "希望",
+    "py": "xīwàng",
+    "vi": "hy vọng"
+   },
+   {
+    "hz": "洗",
+    "py": "xǐ",
+    "vi": "rửa"
+   },
+   {
+    "hz": "向",
+    "py": "xiàng",
+    "vi": "hướng về, đối với"
+   },
+   {
+    "hz": "小时",
+    "py": "xiǎoshí",
+    "vi": "tiếng đồng hồ"
+   },
+   {
+    "hz": "笑",
+    "py": "xiào",
+    "vi": "cười"
+   },
+   {
+    "hz": "新",
+    "py": "xīn",
+    "vi": "mới"
+   },
+   {
+    "hz": "姓",
+    "py": "xìng",
+    "vi": "họ"
+   },
+   {
+    "hz": "休息",
+    "py": "xiūxi",
+    "vi": "nghỉ ngơi"
+   },
+   {
+    "hz": "雪",
+    "py": "xuě",
+    "vi": "tuyết"
+   },
+   {
+    "hz": "颜色",
+    "py": "yánsè",
+    "vi": "màu sắc"
+   }
+  ]
+ },
+ {
+  "unit": 12,
+  "words": [
+   {
+    "hz": "眼睛",
+    "py": "yǎnjing",
+    "vi": "mắt"
+   },
+   {
+    "hz": "羊肉",
+    "py": "yángròu",
+    "vi": "thịt cừu"
+   },
+   {
+    "hz": "要",
+    "py": "yào",
+    "vi": "muốn, cần"
+   },
+   {
+    "hz": "药",
+    "py": "yào",
+    "vi": "thuốc"
+   },
+   {
+    "hz": "也",
+    "py": "yě",
+    "vi": "cũng"
+   },
+   {
+    "hz": "已经",
+    "py": "yǐjīng",
+    "vi": "đã"
+   },
+   {
+    "hz": "一起",
+    "py": "yìqǐ",
+    "vi": "cùng nhau"
+   },
+   {
+    "hz": "意思",
+    "py": "yìsi",
+    "vi": "ý nghĩa"
+   },
+   {
+    "hz": "阴",
+    "py": "yīn",
+    "vi": "âm u, trời nhiều mây"
+   },
+   {
+    "hz": "因为",
+    "py": "yīnwèi",
+    "vi": "vì"
+   }
+  ]
+ },
+ {
+  "unit": 13,
+  "words": [
+   {
+    "hz": "游泳",
+    "py": "yóuyǒng",
+    "vi": "bơi"
+   },
+   {
+    "hz": "右边",
+    "py": "yòubiān",
+    "vi": "bên phải"
+   },
+   {
+    "hz": "鱼",
+    "py": "yú",
+    "vi": "cá"
+   },
+   {
+    "hz": "元",
+    "py": "yuán",
+    "vi": "Đồng (đơn vị tiền tệ)"
+   },
+   {
+    "hz": "远",
+    "py": "yuǎn",
+    "vi": "xa"
+   },
+   {
+    "hz": "运动",
+    "py": "yùndòng",
+    "vi": "vận"
+   },
+   {
+    "hz": "再",
+    "py": "zài",
+    "vi": "lại"
+   },
+   {
+    "hz": "早上",
+    "py": "zǎoshàng",
+    "vi": "buổi sáng"
+   },
+   {
+    "hz": "张",
+    "py": "zhāng",
+    "vi": "tờ, bức (dùng cho vật phẳng, giấy, tranh, bàn)"
+   },
+   {
+    "hz": "丈夫",
+    "py": "zhàngfu",
+    "vi": "chồng"
+   }
+  ]
+ },
+ {
+  "unit": 14,
+  "words": [
+   {
+    "hz": "找",
+    "py": "zhǎo",
+    "vi": "tìm"
+   },
+   {
+    "hz": "着",
+    "py": "zhe",
+    "vi": "đang (dùng để chỉ trạng thái hiện tại)"
+   },
+   {
+    "hz": "真",
+    "py": "zhēn",
+    "vi": "thật"
+   },
+   {
+    "hz": "正在",
+    "py": "zhèngzài",
+    "vi": "đang"
+   },
+   {
+    "hz": "知道",
+    "py": "zhīdào",
+    "vi": "biết"
+   },
+   {
+    "hz": "准备",
+    "py": "zhǔnbèi",
+    "vi": "chuẩn bị"
+   },
+   {
+    "hz": "自行车",
+    "py": "zìxíngchē",
+    "vi": "xe đạp"
+   },
+   {
+    "hz": "走",
+    "py": "zǒu",
+    "vi": "đi"
+   },
+   {
+    "hz": "最",
+    "py": "zuì",
+    "vi": "nhất (so sánh nhất)"
+   },
+   {
+    "hz": "左边",
+    "py": "zuǒbiān",
+    "vi": "bên trái"
+   }
+  ]
+ }
+]
