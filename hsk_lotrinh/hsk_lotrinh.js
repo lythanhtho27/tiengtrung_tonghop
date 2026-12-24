@@ -107,7 +107,7 @@
         lastLevel: 1,
         fresh: {},       // wordId -> { at, s, u } từ học hôm nay chờ nhớ lại (xem NHỚ LẠI TRONG NGÀY)
         scan: {},        // wordId -> { v: 0 chưa biết | 1 hơi quen, at } kết quả Quét nhanh (từ chưa có thẻ)
-        tale: {},        // unitKey -> { sc: cảnh kế tiếp, done, re: đang học lại, at } chỗ đọc dở của Học trong truyện
+        tale: {},        // unitKey -> { sc: cảnh kế tiếp, done, re: đang học lại, rc: đã đọc xong, còn lượt tự nhớ lại, at } chỗ đọc dở của Học trong truyện
         placement: null, // kết quả kiểm tra xếp lớp gần nhất: { at, range, result }
     };
     let S = load();
@@ -535,7 +535,7 @@
             <p class="muted">${u.words.length} từ${r ? ` · Điểm cao nhất ${r.best}%` : ""}. Bấm vào từ để nghe phát âm.</p>
             <div class="table-wrap"><table class="wtable">${rows}</table></div>
             <div class="mode-pick" role="radiogroup" aria-label="Cách học">
-                ${hasTale(u) ? `<label><input type="radio" name="learn-mode" value="story" ${mode === "story" ? "checked" : ""}><span><b>📖 Học trong truyện</b><small>${talePos(u) ? `Đang dở, đọc tiếp cảnh ${talePos(u) + 1}` : "Đọc từng cảnh, nhớ từ để mở cảnh sau"}</small></span></label>` : ""}
+                ${hasTale(u) ? `<label><input type="radio" name="learn-mode" value="story" ${mode === "story" ? "checked" : ""}><span><b>📖 Học trong truyện</b><small>${talePos(u) ? (S.tale[u.key].rc ? "Đã đọc xong truyện, còn lượt tự nhớ lại" : `Đang dở, đọc tiếp cảnh ${talePos(u) + 1}`) : "Đọc từng cảnh, nhớ từ để mở cảnh sau, cuối bài tự nhớ lại"}</small></span></label>` : ""}
                 <label><input type="radio" name="learn-mode" value="active" ${mode === "active" ? "checked" : ""}><span><b>🧠 Học chủ động</b><small>Đoán nghĩa, tự nhớ lại, từng lượt 5 từ</small></span></label>
                 <label><input type="radio" name="learn-mode" value="classic" ${mode === "classic" ? "checked" : ""}><span><b>🃏 Lật thẻ</b><small>Xem hết thẻ rồi làm trắc nghiệm</small></span></label>
             </div>
@@ -643,6 +643,7 @@
                 ? (session.stage === "result" ? "Thoát mà không áp dụng kết quả kiểm tra xếp lớp?" : "Thoát bài kiểm tra xếp lớp? Các câu đã làm sẽ không được lưu.")
                 : session.vf ? "Thoát khi đang kiểm chứng? Kết quả kiểm chứng của lần này sẽ không được lưu."
                 : session.kind === "scan" ? "Thoát quét nhanh? Các từ vừa chọn sẽ không được lưu (bấm “Dừng” để lưu)."
+                : session.kind === "tale" && session.rc ? "Thoát lượt tự nhớ lại? Truyện đã đọc xong được lưu, lần sau vào thẳng lượt này."
                 : session.kind === "tale" ? `Thoát giữa cảnh?${session.sc > 0 ? " Các cảnh trước đã lưu;" : ""} lần sau đọc lại từ đầu cảnh này.`
                 : session.kind === "active" && session.batches && session.bi > 0
                     ? `Thoát phiên học? ${session.bi} lượt đã xong vẫn được lưu, phần đang làm thì không.`
@@ -944,9 +945,9 @@
         c.iv = 0; c.reps = 0; c.last = Date.now(); c.due = Date.now() + 10 * 60000;
     }
     // ---------- Bộ hỏi "tự nhớ lại" (dùng chung cho Học chủ động và Nhớ lại trong ngày)
-    // cfg: { words, tag, progress(n), onDone(Map id -> đúng ngay lần đầu) }
+    // cfg: { words, tag, viOnly: chỉ hỏi theo nghĩa, progress(n), onDone(Map id -> đúng ngay lần đầu) }
     function runRecall(cfg) {
-        const listen = "speechSynthesis" in window && listenOn() && qTypes("learn").indexOf("listen") >= 0;
+        const listen = !cfg.viOnly && "speechSynthesis" in window && listenOn() && qTypes("learn").indexOf("listen") >= 0;
         session.rc = { cfg, res: new Map(), n: 0, queue: cfg.words.map((w, i) => ({ w, ask: listen && i % 3 === 2 ? "listen" : "vi", retry: false })) };
         renderRecall();
     }
@@ -1259,7 +1260,8 @@
     // ================================================================ HỌC TRONG TRUYỆN (settings.learnMode = "story")
     // Truyện của bài hiện từng câu; gặp từ mới thì dừng để đoán nghĩa theo câu. Truyện chia thành cảnh (~5 từ mới),
     // hết cảnh phải nhớ lại từ của cảnh (điền vào câu truyện / ghép chữ) mới mở cảnh sau; trước cảnh cuối hỏi lại từ các
-    // cảnh trước bằng câu khác. Cuối cùng đọc lại cả truyện không pinyin. Qua cảnh nào lưu cảnh đó (S.tale), nghỉ lúc nào cũng được.
+    // cảnh trước bằng câu khác. Cuối cùng đọc lại cả truyện không pinyin, rồi cất truyện đi tự nhớ lại từng từ theo nghĩa
+    // (taleRecall, điểm qua bài tính ở lượt này vì trong truyện dễ đoán theo ngữ cảnh). Qua cảnh nào lưu cảnh đó (S.tale), nghỉ lúc nào cũng được.
     const TALE_WORDS = 5, TALE_KEY_MAX = 8;
     const hasTale = u => !window.HSK_STORIES || !!storyOf(u);   // chưa nạp dữ liệu truyện thì cứ cho chọn, startTale tự chuyển nếu thiếu
     const wordForms = w => w.clean.split("/").filter(Boolean);  // "儿子/女儿" → hai dạng
@@ -1312,12 +1314,13 @@
             // học tiếp: từ của các cảnh trước còn iv 0 là từ chưa nhớ
             s.tale.scenes.slice(0, s.sc).forEach(c => c.words.forEach(w => { if (S.srs[w.id] && S.srs[w.id].iv === 0) s.weak.add(w.id); }));
             attachStoryLookup();
-            s.sc >= s.tale.scenes.length ? taleReread() : taleEnter();
+            if (pos && saved.rc) taleRecall();
+            else s.sc >= s.tale.scenes.length ? taleReread() : taleEnter();
         });
     }
-    function taleSave(sc, done) {
+    function taleSave(sc, done, rc) {
         const s = session;
-        S.tale[s.unit.key] = { sc, done: !!done, re: s.relearn, at: Date.now() };
+        S.tale[s.unit.key] = { sc, done: !!done, re: s.relearn, rc: !!rc, at: Date.now() };
         save();
     }
     const taleLabel = s => `Cảnh ${Math.min(s.sc + 1, s.tale.scenes.length)}/${s.tale.scenes.length}`;
@@ -1543,11 +1546,11 @@
             b.dataset.tl === "rest" ? closeSession(true) : taleEnter();
         };
     }
-    // Bước cuối: đọc lại cả truyện không pinyin; chạm từ tô vàng nào chưa nhớ
+    // Đọc lại cả truyện không pinyin; chạm từ tô vàng nào chưa nhớ
     function taleReread() {
         const s = session, T = s.tale, miss = new Set();
         s.guess = null; s.shownAt = Date.now();
-        setProgress(0.95, "Đọc lại");
+        setProgress(0.85, "Đọc lại");
         let html = "", p = -1;
         T.sents.forEach(x => {
             if (x.p !== p) { html += `${p >= 0 ? "</p>" : ""}<p class="st-p">`; p = x.p; }
@@ -1559,7 +1562,7 @@
             <div class="st-bar"><button type="button" class="btn sm" data-tl="vi">Hiện bản dịch</button><button type="button" class="btn sm" data-tl="say">🔊 Nghe cả truyện</button></div>
             <div class="st-body">${html}</p></div>
             <div class="tale-miss" id="tale-miss"></div>
-            <div class="btn-row center"><button class="btn btn-primary btn-lg" type="button" data-tl="go">Hoàn thành bài ✓</button></div></div>`;
+            <div class="btn-row center"><button class="btn btn-primary btn-lg" type="button" data-tl="go">Cất truyện, tự nhớ lại →</button></div></div>`;
         $("session").scrollTop = 0;
         const box = body().querySelector(".story");
         body().onclick = e => {
@@ -1579,12 +1582,37 @@
             if (a === "go") {
                 if ("speechSynthesis" in window) speechSynthesis.cancel();
                 if (window.HocLookup) HocLookup.close();
-                miss.forEach(id => { if (!s.failed.has(id)) softFail(id); });
-                const wrong = s.words.filter(w => miss.has(w.id) || s.weak.has(w.id)), ok = s.words.length - wrong.length;
-                taleSave(0, true);
-                finishUnit({ score: Math.round(ok / s.words.length * 100), correct: ok, total: s.words.length, wrong });
+                miss.forEach(id => { if (!s.failed.has(id)) { softFail(id); s.failed.add(id); } });
+                taleRecall();
             }
         };
+    }
+    // Bước cuối: không còn truyện, nhìn nghĩa tự nhớ ra từ. only = chỉ hỏi các từ này (luyện lại sau khi chưa đạt),
+    // từ còn lại coi như đã nhớ ở lượt trước
+    function taleRecall(only) {
+        const s = session, n = s.tale.scenes.length;
+        const need = only || s.words.filter(w => {
+            const c = S.srs[w.id];
+            return s.relearn || !c || (!s.skip.has(w.id) && !c.kn && c.iv < KNOWN_IV);
+        });
+        const finish = res => {
+            const wrong = need.filter(w => !res.get(w.id)), ok = s.words.length - wrong.length, score = Math.round(ok / s.words.length * 100);
+            wrong.forEach(w => { if (!s.failed.has(w.id)) { softFail(w.id); s.failed.add(w.id); } });
+            // chưa đạt thì giữ chỗ ở lượt này, lần sau khỏi đọc lại truyện
+            const pass = score >= PASS_UNIT * 100;
+            taleSave(pass ? 0 : n, pass, !pass);
+            finishUnit({ score, correct: ok, total: s.words.length, wrong });
+        };
+        s.sc = n; s.guess = null; s.gate = null;
+        taleSave(n, false, true);
+        if (!need.length) { finish(new Map()); return; }
+        s.dirty = true;
+        $("session").scrollTop = 0;
+        runRecall({
+            words: shuffle(need), viOnly: true, tag: "🧠 Không nhìn truyện · Tự nhớ lại",
+            progress: k => setProgress(0.9 + 0.1 * k / need.length, "Tự nhớ lại"),
+            onDone: finish,
+        });
     }
     function taleKey(e) {
         const s = session, el = body(), click = q => { const b = el.querySelector(q); if (b && !b.disabled) { e.preventDefault(); b.click(); } };
@@ -2060,14 +2088,16 @@
             title: allKnown ? "Bạn đã biết cả bài!" : passed ? "Hoàn thành bài học!" : "Chưa đạt — hãy thử lại",
             note: allKnown ? "Mọi từ của bài đều đã nhớ chắc nên không cần làm bài chốt. Các từ vẫn được hẹn ôn theo lịch." : passed
                 ? `${newCount ? newCount + " từ mới đã được thêm vào lịch ôn tập. " : ""}Các từ trả lời sai sẽ được hẹn ôn lại sau 10 phút.${S.settings.sameDay && newCount ? " Từ mới còn được hỏi lại trong ngày." : ""}`
-                : `Cần đạt ít nhất ${PASS_UNIT * 100}% để qua bài. Xem lại các từ sai bên dưới rồi luyện lại nhé.`,
+                : `Cần đạt ít nhất ${PASS_UNIT * 100}% để qua bài. Xem lại các từ sai bên dưới rồi luyện lại nhé.${s.kind === "tale" ? " “Luyện lại” chỉ hỏi các từ chưa nhớ." : ""}`,
             actions: passed
-                ? [s.story ? { id: "story", label: s.story.corpus ? "📖 Đọc lại các câu" : "📖 Đọc lại truyện" } : null, act ? { id: "recall", label: "🧾 Thử nhớ lại hết" } : null, next ? { id: "next", label: next.type === "unit" ? `Bài tiếp theo (Bài ${next.u.n + 1}) →` : `Kiểm tra chặng ${next.st.n + 1} →`, primary: true } : null, { id: "home", label: "Về lộ trình" }]
+                ? [s.story ? { id: "story", label: s.story.corpus ? "📖 Đọc lại các câu" : "📖 Đọc lại truyện" } : null, s.kind === "active" ? { id: "recall", label: "🧾 Thử nhớ lại hết" } : null, next ? { id: "next", label: next.type === "unit" ? `Bài tiếp theo (Bài ${next.u.n + 1}) →` : `Kiểm tra chặng ${next.st.n + 1} →`, primary: true } : null, { id: "home", label: "Về lộ trình" }]
                 : [{ id: "retry", label: "Luyện lại", primary: true }, { id: "relearn", label: act ? "Học lại từ đầu" : "Học lại thẻ từ" }, { id: "home", label: "Về lộ trình" }],
             onAction: id => {
                 if (id === "home") closeSession(true);
                 if (id === "recall") { renderRecallAll(u); return; }
                 if (id === "story") { const st = s.story; session = { kind: "story", unit: u, dirty: false }; renderStory(u, st, "post", () => closeSession(true)); return; }
+                if (s.kind === "tale" && id === "retry") { s.introduced = new Set(); taleRecall(res.wrong); return; }
+                if (s.kind === "tale" && id === "relearn") { S.tale[u.key] = { sc: 0, done: true, at: Date.now() }; save(); }
                 if (act && id === "relearn") { startUnit(u); return; }
                 if (act && id === "retry") { session = { kind: "active", unit: u, words: u.words, known: new Set(), introduced: new Set(), weak: new Set(), retryAll: !u.words.some(w => !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV) }; startFinal(); return; }
                 if (id === "retry") { session = { kind: "unit", unit: u, words: u.words, i: 0 }; startPractice(); }
@@ -2980,8 +3010,8 @@
             } else if (e.key === "Enter") { const b = body().querySelector('[data-ac="next"]'); if (b && e.target.tagName !== "BUTTON") { e.preventDefault(); b.click(); } }
             return;
         }
-        if (session.kind === "tale") { taleKey(e); return; }
-        if (session.kind === "active" || session.kind === "fresh") {
+        if (session.kind === "tale" && !session.rc) { taleKey(e); return; }
+        if (session.kind === "active" || session.kind === "fresh" || session.kind === "tale") {
             if (session.guess) { if (/^[0-4]$/.test(e.key)) { e.preventDefault(); revealGuess(+e.key - 1); } return; }
             const self1 = body().querySelector('[data-rc="self1"]');
             if (self1) {
