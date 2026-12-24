@@ -1,0 +1,70 @@
+{
+ "series": "hsk4",
+ "chars_file": "characters_hsk.json",
+ "title": "Truyện nhỏ lộ trình HSK 4",
+ "_note": "Khóa = <cấp>-<bài từ 0>. sents = các câu (đếm từ 0 trong cả truyện) mà khung minh họa. Dùng cho trang hsk_truyen/.",
+ "chapters": {
+  "4-0": [
+   {
+    "n": 1,
+    "sents": [
+     0,
+     1
+    ],
+    "tag": "Bánh bao buổi sáng",
+    "prompt": "Medium shot in {@flat}: two animal friends stand face to face, {mike} on the left hands two steaming white buns to {xiaoyou} on the right, both smiling warmly"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Đến sớm một tiếng",
+    "prompt": "Wide shot of the entrance of {@office} at early morning, {xiaoyou} stands alone at the open door looking surprised, all the desks are empty and quiet, soft golden light"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3,
+     4
+    ],
+    "tag": "Chỗ ngồi mới",
+    "prompt": "Medium shot in {@office}, exactly three animal characters: {niu} on the left points at a wooden desk, {xiaoyou} stands in the middle listening politely, and {qingsong} sits on a chair behind the desk on the right"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "A Kiệt nói nhỏ",
+    "prompt": "Medium shot in {@office}: {ajie} leans close and whispers behind his paw to {xiaoyou}, a big pile of pink envelopes on the desk between them, both amused"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Cuộc thi bơi",
+    "prompt": "Wide sunny shot of {@river}: furry puppies, kittens and bunnies wearing orange life vests line up on the bank for a swimming race, in the foreground {xiaoyou} writes in a small yellow notebook"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7,
+     8,
+     9
+    ],
+    "tag": "Đổ nước rồi!",
+    "prompt": "Medium shot in {@office}: a glass lies tipped over in a puddle of water on the desk, {xiaoyou} looks embarrassed with paws raised, {qingsong} calmly wipes the desk with paper tissues"
+   },
+   {
+    "n": 7,
+    "sents": [
+     10
+    ],
+    "tag": "Cuốn sổ màu vàng",
+    "prompt": "Quiet night scene in a small bedroom: {xiaoyou} in pajamas sits at a desk under a warm lamp writing in a small yellow notebook, smiling shyly, moonlight and stars outside the window"
+   }
+  ]
+ }
+}

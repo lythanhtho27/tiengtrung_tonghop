@@ -6,6 +6,7 @@ exclude:
   - pdf
   - audio_goc
   - CLAUDE.md
+  - HANDOFF.md
   - boya_learning/boya_data.json
   - tuvung/vocab_data.json
   - word_learning/json_data/*.json

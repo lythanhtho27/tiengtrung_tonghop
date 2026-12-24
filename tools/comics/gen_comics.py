@@ -50,6 +50,16 @@ def build_prompt(chars, scene):
             return chars["places"].get(key[1:], key[1:])
         return chars["characters"].get(key, key)
     body = re.sub(r"\{(@?\w+)\}", rep, scene)
+    if "look" in chars:   # kiểu mới (characters_hsk.json): cảnh đứng trước; chỉ nhắc nhân vật thú khi khung có nhân vật
+        who = [k for k in re.findall(r"\{(\w+)\}", scene) if k in chars["characters"]]
+        rest = re.sub(r"\{@?\w+\}", "", scene).lower()
+        other = re.search(chars["other_re"], rest)
+        style = [chars["look"]]
+        if who or other:
+            style.append(chars["body"])
+        if len(set(who)) == 1 and not other:
+            style.append("There is a single character in the picture.")
+        return "%s. %s %s" % (body.rstrip(". "), " ".join(style), chars.get("suffix", ""))
     return "%s %s. %s" % (chars["style"], body.rstrip(". "), chars.get("suffix", ""))
 
 

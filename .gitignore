@@ -16,3 +16,4 @@ tools/audio_gen/cache/
 tools/audio_gen/models/
 tools/audio_gen/voices/*.wav
 tools/audio_gen/*.log
+tools/story_audio/cache/

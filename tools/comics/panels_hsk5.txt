@@ -1,0 +1,519 @@
+## 5-2
+0|Phòng tư liệu bụi|Medium shot in {@archive}: {X} stands nervously among dusty shelves, dust floating in the dim light
+2|Kem mùa đông|Medium shot at the doorway of {@archive}: {A} proudly holds a big ice cream cone, {X} laughs at him
+4|Chuyển báo cũ|Medium shot in {@archive}: {X} carries a tall stack of old newspapers, rubbing her sore neck
+6|Hộp sắt xanh|Medium shot in {@archive}: {Q} kneels by an old glass cabinet and pulls out a dusty green tin box
+8|36 tấm ảnh|Close shot in {@archive}: {X} and {Q} look at many old black-and-white photographs spread on a wooden table beside an open green tin box
+11|Đôi bạn trên cầu|Sepia old-photo look: {younglu} and {youngliu} stand shyly side by side on {@bridge}
+13|Họ là ai?|Close shot in {@archive}: {X} writes thoughtfully in a small yellow notebook, tilting her head with curiosity
+## 5-3
+0|Tấm vải xanh|Close shot in {@office}: {X} lifts a folded blue cloth out of an open green tin box
+1|Hỏi Tổng biên tập|Medium shot in {@office}: {N} examines a green tin box with a puzzled face, {X} waits beside the desk
+4|Phân loại ảnh|Medium shot in {@office}: {Q} arranges old photographs in neat rows on a big table
+5|Cầu vồng trên sông|A bright rainbow over {@bridge}, old faded colour photograph look, peaceful empty riverside
+7|Xấu hổ|Medium shot in {@office}: {X} looks down embarrassed with drooping ears, {Q} speaks to her gently
+10|Mau ngủ đi|Night scene in {@bedroom}: {M} studies thick books in bed, {X} in the middle of the room stamps her foot impatiently
+## 5-4
+0|Tách ảnh dính|Close shot in {@archive}: {Q} carefully separates two old photographs with tweezers, {X} writes in a small yellow notebook
+2|Mì xào ở tòa soạn|Medium shot in {@office}: {A} serves noodles from a big steaming pan, cheerful lunch
+3|Bến xe ngày xưa|Sepia old-photo look: a tiny 1970s bus stop with an old round-nosed bus and animal passengers with suitcases
+5|Khác biệt 50 năm|Medium shot in {@office}: {X} holds up an old photograph toward the sunny window, amazed
+8|Cầu quay về hướng đông|Close shot in {@office}: {Q} studies an old photograph beside a computer, thinking deeply
+9|Mặt trời sau lưng|{@bridge} at sunrise, big golden sun behind the bridge, morning mist
+10|Nói không ngừng|Medium shot in {@office}: {X} laughs warmly while {Q} looks away shyly
+## 5-5
+0|Cuối tuần ở cầu|Wide sunny shot of {@bridge}: {X} and {Q} walk toward the bridge, little yellow ducklings play by a small pond
+2|Bà vịt|Medium shot near {@bridge}: {duckgran} talks and points a wing at the bridge, {X} listens with a small yellow notebook
+4|Bài viết đầu tiên|Evening in {@bedroom}: {X} types on a laptop at the desk with a focused happy face
+6|Hồi hộp chờ|Medium shot in {@office}: {N} reads pages of paper at her desk, {X} stands in front biting her lip nervously
+8|Được khen|Medium shot in {@office}: {N} smiles and nods, {X} jumps with joy
+10|Khiêm tốn|Medium shot in {@bedroom}: {Q} scratches his head modestly, {M} grins teasingly at him
+12|Ánh mắt|Warm close shot: {X} smiles confidently, {Q} looks at her with admiration, soft evening light
+## 5-6
+0|Báo ra rồi|Morning in {@street}: a small newspaper stand, {X} proudly holds a fresh newspaper with a photograph of a bridge
+1|Thư bạn đọc|Medium shot in {@office}: {X} sits behind a big pile of colourful envelopes, surprised
+3|Bức thư buồn cười|Medium shot in {@office}: {A} holds a letter and laughs so hard that he slaps the desk
+4|Bình tĩnh|Medium shot in {@office}: {N} speaks calmly with crossed arms, {X} listens holding a letter
+7|Hình vẽ nhỏ|Close shot in {@office}: {Q} measures an old photograph with a wooden ruler under a desk lamp
+10|Chú chó con|Evening in {@street}: a tiny brown puppy runs out of a pet shop barking happily at {X}, who laughs
+12|Kế hoạch lớn|Medium shot in {@office}: {N} hands a folder to {X}, who holds it with sparkling eyes, evening light
+## 5-7
+0|Đêm giao thừa|Night exterior of {@teahouse} with red lanterns and falling snow, warm light from the windows
+1|Kéo rèm|Medium shot in {@teahouse}: {L} pulls a red curtain closed, a table full of festive dishes
+2|Bị cảm|Medium shot in {@teahouse}: {M} with a scarf and a red nose sits alone at a small side table holding a cup of tea
+3|Sủi cảo vị mới|Medium shot in {@teahouse}: {A} rushes in from the kitchen carrying a huge plate of steaming dumplings
+6|Truyền thuyết|Warm night scene in {@teahouse}: {L} tells a story with raised hoof, {X} listens with wide eyes
+7|Cầu vồng|Dreamy storybook scene: two small animal silhouettes hold hands on {@bridge} under a huge glowing rainbow
+11|Nắm tay|Close warm shot in {@teahouse}: {Q} and {X} sit side by side at a table, both blushing, fireworks outside the window
+## 5-8
+0|Đi hỏi thăm|Festive {@street} with red lanterns: {X} shyly holds an old photograph, {Q} stands beside her
+2|Bác Voi|Medium shot at the entrance of a big modern supermarket: {elephant} opens his arms in welcome
+3|Mời ăn sủi cảo|Medium shot in a small shop kitchen: {elephant} pours vinegar into a small dish for {X}, a plate of dumplings on the table
+4|Hồi ở xưởng giấy|Sepia old-photo look: a young grey elephant worker carries huge rolls of paper across {@bridge}
+7|Hắt xì!|Funny medium shot in a small shop kitchen: {elephant} sneezes loudly with his trunk up, papers fly around, {X} covers her head
+9|Đứng lặng bên cầu|Sunset at {@bridge}: {X} leans on the stone railing with a sad face, {Q} stands close comforting her
+11|Quyết tâm|Medium shot in {@office}: {X} writes with determination, {N} stands behind her with crossed arms
+## 5-9
+0|Ra đảo nhỏ|Wide shot: {X} stands in a small wooden boat on a wide grey river, a tiny green island with houses ahead
+2|Mưa to|Medium shot: {X} runs in heavy rain on an island path, holding her brown bag over her head
+3|Đạo diễn già|Medium shot in {@oldroom}: {otter} pours tea for {X}, an old film camera in the corner
+5|Lắc đầu|Close shot in {@oldroom}: {otter} looks at an old photograph and shakes his head gently
+7|Chiếc ô|Rainy night in {@street}: {Q} holds a big umbrella over {X}, two big stray dogs in the background
+9|Nên anh đến đây|Close romantic shot under one umbrella in the rain: {X} pouts cutely, {Q} smiles softly
+## 5-10
+0|Ông Rùa câu cá|Wide sunny shot under {@bridge}: {turtle} sits on a stone fishing with a long rod
+2|Hộp bánh|Medium shot by the river: {X} gives a box of pastries to {turtle}, who smiles
+3|Dòng nước từ núi|Wide landscape: a river flows from green mountains and passes under {@bridge}
+7|Sững lại|Close shot: {turtle} stares at an old photograph with surprise, his fishing rod forgotten beside him
+8|Chàng trai trước xưởng|Sepia old-photo look: {younglu} holds an old camera in front of {@mill}
+9|Hết pin|Medium shot at the riverside: {X} stares at her dark smartphone in panic
+12|Kẻ thù thời gian|Evening in {@bedroom}: {X} sits on a carpet hugging her knees, thinking, a round alarm clock beside her
+## 5-11
+0|Sông đóng băng|Wide winter shot of {@bridge}, frozen river, snow everywhere, empty and silent
+1|Đúng chỗ cũ|Medium winter shot at {@bridge}: {Q} crouches in the snow looking through his camera
+3|Cái lỗ nhỏ|Close shot: {Q} points happily at a small hole in the old stone railing covered with snow
+4|Khăn quàng|Romantic winter shot in falling snow, everything covered with white snow, an old stone bridge behind: {Q} wraps his grey scarf around the neck of {X}
+6|Người yêu|Close winter shot: {X} and {Q} look at each other shyly with blushing cheeks, snowflakes
+8|Lẩu đậu phụ|Medium shot in a cozy hotpot restaurant: {A} drops tofu into a big steaming hotpot, {X} smiles
+9|Hai tấm ảnh|Close shot in {@bedroom}: {X} compares two photographs of a stone bridge under a desk lamp
+## 5-12
+0|Bài thứ hai|Medium shot in {@office}: {X} reads a fresh newspaper, a big pile of letters around her
+2|Thời phồn thịnh|Warm sepia night scene: {@bridge} crowded with young animals in 1970s clothes, lanterns, laughter
+4|Hoa tai hoa đào|Close shot: {X} looks through a magnifying glass at an old photograph with excitement
+5|Món quà|Dreamy sepia scene by a riverside wall: {younglu} gives a tiny peach-blossom earring to {youngliu}
+7|Bão tuyết|Medium shot in {@street} in a snowstorm: {X} shivers and walks against the wind
+8|Trú trong hiệu sách|Medium shot in a small warm bookshop: {X} reads an old book, snow falling behind the window
+11|Mạnh dạn phát biểu|Medium shot in {@meeting}: {X} stands and speaks bravely, {A} raises a paw jokingly
+## 5-13
+0|Họp chia việc|Medium shot in {@meeting}: {N} stands at the end of the table giving orders, {A} and {X} listen
+2|Ảnh trên bản đồ|Medium shot in {@meeting}: {Q} places old photographs on a big map covering the table
+4|Chụp từ dưới lên|Sepia scene: {younglu} crouches low in the grass, aiming an old camera up at a tall tree
+6|Phong tục Tết|Old faded colour photograph look: animal families make dumplings around a table, a tiny shop with piles of soap bars
+7|Điện thoại reo mãi|Medium shot in {@office}: {A} holds two telephones at once, completely confused
+9|Không bỏ cuộc|Medium shot in {@office}: {X} makes a determined fist, {N} nods with approval
+11|Gần hơn|{X} stands by a large window at dusk looking over the rooftops of a small old town, hopeful
+## 5-14
+0|Cuộc gọi báo lỗi|Medium shot in {@office}: {X} holds a telephone with a shocked face
+2|Sửa sai|Close shot in {@office}: {X} corrects a newspaper page with a red pen, serious
+4|Đừng phủ nhận mình|Medium shot in {@office}: {N} puts a hoof on the shoulder of {X}, warm and strict
+5|Bà Thỏ|Medium winter shot in {@street}: {X} supports {rabbitgran} by the arm as they walk slowly
+7|Nữ công nhân|Sepia old-photo look: cheerful sheep, rabbit and goat workers in 1970s dresses walk out of a paper mill gate
+9|Bức tường ảnh|Medium shot in {@office}: {Q} pins many old photographs on a wall
+11|Khái niệm chuyện cũ|Quiet evening: {X} writes in a small yellow notebook in front of a wall full of old photographs
+## 5-15
+0|Bữa tối đặc biệt|Medium shot in a small office kitchen: {A} in an apron cooks several dishes at once, steam everywhere
+3|Cây bút đỏ|Close shot in {@office}: {Q} gives a small red pen to {X}, who blushes
+5|Chú Dê mang thư|Medium shot at the door of {@office}: a curly white sheep in a blue coat hands an envelope to {X}
+6|Công nhân ngày xưa|Sepia old-photo look: a young sheep worker repairs a big steel machine in a factory
+7|Nơi chia tay|Sepia scene at {@bridge}: {younglu} with a suitcase waves goodbye with a sad face
+8|Ai phải đi?|Close shot in {@office}: {X} reads a letter with wide worried eyes, {Q} leans in beside her
+10|Chuyện chưa kể hết|Night in {@office}: {X} gazes at an old photograph under a warm desk lamp
+## 5-16
+0|Ông Cừu kỹ sư|Medium shot in {@oldroom} with many tools hanging on the wall: {sheep} sits in an armchair
+3|Cây cầu nghìn năm|Ancient storybook scene: animals in ancient Chinese robes cross {@bridge}
+4|Im lặng rất lâu|Close shot in {@oldroom}: {sheep} looks at an old photograph with sad eyes, {X} waits quietly
+8|Bàn bạc|Medium shot at {@riverbank}: {X} and {Q} sit on a bench and talk seriously
+9|Trang báo đẹp nhất|Medium shot in {@office}: {N} holds up a newspaper page with a big photograph of a bridge, proud
+10|Chúc mừng|Medium shot in {@office}: {X} is surrounded by confetti, {A} stares at his smartphone and notices nothing
+11|Cuộc gọi lạ|Morning in {@office}: {X} listens to an old telephone with a mysterious serious look
+## 5-17
+0|Quảng trường|Wide sunny shot of {@square}: old animals play chess, {X} and {Q} arrive
+1|Ông Ngựa đánh cờ|Medium shot in {@square}: {horse} plays chess at a stone table, thinking hard
+3|Sau khúc quanh|Wide shot of a river bend with {@mill} in the distance
+5|Thích là không sai|Medium shot in {@square}: {horse} laughs warmly, old animals behind him clap
+7|Đau chân|Medium shot in {@square}: {horse} holds his knee in pain, {X} supports him
+9|Ông ngoan quá|Funny medium shot in {@hospital}: {horse} sits very still on the bed, {M} in a white doctor coat smiles at him
+10|Chiếc đĩa|Medium shot at a hospital gate: {horse} gives a shiny disc to {X}, waving goodbye
+## 5-18
+0|A Kiệt mở quán|Medium shot in {@pot}: {A} stands proudly at the counter with open arms
+4|Dị ứng hải sản|Funny medium shot in {@pot}: {M} with a bright red face holds a bowl of seafood soup
+6|Khoai tây lăn|Medium shot in {@pot}: {A} chases a potato rolling on the floor, milk cartons on the counter
+8|Ba quy tắc|Medium shot in {@pot}: {X} counts on her paw explaining, {A} listens carefully
+10|Đừng quá sức|Medium shot in {@pot}: {M} scolds {A}, who yawns with dark circles under his eyes
+11|Sạch bách|Warm shot in {@pot}: a table full of empty plates, {A} looks at them with happy tears
+## 5-19
+0|Ông Khỉ hiếu khách|Medium shot at the door of a riverside cottage: {monkey} waves both arms to welcome {X}
+2|30 năm làm giấy|Medium shot in {@oldroom}: {monkey} talks with shining eyes, holding a sheet of handmade paper
+3|Ảnh tập thể|Close shot in {@oldroom}: {X} holds an old photograph with excitement, mouth open
+5|Chàng hươu kỹ thuật|Sepia scene inside a paper factory: {younglu} repairs a big machine, smiling
+7|Thời giản dị|Sepia scene: animal workers eat lunch together in a factory yard, laughing under a tree
+10|Mượn ảnh|Medium shot in {@oldroom}: {Q} looks shy, {monkey} pats him on the back and hands him a framed photograph
+## 5-20
+0|Chèo thuyền|Wide sunny shot: {X} and {Q} row a small wooden boat toward {@mill}
+1|Sân xưởng hoang|Wide shot in the courtyard of {@mill}: {X} stands among weeds, white butterflies fly around
+2|Suýt ngã|Medium shot in {@mill}: {X} slips, {Q} catches her by the arm
+3|Ấm cũ và sách|Close shot in a dusty old office: {X} opens an old chemistry book beside an old clay pot
+4|Tưởng tượng|Dreamy sepia scene: {younglu} and {youngliu} meet in a factory office, papers flying
+6|Trên thuyền lớn|Medium shot on the deck of a river ferry in the wind: an elderly tortoiseshell cat in a hat talks with {X}
+8|Cốc nước|Medium shot on a ferry: {Q} gives a cup of water to a tired pregnant cat in a yellow dress sitting on a bench
+10|Ngõ nhỏ tuổi thơ|Warm sepia scene: small kittens eat peanuts in a narrow old alley with grey brick walls
+## 5-21
+0|Nản lòng|Evening in {@bedroom}: {X} lies on the bed staring at the ceiling, discouraged
+2|Điệu nhảy ở đám cưới|Funny wedding party scene: a plump walrus in a suit dances wildly on the dance floor among flowers, balloons and round tables
+3|Phòng cấp cứu|Medium shot in {@hospital}: a plump walrus with a bandaged leg chats cheerfully in bed, {M} in a white coat takes notes
+6|Đạt!|Medium shot in {@hospital}: an old owl doctor nods with approval at {M} in a white coat, who sighs in relief
+7|Đừng nản|Night in {@bedroom}: {M} cheers up {X}, both sitting on the bed
+8|Hộp diêm|Close shot in {@mill}: {Q} reaches under a rusty machine and finds a small matchbox
+10|Vẫy tay|Medium shot in {@mill}: {X} waves both arms with joy
+## 5-22
+0|Khai trương|Wide shot of the front of {@pot} with red ribbons and flower baskets, {A} bows in welcome
+2|Lần đầu đeo cà vạt|Close shot in {@pot}: {Q} in a suit nervously adjusts his tie
+3|Hàng ảnh trên tường|Medium shot in {@pot}: a row of old photographs hangs on a string with small clips, {X} writes in a small yellow notebook
+6|Hạng nhất|Medium shot in {@pot}: {horse} raises his chopsticks over a bowl of noodles and shouts happily
+9|Bà Liễu lặng nhìn|Medium shot in {@pot}: {L} stands alone looking at an old photograph of a bridge on the wall, sad eyes
+11|Cô đơn|Dusk in {@street}: {L} walks away alone, long shadow, soft orange light
+12|Đường về|Night shot inside an old car: {Q} drives, {X} sits beside him thinking
+## 5-23
+0|Buổi nói chuyện|Medium shot in {@library}: {badger} points at a big photograph of old houses, a few cats and rabbits sit and listen
+2|Những nữ công nhân|Sepia old-photo look: strong rabbit and sheep workers carry bricks to build a factory
+4|Cắt giấy|Medium shot in {@library}: {X} proudly holds a small red paper-cut, {Q} laughs
+7|Tựa vai|Close warm shot in {@library}: {X} leans on the shoulder of {Q}, laughing
+8|Nhiệm vụ khó|Medium shot in {@office}: {N} gives a thick folder to {X} with a serious face
+10|Bát mì khuya|Night in {@office}: {X} types on a computer, {A} brings a steaming bowl of noodles
+12|Rủ đi tập|Medium shot in {@office}: {Q} points at a sports bag and smiles at {X}, who stretches her stiff back
+## 5-24
+0|Tưới hoa|Sunny balcony full of flowers: {badger} waters plants with a watering can
+2|Dán lại sách cũ|Close shot in {@oldroom}: {badger} repairs an old thick book with glue
+3|Chữ bị nhòe|Close shot in {@oldroom}: {X} and {Q} bend over an old book, disappointed
+4|Huấn luyện viên bóng rổ|Sepia scene: {younglu} throws a basketball on an old factory court
+5|Cô gái hay cười|Sepia scene: {youngliu} laughs brightly, carrying a tea basket in front of a factory
+9|Chia việc|Medium shot in {@office}: {Q} sorts photographs while {X} writes at the next desk
+11|Không lấy tiền|Night in {@pot}: {A} waves his paws refusing money from {X}, laughing
+## 5-25
+0|Hộp kim loại|Close shot in {@mill}: {Q} opens a small old metal box in front of a rusty cabinet
+1|Chiếc nhẫn|Close shot: an old silver ring lies inside a small metal box, {X} looks at it with wonder
+3|Mễ Khả giận|Medium shot in {@bedroom}: {M} scolds angrily with paws on hips, {X} lowers her ears guiltily
+6|Tiến bộ lớn|Medium shot in {@office}: {N} reads pages and nods, {X} stands straight
+7|Say mê|Night in {@bedroom}: {X} writes surrounded by papers and photographs, energetic
+8|Quán đông khách|Medium shot in {@pot}: every table is full of animal guests, {A} carries many bowls
+10|Quán bia nhỏ|Night in {@pot} with colourful string lights: {A} proudly raises a big glass of beer
+## 5-26
+0|Cái chảo khổng lồ|Wide festive shot of {@square}: a gigantic wok in the centre, flags and food stalls
+1|Cậu lái xe tải|Medium shot in {@square}: {dogdad} stands beside a truck full of oranges
+2|Không được thua!|Funny medium shot: {dogdad} shouts like an army officer, {A} salutes
+4|Ba phút là chín|Medium shot at a cooking stall: {A} lifts noodles from boiling water, steam and fire
+6|Phóng viên và nhiếp ảnh|Medium shot in {@square}: {X} writes in a small yellow notebook, {Q} takes photographs
+7|Cổ vũ|Medium shot in {@square}: old animals cheer together, {whitecat} in front claps
+9|Công viên bên sông|Wide dreamy view of a green riverside park with flowers and benches beside {@bridge}
+## 5-27
+0|Thăm bà Bạch|Medium shot at the door of a small flat: {whitecat} welcomes {X}, who carries a fruit basket
+1|Ban công đầy hoa|Sunny balcony crowded with colourful flowers: {whitecat} holds a green watering can over the flower pots
+2|Món ăn căng tin|Medium shot in {@oldroom}: {whitecat} puts two small dishes on the table for {X}
+3|Tự học ban đêm|Sepia night scene: {younglu} studies thick books by candlelight in a small dormitory room
+5|Cây đổ|Sepia scene: {younglu} saws a huge fallen tree in a factory yard after a storm
+7|Khen hơi quá|Medium shot in {@oldroom}: {X} holds back laughter, {Q} whispers to her
+9|Ngừng lời|Close shot in {@oldroom}: {whitecat} looks away with wet eyes, holding a cup of tea
+## 5-28
+0|Mưa giông|Medium shot in {@street} in heavy rain and lightning: {X} and {Q} run with a broken umbrella
+1|Quán trà ấm|Medium shot in {@teahouse}: a string of red chili peppers by the window, rain outside, {L} carries a teapot
+3|Chú Chuột đưa báo|Medium shot in {@teahouse}: {mouse} drinks tea at a small table
+5|Con đường xưa|Sepia scene: a very narrow muddy street in an old town, animals carrying baskets
+8|Đọc truyện|Medium shot in {@teahouse}: {X} stands and reads aloud from sheets of paper
+9|Lạnh nhạt|Close shot in {@teahouse}: {L} turns her face away coldly, wiping a cup
+11|Để nó qua đi|Close shot: {L} looks out of a rainy window with sad eyes, reflection on the glass
+## 5-29
+0|Lên tàu|Medium shot at a small railway station: {X} and {Q} board a green train
+1|Đôi vợ chồng già|Funny medium shot in {@train}: an old pig couple, the angry husband in a hat looks away, the wife in a dress holds a big pear
+3|Sức mạnh tình yêu|Close shot in {@train}: {X} whispers to {Q}, both giggle
+4|Tra báo cũ|Medium shot in {@library}: {X} and {Q} read big old newspapers
+7|Chàng hươu lên thành phố|Sepia scene: {younglu} with a tool bag enters a large city factory
+9|Lên phương Bắc|Sepia winter scene: {younglu} with a suitcase stands on a snowy railway platform
+10|Tàu về trong đêm|Night in {@train}: {X} leans her head on the window thinking, city lights pass outside
+## 5-30
+0|Mái dột|Funny medium shot in {@office}: water drips from the ceiling into buckets, {A} holds an umbrella indoors
+1|Nghe ghi âm|Medium shot in {@meeting}: {X} with headphones listens to an old tape recorder
+2|Sửa máy|Close shot: {Q} repairs an old tape recorder with a small screwdriver
+3|Con rồng thành suối|Storybook fantasy scene: a long gentle blue dragon leaves the sea and turns into a river through green hills
+5|Rơi nước mắt|Close shot in {@meeting}: {X} with headphones wipes tears from her eyes
+7|Luận văn|Medium shot in {@bedroom}: {M} sits at the desk typing on a laptop, a bag of snacks beside it, books everywhere
+9|Bánh kem|Night at a flat door: {A} holds a big cake, {M} raises her arms in joy
+10|Từng lá thư|Medium shot in {@office}: {X} reads letters with a warm smile, envelopes everywhere
+## 5-31
+0|Đài phát thanh|Medium shot in a small radio studio: {X} sits nervously in front of a big microphone
+2|Giấc mơ và bí mật|Close shot in a radio studio: {X} speaks into the microphone with sparkling eyes
+4|Bị mắng|Medium shot in {@office}: {N} scolds angrily holding a sheet of paper, {X} hangs her head
+6|Mâu thuẫn|Medium shot at {@riverbank}: {X} sits on a bench with a troubled face, {Q} sits beside her
+8|Bánh bao an ủi|Night in {@office}: {A} brings a plate of steaming white buns to {X}
+10|Tranh cầu và ong|Sepia scene: {younglu} sits at a desk and draws with a pencil on a sheet of paper, an open window beside him
+11|Quá khứ và hiện tại|Medium shot: {X} looks at an old photograph of the bridge while the real {@bridge} stands behind her
+## 5-32
+0|Số phận xưởng giấy|Wide shot in front of {@mill}: a crowd of animals argue, yellow construction machines nearby
+2|Miêu tả cây cầu|Medium shot at {@bridge}: {X} sits on the stone steps writing in a small yellow notebook
+3|Quay quảng cáo|Medium shot at {@bridge}: slim elegant gazelle models ride shiny motorcycles over the bridge
+4|Bắt chước người mẫu|Funny medium shot at {@bridge}: {X} walks like a fashion model with her nose up, {Q} laughs holding his camera
+5|Danh thiếp|Medium shot at {@bridge}: a crocodile in sunglasses and a white suit offers a small card to {Q}
+7|Phóng to ảnh|Night in {@office}: {Q} looks at a computer screen with an enlarged old photograph
+8|Chim gỗ nhỏ|Close shot of a small carved wooden bird standing on an old wooden table, sepia light
+9|Vừa lạ vừa quen|Close shot: {X} touches an old photograph and tries to remember, tilting her head
+## 5-33
+0|Mục tiêu duy nhất|Medium shot in {@office}: {X} looks at a wall of old photographs, {Q} arranges them in order
+3|Về nông thôn|Wide sunny shot of green vegetable fields, a small country bus, {X} and {Q} walk along the path
+5|Ông Vịt hái rau|Medium shot in a vegetable field: {duckpa} holds a big bunch of fresh green vegetables
+7|Viễn Sơn!|Medium shot in a vegetable field: {duckpa} points at an old photograph with great surprise, {X} gasps
+8|Chàng trai quần jean|Sepia old-photo look: {younglu} walks confidently past a rabbit, a sheep and a pig in grey work uniforms who stare at him
+9|Kỹ thuật viên giỏi|Sepia scene: {younglu} shows a machine drawing to other animal workers
+11|Gọi điện|Sunset on a country road: {X} talks on her smartphone, determined and happy
+## 5-34
+0|Tòa nhà cũ|Wide shot of an old grey office building with tall doors, {X} and {Q} look up at it
+2|Điền giấy tờ|Funny medium shot: {X} fills in a tall pile of forms at a counter, tired
+3|Cô Trương|Medium shot in {@archive}: {redpanda} pats dust off a cardboard box
+5|Tìm cả buổi chiều|Medium shot in {@archive}: {redpanda} on a ladder passes files down to {X}
+6|Đi phương Bắc|Sepia autumn scene: {younglu} with a suitcase stands before a train, big wooden machine crates behind him
+7|Lộc Viễn Sơn|Close shot in {@archive}: {X} reads an old file and whispers with wide eyes
+10|Cà phê đậm|Evening outside an old building: {Q} gives a hot paper cup of coffee to tired {X}
+## 5-35
+0|Bài báo mới|Close shot of a folded newspaper with a sepia photograph of an old stone bridge, lying on a wooden table with a cup of tea
+2|Lên tivi|Night in {@oldroom}: animal family watches an old television showing a stone bridge
+4|Ăn sáng ở quán trà|Morning in {@teahouse}: {X} eats breakfast at a small table
+6|Chiếc lá rơi|Close shot in {@teahouse}: {L} reads a newspaper, a green leaf floats down onto it
+7|Mất thăng bằng|Medium shot in {@teahouse}: {L} stumbles and holds on to an old table, {X} rushes to help
+9|Không phá cuộc sống người khác|Medium shot at {@riverbank}: {Q} speaks seriously to {X}, who nods
+11|Mong họ bình an|Night: {X} looks at the moon from a window, holding an old photograph to her chest
+## 5-36
+0|Thì thầm|Close night shot in {@street}: {Q} whispers into the ear of {X}, whose eyes open wide
+2|Chiều ở quán trà|Medium shot in {@teahouse}: sunny afternoon, {bearboss} drinks tea and smiles modestly
+5|Bổ dưa hấu|Medium shot in {@teahouse}: {L} cuts a big watermelon, {X} reaches for a plate but looks at the wall
+7|Bức ảnh trên tường|Close shot: a small framed sepia half-body portrait of {youngliu} hangs on a wooden wall
+8|Mặt sau tấm ảnh|Close shot in {@teahouse}: {Q} uses a small mirror to look behind a framed photograph
+10|Có phải là bà?|Medium shot in {@teahouse}: {X} asks timidly, {L} freezes with a plate in her hooves
+12|Từ từ thôi|Evening in {@street}: {X} looks sorry, {Q} puts a paw on her shoulder
+## 5-37
+0|Bà Liễu đến|Medium shot in {@office}: {L} stands at the door with a small handbag, {X} gets up in surprise
+2|Đi dọc bờ sông|Wide shot at a sunny riverside with willows: {X} and {L} walk slowly side by side
+4|Chàng trai mê bóng|Sepia scene in {@teahouse}: {younglu} cheers in front of an old television
+5|Dạy trẻ đọc|Sepia scene: {younglu} reads a book to small kittens and puppies under a tree
+7|Cầu hôn|Sepia scene: {younglu} bows to a stern old goat in a dark robe, {youngliu} peeks from behind a door
+9|Không thể đi cùng|Sepia autumn scene at {@bridge}: {youngliu} cries, {younglu} holds a suitcase
+11|Đợi anh ba năm|Close shot at the riverside: {L} looks at the water with tears and a soft smile
+12|Hai người trên cầu|Dreamy watercolor-like scene: {younglu} and {youngliu} on {@bridge}, green hills behind
+## 5-38
+0|Cả trấn bàn tán|Medium shot in {@street}: animal neighbours gather and gossip over newspapers
+2|Điện thoại dồn dập|Medium shot in {@office}: {A} and {X} answer ringing telephones
+4|Muốn viết ngay|Medium shot in {@office}: {X} argues excitedly with a sheet of paper in her paw
+5|Đã hỏi bà chưa?|Medium shot in {@office}: {Q} speaks calmly and seriously to {X}, whose ears droop
+8|Ngọn lửa bên kia sông|Night riverside: {X} walks alone, a small pile of leaves burns on the far bank
+10|Hồ sơ nhân sự|Medium shot in {@archive}: {X} reads an old folder at a table
+12|Đợi anh|Close night shot in {@bedroom}: {X} writes in a small yellow notebook by lamplight, touched
+## 5-39
+0|Ngày nào cũng ghé|Medium shot in {@teahouse}: {X} drinks tea, {L} sits across from her
+1|Chồng thư cũ|Close night shot in {@teahouse}: {L} opens a wooden box full of old yellowed letters
+4|Sa mạc|Sepia desert scene: {younglu} in a worker jacket stands before golden sand dunes at sunset
+6|Bãi biển|Dreamy scene: {younglu} and {youngliu} walk on a beach by a blue sea
+9|Khoanh từng ngày|Sepia scene: {youngliu} draws circles on a wall calendar in a teahouse, lonely
+10|Chụp lại thư|Night in {@bedroom}: {X} photographs old letters with her smartphone, {M} looks over her shoulder
+12|Ánh trăng|Close night shot: moonlight falls on old letters on a desk, {X} looks out of the window
+## 5-40
+0|Tin đồn trên mạng|Medium shot in {@office}: {X} stares at a computer screen, upset
+2|Ông chủ Gấu gọi|Medium shot in a modern office: {bearboss} shouts into a telephone, building models on the desk
+4|Xóa mấy đoạn này|Medium shot in {@office}: {N} crosses out lines on paper, {X} protests
+6|Cãi nhau|Dramatic medium shot in {@office}: {X} shouts angrily, {Q} stands silent, rain on the window
+8|Tia chớp|Wide night shot of a small old town in heavy rain, a white lightning bolt in the sky
+9|Quay lưng đi|Medium shot in {@office}: {Q} walks out of the door with his camera bag, {X} reaches out her paw
+11|A Kiệt đến an ủi|Night in {@bedroom}: {A} waves a paper fan and holds a food box, {X} sits sadly
+## 5-41
+0|Mất ngủ|Night in {@bedroom}: {X} lies awake in bed with open eyes
+1|Mễ Khả ngủ rồi|Medium night shot in {@bedroom}: {M} sleeps deeply on the bed in a white doctor coat, {X} sits by the window
+4|Sư tử đá|Moonlit {@bridge} with small stone lion statues on the railing
+6|Mất đi một người|Sepia scene: {youngliu} sits alone in an empty teahouse beside a cold cup of tea
+9|Hiểu ra|Close night shot: {X} holds an old letter with tears in her eyes
+10|Trời sáng|Wide dawn view from a window: sunrise over a small old town, laundry on a line
+11|Xin lỗi|Close shot at dawn: {X} types a message on her smartphone, nervous
+12|Tập nói xin lỗi|Funny medium shot: {X} practises speaking in front of a bathroom mirror with a sorry face
+## 5-42
+0|Chợ sáng|Wide lively morning market with vegetable stalls, a rabbit seller in an apron and a pig shopper with a basket stand in front
+2|Gặp ở cổng chợ|Medium shot at a market gate: {Q} waits with paws in pockets, {X} walks toward him shyly
+3|Nói thật lòng|Medium shot at a small street breakfast table with steaming buns: {X} speaks honestly, {Q} listens
+6|Ông ngoại từng là lính|Sepia scene in an old living room: an old silver fox in a simple soldier coat sits on a chair and tells a story to a small fox cub in a shirt
+8|Hỏi trước, viết sau|Close shot: {X} writes hard in a small yellow notebook at a breakfast table
+9|Làm lành chưa?|Medium shot in a hospital corridor: {M} in a white coat talks on her smartphone and winks
+11|Cùng cười|Warm morning shot in {@street}: {X} and {Q} walk side by side laughing
+## 5-43
+0|Đến quán trà|Medium shot in {@teahouse}: {X} and {Q} with baskets of vegetables talk to {L}
+2|Hộp nhỏ|Close shot in {@teahouse}: {L} opens a small wooden box with a wooden comb and a small carved bird
+3|Chiếc lược tự làm|Sepia scene: {younglu} carves a wooden comb with a small knife by a window
+6|Một điều kiện|Medium shot in {@teahouse}: {L} holds the hands of {X} and smiles gently
+8|Gõ từng câu|Night in {@bedroom}: {X} types at a computer with old letters beside her
+9|Biên lai cũ|Close shot: {X} finds a small old slip of paper inside an envelope, surprised
+10|Mễ Khả đi làm về|Night in {@bedroom}: {M} in a white coat drops her bag and smiles, papers on the table
+## 5-44
+0|Không tìm thấy|Medium shot in {@office}: {X} searches on a computer, disappointed
+2|Ký túc xá cũ|Wide shot of an old brick dormitory building with ivy, {X} and {Q} at the entrance
+3|Cầu thang cũ|Medium shot on old wooden stairs: {X} stumbles, {Q} holds her arm
+5|Bà cụ giặt đồ|Medium shot in a courtyard with laundry: an old hedgehog in an apron washes clothes and talks to {X}
+6|Chàng trai hay suy nghĩ|Sepia scene: {younglu} reads by the window of a small dormitory room
+8|Ông chủ Gấu áo lụa|Medium shot in {@meeting}: {bearboss} in a shiny silk shirt sits with crossed arms, {X} explains
+10|Cùng cười|Medium shot in {@meeting}: {bearboss} shakes hands with {N}, both laugh
+11|Viết tiếp đi|Medium shot in {@office}: {N} encourages {X} with a smile
+## 5-45
+0|Thái cực quyền|Morning by the river with willows: {L} practises tai chi gracefully, {X} sits on stone steps
+1|Khỉ con nghịch ngợm|Funny medium shot: little monkeys run past, a tea bowl breaks beside {X}
+2|Điều chưa từng kể|Close shot by the river: {L} holds a hot cup of tea with a serious face
+3|Tin dữ từ sa mạc|Sepia scene in {@teahouse}: {youngliu} covers her mouth in shock, letters fall to the floor
+4|Khóa những lá thư|Sepia night scene: {youngliu} locks a bundle of letters in a wooden cabinet
+7|Đốm trắng trên tai|Sepia close portrait: {younglu} smiling, a small white dot on his right ear
+9|Quầy đào|Medium shot in {@street}: a fruit stall full of pink peaches, an animal customer bargains
+10|Bộ chén mới|Medium shot in {@street}: {X} carries a box with a new tea set, determined
+## 5-46
+0|Đổi hướng|Medium shot in {@office}: {N} speaks kindly to {X}
+2|Quên ăn tối|Night in {@office}: {X} writes with great focus, an untouched dinner beside her
+4|A Kiệt hỏi|Medium shot in {@meeting}: {A} raises a paw with a worried face, {X} answers gently
+6|Dạo sông|Evening at {@riverbank}: {Q} gives a cup of hot milk tea to {X}
+7|Ném đá xuống sông|Medium shot by the river: small raccoon cubs throw stones into the water, splashes
+9|Đọc xong rồi|Medium shot in {@teahouse}: {L} holds a newspaper and laughs happily
+10|Xoa đầu|Close warm shot in {@teahouse}: {L} pats the head of {X} like a grandmother
+## 5-47
+0|Được yêu thích|Medium shot in {@street}: many animals read the same newspaper with touched faces
+1|Bảo tàng nhỏ|Medium shot in front of an old brick dormitory: {bearboss} points at it proudly with a big smile
+2|Thư của Tiểu Bạch|Close shot: a small white rabbit in a yellow sweater writes a letter at a desk
+4|Suýt phun trà|Funny medium shot in {@office}: {X} almost spits out her tea while reading a letter
+6|Lần sau nhé!|Funny medium shot in {@pot}: {X} runs out of the door, {A} holds a plate of potato pancakes
+8|Túi hồ sơ|Night in {@bedroom}: {X} puts a letter into a clear folder
+9|Còn sống không?|Close night shot: {X} draws a red circle in a small yellow notebook
+11|Mễ Khả trêu|Medium shot in {@bedroom}: {M} throws a paper ball into a basket and laughs at {X}
+## 5-48
+0|Sang trấn bên|Medium shot on a country road under repair: {X} and {Q} walk toward a small house
+2|Ông Thỏ và cháu|Medium shot in {@oldroom}: {rabbitpa} smiles, a small white bunny with a toy pulls his tail
+4|Bão cát|Sepia desert scene: a strong sandstorm hits small worker huts
+5|Đám cháy|Dramatic sepia scene: {younglu} supports a coughing rabbit worker in overalls, thick smoke from a building behind them
+7|Khăn đỏ trên cầu|Sepia winter scene: {younglu} stands alone on {@bridge} holding a red scarf
+8|Lặng lẽ rời đi|Sepia scene: {younglu} walks away with a suitcase, back view, a teahouse with red decorations far behind
+10|Vẫn từng gọi điện|Medium shot in {@oldroom}: {rabbitpa} speaks seriously, {X} listens with hope
+11|Đi Giang Thành|Medium shot in {@train}: {X} points at a map on her smartphone, {Q} looks at her
+## 5-49
+0|Lá thư mới|Medium shot in {@office}: {N} puts an envelope on the desk in front of {X}
+3|Tác giả già|Warm scene: {D} writes at a desk full of books by a window
+5|Nhảy lên vì vui|Funny medium shot in {@office}: {X} jumps with joy, {A} makes a kung-fu pose
+6|Cà phê nguội|Medium shot in {@office}: {Q} puts a bread bun next to {X}, caring look
+10|Phim cũ|Night in {@bedroom}: {M} watches an old movie on television hugging a pillow
+12|Câu hỏi cho ngày mai|Night in {@bedroom}: {X} writes questions in a small yellow notebook
+14|Bắt tay giùm nhé|Medium night shot in {@bedroom}: {M} shakes hands with {X} jokingly
+## 5-50
+0|Sương sớm|Foggy morning at a small railway station: {X} and {Q} stand beside a train
+2|Căng thẳng|Medium shot in {@train}: {X} with a bright red scarf looks nervous, {Q} watches her
+3|Trại hè|Funny night scene: a small silver fox cub hides under a blanket in a tent, scared by the wind
+5|Đọc sách ông viết|Close shot in {@train}: {X} reads a thin old book
+7|Đừng quên cây cầu|Dreamy misty view of {@bridge} at dawn
+9|Điều không buông được|Medium shot in {@train}: {Q} speaks softly, looking out of the window
+12|Thành phố hiện ra|Wide view from a train window: modern tall buildings appear out of the fog over a big river
+## 5-51
+0|Con phố yên tĩnh|Wide shot of a quiet old city street with big trees, {X} and {Q} walk to a door
+1|Người mở cửa|Medium shot: {D} opens a wooden door with a gentle surprised face
+2|Đánh cờ một mình|Medium shot on a sunny balcony in {@luhome}: a chessboard on a small table, {D} sits alone
+3|Nhìn ảnh rất lâu|Close shot in {@luhome}: {D} holds an old photograph with wet eyes
+4|Dây chuyền lá bạc|Close shot: {D} holds up a silver necklace with a small leaf pendant
+7|Xúc xích tự làm|Medium shot in a small dining room: {D} puts a plate of homemade sausages on the table, {X} and {Q} sit at the table
+9|Viết nhật ký|Quiet afternoon in {@luhome}: {D} writes a diary at a desk
+12|Nụ cười năm xưa|Warm close portrait in {@luhome}: {D} laughs happily, soft light
+## 5-52
+0|Con trai Lộc Minh|Medium shot in {@luhome}: {luming} arrives with fruit bags and hugs {D}
+3|Ông sợ|Close shot in a hallway: {luming} speaks quietly and worriedly to {X}
+4|Bờ sông Giang Thành|Wide golden late-afternoon shot of a big city river promenade, {D} walks slowly with {X}
+6|Ngồi nghỉ|Medium shot: {D} sits on a riverside bench looking at the water, melancholic
+9|Mấy tờ báo|Medium shot on a riverside bench: {X} gives newspapers to {D}
+10|Đọc say sưa|Close shot on a riverside bench: {D} reads a newspaper, deeply moved
+12|Nước Đào Khê|Close shot: {D} looks at the river at sunset, tears in his eyes
+13|A Kiệt gọi|Funny medium shot in {@pot}: {A} shouts into a telephone holding a ladle
+## 5-53
+0|Bài viết dài|Medium shot in {@office}: {X} gives a thick stack of pages to {N}
+2|Chuyện của hai người già|Medium shot in {@office}: {N} speaks seriously, {X} nods humbly
+5|Đến quán trà|Evening in {@teahouse}: {L} pours tea into small flower-shaped cups and smiles
+7|Khó mở lời|Close shot in {@teahouse}: {X} puts an old photograph on the table, hesitating
+8|Tay đặt lên ngực|Close shot in {@teahouse}: {L} presses her hoof to her chest, speechless
+11|May mà ông ổn|Close shot in {@teahouse}: {L} wipes tears and smiles
+13|Thở phào|Medium shot in {@teahouse}: {X} sighs in relief and holds the hand of {L}
+## 5-54
+0|Thức trắng đêm|Night in a simple old bedroom, full moon in the window: {L} sits on the bed
+1|Tôi muốn gặp ông ấy|Morning on a balcony: {L} speaks with determination to {X}
+4|Gọi cho Lộc Minh|Medium shot: {D} listens to a telephone in {@luhome}, moved, {luming} beside him
+5|Quán trà bận rộn|Medium shot in {@teahouse}: {A} hangs decorations and lanterns
+7|Áo mới màu xanh|Medium shot in front of a mirror: {L} holds up a new simple blue dress, smiling shyly
+9|Tập nói trước gương|Funny close shot: {L} practises a speech in front of a mirror
+11|Không hề căng thẳng|Funny medium shot in {@teahouse}: {L} scratches her arms nervously, {X} smiles
+13|Ba ngày ngắn quá|Medium shot in {@teahouse}: {L} pleads, {X} laughs warmly
+## 5-55
+0|Hôm nay nghỉ|Morning exterior of {@teahouse} with closed door, a small crowd of animals whispers on the street
+3|Xin giữ yên lặng|Medium shot in {@street}: {X} raises her paws to calm a crowd of animals
+4|Xuống xe|Medium shot: {D} in a neat suit steps out of a car in front of {@teahouse}
+5|Nhìn nhau|Emotional medium shot: {D} and {L} in a blue dress stand facing each other in front of the teahouse, silent
+7|Dây chuyền 50 năm|Close shot: {D} gives a silver leaf necklace to {L}, who cries
+9|Không chụp tấm nào|Medium shot: {X} watches from a distance with tears, her notebook closed
+12|Chỉ một câu|Close shot in warm morning light: {X} holds a newspaper and smiles
+## 5-56
+0|Cả trấn chào đón|Festive {@street}: cats, rabbits and dogs in clothes wave to {D}, who smiles shyly
+1|Canh bổ|Medium shot in {@pot}: {A} serves a big pot of soup to {D} and {L}
+4|Người hùng sửa cầu|Sepia scene: {younglu} leads animal workers repairing {@bridge} in high water
+5|Trở lại cây cầu|Wide golden shot of {@bridge}: {D} and {L} walk slowly together
+7|Hai chiếc bóng|Two long shadows on the stones of an old bridge at sunset, {D} and {L} from behind
+9|Cái ôm|Emotional close shot on {@bridge}: {L} hugs {D} gently at sunset
+10|Học dùng điện thoại|Funny medium shot in {@teahouse}: {luming} teaches {D} to use a smartphone, {L} laughs
+## 5-57
+0|Đi chơi núi|Wide sunny mountain road with green forest, a small yellow car drives up
+2|Thuốc say xe|Medium shot beside a small car: {M} gives a pill and a water bottle to {D}
+4|Ngô tươi|Medium shot at a mountain cottage restaurant: a plump badger farmer holds a basket of fresh corn
+5|Bánh ngô chiên|Medium shot in a rustic kitchen: {A} proudly fries golden corn cakes
+7|Trường mẫu giáo|Sunny yard: small kittens, puppies and bunnies sit in a circle playing drums and flutes
+8|Dọn về Đào Khê|Medium shot at an outdoor table: {D} speaks warmly, {luming} looks surprised and happy
+10|Thêm một điều ước|Close shot: {L} lowers her head with a shy happy smile, mountains behind
+## 5-58
+0|Ý tưởng triển lãm|Medium shot in {@office}: {X} explains excitedly with an old green tin box, {N} nods
+2|Dán ảnh|Medium shot in {@library}: {Q} hangs large old photographs on a wall
+4|A Kiệt chở ảnh|Medium shot in {@street}: {A} drives a tiny delivery van full of boxes
+5|Hỏng rồi!|Funny medium shot in {@street}: {A} stumbles and drops an open box, many photographs fly through the air
+6|Kiểm tra lại|Medium shot in {@library}: {X} kneels and checks photographs on the floor, {A} looks sorry
+8|Tấm ảnh dài|Medium shot in {@library}: {L} and {D} unroll a very long old photograph together
+10|Kể mãi không thôi|Medium shot in {@library}: old and young animals look at photographs on the walls
+11|Để mọi người nhớ|Close shot: {X} speaks modestly in front of a wall of old photographs
+## 5-59
+0|Cuộc họp bất ngờ|Medium shot in {@meeting}: animals sit around the table, {X} looks worried
+2|Tôi sắp nghỉ hưu|Close shot in {@meeting}: {N} speaks calmly, sunlight behind her
+3|Lặng người|Medium shot in {@meeting}: {X} and {A} stare with wide shocked eyes
+4|Đi khám bệnh|Medium shot in {@hospital}: an old owl doctor talks to {N}, who wears a scarf
+6|Tranh luận|Medium shot in {@meeting}: {A} argues with a white goose in glasses, both raise their arms
+9|Nói sự thật|Medium shot in {@meeting}: {N} places a hoof on a stack of newspapers, proud
+10|Sắp xếp lại|Evening in {@office}: {N} puts keys and a thick notebook in order on her desk
+12|Suýt cháy bếp|Funny medium shot in {@pot}: {A} cries while cooking, flames rise from the wok
+## 5-60
+0|Bàn làm việc đầy báo|Medium shot in {@office}: {N} stands behind a desk piled with old newspapers
+1|Cây bút cũ|Close shot in {@office}: {N} gives an old fountain pen to {X}
+3|Cháu ư?|Funny close shot: {X} points at herself in shock
+4|Ngày xưa bị mắng|Sepia scene: a young brown cow with short horns cries at a desk, an old strict bull in glasses scolds
+5|Tờ séc đầu tiên|Close shot in {@office}: {N} shows a small old slip of paper with a proud smile
+7|Lời dặn|Medium shot in {@office}: {N} speaks warmly, {X} sits up straight and nods
+9|Treo lại bức ảnh|Medium shot in {@office}: {N} straightens a crooked framed photograph on the wall
+## 5-61
+0|Tiệc chia tay|Wide festive night shot in {@pot}: decorations and tables full of dishes, {A} brings a big plate
+2|Thanh Tùng dẫn chương trình|Medium shot in {@pot}: {Q} holds a microphone, a little shy
+3|Mễ Khả đến muộn|Medium shot at the door of {@pot}: {M} in a white coat runs in breathless
+4|Cuốn sách ảnh|Close shot in {@pot}: {N} opens a photo album with a bamboo painting, touched
+6|Tân chủ nhiệm|Medium shot in {@pot}: {N} raises the paw of {X}, everybody claps
+8|Lời khuyên|Close shot in {@pot}: {N} talks kindly to nervous {X}
+10|Thuê được nhà|Medium shot in {@pot}: {D} happily shows a house key to {L}
+12|Đêm khuya|Quiet night in {@pot}: empty tables, warm lights, {A} wipes the counter
+## 5-62
+0|Chủ nhiệm bận rộn|Evening in {@office}: {X} works behind a big desk with piles of papers
+2|Nhà mới|Medium shot in a room being renovated: {D} hangs a photograph of a stone bridge on the wall
+4|Bình trà mỗi ngày|Morning in {@street}: {L} carries a teapot basket, smiling
+7|Đâm vào cửa|Funny medium shot in {@office}: {Q} bumps his head into a door
+8|Giấu điện thoại|Funny medium shot in {@office}: {Q} hides his smartphone behind his back, {X} looks suspicious
+10|A Kiệt nhắn lời|Medium shot in {@office}: {A} whispers mysteriously to {X}, holding back laughter
+11|Có chuyện gì thế?|Close shot: {X} holds an old fountain pen and thinks
+12|Bà Liễu cười|Close shot in {@teahouse}: {L} smiles secretly behind a teacup
+## 5-63
+0|Muốn cầu hôn|Night at a desk: {Q} looks at a small ring box, blushing
+2|Bản kế hoạch|Medium shot in {@bedroom}: {M} and {A} plan excitedly over a sheet of paper
+3|Tổng tài A Kiệt|Funny medium shot in {@teahouse}: {A} wears a big tie and proudly counts a few coins
+5|Rửa ảnh|Close shot in a red-lit darkroom: {Q} hangs photographs of a calico cat on a string
+6|Hoa tím|Medium shot in {@teahouse}: {L} brings a big bunch of purple flowers
+7|Tập cầm hoa|Funny medium shot in {@teahouse}: {A} teaches {Q} how to hold flowers, {Q} blushes
+8|Lo lắng|Medium shot in {@teahouse}: {Q} sits with lowered ears, {D} speaks to him kindly
+10|Tự hào|Rainy evening in {@street}: {Q} holds an umbrella over {X}, walking her home
+## 5-64
+0|Bài viết cuối|Dusk in {@office}: {X} stretches happily in front of her computer
+1|Cây cầu bắt đầu câu chuyện|Wide romantic dusk shot of {@bridge} with lanterns: {X} and {Q} walk toward it
+2|Trái tim bằng ảnh|{@bridge} at dusk decorated with many small photographs forming a big heart and purple flowers
+4|Bạn bè chờ sẵn|Medium shot at {@bridge} at dusk: {A} and {M} stand with other animals, excited and quiet
+5|Lấy anh nhé?|Romantic shot on {@bridge} at dusk: {Q} kneels and holds up a small ring box to {X}
+6|Em đồng ý!|Close shot on {@bridge}: {X} cries with happiness and nods, purple flowers around
+7|A Kiệt khóc to nhất|Funny medium shot: {A} cries loudly into a big handkerchief, {M} laughs beside him
+9|Cảm ơn ông bà|Warm shot on {@bridge}: {Q} bows to {D} and {L}, who stand hand in hand
+11|Đêm hạnh phúc nhất|Wide night shot of {@bridge} with glowing lanterns and stars: {X} and {Q} hug in the middle

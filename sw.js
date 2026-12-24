@@ -12,7 +12,7 @@
 "use strict";
 const P = "htt-", META = P + "meta", CORE = P + "core-", IMG = P + "img", AUDIO = P + "audio", FONT = P + "font";
 const BASE = self.registration.scope;               // https://…/tiengtrung_tonghop/
-const PAGES = ["index.html"].concat(["hom_nay", "hsk_lotrinh", "boya_learning", "doc_them", "luyen_tap", "ngu_phap", "album", "thong_ke", "nghe_tuvung"].map(p => `${p}/${p}.html`));
+const PAGES = ["index.html"].concat(["hom_nay", "hsk_lotrinh", "boya_learning", "doc_them", "luyen_tap", "ngu_phap", "album", "thong_ke", "nghe_tuvung", "hsk_truyen"].map(p => `${p}/${p}.html`));
 const EXTRA = ["shared/dict_vi.js", "shared/hanzi_parts.js", "shared/emoji_map.js", "shared/vocab_img_map.js", "doc_them/doc_index.js",
     "doc_them/doc_sents.js", "hsk_lotrinh/hsk_story_data.js", "manifest.webmanifest", "shared/icons/icon-192.png"];
 

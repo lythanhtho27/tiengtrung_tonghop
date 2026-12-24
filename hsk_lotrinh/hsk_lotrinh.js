@@ -540,6 +540,7 @@
                 <label><input type="radio" name="learn-mode" value="classic" ${mode === "classic" ? "checked" : ""}><span><b>🃏 Lật thẻ</b><small>Xem hết thẻ rồi làm trắc nghiệm</small></span></label>
             </div>
             <div class="btn-row end">
+                ${(window.HSK_TRUYEN_INDEX || {})[u.key] ? `<a class="btn" href="../hsk_truyen/hsk_truyen.html?u=${u.key}">🎬 Truyện có tiếng</a>` : ""}
                 ${hasAudio ? `<a class="btn" href="../nghe_tuvung/nghe_tuvung.html?level=${u.level}&unit=${u.n + 1}">🎧 Nghe bài này</a>` : ""}
                 ${r && (r.done || r.best) ? `<button class="btn btn-ghost-danger" data-go="reset" title="Bỏ đánh dấu hoàn thành bài này">↺ Đặt lại bài</button>` : ""}
                 ${r && r.done ? `<button class="btn" data-go="practice">Chỉ luyện tập</button>` : ""}
@@ -3075,6 +3076,9 @@
         writeSummary(); // cập nhật số từ đến hạn cho trang chủ mỗi lần mở trang
         // Mở thẳng kiểm tra xếp lớp: hsk_lotrinh.html?placement=1
         if (new URLSearchParams(location.search).get("placement")) openPlacementIntro();
+        // Mở thẳng hộp xem trước một bài: hsk_lotrinh.html?level=4&unit=1 (trang hsk_truyen dẫn sang)
+        const qUnit = +new URLSearchParams(location.search).get("unit");
+        if (qUnit && LEVELS[qLevel] && LEVELS[qLevel].units[qUnit - 1]) openUnitPreview(LEVELS[qLevel].units[qUnit - 1]);
         // Nhớ lại từ mới trong ngày: hsk_lotrinh.html?fresh=1 (dải nhắc ở Buổi học hôm nay)
         if (new URLSearchParams(location.search).get("fresh")) startFresh();
         // Đến giờ nhớ lại thì cập nhật kế hoạch hôm nay (chỉ khi đang ở tab Lộ trình và không trong phiên học)

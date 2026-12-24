@@ -37,6 +37,8 @@ hsk_lotrinh/          Lộ trình từ vựng HSK 1–6 (SRS, đọc nhanh)
   hsk_lotrinh.html/.css/.js, hsk_vocab_data.js, hsk_story_data.js (truyện nhỏ cho từng bài HSK 1–6, sinh tự động, nạp lười)
 nghe_tuvung/          Nghe từ vựng HSK (Phản xạ Active Recall & Podcast 100% offline): lời thoại đồng bộ + tải MP3/LRC từ audio/hsk_nghe/
   nghe_tuvung.html/.css/.js, audio_data.js (sinh tự động)
+hsk_truyen/           Truyện tranh có tiếng: mỗi bài HSK một truyện có giọng AI + tranh + chữ chạy theo (xem mục riêng)
+  hsk_truyen.html/.css/.js; sinh tự động: truyen_index.js, data/<cấp>-<bài từ 0>.js + .mp3, art/*.webp
 doc_them/             Đọc thêm: 447 bài (truyện dài, bài đọc, hội thoại, thành ngữ) + 14 đề luyện đọc HSK, bài tự dán, đọc lại bài khóa Boya
   doc_them.html/.css/.js; sinh tự động: doc_index.js (mục lục), doc_exams.js, texts/<nhóm>.js (nội dung bài, nạp lười), world_data.js
   comic_art.js (chế độ Truyện tranh: khung tranh + bong bóng thoại; `mergeBoya()` lấy tranh bài khóa từ `boya_learning/boya_art.js` cho bài `boya:<lesson_id>:<phần>`), comic_data.js (sinh tự động), comics/<series>/*.webp
@@ -65,6 +67,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
   doc_them_src/       Nguồn tài liệu đọc (sáng tác mới): hsk*.json, more_hsk*.json, series_s1..s5.json, series_s6_a/b/c.json, series_s7_a/b/c.json, series_s8_a/b/c.json, series_s9_a/b/c.json, series_s10_a/b/c.json, series_s11_a/b/c.json, series_s12_a/b/c.json, series_s13_a/b/c.json, series_s14_a/b/c.json, series_s15_a/b/c.json, series_s16_a/b/c.json, series_s17_a/b/c.json, series_s18_a/b/c.json, series_s19_a/b/c.json, furry_hsk4/5.json, furry_hsk4b/5b.json, furry_hsk4c/5c.json, furry_hsk4d/5d.json, furry_hsk4e/5e.json, dialogues.json, chengyu_a/b.json, exam_hsk4/5.json,
                       recap/sN.json (tóm tắt từng chương truyện dài + manh mối, quy cách ở recap/README.md), world/world.json (tab Thế giới Lục Lâm)
                       + BRIEF.md, BRIEF_MORE.md (quy cách viết từng loại), BRIEF_S6.md … BRIEF_S19.md (dàn ý bộ truyện s6–s19), BRIEF_FURRY.md (truyện ngắn furry) + vocab_hskN.txt
+  story_audio/        Giọng AI cho hsk_truyen: gen_story_audio.py, voices.json + voices/*.wav (giọng mẫu), cast_hsk<cấp>.json (ai nói câu nào); cache/ không commit
   comics/             Truyện tranh: characters.json, panels_<series>.json (kịch bản + người nói), gen_comics.py (Qwen-Image qua ComfyUI/diffusers), build_comics.py → doc_them/comic_data.js; xem README.md. Vẽ bằng Z-Image Turbo (12/2026, người dùng thấy đẹp): `gen_comics.py s10 --sd --width 960 --height 544`; **mô tả không dùng câu phủ định** (model vẽ ra cả thứ ghi "no …"). Chữ thoại là HTML: câu ≤ 20 chữ nổi trên tranh (`.cm-on`), câu dài nằm dưới
                       Tranh bài khóa Boya: characters_boya.json (phong cách chung, người thật), panels_boya_<quyển>.json (khóa `<lesson_id>_r<phần>`, `paras` = chỉ số đoạn), build_boya_art.py → boya_learning/boya_art.js; **phong cách không được nhắc "bảng/giấy/màn hình trống, tường trơn, chừa khoảng trống"** (Z-Image vẽ ra tấm bảng trắng to ở mọi tranh)
   scratch/            Script xử lý một lần (OCR, kiểm tra, sửa dữ liệu), chỉ để tham khảo
@@ -448,6 +451,18 @@ Người dùng thấy ôn chỉ có chữ nên nhàm chán (12/2026). Nguyên t�
   - Hàm: `resetProgress`, `confirmReset`, `undoPlacement`.
 - **Phát âm:** Web Speech API (`speechSynthesis`, giọng `zh-CN`).
 - **Lưu ý CSS:** không dùng `opacity: 0` trong `@keyframes` cho phần tử được hiện ra từ `hidden` / `display:none`. Từng có lỗi thẻ bị kẹt ở trạng thái trong suốt, vì vậy các animation `pop` và `fade` chỉ dùng `transform`.
+
+## Truyện tranh có tiếng (`hsk_truyen/`)
+
+- Người dùng muốn học từ vựng HSK bằng giọng AI tạo ở máy + truyện tranh + chữ chạy theo (12/2026), thứ tự cấp **5 → 6 → 4 → 1 → 2 → 3** (`ORDER`). Nguồn là truyện nhỏ của lộ trình (`hsk_story_data.js`).
+- **4 lượt** (`STEPS`): Xem & nghe (ẩn chữ) → Chạy theo chữ (chạm chữ để dừng và tra) → Nhại theo (nghỉ sau mỗi câu) → Nghe & kiểm tra (nghe câu, chọn nghĩa từ, tối đa 10 từ). Không ghi SRS; cuối bài dẫn sang `hsk_lotrinh.html?level=N&unit=M` (mở hộp xem trước bài).
+- **Key** `hsk_truyen_v1` = `{settings{py, vi, spd (tốc độ 0,6–1,2, mặc định 0,9: người dùng thấy 1× hơi nhanh nhưng giọng dẫn chậm thì buồn ngủ), gap (giây nghỉ sau mỗi câu ở lượt 1–2, mặc định 1)}, done{"4-0": {st: số lượt đã xong, q: % kiểm tra, at}}}` (đồng bộ). URL `?u=4-0`. Test: `window.__HT`.
+- **Thêm bài:** (1) `cast_hsk<cấp>.json`: `q` = [giọng, cách nói cảm xúc] theo thứ tự các cặp “…”, `say` = thêm dấu câu để ngắt nghỉ; (2) khung tranh vào `tools/comics/panels_hsk<cấp>.json` (`sents` = chỉ số câu trong cả truyện); (3) `bash tools/story_audio/chay.sh <bài…>` (tự chờ GPU, tts → align → build), vẽ tranh bằng `gen_comics.py hsk<cấp> --sd --width 960 --height 544 --only <bài>` trước khi `build`. TTS và sd-server không chạy cùng lúc trên GPU; script tự dừng khi GPU trống dưới 7GB.
+- **Làm cả cấp cho nhanh:** viết hai file chữ gọn `tools/story_audio/cast_hsk<cấp>.txt` (giọng) và `tools/comics/panels_hsk<cấp>.txt` (`## bài`, mỗi dòng `câu bắt đầu | nhãn Việt | mô tả tiếng Anh`), chạy `kich_ban.py <cấp>` để đổi sang JSON và kiểm tra; đọc truyện bằng `in_truyen.py 5-2 5-9`. Vẽ: `ve.sh <bài…>` (tự chờ GPU, mở/tắt sd-server; vẽ lại khung sai: xóa PNG rồi `SEED=2`), sau đó `gen_story_audio.py build <bài…>` mới xuất webp. Nhân vật + bối cảnh cố định ở `tools/comics/characters_hsk.json`. Lời dẫn nhanh quá ~5,1 chữ/giây được `build` giãn lại. Chạy trọn cấp: `ca_cap.sh 6 0 125` (bị ngắt thì chạy lại, chỉ làm phần thiếu).
+- **Giọng phải có cảm xúc** (người dùng chê bản đầu như robot, thiếu ngắt nghỉ): người dẫn nhái một mẫu kể chuyện tươi, tốc độ vừa (chỉ đạo từng câu thì lạc giọng; mẫu chậm thì người dùng buồn ngủ), xen kẽ nữ bài lẻ / nam bài chẵn; nhân vật dùng VoiceDesign chỉ đạo từng câu, 2 bản, chọn bản giống giọng gốc nhất. Độ giống giọng phải trừ vector trung bình mới phân biệt được người. 28 giọng ở `voices.json`, nghe thử ở `tools/story_audio/nghe_thu.html`.
+- Mô tả nhân vật thú **không dùng "woman/man/children"** (Z-Image vẽ thành người), cũng tránh "Grandma/Grandpa" trong tên (hay ra mặt người), nên ghi "furry goat head, standing upright on two legs". Câu phong cách mới (`look`/`body` trong `characters_hsk.json`, `build_prompt`): cảnh đứng trước, chỉ nhắc nhân vật khi khung có nhân vật; **không được nhắc "chừa nền trống / tường trơn"** (12/2026: gây nhân đôi nhân vật, tường trắng giữa trời, thú lạ ở cảnh cầu, phải vẽ lại cả HSK 5); phải xem lưới ảnh. FunASR chỉ so âm không dấu thanh nên không bắt được chữ đa âm đọc sai thanh.
+- Tiến độ làm từng cấp và việc còn dở: `HANDOFF.md`. Script kiểm tra (đủ chữ, mốc, lưới ảnh): `tools/story_audio/kiem_tra/`.
+- Sửa truyện ở `hsk_story_src` thì phải chạy lại cả ba bước cho bài đó (trang dùng bản chữ lưu trong `data/`).
 
 ## Các trang học (sau đợt nâng cấp 11/2026)
 
