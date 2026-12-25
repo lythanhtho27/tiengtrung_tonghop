@@ -43,6 +43,10 @@ def load(series):
     return chars, panels
 
 
+# cảnh có tư thế riêng: bỏ câu "đứng thẳng" trong mô tả nhân vật, không thì nằm giường cũng thành đứng
+POSE = re.compile(r"\b(lie|lies|lying|sits?|sitting|asleep|sleeps?|sleeping|kneels?|crawls?|crouch\w*|in bed|squats?|falls|climbs?|swims?|faints?|runs?|running|rides?|bows|curled|dances?|hides?)\b")
+
+
 def build_prompt(chars, scene):
     def rep(m):
         key = m.group(1)
@@ -50,15 +54,19 @@ def build_prompt(chars, scene):
             return chars["places"].get(key[1:], key[1:])
         return chars["characters"].get(key, key)
     body = re.sub(r"\{(@?\w+)\}", rep, scene)
+    pose = bool(POSE.search(scene.lower()))
+    if pose:
+        body = re.sub(r"standing upright on two legs(?: with two arms)?(, )?", r"with a human-like body\1", body)
     if "look" in chars:   # kiểu mới (characters_hsk.json): cảnh đứng trước; chỉ nhắc nhân vật thú khi khung có nhân vật
         who = [k for k in re.findall(r"\{(\w+)\}", scene) if k in chars["characters"]]
         rest = re.sub(r"\{@?\w+\}", "", scene).lower()
         other = re.search(chars["other_re"], rest)
         style = [chars["look"]]
         if who or other:
-            style.append(chars["body"])
-        if len(set(who)) == 1 and not other:
-            style.append("There is a single character in the picture.")
+            style.append(chars["body"].replace(" standing on two feet", "") if pose else chars["body"])
+        if who and not other:
+            n = len(set(who))
+            style.append("There is a single character in the picture." if n == 1 else "There are exactly %d characters in the picture." % n)
         return "%s. %s %s" % (body.rstrip(". "), " ".join(style), chars.get("suffix", ""))
     return "%s %s. %s" % (chars["style"], body.rstrip(". "), chars.get("suffix", ""))
 

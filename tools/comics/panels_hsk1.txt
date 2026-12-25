@@ -1,0 +1,90 @@
+## 1-0
+0|An An đến Bắc Kinh|Wide sunny shot in {@beijing}: {W} arrives with a big suitcase, excited
+1|Chiếc cốc của bố|Medium shot in {@dorm}: {W} holds a very big blue cup
+3|Sách tiếng Hán|Close shot in {@dorm}: {W} holds a red textbook proudly
+4|Tôi là món ăn!|Funny close shot at a table in {@eatery}: {W} holds a textbook and speaks loudly, beside her stands a brown dog with a furry dog head in a white apron, surprised
+6|Chào cô Món Ăn|Funny medium shot in {@eatery}: a brown dog waiter in an apron pours tea with a big smile for {W}
+## 1-1
+0|Đồ to đùng|Medium shot in {@beijing}: {W} pushes a huge wrapped package into a taxi
+2|Tivi à?|Medium shot inside a taxi: a brown dog driver with a cap looks back, {W} sits beside a huge wrapped package
+6|Tắc đường|Wide shot from above of a long traffic jam: colorful cars, buses and one yellow taxi in the middle, sunny road between trees
+8|Ăn thôi!|Funny medium shot inside a taxi: {W} opens a huge package full of food boxes, happy
+10|Bố gọi|Funny close shot inside a taxi: {W} with full cheeks holds a phone and a dumpling
+## 1-2
+0|Quán nhỏ sau trường|Wide shot of a tiny restaurant behind a university building, red lanterns
+1|Đọc tên món|Funny medium shot in {@eatery}: {W} stares at a long menu, confused
+4|Máy bay đến!|Medium shot in {@eatery}: a little puppy in a striped shirt throws a paper plane
+6|Rơi vào trà|Funny close shot in {@eatery}: a paper plane lands in a cup of tea, {W} is surprised
+7|Xin lỗi, xin lỗi!|Medium shot in {@eatery}: a brown dog cook in an apron bows and apologises, {W} laughs
+9|Máy bay uống nước|Close shot in {@eatery}: a little puppy in a striped shirt puts a glass of water beside a wet paper plane
+## 1-3
+0|Đến trường|Wide sunny shot in {@campus}: {W} walks with a red textbook
+1|Bác chó uống trà|Medium shot in a school entrance hall: an old brown dog with floppy ears and a short thin tail in a blue jacket sits on a chair with a cup of tea, {W} waves at him
+5|Sau ghế có người|Funny medium shot in a school entrance hall: {P} tries to hide behind a tiny wooden chair, much too big for it
+8|Ai đó?|Medium shot in a school entrance hall: {W} points curiously, {dogsir} smiles
+10|Tôi không ở đây!|Funny close shot in a school entrance hall: {P} covers his eyes with both paws behind a tiny wooden chair
+## 1-4
+0|Muốn về nhà|Medium evening shot in {@campus}: {W} with a heavy backpack looks tired
+1|Lên taxi|Medium shot inside a taxi: {W} sits in the back, a monkey driver with a cap looks in the mirror
+4|Chín người|Dreamy scene in a sunny kitchen: a big family of nine red-brown squirrels in aprons cooks together
+6|Ga tàu hỏa!|Funny shot before a big train station at dusk: {W} stands beside a taxi, shocked
+9|Nhiều nhà quá|Funny medium shot before a big train station: a monkey driver with a cap scratches his head, {W} holds her head
+## 1-5
+0|Lạnh quá|Medium shot in {@dorm}: {W} shivers and holds a phone, snow outside the window
+2|Áo che hết mắt|Funny medium shot in an empty school corridor: one single huge round pile of colorful coats and scarves on two tiny feet, a fluffy red-brown tail sticks out behind
+4|Cô Bạch|Medium shot in a school corridor: {B} looks at a huge pile of coats, surprised
+7|Em ở trong này|Funny close shot in a school corridor: {W} peeks out of a huge pile of scarves
+8|Cô muốn mua|Funny medium shot in a school corridor: {B} shivers with cold and touches a thick coat, {W} laughs
+## 1-6
+0|Đi ăn trưa|Medium shot in {@eatery}: {W} enters, hungry
+1|Hết cơm rồi|Medium shot in {@eatery}: a slim white cat waitress in an apron shows an empty rice pot to {W}
+4|Chín bát cơm|Funny medium shot in {@eatery}: {P} sits behind two tall stacks of rice bowls
+6|Tôi tên là Cơm|Funny medium shot in {@eatery}: {W} points happily, {P} blushes with rice on his cheeks
+8|Mai gặp nhé|Medium shot in {@eatery}: {W} waves goodbye, {P} waves back shyly with chopsticks
+## 1-7
+0|Quả táo trên bàn|Close morning shot in {@classroom}: a shiny red apple on a wooden desk, {W} looks at it
+2|Táo của cô ạ?|Medium shot in {@classroom}: {W} shows a red apple to {B}
+5|Ăn được không?|Funny close shot in {@classroom}: {W} looks hungrily at a red apple
+7|Viết lời cảm ơn|Medium shot in {@classroom}: {W} writes on a small note, an apple core beside her
+9|Có chữ trả lời|Close afternoon shot in {@classroom}: {W} reads a small folded note, smiling
+## 1-8
+0|Trời nóng|Wide hot sunny shot of a small fruit shop near a university gate, piles of red apples
+2|Ai mua táo?|Medium shot in a small fruit shop: {W} asks a pig shopkeeper in an apron
+6|Canh trên ghế|Funny medium shot in a small fruit shop: {W} stands on a chair and watches like a detective
+8|Ngủ mất rồi|Medium shot in a small fruit shop: {W} sleeps on a chair, a big black and white panda tiptoes away with an apple
+9|Cốc nước của ai?|Close shot in a small fruit shop: a glass of water stands on a chair, {W} looks puzzled
+## 1-9
+0|Em muốn uống sách!|Funny medium shot in {@classroom}: {W} raises her paw and speaks loudly
+2|Uống sách?|Funny medium shot in {@classroom}: {B} holds a book and a glass, amazed, {W} blushes
+5|Có nước trên bàn|Close shot in {@classroom}: a glass of water and a plate of fruit on a wooden desk, {W} is surprised
+7|Mảnh giấy nhỏ|Close shot in {@classroom}: {W} holds a small folded note
+8|Ai viết thế?|Funny medium shot in {@classroom}: {W} asks loudly, {P} hides his face behind a book in the back row
+## 1-10
+0|Tiểu Vũ sang chơi|Medium sunny shot at the door of {@dorm}: {Y} waves
+2|Đang ngủ|Medium shot in {@dorm}: {W} sleeps on a bed, {Y} sits on a chair beside her and listens
+5|Chị nói tiếng Hán!|Medium shot in {@dorm}: {W} sits up in bed happily, {Y} jumps with excitement
+7|Đại Sơn là ai?|Funny dreamy scene: {P} sits on top of a huge mountain of white rice in clouds
+8|Bạn học thôi mà|Close shot in {@dorm}: {W} blushes, {Y} grins
+## 1-11
+0|Mưa rồi|Medium shot at a school door in heavy rain: {W} looks at the grey sky
+2|A lô|Close shot at a school window with raindrops: {W} talks on the phone, surprised
+6|Trong mưa|Medium shot in heavy rain in {@campus}: {P} stands wet and smiles, {W} comes down the steps
+9|Ở sau lưng tớ|Romantic rainy shot in {@campus}: {W} walks dry close behind the broad back of {P}
+## 1-12
+0|Chữ dưới quả táo|Close shot in {@classroom}: {W} lifts a red apple from a small note
+3|Chữ to quá|Funny close shot in {@classroom}: {W} looks at a small note through a magnifying glass
+4|Cả lớp viết chữ|Medium shot in {@classroom}: a cat, a dog and a goat in student clothes write on paper at desks, {B} watches happily
+7|Xem từng chữ|Medium shot in {@classroom}: {W} compares sheets of paper like a detective
+8|Chỗ trống|Quiet shot in {@classroom}: one empty chair at an empty wooden desk, {W} looks at it
+## 1-13
+0|Không có táo|Medium shot in {@classroom} on a grey cold day: {W} looks at her empty desk, {B} stands beside
+4|Vào viện thăm|Medium shot in {@hospital}: {W} comes in, {P} sits on a chair in many thick clothes
+7|Khỏe rồi|Medium shot in {@hospital}: a white goat with a furry goat head, long beard and horns in a white coat smiles, {P} looks away
+8|Thích cơm bệnh viện|Funny medium shot in {@hospital}: {P} happily eats a big bowl of rice in bed
+10|Quả táo dưới ghế|Low close shot at the floor in {@hospital}: a red apple lies on the floor under a wooden chair, {W} kneels and looks at it
+## 1-14
+0|Núp sau ghế|Medium shot in {@classroom}: {W} hides behind a chair, only her eyes and fluffy tail visible
+2|Có người đến|Medium shot in {@classroom}: {P} puts a red apple on a wooden desk carefully
+4|Bắt được rồi!|Funny medium shot in {@classroom}: {W} jumps out from behind a chair, {P} is frightened
+7|Lời thật lòng|Medium shot in {@classroom}: {P} speaks shyly with lowered head, {W} is touched
+9|Hôm nay có bạn|Warm close shot in {@classroom}: {W} and {P} smile at each other, a red apple between them

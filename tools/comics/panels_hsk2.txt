@@ -1,0 +1,89 @@
+## 2-0
+0|Bạn cùng phòng mới|Medium shot in {@dorm}: {X} arrives with boxes, {W} helps her
+2|Cả trăm tờ báo|Funny medium shot in {@dorm}: {X} hugs a huge pile of newspapers, {W} laughs
+5|Ai hát thế?|Night shot in {@dorm}: {W} sits in bed with her paws on her ears, {X} reads a newspaper
+8|Chào mừng|Funny night shot in a corridor: {P} stands with a flower in his hand, embarrassed, {W} and {X} look out of a door
+## 2-1
+0|Đi chèo thuyền|Wide sunny shot of a lake in a park with small wooden boats, {W} and {X} on the shore
+2|Mặc nhầm áo|Funny medium shot at a lake shore: {P} runs in a red basketball outfit
+5|Thuyền nhỏ, người to|Funny shot on a lake: {P} steps into a tiny boat, water comes in
+7|Xuống đi!|Funny medium shot on a lake: {X} shouts, {P} holds the edge of a sinking boat in fear
+9|Đánh bóng rổ thôi|Medium shot at a lake shore: {W}, {X} and {P} all wet, laugh with a basketball
+## 2-2
+0|Em trai đến chơi|Medium shot in {@dorm}: {X} with a school bag talks to {W}
+2|Có thấy em bé không?|Medium shot in {@eatery}: {W} shows a small height with her paw to a curly white sheep with a furry sheep head and black nose in an apron
+5|Người rất cao|Funny low angle shot in {@eatery}: a very tall slim calico tomcat with a furry cat face in a sports jacket greets small {W}
+8|Mười cốc sữa|Funny close shot at a wooden table: {W} sits behind ten glasses of milk, red lanterns above
+## 2-3
+0|Anh trai cho táo|Medium shot before a fruit shop: a bigger black and white panda in a blue work vest gives a bag of red apples to {P}
+3|Trên xe buýt|Medium shot inside a bus: {P} with a bag of red apples sits beside {W}, a puppy, a kitten and a bunny stare at the apples
+6|Ai cũng xin|Funny medium shot inside a bus: a puppy, a kitten, a bunny and a duckling reach for apples, {P} gives them away
+7|Còn một quả|Close shot inside a bus: {P} sits alone and looks at one last red apple in his paw
+9|Cái này của em|Warm close shot inside a bus: {P} gives a red apple to {W}
+## 2-4
+0|Ra sân bay|Medium shot in an airport hall: {W} and {X} wait with flowers
+2|Áo đỏ kìa!|Funny medium shot in an airport hall: {X} runs with open arms to a tall horse with a furry horse head in a red coat seen from behind
+4|Nhầm người|Funny medium shot in an airport hall: an embarrassed horse with a furry horse head in a red coat looks at {X}, behind them {sis} laughs
+6|Ba mươi quả trứng|Medium shot in {@classroom}: {sis} puts a big basket of eggs on a desk, {W} is happy
+8|Đỏ hơn áo đỏ|Funny close shot in {@classroom}: {P} blushes deep red, {sis} smiles
+## 2-5
+0|Mai thi|Night shot in {@dorm}: {W} is sleepy over a book, {X} has an idea
+2|Quán cà phê|Medium shot in a cozy coffee shop: {X} and {W} at a counter
+4|Sáu cốc|Funny close shot in a cozy coffee shop: {W} with huge open eyes behind six empty coffee cups
+5|Vào thi|Medium shot in {@classroom}: {W} looks at an exam sheet with heavy eyelids
+7|Hết giờ rồi|Funny medium shot in {@classroom}: {W} sleeps on the desk, {B} taps her shoulder
+## 2-6
+0|Đi chơi xa|Wide sunny shot: {W}, {X} and {P} walk on a country road between green hills
+2|Mệt quá|Funny shot on a country road: {P} walks slowly far behind, tongue out, {W} walks ahead
+4|Mất tích rồi!|Medium shot on a country road: {W} and {X} run back, worried
+6|Dưa hấu đây!|Medium shot at a roadside stall with a pile of green watermelons under an umbrella: {P} calls loudly
+9|Bán một, ăn một|Funny close shot at a roadside watermelon stall: {P} eats a big red slice of watermelon, very happy
+## 2-7
+0|Sữa trước cửa|Close morning shot at a wooden door: two glasses of milk stand on a small stool
+1|Cốc rỗng!|Medium shot at a wooden door: {X} looks at an empty glass, shocked
+2|Thám tử Tiểu Dữu|Funny medium shot in a courtyard: {X} with a magnifying glass, {W} yawns behind her
+3|Hỏi người chạy bộ|Medium shot in a sunny courtyard: {X} talks to two jogging goats in sports clothes
+6|Bắt quả tang|Funny close shot behind a wooden door: {Y} holds an empty glass, white milk around her mouth
+8|Cao hơn anh Đại Sơn|Funny medium shot in a sunny courtyard: {P} laughs and looks down at {Y}, who stretches one arm up high
+## 2-8
+0|Dậy lúc năm giờ|Dawn shot in a small bedroom: {dogsir} stretches beside a bed
+2|Muốn đi xem phim|Medium shot in a school entrance hall: {dogsir} talks to {W} about a ticket, worried
+5|Vé rẻ|Medium shot in a school entrance hall: {W} proudly holds two small tickets
+6|Sáu giờ sáng?|Funny close shot in a school entrance hall: {X} looks at two small tickets, amazed, {W} covers her mouth
+8|Không sao|Dawn shot before a cinema: {dogsir} walks happily arm in arm with a white poodle in a dress
+## 2-9
+0|Quà sinh nhật|Medium shot in {@dorm}: {W} gives a new wristwatch in a small box to {P}
+2|Buồn thiu|Medium shot in {@campus}: {P} sits sad with a football, {X} asks him
+4|Đừng nói nhé|Close shot in {@campus}: {P} whispers to {X}
+6|Tiếng gì thế?|Funny close shot in {@campus}: {X} listens with her ear at the long sleeve of {P}
+7|Trên tay mà!|Funny medium shot in {@campus}: {P} pulls up a long sleeve and finds a wristwatch on his arm, {X} laughs
+## 2-10
+0|Tiểu Vũ hỏi|Evening shot in {@dorm}: {W} at a desk, {Y} comes in
+2|Mười quả dưa hấu|Funny dreamy scene: {P} sits among ten green watermelons, nine of them eaten
+3|Dễ quá|Medium shot in {@dorm}: {W} answers confidently, {Y} shakes her head
+6|Còn đau bụng!|Funny close shot in {@dorm}: {Y} laughs loudly, {W} is surprised
+7|Phải vận động|Funny evening shot in a courtyard: {P} dances with a round belly under a lamp
+## 2-11
+0|Tuyết đầu tiên|Wide snowy shot in {@campus}: {W} in a new red coat runs with open arms
+2|Người tuyết|Medium snowy shot in {@campus}: {P} stands beside a huge snowman, {W} looks up at it
+4|Họ Bạch!|Funny snowy shot in {@campus}: a snowman with two long rabbit ears of snow, {B} laughs beside {W} and {P}
+6|Áo trắng thành hồng|Funny medium shot in a laundry room: {W} holds up a pink shirt, shocked
+8|Nghỉ đi|Funny medium shot in {@dorm}: {X} wears a pink shirt and pats the shoulder of {W}
+## 2-12
+0|Thèm thịt cừu|Medium shot in {@dorm} on a grey day: {W} types on her phone and dreams of a steaming hotpot
+2|Mua thuốc rồi!|Funny medium shot at the door of {@dorm}: {P} out of breath holds a big bag of medicine boxes
+4|Có ốm đâu|Medium shot in {@dorm}: {W} is puzzled, {P} is worried
+5|Viết sai rồi|Funny close shot in {@dorm}: {X} laughs with a phone in her hand, {W} blushes
+7|Đi ăn thôi|Medium shot in {@eatery}: {W}, {X} and {P} sit around a steaming hotpot
+## 2-13
+0|Đi bơi|Medium sunny shot on a long road: {W} and {X} walk with swim bags, tired
+2|Cá to mười tệ|Medium shot at a roadside near a river: a brown hen with a beak and a red comb in an apron sits beside an empty bucket and calls
+5|Tờ vé|Close shot at a roadside near a river: a brown hen with a beak and a red comb in an apron gives a paper ticket to {W}
+7|Cá còn dưới nước|Funny shot on a river: a rooster in a straw hat sits in a tiny boat with a fishing rod, asleep
+8|Bơi đi tìm|Funny medium shot at a river bank: {X} laughs and points at the water, {W} holds a paper ticket
+## 2-14
+0|Mất xe đạp|Medium shot in {@campus}: {P} stands sad with hanging arms beside an empty metal rack
+2|Tiểu Dữu biết|Medium shot in {@campus}: {X} smiles and points at a trail of water on the ground, {P} looks
+4|An An rửa xe|Medium sunny shot beside a school building: {W} washes a bicycle with a sponge and foam
+7|Đẹp nhất!|Funny romantic close shot beside a school building: {P} looks dreamily at {W}, soap bubbles in the air
+8|Nói cái xe à?|Funny medium shot beside a school building: {X} grins, {P} blushes deep red

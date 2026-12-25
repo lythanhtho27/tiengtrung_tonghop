@@ -80,7 +80,7 @@
 0|Bài thứ hai|Medium shot in {@office}: {X} reads a fresh newspaper, a big pile of letters around her
 2|Thời phồn thịnh|Warm sepia night scene: {@bridge} crowded with young animals in 1970s clothes, lanterns, laughter
 4|Hoa tai hoa đào|Close shot: {X} looks through a magnifying glass at an old photograph with excitement
-5|Món quà|Dreamy sepia scene by a riverside wall: {younglu} gives a tiny peach-blossom earring to {youngliu}
+5|Món quà|Dreamy sepia scene by a riverside wall: {younglu} and {youngliu} sit side by side on a bench, he holds out a tiny peach-blossom earring, she smiles
 7|Bão tuyết|Medium shot in {@street} in a snowstorm: {X} shivers and walks against the wind
 8|Trú trong hiệu sách|Medium shot in a small warm bookshop: {X} reads an old book, snow falling behind the window
 11|Mạnh dạn phát biểu|Medium shot in {@meeting}: {X} stands and speaks bravely, {A} raises a paw jokingly

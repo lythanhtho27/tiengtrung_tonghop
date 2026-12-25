@@ -1,0 +1,194 @@
+## 3-0
+0|Chuyển nhà|Medium shot in {@hall}: {W} and {X} sit exhausted on cardboard boxes
+3|Đại Sơn đến giúp|Medium shot in {@hall}: {P} carries a big wooden table alone, {W} watches
+5|Cô Cao tầng một|Medium shot in {@hall}: {gao} greets {W} and {X} warmly
+8|Tiếng hát mười rưỡi|Funny night shot in {@newhome}: {W} and {X} cover their ears with pillows
+9|Ai ở bên cạnh?|Medium shot in {@hall}: {gao} smiles mysteriously and closes a door, {W} stands outside
+## 3-1
+0|Nhờ một tay|Medium shot in a teacher office full of books: {B} points at a pile of books, {W} nods
+2|Ba cái bánh bao|Still life close shot: an open cloth bag full of steaming white baozi on a wooden chair, a tall bookshelf behind
+3|Bánh đâu rồi?|Funny medium shot in a teacher office full of books: {W} looks into an empty bag, {B} has crumbs on her mouth
+5|Mời em ăn cơm|Medium shot in {@eatery}: {B} and {W} at a table full of big dishes
+7|Cuộc thi mùa thu|Medium shot in {@eatery}: {B} speaks seriously to {W}, dishes on the table between them
+9|Lần sau đừng ăn|Funny close shot in {@eatery}: {W} hugs her bag and grins, {B} laughs
+## 3-2
+0|Lại tiếng hát|Night shot in {@newhome}: {W} and {X} listen in the dark
+2|Tủ lạnh biết hát?|Funny night shot in {@newhome}: {X} opens a glowing fridge and takes milk
+3|Người tầng hai|Medium shot in {@hall}: a thin young goat in a shirt with a nervous face stands at a door, {X} and {W} ask him
+6|Cô Cao tưới hoa|Medium sunny shot in a small garden: {gao} waters flowers, {W} and {X} talk to her
+8|Ghi manh mối|Close shot in {@newhome}: {X} writes in a notebook like a detective
+## 3-3
+0|Mùa xuân|Wide spring shot in {@campus}: trees full of pink flowers
+2|Đi muộn ba lần|Funny medium shot in {@classroom}: {P} sneaks in late, {W} looks at him
+4|Cậu sao thế?|Medium shot in {@campus}: {W} asks with concern, {P} looks away
+6|Áo sơ mi trắng|Medium shot at a supermarket door: {W} with a basket peeks from behind a shelf at {P}
+9|Trứng đâu?|Medium shot in {@newhome}: {X} in an apron asks, {W} stands sad with an empty bag
+## 3-4
+0|Không học vào|Medium shot in {@newhome}: {W} stares at a book, absent-minded, {X} looks at her
+3|Mang bánh sang|Medium shot in {@hall}: {X} and {W} carry a big cake to a wooden door
+6|Phòng tối om|Medium shot in {@hall}: {majia} looks out of a half-open door of a dark room, {X} holds a big cake
+8|Đôi giày khổng lồ|Still life close shot at the floor: an empty pair of huge white sneakers on a small mat before a half-open wooden door, dark room behind
+9|Thì thầm|Close shot in {@hall}: {W} whispers to {X}, eyes wide
+## 3-5
+0|Thư của Đại Sơn|Medium shot in {@newhome}: {W} looks sadly at a laptop, {X} behind her
+3|Theo dõi|Funny medium shot in a subway train: {X} hides in a thick winter coat behind a newspaper, {W} beside her, far away {P} stands
+5|Biến mất|Medium shot in a big shopping mall: {W} and {X} look around
+7|Trong thang máy|Funny medium shot: elevator doors open, {P} stands inside, shocked, {W} and {X} outside
+9|Xem động vật|Funny close shot in an elevator: {X} holds up a map with a serious face, {P} is puzzled
+## 3-6
+0|Bị sốt|Medium shot in {@newhome}: {W} lies on a sofa under a blanket, sleepy, a thermometer in her mouth
+2|Bát mì của cô Cao|Medium shot in {@newhome}: {gao} brings a bowl of noodles to {W}, who sits on a sofa under a blanket
+6|Áp tai vào cửa|Funny night shot in {@hall}: {X} presses her ear to a wooden door
+8|Không phải tiếng Hán|Medium night shot in {@newhome}: {X} speaks excitedly, {W} is surprised
+9|Nghe không hiểu|Funny night shot in {@hall}: {W} wrapped in a blanket and {X} both press their ears to a wooden door
+## 3-7
+0|Ôn bài|Medium shot in {@newhome}: {W} studies at a table, {X} runs in
+4|Hai cái cốc|Medium shot in {@oldroom}: a table with two cups and half an apple, {X} looks at them, {majia} stands behind
+6|Suy luận|Medium shot in {@newhome}: {X} walks up and down with a notebook like a detective, {W} listens
+7|Giày to, thích táo|Dreamy night still life: a huge round dark shadow with two small round ears on a lit yellow curtain, a red apple on a table under a lamp
+8|Chỉ quen một người…|Close shot in {@newhome}: {W} stops smiling, thoughtful
+## 3-8
+0|Ra công viên|Medium sunny shot in a park: {P} gives a glass of apple juice to {W} on a bench
+2|Chuyện không cười|Funny medium shot in a park: {P} tells a story with big gestures, {W} stays serious on a bench
+5|Điện thoại reo|Medium shot in a park: {P} holds his phone in panic, {W} looks at him
+8|Gió nổi|Medium windy shot in a park with flying leaves: {P} speaks with concern, {W} looks away
+10|Bỏ đi|Windy shot in a park: {W} walks away, {P} stands sad beside a full glass of juice on a bench
+## 3-9
+0|Bức tranh trên bảng|Medium shot in {@classroom}: a big colorful chalk drawing of a river, red flowers and a long-haired squirrel in a garden, {W} and {B} look at it
+3|Mặt đỏ|Funny close shot in {@classroom}: {P} blushes, chalk dust on his paws
+4|Không phải mình|Close shot in {@classroom}: {W} touches her short fur, sad and angry
+6|Hộ chiếu|Night shot in {@newhome}: {W} finds a small green booklet in a drawer
+7|Ngày xưa tóc dài|Dreamy scene beside a village river with palm trees: a young squirrel with long hair and a fluffy tail in a white dress smiles
+9|Không dám hỏi|Night shot in {@newhome}: {W} sits at a window hugging her knees, thinking
+## 3-10
+0|Cuốn sổ vàng|Medium shot in {@newhome}: {gao} gives a yellow notebook to happy {X}
+3|Cơ hội tốt!|Funny medium shot in a small garden: {X} with a yellow notebook questions {P} like a detective
+5|Nhìn trời nhìn hoa|Funny medium shot in a small garden: {P} looks up at the sky nervously, {X} stares at him
+6|Còn nhớ sinh nhật em?|Medium shot in a small garden: {W} asks hopefully, {P} sweats
+8|Quay đi|Medium shot in a small garden: {W} walks away sadly, {X} writes in a yellow notebook
+## 3-11
+0|Ghế trống|Medium hot summer shot in {@classroom}: {W} looks at an empty chair beside her, {B} teaches in front
+4|Chạy đến viện|Medium shot in a hospital corridor: {W} runs
+5|Khám chân|Funny medium shot in {@hospital}: {P} sits on a bed and holds up one foot, a white goat with a furry goat head, horns and long beard in a white coat looks at it
+8|Cô gái ở góc phòng|Medium shot in {@hospital}: {yue_ma} sits on a chair in the corner and talks, {W} stands at the door
+11|Dạy… đi bộ|Funny close shot in {@hospital}: {P} sweats and smiles nervously, {W} looks suspicious
+## 3-12
+0|Hoa đỏ khắp phố|Wide shot in {@beijing} decorated with many red flowers
+1|Nghe thấy rồi|Medium shot in {@hall}: {W} stands frozen before a half-open door, inside {P} and {yue_ma} talk
+3|Đại Sơn sắp cưới!|Medium shot in {@newhome}: {W} runs in upset, {X} sits before a television with her mouth open
+6|Ông Mã mời|Medium shot in {@newhome}: {majia} at the door holds out a red invitation card, {W} forces a smile
+## 3-13
+0|Đám cưới|Wide shot in an old restaurant decorated in red: rabbits, goats and ducks in nice clothes sit at round tables and fan themselves
+3|Không dám vào|Medium shot at the door of an old restaurant decorated in red: {W} stands nervously, {X} waves from inside
+5|Không phải Đại Sơn|Medium shot in an old restaurant decorated in red: a cream-colored pony with a furry pony head in a long red dress holds hands with a grey goat with a furry goat head in a black suit, both standing on two legs
+8|Cất tiếng hát|Medium shot in an old restaurant decorated in red: {P} in a white shirt sings with a notebook in his hand
+10|Là cậu!|Funny close shot in an old restaurant decorated in red: {W} points with an open mouth, amazed
+## 3-14
+0|Tập hát mỗi tối|Medium night shot in {@oldroom}: {P} sings from a notebook, {majia} sits on the sofa and claps his hands
+2|Chẳng hiểu chữ nào|Funny medium shot in an old restaurant decorated in red: {W}, {X} and {P} laugh
+3|Hát lại lần nữa|Medium shot in {@newhome} with a birthday cake: {P} sings slowly, {W} listens
+4|Bài hát của mẹ|Dreamy scene in a warm village kitchen: a mother red-brown squirrel sings to a small squirrel with a fluffy tail
+6|Khóc|Close shot in {@newhome}: {W} cries with a smile, a birthday cake with candles before her
+7|Chiếc quần quá dài|Funny medium shot in {@newhome}: {W} holds up very long blue trousers, {P} is embarrassed
+9|Ăn mì đi!|Funny close shot in {@newhome}: {P} blushes behind a bowl of noodles with chopsticks
+## 3-15
+0|Đi xem ngựa|Medium sunny shot before an old apartment building: {majia} sits at the wheel of a small van and waves from the window, {W}, {X} and {P} stand beside the van
+1|Một bao gạo|Funny medium shot before an old apartment building: {gao} runs with a big bag of rice and bread
+5|Con ngựa nhỏ nhất|Wide sunny shot on a green grassland: {W} rides a small white pony
+6|Ngựa bỏ đi|Funny shot on a green grassland: {P} reaches out, a big brown horse on four legs walks away
+9|Mũ của tôi đâu?|Funny medium shot on a green grassland: {majia} touches his bare head, behind him a big brown horse on four legs eats a straw hat
+## 3-16
+0|Về thăm bà|Wide sunny shot of a train between green fields in the south
+1|Bát mì khổng lồ|Funny medium shot in a farmhouse kitchen: {pandagran} puts a huge bowl of noodles before {W}
+4|Con chim nhỏ bay mất|Sepia scene in a village yard: one small panda cub with a school bag cries alone beside an empty bird cage
+6|Ông ngày xưa|Sepia scene under a village tree: a shy young panda holds a flower behind his back, a young panda with braids waits
+7|Vâng!|Funny medium shot in a farmhouse kitchen: {pandagran} smiles at {P}, who blushes deep red, {W} nods happily on the right side
+10|Thêm mì không?|Funny close shot in a farmhouse kitchen: {P} looks away nervously, {W} is curious
+## 3-17
+0|Leo núi|Wide sunny shot in {@mountain}: {W} and {X} walk up, {P} pushes a bicycle behind
+2|Mập quá rồi|Funny medium shot on a mountain path: {P} sits exhausted beside a bicycle, {W} encourages him
+4|Quán trên núi|Medium shot at a small mountain restaurant terrace: a goat cook in an apron brings a plate of grapes, {W}, {X} and {P} at a table
+6|Nhìn tay thôi|Funny medium shot at a small mountain restaurant terrace: a white goat with a furry goat head, horns and a short tail in an apron talks with his hands, {W} nods, {P} looks amazed
+9|Hoàng hôn|Romantic sunset shot on a mountain top: {P} looks at {W}, golden light
+12|Còn muốn ăn nho|Funny close sunset shot on a mountain top: {P} scratches his head, embarrassed, {W} sighs with a smile
+## 3-18
+0|Chuẩn bị thi|Medium autumn shot in {@newhome}: {W} practises a speech before a mirror
+1|Chữ viết chì|Close shot at a wooden door in {@hall}: {W} crouches and looks at a small folded note on the floor
+4|Không phải Đại Sơn|Medium shot in {@newhome}: {X} studies a small note with a magnifying glass, {W} beside her
+6|Tay đen sì|Funny medium shot in {@newhome}: {X} gives an apple to {Y}, whose paws are black from pencil
+9|Cô giáo nhí|Funny medium shot in {@newhome}: {Y} stands on a chair like a teacher, {W} laughs
+## 3-19
+0|Lo lắng|Night shot in {@newhome}: {W} watches a laptop, worried, a full bowl of rice beside her
+3|Một chiếc ô nhỏ|Medium rainy shot in {@campus}: {W} stands dry under a small red umbrella that {P} holds out over her, rain falls on his wet shoulders
+5|Sao lại ướt hết?|Close rainy shot in a street: {W} is angry and worried, {P} smiles, wet
+6|Chú bán hoa quả|Funny rainy shot at a fruit stall: a pig seller in an apron laughs, {W} looks at {P}
+9|Cảm ơn|Romantic rainy shot in a street: {W} speaks softly with a blush, {P} holds a paw behind his ear
+## 3-20
+0|Dậy trước mặt trời|Funny dawn shot in a small bathroom: {W} brushes her teeth and reads a sheet of paper
+2|Bác tài thích nói|Medium shot inside a taxi: a cheerful dog driver with a cap talks, {W} sits in the back
+5|Viên kẹo|Close shot inside a taxi: a cheerful dog driver with a plain grey cap gives a candy to {W}
+8|Dưới gốc cây|Medium shot under a big tree at a school gate: {P} beside a bicycle holds up one white shoe
+11|Một đen một trắng|Funny close shot under a big tree: {W} looks down at her feet, one black shoe and one white shoe
+## 3-21
+0|Hạng nhì|Medium shot in {@campus}: {W} holds a small silver cup, {X} and {P} cheer
+1|Thư viện mỗi ngày|Medium shot in {@library}: {W} rubs her tired eyes among piles of books, {X} works at the counter
+3|Sợi tóc đen trắng|Close shot in {@library}: {W} finds a short black and white hair in an open book
+6|Không cho nói|Medium shot in {@library}: a sheep librarian with glasses smiles with a finger on her lips, {W} is curious
+7|Hai mươi quyển|Dreamy scene in {@library} at night: {P} reads behind a mountain of books, very serious
+8|Kẹo ngọt|Close shot in {@library}: {W} eats a candy with a tender smile, an open book before her
+## 3-22
+0|Vạn người xem|Wide shot of a big bright stage with lights and television cameras, rabbits, goats and bears sit in the hall
+2|Chân không biết đi|Funny medium shot at the side of a big bright stage: {W} trembles, {X} pushes her
+3|Quên hết rồi|Medium shot on a big bright stage: {W} stands at a microphone, frozen, a goat teacher with glasses asks her
+5|Cái bát to|Funny medium shot in a big hall: {P} sits in the audience and holds up a huge bowl
+6|Vì bát mì|Medium shot on a big bright stage: {W} speaks into a microphone with a warm smile
+8|Giải nhất!|Medium shot on a big bright stage: {W} holds a golden cup, confetti falls
+9|Tớ chỉ đói thôi|Funny close shot in a big hall: {P} holds a huge empty bowl, puzzled, {W} laughs with a golden cup
+## 3-23
+0|Gọi điện xong|Night shot in {@newhome}: {W} puts her phone on a table, {X} watches her
+3|Giống nhau quá|Funny dreamy scene, two bathrooms side by side: {W} sings in a bathtub, {P} sings in another bathtub, bananas and milk beside them
+5|Thích cậu ấy à?|Medium shot in {@newhome}: {X} asks with a sly smile, {W} blushes
+6|Trốn vào nhà tắm|Funny medium shot in {@newhome}: {X} listens at a closed bathroom door
+10|Máy chưa tắt|Funny close shot in {@newhome}: a glowing phone on a table, {X} points at it, {W} is shocked at the bathroom door
+## 3-24
+0|Lên tivi|Medium shot in a school office: an old green turtle with a green turtle head, a shell and a bow tie shakes the paw of {W}
+2|Đi Thượng Hải|Medium shot in {@newhome}: {W} and {majia} look at a map together
+4|Giúp xếp đồ|Medium shot in {@hall}: {P} puts shoes and purple grapes into a black suitcase
+6|Lá thư|Close shot in {@hall}: {P} puts a white envelope into a black suitcase, blushing
+7|Tàu chạy|Medium shot on a railway platform: {P} waves at a leaving train, happy
+8|Hai vali giống nhau|Funny medium shot in {@hall}: {gao} talks and shows two with her fingers, {P} is shocked
+## 3-25
+0|Mở vali|Medium shot in {@train}: {majia} opens a black suitcase and finds a white envelope
+1|Đọc giúp ông|Medium shot in {@train}: {W} reads a letter, {majia} sits beside her
+2|Đỏ mặt|Close shot in {@train}: {W} holds a letter to her chest and blushes
+4|Gọi cho Đại Sơn|Medium shot in {@train}: {W} talks on the phone with a shy smile
+7|Nhất định!|Funny medium shot in {@dorm}: {P} jumps with joy with a phone in his hand
+9|Ăn hết rồi|Funny close shot in {@train}: {majia} looks guilty beside an empty grape stem, {W} laughs
+## 3-26
+0|Phỏng vấn|Medium shot in a bank office: a badger with a striped furry badger head in a suit sits behind a desk, {P} sits opposite, nervous
+2|Vừa ăn vừa nghe|Funny dreamy scene: {P} on a sofa with headphones, a game controller and a mountain of snacks
+4|Chờ điện thoại|Funny medium shot in {@dorm}: {P} eats noodles sadly and stares at a phone
+6|Được nhận rồi!|Medium shot in {@dorm}: {P} raises both arms with a phone, {W} claps
+7|Khách hết giận|Funny medium shot in a bank hall: an angry goose customer starts to smile at {P} in a suit behind a counter
+9|Còn cậu thì sao?|Quiet shot in {@newhome}: {X} looks silently at a yellow notebook
+## 3-27
+0|Máy ảnh cũ|Medium shot in {@hall}: {majia} gives an old camera to {X}
+2|Con phố có tiếng|Wide night shot of a long street between two rows of big trees, lanterns, {W}, {P} and {Y} walk
+4|Đứng yên nào|Medium night shot in a tree-lined street: {X} behind an old camera on a tripod
+5|Tiểu Vũ đâu?|Medium night shot in a tree-lined street: {W} and {P} run and look around, worried
+7|Đang ăn bánh bao|Funny night shot at a street corner: {B} and {Y} eat steamed buns together
+9|Bức ảnh dưới trăng|Wide night shot under a huge full moon in a tree-lined street: {P} stands still and smiles, {W} and {X} run around him
+## 3-28
+0|Bữa tối chia tay|Medium shot in {@eatery}: {B}, {W}, {X} and {P} at a round table
+1|Cuốn từ điển cũ|Close shot in {@eatery}: {B} gives an old thick book to {W}
+4|Mở thư|Night shot in {@newhome}: {W} opens an old thick book and takes out a letter
+7|Cười rồi khóc|Close night shot in {@newhome}: {W} cries and laughs over a letter
+9|Nhớ trả sách|Funny close night shot in {@newhome}: {W} looks closely at the bottom of a letter through a magnifying glass, amused
+## 3-29
+0|Ai cũng bận|Medium shot in {@classroom}: {W} stands as a teacher before a duckling, a kitten and a bear cub in school shirts
+2|Vẫn ngồi viết|Medium shot in {@newhome}: {X} sits alone at a table and writes
+4|Tờ báo dưới trứng|Medium shot in {@newhome}: {gao} brings a basket of eggs on an old newspaper to {X}
+5|Tìm người mới|Close shot in {@newhome}: {X} reads an old newspaper with shining eyes
+6|Con sông nhỏ|Dreamy wide shot of {@river}
+8|Viết chuyện của mình|Warm medium shot in {@newhome}: {W} puts her paws on the shoulders of {X}, both smile
+9|Ngày mai đi thôi|Night shot in {@newhome}: {X} writes in a yellow notebook at a window, moonlight on a packed suitcase

@@ -26,7 +26,7 @@
      4
     ],
     "tag": "Đau lưng",
-    "prompt": "Funny medium shot in {@hospital}: {qinlang} lies face down on a bed in pain, {mike} in a white coat massages his back"
+    "prompt": "Funny medium shot in {@hospital}: {qinlang} lies on his belly on a hospital bed with a pained face, {mike} stands on a stool beside the bed with both paws on his back"
    },
    {
     "n": 4,
@@ -58,7 +58,7 @@
      15
     ],
     "tag": "Cuốn truyện cũ",
-    "prompt": "Night in a small old room: {qinlang} reads an old book in bed under a lamp"
+    "prompt": "Night in a small old room: {qinlang} lies in bed under a blanket reading an old book under a lamp"
    }
   ],
   "6-1": [
@@ -166,7 +166,7 @@
      13
     ],
     "tag": "Giữ bí mật nhé",
-    "prompt": "Funny medium shot: {ding} with cream on his mouth, {xiaoyou} laughs"
+    "prompt": "Funny medium shot: {ding} with cream on his mouth, {xiaoyou} laughs. Background scenery behind them: {@museum}"
    },
    {
     "n": 7,
@@ -208,7 +208,7 @@
      9
     ],
     "tag": "Lông vũ xám",
-    "prompt": "Close shot: {qingsong} holds a letter with a small drawing of a grey feather against the sunlight"
+    "prompt": "Close shot: {qingsong} holds a letter with a small drawing of a grey feather against the sunlight. Background scenery behind them: {@office}"
    },
    {
     "n": 5,
@@ -232,7 +232,7 @@
      16
     ],
     "tag": "Con tem 30 năm",
-    "prompt": "Close shot: {qingsong} points at an old postage stamp on an envelope, {xiaoyou} surprised"
+    "prompt": "Close shot: {qingsong} points at an old postage stamp on an envelope, {xiaoyou} surprised. Background scenery behind them: {@office}"
    }
   ],
   "6-4": [
@@ -258,7 +258,7 @@
      4
     ],
     "tag": "Òa khóc",
-    "prompt": "Funny medium shot: {fang} cries loudly with a handkerchief, {xiaoyou} comforts him"
+    "prompt": "Funny medium shot: {fang} cries loudly with a handkerchief, {xiaoyou} comforts him. Background scenery behind them: a car by a river"
    },
    {
     "n": 4,
@@ -282,7 +282,7 @@
      13
     ],
     "tag": "Vỏ sò",
-    "prompt": "Close shot: {doudou} puts a seashell into the hand of {fang}"
+    "prompt": "Close shot: {doudou} puts a seashell into the hand of {fang}. Background scenery behind them: {@museum}"
    },
    {
     "n": 7,
@@ -332,7 +332,7 @@
      10
     ],
     "tag": "Sổ sách thiếu",
-    "prompt": "Medium shot: {fang} hangs his head in shame before shelves of folders"
+    "prompt": "Medium shot: {fang} hangs his head in shame before shelves of folders. Background scenery behind them: {@museum}"
    },
    {
     "n": 6,
@@ -390,7 +390,7 @@
      5
     ],
     "tag": "Dạy nghề",
-    "prompt": "Medium shot in {@office}: {niu} teaches {bei} seriously, {ajie} eats noodles behind"
+    "prompt": "Medium shot in {@office}: {niu} teaches {bei} seriously, further back {ajie} sits at his desk with a big bowl of noodles"
    },
    {
     "n": 5,
@@ -398,7 +398,7 @@
      7
     ],
     "tag": "Ảnh cũ",
-    "prompt": "Medium shot in a museum corridor with old photographs and bird statues: {xiaoyou} walks with {qinlang}"
+    "prompt": "Medium shot in a museum corridor with old framed photographs of animals and bird statues: {xiaoyou} walks with {qinlang}"
    },
    {
     "n": 6,
@@ -432,7 +432,7 @@
      2
     ],
     "tag": "Hai cục u",
-    "prompt": "Funny medium shot: {qinlang} soaked with two bumps on his head runs into {@museum}"
+    "prompt": "Funny medium shot: {qinlang}, dripping wet with two big round red bumps on his head, runs into {@museum}"
    },
    {
     "n": 3,
@@ -440,7 +440,7 @@
      5
     ],
     "tag": "Hình lắc lư",
-    "prompt": "Close shot: {ding} and {qinlang} watch a blurry security monitor"
+    "prompt": "Close shot: {ding} and {qinlang} watch a blurry security monitor. Background scenery behind them: {@museum}"
    },
    {
     "n": 4,
@@ -456,7 +456,7 @@
      10
     ],
     "tag": "Băng đầu",
-    "prompt": "Funny medium shot: {mike} wraps a white bandage around the head of {qinlang}"
+    "prompt": "Funny medium shot: {qinlang} sits grumpily with a white bandage wrapped around his head, {mike} beside him holds a roll of bandage. Background scenery behind them: {@museum}"
    },
    {
     "n": 6,
@@ -472,7 +472,7 @@
      15
     ],
     "tag": "Lại số 2",
-    "prompt": "Close shot: {xiaoyou} picks up a small piece of paper from a wooden floor, puzzled"
+    "prompt": "Close shot: {xiaoyou} picks up a small piece of paper from a wooden floor, puzzled. Background scenery behind them: {@museum}"
    }
   ],
   "6-8": [
@@ -514,7 +514,7 @@
      9
     ],
     "tag": "Cắn móng tay",
-    "prompt": "Funny dark shot: {ajie} hides nervously behind a wooden board"
+    "prompt": "Funny dark shot: {ajie} hides nervously behind a wooden board. Background scenery behind them: {@museum}"
    },
    {
     "n": 6,
@@ -530,7 +530,7 @@
      13
     ],
     "tag": "Dấu chân nhỏ",
-    "prompt": "Close shot of tiny footprints in white flour before a painting, {qinlang} kneels beside"
+    "prompt": "Close shot of tiny footprints in white flour before a painting, {qinlang} kneels beside. Background scenery behind them: {@museum}"
    }
   ],
   "6-9": [
@@ -548,7 +548,7 @@
      4
     ],
     "tag": "Chú Đinh nổi giận",
-    "prompt": "Medium shot: {ding} angry with shaking whiskers facing a sheep accountant"
+    "prompt": "Medium shot: {ding} angry with shaking whiskers facing a sheep accountant. Background scenery behind them: {@street}"
    },
    {
     "n": 3,
@@ -556,7 +556,7 @@
      6
     ],
     "tag": "Mua mười cái!",
-    "prompt": "Funny medium shot: {ajie} shouts, {niu} stands between him and a sheep accountant"
+    "prompt": "Funny medium shot: {ajie} shouts, {niu} stands between him and a sheep accountant. Background scenery behind them: {@street}"
    },
    {
     "n": 4,
@@ -588,7 +588,7 @@
      15
     ],
     "tag": "Thêm đĩa sủi cảo?",
-    "prompt": "Funny close shot: {ajie} looks at a glass of milk with hope"
+    "prompt": "Funny close shot: {ajie} looks at a glass of milk with hope. Background scenery behind them: {@museum}"
    }
   ],
   "6-10": [
@@ -606,7 +606,7 @@
      2
     ],
     "tag": "Quyết định tàn nhẫn",
-    "prompt": "Medium shot: {ding} hangs his head, {xiaoyou} protests with papers in hand"
+    "prompt": "Medium shot: {ding} hangs his head, {xiaoyou} protests with papers in hand. Background scenery behind them: {@museum}"
    },
    {
     "n": 3,
@@ -622,7 +622,7 @@
      7
     ],
     "tag": "Đá vào xô",
-    "prompt": "Funny medium shot: {ajie} walks on tiptoe and kicks a bucket"
+    "prompt": "Funny medium shot: {ajie} walks on tiptoe and kicks a bucket. Background scenery behind them: {@museum}"
    },
    {
     "n": 5,
@@ -646,7 +646,7 @@
      14
     ],
     "tag": "Hạ máy ảnh",
-    "prompt": "Close dark shot: {qingsong} slowly lowers his camera, moved"
+    "prompt": "Close dark shot: {qingsong} slowly lowers his camera, moved. Background scenery behind them: {@museum}"
    }
   ],
   "6-11": [
@@ -696,7 +696,7 @@
      11
     ],
     "tag": "Một đồng",
-    "prompt": "Close shot: {doudou} offers a coin with a tiny hand"
+    "prompt": "Close shot: {doudou} offers a coin with a tiny hand. Background scenery behind them: {@museum}"
    },
    {
     "n": 7,
@@ -746,7 +746,7 @@
      10
     ],
     "tag": "Rút lui!",
-    "prompt": "Funny medium shot: small kittens and puppies chase {fang}"
+    "prompt": "Funny medium shot: small kittens and puppies chase {fang}. Background scenery behind them: {@museum}"
    },
    {
     "n": 6,
@@ -762,7 +762,7 @@
      12
     ],
     "tag": "Người khách áo xám",
-    "prompt": "Medium shot in {@museum}: {gu} stands alone before the painting, crowd around him blurred"
+    "prompt": "Medium shot in {@museum}: {gu} stands alone before the painting, seen from the front, a few rabbits and bears in coats far behind"
    }
   ],
   "6-13": [
@@ -772,7 +772,7 @@
      0
     ],
     "tag": "Thầy giáo nhỏ nhất",
-    "prompt": "Medium shot in {@museum}: {doudou} in an orange cap explains the painting to visitors"
+    "prompt": "Medium shot in {@museum}: {doudou} in an orange cap explains the painting to a rabbit, a bear cub and a badger in coats"
    },
    {
     "n": 2,
@@ -796,7 +796,7 @@
      9
     ],
     "tag": "Lâu đài bánh quy",
-    "prompt": "Medium shot at a table: {doudou} builds a castle of biscuits, his squirrel parents eat soup"
+    "prompt": "Medium shot in a cozy squirrel kitchen: {doudou} builds a castle of biscuits on the table, two adult red squirrels in sweaters eat soup beside him"
    },
    {
     "n": 5,
@@ -804,7 +804,7 @@
      10
     ],
     "tag": "Hai mảnh giấy",
-    "prompt": "Close shot: {qinlang} shows two small papers to {doudou}"
+    "prompt": "Close shot: {qinlang} shows two small papers to {doudou}. Background scenery behind them: a cozy squirrel kitchen"
    },
    {
     "n": 6,
@@ -838,7 +838,7 @@
      4
     ],
     "tag": "Cảnh sát bán vé",
-    "prompt": "Funny medium shot: {qinlang} sits in a small ticket booth, embarrassed"
+    "prompt": "Funny medium shot: {qinlang} sits in a small ticket booth, embarrassed. Background scenery behind them: a museum entrance"
    },
    {
     "n": 4,
@@ -888,7 +888,7 @@
      3
     ],
     "tag": "Triển lãm ảnh cũ",
-    "prompt": "Wide shot in {@museum}: a big crowd, old photographs on the walls"
+    "prompt": "Wide shot in {@museum}: rabbits, bears, foxes and cats in coats look at framed old landscape photographs on the walls"
    },
    {
     "n": 3,
@@ -896,7 +896,7 @@
      4
     ],
     "tag": "Ngã nhào",
-    "prompt": "Funny medium shot: {ajie} in a long ancient robe falls with a tray of cakes, {sutang} laughs"
+    "prompt": "Funny medium shot: {ajie} in a long ancient robe falls with a tray of cakes, {sutang} laughs. Background scenery behind them: {@museum}"
    },
    {
     "n": 4,
@@ -946,7 +946,7 @@
      3
     ],
     "tag": "Chạy xuyên chợ",
-    "prompt": "Medium shot in a busy street market: {xiaoyou} and {qingsong} run fast between stalls"
+    "prompt": "Medium shot in a street market with vegetable stalls: {xiaoyou} and {qingsong} run fast, rabbits and pigs in jackets behind the stalls"
    },
    {
     "n": 3,
@@ -954,7 +954,7 @@
      6
     ],
     "tag": "Kịp rồi",
-    "prompt": "Medium shot: {xiaoyou} and {qingsong} hug an old wooden box, out of breath"
+    "prompt": "Medium shot beside a vegetable stall in a street market: {xiaoyou} and {qingsong} together hold one old wooden box, out of breath and happy, rabbits and goats in jackets walk behind"
    },
    {
     "n": 4,
@@ -970,7 +970,7 @@
      9
     ],
     "tag": "Đồ cũ",
-    "prompt": "Close shot of an open old box with old keys and a thin book of poems"
+    "prompt": "Close shot of an open old box with old keys and a thin book of poems. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 6,
@@ -994,7 +994,7 @@
      15
     ],
     "tag": "Tìm Tô Đường!",
-    "prompt": "Close shot: {xiaoyou} holds an old photograph, excited"
+    "prompt": "Close shot: {xiaoyou} holds an old photograph, excited. Background scenery behind them: {@teahouse}"
    }
   ],
   "6-17": [
@@ -1020,7 +1020,7 @@
      4
     ],
     "tag": "Đừng động!",
-    "prompt": "Funny medium shot: {bei} bursts through a door, everybody raises hands"
+    "prompt": "Funny medium shot in {@office}: {bei} bursts through a door, {ajie} and {xiaoyou} raise their paws in the air"
    },
    {
     "n": 4,
@@ -1078,7 +1078,7 @@
      3
     ],
     "tag": "Cộng sự mới",
-    "prompt": "Funny medium shot: {qinlang} looks at {xiaoyou} in a bright yellow jacket and green trousers"
+    "prompt": "Funny medium shot: {qinlang} looks at {xiaoyou} in a bright yellow jacket and green trousers. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 3,
@@ -1152,7 +1152,7 @@
      8
     ],
     "tag": "Hỏi vặn",
-    "prompt": "Medium shot: {qinlang} asks seriously, {xiong} looks nervous"
+    "prompt": "Medium shot: {qinlang} asks seriously, {xiong} looks nervous. Background scenery behind them: a riverside fish farm"
    },
    {
     "n": 5,
@@ -1160,7 +1160,7 @@
      9
     ],
     "tag": "Bà Gấu lật tẩy",
-    "prompt": "Funny medium shot: {xiongma} with a vegetable basket laughs at {xiong}"
+    "prompt": "Funny medium shot: {xiongma} with a vegetable basket laughs at {xiong}. Background scenery behind them: a riverside fish farm"
    },
    {
     "n": 6,
@@ -1168,7 +1168,7 @@
      11
     ],
     "tag": "Trốn dưới bàn",
-    "prompt": "Funny sepia scene: a brown bear guard hides under a table in the dark"
+    "prompt": "Funny sepia scene: a brown bear guard hides under a table in the dark. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 7,
@@ -1176,7 +1176,7 @@
      13
     ],
     "tag": "Thêm bát nữa",
-    "prompt": "Funny medium shot: {qinlang} pushes an empty bowl forward with a serious face"
+    "prompt": "Funny medium shot: {qinlang} pushes an empty bowl forward with a serious face. Background scenery behind them: a riverside fish farm"
    }
   ],
   "6-20": [
@@ -1234,7 +1234,7 @@
      15
     ],
     "tag": "Dấu tay nhỏ",
-    "prompt": "Close shot of a small handprint on a dusty wooden shelf"
+    "prompt": "Close shot of a small handprint on a dusty wooden shelf. Background scenery behind them: {@archive}"
    }
   ],
   "6-21": [
@@ -1244,7 +1244,7 @@
      0
     ],
     "tag": "Say sóng",
-    "prompt": "Medium shot on a small wooden boat: {xiaoyou} pale, {qingsong} puts his jacket behind her back"
+    "prompt": "Medium shot on a small wooden boat on a wide green river between misty hills: {xiaoyou} sits pale and seasick, {qingsong} puts his jacket around her shoulders"
    },
    {
     "n": 2,
@@ -1268,7 +1268,7 @@
      9
     ],
     "tag": "Trừng mắt",
-    "prompt": "Funny sepia scene: an egret and a peacock in opera costumes glare at each other"
+    "prompt": "Funny sepia scene: an egret and a peacock in opera costumes glare at each other. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 5,
@@ -1292,7 +1292,7 @@
      16
     ],
     "tag": "Không tiếng động",
-    "prompt": "Close shot: an old egret whispers mysteriously, {xiaoyou} and {qingsong} listen wide-eyed"
+    "prompt": "Close shot: an old egret whispers mysteriously, {xiaoyou} and {qingsong} listen wide-eyed. Background scenery behind them: a courtyard"
    }
   ],
   "6-22": [
@@ -1310,7 +1310,7 @@
      3
     ],
     "tag": "Có người ngắt điện",
-    "prompt": "Sepia dark scene: a donkey electrician with a lamp stands before a big electric switch"
+    "prompt": "Sepia dark scene: a donkey electrician with a lamp stands before a big electric switch. Background scenery behind them: an old wooden theater hallway"
    },
    {
     "n": 3,
@@ -1318,7 +1318,7 @@
      4
     ],
     "tag": "Ngã cầu thang",
-    "prompt": "Funny sepia scene: a donkey electrician falls down wooden stairs"
+    "prompt": "Funny sepia scene in an old wooden theater hallway: one grey donkey electrician in blue overalls falls down wooden stairs, tools flying"
    },
    {
     "n": 4,
@@ -1326,7 +1326,7 @@
      6
     ],
     "tag": "Bị điều đi",
-    "prompt": "Sepia scene: {youngluo} whispers to a worried donkey electrician"
+    "prompt": "Sepia scene: {youngluo} whispers to a worried donkey electrician. Background scenery behind them: an old wooden theater hallway"
    },
    {
     "n": 5,
@@ -1350,7 +1350,7 @@
      11
     ],
     "tag": "Đông cứng",
-    "prompt": "Close shot: the smile of {luo} freezes, {qinlang} stares at him"
+    "prompt": "Close shot: the smile of {luo} freezes, {qinlang} stares at him. Background scenery behind them: a luxurious office"
    }
   ],
   "6-23": [
@@ -1408,7 +1408,7 @@
      14
     ],
     "tag": "Tin mới",
-    "prompt": "Close shot: {xiaoyou} calls on her smartphone, excited"
+    "prompt": "Close shot: {xiaoyou} calls on her smartphone, excited. Background scenery behind them: a cave"
    }
   ],
   "6-24": [
@@ -1450,7 +1450,7 @@
      9
     ],
     "tag": "Sấm xa",
-    "prompt": "Dark close shot: {mike} notices {qinlang} trembling beside her"
+    "prompt": "Dark close shot: {mike} notices {qinlang} trembling beside her. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 6,
@@ -1500,7 +1500,7 @@
      6
     ],
     "tag": "Phong bì lạ",
-    "prompt": "Close shot: an envelope with a small grey feather drawing on a desk, {xiaoyou} startled"
+    "prompt": "Close shot: an envelope with a small grey feather drawing on a desk, {xiaoyou} startled. Background scenery behind them: {@office}"
    },
    {
     "n": 5,
@@ -1550,7 +1550,7 @@
      6
     ],
     "tag": "Chữ ẩn",
-    "prompt": "Close shot: a sheet of old paper over a lamp glowing with faint marks, {sutang} points"
+    "prompt": "Close shot: a sheet of old paper over a lamp glowing with faint marks, {sutang} points. Background scenery behind them: {@studio}"
    },
    {
     "n": 4,
@@ -1558,7 +1558,7 @@
      8
     ],
     "tag": "Vết mốc",
-    "prompt": "Close shot of old yellowed paper with tiny dark spots in tweezers"
+    "prompt": "Close shot in a workshop: {sutang} bends over an old yellowed sheet of paper with tiny dark mold spots under a magnifying lamp"
    },
    {
     "n": 5,
@@ -1590,7 +1590,7 @@
      15
     ],
     "tag": "Hơi mặn",
-    "prompt": "Funny close shot: {sutang} with chopsticks speaks seriously, {ajie} shocked"
+    "prompt": "Funny close shot: {sutang} with chopsticks speaks seriously, {ajie} shocked. Background scenery behind them: {@studio}"
    }
   ],
   "6-27": [
@@ -1674,7 +1674,7 @@
      3
     ],
     "tag": "Phỉ báng!",
-    "prompt": "Funny medium shot: {xiaoyou} pink with anger, {mike} calms her down"
+    "prompt": "Funny medium shot: {xiaoyou} pink with anger, {mike} calms her down. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 3,
@@ -1682,7 +1682,7 @@
      5
     ],
     "tag": "Xin lỗi",
-    "prompt": "Medium shot: {qinlang} embarrassed beside calm {qingsong}"
+    "prompt": "Medium shot: {qinlang} embarrassed beside calm {qingsong}. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 4,
@@ -1732,7 +1732,7 @@
      2
     ],
     "tag": "Bữa tối",
-    "prompt": "Medium shot at a farm table full of dishes: an old rabbit couple with {xiaoyou} and {ajie}"
+    "prompt": "Medium shot in a warm farmhouse kitchen: a round table full of dishes, four characters around it: an old white rabbit farmer in a straw hat, an old grey rabbit in a flowered apron, {xiaoyou} and {ajie}"
    },
    {
     "n": 3,
@@ -1740,7 +1740,7 @@
      4
     ],
     "tag": "Bà bán ngô",
-    "prompt": "Sepia scene: a pretty young rabbit sells steaming corn, crowd admires"
+    "prompt": "Sepia scene in an old village market: a pretty young white rabbit with long ears in a flower dress sells steaming corn, a fox, a goat and a bear in old jackets admire her"
    },
    {
     "n": 4,
@@ -1772,7 +1772,7 @@
      13
     ],
     "tag": "Đồng hồ trên tay",
-    "prompt": "Sepia close shot of a boar hand wearing a shiny wristwatch"
+    "prompt": "Sepia scene in an old village street: {youngluo} proudly raises his arm and shows a shiny gold wristwatch"
    }
   ],
   "6-30": [
@@ -1798,7 +1798,7 @@
      7
     ],
     "tag": "Quạt điện",
-    "prompt": "Funny close shot: {mike} shrinks back from an old rusty electric fan, {qinlang} calm"
+    "prompt": "Funny close shot: {mike} shrinks back from an old rusty electric fan, {qinlang} calm. Background scenery behind them: {@theater}"
    },
    {
     "n": 4,
@@ -1840,7 +1840,7 @@
      0
     ],
     "tag": "Gửi thư khắp trấn",
-    "prompt": "Medium shot in {@police}: {qinlang} at a computer, tired"
+    "prompt": "Medium shot in {@police}: {qinlang} sits tired behind a computer desk, a cup of tea beside the keyboard"
    },
    {
     "n": 2,
@@ -1864,7 +1864,7 @@
      10
     ],
     "tag": "Dưới chân bàn",
-    "prompt": "Close shot: a blue notebook under a wooden table leg, {mike} notices it"
+    "prompt": "Medium shot in an old wooden room: {mike} crouches down and points at a plain blue notebook stuck under a wooden table leg"
    },
    {
     "n": 5,
@@ -1872,7 +1872,7 @@
      11
     ],
     "tag": "Cải tiến cái bàn",
-    "prompt": "Funny medium shot: a badger lady in an apron explains proudly beside a table"
+    "prompt": "Funny medium shot: a badger lady in an apron explains proudly beside a table. Background scenery behind them: an old wooden room"
    },
    {
     "n": 6,
@@ -1880,7 +1880,7 @@
      13
     ],
     "tag": "Ngượng",
-    "prompt": "Funny medium shot: a badger lady in an apron covers her face with embarrassment"
+    "prompt": "Funny medium shot: a badger lady in an apron covers her face with embarrassment. Background scenery behind them: an old wooden room"
    },
    {
     "n": 7,
@@ -1888,7 +1888,7 @@
      14
     ],
     "tag": "Đưa sổ",
-    "prompt": "Medium shot: {mike} hands a blue notebook to {qinlang}, he smiles"
+    "prompt": "Medium shot: {mike} hands a blue notebook to {qinlang}, he smiles. Background scenery behind them: an old wooden room"
    }
   ],
   "6-32": [
@@ -1914,7 +1914,7 @@
      5
     ],
     "tag": "Đúng mười phút",
-    "prompt": "Close shot: {xiaoyou} surprised over an open notebook"
+    "prompt": "Close shot: {xiaoyou} surprised over an open notebook. Background scenery behind them: {@studio}"
    },
    {
     "n": 4,
@@ -1922,7 +1922,7 @@
      7
     ],
     "tag": "Bị bôi mực",
-    "prompt": "Close shot of an old page with a black ink stain"
+    "prompt": "Close shot of an old page with a black ink stain. Background scenery behind them: {@studio}"
    },
    {
     "n": 5,
@@ -1954,7 +1954,7 @@
      15
     ],
     "tag": "Bến cảng",
-    "prompt": "Warm evening shot: {qingsong} gives hot tea to {xiaoyou}, sitting close"
+    "prompt": "Warm evening shot: {qingsong} gives hot tea to {xiaoyou}, sitting close. Background scenery behind them: a harbor"
    }
   ],
   "6-33": [
@@ -1988,7 +1988,7 @@
      6
     ],
     "tag": "Bóng to",
-    "prompt": "Dramatic night shot: a huge shadow falls over {xiaoyou}, she turns around"
+    "prompt": "Dramatic night shot: a huge shadow falls over {xiaoyou}, she turns around. Background scenery behind them: {@street}"
    },
    {
     "n": 5,
@@ -1996,7 +1996,7 @@
      7
     ],
     "tag": "Là ông đây",
-    "prompt": "Funny night shot: {xiong} with muddy shoes panting, {xiaoyou} relieved"
+    "prompt": "Funny night shot: {xiong} with muddy shoes panting, {xiaoyou} relieved. Background scenery behind them: {@street}"
    },
    {
     "n": 6,
@@ -2004,7 +2004,7 @@
      9
     ],
     "tag": "Người làm phông",
-    "prompt": "Sepia scene: {younghuiyu} alone paints a palace on a huge cloth"
+    "prompt": "Sepia scene: {younghuiyu} alone paints a palace on a huge cloth. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 7,
@@ -2046,7 +2046,7 @@
      6
     ],
     "tag": "Tiệm nhỏ",
-    "prompt": "Medium shot in a small antique shop: a parrot shopkeeper talks to {xiaoyou}"
+    "prompt": "Medium shot in a small antique shop full of vases and clocks: a colorful green parrot shopkeeper with a big curved beak and a vest stands behind the counter, {xiaoyou} stands in front"
    },
    {
     "n": 5,
@@ -2062,7 +2062,7 @@
      11
     ],
     "tag": "Công thức",
-    "prompt": "Close shot: {qinlang} writes in a small notebook, thinking"
+    "prompt": "Close shot: {qinlang} writes in a small notebook, thinking. Background scenery behind them: a small antique shop"
    },
    {
     "n": 7,
@@ -2088,7 +2088,7 @@
      4
     ],
     "tag": "Tờ chương trình",
-    "prompt": "Close shot: {xiaoyou} holds an old yellowed folded sheet taken from a coat pocket, amazed"
+    "prompt": "Close shot: {xiaoyou} holds an old yellowed folded sheet taken from a coat pocket, amazed. Background scenery behind them: {@office}"
    },
    {
     "n": 3,
@@ -2120,7 +2120,7 @@
      13
     ],
     "tag": "Hai lá thư",
-    "prompt": "Close shot of two letters with small grey feather drawings on a desk"
+    "prompt": "Close shot of two pale envelopes on a wooden desk, each decorated with one small drawing of a grey feather, warm desk lamp. Background scenery behind them: {@office}"
    },
    {
     "n": 7,
@@ -2212,7 +2212,7 @@
      7
     ],
     "tag": "Mua hết",
-    "prompt": "Medium shot in {@market}: {gu} quickly pays money, a big box beside him"
+    "prompt": "Medium shot in {@market}: {gu} hands coins to a badger seller, a big cardboard box beside him"
    },
    {
     "n": 5,
@@ -2228,7 +2228,7 @@
      14
     ],
     "tag": "Tay run",
-    "prompt": "Close shot: {gu} looks at an old newspaper photograph with trembling hands"
+    "prompt": "Close shot: {gu} looks at an old newspaper photograph with trembling hands. Background scenery behind them: {@market}"
    }
   ],
   "6-38": [
@@ -2320,7 +2320,7 @@
      9
     ],
     "tag": "Hai ông gác cửa",
-    "prompt": "Funny medium shot: two old dogs in guard uniforms quarrel over a chessboard"
+    "prompt": "Funny medium shot: two old dogs in guard uniforms quarrel over a chessboard. Background scenery behind them: {@studio}"
    },
    {
     "n": 5,
@@ -2328,7 +2328,7 @@
      12
     ],
     "tag": "Làm hòa",
-    "prompt": "Medium shot: two old dogs in guard uniforms shake hands with bowls of soup, {ajie} smiles"
+    "prompt": "Medium shot in a night guard room: two old grey-muzzled hound dogs in dark guard uniforms shake paws over two bowls of soup, {ajie} smiles behind them"
    },
    {
     "n": 6,
@@ -2344,7 +2344,7 @@
      17
     ],
     "tag": "Chạy đi",
-    "prompt": "Funny medium shot: {sutang} runs out with her coat, {ajie} waves a ladle"
+    "prompt": "Funny medium shot: {sutang} runs out with her coat, {ajie} waves a ladle. Background scenery behind them: {@studio}"
    }
   ],
   "6-40": [
@@ -2378,7 +2378,7 @@
      9
     ],
     "tag": "Con cá hóa thạch",
-    "prompt": "Close shot: {sutang} holds a fish fossil stone, proud"
+    "prompt": "Close shot: {sutang} holds a fish fossil stone, proud. Background scenery behind them: a railway station"
    },
    {
     "n": 5,
@@ -2386,7 +2386,7 @@
      11
     ],
     "tag": "Túi gạo",
-    "prompt": "Funny medium shot: {xiaoyou} tries to lift a huge bag, {ajie} beside her"
+    "prompt": "Funny medium shot: {xiaoyou} tries to lift a huge bag, {ajie} beside her. Background scenery behind them: a railway station"
    },
    {
     "n": 6,
@@ -2428,7 +2428,7 @@
      4
     ],
     "tag": "Có bác sĩ không?",
-    "prompt": "Medium shot in {@train}: a pregnant rabbit lady in a yellow dress holds her belly, {ajie} panics"
+    "prompt": "Medium shot in {@train}: a pregnant white rabbit with long ears in a yellow dress sits holding her round belly, {ajie} panics beside her"
    },
    {
     "n": 4,
@@ -2510,7 +2510,7 @@
      14
     ],
     "tag": "Người khách hỏi thăm",
-    "prompt": "Medium shot at a table: a beaver hotel keeper eats and talks to {xiaoyou} and {qingsong}"
+    "prompt": "Medium shot at a table: a beaver hotel keeper eats and talks to {xiaoyou} and {qingsong}. Background scenery behind them: a small kitchen"
    },
    {
     "n": 7,
@@ -2518,7 +2518,7 @@
      17
     ],
     "tag": "Ông tìm người",
-    "prompt": "Close shot: {xiaoyou} puts down her chopsticks, thoughtful"
+    "prompt": "Close shot: {xiaoyou} puts down her chopsticks, thoughtful. Background scenery behind them: a small kitchen"
    }
   ],
   "6-43": [
@@ -2528,7 +2528,7 @@
      0
     ],
     "tag": "Ngỗng bảo vệ",
-    "prompt": "Medium shot at a grand building entrance: a big goose guard stops {xiaoyou}, {qingsong}, {sutang} and {ajie}"
+    "prompt": "Medium shot at a grand building entrance with stone steps: one big white goose guard with an orange beak in a guard uniform spreads his wings, {xiaoyou} and {ajie} stop before him"
    },
    {
     "n": 2,
@@ -2536,7 +2536,7 @@
      4
     ],
     "tag": "Bị cười",
-    "prompt": "Medium shot: a peacock gentleman in a suit laughs, {ajie} with lunch boxes blushes"
+    "prompt": "Medium shot in an elegant marble hall: a blue peacock bird with a peacock head, beak and feather crest in a grey suit laughs, {ajie} holding lunch boxes blushes"
    },
    {
     "n": 3,
@@ -2568,7 +2568,7 @@
      14
     ],
     "tag": "Cổng chính",
-    "prompt": "Funny medium shot: an old elephant lady leads the team in, a jealous peacock in a suit watches"
+    "prompt": "Funny medium shot at a grand building door: an old grey elephant with a long trunk and a pearl necklace walks in with {xiaoyou} and {ajie}, a blue peacock bird with beak and feather crest in a suit watches jealously"
    },
    {
     "n": 7,
@@ -2576,7 +2576,7 @@
      18
     ],
     "tag": "Ông ấy khóc",
-    "prompt": "Medium shot in {@auction}: {gu} stands before a scroll painting of a green river, crying"
+    "prompt": "Medium shot in {@auction}: {gu} stands before a scroll painting of a green river, tears on his feathered cheeks, seen from the front"
    }
   ],
   "6-44": [
@@ -2586,7 +2586,7 @@
      0
     ],
     "tag": "Phòng triển lãm",
-    "prompt": "Wide shot in {@auction}: {gu} walks away, {sutang} steps toward the painting"
+    "prompt": "Wide shot in {@auction}: {sutang} stands in front looking at the scroll painting, {gu} walks away in the background"
    },
    {
     "n": 2,
@@ -2594,7 +2594,7 @@
      1
     ],
     "tag": "Chuông báo",
-    "prompt": "Medium shot in {@auction}: red light, {sutang} stops, {ma} runs in"
+    "prompt": "Medium shot in {@auction}: red warning light, {sutang} freezes, {ma} hurries in with raised arms"
    },
    {
     "n": 3,
@@ -2602,7 +2602,7 @@
      4
     ],
     "tag": "Giá tăng vọt",
-    "prompt": "Medium shot in {@auction}: {ma} explains with excited gestures"
+    "prompt": "Medium shot in {@auction}: {ma} explains with wide open arms, excited"
    },
    {
     "n": 4,
@@ -2618,7 +2618,7 @@
      9
     ],
     "tag": "Huy chương đồng",
-    "prompt": "Sepia scene: {sutang} holds a bronze medal on a small podium"
+    "prompt": "Sepia scene: {sutang} holds a bronze medal on a small podium. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 6,
@@ -2626,7 +2626,7 @@
      11
     ],
     "tag": "Nhìn chỗ trống",
-    "prompt": "Close shot: {sutang} studies the empty part of an old painting from far away"
+    "prompt": "Close shot: {sutang} studies the empty part of an old painting from far away. Background scenery behind them: {@auction}"
    },
    {
     "n": 7,
@@ -2634,7 +2634,7 @@
      14
     ],
     "tag": "Xin một lần",
-    "prompt": "Medium shot in {@auction}: {sutang} speaks sincerely, {ma} thinks"
+    "prompt": "Medium shot in {@auction}: {sutang} speaks sincerely, {ma} listens with folded arms, thinking"
    }
   ],
   "6-45": [
@@ -2660,7 +2660,7 @@
      4
     ],
     "tag": "Không phải",
-    "prompt": "Funny medium shot at a table: {xia} shakes her head, many dishes on the table, {ajie} sweats"
+    "prompt": "Funny medium shot at a restaurant table with many dishes: {xia} shakes her head, {ajie} sweats"
    },
    {
     "n": 4,
@@ -2668,7 +2668,7 @@
      5
     ],
     "tag": "Cuốn sách cũ",
-    "prompt": "Close shot: {xiaoyou} reads an old book, surprised"
+    "prompt": "Close shot: {xiaoyou} reads an old book, surprised. Background scenery behind them: a restaurant table with many dishes"
    },
    {
     "n": 5,
@@ -2676,7 +2676,7 @@
      8
     ],
     "tag": "Bát mì chua",
-    "prompt": "Emotional close shot: {xia} eats noodle soup with tears and a smile"
+    "prompt": "Emotional close shot: {xia} eats noodle soup with tears and a smile. Background scenery behind them: a restaurant table with many dishes"
    },
    {
     "n": 6,
@@ -2692,7 +2692,7 @@
      14
     ],
     "tag": "Chiếc hộp gỗ",
-    "prompt": "Medium shot: {xia} opens a wooden chest, {sutang} looks in"
+    "prompt": "Medium shot: {xia} opens a wooden chest, {sutang} looks in. Background scenery behind them: a restaurant table with many dishes"
    },
    {
     "n": 8,
@@ -2700,7 +2700,7 @@
      15
     ],
     "tag": "Giấy Đào Khê",
-    "prompt": "Close shot: {sutang} touches a blank sheet of handmade paper, excited"
+    "prompt": "Close shot: {sutang} touches a blank sheet of handmade paper, excited. Background scenery behind them: a restaurant table with many dishes"
    }
   ],
   "6-46": [
@@ -2734,7 +2734,7 @@
      6
     ],
     "tag": "Phòng vẽ cũ",
-    "prompt": "Medium shot: {gu} stands before a tiny poor old house, picks up a small stone"
+    "prompt": "Medium shot in a poor old village lane: {gu} bends before a tiny old clay house with a broken roof, holding a small stone"
    },
    {
     "n": 5,
@@ -2758,7 +2758,7 @@
      13
     ],
     "tag": "Hoảng hốt",
-    "prompt": "Funny medium shot in {@auction}: {ma} sweats in panic"
+    "prompt": "Funny medium shot in {@auction}: {ma} wipes sweat from his forehead with a handkerchief, wide panicked eyes"
    },
    {
     "n": 8,
@@ -2784,7 +2784,7 @@
      2
     ],
     "tag": "Tìm một mái nhà",
-    "prompt": "Medium shot: {xia} talks with {ma}"
+    "prompt": "Medium shot in {@auction}: {xia} and {ma} sit on two chairs at a small round table and talk"
    },
    {
     "n": 3,
@@ -2890,7 +2890,7 @@
      13
     ],
     "tag": "Khuấy cà phê",
-    "prompt": "Funny close shot: {ajie} stirs coffee angrily, {sutang} calm"
+    "prompt": "Funny close shot: {ajie} stirs coffee angrily, {sutang} calm. Background scenery behind them: {@auction}"
    },
    {
     "n": 8,
@@ -2898,7 +2898,7 @@
      15
     ],
     "tag": "Tôi tìm nó hai mươi năm",
-    "prompt": "Medium shot: {gu} holds a rolled scroll painting to his chest, sad smile"
+    "prompt": "Medium shot: {gu} holds a rolled scroll painting to his chest, sad smile. Background scenery behind them: {@auction}"
    }
   ],
   "6-49": [
@@ -2932,7 +2932,7 @@
      9
     ],
     "tag": "Ghế gãy",
-    "prompt": "Funny medium shot: {gu} sits on the floor among pieces of a broken chair, laughing"
+    "prompt": "Funny medium shot: {gu} sits on the floor among pieces of a broken chair, laughing. Background scenery behind them: a small hotel room"
    },
    {
     "n": 5,
@@ -2948,7 +2948,7 @@
      14
     ],
     "tag": "Bụng tiến hóa",
-    "prompt": "Funny medium shot: {ajie} pats his belly, {gu} smiles with a bowl"
+    "prompt": "Funny medium shot: {ajie} pats his belly, {gu} smiles with a bowl. Background scenery behind them: a small hotel room"
    },
    {
     "n": 7,
@@ -2974,7 +2974,7 @@
      0
     ],
     "tag": "Hai bức tranh giả",
-    "prompt": "Medium shot in {@studio}: two similar river scroll paintings side by side, {sutang} compares"
+    "prompt": "Medium shot in {@studio}: {sutang} leans over the big table and compares two similar green river scroll paintings lying side by side"
    },
    {
     "n": 2,
@@ -2990,7 +2990,7 @@
      3
     ],
     "tag": "Cận thị",
-    "prompt": "Funny close shot: {sutang} with her nose almost touching a painting"
+    "prompt": "Funny close shot: {sutang} with her nose almost touching a painting. Background scenery behind them: {@studio}"
    },
    {
     "n": 4,
@@ -3022,7 +3022,7 @@
      14
     ],
     "tag": "Chữ nhỏ",
-    "prompt": "Close shot of a painted flower stem under a magnifying glass, a tiny mark"
+    "prompt": "Extreme close view through a round magnifying glass lying on an old painting: a painted pink flower stem with a tiny dark ink mark"
    }
   ],
   "6-51": [
@@ -3048,7 +3048,7 @@
      4
     ],
     "tag": "Đau cổ",
-    "prompt": "Funny night shot: {gu} holds his neck in pain, {qinlang} with a flashlight"
+    "prompt": "Funny night shot: {gu} holds his neck in pain, {qinlang} with a flashlight. Background scenery behind them: {@hospital}"
    },
    {
     "n": 4,
@@ -3130,7 +3130,7 @@
      7
     ],
     "tag": "Tô Đường đứng ra",
-    "prompt": "Medium shot: {sutang} stands bravely with open arms before a door, facing a crowd"
+    "prompt": "Medium shot in a museum corridor: {sutang} stands bravely with wide open arms before a closed wooden door, two angry bears and a goat in coats stand before her"
    },
    {
     "n": 6,
@@ -3138,7 +3138,7 @@
      8
     ],
     "tag": "Bánh bao cứu nguy",
-    "prompt": "Funny medium shot: {ajie} gives big buns to a crowd of animals who chew quietly"
+    "prompt": "Funny medium shot: {ajie} gives big buns to a crowd of animals who chew quietly. Background scenery behind them: a museum corridor"
    },
    {
     "n": 7,
@@ -3146,7 +3146,7 @@
      11
     ],
     "tag": "Trang cuối",
-    "prompt": "Close night shot: {xiaoyou} finds something in an old script"
+    "prompt": "Close night shot: {xiaoyou} finds something in an old script. Background scenery behind them: a museum corridor"
    },
    {
     "n": 8,
@@ -3154,7 +3154,7 @@
      14
     ],
     "tag": "Cuộc gọi",
-    "prompt": "Close shot: {xiaoyou} answers her smartphone, serious"
+    "prompt": "Close shot: {xiaoyou} answers her smartphone, serious. Background scenery behind them: a museum corridor"
    }
   ],
   "6-53": [
@@ -3172,7 +3172,7 @@
      2
     ],
     "tag": "Người cha vui vẻ",
-    "prompt": "Sepia scene: a cheerful crane painter sings while drawing little fish"
+    "prompt": "Sepia scene: a cheerful crane painter sings while drawing little fish. Background scenery behind them: an archaeological digging site"
    },
    {
     "n": 3,
@@ -3180,7 +3180,7 @@
      4
     ],
     "tag": "Vẽ bát cổ",
-    "prompt": "Sepia scene: a crane painter draws an ancient bowl at a digging site"
+    "prompt": "Sepia scene at an archaeological digging site: {painter} sits on a stool and draws an ancient clay bowl in a sketchbook"
    },
    {
     "n": 4,
@@ -3220,7 +3220,7 @@
      18
     ],
     "tag": "Toàn chuyện ăn mì",
-    "prompt": "Close shot: {xiaoyou} opens an old notebook, baffled"
+    "prompt": "Close shot: {xiaoyou} opens an old notebook, baffled. Background scenery behind them: {@gulou}"
    }
   ],
   "6-54": [
@@ -3238,7 +3238,7 @@
      2
     ],
     "tag": "Toàn mì",
-    "prompt": "Funny close shot: {ajie} reads an old notebook, bored"
+    "prompt": "Funny close shot: {ajie} reads an old notebook, bored. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 3,
@@ -3278,7 +3278,7 @@
      13
     ],
     "tag": "Tấm bìa đục lỗ",
-    "prompt": "Close shot: a thick card with many small square holes slides out of an old notebook"
+    "prompt": "Close shot: a thick card with many small square holes slides out of an old notebook. Background scenery behind them: {@teahouse}"
    }
   ],
   "6-55": [
@@ -3288,7 +3288,7 @@
      0
     ],
     "tag": "Tấm bìa bí ẩn",
-    "prompt": "Close shot: {xiaoyou} holds a thick card with small holes, tired eyes"
+    "prompt": "Close shot: {xiaoyou} holds a thick card with small holes, tired eyes. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 2,
@@ -3304,7 +3304,7 @@
      3
     ],
     "tag": "Mã đã giải",
-    "prompt": "Close shot: {xiaoyou} puts a card with holes over an open notebook, excited"
+    "prompt": "Close shot: {xiaoyou} puts a card with holes over an open notebook, excited. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 4,
@@ -3312,7 +3312,7 @@
      5
     ],
     "tag": "Khách giấu mặt",
-    "prompt": "Sepia scene: a crane painter holds a telephone, worried"
+    "prompt": "Sepia scene in an old painting studio: {painter} holds an old black telephone to his ear, worried"
    },
    {
     "n": 5,
@@ -3328,7 +3328,7 @@
      10
     ],
     "tag": "Bị dọa",
-    "prompt": "Sepia dark scene: a crane painter trembles with a telephone, a big shadow on the wall"
+    "prompt": "Sepia night scene that fills the whole frame, an old painting studio: {painter} stands frightened beside a desk with a black telephone, the window behind is dark"
    },
    {
     "n": 7,
@@ -3344,7 +3344,7 @@
      14
     ],
     "tag": "Chìa khóa",
-    "prompt": "Close shot: {qinlang} takes an old key out of a notebook cover"
+    "prompt": "Close shot: {qinlang} takes an old key out of a notebook cover. Background scenery behind them: {@teahouse}"
    }
   ],
   "6-56": [
@@ -3394,7 +3394,7 @@
      11
     ],
     "tag": "Tiếng con nhỏ",
-    "prompt": "Medium shot: {baby_mouse} speaks shyly to {lu}"
+    "prompt": "Medium shot: {baby_mouse} speaks shyly to {lu}. Background scenery behind them: the river"
    },
    {
     "n": 7,
@@ -3420,7 +3420,7 @@
      3
     ],
     "tag": "Ông Gấu và xô cá",
-    "prompt": "Medium shot: {xiong} with a fishing bucket scolds {qinlang}"
+    "prompt": "Medium shot: {xiong} with a fishing bucket scolds {qinlang}. Background scenery behind them: {@street}"
    },
    {
     "n": 3,
@@ -3428,7 +3428,7 @@
      5
     ],
     "tag": "Lý lẽ",
-    "prompt": "Funny medium shot: {qinlang} stands straight, {xiong} complains"
+    "prompt": "Funny medium shot: {qinlang} stands straight, {xiong} complains. Background scenery behind them: {@street}"
    },
    {
     "n": 4,
@@ -3436,7 +3436,7 @@
      7
     ],
     "tag": "Sữa đậu nành",
-    "prompt": "Medium shot: {mike} in running clothes gives hot soy milk to {xiong}"
+    "prompt": "Medium shot: {mike} in running clothes gives hot soy milk to {xiong}. Background scenery behind them: {@street}"
    },
    {
     "n": 5,
@@ -3468,7 +3468,7 @@
      14
     ],
     "tag": "Đánh giày",
-    "prompt": "Funny close shot: {qinlang} carefully polishes a black shoe, {mike} laughs"
+    "prompt": "Funny close shot: {qinlang} carefully polishes a black shoe, {mike} laughs. Background scenery behind them: {@street}"
    }
   ],
   "6-58": [
@@ -3478,7 +3478,7 @@
      0
     ],
     "tag": "Tiệc tòa soạn",
-    "prompt": "Festive medium shot in {@office}: {niu} sings, others clap"
+    "prompt": "Festive medium shot in {@office} with paper garlands: {niu} sings into a microphone, {xiaoyou}, {ajie} and {bei} clap"
    },
    {
     "n": 2,
@@ -3494,7 +3494,7 @@
      3
     ],
     "tag": "Liêm khiết",
-    "prompt": "Funny medium shot: {qinlang} refuses a card from {ajie}"
+    "prompt": "Funny medium shot: {qinlang} refuses a card from {ajie}. Background scenery behind them: {@office}"
    },
    {
     "n": 4,
@@ -3510,7 +3510,7 @@
      6
     ],
     "tag": "Lá thư nước ngoài",
-    "prompt": "Close shot: {qingsong} holds a foreign envelope"
+    "prompt": "Close shot: {qingsong} holds a foreign envelope. Background scenery behind them: a small red-lit darkroom"
    },
    {
     "n": 6,
@@ -3568,7 +3568,7 @@
      9
     ],
     "tag": "Sấm",
-    "prompt": "Close dark shot: {qinlang} pale and frightened, lightning"
+    "prompt": "Close dark shot: {qinlang} pale and frightened, lightning. Background scenery behind them: {@darktheater}"
    },
    {
     "n": 6,
@@ -3576,7 +3576,7 @@
      10
     ],
     "tag": "Bức thư điện tử",
-    "prompt": "Close dark shot: {xiaoyou} stares at a glowing smartphone, shocked"
+    "prompt": "Close dark shot: {xiaoyou} stares at a glowing smartphone, shocked. Background scenery behind them: {@darktheater}"
    },
    {
     "n": 7,
@@ -3592,7 +3592,7 @@
      14
     ],
     "tag": "Cây đổ",
-    "prompt": "Night storm: a huge fallen tree blocks the door of an old theater"
+    "prompt": "Night storm in an old town street: a huge fallen tree lies across the wooden door of an old theater, rain and wind"
    }
   ],
   "6-60": [
@@ -3634,7 +3634,7 @@
      9
     ],
     "tag": "Bóng tay",
-    "prompt": "Sepia scene: {younghuiyu} makes hand shadows on a wall for small animals"
+    "prompt": "Sepia scene: {younghuiyu} makes hand shadows on a wall for small animals. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 6,
@@ -3642,7 +3642,7 @@
      10
     ],
     "tag": "Bốn con ốc",
-    "prompt": "Close shot: {sutang} points at four screws on a wooden wall with a flashlight"
+    "prompt": "Close shot in {@darktheater}: {sutang} shines a flashlight on a wooden wall panel with four big metal screws"
    },
    {
     "n": 7,
@@ -3650,7 +3650,7 @@
      14
     ],
     "tag": "Ôm chặt",
-    "prompt": "Funny dark shot: {qinlang} hugs {mike} tightly during lightning"
+    "prompt": "Funny dark shot in {@darktheater}: {qinlang} hugs {mike} tightly, a flash of lightning through a high window"
    }
   ],
   "6-61": [
@@ -3660,7 +3660,7 @@
      0
     ],
     "tag": "Buông tay",
-    "prompt": "Dark medium shot: {qinlang} embarrassed beside smiling {mike}"
+    "prompt": "Dark medium shot in {@darktheater}: {qinlang} looks embarrassed beside smiling {mike}"
    },
    {
     "n": 2,
@@ -3668,7 +3668,7 @@
      2
     ],
     "tag": "Bắt mạch",
-    "prompt": "Close dark shot: {mike} holds the wrist of {qinlang}"
+    "prompt": "Close dark shot: {mike} holds the wrist of {qinlang}. Background scenery behind them: {@darktheater}"
    },
    {
     "n": 3,
@@ -3676,7 +3676,7 @@
      5
     ],
     "tag": "Tuổi thơ",
-    "prompt": "Sepia night scene: a small grey wolf cub alone in bed near a harbor, lightning"
+    "prompt": "Sepia night scene that fills the whole frame, a small bedroom: a small grey wolf cub sits in bed under a blanket, lightning over ships outside the window"
    },
    {
     "n": 4,
@@ -3692,7 +3692,7 @@
      11
     ],
     "tag": "Thuyền trưởng xấu",
-    "prompt": "Funny storybook scene: a pirate captain walrus opens a chest full of notebooks"
+    "prompt": "Funny storybook scene on the deck of a pirate ship at sea: a walrus pirate captain with long tusks and a black hat opens a treasure chest full of notebooks"
    },
    {
     "n": 6,
@@ -3700,7 +3700,7 @@
      12
     ],
     "tag": "Cười mãi",
-    "prompt": "Dark warm shot: {mike} laughs, {qinlang} smiles shyly"
+    "prompt": "Dark warm shot: {mike} laughs, {qinlang} smiles shyly. Background scenery behind them: the deck of a pirate ship at sea"
    },
    {
     "n": 7,
@@ -3708,7 +3708,7 @@
      15
     ],
     "tag": "Nửa cái bánh",
-    "prompt": "Close dark shot: {sutang} shares a biscuit with {ajie}"
+    "prompt": "Close dark shot in {@darktheater}: {sutang} gives half a biscuit to {ajie}, warm flashlight glow"
    },
    {
     "n": 8,
@@ -3734,7 +3734,7 @@
      3
     ],
     "tag": "Phóng viên nhà",
-    "prompt": "Funny medium shot: {bei} holds a microphone toward {xiaoyou}, white fog"
+    "prompt": "Funny medium shot: {bei} holds a microphone toward {xiaoyou}, white fog. Background scenery behind them: {@office}"
    },
    {
     "n": 3,
@@ -3774,7 +3774,7 @@
      14
     ],
     "tag": "Đừng đi",
-    "prompt": "Close night shot: {xiaoyou} sadly sits before a desk covered with paper, tears"
+    "prompt": "Close night shot: {xiaoyou} sadly sits before a desk covered with paper, tears. Background scenery behind them: {@bedroom}"
    }
   ],
   "6-63": [
@@ -3882,7 +3882,7 @@
      11
     ],
     "tag": "Mắt đỏ hoe",
-    "prompt": "Close shot: {xiaoyou} with teary eyes shouts, {qingsong} stunned"
+    "prompt": "Close shot: {xiaoyou} with teary eyes shouts, {qingsong} stunned. Background scenery behind them: {@street}"
    },
    {
     "n": 7,
@@ -3916,7 +3916,7 @@
      2
     ],
     "tag": "Mực nhòe",
-    "prompt": "Close moonlit shot: {xiaoyou} holds a small yellow notebook with blurred pages"
+    "prompt": "Close moonlit shot: {xiaoyou} holds a small yellow notebook with blurred pages. Background scenery behind them: {@bridge}"
    },
    {
     "n": 3,
@@ -3924,7 +3924,7 @@
      4
     ],
     "tag": "Nói ra lòng mình",
-    "prompt": "Close moonlit shot: {xiaoyou} speaks with tears"
+    "prompt": "Close moonlit shot: {xiaoyou} speaks with tears. Background scenery behind them: {@bridge}"
    },
    {
     "n": 4,
@@ -3932,7 +3932,7 @@
      7
     ],
     "tag": "Dịu dàng",
-    "prompt": "Close moonlit shot: {qingsong} looks at {xiaoyou} tenderly"
+    "prompt": "Close moonlit shot: {qingsong} looks at {xiaoyou} tenderly. Background scenery behind them: {@bridge}"
    },
    {
     "n": 5,
@@ -3948,7 +3948,7 @@
      12
     ],
     "tag": "Nắm tay",
-    "prompt": "Close moonlit shot: {qingsong} holds the hand of {xiaoyou}"
+    "prompt": "Close moonlit shot: {qingsong} holds the hand of {xiaoyou}. Background scenery behind them: {@bridge}"
    },
    {
     "n": 7,
@@ -3974,7 +3974,7 @@
      4
     ],
     "tag": "Nhìn em",
-    "prompt": "Close shot: {qingsong} with a telephone looks firmly at {xiaoyou}"
+    "prompt": "Close shot: {qingsong} with a telephone looks firmly at {xiaoyou}. Background scenery behind them: {@office}"
    },
    {
     "n": 3,
@@ -3982,7 +3982,7 @@
      8
     ],
     "tag": "Tự khâu đi",
-    "prompt": "Close shot: {xiaoyou} puts a button into the hand of {qingsong}, smiling"
+    "prompt": "Close shot: {xiaoyou} puts a button into the hand of {qingsong}, smiling. Background scenery behind them: {@office}"
    },
    {
     "n": 4,
@@ -4014,7 +4014,7 @@
      15
     ],
     "tag": "Lá thư thứ ba",
-    "prompt": "Close shot: {xiaoyou} finds an envelope with a small grey feather drawing under a teacup"
+    "prompt": "Close shot: {xiaoyou} finds an envelope with a small grey feather drawing under a teacup. Background scenery behind them: {@teahouse}"
    }
   ],
   "6-67": [
@@ -4040,7 +4040,7 @@
      6
     ],
     "tag": "Tập huấn",
-    "prompt": "Medium shot: {qinlang} teaches {xiaoyou}, {qingsong}, {sutang}, {mike} and {ajie} how to use ropes"
+    "prompt": "Medium shot: {qinlang} teaches {xiaoyou}, {qingsong}, {sutang}, {mike} and {ajie} how to use ropes. Background scenery behind them: {@office}"
    },
    {
     "n": 4,
@@ -4048,7 +4048,7 @@
      7
     ],
     "tag": "Phiếu an toàn",
-    "prompt": "Close shot: {xiaoyou} blushes while filling in a form"
+    "prompt": "Close shot: {xiaoyou} blushes while filling in a form. Background scenery behind them: {@office}"
    },
    {
     "n": 5,
@@ -4056,7 +4056,7 @@
      8
     ],
     "tag": "Túi nồi",
-    "prompt": "Funny medium shot: {ajie} carries an enormous backpack with pans"
+    "prompt": "Funny medium shot: {ajie} carries an enormous backpack with pans. Background scenery behind them: {@mountain}"
    },
    {
     "n": 6,
@@ -4098,7 +4098,7 @@
      2
     ],
     "tag": "Kiệt sức",
-    "prompt": "Funny medium shot: {ajie} sits on the ground exhausted, big backpack"
+    "prompt": "Funny medium shot: {ajie} sits on the ground exhausted, big backpack. Background scenery behind them: {@village}"
    },
    {
     "n": 3,
@@ -4114,7 +4114,7 @@
      5
     ],
     "tag": "Bổ trượt",
-    "prompt": "Funny medium shot: {qinlang} swings an axe and misses a log, {mike} laughs"
+    "prompt": "Funny medium shot: {qinlang} swings an axe and misses a log, {mike} laughs. Background scenery behind them: {@village}"
    },
    {
     "n": 5,
@@ -4172,7 +4172,7 @@
      5
     ],
     "tag": "Ông Trần",
-    "prompt": "Medium shot on a tea hillside: {oldchen} serves tea to the travellers"
+    "prompt": "Medium shot on a green tea hillside: {oldchen} pours tea for {xiaoyou} and {qingsong}"
    },
    {
     "n": 4,
@@ -4188,7 +4188,7 @@
      11
     ],
     "tag": "Bôi thuốc",
-    "prompt": "Close shot: {mike} gently bandages the hand of {qinlang}"
+    "prompt": "Close shot: {mike} gently bandages the hand of {qinlang}. Background scenery behind them: a mountain path"
    },
    {
     "n": 6,
@@ -4204,7 +4204,7 @@
      15
     ],
     "tag": "Tiếng nước",
-    "prompt": "Close shot: {qinlang} raises his ears, listening"
+    "prompt": "Close shot: {qinlang} raises his ears, listening. Background scenery behind them: a mountain path"
    }
   ],
   "6-70": [
@@ -4246,7 +4246,7 @@
      9
     ],
     "tag": "Lông vũ",
-    "prompt": "Close shot: {sutang} finds a grey feather on a grey dress collar"
+    "prompt": "Close shot: {sutang} finds a grey feather on a grey dress collar. Background scenery behind them: a cave"
    },
    {
     "n": 6,
@@ -4288,7 +4288,7 @@
      2
     ],
     "tag": "Ông Trần nhận ra",
-    "prompt": "Medium shot in {@village}: {oldchen} studies a photograph, surprised"
+    "prompt": "Medium shot in {@village}: {oldchen} holds a small old photograph and looks surprised"
    },
    {
     "n": 3,
@@ -4328,7 +4328,7 @@
      13
     ],
     "tag": "Gợi ý",
-    "prompt": "Close shot: {xiaoyou} deep in thought, a big moon behind her"
+    "prompt": "Close shot: {xiaoyou} deep in thought, a big moon behind her. Background scenery behind them: {@village}"
    },
    {
     "n": 8,
@@ -4346,7 +4346,7 @@
      0
     ],
     "tag": "Vào núi",
-    "prompt": "Medium shot in a crowded old bus: {xiaoyou} and {qingsong} among baskets of vegetables"
+    "prompt": "Close shot in an old bus: {xiaoyou} and {qingsong} sit side by side with baskets of vegetables on their laps, green mountains outside the window"
    },
    {
     "n": 2,
@@ -4370,7 +4370,7 @@
      8
     ],
     "tag": "Hợp đồng",
-    "prompt": "Close shot: {xiaoyou} looks at a document on a table, shocked"
+    "prompt": "Close shot: {xiaoyou} looks at a document on a table, shocked. Background scenery behind them: {@village}"
    },
    {
     "n": 5,
@@ -4386,7 +4386,7 @@
      13
     ],
     "tag": "Khoan ký",
-    "prompt": "Medium shot: {qingsong} speaks calmly, {xiong} puts away his pen"
+    "prompt": "Medium shot: {qingsong} speaks calmly, {xiong} puts away his pen. Background scenery behind them: {@village}"
    },
    {
     "n": 7,
@@ -4412,7 +4412,7 @@
      2
     ],
     "tag": "Ông Dê chèo đò",
-    "prompt": "Medium shot on a small boat: an old goat boatman with a curly beard, {xiaoyou} and {qingsong}"
+    "prompt": "Medium shot on a small wooden boat on a green river: an old brown goat with a furry goat head, curved horns and a curly beard rows with an oar, {xiaoyou} and {qingsong} sit in the boat"
    },
    {
     "n": 3,
@@ -4436,7 +4436,7 @@
      8
     ],
     "tag": "Vừa giận vừa thương",
-    "prompt": "Medium shot: wet old goat boatman hugs wet {maomao}"
+    "prompt": "Medium shot: wet old goat boatman hugs wet {maomao}. Background scenery behind them: a boat"
    },
    {
     "n": 6,
@@ -4478,7 +4478,7 @@
      5
     ],
     "tag": "Sân khấu nghiêng",
-    "prompt": "Medium shot in a tilted old wooden house with a small stage"
+    "prompt": "Medium shot inside a tilted old wooden house with slanting beams: a small dusty stage with faded red curtains, sunlight through cracks in the walls"
    },
    {
     "n": 4,
@@ -4494,7 +4494,7 @@
      10
     ],
     "tag": "Vầng trăng tự sáng",
-    "prompt": "Fantasy scene: a dark theater with a softly glowing moon"
+    "prompt": "Fantasy scene: a softly glowing big yellow moon hangs above the stage of a dark old wooden theater, golden light over rows of empty seats"
    },
    {
     "n": 6,
@@ -4502,7 +4502,7 @@
      13
     ],
     "tag": "Thiệp cũ",
-    "prompt": "Close shot: {qingsong} finds an old yellowed card behind a wooden box"
+    "prompt": "Close shot: {qingsong} finds an old yellowed card behind a wooden box. Background scenery behind them: a tilted old wooden house with slanting beams"
    },
    {
     "n": 7,
@@ -4510,7 +4510,7 @@
      18
     ],
     "tag": "Mặt sau",
-    "prompt": "Close shot: {xiaoyou} holds an old card with a small grey feather drawing"
+    "prompt": "Close shot: {xiaoyou} holds an old card with a small grey feather drawing. Background scenery behind them: a tilted old wooden house with slanting beams"
    }
   ],
   "6-75": [
@@ -4536,7 +4536,7 @@
      5
     ],
     "tag": "Đứng lên",
-    "prompt": "Sepia scene: {younghuiyu} leads puppet actors bravely"
+    "prompt": "Sepia scene: {younghuiyu} leads puppet actors bravely. Background scenery behind them: an old village courtyard at evening"
    },
    {
     "n": 4,
@@ -4544,7 +4544,7 @@
      8
     ],
     "tag": "Vắng mặt",
-    "prompt": "Sepia scene: a village party with an empty chair"
+    "prompt": "Sepia scene in an old village courtyard at evening: goats, rabbits and otters in old jackets eat at a long table, one empty chair in front"
    },
    {
     "n": 5,
@@ -4560,7 +4560,7 @@
      11
     ],
     "tag": "Kế hoạch",
-    "prompt": "Close shot: {qingsong} draws a map on the ground with a stick, {maomao} excited"
+    "prompt": "Close shot: {qingsong} draws a map on the ground with a stick, {maomao} excited. Background scenery behind them: {@mountain}"
    },
    {
     "n": 7,
@@ -4576,7 +4576,7 @@
      15
     ],
     "tag": "Mời mua vé",
-    "prompt": "Funny medium shot: a tiny puppy with a serious face holds out tickets"
+    "prompt": "Funny medium shot: a tiny puppy with a serious face holds out tickets. Background scenery behind them: {@mountain}"
    }
   ],
   "6-76": [
@@ -4602,7 +4602,7 @@
      5
     ],
     "tag": "Đèn của vua",
-    "prompt": "Shadow puppet screen: a small limping worker before an angry king with a crown"
+    "prompt": "Shadow puppet screen with glowing yellow light: flat black shadow puppets, a small limping mouse worker with a lantern before an angry lion king with a crown"
    },
    {
     "n": 4,
@@ -4626,7 +4626,7 @@
      10
     ],
     "tag": "Nước mắt",
-    "prompt": "Close night shot: {xiaoyou} watches with tears"
+    "prompt": "Close night shot: {xiaoyou} watches with tears. Background scenery behind them: {@puppet}"
    },
    {
     "n": 7,
@@ -4634,7 +4634,7 @@
      12
     ],
     "tag": "Sau sân khấu",
-    "prompt": "Medium night shot: {xiaoyou} speaks politely to {huiyu} by a lamp"
+    "prompt": "Medium night shot: {xiaoyou} speaks politely to {huiyu} by a lamp. Background scenery behind them: {@puppet}"
    },
    {
     "n": 8,
@@ -4642,7 +4642,7 @@
      16
     ],
     "tag": "Bà lỡ lời",
-    "prompt": "Close shot: {xiaoyou} suddenly realizes something, {huiyu} turned away"
+    "prompt": "Close shot: {xiaoyou} suddenly realizes something, {huiyu} turned away. Background scenery behind them: {@puppet}"
    }
   ],
   "6-77": [
@@ -4676,7 +4676,7 @@
      5
     ],
     "tag": "Đường tan trong nước",
-    "prompt": "Close shot: {huiyu} drops a sugar cube into a glass of water"
+    "prompt": "Close shot: {huiyu} drops a sugar cube into a glass of water. Background scenery behind them: a small courtyard"
    },
    {
     "n": 5,
@@ -4692,7 +4692,7 @@
      11
     ],
     "tag": "Đội trưởng Mao Mao",
-    "prompt": "Funny medium shot: {maomao} proudly sits on a big wooden box"
+    "prompt": "Funny medium shot: {maomao} proudly sits on a big wooden box. Background scenery behind them: a small courtyard"
    },
    {
     "n": 7,
@@ -4700,7 +4700,7 @@
      13
     ],
     "tag": "Hộp báo",
-    "prompt": "Close shot of a wooden box filled with old newspapers, {maomao} points"
+    "prompt": "Close shot of a wooden box filled with old newspapers, {maomao} points. Background scenery behind them: a small courtyard"
    },
    {
     "n": 8,
@@ -4726,7 +4726,7 @@
      2
     ],
     "tag": "Bàn tay khéo",
-    "prompt": "Close shot: owl wings cut a paper fan with scissors"
+    "prompt": "Close shot in an old room: {huiyu} cuts a paper fan with scissors at a table, proud"
    },
    {
     "n": 3,
@@ -4734,7 +4734,7 @@
      4
     ],
     "tag": "Hàng xóm",
-    "prompt": "Medium shot in a courtyard: {chen} brings a basket of eggs, talks to {xiaoyou}"
+    "prompt": "Medium shot in a courtyard: {chen} holds a basket of eggs and talks to {xiaoyou}"
    },
    {
     "n": 4,
@@ -4750,7 +4750,7 @@
      9
     ],
     "tag": "Mắt ướt",
-    "prompt": "Close shot: {huiyu} with tears in her big amber eyes"
+    "prompt": "Close shot: {huiyu} with tears in her big amber eyes. Background scenery behind them: a courtyard"
    },
    {
     "n": 6,
@@ -4766,7 +4766,7 @@
      13
     ],
     "tag": "Nắm tay",
-    "prompt": "Close shot: {xiaoyou} gently holds the wing of {huiyu}"
+    "prompt": "Close shot: {xiaoyou} gently holds the wing of {huiyu}. Background scenery behind them: {@village}"
    },
    {
     "n": 8,
@@ -4784,7 +4784,7 @@
      0
     ],
     "tag": "Hàng rào",
-    "prompt": "Hot sunny shot: fences around an old theater, workers with helmets, {xiaoyou} and {qingsong} shocked"
+    "prompt": "Hot sunny shot in an old street: a fence around an old theater, two bear workers in yellow helmets, {xiaoyou} and {qingsong} shocked in front"
    },
    {
     "n": 2,
@@ -4792,7 +4792,7 @@
      4
     ],
     "tag": "Chủ nhiệm mới",
-    "prompt": "Medium shot: a young sheep in a shirt and tie holds papers, stressed"
+    "prompt": "Medium shot: a young sheep in a shirt and tie holds papers, stressed. Background scenery behind them: an old street"
    },
    {
     "n": 3,
@@ -4866,7 +4866,7 @@
      4
     ],
     "tag": "Như cục xà phòng",
-    "prompt": "Funny close shot: {qingsong} looks at a hotel picture with a flat face"
+    "prompt": "Funny close shot: {qingsong} looks at a hotel picture with a flat face. Background scenery behind them: {@office}"
    },
    {
     "n": 4,
@@ -4882,7 +4882,7 @@
      8
     ],
     "tag": "Biến sắc",
-    "prompt": "Close shot: {luo} suddenly nervous, {qingsong} takes a photograph"
+    "prompt": "Close shot: {luo} suddenly nervous, {qingsong} takes a photograph. Background scenery behind them: {@office}"
    },
    {
     "n": 6,
@@ -4964,7 +4964,7 @@
      14
     ],
     "tag": "Đào và lời dối",
-    "prompt": "Funny medium shot: {ajie} holds a peach in one paw and a smartphone in the other"
+    "prompt": "Funny medium shot: {ajie} holds a peach in one paw and a smartphone in the other. Background scenery behind them: {@office}"
    },
    {
     "n": 8,
@@ -5006,7 +5006,7 @@
      5
     ],
     "tag": "Chủ tiệm",
-    "prompt": "Medium shot in a clothing shop: a confident leopard shopkeeper talks to {qinlang}"
+    "prompt": "Medium shot in a clothing shop with racks of clothes: a confident spotted leopard shopkeeper in a red dress talks to {qinlang} in his police uniform"
    },
    {
     "n": 5,
@@ -5030,7 +5030,7 @@
      13
     ],
     "tag": "Kỷ niệm đẹp",
-    "prompt": "Close shot: {xiaoyou} looks at old theater photographs with a tender smile"
+    "prompt": "Close shot in an old theater hallway: {xiaoyou} smiles tenderly at framed photographs of an old theater building on the wall"
    },
    {
     "n": 8,
@@ -5056,7 +5056,7 @@
      3
     ],
     "tag": "Chủ nhiệm Dê",
-    "prompt": "Funny medium shot: a young sheep in a shirt and tie nervously reads a paper"
+    "prompt": "Funny medium shot: a young sheep in a shirt and tie nervously reads a paper. Background scenery behind them: {@theater}"
    },
    {
     "n": 3,
@@ -5064,7 +5064,7 @@
      4
     ],
     "tag": "Hàng ba ghế bảy",
-    "prompt": "Emotional medium shot: an old elephant with thick glasses speaks with a hand on his heart"
+    "prompt": "Emotional medium shot in {@theater}: one old grey elephant with a long trunk and thick glasses stands with a hand on his heart"
    },
    {
     "n": 4,
@@ -5088,7 +5088,7 @@
      10
     ],
     "tag": "Ngồi xuống",
-    "prompt": "Medium shot: {liu} sits calmly on the ground before a crowd"
+    "prompt": "Medium shot in an old street before a theater gate: {liu} sits calmly on the ground, a brown bear and a badger in yellow helmets stop beside her"
    },
    {
     "n": 7,
@@ -5104,7 +5104,7 @@
      14
     ],
     "tag": "Người lùi lại",
-    "prompt": "Medium shot: {lin} sneaks backward behind a crowd"
+    "prompt": "Medium shot: {lin} sneaks backward behind a crowd. Background scenery behind them: an old street before a theater gate"
    }
   ],
   "6-84": [
@@ -5114,7 +5114,7 @@
      0
     ],
     "tag": "Ra hiệu",
-    "prompt": "Medium shot in a crowd: {qingsong} signals to {qinlang}"
+    "prompt": "Medium shot in an old street full of rabbits, bears and goats in jackets: {qingsong} raises a hand to signal {qinlang}"
    },
    {
     "n": 2,
@@ -5122,7 +5122,7 @@
      1
     ],
     "tag": "Chạy mất",
-    "prompt": "Action shot: {lin} runs away, a letter falls"
+    "prompt": "Action shot: {lin} runs away, a letter falls. Background scenery behind them: an old street full of rabbits, bears and goats in jackets"
    },
    {
     "n": 3,
@@ -5130,7 +5130,7 @@
      3
     ],
     "tag": "Tự trách",
-    "prompt": "Medium shot: {qinlang} sad and sweating, {mike} gives him water"
+    "prompt": "Medium shot: {qinlang} sad and sweating, {mike} gives him water. Background scenery behind them: an old street full of rabbits, bears and goats in jackets"
    },
    {
     "n": 4,
@@ -5146,7 +5146,7 @@
      10
     ],
     "tag": "Lớp thư pháp",
-    "prompt": "Sepia scene: {gu} teaches a young brown dog to write with a brush"
+    "prompt": "Sepia scene: {gu} teaches a young brown dog to write with a brush. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 6,
@@ -5180,7 +5180,7 @@
      0
     ],
     "tag": "Đi tìm Tiểu Lâm",
-    "prompt": "Funny medium shot: {ajie} marches in front of {qinlang} and {xiaoyou} like a general"
+    "prompt": "Funny medium shot: {ajie} marches in front of {qinlang} and {xiaoyou} like a general. Background scenery behind them: a small kitchen"
    },
    {
     "n": 2,
@@ -5204,7 +5204,7 @@
      7
     ],
     "tag": "Hóa đơn",
-    "prompt": "Close shot: {xiaoyou} looks at papers on a table, sad"
+    "prompt": "Close shot: {xiaoyou} looks at papers on a table, sad. Background scenery behind them: a small kitchen"
    },
    {
     "n": 5,
@@ -5270,7 +5270,7 @@
      7
     ],
     "tag": "Đọc suốt đêm",
-    "prompt": "Night scene: {lin} reads on a computer with tears"
+    "prompt": "Night scene: {lin} reads on a computer with tears. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 5,
@@ -5294,7 +5294,7 @@
      12
     ],
     "tag": "Tha thứ có điều kiện",
-    "prompt": "Close shot: {xiaoyou} speaks seriously but kindly"
+    "prompt": "Close shot: {xiaoyou} speaks seriously but kindly. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 8,
@@ -5312,7 +5312,7 @@
      0
     ],
     "tag": "Nói sự thật",
-    "prompt": "Medium shot: {lin} speaks in front of a computer camera"
+    "prompt": "Medium shot: {lin} speaks in front of a computer camera. Background scenery behind them: a vegetable market"
    },
    {
     "n": 2,
@@ -5320,7 +5320,7 @@
      2
     ],
     "tag": "Tặng rau",
-    "prompt": "Funny medium shot at a vegetable market: animal sellers give green vegetables to {xiaoyou}"
+    "prompt": "Funny medium shot at a vegetable market: a pig seller, a goat seller and a duck seller in aprons hold out green vegetables to {xiaoyou}"
    },
    {
     "n": 3,
@@ -5368,7 +5368,7 @@
      16
     ],
     "tag": "Có thật sẽ phá?",
-    "prompt": "Close shot: {huiyu} asks softly, eyes full of worry"
+    "prompt": "Close shot: {huiyu} asks softly, eyes full of worry. Background scenery behind them: {@village}"
    }
   ],
   "6-88": [
@@ -5386,7 +5386,7 @@
      4
     ],
     "tag": "Suýt rơi cốc",
-    "prompt": "Close shot: {huiyu} with a cup slipping from her wings, startled"
+    "prompt": "Close shot: {huiyu} with a cup slipping from her wings, startled. Background scenery behind them: {@village}"
    },
    {
     "n": 3,
@@ -5402,7 +5402,7 @@
      7
     ],
     "tag": "Mặc cả",
-    "prompt": "Funny medium shot: {maomao} bargains with {lin}, sticks of candied fruit"
+    "prompt": "Funny medium shot: {maomao} bargains with {lin}, sticks of candied fruit. Background scenery behind them: a courtyard"
    },
    {
     "n": 5,
@@ -5410,7 +5410,7 @@
      9
     ],
     "tag": "Mười phút trống",
-    "prompt": "Close shot: {xiaoyou} thinks over papers with small animals around her"
+    "prompt": "Close shot: {xiaoyou} thinks over papers with small animals around her. Background scenery behind them: a courtyard"
    },
    {
     "n": 6,
@@ -5436,7 +5436,7 @@
      0
     ],
     "tag": "Cả làng đến xem",
-    "prompt": "Wide evening shot at {@puppet}: audience of animals"
+    "prompt": "Wide evening shot at {@puppet}: rabbits, goats, ducks and bears in jackets sit on small stools, seen from behind, long animal ears visible"
    },
    {
     "n": 2,
@@ -5444,7 +5444,7 @@
      1
     ],
     "tag": "Nồi canh",
-    "prompt": "Medium shot: {ajie} stirs a big pot, small kittens lick bowls"
+    "prompt": "Medium shot: {ajie} stirs a big pot, small kittens lick bowls. Background scenery behind them: {@puppet}"
    },
    {
     "n": 3,
@@ -5460,7 +5460,7 @@
      4
     ],
     "tag": "Hiệp ước hòa bình",
-    "prompt": "Funny medium shot: a small monkey and a duckling shake hands, {maomao} between"
+    "prompt": "Funny medium shot in a village yard: a small brown monkey in a red shirt and a yellow duckling shake hands, {maomao} stands between them"
    },
    {
     "n": 5,
@@ -5476,7 +5476,7 @@
      9
     ],
     "tag": "Bà khóc",
-    "prompt": "Close shot: {huiyu} cries in the audience"
+    "prompt": "Close shot at {@puppet}: {huiyu} wipes a tear, two rabbits on stools beside her"
    },
    {
     "n": 7,
@@ -5492,7 +5492,7 @@
      15
     ],
     "tag": "Ôm bà",
-    "prompt": "Emotional shot: {maomao} runs and hugs {huiyu}"
+    "prompt": "Emotional shot: {maomao} runs and hugs {huiyu}. Background scenery behind them: {@puppet}"
    },
    {
     "n": 9,
@@ -5500,7 +5500,7 @@
      17
     ],
     "tag": "Nhầm mặt trăng",
-    "prompt": "Close shot: {huiyu} smiles mysteriously under a paper moon"
+    "prompt": "Close shot: {huiyu} smiles mysteriously under a paper moon. Background scenery behind them: {@puppet}"
    }
   ],
   "6-90": [
@@ -5518,7 +5518,7 @@
      2
     ],
     "tag": "Cây thông",
-    "prompt": "Close shot: {huiyu} looks up at a tall pine tree"
+    "prompt": "Close shot: {huiyu} looks up at a tall pine tree. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 3,
@@ -5584,7 +5584,7 @@
      1
     ],
     "tag": "Vẽ phông",
-    "prompt": "Sepia scene: {younghuiyu} paints a huge moon backdrop with a young hedgehog apprentice"
+    "prompt": "Sepia scene: {younghuiyu} paints a huge moon backdrop with a young hedgehog apprentice. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 3,
@@ -5608,7 +5608,7 @@
      8
     ],
     "tag": "Khung rỗng",
-    "prompt": "Dark sepia scene: {youngluo} touches an empty picture frame, shocked"
+    "prompt": "Dark sepia scene: {youngluo} touches an empty picture frame, shocked. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 6,
@@ -5616,7 +5616,7 @@
      10
     ],
     "tag": "Ra đi",
-    "prompt": "Sepia rainy scene: {younghuiyu} walks away with a suitcase"
+    "prompt": "Sepia rainy scene: {younghuiyu} walks away with a suitcase. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 7,
@@ -5642,7 +5642,7 @@
      0
     ],
     "tag": "Búp bê cũ",
-    "prompt": "Medium shot in {@theater}: an old cloth doll sits before an oval mirror"
+    "prompt": "Medium shot in {@theater}: an old cloth rabbit doll with button eyes sits on a chair before an oval mirror"
    },
    {
     "n": 2,
@@ -5658,7 +5658,7 @@
      2
     ],
     "tag": "Kết bạn",
-    "prompt": "Medium shot: {ajie} chats with an old tortoise doorkeeper"
+    "prompt": "Medium shot at the door of an old theater: {ajie} chats with an old green tortoise with a wrinkled tortoise head and a shell, wearing a doorkeeper cap"
    },
    {
     "n": 4,
@@ -5674,7 +5674,7 @@
      6
     ],
     "tag": "Tìm thấy rồi!",
-    "prompt": "Funny close shot: {ajie} holds up a paper with joy"
+    "prompt": "Funny close shot: {ajie} holds up a paper with joy. Background scenery behind them: an old office"
    },
    {
     "n": 6,
@@ -5716,7 +5716,7 @@
      4
     ],
     "tag": "Chuyện xưa",
-    "prompt": "Sepia scene: {youngluo} points angrily, a young hedgehog looks down sadly"
+    "prompt": "Sepia scene: {youngluo} points angrily, a young hedgehog looks down sadly. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 4,
@@ -5732,7 +5732,7 @@
      9
     ],
     "tag": "Tấm ván",
-    "prompt": "Close shot: {sutang} studies a painted wooden board with a magnifying glass"
+    "prompt": "Close shot: {sutang} studies a painted wooden board with a magnifying glass. Background scenery behind them: a small antique shop full of theater objects"
    },
    {
     "n": 6,
@@ -5806,7 +5806,7 @@
      11
     ],
     "tag": "Tôi có trí nhớ",
-    "prompt": "Close shot: {huiyu} looks bravely forward"
+    "prompt": "Close shot: {huiyu} looks bravely forward. Background scenery behind them: a town hall"
    },
    {
     "n": 7,
@@ -5822,7 +5822,7 @@
      14
     ],
     "tag": "Lời thì thầm",
-    "prompt": "Medium shot: an old cat lady with fruit whispers to {huiyu}"
+    "prompt": "Medium shot in {@oldroom}: an old grey cat with a furry cat face and whiskers in a knitted shawl holds a basket of fruit and whispers to {huiyu}"
    }
   ],
   "6-95": [
@@ -5832,7 +5832,7 @@
      0
     ],
     "tag": "Vu khống",
-    "prompt": "Medium shot: {luo} speaks before reporters with microphones"
+    "prompt": "Medium shot in {@oldroom}: {luo} stands proudly with closed mouth, microphones on stands around him"
    },
    {
     "n": 2,
@@ -5840,7 +5840,7 @@
      3
     ],
     "tag": "Vô liêm sỉ!",
-    "prompt": "Funny medium shot: {ajie} angry with a newspaper"
+    "prompt": "Funny medium shot: {ajie} angry with a newspaper. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 3,
@@ -5872,7 +5872,7 @@
      10
     ],
     "tag": "Báo Mặt Trăng",
-    "prompt": "Medium shot: {baby_mouse} gives a handmade sheet full of drawn moons to {huiyu}"
+    "prompt": "Medium shot: {baby_mouse} gives a handmade sheet full of drawn moons to {huiyu}. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 7,
@@ -5880,7 +5880,7 @@
      12
     ],
     "tag": "Trăm vầng trăng",
-    "prompt": "Close shot of a big sheet covered with many colourful childlike moons"
+    "prompt": "Close shot of a big sheet covered with many colourful childlike moons. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 8,
@@ -5888,7 +5888,7 @@
      15
     ],
     "tag": "Vẽ thêm hoa đào",
-    "prompt": "Warm close shot: {huiyu} paints peach blossoms among drawn moons, small animals around"
+    "prompt": "Warm close shot: {huiyu} paints peach blossoms among drawn moons, small animals around. Background scenery behind them: {@oldroom}"
    }
   ],
   "6-96": [
@@ -5906,7 +5906,7 @@
      3
     ],
     "tag": "A Kiệt áo đen",
-    "prompt": "Funny medium shot: {ajie} in a black outfit wrapped with ropes and flashlights"
+    "prompt": "Funny medium shot: {ajie} in a black outfit wrapped with ropes and flashlights. Background scenery behind them: {@theater}"
    },
    {
     "n": 3,
@@ -5922,7 +5922,7 @@
      8
     ],
     "tag": "Đụng ghế",
-    "prompt": "Funny dark shot: {ajie} bumps into a chair and holds his knee"
+    "prompt": "Funny dark shot: {ajie} bumps into a chair and holds his knee. Background scenery behind them: {@theater}"
    },
    {
     "n": 5,
@@ -5954,7 +5954,7 @@
      14
     ],
     "tag": "Công tắc",
-    "prompt": "Close dark shot: {qinlang} points a flashlight at an old electric diagram on a wall"
+    "prompt": "Close dark shot in {@darktheater}: {qinlang} shines a flashlight on an old electric switch box with cables on the wall"
    }
   ],
   "6-97": [
@@ -5972,7 +5972,7 @@
      1
     ],
     "tag": "Muỗi tấn công",
-    "prompt": "Funny close shot: {qingsong} with three bumps on his face, mosquitoes"
+    "prompt": "Funny close shot: {qingsong} with three bumps on his face, mosquitoes. Background scenery behind them: a summer camp"
    },
    {
     "n": 3,
@@ -5996,7 +5996,7 @@
      9
     ],
     "tag": "Mảnh vải",
-    "prompt": "Close shot: {sutang} examines a small piece of blue cloth with an instrument"
+    "prompt": "Close shot: {sutang} examines a small piece of blue cloth with an instrument. Background scenery behind them: a summer camp"
    },
    {
     "n": 6,
@@ -6004,7 +6004,7 @@
      11
     ],
     "tag": "Phông của tôi!",
-    "prompt": "Close shot: {huiyu} hugs a piece of blue cloth, tears"
+    "prompt": "Close shot: {huiyu} hugs a piece of blue cloth, tears. Background scenery behind them: a summer camp with tents"
    },
    {
     "n": 7,
@@ -6012,7 +6012,7 @@
      13
     ],
     "tag": "Mũ đỏ",
-    "prompt": "Medium shot at a summer camp: a panda teacher tries to remember, {xiaoyou} writes"
+    "prompt": "Medium shot at a summer camp with tents: a big black and white panda teacher in a green sports jacket scratches his head, thinking, {xiaoyou} writes in a notebook"
    },
    {
     "n": 8,
@@ -6020,7 +6020,7 @@
      14
     ],
     "tag": "Đứt dây đàn",
-    "prompt": "Sunset scene: a small kitten with a guitar, a broken string"
+    "prompt": "Sunset scene: a small kitten with a guitar, a broken string. Background scenery behind them: a summer camp with tents"
    }
   ],
   "6-98": [
@@ -6030,7 +6030,7 @@
      0
     ],
     "tag": "Gói sủi cảo",
-    "prompt": "Medium shot in {@pot}: {ajie}, {sutang}, {liu}, {huiyu} and {qinlang} make dumplings"
+    "prompt": "Medium shot in {@pot}: {ajie}, {sutang} and {liu} make dumplings together around one round table covered with flour"
    },
    {
     "n": 2,
@@ -6086,7 +6086,7 @@
      16
     ],
     "tag": "Chiếc mũ đỏ",
-    "prompt": "Close shot: a wedding photograph with a red hat in the corner"
+    "prompt": "Close shot on a wooden table: an old framed wedding photograph of a cat bride and a dog groom, a bright red hat lying beside the frame"
    }
   ],
   "6-99": [
@@ -6144,7 +6144,7 @@
      11
     ],
     "tag": "Chân dung",
-    "prompt": "Close shot of an old portrait of {younghuiyu} looking up with hope"
+    "prompt": "Close shot of an old portrait of {younghuiyu} looking up with hope. Background scenery behind them: a narrow lane"
    },
    {
     "n": 8,
@@ -6152,7 +6152,7 @@
      14
     ],
     "tag": "Có người tin bà",
-    "prompt": "Emotional medium shot: {huiyu} cries holding an old portrait"
+    "prompt": "Emotional medium shot in an old street: {huiyu} cries holding an old yellowed letter"
    },
    {
     "n": 9,
@@ -6160,7 +6160,7 @@
      15
     ],
     "tag": "Khăn tay nhỏ",
-    "prompt": "Close shot: {baby_mouse} gives a small handkerchief to {huiyu}"
+    "prompt": "Close shot: {baby_mouse} gives a small handkerchief to {huiyu}. Background scenery behind them: an old street"
    }
   ],
   "6-100": [
@@ -6170,7 +6170,7 @@
      0
     ],
     "tag": "Tiệm ảnh Mũ Đỏ",
-    "prompt": "Medium shot in a photo studio: a hen lady in a red hat eats bread and shakes her head, {qingsong} and {ajie}"
+    "prompt": "Medium shot in a photo studio with a painted garden backdrop and lamps: a plump brown hen with a red comb and a red hat eats bread and shakes her head, {qingsong} and {ajie} stand before her"
    },
    {
     "n": 2,
@@ -6178,7 +6178,7 @@
      2
     ],
     "tag": "Từ từ thương lượng",
-    "prompt": "Medium shot in a photo studio: {xiaoyou} sits and talks calmly with a hen lady in a red hat"
+    "prompt": "Medium shot in a photo studio with a painted garden backdrop and lamps: {xiaoyou} sits on a chair and talks with a plump brown hen with a beak and a red hat who sits opposite"
    },
    {
     "n": 3,
@@ -6186,7 +6186,7 @@
      5
     ],
     "tag": "Làm thay một ngày",
-    "prompt": "Medium shot in a photo studio: {qingsong} photographs an animal bride and groom"
+    "prompt": "Medium shot in a photo studio with a painted garden backdrop and lamps: {qingsong} takes a photograph of a rabbit bride in a white dress and a rabbit groom in a suit"
    },
    {
     "n": 4,
@@ -6194,7 +6194,7 @@
      8
     ],
     "tag": "Nhìn nhau cười",
-    "prompt": "Close shot: a cat bride and a dog groom look at each other smiling"
+    "prompt": "Close shot: a cat bride and a dog groom look at each other smiling. Background scenery behind them: a photo studio with a painted garden backdrop and lamps"
    },
    {
     "n": 5,
@@ -6202,7 +6202,7 @@
      9
     ],
     "tag": "Tách trà",
-    "prompt": "Close shot: {xiaoyou} gives tea to tired {qingsong}, {huiyu} smiles behind"
+    "prompt": "Close shot: {xiaoyou} gives tea to tired {qingsong}, {huiyu} smiles behind. Background scenery behind them: a photo studio with a painted garden backdrop and lamps"
    },
    {
     "n": 6,
@@ -6210,7 +6210,7 @@
      12
     ],
     "tag": "Mặt trăng ăn khách",
-    "prompt": "Medium shot: couples queue before a glittering moon backdrop"
+    "prompt": "Medium shot in a photo studio: cat couples, rabbit couples and bear couples in nice clothes queue before a glittering big moon backdrop"
    },
    {
     "n": 7,
@@ -6252,7 +6252,7 @@
      4
     ],
     "tag": "Đài cũ",
-    "prompt": "Medium shot at a night fair: {tian} shows an old radio"
+    "prompt": "Medium shot at a night fair with lanterns: {tian} proudly shows an old radio at his stall"
    },
    {
     "n": 4,
@@ -6284,7 +6284,7 @@
      12
     ],
     "tag": "Lên sân khấu",
-    "prompt": "Medium night shot: {huiyu} speaks on a small stage with lanterns"
+    "prompt": "Medium night shot at an outdoor fair in an old street: {huiyu} speaks on a small wooden stage, lanterns hanging above, trees behind"
    },
    {
     "n": 8,
@@ -6292,7 +6292,7 @@
      14
     ],
     "tag": "Lá phiếu",
-    "prompt": "Close night shot: a goose gentleman drops money into a box, whispering to {xiaoyou}"
+    "prompt": "Close night shot: a goose gentleman drops money into a box, whispering to {xiaoyou}. Background scenery behind them: an outdoor fair in an old street"
    }
   ],
   "6-102": [
@@ -6318,7 +6318,7 @@
      3
     ],
     "tag": "Sữa nóng",
-    "prompt": "Funny medium shot: {mo} offers warm milk, {ajie} drinks ashamed"
+    "prompt": "Funny medium shot: {mo} offers warm milk, {ajie} drinks ashamed. Background scenery behind them: a ranch gate"
    },
    {
     "n": 4,
@@ -6326,7 +6326,7 @@
      7
     ],
     "tag": "Trước vầng trăng",
-    "prompt": "Flashback: {mo} beside his yak daughter in a wedding dress before a glittering moon"
+    "prompt": "Dreamy scene in a theater: {mo} stands beside a young shaggy black yak with horns in a white wedding dress, a glittering big moon backdrop behind them"
    },
    {
     "n": 5,
@@ -6342,7 +6342,7 @@
      11
     ],
     "tag": "Tấm vải xanh",
-    "prompt": "Close shot: {huiyu} holds a large blue cloth with an embroidered grey feather"
+    "prompt": "Close shot: {huiyu} holds a large blue cloth with an embroidered grey feather. Background scenery behind them: a barn"
    },
    {
     "n": 7,
@@ -6400,7 +6400,7 @@
      8
     ],
     "tag": "Tuyển thủ",
-    "prompt": "Medium night shot: a young deer singer shows a smartphone to {huiyu}"
+    "prompt": "Medium night shot: a young deer singer shows a smartphone to {huiyu}. Background scenery behind them: a mountain road"
    },
    {
     "n": 6,
@@ -6408,7 +6408,7 @@
      11
     ],
     "tag": "Đằng sau mặt trăng",
-    "prompt": "Close night shot: {huiyu} stunned, listening"
+    "prompt": "Close night shot: {huiyu} stunned, listening. Background scenery behind them: a car"
    },
    {
     "n": 7,
@@ -6424,7 +6424,7 @@
      16
     ],
     "tag": "Điện thoại",
-    "prompt": "Close night shot: {xiaoyou} answers her smartphone, alarmed"
+    "prompt": "Close night shot: {xiaoyou} answers her smartphone, alarmed. Background scenery behind them: a car"
    }
   ],
   "6-104": [
@@ -6458,7 +6458,7 @@
      7
     ],
     "tag": "Mật báo",
-    "prompt": "Medium shot at a theater corner: an old tortoise doorkeeper whispers to {xiaoyou}, boxes of fireworks behind"
+    "prompt": "Medium shot at a theater corner: an old green tortoise with a wrinkled tortoise head and a shell, wearing a doorkeeper cap, whispers to {xiaoyou}, stacked wooden boxes behind"
    },
    {
     "n": 5,
@@ -6466,7 +6466,7 @@
      9
     ],
     "tag": "Áp lực",
-    "prompt": "Close shot: {huiyu} sad, looking at her wings"
+    "prompt": "Close shot: {huiyu} sad, looking at her wings. Background scenery behind them: a theater corner"
    },
    {
     "n": 6,
@@ -6474,7 +6474,7 @@
      11
     ],
     "tag": "Tiền lì xì",
-    "prompt": "Close shot: {baby_mouse} offers a small red box with both hands"
+    "prompt": "Close shot: {baby_mouse} offers a small red box with both hands. Background scenery behind them: a theater corner"
    },
    {
     "n": 7,
@@ -6532,7 +6532,7 @@
      11
     ],
     "tag": "Câu hỏi trong tối",
-    "prompt": "Dark close shot: glowing amber eyes of {huiyu}"
+    "prompt": "Dark close shot: glowing amber eyes of {huiyu}. Background scenery behind them: {@darktheater}"
    },
    {
     "n": 6,
@@ -6540,7 +6540,7 @@
      13
     ],
     "tag": "Lỡ lời",
-    "prompt": "Dramatic medium shot in {@theater}: lights on, {luo} pale with shock, everyone stares"
+    "prompt": "Dramatic medium shot in {@theater}: lights on, {luo} stands pale with shock, {qinlang} and {xiaoyou} stare at him"
    },
    {
     "n": 7,
@@ -6556,7 +6556,7 @@
      19
     ],
     "tag": "Tin nhắn",
-    "prompt": "Close shot: {xiaoyou} looks at her smartphone with joy"
+    "prompt": "Close shot: {xiaoyou} looks at her smartphone with joy. Background scenery behind them: a theater door"
    }
   ],
   "6-106": [
@@ -6574,7 +6574,7 @@
      1
     ],
     "tag": "Lắc lư",
-    "prompt": "Funny medium night shot: {ajie}, {sutang} and {qingsong} dance in a crowd"
+    "prompt": "Funny medium night shot on a beach before a lit concert stage: {ajie}, {sutang} and {qingsong} dance"
    },
    {
     "n": 3,
@@ -6590,7 +6590,7 @@
      5
     ],
     "tag": "Cứu mặt trăng",
-    "prompt": "Action night shot: {ajie} hugs a wooden frame with a big moon in strong wind, {sutang} runs to help"
+    "prompt": "Action night shot: {ajie} hugs a wooden frame with a big moon in strong wind, {sutang} runs to help. Background scenery behind them: a beach before a lit concert stage"
    },
    {
     "n": 5,
@@ -6656,7 +6656,7 @@
      6
     ],
     "tag": "Hàng cuối",
-    "prompt": "Medium shot: {luo} sits silently in the last row"
+    "prompt": "Medium shot: {luo} sits silently in the last row. Background scenery behind them: {@newtheater}"
    },
    {
     "n": 5,
@@ -6672,7 +6672,7 @@
      12
     ],
     "tag": "Kéo bông hoa",
-    "prompt": "Close shot: owl wings pull a small peach blossom on a glittering moon"
+    "prompt": "Close shot: owl wings pull a small peach blossom on a glittering moon. Background scenery behind them: a theater stage"
    },
    {
     "n": 7,
@@ -6680,7 +6680,7 @@
      14
     ],
     "tag": "Xuân Giang Đồ",
-    "prompt": "Wide shot: {sutang} and {huiyu} open a long glowing green river scroll painting on a stage"
+    "prompt": "Wide shot on a theater stage: {sutang} on the left and {huiyu} on the right hold up a long open scroll painting of a green river between them"
    },
    {
     "n": 8,
@@ -6688,7 +6688,7 @@
      17
     ],
     "tag": "Một, hai, ba!",
-    "prompt": "Funny medium shot: {baby_mouse} stands on a chair counting, audience amazed"
+    "prompt": "Funny medium shot on a theater stage: {baby_mouse} stands on a chair and raises three fingers, a rabbit, a bear and a goat beside look amazed"
    },
    {
     "n": 9,
@@ -6722,7 +6722,7 @@
      3
     ],
     "tag": "Dòng chữ nhỏ",
-    "prompt": "Close shot: {xiaoyou} studies the back of an old scroll, small yellow notebook in hand"
+    "prompt": "Close shot: {xiaoyou} studies the back of an old scroll, small yellow notebook in hand. Background scenery behind them: {@theater}"
    },
    {
     "n": 4,
@@ -6746,7 +6746,7 @@
      10
     ],
     "tag": "Người bước vào",
-    "prompt": "Dramatic medium shot: {luo} enters a theater door alone, everyone surprised"
+    "prompt": "Dramatic medium shot at the open door of {@theater}: {luo} walks in alone, {ajie} and {xiaoyou} turn around surprised"
    },
    {
     "n": 7,
@@ -6754,7 +6754,7 @@
      13
     ],
     "tag": "Cúi đầu",
-    "prompt": "Emotional medium shot: {luo} bows deeply before {huiyu}"
+    "prompt": "Emotional medium shot: {luo} bows deeply before {huiyu}. Background scenery behind them: {@theater}"
    }
   ],
   "6-109": [
@@ -6788,7 +6788,7 @@
      7
     ],
     "tag": "Chiếc áo khoác",
-    "prompt": "Medium shot: {luo} puts his white jacket over a rabbit lady in a car"
+    "prompt": "Medium shot on a roadside at an open car door: {luo} covers a brown rabbit with long ears, who sits on the car seat, with his white jacket"
    },
    {
     "n": 5,
@@ -6796,7 +6796,7 @@
      8
     ],
     "tag": "Em bé chào đời",
-    "prompt": "Warm medium shot: {mike} holds a tiny newborn bunny wrapped in a blanket"
+    "prompt": "Warm medium shot: {mike} holds a tiny newborn bunny wrapped in a blanket. Background scenery behind them: a roadside at an open car door"
    },
    {
     "n": 6,
@@ -6812,7 +6812,7 @@
      11
     ],
     "tag": "Người hùng",
-    "prompt": "Funny medium shot: {qinlang} shy before cameras"
+    "prompt": "Funny medium shot: {qinlang} shy before cameras. Background scenery behind them: a roadside at an open car door"
    },
    {
     "n": 8,
@@ -6820,7 +6820,7 @@
      14
     ],
     "tag": "Tin nhắn",
-    "prompt": "Night: {qinlang} smiles at his smartphone beside a cup of instant noodles"
+    "prompt": "Night: {qinlang} smiles at his smartphone beside a cup of instant noodles. Background scenery behind them: a roadside at an open car door"
    }
   ],
   "6-110": [
@@ -6838,7 +6838,7 @@
      2
     ],
     "tag": "Sửa mái",
-    "prompt": "Medium shot: {qingsong} directs workers on a theater roof"
+    "prompt": "Medium shot on the tiled roof of an old theater in the sun: {qingsong} points and directs two bear workers in yellow helmets with hammers"
    },
    {
     "n": 3,
@@ -6854,7 +6854,7 @@
      8
     ],
     "tag": "Cá chiên",
-    "prompt": "Funny medium shot: {ajie} offers fried fish to {shi}"
+    "prompt": "Funny medium shot: {ajie} offers fried fish to {shi}. Background scenery behind them: {@theater}"
    },
    {
     "n": 5,
@@ -6862,7 +6862,7 @@
      9
     ],
     "tag": "Ông cháu là người xấu?",
-    "prompt": "Close shot: {shi} asks {huiyu} with sad eyes"
+    "prompt": "Close shot: {shi} asks {huiyu} with sad eyes. Background scenery behind them: {@theater}"
    },
    {
     "n": 6,
@@ -6870,7 +6870,7 @@
      11
     ],
     "tag": "Bức tường đêm",
-    "prompt": "Medium shot: {shi} and {huiyu} before a wall painted deep blue"
+    "prompt": "Medium shot: {shi} and {huiyu} before a wall painted deep blue. Background scenery behind them: {@theater}"
    },
    {
     "n": 7,
@@ -6878,7 +6878,7 @@
      13
     ],
     "tag": "Người cầm chổi",
-    "prompt": "Emotional medium shot: {luo} in old clothes paints a blue wall beside {shi}"
+    "prompt": "Emotional medium shot: {luo} in old clothes paints a blue wall beside {shi}. Background scenery behind them: {@theater}"
    }
   ],
   "6-111": [
@@ -6896,7 +6896,7 @@
      3
     ],
     "tag": "Người chép tranh",
-    "prompt": "Sepia scene: a crane painter copies a green river painting by lamplight"
+    "prompt": "Sepia scene in an old painting studio at night: {painter} copies a river landscape scroll on a desk by lamplight"
    },
    {
     "n": 3,
@@ -6904,7 +6904,7 @@
      5
     ],
     "tag": "Đính chính",
-    "prompt": "Medium shot in a town hall: {mayor} speaks, {luo} stands with lowered head"
+    "prompt": "Medium shot in a town hall: {mayor} speaks at a wooden podium, {luo} stands with lowered head beside"
    },
    {
     "n": 4,
@@ -6912,7 +6912,7 @@
      7
     ],
     "tag": "Cất bài phát biểu",
-    "prompt": "Close shot: {gu} folds papers into his pocket"
+    "prompt": "Close shot: {gu} folds papers into his pocket. Background scenery behind them: a town hall"
    },
    {
     "n": 5,
@@ -6936,7 +6936,7 @@
      13
     ],
     "tag": "Trẻ vẽ tranh",
-    "prompt": "Medium shot: small kittens, puppies and lambs paint pictures together"
+    "prompt": "Medium shot: small kittens, puppies and lambs paint pictures together. Background scenery behind them: a town hall"
    },
    {
     "n": 8,
@@ -6962,7 +6962,7 @@
      1
     ],
     "tag": "Căng thẳng",
-    "prompt": "Funny medium shot in {@teahouse}: {qingsong} stiff and nervous before an old calico tomcat farmer"
+    "prompt": "Funny medium shot in {@teahouse}: {qingsong} sits stiff and nervous opposite an old calico tomcat farmer with a furry cat face, whiskers and a straw hat"
    },
    {
     "n": 3,
@@ -6978,7 +6978,7 @@
      7
     ],
     "tag": "Bản nhạc cũ",
-    "prompt": "Close shot: a broken wooden box with an old yellowed sheet of music inside, {liu} surprised"
+    "prompt": "Close shot: a broken wooden box with an old yellowed sheet of music inside, {liu} surprised. Background scenery behind them: {@teahouse}"
    },
    {
     "n": 5,
@@ -7020,7 +7020,7 @@
      3
     ],
     "tag": "Lời thú tội",
-    "prompt": "Close shot: {luo} speaks sincerely with tears"
+    "prompt": "Close shot: {luo} speaks sincerely with tears. Background scenery behind them: a richly detailed old Chinese town"
    },
    {
     "n": 3,
@@ -7036,7 +7036,7 @@
      8
     ],
     "tag": "Bà trả lời",
-    "prompt": "Medium shot: {huiyu} speaks calmly to {luo}"
+    "prompt": "Medium shot: {huiyu} speaks calmly to {luo}. Background scenery behind them: a richly detailed old Chinese town"
    },
    {
     "n": 5,
@@ -7044,7 +7044,7 @@
      12
     ],
     "tag": "Thùng đồ nghề",
-    "prompt": "Medium shot: {luo} brings an old wooden toolbox to {huiyu}"
+    "prompt": "Medium shot: {luo} brings an old wooden toolbox to {huiyu}. Background scenery behind them: a richly detailed old Chinese town"
    },
    {
     "n": 6,
@@ -7052,7 +7052,7 @@
      14
     ],
     "tag": "Chim gỗ",
-    "prompt": "Medium shot: {huiyu} gives small wooden birds to happy small animals"
+    "prompt": "Medium shot: {huiyu} gives small wooden birds to happy small animals. Background scenery behind them: a richly detailed old Chinese town"
    },
    {
     "n": 7,
@@ -7060,7 +7060,7 @@
      15
     ],
     "tag": "Viết sai chữ",
-    "prompt": "Funny medium shot: {niu} points at a newspaper, {xiaoyou} embarrassed"
+    "prompt": "Funny medium shot: {niu} points at a newspaper, {xiaoyou} embarrassed. Background scenery behind them: a richly detailed old Chinese town"
    }
   ],
   "6-114": [
@@ -7094,7 +7094,7 @@
      8
     ],
     "tag": "Tim đập",
-    "prompt": "Close shot: {ajie} looks at {sutang} with sparkling eyes"
+    "prompt": "Close shot: {ajie} looks at {sutang} with sparkling eyes. Background scenery behind them: {@studio}"
    },
    {
     "n": 5,
@@ -7102,7 +7102,7 @@
      12
     ],
     "tag": "Màu xanh hiện ra",
-    "prompt": "Close shot: bright blue sky appears on an old painting under a brush"
+    "prompt": "Close shot in {@studio}: {sutang} holds a paint brush and looks amazed at an old brown scroll painting where a patch of bright blue sky with white clouds appears"
    },
    {
     "n": 6,
@@ -7210,7 +7210,7 @@
      5
     ],
     "tag": "Tranh giành",
-    "prompt": "Funny medium shot in a meeting room: animals argue, {mayor} knocks on the table"
+    "prompt": "Funny medium shot in a meeting room: {mayor} in the middle knocks on the table with a wooden hammer, a bear and a goat in suits argue at both sides"
    },
    {
     "n": 4,
@@ -7260,7 +7260,7 @@
      4
     ],
     "tag": "Hoa rơi vào canh",
-    "prompt": "Funny close shot: a peach blossom falls into a bowl of soup before {ajie} with a crown"
+    "prompt": "Funny close shot: a peach blossom falls into a bowl of soup before {ajie} with a crown. Background scenery behind them: {@newtheater}"
    },
    {
     "n": 3,
@@ -7276,7 +7276,7 @@
      6
     ],
     "tag": "Ngã xuống",
-    "prompt": "Medium shot on a stage: {ajie} with a crown lies on the floor, audience claps"
+    "prompt": "Medium shot in {@theater}: {ajie} with a golden crown lies on the stage floor, rabbits and bears in the red seats clap"
    },
    {
     "n": 5,
@@ -7318,7 +7318,7 @@
      0
     ],
     "tag": "Phát trực tiếp",
-    "prompt": "Evening: {sutang} repairs a painting before a camera"
+    "prompt": "Evening: {sutang} repairs a painting before a camera. Background scenery behind them: {@police}"
    },
    {
     "n": 2,
@@ -7342,7 +7342,7 @@
      6
     ],
     "tag": "Ra lệnh",
-    "prompt": "Action night shot at a river: {qinlang} gives orders to fishing boats"
+    "prompt": "Action night shot at a river: {qinlang} on the bank points forward, two fishing boats with otter fishermen holding lanterns"
    },
    {
     "n": 5,
@@ -7366,7 +7366,7 @@
      11
     ],
     "tag": "Ôm cháu",
-    "prompt": "Emotional night shot: {luo} hugs {shi} tightly"
+    "prompt": "Emotional night shot: {luo} hugs {shi} tightly. Background scenery behind them: a river"
    },
    {
     "n": 8,
@@ -7374,7 +7374,7 @@
      14
     ],
     "tag": "Tảng đá",
-    "prompt": "Close night shot: a flashlight shines on an old carved mossy stone, {qinlang} and {mike} look"
+    "prompt": "Close night shot: a flashlight shines on an old carved mossy stone, {qinlang} and {mike} look. Background scenery behind them: a river"
    }
   ],
   "6-119": [
@@ -7400,7 +7400,7 @@
      4
     ],
     "tag": "Nhường ghế",
-    "prompt": "Medium shot in a station hall: {qinlang} helps an old hen lady to a seat"
+    "prompt": "Medium shot in a station hall with benches: {qinlang} helps an old white hen with a red comb, a beak and a shawl to a seat"
    },
    {
     "n": 4,
@@ -7432,7 +7432,7 @@
      11
     ],
     "tag": "Cười ra nước mắt",
-    "prompt": "Close shot: {mike} laughs with tears"
+    "prompt": "Close shot: {mike} laughs with tears. Background scenery behind them: a station hall"
    },
    {
     "n": 8,
@@ -7474,7 +7474,7 @@
      5
     ],
     "tag": "Là chiếc thuyền",
-    "prompt": "Close shot: {huiyu} in reading glasses studies a photograph"
+    "prompt": "Close shot: {huiyu} in reading glasses studies a photograph. Background scenery behind them: {@oldroom}"
    },
    {
     "n": 5,
@@ -7506,7 +7506,7 @@
      13
     ],
     "tag": "Cố vấn trọn đời",
-    "prompt": "Medium shot: {mayor} hands a small red booklet to {huiyu}"
+    "prompt": "Medium shot: {mayor} hands a small red booklet to {huiyu}. Background scenery behind them: {@oldroom}"
    }
   ],
   "6-121": [
@@ -7532,7 +7532,7 @@
      4
     ],
     "tag": "Tranh ghế",
-    "prompt": "Funny medium shot: two kittens pull one chair, {mike} holds a syringe, {lu} waits"
+    "prompt": "Funny medium shot: two kittens pull one chair, {mike} holds a syringe, {lu} waits. Background scenery behind them: {@museum}"
    },
    {
     "n": 4,
@@ -7548,7 +7548,7 @@
      8
     ],
     "tag": "Phát biểu",
-    "prompt": "Medium shot in {@museum}: {gu} speaks before visitors"
+    "prompt": "Medium shot in {@museum}: {gu} speaks at a small podium before the painting, a rabbit, a bear and a goat listen"
    },
    {
     "n": 6,
@@ -7556,7 +7556,7 @@
      9
     ],
     "tag": "Hai trang dính",
-    "prompt": "Close shot: an old notebook with two pages being separated"
+    "prompt": "Close shot: an old notebook with two pages being separated. Background scenery behind them: {@museum}"
    },
    {
     "n": 7,
@@ -7564,7 +7564,7 @@
      12
     ],
     "tag": "Ba người cùng vẽ",
-    "prompt": "Sepia scene: a goat, an otter and a swallow paint one long scroll together"
+    "prompt": "Sepia scene: a goat, an otter and a swallow paint one long scroll together. Background scenery behind them: a richly detailed old wooden room of the 1970s"
    },
    {
     "n": 8,
@@ -7572,7 +7572,7 @@
      13
     ],
     "tag": "Cha ơi",
-    "prompt": "Emotional close shot: {gu} looks at a photograph of a crane painter with tears"
+    "prompt": "Emotional close shot: {gu} looks at a photograph of a crane painter with tears. Background scenery behind them: {@museum}"
    }
   ],
   "6-122": [
@@ -7738,7 +7738,7 @@
      8
     ],
     "tag": "Buôn lậu sô-cô-la",
-    "prompt": "Funny medium shot: {qinlang} points at the full pockets of {ajie}"
+    "prompt": "Funny medium shot: {qinlang} points at the full pockets of {ajie}. Background scenery behind them: a theater corridor"
    },
    {
     "n": 5,
@@ -7746,7 +7746,7 @@
      10
     ],
     "tag": "Bố vợ ra tay",
-    "prompt": "Funny medium shot: an old calico tomcat rolls up his sleeves"
+    "prompt": "Funny medium shot: an old calico tomcat rolls up his sleeves. Background scenery behind them: a theater corridor"
    },
    {
     "n": 6,
@@ -7762,7 +7762,7 @@
      12
     ],
     "tag": "Chiếc hộp",
-    "prompt": "Close shot: a brown box inside a hole in an old wall, {liu} recognises it"
+    "prompt": "Medium shot in an old corridor: {liu} looks at a small brown wooden box standing inside a hole in an old brick wall"
    },
    {
     "n": 8,
@@ -7778,7 +7778,7 @@
      18
     ],
     "tag": "Sư phụ của tôi",
-    "prompt": "Emotional close shot: {huiyu} holds an old photograph, {xiaoyou} in a white wedding dress beside her"
+    "prompt": "Emotional close shot in an old street: {huiyu} holds an old photograph of a blue-black swallow bird, {xiaoyou} in a white wedding dress beside her"
    }
   ],
   "6-125": [
@@ -7804,7 +7804,7 @@
      3
     ],
     "tag": "Chiếc nhẫn trăng",
-    "prompt": "Close shot: {qingsong} puts a ring with a tiny moon on the finger of {xiaoyou} in a white wedding dress"
+    "prompt": "Close shot: {qingsong} puts a ring with a tiny moon on the finger of {xiaoyou} in a white wedding dress. Background scenery behind them: a stage"
    },
    {
     "n": 4,
@@ -7828,7 +7828,7 @@
      11
     ],
     "tag": "Ông Cố lau nước mắt",
-    "prompt": "Close shot: {gu} wipes his eyes, smiling"
+    "prompt": "Close shot: {gu} wipes his eyes, smiling. Background scenery behind them: a stage"
    },
    {
     "n": 7,
@@ -7836,7 +7836,7 @@
      12
     ],
     "tag": "Tiệc cưới",
-    "prompt": "Funny medium shot at a wedding table: {sutang} stops {ajie} from eating, {mike} and {qinlang} laugh"
+    "prompt": "Funny medium shot at a wedding table: {sutang} stops {ajie} from eating, {mike} and {qinlang} laugh. Background scenery behind them: a stage"
    },
    {
     "n": 8,
@@ -7844,7 +7844,7 @@
      14
     ],
     "tag": "Hai tấm vé",
-    "prompt": "Close shot: {qingsong} in a suit shows two plane tickets to {xiaoyou} in a white wedding dress"
+    "prompt": "Close shot: {qingsong} in a suit shows two plane tickets to {xiaoyou} in a white wedding dress. Background scenery behind them: a stage"
    },
    {
     "n": 9,
@@ -7852,7 +7852,7 @@
      17
     ],
     "tag": "Bản thảo không đợi",
-    "prompt": "Funny medium shot: {niu} raises a finger, {xiaoyou} in a white wedding dress and {qingsong} laugh under a huge moon"
+    "prompt": "Funny medium shot: {niu} raises a finger, {xiaoyou} in a white wedding dress and {qingsong} laugh under a huge moon. Background scenery behind them: a stage"
    }
   ]
  }

@@ -65,6 +65,2052 @@
     "tag": "Cuốn sổ màu vàng",
     "prompt": "Quiet night scene in a small bedroom: {xiaoyou} in pajamas sits at a desk under a warm lamp writing in a small yellow notebook, smiling shyly, moonlight and stars outside the window"
    }
+  ],
+  "4-1": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tờ khai dài",
+    "prompt": "Medium shot in {@office}: {xiaoyou} sits at a desk filling in a very long paper form, worried"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Bánh quy an ủi",
+    "prompt": "Medium shot in {@office}: {ajie} opens a tin of biscuits and offers one to sad {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Bài báo đầu tiên",
+    "prompt": "Medium shot in {@office}: {xiaoyou} types on a computer, crumpled paper balls all over the desk"
+   },
+   {
+    "n": 4,
+    "sents": [
+     7
+    ],
+    "tag": "Không quá…",
+    "prompt": "Tense medium shot in {@office}: {niu} reads a sheet of paper with a serious face, {xiaoyou} waits nervously with folded paws"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Rất tốt rồi",
+    "prompt": "Medium shot in {@office}: {niu} nods with a small smile, {xiaoyou} looks surprised and happy"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Diễn lại sếp",
+    "prompt": "Funny medium shot in {@flat} at night: {xiaoyou} imitates a stern boss with paws on hips, {mike} sits with a thick book and laughs holding her belly"
+   }
+  ],
+  "4-2": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Lên báo",
+    "prompt": "Medium sunny shot in {@street}: a rabbit and a goat in jackets read a newspaper with interest, {xiaoyou} watches proudly"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Tham quan tòa soạn",
+    "prompt": "Medium shot at the staircase of a small old newspaper building: {ajie} leads the way and {xiaoyou} follows, curious"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Báo năm mươi năm trước",
+    "prompt": "Medium shot in {@archive}: {ajie} shows {xiaoyou} the shelves"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Đoán xem có gì",
+    "prompt": "Medium shot in a small bright canteen: {ajie} proudly offers a bowl of fish soup to {xiaoyou}, who tastes it with a spoon"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Là đào!",
+    "prompt": "Funny medium shot in a small bright canteen: {ajie} holds up a pink peach triumphantly, {xiaoyou} is astonished"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Đi khắp nơi",
+    "prompt": "Wide sunny shot of the Great Wall over green mountains: {ajie} climbs the stone steps with a backpack"
+   },
+   {
+    "n": 7,
+    "sents": [
+     9
+    ],
+    "tag": "Lau bàn",
+    "prompt": "Medium shot in a small bright canteen: {xiaoyou} wipes a wooden table with a cloth"
+   }
+  ],
+  "4-3": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Nhiệm vụ mới",
+    "prompt": "Medium shot in {@office}: {niu} with a small suitcase gives a sheet of paper to {xiaoyou}"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Bên cửa sổ",
+    "prompt": "Medium shot in {@teahouse}: {liu} sits by the window and talks, {xiaoyou} writes in a small yellow notebook"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Đi thuyền uống trà",
+    "prompt": "Sepia scene on a river beside an old wooden teahouse: goats, rabbits and ducks in old jackets arrive in small wooden boats"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Ra ngoài mà hút",
+    "prompt": "Funny sepia scene outside an old wooden teahouse: an old bear and an old badger in long robes sit on the steps with long pipes. Background scenery behind them: a river beside an old wooden teahouse"
+   },
+   {
+    "n": 5,
+    "sents": [
+     5
+    ],
+    "tag": "Phải thành thật",
+    "prompt": "Medium shot in {@teahouse}: {liu} puts a plate with two steamed buns before {xiaoyou} and speaks kindly"
+   },
+   {
+    "n": 6,
+    "sents": [
+     6
+    ],
+    "tag": "Viết lại",
+    "prompt": "Medium shot in {@office}: {xiaoyou} writes again with a pencil, a fax machine beside her"
+   },
+   {
+    "n": 7,
+    "sents": [
+     8
+    ],
+    "tag": "Ngoài cửa sổ",
+    "prompt": "Medium shot in {@teahouse}: outside the window {qingsong} raises his camera, inside {xiaoyou} and {liu} smile"
+   }
+  ],
+  "4-4": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Nhầm số tuổi",
+    "prompt": "Funny close shot in {@office}: {xiaoyou} holds a newspaper with both paws, shocked"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Chạy đi xin lỗi",
+    "prompt": "Medium shot in {@street}: {xiaoyou} runs fast with a letter, a duck in a flowered headscarf waves at her"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Mũ đỏ",
+    "prompt": "Medium shot in {@teahouse}: {liu} wearing a bright red hat smiles beautifully, {xiaoyou} at the door looks amazed"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Già thêm chín tuổi",
+    "prompt": "Medium shot in {@teahouse}: {liu} wearing a bright red hat laughs loudly with a letter in her hand, {xiaoyou} blushes"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Đứa cháu xa nhà",
+    "prompt": "Dreamy scene in a train station: a young white goat in a suit with a suitcase walks happily toward the exit"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Trà giảm giá",
+    "prompt": "Medium shot in {@teahouse}: rabbits, bears and ducks in jackets drink tea happily at the tables"
+   },
+   {
+    "n": 7,
+    "sents": [
+     11
+    ],
+    "tag": "Uống trà đã",
+    "prompt": "Medium shot in {@teahouse}: {liu} wearing a bright red hat holds the paw of {xiaoyou} and gives her a cup of tea"
+   }
+  ],
+  "4-5": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Dao thái nhanh",
+    "prompt": "Medium shot in a small bright kitchen: {ajie} in an apron chops vegetables quickly, a pot of noodles steams"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Từng làm hướng dẫn viên",
+    "prompt": "Medium shot in a small bright kitchen: {ajie} talks proudly with a spoon in his hand, {xiaoyou} listens"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Thẻ lên máy bay đâu?",
+    "prompt": "Funny medium shot in an airport hall: {ajie} searches his backpack in panic, clothes on the floor"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Rốt cuộc tìm gì?",
+    "prompt": "Medium shot in an airport hall: rabbits, bears and goats with suitcases look down at {ajie}, who crawls under a chair"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Dưới đáy túi",
+    "prompt": "Close shot in an airport hall: {ajie} pulls a small paper card stuck to a slice of bread out of his backpack, relieved"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Bát mì sắp đổ",
+    "prompt": "Funny medium shot in a small bright kitchen: a bowl of noodles tips over at the table edge, {xiaoyou} points in alarm, {ajie} jumps"
+   }
+  ],
+  "4-6": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Đi điều tra",
+    "prompt": "Medium shot in {@office}: {niu} gives a task to {xiaoyou}"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Tắc đường",
+    "prompt": "Medium shot inside a bus in a long traffic jam: {xiaoyou} sits by the window, hungry, holding her belly"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Quả địa cầu",
+    "prompt": "Medium shot in a sunny classroom with empty desks: a small white bunny in a school shirt dances beside a big blue globe"
+   },
+   {
+    "n": 4,
+    "sents": [
+     3
+    ],
+    "tag": "Cuốn sổ vàng",
+    "prompt": "Medium shot in a sunny classroom: {xiaoyou} writes in a small yellow notebook, a duckling, a bear cub and a kitten in school shirts talk to her"
+   },
+   {
+    "n": 5,
+    "sents": [
+     5
+    ],
+    "tag": "Mất sổ rồi!",
+    "prompt": "Medium shot in {@office}: {xiaoyou} empties her shoulder bag on the desk in panic"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Tin nhắn",
+    "prompt": "Close shot in {@office}: {xiaoyou} with teary eyes looks at her phone"
+   },
+   {
+    "n": 7,
+    "sents": [
+     9
+    ],
+    "tag": "Tai hơi đỏ",
+    "prompt": "Medium shot in a cozy coffee shop: {qingsong} sits at a table with a cup of coffee and a small yellow notebook, shy, {xiaoyou} stands before him happily"
+   }
+  ],
+  "4-7": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Phiền não",
+    "prompt": "Medium shot in {@flat} at night: {xiaoyou} lies with her head on the table among sheets of paper, tired"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Không được bỏ!",
+    "prompt": "Medium shot in {@flat}: {mike} stands with paws on hips and speaks firmly to {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Chú Hùng sửa đèn",
+    "prompt": "Medium shot in {@flat}: an old brown bear in blue overalls stands on a ladder and repairs a ceiling lamp, {xiaoyou} and {mike} look up"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Một cách hay",
+    "prompt": "Medium shot in {@flat}: an old brown bear in blue overalls speaks kindly with a cup of tea, {xiaoyou} writes in a yellow notebook"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Ăn dưa hấu",
+    "prompt": "Medium shot in {@flat}: {mike} pulls {xiaoyou} by the paw toward a plate of red watermelon slices"
+   }
+  ],
+  "4-8": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Cạn ly!",
+    "prompt": "Festive evening shot in {@teahouse}: {niu} raises a glass at a table with {xiaoyou}, {qingsong} and {ajie}"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Nhiệm vụ lớn",
+    "prompt": "Medium shot in {@teahouse}: {niu} speaks seriously, {xiaoyou} looks nervous"
+   },
+   {
+    "n": 3,
+    "sents": [
+     5
+    ],
+    "tag": "Anh giúp em",
+    "prompt": "Close shot in {@teahouse}: {qingsong} speaks softly to {xiaoyou}"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Bố và máy ảnh",
+    "prompt": "Sepia scene in a green field: a tall silver fox with a furry fox head, in an old shirt, holds a camera, a little silver fox cub smiles at him"
+   },
+   {
+    "n": 5,
+    "sents": [
+     9
+    ],
+    "tag": "Ấm lòng",
+    "prompt": "Close shot in {@teahouse}: {xiaoyou} listens, touched, both paws around a warm cup"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Trả tiền rồi",
+    "prompt": "Medium night shot in {@street}: {qingsong} runs toward a bus and waves, {xiaoyou} looks after him"
+   },
+   {
+    "n": 7,
+    "sents": [
+     12
+    ],
+    "tag": "Bản sao",
+    "prompt": "Medium shot in {@office}: {xiaoyou} puts a stack of paper on an empty wooden desk with a camera on it"
+   }
+  ],
+  "4-9": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Sáu giờ sáng",
+    "prompt": "Dawn shot in {@street}: {qingsong} stands beside a small car, {xiaoyou} comes with a bag"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Đường cao tốc",
+    "prompt": "Wide sunny shot: a small car drives on a highway between green hills"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Khát nước",
+    "prompt": "Medium shot inside a car: {qingsong} drives, {xiaoyou} drinks from an empty water bottle"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Ông chủ múa võ",
+    "prompt": "Funny medium shot before a roadside shop: an old monkey with white whiskers in a loose white kung fu suit does a kung fu kick, a pig and a rabbit clap"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Mua dư một cái",
+    "prompt": "Medium shot before a roadside shop: {xiaoyou} shyly offers a piece of bread to {qingsong}"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Cùng hát",
+    "prompt": "Medium shot inside a car: {qingsong} and {xiaoyou} sing happily, sunny fields outside the window"
+   },
+   {
+    "n": 7,
+    "sents": [
+     11
+    ],
+    "tag": "Em chuẩn bị tốt rồi",
+    "prompt": "Close shot inside a car: {qingsong} speaks gently, {xiaoyou} smiles shyly"
+   }
+  ],
+  "4-10": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Lễ hội biển",
+    "prompt": "Wide sunny shot of a lively seaside street with blue flags: lions, zebras, bears and rabbits in summer clothes"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Không dám hỏi",
+    "prompt": "Medium shot on a quiet seaside promenade with blue flags: {xiaoyou} hides shyly behind {qingsong}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Câu đầu tiên",
+    "prompt": "Medium shot on a quiet seaside promenade with blue flags: {qingsong} encourages {xiaoyou} with a calm smile"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Hỏi rất hay",
+    "prompt": "Medium shot on a quiet seaside promenade with blue flags: {xiaoyou} with a yellow notebook interviews a walrus in a captain jacket"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Xiếc biển",
+    "prompt": "Wide shot of a seaside pool show: a dolphin jumps high above the blue water, rabbits and bears on full benches watch"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Quên uống",
+    "prompt": "Medium shot on a bench at a seaside pool: {xiaoyou} writes busily, a full glass of juice beside her, {qingsong} drinks juice and smiles"
+   }
+  ],
+  "4-11": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Nóng quá",
+    "prompt": "Medium shot in a hot sunny seaside street: {xiaoyou} in a thick coat sweats and looks dizzy, {qingsong} supports her"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Áo dày quá",
+    "prompt": "Medium shot in {@hospital}: {xiaoyou} sits on the bed, beside her stands a sheep with a furry sheep head, curly wool and a small white cap"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Cô gấu trúc",
+    "prompt": "Medium shot in {@hospital}: {pandagirl} sits beside {xiaoyou}, they chat happily"
+   },
+   {
+    "n": 4,
+    "sents": [
+     7
+    ],
+    "tag": "Hộp sô-cô-la",
+    "prompt": "Close shot in {@hospital}: {pandagirl} gives a small box of chocolates to {xiaoyou}"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Mà dám ăn à?",
+    "prompt": "Funny medium shot in {@hospital}: {xiaoyou} eats chocolate happily, {qingsong} looks doubtful"
+   },
+   {
+    "n": 6,
+    "sents": [
+     11
+    ],
+    "tag": "Cho anh một viên",
+    "prompt": "Medium shot in a sunny seaside street: {xiaoyou} gives a piece of chocolate to {qingsong}"
+   }
+  ],
+  "4-12": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Lửa trại",
+    "prompt": "Night shot on a beach: a big campfire, bears, rabbits and foxes in summer clothes sing and dance around it"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Nhảy cùng nhé!",
+    "prompt": "Medium night shot on a beach near a campfire: {xiaoyou} dances and pulls {qingsong} by the paw"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Ngồi nghỉ",
+    "prompt": "Medium night shot on a beach: {qingsong} and {xiaoyou} sit side by side looking at the dark sea and stars"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Từng bị mắng",
+    "prompt": "Dreamy scene in {@office}: {niu} scolds a shy {qingsong}, blurry photographs on the desk"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Em cũng cố",
+    "prompt": "Medium night shot on a beach: {xiaoyou} raises her fist with energy, {qingsong} smiles"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Kế hoạch",
+    "prompt": "Close night shot on a beach: {xiaoyou} writes in a small yellow notebook by the light of a campfire"
+   },
+   {
+    "n": 7,
+    "sents": [
+     9
+    ],
+    "tag": "Chung ô",
+    "prompt": "Romantic night shot on a beach in light rain: {qingsong} and {xiaoyou} stand close together under one small umbrella"
+   }
+  ],
+  "4-13": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Trạm xăng",
+    "prompt": "Wide shot at a petrol station: a small car stops, an airplane lands in the sky behind"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Ước mơ đi xa",
+    "prompt": "Medium shot at a petrol station: {xiaoyou} looks at the sky dreamily, {qingsong} smiles"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Giảm nửa giá",
+    "prompt": "Funny medium shot before a furniture shop: an old badger in a vest points at sofas and chairs on the street, {xiaoyou} looks doubtful"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Tăng ca",
+    "prompt": "Night shot in {@office}: {xiaoyou} and {qingsong} work at two computers under lamps"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Đang giảm cân",
+    "prompt": "Funny night shot in {@office}: {ajie} eats noodles from one of two bowls, {xiaoyou} and {qingsong} stare at him"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Tiền thưởng",
+    "prompt": "Medium shot in {@office}: {niu} hands red envelopes to {xiaoyou} and {qingsong}"
+   },
+   {
+    "n": 7,
+    "sents": [
+     10
+    ],
+    "tag": "Gửi trà",
+    "prompt": "Medium shot in {@flat}: {xiaoyou} packs a tin of tea into a small cardboard box"
+   }
+  ],
+  "4-14": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Đi ngoại ô",
+    "prompt": "Medium shot in {@office}: {niu} gives a task to {xiaoyou}"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Đường xa",
+    "prompt": "Wide sunny shot: a small bus drives on a country road between fields"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Giáo sư Hùng",
+    "prompt": "Medium shot in a study full of books: an old brown bear with round glasses and a cardigan talks with a smile, {xiaoyou} takes notes"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Học gói sủi cảo",
+    "prompt": "Medium shot in a small home kitchen: {ajie} and {xiaoyou} in aprons make dumplings, flour everywhere"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Vỡ một nửa",
+    "prompt": "Funny close shot in a small home kitchen: {xiaoyou} blushes before a pot full of broken dumplings"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Bí quyết của mẹ",
+    "prompt": "Medium shot in a small home kitchen: {ajie} proudly tastes a dumpling with chopsticks, {xiaoyou} writes in a yellow notebook"
+   },
+   {
+    "n": 7,
+    "sents": [
+     11
+    ],
+    "tag": "Lần sau gọi Thanh Tùng",
+    "prompt": "Medium shot in a small home kitchen: {ajie} winks and grins, {xiaoyou} blushes"
+   }
+  ],
+  "4-15": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Kinh kịch bên sông",
+    "prompt": "Evening shot of an old wooden building by the river with red lanterns, rabbits and goats in jackets walk in"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Cấm vào",
+    "prompt": "Medium shot in an old corridor: {qingsong} with a raised camera opens a wooden door, {xiaoyou} follows nervously"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Trước gương",
+    "prompt": "Medium shot in a dressing room full of costumes: an old monkey in a colorful Peking opera costume sits at a table with paint pots and paints his face with a thin brush"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Hát bên cầu",
+    "prompt": "Sepia scene beside an old stone bridge: a young monkey in a Peking opera costume sings, ducks and goats in old jackets listen"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Vì sao kiên trì",
+    "prompt": "Medium shot in a dressing room: {xiaoyou} asks a question, an old monkey in a colorful Peking opera costume answers proudly"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Đêm diễn tuyệt vời",
+    "prompt": "Wide shot in {@theater}: a monkey in a colorful Peking opera costume with long flags performs under bright light"
+   },
+   {
+    "n": 7,
+    "sents": [
+     9
+    ],
+    "tag": "Sổ đâu rồi?",
+    "prompt": "Medium shot in {@theater}: {xiaoyou} searches her bag in panic, behind her {qingsong} holds a small yellow notebook"
+   },
+   {
+    "n": 8,
+    "sents": [
+     11
+    ],
+    "tag": "Tấm ảnh trong sổ",
+    "prompt": "Close shot by a river at sunset: {xiaoyou} sits writing on a bench, golden light on the water"
+   }
+  ],
+  "4-16": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tiệc sinh nhật",
+    "prompt": "Festive medium shot in {@teahouse}: {ajie} brings a golden roast duck on a plate, paper garlands above"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Bà Liễu bị cảm",
+    "prompt": "Medium shot in {@teahouse}: {liu} coughs with a scarf around her neck, {mike} looks worried"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Tôi không nghỉ!",
+    "prompt": "Funny medium shot in {@teahouse}: {liu} with crossed arms refuses, {mike} explains seriously"
+   },
+   {
+    "n": 4,
+    "sents": [
+     7
+    ],
+    "tag": "Dời bàn",
+    "prompt": "Medium shot in a teahouse courtyard: {ajie} and {qingsong} carry a wooden table toward a bedroom door"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Nghe hát",
+    "prompt": "Evening shot in a courtyard under an old tree: {liu} sits wrapped in a blanket on a chair, {ajie} and {mike} sing beside a birthday cake with candles"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Miếng bánh đầu tiên",
+    "prompt": "Close shot in a teahouse courtyard: {xiaoyou} gives the first piece of cake to {liu}"
+   },
+   {
+    "n": 7,
+    "sents": [
+     10
+    ],
+    "tag": "Sinh nhật vui nhất",
+    "prompt": "Close evening shot in a teahouse courtyard: {ajie} with a paper party hat smiles with shining eyes"
+   }
+  ],
+  "4-17": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Ôn thi",
+    "prompt": "Night shot in {@flat}: {mike} studies among high piles of books and empty water bottles"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Nấu mì nhé",
+    "prompt": "Night shot in {@flat}: {xiaoyou} comes home with her bag and speaks to {mike}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Càng cay càng tốt",
+    "prompt": "Funny close shot in {@flat}: {mike} eats red spicy noodles, steam and tears"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Không kịp mất",
+    "prompt": "Night shot in {@flat}: {mike} holds her head over a thick book, sad"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Mở cửa sổ",
+    "prompt": "Night shot in {@flat}: {xiaoyou} opens a window, {mike} breathes the cool air under the moon"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Đắng quá!",
+    "prompt": "Funny morning shot in {@flat}: {mike} makes a bitter face with a cup of coffee, {xiaoyou} laughs"
+   },
+   {
+    "n": 7,
+    "sents": [
+     13
+    ],
+    "tag": "Học tiếp",
+    "prompt": "Morning shot in {@flat}: {mike} opens her book again with new energy"
+   }
+  ],
+  "4-18": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tiệm cắt tóc mới",
+    "prompt": "Medium shot before a small new barber shop: {xiaoyou} looks in through the glass door"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Anh Hổ",
+    "prompt": "Medium shot in a small barber shop: {ahu} carefully cuts the fur of a small white rabbit in a chair"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Lý tưởng",
+    "prompt": "Medium shot in a small barber shop: {ahu} talks happily with scissors in his hand, {xiaoyou} takes notes in a yellow notebook"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Thanh Tùng đến",
+    "prompt": "Medium shot in a small barber shop: {qingsong} enters through the door, {ahu} smiles, {xiaoyou} turns around"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Không phải đâu!",
+    "prompt": "Funny close shot in a small barber shop: {xiaoyou} blushes and waves both paws, {qingsong} stays calm"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Một câu nhỏ xíu",
+    "prompt": "Close shot in {@bedroom}: {xiaoyou} writes in a small yellow notebook, dreamy smile"
+   }
+  ],
+  "4-19": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Xe đâu rồi?",
+    "prompt": "Medium morning shot in an old courtyard: {xiaoyou} stands shocked at an open gate before an empty spot"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Đừng vội",
+    "prompt": "Medium shot on an old staircase: a grey hound dog in a suit with a briefcase calms down {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Xe tự về",
+    "prompt": "Medium morning shot in an old courtyard: {xiaoyou} finds a blue bicycle with a small bag at the gate, amazed"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Mấy sợi lông trắng",
+    "prompt": "Close shot in an old courtyard: {xiaoyou} holds up a few white hairs beside a blue bicycle seat"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Thỏ trắng xin lỗi",
+    "prompt": "Medium shot in {@teahouse}: a young white rabbit in a fashionable jacket with messy fur bows and apologises, {xiaoyou} looks surprised"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Tin nhỏ thú vị",
+    "prompt": "Medium shot in {@teahouse}: {xiaoyou} laughs and writes in a small yellow notebook"
+   }
+  ],
+  "4-20": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Thư không tên",
+    "prompt": "Close shot in {@office}: {xiaoyou} opens a white envelope, {niu} watches"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Ngày mưa mười năm trước",
+    "prompt": "Sepia scene in a rainy old street: a small wet bear cub with a backpack stands alone"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Bát mì miễn phí",
+    "prompt": "Sepia scene at the wooden counter of a tiny noodle shop: a gentle doe with a furry deer head in a blue dress gives a bowl of noodles to a small wet bear cub"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Đi tìm người",
+    "prompt": "Medium shot in {@office}: {niu} speaks, {xiaoyou} nods with the letter in her hand"
+   },
+   {
+    "n": 5,
+    "sents": [
+     5
+    ],
+    "tag": "Hỏi hai mươi quán",
+    "prompt": "Medium shot in {@street}: {xiaoyou} asks a pig shopkeeper in an apron at the door of a shop"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Quán bên sông",
+    "prompt": "Medium shot in a small colorful restaurant by the river: a gentle doe with a furry deer head and an apron reads a letter, moved, {xiaoyou} waits"
+   },
+   {
+    "n": 7,
+    "sents": [
+     10
+    ],
+    "tag": "Chiếc áo xanh",
+    "prompt": "Close shot in a small colorful restaurant by the river: a gentle doe with a furry deer head and an apron holds up an old blue dress, smiling"
+   }
+  ],
+  "4-21": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Bị phê bình",
+    "prompt": "Medium shot in {@office}: {niu} scolds with a newspaper in her hand, {xiaoyou} lowers her head"
+   },
+   {
+    "n": 2,
+    "sents": [
+     4
+    ],
+    "tag": "Đi đánh bóng bàn",
+    "prompt": "Medium evening shot in {@office}: {qingsong} holds two table tennis paddles, {xiaoyou} looks up from her desk"
+   },
+   {
+    "n": 3,
+    "sents": [
+     5
+    ],
+    "tag": "Cụ lợn cao thủ",
+    "prompt": "Funny medium shot in a sports hall: an old pig with white eyebrows in a sports shirt hits a table tennis ball like a master, {xiaoyou} misses"
+   },
+   {
+    "n": 4,
+    "sents": [
+     8
+    ],
+    "tag": "Gió ấm",
+    "prompt": "Medium evening shot in {@riverbank}: {qingsong} and {xiaoyou} walk side by side"
+   },
+   {
+    "n": 5,
+    "sents": [
+     10
+    ],
+    "tag": "Vuốt lại tóc",
+    "prompt": "Close evening shot in {@riverbank}: {qingsong} gently tidies the messy fur on the head of {xiaoyou}, who blushes"
+   },
+   {
+    "n": 6,
+    "sents": [
+     12
+    ],
+    "tag": "Ghi lại bài học",
+    "prompt": "Night shot in {@bedroom}: {xiaoyou} writes in a small yellow notebook under a lamp"
+   }
+  ],
+  "4-22": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tiếng gõ cửa",
+    "prompt": "Medium morning shot at the door of {@teahouse}: {xue} stands with a box of chocolates"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Nói chầm chậm",
+    "prompt": "Medium shot in {@teahouse}: {xue} talks slowly, {xiaoyou} listens with a smile"
+   },
+   {
+    "n": 3,
+    "sents": [
+     5
+    ],
+    "tag": "Đĩa nho",
+    "prompt": "Close shot in {@teahouse}: {liu} puts a big plate of purple grapes before {xue}"
+   },
+   {
+    "n": 4,
+    "sents": [
+     8
+    ],
+    "tag": "Ra cầu đá",
+    "prompt": "Wide shot on {@bridge}: {liu}, {xue} and {xiaoyou} walk together"
+   },
+   {
+    "n": 5,
+    "sents": [
+     10
+    ],
+    "tag": "Cẩn thận kẻo ngã",
+    "prompt": "Medium shot on {@bridge}: {liu} holds the arm of {xue} worriedly, {xue} laughs"
+   }
+  ],
+  "4-23": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Chợ sớm",
+    "prompt": "Wide dawn shot in a lively morning vegetable market by the river: pigs, goats, ducks and rabbits in aprons sell vegetables"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Chú cừu bán rau",
+    "prompt": "Medium shot in a lively morning vegetable market: a curly white sheep in an apron behind green cabbages talks to {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     5
+    ],
+    "tag": "Câu nói hay",
+    "prompt": "Close shot behind a pile of green cabbages: {xiaoyou} writes quickly in a yellow notebook, a curly white sheep in an apron smiles, a green awning and a river behind"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Suýt rơi xuống nước",
+    "prompt": "Funny medium shot at the edge of a river: {xiaoyou} catches a yellow notebook falling toward the water"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Bánh bao nóng",
+    "prompt": "Medium shot beside a vegetable stall under a green awning: {qingsong} gives a steaming bun to {xiaoyou}. Background scenery behind them: the edge of a river"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Chỉ một khuyết điểm",
+    "prompt": "Close shot in {@riverbank} at morning: {xiaoyou} looks at {qingsong} walking ahead with his camera, tender smile"
+   }
+  ],
+  "4-24": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Bàn chuyện đi xa",
+    "prompt": "Medium night shot in {@flat}: {mike} sits on a sofa and eats watermelon with a spoon, {xiaoyou} sits beside her"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Có buồn không?",
+    "prompt": "Close shot in {@flat}: {mike} looks serious, {xiaoyou} has tears in her eyes"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Vào rừng",
+    "prompt": "Wide sunny shot of a green forest with a path: {xiaoyou} and {mike} walk between tall trees"
+   },
+   {
+    "n": 4,
+    "sents": [
+     7
+    ],
+    "tag": "Rồi sẽ thay đổi",
+    "prompt": "Medium shot in a quiet deep forest: {mike} looks up at the light between the trees, thoughtful"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Vẫn là bạn",
+    "prompt": "Close shot in a quiet deep forest: {xiaoyou} holds the paw of {mike}, both smile"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Trang nhật ký",
+    "prompt": "Night shot in {@bedroom}: {xiaoyou} blushes over an open yellow notebook and reaches for the lamp"
+   }
+  ],
+  "4-25": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tiệm sửa đồng hồ",
+    "prompt": "Medium shot in a tiny watch repair shop full of clocks: {horse} sits at a workbench with a magnifying glass"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Đồng hồ của ông",
+    "prompt": "Close shot in a tiny watch repair shop: {xiaoyou} shows an old silver watch in her paw to {horse}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Thất bại",
+    "prompt": "Medium shot in a tiny watch repair shop: {horse} shakes his head over tiny gears, {xiaoyou} looks disappointed"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Cho nó thời gian",
+    "prompt": "Medium shot in a tiny watch repair shop: {horse} holds an old silver watch tenderly"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Chạy lại rồi!",
+    "prompt": "Medium shot in a tiny watch repair shop: {xiaoyou} holds an old silver watch to her ear, delighted, {horse} smiles"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Ba đêm thức",
+    "prompt": "Night scene in a tiny watch repair shop: {horse} works alone under a lamp among tiny gears"
+   },
+   {
+    "n": 7,
+    "sents": [
+     11
+    ],
+    "tag": "Câu chuyện cuối tuần",
+    "prompt": "Medium shot in {@office}: {xiaoyou} types on a computer, touched, an old silver watch beside her"
+   }
+  ],
+  "4-26": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Hơn trăm lá thư",
+    "prompt": "Medium shot in {@office}: {niu} laughs before a mountain of envelopes, {xiaoyou} is amazed"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Lời mời từ thủ đô",
+    "prompt": "Medium shot in {@office}: {qingsong} holds an open letter, {xiaoyou} looks worried behind a computer"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Dọn bàn cả ngày",
+    "prompt": "Funny medium shot in {@office}: {xiaoyou} wipes a completely clean desk with a sad face, {ajie} watches and grins"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Hai cốc cà phê",
+    "prompt": "Evening shot in {@teahouse}: {qingsong} arrives with two paper cups of coffee, {xiaoyou} sits at a table"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Anh từ chối rồi",
+    "prompt": "Medium evening shot in {@teahouse}: {qingsong} speaks seriously, {xiaoyou} looks up surprised"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Người muốn gặp",
+    "prompt": "Romantic close shot in {@teahouse}: {qingsong} looks gently at {xiaoyou}, who lowers her head over a cup and blushes"
+   }
+  ],
+  "4-27": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Sắp đến lễ hội",
+    "prompt": "Wide evening shot in {@street}: rabbits, goats and bears in jackets hang paper lotus lanterns"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Giao nhiệm vụ",
+    "prompt": "Medium shot in {@office}: {niu} speaks seriously, {xiaoyou} holds a yellow notebook"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Chiếc tivi cũ",
+    "prompt": "Medium shot at the door of {@teahouse}: {shan} carries an old television, {xiaoyou} arrives"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Làm đèn theo thứ tự",
+    "prompt": "Medium shot in {@teahouse}: {shan} shows a paper lotus lantern to {xiaoyou}"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Nước quả chua chua",
+    "prompt": "Medium shot in {@teahouse}: {liu} gives a glass of juice to {xiaoyou}, colorful paper on the table"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Ghi thật nhanh",
+    "prompt": "Close shot in {@teahouse}: {xiaoyou} writes quickly in a small yellow notebook, paper lanterns around her"
+   }
+  ],
+  "4-28": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Họp sớm",
+    "prompt": "Medium shot in {@meeting}: {niu} speaks, {xiaoyou}, {qingsong} and {ajie} sit at the table"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Chè đậu đỏ",
+    "prompt": "Funny medium shot in {@meeting}: {ajie} describes food with big gestures, dreaming of a bowl of red bean soup"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Anh ấy bận tối nay",
+    "prompt": "Medium shot in {@office}: {qingsong} leaves with his jacket, {xiaoyou} looks after him"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Cô Bạch là ai?",
+    "prompt": "Medium shot in {@office}: {xiaoyou} asks nervously, {ajie} shrugs and eats a biscuit"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Ô trống",
+    "prompt": "Night shot in {@bedroom}: {xiaoyou} lies in bed with open eyes, moonlight"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Ngủ sớm đi",
+    "prompt": "Night shot in {@bedroom}: {mike} in pajamas stands at the door, {xiaoyou} hides under a blanket"
+   }
+  ],
+  "4-29": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tuyết lớn",
+    "prompt": "Wide shot in {@street} under heavy snow: {xiaoyou} pushes a blue bicycle"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Tiếng đàn",
+    "prompt": "Medium snowy night shot: {xiaoyou} with a bicycle stops before a small house with a bright window"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Tiếng cười bên cửa sổ",
+    "prompt": "Medium snowy shot through a bright window: {qingsong} sits at a piano, {bailan} stands beside him, both laugh. Background scenery behind them: {@street}"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Đi thật nhanh",
+    "prompt": "Snowy night shot in {@street}: {xiaoyou} pushes a blue bicycle away quickly, sad"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Tất ướt",
+    "prompt": "Medium shot in {@flat}: {xiaoyou} sits silent on a sofa, wet socks on the floor"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Tìm trên mạng",
+    "prompt": "Medium shot in {@flat}: {mike} looks at a laptop and talks, {xiaoyou} hugs a pillow"
+   }
+  ],
+  "4-30": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Viết không hay",
+    "prompt": "Medium shot in {@office}: {xiaoyou} throws a paper ball toward a full basket, bored"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Canh cà chua",
+    "prompt": "Medium shot in {@flat}: {mike} brings a steaming bowl of tomato and egg soup to {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     4
+    ],
+    "tag": "Canh đâu có mặn",
+    "prompt": "Close shot in {@flat}: {mike} looks seriously at {xiaoyou}, who holds a spoon"
+   },
+   {
+    "n": 4,
+    "sents": [
+     6
+    ],
+    "tag": "Rửa mặt",
+    "prompt": "Medium shot in a small bathroom: {xiaoyou} washes her face before a mirror"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Ăn no đã",
+    "prompt": "Medium shot in {@flat}: {mike} points at some money on the table and smiles, {xiaoyou} is touched"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Ấm hơn một chút",
+    "prompt": "Quiet night shot in {@flat}: {xiaoyou} looks out of a window with frost flowers, a small smile"
+   }
+  ],
+  "4-31": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Phố ăn vặt",
+    "prompt": "Lively evening shot at {@bridge}: food stalls with steam, pigs, ducks and bears in aprons sell snacks"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Kể chuyện cười",
+    "prompt": "Funny medium shot beside an old stone bridge at sunset: {ajie} tells a joke with a snack in his hand, {xiaoyou} stays serious"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Trên bàn có gì",
+    "prompt": "Close shot in {@office}: {xiaoyou} looks at her phone, a white envelope lies on the desk"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Không mở",
+    "prompt": "Medium shot in {@office}: {xiaoyou} puts a white envelope between the pages of a thick book, sad"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Viết kỹ hơn",
+    "prompt": "Medium shot in {@office}: {niu} speaks strictly, {xiaoyou} nods"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Mòn cả tẩy",
+    "prompt": "Medium shot in {@office}: {xiaoyou} rubs a page with a tiny eraser, a young mouse postman with a green cap waves cheerfully"
+   }
+  ],
+  "4-32": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Hết kem đánh răng",
+    "prompt": "Funny morning shot in a small bathroom: {xiaoyou} squeezes an empty toothpaste tube"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Áp lực",
+    "prompt": "Medium shot in {@office}: {xiaoyou} sits with her head in her paws before a pile of paper"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Điền phiếu",
+    "prompt": "Medium shot in {@teahouse}: {liu} fills in a form with a pen, {xiaoyou} and {mike} sit opposite"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Đàn cũ như mới",
+    "prompt": "Medium shot in {@teahouse}: an old shiny wooden piano in a corner, {xiaoyou} touches it, {liu} smiles"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Đàn cho ai?",
+    "prompt": "Medium shot in {@teahouse}: {xiaoyou} asks nervously, {liu} answers with a mysterious smile"
+   },
+   {
+    "n": 6,
+    "sents": [
+     9
+    ],
+    "tag": "Sẽ là ai đây?",
+    "prompt": "Dreamy evening shot in {@teahouse}: {xiaoyou} sits alone beside an old wooden piano, thoughtful"
+   }
+  ],
+  "4-33": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Tờ chương trình",
+    "prompt": "Medium sunny shot in {@street} with bare trees: {xiaoyou} looks at a folded colorful program sheet"
+   },
+   {
+    "n": 2,
+    "sents": [
+     3
+    ],
+    "tag": "Đeo kính nhìn lại",
+    "prompt": "Funny close shot in {@street}: {xiaoyou} with big glasses stares at a folded colorful program sheet"
+   },
+   {
+    "n": 3,
+    "sents": [
+     5
+    ],
+    "tag": "Đổ quá tay muối",
+    "prompt": "Funny medium shot in {@pot}: {ajie} pours too much salt into a pan in surprise, {xiaoyou} looks sad"
+   },
+   {
+    "n": 4,
+    "sents": [
+     8
+    ],
+    "tag": "Mất chìa khóa",
+    "prompt": "Medium evening shot in {@office}: {xiaoyou} searches her pockets, worried"
+   },
+   {
+    "n": 5,
+    "sents": [
+     9
+    ],
+    "tag": "Chìa khóa đây",
+    "prompt": "Medium evening shot in {@office}: {qingsong} holds out a key to {xiaoyou}"
+   },
+   {
+    "n": 6,
+    "sents": [
+     10
+    ],
+    "tag": "Anh giữ chỗ rồi",
+    "prompt": "Close evening shot in {@office}: {qingsong} smiles hopefully, {xiaoyou} nods with a confused face"
+   }
+  ],
+  "4-34": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Đêm hội hoa đăng",
+    "prompt": "Wide night shot at {@bridge}: glowing lotus lanterns on the river, rabbits, goats and bears in coats on the banks"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Người dẫn hài hước",
+    "prompt": "Funny night shot on an outdoor stage with lanterns: an old brown bear in a red jacket speaks into a microphone and spreads his arm"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Bạch Lan lên sân khấu",
+    "prompt": "Night shot on an outdoor stage with lanterns: {bailan} speaks into a microphone, {qingsong} sits at a piano behind her"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Hóa ra không phải",
+    "prompt": "Close night shot below an outdoor stage with lanterns: {xiaoyou} opens her eyes wide, both paws on her mouth"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Chàng cáo ít nói",
+    "prompt": "Romantic night shot on an outdoor stage with lanterns: {qingsong} plays the piano with closed eyes"
+   },
+   {
+    "n": 6,
+    "sents": [
+     8
+    ],
+    "tag": "Phải được giải nhất",
+    "prompt": "Medium night shot below an outdoor stage with lanterns: {ajie} wipes tears, {mike} pushes {xiaoyou} forward"
+   },
+   {
+    "n": 7,
+    "sents": [
+     10
+    ],
+    "tag": "Đi tìm anh ấy",
+    "prompt": "Medium night shot in {@riverbank} with lanterns: {xiaoyou} walks forward with a brave face"
+   }
+  ],
+  "4-35": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Anh ấy đâu rồi",
+    "prompt": "Night shot beside an empty outdoor stage with lanterns: {xiaoyou} looks around"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Bạch Lan và Đại Hùng",
+    "prompt": "Medium night shot beside an outdoor stage with lanterns: {bailan} stands arm in arm with {daxiong}, they greet {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Học đàn buổi tối",
+    "prompt": "Dreamy scene in a cozy music room: {qingsong} practises the piano, {bailan} counts the beat with her paw"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Bài hát em thích",
+    "prompt": "Close night shot beside an outdoor stage with lanterns: {bailan} smiles, {xiaoyou} is touched and blushes"
+   },
+   {
+    "n": 5,
+    "sents": [
+     8
+    ],
+    "tag": "Chạy về bờ sông",
+    "prompt": "Wide night shot in {@riverbank}: {xiaoyou} runs, glowing lotus lanterns float on the river"
+   }
+  ],
+  "4-36": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Máy bận",
+    "prompt": "Night shot in {@riverbank} with lanterns: {xiaoyou} holds a phone to her ear, disappointed"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Anh ấy chụp mây",
+    "prompt": "Medium shot at a window upstairs in {@office}: {qingsong} with dirty sleeves takes a photograph of the clouds"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Xin lỗi anh",
+    "prompt": "Medium shot at a window in {@office}: {xiaoyou} apologises with lowered head, {qingsong} listens kindly"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Hai tấm vé",
+    "prompt": "Close shot in {@office}: {xiaoyou} takes two small paper tickets out of a white envelope, amazed"
+   },
+   {
+    "n": 5,
+    "sents": [
+     7
+    ],
+    "tag": "Đây là hẹn hò à?",
+    "prompt": "Romantic close shot at a window in {@office}: {qingsong} and {xiaoyou} look at each other shyly, both blush"
+   }
+  ],
+  "4-37": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Trang nhất",
+    "prompt": "Medium shot in {@office}: {xiaoyou} and {qingsong} look at a newspaper together, proud"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Lời khen của sếp",
+    "prompt": "Medium shot in {@office}: {niu} praises {xiaoyou}"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Chọn áo mãi",
+    "prompt": "Funny medium shot in {@bedroom}: {xiaoyou} stands before a mountain of clothes, desperate, {mike} watches"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Có phải thi đâu",
+    "prompt": "Medium shot in {@bedroom}: {mike} laughs, {xiaoyou} holds a thick book to her chest"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Hẹn ở đầu cầu",
+    "prompt": "Close night shot in {@bedroom}: {xiaoyou} looks at her phone with shining eyes"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Hoa nở",
+    "prompt": "Close shot in {@bedroom}: a small potted plant with a pink flower blooms on the window sill, stars outside"
+   }
+  ],
+  "4-38": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Đồng nghiệp chúc mừng",
+    "prompt": "Medium shot in {@office}: {ajie} and {bei} congratulate {xiaoyou} with raised paws"
+   },
+   {
+    "n": 2,
+    "sents": [
+     2
+    ],
+    "tag": "Tiệm mũ nổi tiếng",
+    "prompt": "Medium shot at a window in {@office}: {ajie} points outside, {xiaoyou} looks"
+   },
+   {
+    "n": 3,
+    "sents": [
+     3
+    ],
+    "tag": "Cụ cừu làm mũ",
+    "prompt": "Medium shot in a hat shop full of hats: {sheep} shows a warm grey hat to {xiaoyou}"
+   },
+   {
+    "n": 4,
+    "sents": [
+     5
+    ],
+    "tag": "Miễn anh ấy thích",
+    "prompt": "Close shot in a hat shop full of hats: {xiaoyou} counts coins on the counter"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Ôm hộp quà",
+    "prompt": "Medium snowy shot in {@street}: {xiaoyou} hugs a round gift box, happy"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Trọng điểm",
+    "prompt": "Medium shot in {@flat}: {mike} speaks warmly, {xiaoyou} sits beside a round gift box"
+   }
+  ],
+  "4-39": [
+   {
+    "n": 1,
+    "sents": [
+     0
+    ],
+    "tag": "Đúng giờ",
+    "prompt": "Wide winter shot at {@bridge}: {qingsong} waits, {xiaoyou} arrives with a round gift box"
+   },
+   {
+    "n": 2,
+    "sents": [
+     1
+    ],
+    "tag": "Chiếc mũ mới",
+    "prompt": "Close shot beside an old stone bridge in light snow: {qingsong} wears a big warm grey knitted winter hat on his head and smiles, {xiaoyou} is happy"
+   },
+   {
+    "n": 3,
+    "sents": [
+     2
+    ],
+    "tag": "Buổi đọc sách",
+    "prompt": "Wide shot in an old house by the river with warm lamps: rabbits, bears and goats sit on rows of chairs, a small elegant deer in a scarf speaks at a table with books"
+   },
+   {
+    "n": 4,
+    "sents": [
+     4
+    ],
+    "tag": "Lời nhà văn",
+    "prompt": "Medium shot in an old house with warm lamps: a small elegant deer in a scarf speaks with an open book in her hand"
+   },
+   {
+    "n": 5,
+    "sents": [
+     6
+    ],
+    "tag": "Đạp xe bên sông",
+    "prompt": "Romantic evening shot in {@riverbank}: {xiaoyou} and {qingsong} ride two bicycles slowly side by side"
+   },
+   {
+    "n": 6,
+    "sents": [
+     7
+    ],
+    "tag": "Câu tổng kết",
+    "prompt": "Night shot in {@bedroom}: {xiaoyou} writes in a small yellow notebook, warm lamp, happy smile"
+   }
   ]
  }
 }

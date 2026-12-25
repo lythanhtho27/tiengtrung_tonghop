@@ -1,0 +1,285 @@
+## 4-1
+0|Tờ khai dài|Medium shot in {@office}: {X} sits at a desk filling in a very long paper form, worried
+2|Bánh quy an ủi|Medium shot in {@office}: {A} opens a tin of biscuits and offers one to sad {X}
+4|Bài báo đầu tiên|Medium shot in {@office}: {X} types on a computer, crumpled paper balls all over the desk
+7|Không quá…|Tense medium shot in {@office}: {N} reads a sheet of paper with a serious face, {X} waits nervously with folded paws
+8|Rất tốt rồi|Medium shot in {@office}: {N} nods with a small smile, {X} looks surprised and happy
+9|Diễn lại sếp|Funny medium shot in {@flat} at night: {X} imitates a stern boss with paws on hips, {M} sits with a thick book and laughs holding her belly
+## 4-2
+0|Lên báo|Medium sunny shot in {@street}: a rabbit and a goat in jackets read a newspaper with interest, {X} watches proudly
+1|Tham quan tòa soạn|Medium shot at the staircase of a small old newspaper building: {A} leads the way and {X} follows, curious
+3|Báo năm mươi năm trước|Medium shot in {@archive}: {A} shows {X} the shelves
+4|Đoán xem có gì|Medium shot in a small bright canteen: {A} proudly offers a bowl of fish soup to {X}, who tastes it with a spoon
+6|Là đào!|Funny medium shot in a small bright canteen: {A} holds up a pink peach triumphantly, {X} is astonished
+7|Đi khắp nơi|Wide sunny shot of the Great Wall over green mountains: {A} climbs the stone steps with a backpack
+9|Lau bàn|Medium shot in a small bright canteen: {X} wipes a wooden table with a cloth
+## 4-3
+0|Nhiệm vụ mới|Medium shot in {@office}: {N} with a small suitcase gives a sheet of paper to {X}
+1|Bên cửa sổ|Medium shot in {@teahouse}: {L} sits by the window and talks, {X} writes in a small yellow notebook
+2|Đi thuyền uống trà|Sepia scene on a river beside an old wooden teahouse: goats, rabbits and ducks in old jackets arrive in small wooden boats
+4|Ra ngoài mà hút|Funny sepia scene outside an old wooden teahouse: an old bear and an old badger in long robes sit on the steps with long pipes
+5|Phải thành thật|Medium shot in {@teahouse}: {L} puts a plate with two steamed buns before {X} and speaks kindly
+6|Viết lại|Medium shot in {@office}: {X} writes again with a pencil, a fax machine beside her
+8|Ngoài cửa sổ|Medium shot in {@teahouse}: outside the window {Q} raises his camera, inside {X} and {L} smile
+## 4-4
+0|Nhầm số tuổi|Funny close shot in {@office}: {X} holds a newspaper with both paws, shocked
+2|Chạy đi xin lỗi|Medium shot in {@street}: {X} runs fast with a letter, a duck in a flowered headscarf waves at her
+4|Mũ đỏ|Medium shot in {@teahouse}: {L} wearing a bright red hat smiles beautifully, {X} at the door looks amazed
+5|Già thêm chín tuổi|Medium shot in {@teahouse}: {L} wearing a bright red hat laughs loudly with a letter in her hand, {X} blushes
+8|Đứa cháu xa nhà|Dreamy scene in a train station: a young white goat in a suit with a suitcase walks happily toward the exit
+9|Trà giảm giá|Medium shot in {@teahouse}: rabbits, bears and ducks in jackets drink tea happily at the tables
+11|Uống trà đã|Medium shot in {@teahouse}: {L} wearing a bright red hat holds the paw of {X} and gives her a cup of tea
+## 4-5
+0|Dao thái nhanh|Medium shot in a small bright kitchen: {A} in an apron chops vegetables quickly, a pot of noodles steams
+1|Từng làm hướng dẫn viên|Medium shot in a small bright kitchen: {A} talks proudly with a spoon in his hand, {X} listens
+3|Thẻ lên máy bay đâu?|Funny medium shot in an airport hall: {A} searches his backpack in panic, clothes on the floor
+5|Rốt cuộc tìm gì?|Medium shot in an airport hall: rabbits, bears and goats with suitcases look down at {A}, who crawls under a chair
+6|Dưới đáy túi|Close shot in an airport hall: {A} pulls a small paper card stuck to a slice of bread out of his backpack, relieved
+9|Bát mì sắp đổ|Funny medium shot in a small bright kitchen: a bowl of noodles tips over at the table edge, {X} points in alarm, {A} jumps
+## 4-6
+0|Đi điều tra|Medium shot in {@office}: {N} gives a task to {X}
+1|Tắc đường|Medium shot inside a bus in a long traffic jam: {X} sits by the window, hungry, holding her belly
+2|Quả địa cầu|Medium shot in a sunny classroom with empty desks: a small white bunny in a school shirt dances beside a big blue globe
+3|Cuốn sổ vàng|Medium shot in a sunny classroom: {X} writes in a small yellow notebook, a duckling, a bear cub and a kitten in school shirts talk to her
+5|Mất sổ rồi!|Medium shot in {@office}: {X} empties her shoulder bag on the desk in panic
+7|Tin nhắn|Close shot in {@office}: {X} with teary eyes looks at her phone
+9|Tai hơi đỏ|Medium shot in a cozy coffee shop: {Q} sits at a table with a cup of coffee and a small yellow notebook, shy, {X} stands before him happily
+## 4-7
+0|Phiền não|Medium shot in {@flat} at night: {X} lies with her head on the table among sheets of paper, tired
+3|Không được bỏ!|Medium shot in {@flat}: {M} stands with paws on hips and speaks firmly to {X}
+4|Chú Hùng sửa đèn|Medium shot in {@flat}: an old brown bear in blue overalls stands on a ladder and repairs a ceiling lamp, {X} and {M} look up
+6|Một cách hay|Medium shot in {@flat}: an old brown bear in blue overalls speaks kindly with a cup of tea, {X} writes in a yellow notebook
+8|Ăn dưa hấu|Medium shot in {@flat}: {M} pulls {X} by the paw toward a plate of red watermelon slices
+## 4-8
+0|Cạn ly!|Festive evening shot in {@teahouse}: {N} raises a glass at a table with {X}, {Q} and {A}
+3|Nhiệm vụ lớn|Medium shot in {@teahouse}: {N} speaks seriously, {X} looks nervous
+5|Anh giúp em|Close shot in {@teahouse}: {Q} speaks softly to {X}
+6|Bố và máy ảnh|Sepia scene in a green field: a tall silver fox with a furry fox head, in an old shirt, holds a camera, a little silver fox cub smiles at him
+9|Ấm lòng|Close shot in {@teahouse}: {X} listens, touched, both paws around a warm cup
+10|Trả tiền rồi|Medium night shot in {@street}: {Q} runs toward a bus and waves, {X} looks after him
+12|Bản sao|Medium shot in {@office}: {X} puts a stack of paper on an empty wooden desk with a camera on it
+## 4-9
+0|Sáu giờ sáng|Dawn shot in {@street}: {Q} stands beside a small car, {X} comes with a bag
+1|Đường cao tốc|Wide sunny shot: a small car drives on a highway between green hills
+3|Khát nước|Medium shot inside a car: {Q} drives, {X} drinks from an empty water bottle
+5|Ông chủ múa võ|Funny medium shot before a roadside shop: an old monkey with white whiskers in a loose white kung fu suit does a kung fu kick, a pig and a rabbit clap
+7|Mua dư một cái|Medium shot before a roadside shop: {X} shyly offers a piece of bread to {Q}
+9|Cùng hát|Medium shot inside a car: {Q} and {X} sing happily, sunny fields outside the window
+11|Em chuẩn bị tốt rồi|Close shot inside a car: {Q} speaks gently, {X} smiles shyly
+## 4-10
+0|Lễ hội biển|Wide sunny shot of a lively seaside street with blue flags: lions, zebras, bears and rabbits in summer clothes
+3|Không dám hỏi|Medium shot on a quiet seaside promenade with blue flags: {X} hides shyly behind {Q}
+4|Câu đầu tiên|Medium shot on a quiet seaside promenade with blue flags: {Q} encourages {X} with a calm smile
+5|Hỏi rất hay|Medium shot on a quiet seaside promenade with blue flags: {X} with a yellow notebook interviews a walrus in a captain jacket
+6|Xiếc biển|Wide shot of a seaside pool show: a dolphin jumps high above the blue water, rabbits and bears on full benches watch
+8|Quên uống|Medium shot on a bench at a seaside pool: {X} writes busily, a full glass of juice beside her, {Q} drinks juice and smiles
+## 4-11
+0|Nóng quá|Medium shot in a hot sunny seaside street: {X} in a thick coat sweats and looks dizzy, {Q} supports her
+2|Áo dày quá|Medium shot in {@hospital}: {X} sits on the bed, beside her stands a sheep with a furry sheep head, curly wool and a small white cap
+4|Cô gấu trúc|Medium shot in {@hospital}: {pandagirl} sits beside {X}, they chat happily
+7|Hộp sô-cô-la|Close shot in {@hospital}: {pandagirl} gives a small box of chocolates to {X}
+8|Mà dám ăn à?|Funny medium shot in {@hospital}: {X} eats chocolate happily, {Q} looks doubtful
+11|Cho anh một viên|Medium shot in a sunny seaside street: {X} gives a piece of chocolate to {Q}
+## 4-12
+0|Lửa trại|Night shot on a beach: a big campfire, bears, rabbits and foxes in summer clothes sing and dance around it
+1|Nhảy cùng nhé!|Medium night shot on a beach near a campfire: {X} dances and pulls {Q} by the paw
+3|Ngồi nghỉ|Medium night shot on a beach: {Q} and {X} sit side by side looking at the dark sea and stars
+4|Từng bị mắng|Dreamy scene in {@office}: {N} scolds a shy {Q}, blurry photographs on the desk
+6|Em cũng cố|Medium night shot on a beach: {X} raises her fist with energy, {Q} smiles
+8|Kế hoạch|Close night shot on a beach: {X} writes in a small yellow notebook by the light of a campfire
+9|Chung ô|Romantic night shot on a beach in light rain: {Q} and {X} stand close together under one small umbrella
+## 4-13
+0|Trạm xăng|Wide shot at a petrol station: a small car stops, an airplane lands in the sky behind
+2|Ước mơ đi xa|Medium shot at a petrol station: {X} looks at the sky dreamily, {Q} smiles
+4|Giảm nửa giá|Funny medium shot before a furniture shop: an old badger in a vest points at sofas and chairs on the street, {X} looks doubtful
+6|Tăng ca|Night shot in {@office}: {X} and {Q} work at two computers under lamps
+7|Đang giảm cân|Funny night shot in {@office}: {A} eats noodles from one of two bowls, {X} and {Q} stare at him
+9|Tiền thưởng|Medium shot in {@office}: {N} hands red envelopes to {X} and {Q}
+10|Gửi trà|Medium shot in {@flat}: {X} packs a tin of tea into a small cardboard box
+## 4-14
+0|Đi ngoại ô|Medium shot in {@office}: {N} gives a task to {X}
+1|Đường xa|Wide sunny shot: a small bus drives on a country road between fields
+2|Giáo sư Hùng|Medium shot in a study full of books: an old brown bear with round glasses and a cardigan talks with a smile, {X} takes notes
+4|Học gói sủi cảo|Medium shot in a small home kitchen: {A} and {X} in aprons make dumplings, flour everywhere
+6|Vỡ một nửa|Funny close shot in a small home kitchen: {X} blushes before a pot full of broken dumplings
+8|Bí quyết của mẹ|Medium shot in a small home kitchen: {A} proudly tastes a dumpling with chopsticks, {X} writes in a yellow notebook
+11|Lần sau gọi Thanh Tùng|Medium shot in a small home kitchen: {A} winks and grins, {X} blushes
+## 4-15
+0|Kinh kịch bên sông|Evening shot of an old wooden building by the river with red lanterns, rabbits and goats in jackets walk in
+2|Cấm vào|Medium shot in an old corridor: {Q} with a raised camera opens a wooden door, {X} follows nervously
+3|Trước gương|Medium shot in a dressing room full of costumes: an old monkey in a colorful Peking opera costume sits at a table with paint pots and paints his face with a thin brush
+5|Hát bên cầu|Sepia scene beside an old stone bridge: a young monkey in a Peking opera costume sings, ducks and goats in old jackets listen
+6|Vì sao kiên trì|Medium shot in a dressing room: {X} asks a question, an old monkey in a colorful Peking opera costume answers proudly
+8|Đêm diễn tuyệt vời|Wide shot in {@theater}: a monkey in a colorful Peking opera costume with long flags performs under bright light
+9|Sổ đâu rồi?|Medium shot in {@theater}: {X} searches her bag in panic, behind her {Q} holds a small yellow notebook
+11|Tấm ảnh trong sổ|Close shot by a river at sunset: {X} sits writing on a bench, golden light on the water
+## 4-16
+0|Tiệc sinh nhật|Festive medium shot in {@teahouse}: {A} brings a golden roast duck on a plate, paper garlands above
+2|Bà Liễu bị cảm|Medium shot in {@teahouse}: {L} coughs with a scarf around her neck, {M} looks worried
+3|Tôi không nghỉ!|Funny medium shot in {@teahouse}: {L} with crossed arms refuses, {M} explains seriously
+7|Dời bàn|Medium shot in a teahouse courtyard: {A} and {Q} carry a wooden table toward a bedroom door
+8|Nghe hát|Evening shot in a courtyard under an old tree: {L} sits wrapped in a blanket on a chair, {A} and {M} sing beside a birthday cake with candles
+9|Miếng bánh đầu tiên|Close shot in a teahouse courtyard: {X} gives the first piece of cake to {L}
+10|Sinh nhật vui nhất|Close evening shot in a teahouse courtyard: {A} with a paper party hat smiles with shining eyes
+## 4-17
+0|Ôn thi|Night shot in {@flat}: {M} studies among high piles of books and empty water bottles
+2|Nấu mì nhé|Night shot in {@flat}: {X} comes home with her bag and speaks to {M}
+4|Càng cay càng tốt|Funny close shot in {@flat}: {M} eats red spicy noodles, steam and tears
+5|Không kịp mất|Night shot in {@flat}: {M} holds her head over a thick book, sad
+7|Mở cửa sổ|Night shot in {@flat}: {X} opens a window, {M} breathes the cool air under the moon
+10|Đắng quá!|Funny morning shot in {@flat}: {M} makes a bitter face with a cup of coffee, {X} laughs
+13|Học tiếp|Morning shot in {@flat}: {M} opens her book again with new energy
+## 4-18
+0|Tiệm cắt tóc mới|Medium shot before a small new barber shop: {X} looks in through the glass door
+1|Anh Hổ|Medium shot in a small barber shop: {ahu} carefully cuts the fur of a small white rabbit in a chair
+3|Lý tưởng|Medium shot in a small barber shop: {ahu} talks happily with scissors in his hand, {X} takes notes in a yellow notebook
+6|Thanh Tùng đến|Medium shot in a small barber shop: {Q} enters through the door, {ahu} smiles, {X} turns around
+8|Không phải đâu!|Funny close shot in a small barber shop: {X} blushes and waves both paws, {Q} stays calm
+10|Một câu nhỏ xíu|Close shot in {@bedroom}: {X} writes in a small yellow notebook, dreamy smile
+## 4-19
+0|Xe đâu rồi?|Medium morning shot in an old courtyard: {X} stands shocked at an open gate before an empty spot
+3|Đừng vội|Medium shot on an old staircase: a grey hound dog in a suit with a briefcase calms down {X}
+4|Xe tự về|Medium morning shot in an old courtyard: {X} finds a blue bicycle with a small bag at the gate, amazed
+5|Mấy sợi lông trắng|Close shot in an old courtyard: {X} holds up a few white hairs beside a blue bicycle seat
+6|Thỏ trắng xin lỗi|Medium shot in {@teahouse}: a young white rabbit in a fashionable jacket with messy fur bows and apologises, {X} looks surprised
+9|Tin nhỏ thú vị|Medium shot in {@teahouse}: {X} laughs and writes in a small yellow notebook
+## 4-20
+0|Thư không tên|Close shot in {@office}: {X} opens a white envelope, {N} watches
+1|Ngày mưa mười năm trước|Sepia scene in a rainy old street: a small wet bear cub with a backpack stands alone
+2|Bát mì miễn phí|Sepia scene at the wooden counter of a tiny noodle shop: a gentle doe with a furry deer head in a blue dress gives a bowl of noodles to a small wet bear cub
+4|Đi tìm người|Medium shot in {@office}: {N} speaks, {X} nods with the letter in her hand
+5|Hỏi hai mươi quán|Medium shot in {@street}: {X} asks a pig shopkeeper in an apron at the door of a shop
+7|Quán bên sông|Medium shot in a small colorful restaurant by the river: a gentle doe with a furry deer head and an apron reads a letter, moved, {X} waits
+10|Chiếc áo xanh|Close shot in a small colorful restaurant by the river: a gentle doe with a furry deer head and an apron holds up an old blue dress, smiling
+## 4-21
+0|Bị phê bình|Medium shot in {@office}: {N} scolds with a newspaper in her hand, {X} lowers her head
+4|Đi đánh bóng bàn|Medium evening shot in {@office}: {Q} holds two table tennis paddles, {X} looks up from her desk
+5|Cụ lợn cao thủ|Funny medium shot in a sports hall: an old pig with white eyebrows in a sports shirt hits a table tennis ball like a master, {X} misses
+8|Gió ấm|Medium evening shot in {@riverbank}: {Q} and {X} walk side by side
+10|Vuốt lại tóc|Close evening shot in {@riverbank}: {Q} gently tidies the messy fur on the head of {X}, who blushes
+12|Ghi lại bài học|Night shot in {@bedroom}: {X} writes in a small yellow notebook under a lamp
+## 4-22
+0|Tiếng gõ cửa|Medium morning shot at the door of {@teahouse}: {xue} stands with a box of chocolates
+3|Nói chầm chậm|Medium shot in {@teahouse}: {xue} talks slowly, {X} listens with a smile
+5|Đĩa nho|Close shot in {@teahouse}: {L} puts a big plate of purple grapes before {xue}
+8|Ra cầu đá|Wide shot on {@bridge}: {L}, {xue} and {X} walk together
+10|Cẩn thận kẻo ngã|Medium shot on {@bridge}: {L} holds the arm of {xue} worriedly, {xue} laughs
+## 4-23
+0|Chợ sớm|Wide dawn shot in a lively morning vegetable market by the river: pigs, goats, ducks and rabbits in aprons sell vegetables
+2|Chú cừu bán rau|Medium shot in a lively morning vegetable market: a curly white sheep in an apron behind green cabbages talks to {X}
+5|Câu nói hay|Close shot behind a pile of green cabbages: {X} writes quickly in a yellow notebook, a curly white sheep in an apron smiles, a green awning and a river behind
+6|Suýt rơi xuống nước|Funny medium shot at the edge of a river: {X} catches a yellow notebook falling toward the water
+7|Bánh bao nóng|Medium shot beside a vegetable stall under a green awning: {Q} gives a steaming bun to {X}
+10|Chỉ một khuyết điểm|Close shot in {@riverbank} at morning: {X} looks at {Q} walking ahead with his camera, tender smile
+## 4-24
+0|Bàn chuyện đi xa|Medium night shot in {@flat}: {M} sits on a sofa and eats watermelon with a spoon, {X} sits beside her
+2|Có buồn không?|Close shot in {@flat}: {M} looks serious, {X} has tears in her eyes
+4|Vào rừng|Wide sunny shot of a green forest with a path: {X} and {M} walk between tall trees
+7|Rồi sẽ thay đổi|Medium shot in a quiet deep forest: {M} looks up at the light between the trees, thoughtful
+8|Vẫn là bạn|Close shot in a quiet deep forest: {X} holds the paw of {M}, both smile
+9|Trang nhật ký|Night shot in {@bedroom}: {X} blushes over an open yellow notebook and reaches for the lamp
+## 4-25
+0|Tiệm sửa đồng hồ|Medium shot in a tiny watch repair shop full of clocks: {horse} sits at a workbench with a magnifying glass
+2|Đồng hồ của ông|Close shot in a tiny watch repair shop: {X} shows an old silver watch in her paw to {horse}
+4|Thất bại|Medium shot in a tiny watch repair shop: {horse} shakes his head over tiny gears, {X} looks disappointed
+6|Cho nó thời gian|Medium shot in a tiny watch repair shop: {horse} holds an old silver watch tenderly
+7|Chạy lại rồi!|Medium shot in a tiny watch repair shop: {X} holds an old silver watch to her ear, delighted, {horse} smiles
+10|Ba đêm thức|Night scene in a tiny watch repair shop: {horse} works alone under a lamp among tiny gears
+11|Câu chuyện cuối tuần|Medium shot in {@office}: {X} types on a computer, touched, an old silver watch beside her
+## 4-26
+0|Hơn trăm lá thư|Medium shot in {@office}: {N} laughs before a mountain of envelopes, {X} is amazed
+2|Lời mời từ thủ đô|Medium shot in {@office}: {Q} holds an open letter, {X} looks worried behind a computer
+3|Dọn bàn cả ngày|Funny medium shot in {@office}: {X} wipes a completely clean desk with a sad face, {A} watches and grins
+6|Hai cốc cà phê|Evening shot in {@teahouse}: {Q} arrives with two paper cups of coffee, {X} sits at a table
+7|Anh từ chối rồi|Medium evening shot in {@teahouse}: {Q} speaks seriously, {X} looks up surprised
+8|Người muốn gặp|Romantic close shot in {@teahouse}: {Q} looks gently at {X}, who lowers her head over a cup and blushes
+## 4-27
+0|Sắp đến lễ hội|Wide evening shot in {@street}: rabbits, goats and bears in jackets hang paper lotus lanterns
+1|Giao nhiệm vụ|Medium shot in {@office}: {N} speaks seriously, {X} holds a yellow notebook
+3|Chiếc tivi cũ|Medium shot at the door of {@teahouse}: {shan} carries an old television, {X} arrives
+6|Làm đèn theo thứ tự|Medium shot in {@teahouse}: {shan} shows a paper lotus lantern to {X}
+7|Nước quả chua chua|Medium shot in {@teahouse}: {L} gives a glass of juice to {X}, colorful paper on the table
+9|Ghi thật nhanh|Close shot in {@teahouse}: {X} writes quickly in a small yellow notebook, paper lanterns around her
+## 4-28
+0|Họp sớm|Medium shot in {@meeting}: {N} speaks, {X}, {Q} and {A} sit at the table
+1|Chè đậu đỏ|Funny medium shot in {@meeting}: {A} describes food with big gestures, dreaming of a bowl of red bean soup
+4|Anh ấy bận tối nay|Medium shot in {@office}: {Q} leaves with his jacket, {X} looks after him
+5|Cô Bạch là ai?|Medium shot in {@office}: {X} asks nervously, {A} shrugs and eats a biscuit
+7|Ô trống|Night shot in {@bedroom}: {X} lies in bed with open eyes, moonlight
+9|Ngủ sớm đi|Night shot in {@bedroom}: {M} in pajamas stands at the door, {X} hides under a blanket
+## 4-29
+0|Tuyết lớn|Wide shot in {@street} under heavy snow: {X} pushes a blue bicycle
+3|Tiếng đàn|Medium snowy night shot: {X} with a bicycle stops before a small house with a bright window
+4|Tiếng cười bên cửa sổ|Medium snowy shot through a bright window: {Q} sits at a piano, {bailan} stands beside him, both laugh
+5|Đi thật nhanh|Snowy night shot in {@street}: {X} pushes a blue bicycle away quickly, sad
+6|Tất ướt|Medium shot in {@flat}: {X} sits silent on a sofa, wet socks on the floor
+7|Tìm trên mạng|Medium shot in {@flat}: {M} looks at a laptop and talks, {X} hugs a pillow
+## 4-30
+0|Viết không hay|Medium shot in {@office}: {X} throws a paper ball toward a full basket, bored
+2|Canh cà chua|Medium shot in {@flat}: {M} brings a steaming bowl of tomato and egg soup to {X}
+4|Canh đâu có mặn|Close shot in {@flat}: {M} looks seriously at {X}, who holds a spoon
+6|Rửa mặt|Medium shot in a small bathroom: {X} washes her face before a mirror
+7|Ăn no đã|Medium shot in {@flat}: {M} points at some money on the table and smiles, {X} is touched
+9|Ấm hơn một chút|Quiet night shot in {@flat}: {X} looks out of a window with frost flowers, a small smile
+## 4-31
+0|Phố ăn vặt|Lively evening shot at {@bridge}: food stalls with steam, pigs, ducks and bears in aprons sell snacks
+1|Kể chuyện cười|Funny medium shot beside an old stone bridge at sunset: {A} tells a joke with a snack in his hand, {X} stays serious
+3|Trên bàn có gì|Close shot in {@office}: {X} looks at her phone, a white envelope lies on the desk
+5|Không mở|Medium shot in {@office}: {X} puts a white envelope between the pages of a thick book, sad
+6|Viết kỹ hơn|Medium shot in {@office}: {N} speaks strictly, {X} nods
+7|Mòn cả tẩy|Medium shot in {@office}: {X} rubs a page with a tiny eraser, a young mouse postman with a green cap waves cheerfully
+## 4-32
+0|Hết kem đánh răng|Funny morning shot in a small bathroom: {X} squeezes an empty toothpaste tube
+1|Áp lực|Medium shot in {@office}: {X} sits with her head in her paws before a pile of paper
+3|Điền phiếu|Medium shot in {@teahouse}: {L} fills in a form with a pen, {X} and {M} sit opposite
+5|Đàn cũ như mới|Medium shot in {@teahouse}: an old shiny wooden piano in a corner, {X} touches it, {L} smiles
+7|Đàn cho ai?|Medium shot in {@teahouse}: {X} asks nervously, {L} answers with a mysterious smile
+9|Sẽ là ai đây?|Dreamy evening shot in {@teahouse}: {X} sits alone beside an old wooden piano, thoughtful
+## 4-33
+0|Tờ chương trình|Medium sunny shot in {@street} with bare trees: {X} looks at a folded colorful program sheet
+3|Đeo kính nhìn lại|Funny close shot in {@street}: {X} with big glasses stares at a folded colorful program sheet
+5|Đổ quá tay muối|Funny medium shot in {@pot}: {A} pours too much salt into a pan in surprise, {X} looks sad
+8|Mất chìa khóa|Medium evening shot in {@office}: {X} searches her pockets, worried
+9|Chìa khóa đây|Medium evening shot in {@office}: {Q} holds out a key to {X}
+10|Anh giữ chỗ rồi|Close evening shot in {@office}: {Q} smiles hopefully, {X} nods with a confused face
+## 4-34
+0|Đêm hội hoa đăng|Wide night shot at {@bridge}: glowing lotus lanterns on the river, rabbits, goats and bears in coats on the banks
+1|Người dẫn hài hước|Funny night shot on an outdoor stage with lanterns: an old brown bear in a red jacket speaks into a microphone and spreads his arm
+2|Bạch Lan lên sân khấu|Night shot on an outdoor stage with lanterns: {bailan} speaks into a microphone, {Q} sits at a piano behind her
+5|Hóa ra không phải|Close night shot below an outdoor stage with lanterns: {X} opens her eyes wide, both paws on her mouth
+6|Chàng cáo ít nói|Romantic night shot on an outdoor stage with lanterns: {Q} plays the piano with closed eyes
+8|Phải được giải nhất|Medium night shot below an outdoor stage with lanterns: {A} wipes tears, {M} pushes {X} forward
+10|Đi tìm anh ấy|Medium night shot in {@riverbank} with lanterns: {X} walks forward with a brave face
+## 4-35
+0|Anh ấy đâu rồi|Night shot beside an empty outdoor stage with lanterns: {X} looks around
+1|Bạch Lan và Đại Hùng|Medium night shot beside an outdoor stage with lanterns: {bailan} stands arm in arm with {daxiong}, they greet {X}
+3|Học đàn buổi tối|Dreamy scene in a cozy music room: {Q} practises the piano, {bailan} counts the beat with her paw
+5|Bài hát em thích|Close night shot beside an outdoor stage with lanterns: {bailan} smiles, {X} is touched and blushes
+8|Chạy về bờ sông|Wide night shot in {@riverbank}: {X} runs, glowing lotus lanterns float on the river
+## 4-36
+0|Máy bận|Night shot in {@riverbank} with lanterns: {X} holds a phone to her ear, disappointed
+1|Anh ấy chụp mây|Medium shot at a window upstairs in {@office}: {Q} with dirty sleeves takes a photograph of the clouds
+3|Xin lỗi anh|Medium shot at a window in {@office}: {X} apologises with lowered head, {Q} listens kindly
+5|Hai tấm vé|Close shot in {@office}: {X} takes two small paper tickets out of a white envelope, amazed
+7|Đây là hẹn hò à?|Romantic close shot at a window in {@office}: {Q} and {X} look at each other shyly, both blush
+## 4-37
+0|Trang nhất|Medium shot in {@office}: {X} and {Q} look at a newspaper together, proud
+1|Lời khen của sếp|Medium shot in {@office}: {N} praises {X}
+3|Chọn áo mãi|Funny medium shot in {@bedroom}: {X} stands before a mountain of clothes, desperate, {M} watches
+5|Có phải thi đâu|Medium shot in {@bedroom}: {M} laughs, {X} holds a thick book to her chest
+6|Hẹn ở đầu cầu|Close night shot in {@bedroom}: {X} looks at her phone with shining eyes
+7|Hoa nở|Close shot in {@bedroom}: a small potted plant with a pink flower blooms on the window sill, stars outside
+## 4-38
+0|Đồng nghiệp chúc mừng|Medium shot in {@office}: {A} and {bei} congratulate {X} with raised paws
+2|Tiệm mũ nổi tiếng|Medium shot at a window in {@office}: {A} points outside, {X} looks
+3|Cụ cừu làm mũ|Medium shot in a hat shop full of hats: {sheep} shows a warm grey hat to {X}
+5|Miễn anh ấy thích|Close shot in a hat shop full of hats: {X} counts coins on the counter
+6|Ôm hộp quà|Medium snowy shot in {@street}: {X} hugs a round gift box, happy
+7|Trọng điểm|Medium shot in {@flat}: {M} speaks warmly, {X} sits beside a round gift box
+## 4-39
+0|Đúng giờ|Wide winter shot at {@bridge}: {Q} waits, {X} arrives with a round gift box
+1|Chiếc mũ mới|Close shot beside an old stone bridge in light snow: {Q} wears a big warm grey knitted winter hat on his head and smiles, {X} is happy
+2|Buổi đọc sách|Wide shot in an old house by the river with warm lamps: rabbits, bears and goats sit on rows of chairs, a small elegant deer in a scarf speaks at a table with books
+4|Lời nhà văn|Medium shot in an old house with warm lamps: a small elegant deer in a scarf speaks with an open book in her hand
+6|Đạp xe bên sông|Romantic evening shot in {@riverbank}: {X} and {Q} ride two bicycles slowly side by side
+7|Câu tổng kết|Night shot in {@bedroom}: {X} writes in a small yellow notebook, warm lamp, happy smile

@@ -1,11 +1,11 @@
 ## 6-0
 0|Trấn yên bình|Wide sunny shot of {@street}, peaceful animal neighbours, a steaming bun basket at a doorway
 2|Cảnh sát mới|Medium shot in {@street}: {C} arrives with a suitcase, animals look curious
-4|Đau lưng|Funny medium shot in {@hospital}: {C} lies face down on a bed in pain, {M} in a white coat massages his back
+4|Đau lưng|Funny medium shot in {@hospital}: {C} lies on his belly on a hospital bed with a pained face, {M} stands on a stool beside the bed with both paws on his back
 8|Vết sẹo|Medium shot in {@hospital}: {X} with a small yellow notebook looks at {C}, whose ears are red
 11|Cá nướng nhà bên|Funny scene: a tiny grey wolf cub climbs a brick wall staring at grilled fish on the other side
 12|Bát canh nóng|Medium shot in a small old room: {C} drinks from a bowl of soup, moved, warm lamp
-15|Cuốn truyện cũ|Night in a small old room: {C} reads an old book in bed under a lamp
+15|Cuốn truyện cũ|Night in a small old room: {C} lies in bed under a blanket reading an old book under a lamp
 ## 6-1
 0|Báo lên mạng|Medium shot in {@office}: {X} stands before her team pointing at a computer
 2|Đình công!|Funny medium shot in {@office}: {A} slaps the desk in protest
@@ -51,16 +51,16 @@
 0|Hai giờ sáng|Night shot: {C} runs to a small museum with a flashlight
 2|Tôi không ngủ!|Medium shot in {@museum}: {ding} red-faced explains to {C}
 3|Bảo tàng có ma|Medium shot in {@office}: {bei} proudly points at a computer screen
-5|Dạy nghề|Medium shot in {@office}: {N} teaches {bei} seriously, {A} eats noodles behind
-7|Ảnh cũ|Medium shot in a museum corridor with old photographs and bird statues: {X} walks with {C}
+5|Dạy nghề|Medium shot in {@office}: {N} teaches {bei} seriously, further back {A} sits at his desk with a big bowl of noodles
+7|Ảnh cũ|Medium shot in a museum corridor with old framed photographs of animals and bird statues: {X} walks with {C}
 11|Mảnh giấy nhỏ|Close shot in {@museum}: {X} finds a tiny piece of paper on the floor
 14|Bé Đậu chạy mất|Medium shot in {@museum}: {fang} talks excitedly, {doudou} sneaks away at the door
 ## 6-7
 0|Mưa đá|Night shot of a small museum under a violent hail storm
-2|Hai cục u|Funny medium shot: {C} soaked with two bumps on his head runs into {@museum}
+2|Hai cục u|Funny medium shot: {C}, dripping wet with two big round red bumps on his head, runs into {@museum}
 5|Hình lắc lư|Close shot: {ding} and {C} watch a blurry security monitor
 8|Đánh nhau với cái ô|Funny dark basement scene: {A} fights with an umbrella, a broken vase on the floor
-10|Băng đầu|Funny medium shot: {M} wraps a white bandage around the head of {C}
+10|Băng đầu|Funny medium shot: {C} sits grumpily with a white bandage wrapped around his head, {M} beside him holds a roll of bandage
 13|Sắp suy sụp|Medium shot in {@museum}: {fang} holds his head in despair
 15|Lại số 2|Close shot: {X} picks up a small piece of paper from a wooden floor, puzzled
 ## 6-8
@@ -102,12 +102,12 @@
 8|Đêm hội|Wide night shot of a small museum with open doors, crowd of animals and lanterns
 10|Rút lui!|Funny medium shot: small kittens and puppies chase {fang}
 11|Xem lại ảnh|Night at a desk: {Q} looks at photographs with a serious face, {X} beside him
-12|Người khách áo xám|Medium shot in {@museum}: {G} stands alone before the painting, crowd around him blurred
+12|Người khách áo xám|Medium shot in {@museum}: {G} stands alone before the painting, seen from the front, a few rabbits and bears in coats far behind
 ## 6-13
-0|Thầy giáo nhỏ nhất|Medium shot in {@museum}: {doudou} in an orange cap explains the painting to visitors
+0|Thầy giáo nhỏ nhất|Medium shot in {@museum}: {doudou} in an orange cap explains the painting to a rabbit, a bear cub and a badger in coats
 3|Thành giao!|Medium shot at a museum door: {A} and {fang} shake hands beside a snack stall
 6|Mẹ về|Emotional medium shot in {@museum}: a squirrel mother in a sailor uniform hugs {doudou}
-9|Lâu đài bánh quy|Medium shot at a table: {doudou} builds a castle of biscuits, his squirrel parents eat soup
+9|Lâu đài bánh quy|Medium shot in a cozy squirrel kitchen: {doudou} builds a castle of biscuits on the table, two adult red squirrels in sweaters eat soup beside him
 10|Hai mảnh giấy|Close shot: {C} shows two small papers to {doudou}
 14|Trầm ngâm|Close shot in {@museum}: {C} stares at a small boat in the painting
 ## 6-14
@@ -120,7 +120,7 @@
 13|Người mua mười vé|Medium shot at a ticket booth: {G} holds a bundle of tickets
 ## 6-15
 0|Mượn ảnh|Medium shot in {@luhome}: {X} talks with hesitating {D}
-3|Triển lãm ảnh cũ|Wide shot in {@museum}: a big crowd, old photographs on the walls
+3|Triển lãm ảnh cũ|Wide shot in {@museum}: rabbits, bears, foxes and cats in coats look at framed old landscape photographs on the walls
 4|Ngã nhào|Funny medium shot: {A} in a long ancient robe falls with a tray of cakes, {S} laughs
 6|Quét sảnh|Medium shot in {@museum}: {bei} sweeps the floor carefully
 7|Bóng trên kính|Close shot: reflection of {G} in glass over a painted small boat
@@ -128,8 +128,8 @@
 13|Có kết quả|Medium shot in {@museum}: {X} answers her smartphone, looks around in surprise
 ## 6-16
 0|Đợi chiếc hộp|Medium shot in {@studio}: {S} and {X} look at papers, uncertain
-3|Chạy xuyên chợ|Medium shot in a busy street market: {X} and {Q} run fast between stalls
-6|Kịp rồi|Medium shot: {X} and {Q} hug an old wooden box, out of breath
+3|Chạy xuyên chợ|Medium shot in a street market with vegetable stalls: {X} and {Q} run fast, rabbits and pigs in jackets behind the stalls
+6|Kịp rồi|Medium shot beside a vegetable stall in a street market: {X} and {Q} together hold one old wooden box, out of breath and happy, rabbits and goats in jackets walk behind
 7|Nhổ đinh|Medium shot in {@teahouse}: {D} teaches {Q} to pull a nail from an old wooden box
 9|Đồ cũ|Close shot of an open old box with old keys and a thin book of poems
 11|Lại khoác lác|Funny medium shot in {@teahouse}: {D} proud, {L} rolls her eyes
@@ -138,7 +138,7 @@
 ## 6-17
 0|Đèn khuya|Night in {@studio}: {S} carefully places an old photograph under a lamp
 2|Chồng sách|Medium shot in {@studio}: {A} makes a stand with thick books, {L} smiles
-4|Đừng động!|Funny medium shot: {bei} bursts through a door, everybody raises hands
+4|Đừng động!|Funny medium shot in {@office}: {bei} bursts through a door, {A} and {X} raise their paws in the air
 5|So từng chút|Close shot in {@studio}: {S} compares a photograph and a painting with a magnifying glass
 8|Ba người|Close shot of an old painting detail: a tiny wooden boat with three small figures on a green river
 9|Hai người|Close shot of a painting detail: a tiny wooden boat with two small figures on a green river
@@ -169,7 +169,7 @@
 11|Ai lấy trộm?|Medium shot in {@archive}: {C} thinks seriously beside {Q}
 15|Dấu tay nhỏ|Close shot of a small handprint on a dusty wooden shelf
 ## 6-21
-0|Say sóng|Medium shot on a small wooden boat: {X} pale, {Q} puts his jacket behind her back
+0|Say sóng|Medium shot on a small wooden boat on a wide green river between misty hills: {X} sits pale and seasick, {Q} puts his jacket around her shoulders
 4|Cô Mai hát|Medium shot in a courtyard: an elegant old egret with a flower on her head sings opera
 6|Thời huy hoàng|Sepia scene: a young egret in opera costume bows on a stage
 9|Trừng mắt|Funny sepia scene: an egret and a peacock in opera costumes glare at each other
@@ -179,7 +179,7 @@
 ## 6-22
 0|Sân tượng gỗ|Medium shot in a yard full of wooden carvings: an old donkey electrician carves wood
 3|Có người ngắt điện|Sepia dark scene: a donkey electrician with a lamp stands before a big electric switch
-4|Ngã cầu thang|Funny sepia scene: a donkey electrician falls down wooden stairs
+4|Ngã cầu thang|Funny sepia scene in an old wooden theater hallway: one grey donkey electrician in blue overalls falls down wooden stairs, tools flying
 6|Bị điều đi|Sepia scene: {youngluo} whispers to a worried donkey electrician
 8|Văn phòng sếp La|Wide shot of a luxurious top-floor office with a giant glass chandelier: {X} looks around
 9|Nụ cười|Medium shot in a luxurious office: {R} smiles behind a big desk
@@ -212,7 +212,7 @@
 0|Hai mặt lá thư|Medium shot in {@studio}: {S} examines a letter under a lamp
 1|Hộp cơm|Funny medium shot in {@studio}: {A} scolds and brings a lunch box, {S} opens it
 6|Chữ ẩn|Close shot: a sheet of old paper over a lamp glowing with faint marks, {S} points
-8|Vết mốc|Close shot of old yellowed paper with tiny dark spots in tweezers
+8|Vết mốc|Close shot in a workshop: {S} bends over an old yellowed sheet of paper with tiny dark mold spots under a magnifying lamp
 9|Tự trách|Medium shot in {@studio}: {X} thinks, resting her chin
 11|Tranh luận|Medium shot in {@studio}: {C}, {Q} and {A} discuss
 13|Người từng phản kháng|Sepia scene: a lone owl silhouette before a big old theater
@@ -236,12 +236,12 @@
 13|Ai dính màu này?|Medium shot in {@studio}: {C} gives orders to the team
 ## 6-29
 0|Vụ mùa|Wide golden cornfield, {X} and {A} walk toward a mountain village
-2|Bữa tối|Medium shot at a farm table full of dishes: an old rabbit couple with {X} and {A}
-4|Bà bán ngô|Sepia scene: a pretty young rabbit sells steaming corn, crowd admires
+2|Bữa tối|Medium shot in a warm farmhouse kitchen: a round table full of dishes, four characters around it: an old white rabbit farmer in a straw hat, an old grey rabbit in a flowered apron, {X} and {A}
+4|Bà bán ngô|Sepia scene in an old village market: a pretty young white rabbit with long ears in a flower dress sells steaming corn, a fox, a goat and a bear in old jackets admire her
 7|Đèn tắt khi ngô vào nồi|Sepia scene: a rabbit couple with a pot of corn in a dark theater hall
 8|Mười phút!|Medium shot at a farm table: {X} jumps up, excited
 10|Khám túi|Sepia scene: {youngluo} angrily checks bags of animals at a theater door
-13|Đồng hồ trên tay|Sepia close shot of a boar hand wearing a shiny wristwatch
+13|Đồng hồ trên tay|Sepia scene in an old village street: {youngluo} proudly raises his arm and shows a shiny gold wristwatch
 ## 6-30
 0|Bị từ chối|Medium shot in {@office}: {X} angry with a telephone, {A} puffs his cheeks
 4|Vào nhà hát cũ|Wide shot in {@theater}: {xiong} with a key leads {X}, {C} and {M}, dust everywhere
@@ -251,10 +251,10 @@
 13|Tường ký hiệu|Medium shot in a small old guard room: wall covered with simple drawings of stars and triangles
 15|Chiếc lông vũ|Close shot of a feather drawing scratched on an old wall, {C} points
 ## 6-31
-0|Gửi thư khắp trấn|Medium shot in {@police}: {C} at a computer, tired
+0|Gửi thư khắp trấn|Medium shot in {@police}: {C} sits tired behind a computer desk, a cup of tea beside the keyboard
 4|Khám bệnh|Medium shot in {@oldroom}: {M} in a white coat examines an old badger lady in an apron
 8|Vác gạo|Sepia sunny scene: a badger lady in an apron carries a big sack of rice upstairs
-10|Dưới chân bàn|Close shot: a blue notebook under a wooden table leg, {M} notices it
+10|Dưới chân bàn|Medium shot in an old wooden room: {M} crouches down and points at a plain blue notebook stuck under a wooden table leg
 11|Cải tiến cái bàn|Funny medium shot: a badger lady in an apron explains proudly beside a table
 13|Ngượng|Funny medium shot: a badger lady in an apron covers her face with embarrassment
 14|Đưa sổ|Medium shot: {M} hands a blue notebook to {C}, he smiles
@@ -279,7 +279,7 @@
 0|Chợ đồ cũ|Wide sunny shot of {@market}, {X}, {A} and {C} arrive
 4|Bỏ chạy|Funny medium shot in {@market}: a weasel with medicine bottles runs away from {C}
 5|Đôi cốc|Medium shot in {@market}: {A} holds a pair of cups, blushing
-6|Tiệm nhỏ|Medium shot in a small antique shop: a parrot shopkeeper talks to {X}
+6|Tiệm nhỏ|Medium shot in a small antique shop full of vases and clocks: a colorful green parrot shopkeeper with a big curved beak and a vest stands behind the counter, {X} stands in front
 9|Vị khách gậy đen|Medium shot in a small antique shop: {G} politely pays for a big box
 11|Công thức|Close shot: {C} writes in a small notebook, thinking
 12|Cuộc gọi|Medium shot in {@market}: {X} on her smartphone, worried, looking behind
@@ -289,7 +289,7 @@
 7|Cú mèo ít nói|Sepia scene: {younghuiyu} paints backdrops alone in a theater
 10|Bay không tiếng|Night fantasy scene: a grey owl glides silently over a dark theater
 11|Đừng vội kết luận|Medium shot in {@office}: {C} and {Q} speak calmly
-13|Hai lá thư|Close shot of two letters with small grey feather drawings on a desk
+13|Hai lá thư|Close shot of two pale envelopes on a wooden desk, each decorated with one small drawing of a grey feather, warm desk lamp
 17|Đi tìm bà|Medium shot in {@office}: the team stands together, {C} closes his notebook, determined
 ## 6-36
 0|Nhà sưu tầm|Medium shot in {@street}: {G} walks past an old stone bridge toward an antique shop
@@ -302,7 +302,7 @@
 0|Chợ đồ cũ|Medium shot in {@market}: {X} and {A} greet a cheerful bear shopkeeper
 3|Quốc vương A Kiệt|Funny medium shot in {@market}: {A} with a golden crown kneels dramatically
 6|Gậy đen|Close shot in {@market}: a black cane reaches over old newspapers, {X} surprised
-7|Mua hết|Medium shot in {@market}: {G} quickly pays money, a big box beside him
+7|Mua hết|Medium shot in {@market}: {G} hands coins to a badger seller, a big cardboard box beside him
 11|Tờ báo rơi|Medium shot in {@market}: {X} runs after {G} with an old newspaper
 14|Tay run|Close shot: {G} looks at an old newspaper photograph with trembling hands
 ## 6-38
@@ -318,7 +318,7 @@
 2|Áo mưa chật|Funny medium shot at a door: {A} in a tiny raincoat holds a soup pot, belly showing
 5|Ba bát|Medium shot in {@studio}: {S} drinks soup, empty bowls beside her, {A} happy
 9|Hai ông gác cửa|Funny medium shot: two old dogs in guard uniforms quarrel over a chessboard
-12|Làm hòa|Medium shot: two old dogs in guard uniforms shake hands with bowls of soup, {A} smiles
+12|Làm hòa|Medium shot in a night guard room: two old grey-muzzled hound dogs in dark guard uniforms shake paws over two bowls of soup, {A} smiles behind them
 14|Tin chấn động|Close shot in {@studio}: {S} and {A} stare at a smartphone, shocked
 17|Chạy đi|Funny medium shot: {S} runs out with her coat, {A} waves a ladle
 ## 6-40
@@ -332,7 +332,7 @@
 ## 6-41
 0|Hoàng hôn|Wide sunset shot of a train crossing an empty plain
 3|Tránh ánh mắt|Medium shot in {@train}: {X} looks at {G}, who turns his face to the window
-4|Có bác sĩ không?|Medium shot in {@train}: a pregnant rabbit lady in a yellow dress holds her belly, {A} panics
+4|Có bác sĩ không?|Medium shot in {@train}: a pregnant white rabbit with long ears in a yellow dress sits holding her round belly, {A} panics beside her
 6|Gọi Mễ Khả|Close shot in {@train}: {X} holds a smartphone with {M} on a video call
 8|Áo khoác đắt tiền|Medium shot in {@train}: {G} spreads his grey coat for a pregnant rabbit lady
 11|Suy luận A Kiệt|Funny medium shot in {@train}: {A} slaps the table with a big idea, {S} unimpressed
@@ -346,25 +346,25 @@
 14|Người khách hỏi thăm|Medium shot at a table: a beaver hotel keeper eats and talks to {X} and {Q}
 17|Ông tìm người|Close shot: {X} puts down her chopsticks, thoughtful
 ## 6-43
-0|Ngỗng bảo vệ|Medium shot at a grand building entrance: a big goose guard stops {X}, {Q}, {S} and {A}
-4|Bị cười|Medium shot: a peacock gentleman in a suit laughs, {A} with lunch boxes blushes
+0|Ngỗng bảo vệ|Medium shot at a grand building entrance with stone steps: one big white goose guard with an orange beak in a guard uniform spreads his wings, {X} and {A} stop before him
+4|Bị cười|Medium shot in an elegant marble hall: a blue peacock bird with a peacock head, beak and feather crest in a grey suit laughs, {A} holding lunch boxes blushes
 8|Cơ hội|Close shot: {X} winks and points into a hall
 11|Khiêng ghế|Medium shot in {@auction}: {A}, {Q}, {S} and {X} carry chairs happily
 12|Bà Voi|Medium shot in {@auction}: a kind old elephant lady in a purple dress talks to {X}
-14|Cổng chính|Funny medium shot: an old elephant lady leads the team in, a jealous peacock in a suit watches
-18|Ông ấy khóc|Medium shot in {@auction}: {G} stands before a scroll painting of a green river, crying
+14|Cổng chính|Funny medium shot at a grand building door: an old grey elephant with a long trunk and a pearl necklace walks in with {X} and {A}, a blue peacock bird with beak and feather crest in a suit watches jealously
+18|Ông ấy khóc|Medium shot in {@auction}: {G} stands before a scroll painting of a green river, tears on his feathered cheeks, seen from the front
 ## 6-44
-0|Phòng triển lãm|Wide shot in {@auction}: {G} walks away, {S} steps toward the painting
-1|Chuông báo|Medium shot in {@auction}: red light, {S} stops, {ma} runs in
-4|Giá tăng vọt|Medium shot in {@auction}: {ma} explains with excited gestures
+0|Phòng triển lãm|Wide shot in {@auction}: {S} stands in front looking at the scroll painting, {G} walks away in the background
+1|Chuông báo|Medium shot in {@auction}: red warning light, {S} freezes, {ma} hurries in with raised arms
+4|Giá tăng vọt|Medium shot in {@auction}: {ma} explains with wide open arms, excited
 7|Kéo A Kiệt lại|Medium shot in {@auction}: {S} pulls {A} by the sleeve
 9|Huy chương đồng|Sepia scene: {S} holds a bronze medal on a small podium
 11|Nhìn chỗ trống|Close shot: {S} studies the empty part of an old painting from far away
-14|Xin một lần|Medium shot in {@auction}: {S} speaks sincerely, {ma} thinks
+14|Xin một lần|Medium shot in {@auction}: {S} speaks sincerely, {ma} listens with folded arms, thinking
 ## 6-45
 0|Điều kiện|Medium shot in {@auction}: {xia} speaks to {A} and {S}
 2|Đồ nghề|Medium shot in a kitchen: {A} with a knife and a pan, {S} watches strictly
-4|Không phải|Funny medium shot at a table: {xia} shakes her head, many dishes on the table, {A} sweats
+4|Không phải|Funny medium shot at a restaurant table with many dishes: {xia} shakes her head, {A} sweats
 5|Cuốn sách cũ|Close shot: {X} reads an old book, surprised
 8|Bát mì chua|Emotional close shot: {xia} eats noodle soup with tears and a smile
 9|Đôi bạn nghèo|Sepia scene: an old swan and a crane painter share one bowl of noodles in a poor room
@@ -374,14 +374,14 @@
 0|Điệp viên|Funny medium shot: {X} and {Q} in dark sunglasses hide behind a street lamp
 3|Cắt băng|Funny medium shot: {X} cuts a red ribbon before a new shop, confused, animals clap
 4|Bị tạt nước|Funny medium shot: a car splashes water over {X}
-6|Phòng vẽ cũ|Medium shot: {G} stands before a tiny poor old house, picks up a small stone
+6|Phòng vẽ cũ|Medium shot in a poor old village lane: {G} bends before a tiny old clay house with a broken roof, holding a small stone
 8|Ba chuyên gia|Medium shot in {@auction}: three animal experts in suits argue around the painting with lamps
 11|Bằng chứng|Medium shot in {@auction}: {S} points at the painting with confidence
-13|Hoảng hốt|Funny medium shot in {@auction}: {ma} sweats in panic
+13|Hoảng hốt|Funny medium shot in {@auction}: {ma} wipes sweat from his forehead with a handkerchief, wide panicked eyes
 16|Vẫn là hai|Close shot of a painting detail: a tiny boat with two small figures
 ## 6-47
 0|Phóng viên vây kín|Wide shot: many animal reporters before an elegant building
-2|Tìm một mái nhà|Medium shot: {xia} talks with {ma}
+2|Tìm một mái nhà|Medium shot in {@auction}: {xia} and {ma} sit on two chairs at a small round table and talk
 3|Ra hồ|Sunny lake shore: {A} pulls {S} by the hand
 6|Chuyện ngày xưa|Medium shot on a lakeside bench: {S} laughs, {A} blushes
 8|Mái chèo rơi|Medium shot on a lake: a small kitten cries in a drifting boat
@@ -407,13 +407,13 @@
 15|Xin hãy tin|Close shot at a door: {G} says goodbye with tired eyes
 16|Ông ấy quen họa sĩ|Night in a small hotel room: {Q} whispers to {X} and {S}
 ## 6-50
-0|Hai bức tranh giả|Medium shot in {@studio}: two similar river scroll paintings side by side, {S} compares
+0|Hai bức tranh giả|Medium shot in {@studio}: {S} leans over the big table and compares two similar green river scroll paintings lying side by side
 2|Cỗ máy|Medium shot in {@studio}: {fang} brings a precise scientific machine
 3|Cận thị|Funny close shot: {S} with her nose almost touching a painting
 5|Cà rốt hình thuyền|Close shot: {A} puts a lunch box with small carrot boats at a door
 7|Từng ô nhỏ|Night in {@studio}: {S} uses a magnifying glass on a painting
 10|Cùng một người!|Funny medium shot in {@studio}: {S} shouts with joy, {A} falls from his chair awake
-14|Chữ nhỏ|Close shot of a painted flower stem under a magnifying glass, a tiny mark
+14|Chữ nhỏ|Extreme close view through a round magnifying glass lying on an old painting: a painted pink flower stem with a tiny dark ink mark
 ## 6-51
 0|Ánh sáng bên giếng|Night shot: a light near an old stone well behind an old theater
 2|Chụp giếng|Night shot: {G} points a camera into an old stone well
@@ -428,14 +428,14 @@
 2|Kịch bản cũ|Medium shot in {@theater}: {X} and {Q} open a box of old scripts
 3|Lạc trong núi tuyết|Storybook scene: animal soldiers help each other across a snowy mountain
 6|Vây nhà|Medium shot: a noisy crowd of animals before an old house
-7|Tô Đường đứng ra|Medium shot: {S} stands bravely with open arms before a door, facing a crowd
+7|Tô Đường đứng ra|Medium shot in a museum corridor: {S} stands bravely with wide open arms before a closed wooden door, two angry bears and a goat in coats stand before her
 8|Bánh bao cứu nguy|Funny medium shot: {A} gives big buns to a crowd of animals who chew quietly
 11|Trang cuối|Close night shot: {X} finds something in an old script
 14|Cuộc gọi|Close shot: {X} answers her smartphone, serious
 ## 6-53
 0|Thăm ông Cố|Medium shot in {@gulou}: {G} pours tea with trembling hands for {X}, {S} and {C}
 2|Người cha vui vẻ|Sepia scene: a cheerful crane painter sings while drawing little fish
-4|Vẽ bát cổ|Sepia scene: a crane painter draws an ancient bowl at a digging site
+4|Vẽ bát cổ|Sepia scene at an archaeological digging site: {painter} sits on a stool and draws an ancient clay bowl in a sketchbook
 7|Đơn đặt hàng|Sepia scene: a crane painter copies a big green river scroll painting
 11|Bị vu oan|Sepia scene: a sad crane painter walks away from a theater in the rain
 14|Cuốn sổ|Close shot in {@gulou}: {G} hands an old notebook to {X}
@@ -453,9 +453,9 @@
 0|Tấm bìa bí ẩn|Close shot: {X} holds a thick card with small holes, tired eyes
 2|Ánh nắng|Medium shot in {@teahouse}: sunlight through a curtain falls in small spots on a newspaper, {X} amazed
 3|Mã đã giải|Close shot: {X} puts a card with holes over an open notebook, excited
-5|Khách giấu mặt|Sepia scene: a crane painter holds a telephone, worried
+5|Khách giấu mặt|Sepia scene in an old painting studio: {painter} holds an old black telephone to his ear, worried
 7|Giao tranh|Sepia night scene: a crane painter carries a scroll to the back door of a theater
-10|Bị dọa|Sepia dark scene: a crane painter trembles with a telephone, a big shadow on the wall
+10|Bị dọa|Sepia night scene that fills the whole frame, an old painting studio: {painter} stands frightened beside a desk with a black telephone, the window behind is dark
 13|An ủi|Medium shot in {@teahouse}: {L} offers cakes to sad {G}
 14|Chìa khóa|Close shot: {C} takes an old key out of a notebook cover
 ## 6-56
@@ -476,7 +476,7 @@
 11|Nói chuyện|Morning in {@street}: {M} and {C} walk together
 14|Đánh giày|Funny close shot: {C} carefully polishes a black shoe, {M} laughs
 ## 6-58
-0|Tiệc tòa soạn|Festive medium shot in {@office}: {N} sings, others clap
+0|Tiệc tòa soạn|Festive medium shot in {@office} with paper garlands: {N} sings into a microphone, {X}, {A} and {bei} clap
 1|Mười quán ăn|Funny medium shot in {@office}: {A} raises a glass with big dreams
 3|Liêm khiết|Funny medium shot: {C} refuses a card from {A}
 5|Phòng ảnh|Medium shot in a small red-lit darkroom: {Q} hangs wet photographs, sad
@@ -491,23 +491,23 @@
 9|Sấm|Close dark shot: {C} pale and frightened, lightning
 10|Bức thư điện tử|Close dark shot: {X} stares at a glowing smartphone, shocked
 13|Anh chưa nhận lời|Dark medium shot in {@darktheater}: {Q} speaks sadly, {X} silent
-14|Cây đổ|Night storm: a huge fallen tree blocks the door of an old theater
+14|Cây đổ|Night storm in an old town street: a huge fallen tree lies across the wooden door of an old theater, rain and wind
 ## 6-60
 0|Mỗi người một góc|Dark wide shot in {@darktheater}: {X} and {Q} stand far apart
 3|Lưu manh?|Funny dark shot: {A} screams at a tall shadow of a wooden ship
 5|Căn phòng nhỏ|Medium shot in a dusty small room backstage: an old stove and chairs made of tires
 7|Cú mèo nhìn sân khấu|Old photograph look: a group of animals before a new theater, {younghuiyu} looking at the stage
 9|Bóng tay|Sepia scene: {younghuiyu} makes hand shadows on a wall for small animals
-10|Bốn con ốc|Close shot: {S} points at four screws on a wooden wall with a flashlight
-14|Ôm chặt|Funny dark shot: {C} hugs {M} tightly during lightning
+10|Bốn con ốc|Close shot in {@darktheater}: {S} shines a flashlight on a wooden wall panel with four big metal screws
+14|Ôm chặt|Funny dark shot in {@darktheater}: {C} hugs {M} tightly, a flash of lightning through a high window
 ## 6-61
-0|Buông tay|Dark medium shot: {C} embarrassed beside smiling {M}
+0|Buông tay|Dark medium shot in {@darktheater}: {C} looks embarrassed beside smiling {M}
 2|Bắt mạch|Close dark shot: {M} holds the wrist of {C}
-5|Tuổi thơ|Sepia night scene: a small grey wolf cub alone in bed near a harbor, lightning
+5|Tuổi thơ|Sepia night scene that fills the whole frame, a small bedroom: a small grey wolf cub sits in bed under a blanket, lightning over ships outside the window
 8|Trên bậc thang|Dark medium shot in {@darktheater}: {M} and {C} sit on steps, talking
-11|Thuyền trưởng xấu|Funny storybook scene: a pirate captain walrus opens a chest full of notebooks
+11|Thuyền trưởng xấu|Funny storybook scene on the deck of a pirate ship at sea: a walrus pirate captain with long tusks and a black hat opens a treasure chest full of notebooks
 12|Cười mãi|Dark warm shot: {M} laughs, {C} smiles shyly
-15|Nửa cái bánh|Close dark shot: {S} shares a biscuit with {A}
+15|Nửa cái bánh|Close dark shot in {@darktheater}: {S} gives half a biscuit to {A}, warm flashlight glow
 16|Cả sân khấu|Dark wide shot in {@darktheater}: {X} and {Q} sit on opposite sides of a stage
 ## 6-62
 0|Trời sáng|Wide morning shot: animals led by {xiong} move a big fallen tree from a theater door
@@ -571,7 +571,7 @@
 ## 6-69
 0|Hai con đường|Medium shot at dawn on {@mountain}: {C} studies a map with {X}
 2|Dốc đứng|Funny medium shot: {A} crawls up a steep mountain path, {M} cheers ahead
-5|Ông Trần|Medium shot on a tea hillside: {oldchen} serves tea to the travellers
+5|Ông Trần|Medium shot on a green tea hillside: {oldchen} pours tea for {X} and {Q}
 8|Đỡ kịp|Action shot on a mountain path: {C} grabs the arm of slipping {A}, tea flying
 11|Bôi thuốc|Close shot: {M} gently bandages the hand of {C}
 12|Đỉnh núi|Wide shot from a mountain top: plain in front, white clouds behind, small animal figures
@@ -587,7 +587,7 @@
 15|Phá lệ|Medium shot near a waterfall: {C} talks on a phone, looks at {M}
 ## 6-71
 0|Tờ tìm người|Medium shot in {@village}: {X} sticks a sheet with a photograph of an owl on a wall
-2|Ông Trần nhận ra|Medium shot in {@village}: {oldchen} studies a photograph, surprised
+2|Ông Trần nhận ra|Medium shot in {@village}: {oldchen} holds a small old photograph and looks surprised
 3|Trẻ con reo|Medium shot in {@village}: small lambs and kittens cheer and jump
 5|Diễn rối bóng|Night at {@puppet}: shadow warriors with a small flag on the screen
 7|Nguồn gốc rối bóng|Storybook scene: a lonely animal cuts a shadow figure by lamplight
@@ -595,7 +595,7 @@
 13|Gợi ý|Close shot: {X} deep in thought, a big moon behind her
 15|Đốm sáng xa|Wide night shot of dark mountains with one tiny distant light
 ## 6-72
-0|Vào núi|Medium shot in a crowded old bus: {X} and {Q} among baskets of vegetables
+0|Vào núi|Close shot in an old bus: {X} and {Q} sit side by side with baskets of vegetables on their laps, green mountains outside the window
 3|Ù tai|Funny close shot in an old bus: {X} pinches her nose, {Q} teaches her
 5|Trưởng thôn Hùng|Medium shot in {@village}: {xiong} greets {X} and {Q}
 8|Hợp đồng|Close shot: {X} looks at a document on a table, shocked
@@ -604,7 +604,7 @@
 16|Mặt trăng lớn|Night at {@puppet}: a big round paper moon hangs above the screen
 ## 6-73
 0|Bến sông|Dawn at a clear mountain river with a broken bridge, {X} and {Q} wait
-2|Ông Dê chèo đò|Medium shot on a small boat: an old goat boatman with a curly beard, {X} and {Q}
+2|Ông Dê chèo đò|Medium shot on a small wooden boat on a green river: an old brown goat with a furry goat head, curved horns and a curly beard rows with an oar, {X} and {Q} sit in the boat
 4|Bóng bay bay hết|Medium shot on a boat: many colourful balloons fly away, a pig vendor shouts
 7|Cứu Mao Mao|Action shot: an old goat boatman jumps into a river to save {maomao}
 8|Vừa giận vừa thương|Medium shot: wet old goat boatman hugs wet {maomao}
@@ -613,16 +613,16 @@
 ## 6-74
 0|Làng Đá Xanh|Sunny hills: {maomao} leads {X} and {Q} to {@village}
 1|Quán mì|Medium shot in a very clean noodle shop: a ram cook serves noodles to {Q} and {X}
-5|Sân khấu nghiêng|Medium shot in a tilted old wooden house with a small stage
+5|Sân khấu nghiêng|Medium shot inside a tilted old wooden house with slanting beams: a small dusty stage with faded red curtains, sunlight through cracks in the walls
 7|Lau nước mắt|Night scene: {H} sweeps a small stage alone, wiping tears
-10|Vầng trăng tự sáng|Fantasy scene: a dark theater with a softly glowing moon
+10|Vầng trăng tự sáng|Fantasy scene: a softly glowing big yellow moon hangs above the stage of a dark old wooden theater, golden light over rows of empty seats
 13|Thiệp cũ|Close shot: {Q} finds an old yellowed card behind a wooden box
 18|Mặt sau|Close shot: {X} holds an old card with a small grey feather drawing
 ## 6-75
 0|Đường quanh co|Wide shot on {@mountain}: {maomao}, {X} and {Q} walk
 2|Hai vầng trăng|Medium shot in a workshop: an old turtle puppet master holds two round paper moons
 5|Đứng lên|Sepia scene: {younghuiyu} leads puppet actors bravely
-8|Vắng mặt|Sepia scene: a village party with an empty chair
+8|Vắng mặt|Sepia scene in an old village courtyard at evening: goats, rabbits and otters in old jackets eat at a long table, one empty chair in front
 9|Tiếng nhạc|Night on {@mountain}: {X}, {Q} and {maomao} listen to distant music
 11|Kế hoạch|Close shot: {Q} draws a map on the ground with a stick, {maomao} excited
 13|Chó dữ?|Funny night shot: {X}, {Q} and {maomao} freeze before a small wooden door
@@ -630,7 +630,7 @@
 ## 6-76
 0|Đêm rối bóng|Wide night shot at {@puppet}: a big audience of animals, {X} and {Q} in front
 3|Đèn và trống|Medium shot behind {@puppet}: {H} lights a lamp beside a drum and red cloth
-5|Đèn của vua|Shadow puppet screen: a small limping worker before an angry king with a crown
+5|Đèn của vua|Shadow puppet screen with glowing yellow light: flat black shadow puppets, a small limping mouse worker with a lantern before an angry lion king with a crown
 7|Khán giả đứng dậy|Medium shot at {@puppet}: animals stand up shouting
 9|Đi về phía trăng|Shadow puppet screen: a tiny lonely figure walks toward a huge moon
 10|Nước mắt|Close night shot: {X} watches with tears
@@ -647,15 +647,15 @@
 15|Đường còn dài|Evening in {@village}: {X} and {Q} smile, {maomao} between them
 ## 6-78
 0|Học làm rối|Medium shot at sunset in a courtyard: {H} teaches {X} to cut paper figures
-2|Bàn tay khéo|Close shot: owl wings cut a paper fan with scissors
-4|Hàng xóm|Medium shot in a courtyard: {chen} brings a basket of eggs, talks to {X}
+2|Bàn tay khéo|Close shot in an old room: {H} cuts a paper fan with scissors at a table, proud
+4|Hàng xóm|Medium shot in a courtyard: {chen} holds a basket of eggs and talks to {X}
 7|Bé nói thật|Funny medium shot in a courtyard: {maomao} rests his chin and speaks, {H} embarrassed
 9|Mắt ướt|Close shot: {H} with tears in her big amber eyes
 11|Vé cũ|Close shot: {H} closes a wooden box with old theater tickets
 13|Nắm tay|Close shot: {X} gently holds the wing of {H}
 15|Tin dữ|Medium shot in {@village}: {A} jumps from a truck, panicked
 ## 6-79
-0|Hàng rào|Hot sunny shot: fences around an old theater, workers with helmets, {X} and {Q} shocked
+0|Hàng rào|Hot sunny shot in an old street: a fence around an old theater, two bear workers in yellow helmets, {X} and {Q} shocked in front
 4|Chủ nhiệm mới|Medium shot: a young sheep in a shirt and tie holds papers, stressed
 6|Họp ở quán trà|Medium shot in {@teahouse}: {A} gives fruit juice to everyone
 8|Đọc hồ sơ|Medium shot in {@teahouse}: {C} reads documents seriously
@@ -685,22 +685,22 @@
 0|Viết cho rõ|Medium shot in {@office}: {C} writes on a board, {X} and {A} listen
 2|Phóng ảnh|Close shot in {@studio}: {S} studies an enlarged photograph with a magnifying glass
 4|Mũ sư tử vàng|Medium shot in a clothing shop: {A} holds up a cap with a small golden lion
-5|Chủ tiệm|Medium shot in a clothing shop: a confident leopard shopkeeper talks to {C}
+5|Chủ tiệm|Medium shot in a clothing shop with racks of clothes: a confident spotted leopard shopkeeper in a red dress talks to {C} in his police uniform
 8|Chưa đến lúc|Medium shot in {@street}: {C} stops eager {A}
 10|Gọi bạn xa|Evening: {Q} on a smartphone; night bedroom: split mood, desk with a globe
-13|Kỷ niệm đẹp|Close shot: {X} looks at old theater photographs with a tender smile
+13|Kỷ niệm đẹp|Close shot in an old theater hallway: {X} smiles tenderly at framed photographs of an old theater building on the wall
 15|Quán cà phê|Night street: a small coffee shop opposite a tall glass office building
 ## 6-83
 0|Phản đối phá nhà hát|Wide shot: hundreds of animals before an old theater holding plain signs with hearts
 3|Chủ nhiệm Dê|Funny medium shot: a young sheep in a shirt and tie nervously reads a paper
-4|Hàng ba ghế bảy|Emotional medium shot: an old elephant with thick glasses speaks with a hand on his heart
+4|Hàng ba ghế bảy|Emotional medium shot in {@theater}: one old grey elephant with a long trunk and thick glasses stands with a hand on his heart
 6|Năm lụt|Sepia scene: actors in opera costumes open theater doors to wet animals in a flood
 8|Kẻ hét to|Medium shot: a crowd before an old theater becomes angry, pushing a fence
-10|Ngồi xuống|Medium shot: {L} sits calmly on the ground before a crowd
+10|Ngồi xuống|Medium shot in an old street before a theater gate: {L} sits calmly on the ground, a brown bear and a badger in yellow helmets stop beside her
 11|Tất cả cùng ngồi|Wide shot: a big crowd of animals sits on the ground before an old theater
 14|Người lùi lại|Medium shot: {lin} sneaks backward behind a crowd
 ## 6-84
-0|Ra hiệu|Medium shot in a crowd: {Q} signals to {C}
+0|Ra hiệu|Medium shot in an old street full of rabbits, bears and goats in jackets: {Q} raises a hand to signal {C}
 1|Chạy mất|Action shot: {lin} runs away, a letter falls
 3|Tự trách|Medium shot: {C} sad and sweating, {M} gives him water
 6|Hỏi ông Cố|Medium shot in {@gulou}: {X} shows a letter to {G}
@@ -728,7 +728,7 @@
 15|Sao chỉ ăn rau?|Funny medium shot at a hotpot table: {A} with meat in chopsticks, {lin} shrugs
 ## 6-87
 0|Nói sự thật|Medium shot: {lin} speaks in front of a computer camera
-2|Tặng rau|Funny medium shot at a vegetable market: animal sellers give green vegetables to {X}
+2|Tặng rau|Funny medium shot at a vegetable market: a pig seller, a goat seller and a duck seller in aprons hold out green vegetables to {X}
 4|Tham lam|Medium shot in {@office}: {A} angry with a newspaper
 7|Đường sạt|Wide shot: a collapsed mountain road after a storm, {X}, {Q} and {lin} with bags
 8|Đường hầm|Medium shot in a dark old tunnel: {Q} holds a small lamp, {X} and {lin} follow
@@ -744,12 +744,12 @@
 12|Khách đến|Evening in {@village}: {C} and {M} arrive, {C} checks the stage floor
 15|Gõ ba tiếng|Dark medium shot at {@puppet}: {H} stands behind the small animals, eyes shining
 ## 6-89
-0|Cả làng đến xem|Wide evening shot at {@puppet}: audience of animals
+0|Cả làng đến xem|Wide evening shot at {@puppet}: rabbits, goats, ducks and bears in jackets sit on small stools, seen from behind, long animal ears visible
 1|Nồi canh|Medium shot: {A} stirs a big pot, small kittens lick bowls
 2|Chỉnh đèn|Medium shot at {@puppet}: {S} adjusts lamps strictly
-4|Hiệp ước hòa bình|Funny medium shot: a small monkey and a duckling shake hands, {maomao} between
+4|Hiệp ước hòa bình|Funny medium shot in a village yard: a small brown monkey in a red shirt and a yellow duckling shake hands, {maomao} stands between them
 5|Kể chuyện|Dark shot at {@puppet}: {maomao} speaks beside a glowing screen with an owl shadow
-9|Bà khóc|Close shot: {H} cries in the audience
+9|Bà khóc|Close shot at {@puppet}: {H} wipes a tear, two rabbits on stools beside her
 13|Bà thừa nhận|Medium shot at {@puppet}: {H} stands up firmly, {X} and {Q} moved
 15|Ôm bà|Emotional shot: {maomao} runs and hugs {H}
 17|Nhầm mặt trăng|Close shot: {H} smiles mysteriously under a paper moon
@@ -772,9 +772,9 @@
 14|Khó tin|Medium shot in {@teahouse}: {C} explains seriously
 16|Phông biến mất|Medium shot in {@theater}: {A}, {X}, {C} and {H} stare at an empty wall
 ## 6-92
-0|Búp bê cũ|Medium shot in {@theater}: an old cloth doll sits before an oval mirror
+0|Búp bê cũ|Medium shot in {@theater}: an old cloth rabbit doll with button eyes sits on a chair before an oval mirror
 1|Uống thuốc|Medium shot in {@theater}: {M} gives medicine to pale {H}
-2|Kết bạn|Medium shot: {A} chats with an old tortoise doorkeeper
+2|Kết bạn|Medium shot at the door of an old theater: {A} chats with an old green tortoise with a wrinkled tortoise head and a shell, wearing a doorkeeper cap
 5|Đống giấy|Medium shot in an old office: {X}, {Q} and {A} search in piles of paper
 6|Tìm thấy rồi!|Funny close shot: {A} holds up a paper with joy
 8|Sếp La vào|Medium shot in an old office: {R} enters with a polite smile, {X} faces him
@@ -796,9 +796,9 @@
 8|Chính là ông ta|Dramatic medium shot in a town hall: {H} points a wing at {R}
 11|Tôi có trí nhớ|Close shot: {H} looks bravely forward
 12|Tập tài liệu|Medium shot in a town hall: {G} raises a bundle of old papers
-14|Lời thì thầm|Medium shot: an old cat lady with fruit whispers to {H}
+14|Lời thì thầm|Medium shot in {@oldroom}: an old grey cat with a furry cat face and whiskers in a knitted shawl holds a basket of fruit and whispers to {H}
 ## 6-95
-0|Vu khống|Medium shot: {R} speaks before reporters with microphones
+0|Vu khống|Medium shot in {@oldroom}: {R} stands proudly with closed mouth, microphones on stands around him
 3|Vô liêm sỉ!|Funny medium shot: {A} angry with a newspaper
 4|Bên cửa sổ|Medium shot in {@oldroom}: {H} sits sadly by the window
 7|Thu dọn hành lý|Medium shot in {@oldroom}: {H} packs a suitcase, {M} beside her with soup
@@ -814,7 +814,7 @@
 9|Bốn phút|Dark action shot in {@darktheater}: {X} runs with a scroll toward a big moon prop
 10|Nắm tay đếm số|Sepia dark scene: a tortoise couple holds hands in a theater
 13|Bảo vệ danh dự|Medium shot in {@theater}: {C} stands up angrily, {H} touched
-14|Công tắc|Close dark shot: {C} points a flashlight at an old electric diagram on a wall
+14|Công tắc|Close dark shot in {@darktheater}: {C} shines a flashlight on an old electric switch box with cables on the wall
 ## 6-97
 0|Hẻm núi|Wide shot of a narrow green gorge with a small path, {X}, {Q}, {S} and {H} walk
 1|Muỗi tấn công|Funny close shot: {Q} with three bumps on his face, mosquitoes
@@ -822,17 +822,17 @@
 4|Chuyện kể dưới trăng|Night scene: small animals in a tent under a painted moon, a panda teacher tells a story
 9|Mảnh vải|Close shot: {S} examines a small piece of blue cloth with an instrument
 11|Phông của tôi!|Close shot: {H} hugs a piece of blue cloth, tears
-13|Mũ đỏ|Medium shot at a summer camp: a panda teacher tries to remember, {X} writes
+13|Mũ đỏ|Medium shot at a summer camp with tents: a big black and white panda teacher in a green sports jacket scratches his head, thinking, {X} writes in a notebook
 14|Đứt dây đàn|Sunset scene: a small kitten with a guitar, a broken string
 ## 6-98
-0|Gói sủi cảo|Medium shot in {@pot}: {A}, {S}, {L}, {H} and {C} make dumplings
+0|Gói sủi cảo|Medium shot in {@pot}: {A}, {S} and {L} make dumplings together around one round table covered with flour
 3|Đảm đang|Funny medium shot in {@pot}: {S} praises {A}, his ears red
 4|Hiện trường bằng sủi cảo|Close shot in {@pot}: {C} arranges dumplings on the table like a map
 8|Hiến pháp|Medium shot in {@pot}: {D} speaks seriously with a dumpling in hand
 10|Mặt trăng đính kính|Dreamy shot: a big moon decorated with small glittering glass pieces
 11|Phát hiện|Close shot in {@pot}: {Q} stares at his smartphone, excited
 14|Manh mối!|Funny medium shot in {@pot}: {X} jumps, flour flies
-16|Chiếc mũ đỏ|Close shot: a wedding photograph with a red hat in the corner
+16|Chiếc mũ đỏ|Close shot on a wooden table: an old framed wedding photograph of a cat bride and a dog groom, a bright red hat lying beside the frame
 ## 6-99
 0|Không hay rồi!|Medium shot in {@office}: {baby_mouse} runs in, breathless
 2|Dẫn đường|Action shot: {baby_mouse} leads {X} and {A} through narrow old streets
@@ -841,31 +841,31 @@
 8|Lính cứu hỏa|Medium shot in a narrow lane: a big dalmatian fire captain in uniform raises a hand
 10|Chuyển hộp|Medium shot in a narrow lane: animals pass boxes from hand to hand
 11|Chân dung|Close shot of an old portrait of {younghuiyu} looking up with hope
-14|Có người tin bà|Emotional medium shot: {H} cries holding an old portrait
+14|Có người tin bà|Emotional medium shot in an old street: {H} cries holding an old yellowed letter
 15|Khăn tay nhỏ|Close shot: {baby_mouse} gives a small handkerchief to {H}
 ## 6-100
-0|Tiệm ảnh Mũ Đỏ|Medium shot in a photo studio: a hen lady in a red hat eats bread and shakes her head, {Q} and {A}
-2|Từ từ thương lượng|Medium shot in a photo studio: {X} sits and talks calmly with a hen lady in a red hat
-5|Làm thay một ngày|Medium shot in a photo studio: {Q} photographs an animal bride and groom
+0|Tiệm ảnh Mũ Đỏ|Medium shot in a photo studio with a painted garden backdrop and lamps: a plump brown hen with a red comb and a red hat eats bread and shakes her head, {Q} and {A} stand before her
+2|Từ từ thương lượng|Medium shot in a photo studio with a painted garden backdrop and lamps: {X} sits on a chair and talks with a plump brown hen with a beak and a red hat who sits opposite
+5|Làm thay một ngày|Medium shot in a photo studio with a painted garden backdrop and lamps: {Q} takes a photograph of a rabbit bride in a white dress and a rabbit groom in a suit
 8|Nhìn nhau cười|Close shot: a cat bride and a dog groom look at each other smiling
 9|Tách trà|Close shot: {X} gives tea to tired {Q}, {H} smiles behind
-12|Mặt trăng ăn khách|Medium shot: couples queue before a glittering moon backdrop
+12|Mặt trăng ăn khách|Medium shot in a photo studio: cat couples, rabbit couples and bear couples in nice clothes queue before a glittering big moon backdrop
 14|Bác nuôi bò|Medium shot: {mo} carries a rolled blue cloth out of a photo studio
 16|Chuồng bò dột|Funny imaginary scene: a cow shed roof covered with a painted moon cloth in the rain
 ## 6-101
 0|Đêm nhà hát|Wide night shot: a lively night fair with lanterns before an old theater
 3|Bánh mặt trăng|Medium shot at a night fair: {L} sells moon-shaped cakes
-4|Đài cũ|Medium shot at a night fair: {tian} shows an old radio
+4|Đài cũ|Medium shot at a night fair with lanterns: {tian} proudly shows an old radio at his stall
 5|Đầu bếp gợi cảm|Funny medium shot at a night fair: {A} in a red apron poses with a pan, {S} laughs
 8|Ơn cứu mạng|Medium shot at a night fair: an old otter fisherman thanks {H}
 10|Hỏi cảnh sát|Medium shot at a night fair: {C} speaks seriously to a small group
-12|Lên sân khấu|Medium night shot: {H} speaks on a small stage with lanterns
+12|Lên sân khấu|Medium night shot at an outdoor fair in an old street: {H} speaks on a small wooden stage, lanterns hanging above, trees behind
 14|Lá phiếu|Close night shot: a goose gentleman drops money into a box, whispering to {X}
 ## 6-102
 0|Trang trại Đại Hà|Wide shot of a large green ranch by a river, cows
 1|Bác Mạc|Medium shot at a ranch gate: {mo} looks fierce, {A} hides behind {S}
 3|Sữa nóng|Funny medium shot: {mo} offers warm milk, {A} drinks ashamed
-7|Trước vầng trăng|Flashback: {mo} beside his yak daughter in a wedding dress before a glittering moon
+7|Trước vầng trăng|Dreamy scene in a theater: {mo} stands beside a young shaggy black yak with horns in a white wedding dress, a glittering big moon backdrop behind them
 9|Đánh hơi|Funny medium shot at a barn: {A} sniffs along the ground to a haystack
 11|Tấm vải xanh|Close shot: {H} holds a large blue cloth with an embroidered grey feather
 13|Chỉ còn một nửa|Medium shot in a barn: {S} comforts {H}, a torn blue cloth
@@ -883,7 +883,7 @@
 0|Đường ngập|Wide shot: a town road under river water after rain
 2|Tin xấu|Medium shot in {@office}: {C} speaks gravely to {X}
 4|Cấm bớt một chữ|Medium shot in {@office}: {N} angry on a telephone
-7|Mật báo|Medium shot at a theater corner: an old tortoise doorkeeper whispers to {X}, boxes of fireworks behind
+7|Mật báo|Medium shot at a theater corner: an old green tortoise with a wrinkled tortoise head and a shell, wearing a doorkeeper cap, whispers to {X}, stacked wooden boxes behind
 9|Áp lực|Close shot: {H} sad, looking at her wings
 11|Tiền lì xì|Close shot: {baby_mouse} offers a small red box with both hands
 12|Chia việc|Medium shot in {@teahouse}: {M} explains a plan to {S}, {Q} and {A}
@@ -894,12 +894,12 @@
 4|Chất vấn|Medium shot in {@theater}: {C} questions {R}
 9|Tắt đèn|Dark shot in {@darktheater}: scared animals sit still
 11|Câu hỏi trong tối|Dark close shot: glowing amber eyes of {H}
-13|Lỡ lời|Dramatic medium shot in {@theater}: lights on, {R} pale with shock, everyone stares
+13|Lỡ lời|Dramatic medium shot in {@theater}: lights on, {R} stands pale with shock, {C} and {X} stare at him
 16|Diễn tập cứu hỏa|Funny medium shot at a theater door: a dalmatian fire captain raises a hand and winks
 19|Tin nhắn|Close shot: {X} looks at her smartphone with joy
 ## 6-106
 0|Rock bên biển|Wide night shot: a rock concert on a beach by the sea
-1|Lắc lư|Funny medium night shot: {A}, {S} and {Q} dance in a crowd
+1|Lắc lư|Funny medium night shot on a beach before a lit concert stage: {A}, {S} and {Q} dance
 2|Vầng trăng sáng|Wide night shot: {mofei} on a stage before a huge glittering moon
 5|Cứu mặt trăng|Action night shot: {A} hugs a wooden frame with a big moon in strong wind, {S} runs to help
 8|Không chịu trả|Medium shot backstage: {mofei} with crossed arms, {A} angry
@@ -913,8 +913,8 @@
 6|Hàng cuối|Medium shot: {R} sits silently in the last row
 9|Mặt trăng hạ xuống|Wide shot: a huge glittering moon slowly comes down onto a stage, {S} and {H} wait
 12|Kéo bông hoa|Close shot: owl wings pull a small peach blossom on a glittering moon
-14|Xuân Giang Đồ|Wide shot: {S} and {H} open a long glowing green river scroll painting on a stage
-17|Một, hai, ba!|Funny medium shot: {baby_mouse} stands on a chair counting, audience amazed
+14|Xuân Giang Đồ|Wide shot on a theater stage: {S} on the left and {H} on the right hold up a long open scroll painting of a green river between them
+17|Một, hai, ba!|Funny medium shot on a theater stage: {baby_mouse} stands on a chair and raises three fingers, a rabbit, a bear and a goat beside look amazed
 19|Ba người trên thuyền|Close shot of a painting detail: a tiny boat with three small figures on a spring river
 ## 6-108
 0|Cả trấn thức trắng|Wide shot: a big happy crowd before an old theater, {C} organises the line
@@ -922,20 +922,20 @@
 3|Dòng chữ nhỏ|Close shot: {X} studies the back of an old scroll, small yellow notebook in hand
 5|Đoán già đoán non|Medium shot in {@theater}: {A} speaks worriedly
 8|Bà kể|Close shot in {@theater}: {H} folds her wings sadly, {X} holds her
-10|Người bước vào|Dramatic medium shot: {R} enters a theater door alone, everyone surprised
+10|Người bước vào|Dramatic medium shot at the open door of {@theater}: {R} walks in alone, {A} and {X} turn around surprised
 13|Cúi đầu|Emotional medium shot: {R} bows deeply before {H}
 ## 6-109
 0|Khai hết|Medium shot in {@police}: {R} speaks with lowered head, {C} writes
 3|Chuyện riêng|Medium shot in {@office}: {X} writes an article thoughtfully
 5|Xe giữa đường|Medium shot on a road near a bridge: a small stopped car, {C} and {R} hurry to it
-7|Chiếc áo khoác|Medium shot: {R} puts his white jacket over a rabbit lady in a car
+7|Chiếc áo khoác|Medium shot on a roadside at an open car door: {R} covers a brown rabbit with long ears, who sits on the car seat, with his white jacket
 8|Em bé chào đời|Warm medium shot: {M} holds a tiny newborn bunny wrapped in a blanket
 9|Mắt đỏ|Close shot: {R} at the roadside with tears
 11|Người hùng|Funny medium shot: {C} shy before cameras
 14|Tin nhắn|Night: {C} smiles at his smartphone beside a cup of instant noodles
 ## 6-110
 0|Không phá nữa!|Wide sunny shot: animal volunteers repair an old theater with ladders
-2|Sửa mái|Medium shot: {Q} directs workers on a theater roof
+2|Sửa mái|Medium shot on the tiled roof of an old theater in the sun: {Q} points and directs two bear workers in yellow helmets with hammers
 6|Cậu bé Thạch|Medium shot in {@theater}: {shi} paints a wall alone, sad
 8|Cá chiên|Funny medium shot: {A} offers fried fish to {shi}
 9|Ông cháu là người xấu?|Close shot: {shi} asks {H} with sad eyes
@@ -943,8 +943,8 @@
 13|Người cầm chổi|Emotional medium shot: {R} in old clothes paints a blue wall beside {shi}
 ## 6-111
 0|Bộ vest của cha|Snowy shot in {@street}: {G} in an old neat suit walks upright
-3|Người chép tranh|Sepia scene: a crane painter copies a green river painting by lamplight
-5|Đính chính|Medium shot in a town hall: {mayor} speaks, {R} stands with lowered head
+3|Người chép tranh|Sepia scene in an old painting studio at night: {painter} copies a river landscape scroll on a desk by lamplight
+5|Đính chính|Medium shot in a town hall: {mayor} speaks at a wooden podium, {R} stands with lowered head beside
 7|Cất bài phát biểu|Close shot: {G} folds papers into his pocket
 8|Ngụ ngôn|Storybook scene: a small bird paints a sun
 10|Nước như chuyển động|Medium shot in a town hall: {S} speaks with admiration
@@ -952,7 +952,7 @@
 14|Tuyết ngừng|Medium shot in {@street}: {G} touches his old suit, {X} smiles, sunlight on snow
 ## 6-112
 0|Bố mẹ đến|Medium shot in {@teahouse}: a cheerful old calico cat couple with baskets hug {X}
-1|Căng thẳng|Funny medium shot in {@teahouse}: {Q} stiff and nervous before an old calico tomcat farmer
+1|Căng thẳng|Funny medium shot in {@teahouse}: {Q} sits stiff and nervous opposite an old calico tomcat farmer with a furry cat face, whiskers and a straw hat
 4|Con cá nhào lộn|Funny action shot in {@teahouse}: a big fish flies through the air over a table, an old calico tomcat grabs at it
 7|Bản nhạc cũ|Close shot: a broken wooden box with an old yellowed sheet of music inside, {L} surprised
 10|Trận lụt|Medium shot in {@teahouse}: {C} counts on fingers, thinking
@@ -971,7 +971,7 @@
 3|Vụn bánh|Funny medium shot in {@studio}: {A} brings lunch, {S} with crumbs on her face
 6|Cuộc gọi lừa đảo|Funny medium shot in {@studio}: {S} grabs a smartphone and scolds, {A} amazed
 8|Tim đập|Close shot: {A} looks at {S} with sparkling eyes
-12|Màu xanh hiện ra|Close shot: bright blue sky appears on an old painting under a brush
+12|Màu xanh hiện ra|Close shot in {@studio}: {S} holds a paint brush and looks amazed at an old brown scroll painting where a patch of bright blue sky with white clouds appears
 13|Quên ăn|Warm medium shot in {@studio}: {S} and {A} look at the painting together
 16|Ăn cơm anh nấu|Close shot in {@studio}: {S} smiles softly, {A} blushes
 ## 6-115
@@ -986,7 +986,7 @@
 ## 6-116
 0|Trận địa|Medium shot in {@studio}: {S} guards her work table
 3|Khách Giang Thành|Medium shot in {@museum}: six animal experts in suits arrive
-5|Tranh giành|Funny medium shot in a meeting room: animals argue, {mayor} knocks on the table
+5|Tranh giành|Funny medium shot in a meeting room: {mayor} in the middle knocks on the table with a wooden hammer, a bear and a goat in suits argue at both sides
 7|Bình tĩnh|Medium shot in a meeting room: {S} stands before a screen
 10|Cô gái chim én|Close portrait: {yue} in a small boat on a river, painted style
 11|Kinh ngạc|Medium shot in a meeting room: experts with open mouths look at a screen
@@ -995,7 +995,7 @@
 0|Tập kịch|Medium shot in {@newtheater}: {A} in a king costume with a crown poses
 4|Hoa rơi vào canh|Funny close shot: a peach blossom falls into a bowl of soup before {A} with a crown
 5|Chính nghĩa!|Medium shot on a stage: {A} with a crown swings a wooden sword
-6|Ngã xuống|Medium shot on a stage: {A} with a crown lies on the floor, audience claps
+6|Ngã xuống|Medium shot in {@theater}: {A} with a golden crown lies on the stage floor, rabbits and bears in the red seats clap
 8|Không phải diễn!|Dramatic medium shot: {S} kneels beside {A} on a stage, shouting
 10|Làm việc quá sức|Medium shot in {@hospital}: {M} lectures {A} in bed, {S} blushes
 13|Cháo đen|Funny medium shot in {@hospital}: {S} brings a bowl of black porridge to {A}
@@ -1004,7 +1004,7 @@
 0|Phát trực tiếp|Evening: {S} repairs a painting before a camera
 1|Lén đi thuyền|Night shot: {shi} and two small animals row a boat with a lantern
 3|Tin điều động|Medium shot in {@police}: {C} troubled, {M} looks down at her hands
-6|Ra lệnh|Action night shot at a river: {C} gives orders to fishing boats
+6|Ra lệnh|Action night shot at a river: {C} on the bank points forward, two fishing boats with otter fishermen holding lanterns
 8|Nắm tay|Close night shot at a river: {M} holds the hand of frightened {R}
 9|Đảo nhỏ|Wide night shot: a small island with a campfire, {shi} waves from a big rock
 11|Ôm cháu|Emotional night shot: {R} hugs {shi} tightly
@@ -1012,7 +1012,7 @@
 ## 6-119
 0|Đọc diễn văn|Medium shot in a large hall: {C} in a new uniform speaks on a stage
 3|Tuyết lớn|Wide night shot: a railway station in heavy snow, crowd of animals
-4|Nhường ghế|Medium shot in a station hall: {C} helps an old hen lady to a seat
+4|Nhường ghế|Medium shot in a station hall with benches: {C} helps an old white hen with a red comb, a beak and a shawl to a seat
 5|Gặp lại|Medium shot in a station hall: {M} in a winter coat smiles behind surprised {C}
 6|Ngồi dưới sàn|Medium night shot in a station hall: {C} and {M} sit on the floor talking
 10|Tỏ tình|Close shot in a station hall: {C} with red ears speaks shyly, {M} moved
@@ -1032,7 +1032,7 @@
 2|Phụ tá Thạch|Medium shot in {@museum}: {S} hangs pictures, {shi} helps with a hammer
 4|Tranh ghế|Funny medium shot: two kittens pull one chair, {M} holds a syringe, {D} waits
 6|Thuyền đồng|Medium shot in a garden: a bronze boat statue under peach trees, {R} beside
-8|Phát biểu|Medium shot in {@museum}: {G} speaks before visitors
+8|Phát biểu|Medium shot in {@museum}: {G} speaks at a small podium before the painting, a rabbit, a bear and a goat listen
 9|Hai trang dính|Close shot: an old notebook with two pages being separated
 12|Ba người cùng vẽ|Sepia scene: a goat, an otter and a swallow paint one long scroll together
 13|Cha ơi|Emotional close shot: {G} looks at a photograph of a crane painter with tears
@@ -1061,9 +1061,9 @@
 8|Buôn lậu sô-cô-la|Funny medium shot: {C} points at the full pockets of {A}
 10|Bố vợ ra tay|Funny medium shot: an old calico tomcat rolls up his sleeves
 11|Đâm vào tường|Funny action shot in a theater corridor: {Q} in a suit crashes into an old wall
-12|Chiếc hộp|Close shot: a brown box inside a hole in an old wall, {L} recognises it
+12|Chiếc hộp|Medium shot in an old corridor: {L} looks at a small brown wooden box standing inside a hole in an old brick wall
 15|Ba người bạn|Old photograph look: a goat with a two-string fiddle, an otter rowing a boat and {yue} with a paintbrush
-18|Sư phụ của tôi|Emotional close shot: {H} holds an old photograph, {X} in a white wedding dress beside her
+18|Sư phụ của tôi|Emotional close shot in an old street: {H} holds an old photograph of a blue-black swallow bird, {X} in a white wedding dress beside her
 ## 6-125
 0|Lễ cưới|Wide shot in {@newtheater}: {X} in a white wedding dress and {Q} in a suit on a stage under a huge moon
 1|Chủ hôn|Medium shot on a stage: {N} speaks into a microphone
