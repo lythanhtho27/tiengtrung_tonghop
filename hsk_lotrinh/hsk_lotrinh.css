@@ -730,6 +730,8 @@ a.btn { text-decoration: none; }
 .st-title small { color: var(--ui-muted); font-weight: 500; font-size: 14px; }
 .st-bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; margin: 8px 0 14px; }
 .st-bar .btn.sm { padding: 6px 12px; font-size: 13px; }
+/* Học trong truyện: thanh nút luôn dính dưới đầu trang (--st-top do taleScroll đo), khỏi cuộn lên để nghe câu hiện tại */
+.tale .st-bar { position: sticky; top: var(--st-top, 62px); z-index: 1; background: var(--bg); padding: 6px 0; margin: 2px 0 8px; }
 .st-body { background: var(--ui-surface); border: 1px solid var(--ui-border); border-radius: 14px; padding: 16px 18px; }
 .st-p { margin: 0 0 14px; line-height: 2; }
 .st-p:last-child { margin-bottom: 0; }

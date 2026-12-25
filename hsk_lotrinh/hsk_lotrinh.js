@@ -1456,11 +1456,13 @@
         };
     }
     function taleScroll() {
-        const box = $("session"), d = $("tale-dock"), now = body().querySelector(".st-s.now");
+        const box = $("session"), d = $("tale-dock"), now = body().querySelector(".st-s.now"), bar = body().querySelector(".st-bar");
+        const top = box.querySelector(".session-top").offsetHeight;
+        box.style.setProperty("--st-top", top + "px");
         if (!d) { box.scrollTop = 0; return; }
         d.scrollIntoView({ block: "end" });
         // khung dưới quá cao thì ưu tiên thấy câu đang đọc
-        if (now) { const off = now.getBoundingClientRect().top - box.getBoundingClientRect().top - 70; if (off < 0) box.scrollTop += off; }
+        if (now) { const off = now.getBoundingClientRect().top - box.getBoundingClientRect().top - top - (bar ? bar.offsetHeight : 0) - 6; if (off < 0) box.scrollTop += off; }
     }
     function taleNote() {
         const n = $("ac-note"), w = session.last;
