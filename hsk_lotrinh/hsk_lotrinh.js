@@ -317,6 +317,11 @@
             clipAudio.src = `../hsk_truyen/data/${u.key}.mp3`;
         });
     }
+    // Tranh minh họa của truyện (vẽ sẵn cho trang hsk_truyen) đứng trước câu thứ i. Không ghi nhãn tranh vì nhãn hay lộ nghĩa từ đang đoán
+    function storyArtHTML(u, i) {
+        const d = (window.HSK_TRUYEN || {})[u.key], pn = d && d.pn.find(x => x[1] === i);
+        return pn ? `<span class="st-art"><img src="../hsk_truyen/art/${esc(pn[0])}.webp" alt="" decoding="async" onerror="this.parentNode.remove()"></span>` : "";
+    }
     function stopClip() { clipTok++; clearInterval(clipTimer); clipAudio.pause(); }
     function playClip(text, rate) {
         const c = clips && clips.at.get(text.replace(/\n/g, "")); if (!c) return false;
@@ -1242,6 +1247,7 @@
         s.storyVi = !!s.storyVi; s.storyPy = !!s.storyPy;
         const n = st.p.reduce((a, p) => a + p.reduce((b, x) => b + (x[0].match(/[一-鿿]/g) || []).length, 0), 0);
         const draw = () => {
+            let si = 0;
             setProgress(pre ? 0 : 1, pre ? "Đọc trước" : "Đọc lại");
             body().innerHTML = `<div class="step-tag">${pre ? "📖 Đọc trước, học sau" : "📖 Đọc lại truyện"}</div>
                 <div class="story ${s.storyPy ? "py-on" : ""} ${s.storyVi ? "vi-on" : ""}">
@@ -1255,7 +1261,7 @@
                         <button type="button" class="btn sm" data-st="say">🔊 Nghe cả bài</button>
                         <span class="muted">${n} chữ</span>
                     </div>
-                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map(x => `<span class="st-s">
+                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map(x => `${st.corpus ? "" : storyArtHTML(u, si++)}<span class="st-s">
                         <span class="st-zh" data-lk-text="${esc(x[0])}" data-vi="${esc(x[1] || "")}">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}</div>
                     <div class="btn-row center">
                         ${pre ? `<button class="btn" data-st="skip">Bỏ qua</button>` : ""}
@@ -1400,7 +1406,7 @@
             const x = T.sents[i], now = i === s.si, k = T.scenes.findIndex(c => c.from === i);
             if (k >= 0) { html += `${p >= 0 ? "</p>" : ""}<div class="tale-scene">${k === T.scenes.length - 1 ? "Đoạn kết" : "Cảnh " + (k + 1)}</div>`; p = -1; }
             if (x.p !== p) { html += `${p >= 0 ? "</p>" : ""}<p class="st-p">`; p = x.p; }
-            html += `<span class="st-s${now ? " now" : ""}"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${now && ask ? "" : esc(x.vi)}">${taleZhHTML(x, now ? plain : null, now ? ask : null)}</span>${x.py ? `<span class="st-py">${esc(x.py)}</span>` : ""}${now && ask ? "" : `<span class="st-vi">${esc(x.vi)}</span>`}</span>`;
+            html += storyArtHTML(s.unit, i) + `<span class="st-s${now ? " now" : ""}"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${now && ask ? "" : esc(x.vi)}">${taleZhHTML(x, now ? plain : null, now ? ask : null)}</span>${x.py ? `<span class="st-py">${esc(x.py)}</span>` : ""}${now && ask ? "" : `<span class="st-vi">${esc(x.vi)}</span>`}</span>`;
         }
         return html + "</p>";
     }
@@ -1591,9 +1597,9 @@
         s.guess = null; s.shownAt = Date.now();
         setProgress(0.85, "Đọc lại");
         let html = "", p = -1;
-        T.sents.forEach(x => {
+        T.sents.forEach((x, i) => {
             if (x.p !== p) { html += `${p >= 0 ? "</p>" : ""}<p class="st-p">`; p = x.p; }
-            html += `<span class="st-s"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${esc(x.vi)}">${x.toks.map(t => t.w ? `<mark class="sw" role="button" tabindex="0" data-miss="${esc(t.w.id)}">${esc(t.t)}</mark>` : /[㐀-鿿]/.test(t.t) ? `<span class="lk-c" data-i="${t.i}">${esc(t.t)}</span>` : esc(t.t)).join("")}</span><span class="st-vi">${esc(x.vi)}</span></span>`;
+            html += storyArtHTML(s.unit, i) + `<span class="st-s"><span class="st-zh" data-lk-text="${esc(x.zh)}" data-vi="${esc(x.vi)}">${x.toks.map(t => t.w ? `<mark class="sw" role="button" tabindex="0" data-miss="${esc(t.w.id)}">${esc(t.t)}</mark>` : /[㐀-鿿]/.test(t.t) ? `<span class="lk-c" data-i="${t.i}">${esc(t.t)}</span>` : esc(t.t)).join("")}</span><span class="st-vi">${esc(x.vi)}</span></span>`;
         });
         body().innerHTML = `<div class="step-tag">📖 Đọc trọn truyện</div><div class="story tale">
             <h3 class="st-title"><span class="hz">${esc(s.story.t)}</span><small>${esc(s.story.tv)}</small></h3>

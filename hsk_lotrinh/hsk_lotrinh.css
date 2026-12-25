@@ -747,6 +747,8 @@ mark.sw .lk-c.lk-hl { background: color-mix(in srgb, var(--ui-primary) 35%, tran
 .story .small { font-size: 13px; }
 
 /* ---------- Học trong truyện ---------- */
+.st-art { display: block; margin: 6px 0 10px; }
+.st-art img { display: block; margin: 0 auto; width: min(100%, 62vh); aspect-ratio: 960 / 544; object-fit: cover; border-radius: 12px; background: var(--ui-surface-2); }
 .tale-scene { text-align: center; color: var(--muted); font-size: 13px; font-weight: 600; margin: 6px 0 10px; }
 .tale .st-s.now .st-zh { background: var(--primary-soft); border-radius: 6px; padding: 3px 0; }
 .tale mark.wait { background: transparent; color: inherit; border-bottom: 2px dotted var(--muted); }
