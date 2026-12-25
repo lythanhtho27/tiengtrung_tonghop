@@ -300,9 +300,47 @@
         zhVoice = vs.find(v => /zh[-_]CN/i.test(v.lang)) || vs.find(v => /^zh/i.test(v.lang)) || null;
     }
     if ("speechSynthesis" in window) { pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+    // Giọng AI của truyện (trang hsk_truyen): câu truyện nào đã có thì phát đúng đoạn đó trong mp3 thay cho giọng máy
+    let clips = null;       // { key, at: Map câu -> [từ giây, đến giây] } của bài đang học
+    let clipTimer = 0, clipTok = 0;
+    const clipAudio = new Audio();
+    clipAudio.preload = "auto";
+    function loadClips(u) {
+        if (clips && clips.key === u.key) return Promise.resolve();
+        clips = null;
+        if (!(window.HSK_TRUYEN_INDEX || {})[u.key]) return Promise.resolve();
+        return loadScript(`../hsk_truyen/data/${u.key}.js`, () => !!(window.HSK_TRUYEN || {})[u.key]).then(() => {
+            const d = (window.HSK_TRUYEN || {})[u.key]; if (!d) return;
+            const at = new Map(d.s.map(x => [x.zh, [Math.max(0, x.a - 0.05), x.b + 0.1]]));
+            at.set(d.s.map(x => x.zh).join(""), [0, d.dur]);       // nghe cả bài
+            clips = { key: u.key, at };
+            clipAudio.src = `../hsk_truyen/data/${u.key}.mp3`;
+        });
+    }
+    function stopClip() { clipTok++; clearInterval(clipTimer); clipAudio.pause(); }
+    function playClip(text, rate) {
+        const c = clips && clips.at.get(text.replace(/\n/g, "")); if (!c) return false;
+        const tok = clipTok;
+        // mp3 không tải được (mất mạng…): đọc bằng giọng máy
+        const fail = () => { if (tok === clipTok) { stopClip(); clips = null; speak(text, rate); } };
+        if (clipAudio.error) { fail(); return true; }
+        clipAudio.onerror = fail;
+        clipAudio.currentTime = c[0];
+        clipAudio.playbackRate = (readKey("hsk_truyen_v1").settings || {}).spd || 0.9;     // tốc độ chọn ở trang Truyện tranh có tiếng
+        const p = clipAudio.play(); if (p) p.catch(fail);
+        clipTimer = setInterval(() => { if (clipAudio.ended || clipAudio.currentTime >= c[1]) stopClip(); }, 40);
+        return true;
+    }
+    // Trang và các khung dùng chung (tts.js, bảng Họ chữ…) đều dừng đọc bằng speechSynthesis.cancel() → dừng luôn giọng AI
+    if ("speechSynthesis" in window) {
+        const cancel = speechSynthesis.cancel;
+        speechSynthesis.cancel = function () { stopClip(); return cancel.call(speechSynthesis); };
+    }
+    function hush() { stopClip(); if ("speechSynthesis" in window) speechSynthesis.cancel(); }
     function speak(text, rate) {
-        if (!("speechSynthesis" in window) || !text) return;
-        speechSynthesis.cancel();
+        if (!text) return;
+        hush();
+        if (playClip(text, rate) || !("speechSynthesis" in window)) return;
         const u = new SpeechSynthesisUtterance(text);
         u.lang = "zh-CN";
         if (zhVoice) u.voice = zhVoice;
@@ -657,7 +695,7 @@
             }
         }
         document.body.classList.remove("fb-open");
-        if ("speechSynthesis" in window) speechSynthesis.cancel();
+        hush();
         if (session && session.timer) clearTimeout(session.timer);
         session = null;
         $("session").hidden = true;
@@ -996,7 +1034,7 @@
             if (a === "right") { acceptRecall(b); return; }
             if (!r.open) return;
             if (a === "mute") {
-                if ("speechSynthesis" in window) speechSynthesis.cancel();
+                hush();
                 setListen(false); S.settings.speak = false; save();
                 r.queue.forEach(x => { x.ask = "vi"; });
                 renderRecall(); toast("Đã tắt câu nghe và tự phát âm (bật lại ở màn lọc từ hoặc Cài đặt)");
@@ -1133,7 +1171,7 @@
     }
     const storyOf = u => (window.HSK_STORIES || {})[u.key] || null;
     function loadStory(u) {
-        return loadScript("hsk_story_data.js", () => !!window.HSK_STORIES).then(() => storyOf(u)
+        return Promise.all([loadScript("hsk_story_data.js", () => !!window.HSK_STORIES), loadClips(u)]).then(() => storyOf(u)
             || loadScript("../doc_them/doc_sents.js", () => !!window.DOC_SENTS).then(() => corpusStory(u)));
     }
     // Không có truyện viết riêng: chọn tối đa 6 câu ngắn trong kho Đọc thêm phủ được nhiều từ của bài nhất.
@@ -1238,7 +1276,7 @@
                 if (a === "skip" || a === "next") {
                     const off = $("st-off");
                     if (off && off.checked) { S.settings.preRead = false; save(); toast("Đã tắt Đọc trước (bật lại trong Cài đặt)"); }
-                    if (window.speechSynthesis) speechSynthesis.cancel();
+                    hush();
                     if (window.HocLookup) HocLookup.close();
                     onNext(); return;
                 }
@@ -1426,7 +1464,7 @@
         const s = session, w = s.guess; if (!w) return;
         const ok = i >= 0 && s.opts[i] === w;
         s.guess = null; s.last = w; s.shownAt = Date.now(); s.dirty = true;
-        if ("speechSynthesis" in window) speechSynthesis.cancel();
+        hush();
         $("tale-dock").innerHTML = `
             <div class="ac-verdict ${ok ? "ok" : "bad"}">${ok ? "✓ Đoán đúng!" : i < 0 ? "Nghĩa đây, đọc lại câu xem khớp không nhé" : `✗ Bạn đoán: ${esc(s.opts[i].vi)}`}</div>
             <div class="tale-card"><div><span class="hz" data-say="${esc(w.clean)}">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> <button class="say-btn sm" type="button" data-say="${esc(w.clean)}" title="Nghe">🔊</button>${w.hv ? ` <small>${esc(w.hv)}</small>` : ""}</div>
@@ -1581,7 +1619,7 @@
             if (a === "vi") { const on = box.classList.toggle("vi-on"); b.textContent = `${on ? "Ẩn" : "Hiện"} bản dịch`; }
             if (a === "say") speak(s.story.p.map(q => q.map(y => y[0]).join("")).join("\n"));
             if (a === "go") {
-                if ("speechSynthesis" in window) speechSynthesis.cancel();
+                hush();
                 if (window.HocLookup) HocLookup.close();
                 miss.forEach(id => { if (!s.failed.has(id)) { softFail(id); s.failed.add(id); } });
                 taleRecall();
