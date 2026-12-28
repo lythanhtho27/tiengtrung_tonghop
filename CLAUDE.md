@@ -179,7 +179,7 @@ tools/                Script sinh dữ liệu + dữ liệu nguồn
 
 ## PWA (`sw.js`, `shared/pwa.js`)
 
-- `pwa.js` nạp `defer` sau `sync.js` ở mọi trang tiếng Trung (trừ `sach_boya`): gắn manifest, đăng ký `sw.js`, vẽ khối "Ứng dụng & học offline" ở trang chủ (`#pwa-box`: cài app, tải sẵn bài đọc / ảnh / audio từng quyển; `PACKS`, danh sách file đọc từ dữ liệu của trang). **Chỉ chạy qua https**; `file://` và `localhost` không lưu gì nên sửa mã luôn thấy ngay (thử ở localhost: `localStorage.hoc_pwa_dev = "1"`).
+- `pwa.js` nạp `defer` sau `sync.js` ở mọi trang tiếng Trung (trừ `sach_boya`): gắn manifest, đăng ký `sw.js`, vẽ khối "Ứng dụng & học offline" ở trang chủ (`#pwa-box`: cài app, tải sẵn bài đọc / ảnh / tranh Boya + Đọc thêm / truyện tranh có tiếng từng cấp HSK / audio từng quyển; `PACKS`, danh sách file đọc từ dữ liệu của trang; mở danh sách thì `count()` soát gói đã tải, thiếu file hoặc mp3 truyện khác số byte trong `truyen_index.js` thì hiện "Tải phần mới"). **Chỉ chạy qua https**; `file://` và `localhost` không lưu gì nên sửa mã luôn thấy ngay (thử ở localhost: `localStorage.hoc_pwa_dev = "1"`).
 - **Không có danh sách file phải bảo trì:** `sw.js` đọc các trang trong `PAGES` để biết js/css cần lưu; file nạp lười hay dùng thì nằm ở `EXTRA`. Thêm trang mới thì thêm vào `PAGES`.
 - **Cập nhật:** mỗi lần push, `version.txt` đổi → `sw.js` tải lại mọi html/js/css đã lưu sang bộ nhớ mới, đủ hết mới chuyển và báo "Đã tải bản mới". Vì vậy sau khi push, lần mở đầu tiên có thể vẫn là bản cũ trong chốc lát.
 - Bộ nhớ (Cache Storage, tiền tố `htt-`): `core-<phiên bản>`, `img` (lưu khi xem), `audio` (chỉ khi bấm tải; `fromAudio` tự cắt đoạn cho yêu cầu Range), `font` (Google Fonts, jsDelivr). Supabase không đi qua bộ nhớ này.

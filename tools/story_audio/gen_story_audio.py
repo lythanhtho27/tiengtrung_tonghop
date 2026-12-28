@@ -387,9 +387,10 @@ def build(keys):
     for f in glob.glob(os.path.join(OUT, "*.js")):
         s = open(f, encoding="utf-8").read()
         d = json.loads(s[s.index("] = ") + 4:s.rindex(";")])
-        idx[os.path.basename(f)[:-3]] = [d["t"], d["tv"], d["dur"], d["pn"][0][0] if d["pn"] else ""]
+        idx[os.path.basename(f)[:-3]] = [d["t"], d["tv"], d["dur"], d["pn"][0][0] if d["pn"] else "",
+                                          len({p[0] for p in d["pn"]}), os.path.getsize(f[:-2] + "mp3")]
     with open(os.path.join(ROOT, "hsk_truyen", "truyen_index.js"), "w", encoding="utf-8") as f:
-        f.write("/* SINH TỰ ĐỘNG bởi tools/story_audio/gen_story_audio.py: {bài: [tên, tên Việt, giây, tranh bìa]} */\nwindow.HSK_TRUYEN_INDEX = %s;\n"
+        f.write("/* SINH TỰ ĐỘNG bởi tools/story_audio/gen_story_audio.py: {bài: [tên, tên Việt, giây, tranh bìa, số tranh (_p1.._pN), số byte mp3]} — hai số cuối để shared/pwa.js tải offline */\nwindow.HSK_TRUYEN_INDEX = %s;\n"
                 % json.dumps(dict(sorted(idx.items(), key=lambda x: [int(v) for v in x[0].split("-")])), ensure_ascii=False, separators=(",", ":")))
 
 
