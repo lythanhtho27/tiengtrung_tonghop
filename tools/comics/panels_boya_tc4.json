@@ -230,10 +230,7 @@
    },
    {
     "n": 3,
-    "paras": [
-     5,
-     6
-    ],
+    "paras": [5],
     "tag": "Khói bếp và tiếng gà",
     "prompt": "A northeast Chinese farmer walking home from black-soil fields at dusk, smoke rising from the chimney of his house, chickens and a dog in the yard"
    }
@@ -432,21 +429,13 @@
    },
    {
     "n": 2,
-    "paras": [
-     2,
-     3,
-     4,
-     5
-    ],
+    "paras": [2, 3],
     "tag": "Lần cai thuốc thứ nhất",
     "prompt": "{d6_he} sleeping in bed while {d6_lao} tiptoes away hiding a pack of cigarettes behind his back"
    },
    {
     "n": 3,
-    "paras": [
-     6,
-     7
-    ],
+    "paras": [4, 5],
     "tag": "Chuyển sang tẩu",
     "prompt": "{d6_he} happily puffing on a new wooden pipe with a pouch of tobacco, {d6_lao} shaking his head and laughing"
    }
@@ -464,28 +453,19 @@
    },
    {
     "n": 2,
-    "paras": [
-     3,
-     4
-    ],
+    "paras": [3],
     "tag": "\"Mua nhà hết bao nhiêu?\"",
     "prompt": "{d7_mom} sitting on a stool beside the bed asking a serious question, {d7_me} and his wife listening in surprise"
    },
    {
     "n": 3,
-    "paras": [
-     5,
-     6
-    ],
+    "paras": [4, 5],
     "tag": "Lời răn của mẹ",
     "prompt": "{d7_mom} speaking earnestly to her son and daughter-in-law in a modest bedroom, rainy window behind"
    },
    {
     "n": 4,
-    "paras": [
-     7,
-     8
-    ],
+    "paras": [6, 7],
     "tag": "Bóng lưng trong mưa",
     "prompt": "{d7_mom} walking away along a country road in the rain, her son watching from the doorway, moved"
    }
@@ -502,10 +482,7 @@
    },
    {
     "n": 2,
-    "paras": [
-     2,
-     3
-    ],
+    "paras": [2],
     "tag": "Anh khách trọ dạy đàn",
     "prompt": "A thin young man with big eyes sitting sadly on a bed beside a suitcase after his girlfriend has left"
    }
@@ -582,30 +559,19 @@
    },
    {
     "n": 3,
-    "paras": [
-     5,
-     6,
-     7,
-     8
-    ],
+    "paras": [5, 6, 7],
     "tag": "Mê cung ngõ nhỏ",
     "prompt": "A dim covered alley in an old Chinese water town, vines on mottled walls, pomegranate flowers above"
    },
    {
     "n": 4,
-    "paras": [
-     9,
-     10
-    ],
+    "paras": [8],
     "tag": "Khoảng sân bí mật",
     "prompt": "An old wooden door opening onto a quiet little courtyard where elderly people chat and smile under the eaves"
    },
    {
     "n": 5,
-    "paras": [
-     11,
-     12
-    ],
+    "paras": [9, 10],
     "tag": "Uống trà phân xử",
     "prompt": "Local people in an old riverside teahouse in Xitang drinking tea and talking, wooden tables and benches"
    }
@@ -652,42 +618,25 @@
   "tc4_bai9_r1": [
    {
     "n": 1,
-    "paras": [
-     0,
-     1,
-     2,
-     3
-    ],
+    "paras": [0, 1, 2],
     "tag": "Lần đầu gặp mùa đông Bắc Kinh",
     "prompt": "{d9_girl} shivering at a Beijing street market full of winter coats, choosing gloves and hats"
    },
    {
     "n": 2,
-    "paras": [
-     4,
-     5
-    ],
+    "paras": [3, 4],
     "tag": "Quấn như cái bánh ú",
     "prompt": "{d9_girl} wrapped in many layers meeting a laughing Malaysian friend in a thin jacket outside a university dormitory"
    },
    {
     "n": 3,
-    "paras": [
-     6,
-     7,
-     8,
-     9
-    ],
+    "paras": [5, 6, 7, 8],
     "tag": "Văn hóa chống lạnh",
     "prompt": "Elderly Beijing residents in thick padded coats chatting in a hutong in late autumn"
    },
    {
     "n": 4,
-    "paras": [
-     10,
-     11,
-     12
-    ],
+    "paras": [9, 10, 11],
     "tag": "Mơ tuyết phủ Cố Cung",
     "prompt": "The Forbidden City covered in white snow, {d9_girl} standing in awe as the first snowflakes fall"
    }

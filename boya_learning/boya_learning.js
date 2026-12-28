@@ -981,6 +981,9 @@
 
         const shadowBtn = `<button class="btn-shadow" type="button" title="Nghe-nhại: máy đọc đoạn này, bạn đọc lại theo (3 lượt)">🗣 Nhại</button>`;
 
+        // Đoạn không đánh số lấy bản dịch theo thứ tự, bỏ qua bản dịch 【N】 đã thuộc về đoạn đánh số
+        const numbered = new Set((html.replace(/<rt>[\s\S]*?<\/rt>/g, '').match(/【\d+】/g) || []).map(x => parseInt(x.slice(1), 10)));
+        const seqTrans = translations.filter(t => { const m = t.match(/^\s*【(\d+)】/); return !m || !numbered.has(parseInt(m[1], 10)); });
         let seqTransIdx = 0;
         const cardsHtml = rawBlocks.map((bHtml, bIdx) => {
             const cleanText = bHtml.replace(/<rt>[\s\S]*?<\/rt>/g, '').replace(/<[^>]+>/g, '').trim();
@@ -1002,8 +1005,8 @@
             }
 
             if (!matchedTrans && !isTitle && !isAttr) {
-                if (seqTransIdx < translations.length) {
-                    matchedTrans = translations[seqTransIdx];
+                if (seqTransIdx < seqTrans.length) {
+                    matchedTrans = seqTrans[seqTransIdx];
                     seqTransIdx++;
                     paraLabel = `Đoạn ${seqTransIdx}`;
                 }

@@ -9397,7 +9397,7 @@
           "collocations_pinyin": "[pèi] cōngmíng cáizhì",
           "examples": [
             {
-              "hz": "谁 đều 说他是一个聪明伶俐的男孩。",
+              "hz": "谁都说他是一个聪明伶俐的男孩。",
               "py": "shéi dōu shuō tā shì yígè cōngmíng línglì de nánhái。",
               "vn": "Ai cũng nói rằng cậu ấy là một đứa trẻ thông minh, lanh lợi."
             },
@@ -10178,7 +10178,7 @@
                 },
                 {
                   "q_num": 3,
-                  "sentence": "谁 đều 说他是一个______伶俐的男孩。",
+                  "sentence": "谁都说他是一个______伶俐的男孩。",
                   "hint_vn": "Ai cũng nói rằng cậu ấy là một đứa trẻ thông minh, lanh lợi.",
                   "hint_py": "shéi dōu shuō tā shì yígè cōngmíng línglì de nánhái。",
                   "answer": "D",
@@ -12557,7 +12557,7 @@
           "collocations_pinyin": "[jìn] yíshì",
           "examples": [
             {
-              "hz": "这个周末我们会一起去参加女儿 chấn động 大学毕业典礼， chúng tôi 都觉得很兴奋。",
+              "hz": "这个周末我们会一起去参加女儿的大学毕业典礼，我们都觉得很兴奋。",
               "py": "zhège zhōumò wǒmen huì yīqǐ qù cānjiā nǚ'ér de dàxué bìyè diǎnlǐ, wǒmen dōu juéde hěn xīngfèn.",
               "vn": "Cuối tuần này, chúng tôi sẽ cùng tham dự lễ tốt nghiệp đại học của con gái, chúng tôi đều cảm thấy rất hứng khởi."
             },
@@ -13278,7 +13278,7 @@
               "vn": "Ông ấy quay về chỗ ngồi của mình, châm lên một điếu thuốc và hút."
             },
             {
-              "hz": "我们为他点燃了生日 chấn động 蜡烛。",
+              "hz": "我们为他点燃了生日蜡烛。",
               "py": "wǒmen wèi tā diǎnrán le shēngrì làzhú.",
               "vn": "Chúng tôi châm nến mừng sinh nhật cậu ấy."
             },
@@ -13374,7 +13374,7 @@
               "vn": "Bạn có biết làm thế nào để chuyển ảnh căn cước đã chụp thành bản điện tử (file ảnh) không?"
             },
             {
-              "hz": "你有没有这本英汉字典 de 电子版？",
+              "hz": "你有没有这本英汉字典的电子版？",
               "py": "nǐ yǒu méiyǒu zhè běn Yīng-Hàn zìdiǎn de diànzǐbǎn?",
               "vn": "Bạn có bản điện tử của quyển Từ điển Anh-Trung này không?"
             },
@@ -13401,12 +13401,12 @@
           "collocations_pinyin": "[pèi] diàodòng gōngzuò, diàodòng yīqiè lìliàng",
           "examples": [
             {
-              "hz": "调动工作是一件重要 chấn động 事情，你应该好好考虑考虑吧。",
+              "hz": "调动工作是一件重要的事情，你应该好好考虑考虑吧。",
               "py": "diàodòng gōngzuò shì yī jiàn zhòngyào de shìqing, nǐ yīnggāi hǎohǎo kǎolǜ kǎolǜ ba.",
               "vn": "Thay đổi công việc là một chuyện quan trọng, bạn nên suy nghĩ kỹ nhé."
             },
             {
-              "hz": "在课堂上，老师应该尽量调动同学们 de 积极性。",
+              "hz": "在课堂上，老师应该尽量调动同学们的积极性。",
               "py": "zài kètáng shàng, lǎoshī yīnggāi jǐnliàng diàodòng tóngxuémen de jījíxìng.",
               "vn": "Trên lớp, thầy cô giáo cần cố gắng hết sức để khơi dậy sự tích cực của học sinh."
             },
@@ -13433,7 +13433,7 @@
           "collocations_pinyin": "[jìn] shī",
           "examples": [
             {
-              "hz": "昨天坐公交车 de 时候，我不小心把钱包弄丢了。",
+              "hz": "昨天坐公交车的时候，我不小心把钱包弄丢了。",
               "py": "zuótiān zuò gōngjiāochē de shíhou, wǒ bù xiǎoxīn bǎ qiánbāo nòngdiū le.",
               "vn": "Hôm qua khi đi xe buýt, tôi không cẩn thận làm mất ví tiền rồi."
             },
@@ -13470,7 +13470,7 @@
               "vn": "Động lực đi du học của tôi là để trải nghiệm việc học tập, sinh sống ở nước ngoài và trải nghiệm một nền văn hóa mới."
             },
             {
-              "hz": "我们怀疑他那么做是有动机 de 。",
+              "hz": "我们怀疑他那么做是有动机的。",
               "py": "wǒmen huáiyí tā nàme zuò shì yǒu dòngjī de.",
               "vn": "Chúng tôi nghi ngờ anh ta làm như vậy là có động cơ."
             },
@@ -13497,7 +13497,7 @@
           "collocations_pinyin": "",
           "examples": [
             {
-              "hz": "大家一起动手，这件事很快就会完成 de 。",
+              "hz": "大家一起动手，这件事很快就会完成的。",
               "py": "dàjiā yīqǐ dòngshǒu, zhè jiàn shì hěn kuài jiù huì wánchéng de.",
               "vn": "Mọi người cùng bắt tay vào làm, việc này rất nhanh sẽ hoàn thành thôi."
             },
@@ -14134,7 +14134,7 @@
               "questions": [
                 {
                   "q_num": 1,
-                  "sentence": "______工作是一件重要 chấn động 事情，你应该好好考虑考虑吧。",
+                  "sentence": "______工作是一件重要的事情，你应该好好考虑考虑吧。",
                   "hint_vn": "Thay đổi công việc là một chuyện quan trọng, bạn nên suy nghĩ kỹ nhé.",
                   "hint_py": "diàodòng gōngzuò shì yī jiàn zhòngyào de shìqing, nǐ yīnggāi hǎohǎo kǎolǜ kǎolǜ ba.",
                   "answer": "E",
@@ -14215,7 +14215,7 @@
                 },
                 {
                   "q_num": 2,
-                  "sentence": "昨天坐公交车 de 时候，我不小心把钱包弄______了。",
+                  "sentence": "昨天坐公交车的时候，我不小心把钱包弄______了。",
                   "hint_vn": "Hôm qua khi đi xe buýt, tôi không cẩn thận làm mất ví tiền rồi.",
                   "hint_py": "zuótiān zuò gōngjiāochē de shíhou, wǒ bù xiǎoxīn bǎ qiánbāo nòngdiū le.",
                   "answer": "A",
@@ -14231,7 +14231,7 @@
                 },
                 {
                   "q_num": 4,
-                  "sentence": "大家一起______，这件事很快就会完成 de 。",
+                  "sentence": "大家一起______，这件事很快就会完成的。",
                   "hint_vn": "Mọi người cùng bắt tay vào làm, việc này rất nhanh sẽ hoàn thành thôi.",
                   "hint_py": "dàjiā yīqǐ dòngshǒu, zhè jiàn shì hěn kuài jiù huì wánchéng de.",
                   "answer": "C",
@@ -14954,12 +14954,12 @@
               "vn": "Kể từ sau cải cách mở cửa, nền kinh tế của quốc gia này luôn phát triển rất thịnh vượng."
             },
             {
-              "hz": "这个城市十七世纪 de 繁荣是建立在钢铁工业基础上的。",
+              "hz": "这个城市十七世纪的繁荣是建立在钢铁工业基础上的。",
               "py": "zhège chéngshì shíqī shìjì de fánróng shì jiànlì zài gāngtiě gōngyè jīchǔ shàng de.",
               "vn": "Sự phồn thịnh của thành phố này vào thế kỷ 17 được xây dựng trên nền tảng ngành công nghiệp sắt thép."
             },
             {
-              "hz": "共同发展、共同繁荣就是我们两国人民 de 共同愿望。",
+              "hz": "共同发展、共同繁荣就是我们两国人民的共同愿望。",
               "py": "gòngtóng fāzhǎn, gòngtóng fánróng jiùshì wǒmen liǎng guó rénmín de gòngtóng yuànwàng.",
               "vn": "Cùng nhau phát triển và thịnh vượng là nguyện vọng chung của nhân dân hai nước chúng ta."
             }
@@ -15018,7 +15018,7 @@
               "vn": "Cùng với sự phức tạp của tình hình dịch bệnh, chúng ta cần tăng cường ý thức phòng dịch của xã hội."
             },
             {
-              "hz": "目前没有一种特定 de 药可以防治感冒。",
+              "hz": "目前没有一种特定的药可以防治感冒。",
               "py": "mùqián méiyǒu yī zhǒng tèdìng de yào kěyǐ fángzhì gǎnmào.",
               "vn": "Hiện nay chưa có một loại thuốc đặc hiệu nào có thể phòng và điều trị cảm cúm."
             },
@@ -15050,7 +15050,7 @@
               "vn": "Bạn hãy phóng to bức ảnh này nhé!"
             },
             {
-              "hz": "我们常把别人对我们 de 伤害放大，而容易忽略了我们对别人造成的伤害。",
+              "hz": "我们常把别人对我们的伤害放大，而容易忽略了我们对别人造成的伤害。",
               "py": "wǒmen cháng bǎ biérén duì wǒmen de shānghài fàngdà, ér róngyì hūlüè le wǒmen duì biérén zàochéng de shānghài.",
               "vn": "Chúng ta thường phóng đại những tổn hại mà người khác gây ra cho chúng ta, mà lại dễ dàng phớt lờ những tổn thương mà mình gây ra cho người khác."
             },
@@ -15114,7 +15114,7 @@
               "vn": "Một năm được chia thành bốn mùa xuân, hạ, thu, đông."
             },
             {
-              "hz": "通过思考，他决定把自己的家产分成三份，其中 de 三分之一给儿子，三分之一给女儿，三分之一留给自己。",
+              "hz": "通过思考，他决定把自己的家产分成三份，其中的三分之一给儿子，三分之一给女儿，三分之一留给自己。",
               "py": "tōngguò sīkǎo, tā juédìng bǎ zìjǐ de jiāchǎn fēnchéng sān fèn, qízhōng de sān fēn zhī yī gěi érzi, sān fēn zhī yī gěi nǚ'ér, sān fēn zhī yī liú gěi zìjǐ.",
               "vn": "Sau khi suy nghĩ kỹ, ông ấy quyết định chia gia sản của mình thành ba phần, trong đó, 1/3 dành cho con trai, 1/3 dành cho con gái, 1/3 giữ lại cho mình."
             },
@@ -15178,7 +15178,7 @@
               "vn": "Rác thải sinh hoạt có thể chia thành bốn loại lớn: rác thải có thể tái chế, rác nhà bếp, rác thải có hại và các loại rác khác."
             },
             {
-              "hz": "你们对这份材料 de 数据进行分类吧。",
+              "hz": "你们对这份材料的数据进行分类吧。",
               "py": "nǐmen duì zhè fèn cáiliào de shùjù jìnxíng fēnlèi ba.",
               "vn": "Các anh hãy sắp xếp các số liệu trong tài liệu này đi."
             },
@@ -22536,7 +22536,7 @@
           "collocations_pinyin": "【jìn】huíyì, zǒngjié\n【fǎn】zhǎnwàng\n【pèi】huígù wǎngshì, huígù kèwén nèiróng",
           "examples": [
             {
-              "hz": "临终之前，他回顾 landed自己过去的整个一生。",
+              "hz": "临终之前，他回顾了自己过去的整个一生。",
               "py": "línzhōng zhīqián, tā huígùle zìjǐ guòqù de zhěnggè yīshēng。",
               "vn": "Trước khi lâm chung, ông ấy hồi tưởng lại toàn bộ cuộc đời mình đã trải qua."
             },
@@ -25381,7 +25381,7 @@
               "vn": "Một cây đàn piano tiêu chuẩn có tổng cộng 88 phím đàn, trong đó có 52 phím trắng và 36 phím đen."
             },
             {
-              "hz": "键盘 up有一个键坏了。",
+              "hz": "键盘上有一个键坏了。",
               "py": "jiànpán shàng yǒu yī gè jiàn huài le。",
               "vn": "Trên bàn phím có một phím bị hỏng rồi."
             },
@@ -29466,7 +29466,7 @@
           "collocations_pinyin": "【jìn】huānlè, tòngkuài\n【fǎn】nánguò, bēishāng",
           "examples": [
             {
-              "hz": "表演演得很好，我们 đều đặc biệt快活。",
+              "hz": "表演演得很好，我们都特别快活。",
               "py": "biǎoyǎn yǎn de hěn hǎo, wǒmen dōu tèbié kuàihuo。",
               "vn": "Buổi biểu diễn diễn ra rất tốt đẹp, tất cả chúng tôi đều rất vui vẻ."
             },
@@ -56882,7 +56882,7 @@
               "vn": "Ngoại ngữ thứ hai anh ấy lựa chọn là tiếng Nhật."
             },
             {
-              "hz": "这个学期 chúng tôi có hai môn tự chọn.",
+              "hz": "这个学期我们有两门选修课。",
               "py": "zhège xuéqī wǒmen yǒu liǎng mén xuǎnxiūkè。",
               "vn": "Học kỳ này chúng tôi có hai môn học tự chọn."
             },

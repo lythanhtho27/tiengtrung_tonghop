@@ -217,7 +217,7 @@ def build(book_id):
             head = re.split(r"\s*[（(]", point)[0]
             grammar.append({
                 "point": point,
-                "pinyin": sentence_pinyin(head) if HAN.search(head) else "",
+                "pinyin": g.get("pinyin") or (sentence_pinyin(head) if HAN.search(head) else ""),  # "pinyin" trong nguồn: ghi đè chỗ pypinyin đọc sai
                 "structure": (g.get("structure") or "").strip(),
                 "explanation": (g.get("explanation") or "").strip(),
                 "examples": [{"zh": e["zh"].strip(), "pinyin": sentence_pinyin(e["zh"].strip()), "vi": e["vi"].strip()}

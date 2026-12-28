@@ -27763,7 +27763,7 @@
             {
               "hz": "他们的利益不一致。",
               "py": "Tāmen de lìyì bù yīzhì.",
-              "vn": "Lợi ích của họ không一致."
+              "vn": "Lợi ích của họ không thống nhất."
             },
             {
               "hz": "在做决策时要考虑到各方的利益。",
@@ -28327,7 +28327,7 @@
                 {
                   "q_num": 4,
                   "sentence": "他们的______不一致。",
-                  "hint_vn": "Lợi ích của họ không一致.",
+                  "hint_vn": "Lợi ích của họ không thống nhất.",
                   "hint_py": "Tāmen de lìyì bù yīzhì.",
                   "answer": "D",
                   "target_word": "利益"
@@ -48962,7 +48962,7 @@
             {
               "hz": "这件事的性质很特殊。",
               "py": "Zhè jiàn shì de xìngzhì hěn tèshū.",
-              "vn": ""
+              "vn": "Tính chất của việc này rất đặc biệt."
             },
             {
               "hz": "这个问题涉及到很多不同性质的因素。",

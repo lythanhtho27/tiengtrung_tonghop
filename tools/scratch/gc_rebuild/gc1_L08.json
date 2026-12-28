@@ -878,7 +878,7 @@
     "Làm nghề nào, ghét nghề nấy",
     "“Ba trăm sáu mươi nghề, nghề nào cũng có trạng nguyên.” Câu này nói rằng nghề nghiệp không phân cao thấp, trong phạm vi mỗi nghề, chỉ cần một người chịu nỗ lực thì chẳng lo không thể vượt lên trên người khác mà đạt tới vị trí hàng đầu. Đây cũng là lời khuyên nhủ mọi người hãy ở đúng cương vị của mình mà phấn đấu vươn lên, đừng một mực “đứng núi này trông núi nọ”. Nhưng rốt cuộc nghề vẫn có cao có thấp, cũng như núi có cao có thấp. Trạng nguyên với trạng nguyên cũng khác nhau. Ông vua dưa hấu không thể so với ông vua sắt thép, ông vua hoành thánh cũng không thể so với ông vua dầu hoả.",
     "Nghề nào cũng có nỗi gian nan khốn khó riêng, con đường phát triển của nó thường gập ghềnh lắm trắc trở. Đã dấn thân vào bất cứ nghề nào thì cũng chỉ còn cách vùi đầu làm lụng vất vả. Có người chỉ thấy nhà sư ăn bánh bao mà không thấy nhà sư thụ giới, bèn nảy lòng ghen tị với người khác. Họ cho rằng nghề của mình chỉ có khổ chẳng có vui, không những bản thân than ngắn thở dài, hận mình chọn nhầm nghề, mà còn ân cần răn dạy con em mình nhất định đừng làm nghề này nữa. Đó gọi là “làm nghề nào, ghét nghề nấy”.",
-    "Người đặt ra câu “làm nghề nào ghét nghề nấy”, dụng ý có thể là khuyên mọi người an phận thủ thường, nhưng câu nói này cũng nói lên tâm trạng bất lực của vô số người. Thực ra làm nghề nào thì nên yêu nghề nấy mới phải. Bởi vì không có nghề nào là không có niềm vui, ít nhất thì việc hoàn thành trọn vẹn một công việc đã là niềm vui tột bậc. Nhiều người biết tận tâm với nghề không những bản thân hài lòng với nghề của mình mà còn dạy con em noi theo dấu chân mình, được người đời gọi là “nối nghiệp cha ông”, trong đó không hề có chút ân hận nào.",
+    "Người đặt ra câu “làm nghề nào ghét nghề nấy”, dụng ý có thể là khuyên mọi người an phận thủ thường, nhưng câu nói này cũng nói lên tâm trạng bất lực của vô số người. Thực ra làm nghề nào thì nên yêu nghề nấy mới phải. Bởi vì không có nghề nào là không có niềm vui, ít nhất thì việc hoàn thành trọn vẹn một công việc đã là niềm vui tột bậc. Nhiều người biết tận tâm với nghề không những bản thân hài lòng với nghề của mình mà còn dạy con em noi theo dấu chân mình, được người đời gọi là “nối nghiệp cha ông”, trong đó không hề có chút oán ghét nào.",
     "Phần hai",
     "Con không chê mẹ xấu, chó không chê nhà nghèo",
     "Chó là loài vật rất thông minh, nhưng không thông minh lắm. Người ăn mày chống một cây gậy, cầm một chiếc bát, đi xin từng nhà, một con chó gầy theo sát anh ta không rời nửa bước. Xin được ít cơm thừa canh cặn, người và chó chia nhau mà ăn. Thế nhưng con chó không bỏ anh ta, không thấy chỗ nào khá hơn là chạy theo, vì vậy mới nói chó không hẳn là quá thông minh, dù nó có được chút nghĩa khí như thế.",
@@ -966,6 +966,7 @@
  "grammar": [
   {
    "point": "只要X，（就）不愁Y (chỉ cần X thì chẳng lo Y)",
+   "pinyin": "Zhǐyào X, (jiù) bù chóu Y",
    "structure": "只要X，（就）不愁＋否定词＋Y",
    "explanation": "“只要X，(就)不愁Y”: có điều kiện X thì không cần lo Y. Trước “不愁” có thể thêm “就”, sau “不愁” thường là từ phủ định. Mở rộng (链接) so với “只要……，就……”: trong “只要X，不愁Y”, Y là việc khiến người ta lo lắng, sau “不愁” thường có từ phủ định; còn “只要……，就……” không có hạn chế này. Ví dụ câu “只要他同意，我就去” thì không thể dùng “不愁”.",
    "examples": [
