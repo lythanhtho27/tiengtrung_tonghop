@@ -9,9 +9,13 @@
        later: số từ chọn học sẵn     có thì mỗi từ có thêm trạng thái "Để sau" (Đọc thêm),
        kind: "boya" | "my"           nguồn thẻ, để nhớ lại trong ngày,
        related(ch, hz) -> [{hz, py, vi}],
+       clues: true                   đoán nghĩa kiểu phá án: tự mở từng manh mối (settings.clues để tắt),
+       text() -> { name, parts: [{ title, paras: [đoạn văn] }], words: [chữ Hán các từ của bài] }
+                                     chốt bài bằng khôi phục bài đọc (settings.restore để tắt),
+       next: { label, go }           nút chính ở màn kết quả (đóng khung rồi gọi go),
        onKnown(id, "fast"|"slow"), onLearned(id, đúng ngay lần đầu), onFail(id), onBatch(số câu), onFinish(res), onClose() })
      Module không ghi SRS: trang tự ghi trong các hàm on…
-   - Nhớ lại trong ngày: key "hoc_active_v1" = { settings{recall, sameDay}, fresh{"boya:<id>" | "my:<hz>": {at, s, u, w}} }
+   - Nhớ lại trong ngày: key "hoc_active_v1" = { settings{recall, sameDay, clues, restore}, fresh{"boya:<id>" | "my:<hz>": {at, s, u, w}} }
      (được sync.js đồng bộ). Âm thanh theo thiết bị: key "hoc_listen_v1" = { listen: có câu nghe, speak: tự đọc to } (không đồng bộ;
      hsk_lotrinh dùng chung "listen"). HocActive.freshInfo() / startFresh({onClose}) — chạy ở trang Buổi học hôm nay.
    - HocActive.otherKnown() -> Map chữ Hán -> {iv, src} (đọc thẻ HSK, HSK 3.0, Từ của tôi).
@@ -37,7 +41,7 @@
     function load() {
         const o = readJSON(KEY, {}) || {};
         const hsk = (readJSON("hsk_lotrinh_v1", {}) || {}).settings || {};      // chưa chọn ở đây thì theo cài đặt của Lộ trình HSK
-        return { settings: Object.assign({ recall: hsk.recall === "self" ? "self" : "type", sameDay: hsk.sameDay !== false }, o.settings || {}), fresh: o.fresh || {} };
+        return { settings: Object.assign({ recall: hsk.recall === "self" ? "self" : "type", sameDay: hsk.sameDay !== false, clues: hsk.clues !== false, restore: hsk.restore !== false }, o.settings || {}), fresh: o.fresh || {} };
     }
     function settings() { return load().settings; }
     function set(k, v) { const o = load(); o.settings[k] = v; writeJSON(KEY, o); }
@@ -141,6 +145,12 @@ html.ha-lock{overflow:hidden}
 .ha-ra{border:1px solid var(--ui-border,#e2e8f0);border-radius:12px;padding:8px 12px;margin-top:8px}.ha-ra.ok{background:var(--ui-success-soft,#d1fae5)}.ha-ra.no{background:var(--ui-danger-soft,#fee2e2)}.ha-ra>button{width:100%;border:0;background:none;text-align:left;font-weight:600;min-height:36px}.ha-ra>div{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.ha-ra .hz{font-family:var(--ui-font-cn,serif);font-size:24px;font-weight:600}.ha-ra .bt{margin-left:auto;display:flex;gap:6px}
 .ha-toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ui-text,#0f172a);color:var(--ui-bg,#fff);border-radius:99px;padding:9px 18px;font-size:14px;z-index:3;max-width:90vw}
 #ha-ov .hv-bar{justify-content:center}
+.ha-clue{max-width:560px;margin:10px auto 0;padding:8px 12px;border:1px solid var(--ui-border,#e2e8f0);border-radius:12px;background:var(--ui-bg,#f8fafc);text-align:center}.ha-clue>small{display:block;color:var(--ui-muted,#64748b);font-size:12.5px;font-weight:600}.ha-clue .ha-ex{margin-top:2px}.ha-clue .emo{font-size:44px;line-height:1.2}
+.ha-clue .hv-pline>b,.ha-clue .hv-pline .pc{font-family:var(--ui-font-cn,serif);font-size:19px}.ha-clue .hv-pline small{color:var(--ui-muted,#64748b)}
+.ha-clue-next{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;margin-top:12px;font-size:14px}.ha-stars{color:var(--ui-warning,#b45309);letter-spacing:1px}.ha-stars i{color:var(--ui-border,#e2e8f0);font-style:normal}
+.ha-rs-bar{display:flex;gap:10px;align-items:center;justify-content:space-between;font-size:14px;margin-bottom:10px}.ha-rs-bar .ha-btn{padding:6px 12px;font-size:13px!important}
+.ha-rs-page{font-family:var(--ui-font-cn,serif);font-size:18px;line-height:1.9;border:1px solid var(--ui-border,#e2e8f0);border-radius:12px;background:var(--ui-surface,#fff);padding:12px 14px;margin-bottom:12px;overflow-wrap:anywhere;max-height:46vh;overflow-y:auto}.ha-rs-page p{margin:0 0 8px}.ha-rs-page h4{margin:4px 0 8px;font:600 14px var(--ui-font-sans,sans-serif);color:var(--ui-text-2,#475569)}
+.ha-ink{color:var(--ui-muted,#64748b);opacity:.55}.ha-rs-new{margin:8px 0;padding:8px 12px;border-left:3px solid var(--ui-success,#059669);background:var(--ui-surface,#fff);border-radius:8px;font-family:var(--ui-font-cn,serif);font-size:18px;line-height:1.6}.ha-rs-new small{font-family:var(--ui-font-sans,sans-serif);font-size:12.5px;color:var(--ui-muted,#64748b)}
 @media (max-width:720px){.ha-opts{grid-template-columns:1fr}.ha-body{padding:16px 12px 40px}.ha-card{padding:16px}#ha-ov .ko{display:none}}`;
     function injectCSS() {
         if (el("ha-css")) return;
@@ -236,6 +246,7 @@ html.ha-lock{overflow:hidden}
             if (k && k.iv >= KNOWN_IV) A.st[w.id] = "known";
             else A.st[w.id] = A.later && n >= A.later ? "later" : (n++, "learn");
         });
+        if (A.clues && window.HocVisual && HocVisual.loadParts) HocVisual.loadParts().catch(() => {});     // manh mối "Bộ phận chữ"
         renderFilter();
         return true;
     }
@@ -257,11 +268,14 @@ html.ha-lock{overflow:hidden}
             <div class="ha-opt-row"><label>Bước tự nhớ lại <select id="ha-recall"><option value="type">Gõ chữ Hán / pinyin</option><option value="self">Không gõ, tự chấm</option></select></label>
             <label><input type="checkbox" id="ha-listen" ${au.listen ? "checked" : ""}> 🎧 Có câu nghe</label>
             <label><input type="checkbox" id="ha-speak" ${au.speak ? "checked" : ""}> 🔊 Tự đọc to</label>
-            ${A.kind ? `<label><input type="checkbox" id="ha-same" ${st.sameDay ? "checked" : ""}> Nhớ lại trong ngày</label>` : ""}</div></div>`);
+            ${A.kind ? `<label><input type="checkbox" id="ha-same" ${st.sameDay ? "checked" : ""}> Nhớ lại trong ngày</label>` : ""}
+            ${A.clues ? `<label><input type="checkbox" id="ha-clues" ${st.clues ? "checked" : ""}> 🔍 Đoán nghĩa kiểu phá án</label>` : ""}
+            ${A.text ? `<label><input type="checkbox" id="ha-restore" ${st.restore ? "checked" : ""}> 🧩 Chốt bằng khôi phục bài khóa</label>` : ""}</div></div>`);
         el("ha-recall").value = st.recall;
         el("ha-recall").onchange = e => set("recall", e.target.value);
         el("ha-listen").onchange = e => setAudio("listen", e.target.checked);
         el("ha-speak").onchange = e => setAudio("speak", e.target.checked);
+        ["clues", "restore"].forEach(k => { const x = el("ha-" + k); if (x) x.onchange = () => set(k, x.checked); });
         if (el("ha-same")) el("ha-same").onchange = e => set("sameDay", e.target.checked);
         const label = () => {
             const k = pick("known").length, l = pick("learn").length;
@@ -347,15 +361,46 @@ html.ha-lock{overflow:hidden}
     function renderGuess() {
         const b = A.bs[A.bi], w = b[A.gi];
         bProg();
-        A.opts = shuffle([w].concat(distract(w, "vi"))); A.guess = w;
+        A.opts = shuffle([w].concat(distract(w, "vi"))); A.guess = w; A.shownAt = Date.now();
+        A.clue = A.clues && settings().clues ? { list: cluesOf(w), n: 0 } : null;
         html(`<div class="ha-tag">${bLabel()} · Đoán nghĩa ${A.gi + 1}/${b.length}</div><div class="ha-card">
-            <div class="ha-c ha-muted">Đoán nghĩa trước khi xem đáp án</div>
+            <div class="ha-c ha-muted">${A.clue ? "🔍 Phá án: từ này nghĩa là gì?" : "Đoán nghĩa trước khi xem đáp án"}</div>
             <div class="ha-hz">${esc(w.hz)}</div>
-            ${w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0 ? `<div class="ha-hv">Hán Việt: <b>${esc(w.hv)}</b></div>` : ""}
-            ${w.ex ? `<div class="ha-ex">${mark(w.ex, w.hz)}</div>` : ""}
+            ${A.clue ? '<div id="ha-clue-box"></div>' : `${w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0 ? `<div class="ha-hv">Hán Việt: <b>${esc(w.hv)}</b></div>` : ""}
+            ${w.ex ? `<div class="ha-ex">${mark(w.ex, w.hz)}</div>` : ""}`}
             <div class="ha-opts">${A.opts.map((o, i) => `<button type="button" class="ha-o" data-g="${i}"><kbd class="ko">${i + 1}</kbd><span>${esc(cut(o.vi, 70))}</span></button>`).join("")}</div>
             <div class="ha-row"><button type="button" class="ha-btn" data-g="-1">Không đoán được</button></div></div>`);
-        onClick(e => { const g = e.target.closest("[data-g]"); if (g) revealGuess(+g.dataset.g); });
+        if (A.clue) drawClues();
+        onClick(e => {
+            if (e.target.closest("[data-clue]")) { openClue(); return; }
+            const g = e.target.closest("[data-g]"); if (g) revealGuess(+g.dataset.g);
+        });
+    }
+    // Phá án (giống hsk_lotrinh): người học tự mở từng manh mối, từ khó đoán tới dễ đoán; ít manh mối thì nhiều sao (chỉ để vui).
+    // Loại nào từ này không có thì bỏ; Hán Việt trùng nghĩa cũng bỏ
+    function cluesOf(w) {
+        const V = window.HocVisual, out = [], parts = V && V.partsHTML(w.hz);
+        if (parts) out.push({ label: "🧩 Bộ phận chữ", html: parts });
+        if (w.ex) out.push({ label: "💬 Câu ví dụ", html: `<div class="ha-ex">${mark(w.ex, w.hz)}</div>` });
+        if (w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0) out.push({ label: "🔤 Âm Hán Việt", html: `<b>${esc(w.hv)}</b>` });
+        const img = V && V.aiPhoto(w.hz), emo = V && !img && V.emoji(w.hz);
+        if (img) out.push({ label: "🖼️ Hình ảnh", html: V.photoHTML(w.hz, img) });
+        else if (emo) out.push({ label: "🖼️ Hình ảnh", html: `<span class="emo">${emo}</span>` });
+        return out;
+    }
+    const clueStars = n => n === 0 ? 3 : n <= 2 ? 2 : 1;
+    const starRow = n => `<span class="ha-stars" aria-label="${n} sao">${"★".repeat(n)}<i>${"★".repeat(3 - n)}</i></span>`;
+    function drawClues() {
+        const c = A.clue, nx = c.list[c.n];
+        el("ha-clue-box").innerHTML = `${c.list.slice(0, c.n).map(x => `<div class="ha-clue"><small>${x.label}</small>${x.html}</div>`).join("")}
+            <div class="ha-clue-next">${nx ? `<button type="button" class="ha-btn" data-clue>🔍 Mở manh mối: ${nx.label.replace(/^\S+ /, "")} <span class="ko ha-muted">(Space)</span></button>` : ""}
+            <span class="ha-muted">Đoán đúng lúc này: ${starRow(clueStars(c.n))}</span></div>`;
+    }
+    function openClue() {
+        const c = A.clue;
+        if (!A.guess || !c || c.n >= c.list.length) return;
+        c.n++; drawClues();
+        const b = B().querySelector("[data-clue]"); if (b) b.focus({ preventScroll: true });
     }
     function cardHTML(w) {
         return `<div class="ha-card"><div class="ha-hz">${esc(w.hz)}</div>
@@ -380,7 +425,7 @@ html.ha-lock{overflow:hidden}
         if (!ok) A.weak.add(w.id);
         bProg();
         html(`<div class="ha-tag">${bLabel()} · Từ ${A.gi + 1}/${b.length}</div>
-            <div class="ha-ver ${ok ? "ok" : "no"}">${ok ? "✓ Đoán đúng!" : i < 0 ? "Xem thẻ và tìm một cách nhớ nhé" : "✗ Bạn đoán: " + esc(cut(A.opts[i].vi, 70))}</div>
+            <div class="ha-ver ${ok ? "ok" : "no"}">${ok ? (A.clue ? `${starRow(clueStars(A.clue.n))} ${A.clue.n ? `Phá án với ${A.clue.n} manh mối!` : "Phá án không cần manh mối!"}` : "✓ Đoán đúng!") : i < 0 ? "Xem thẻ và tìm một cách nhớ nhé" : "✗ Bạn đoán: " + esc(cut(A.opts[i].vi, 70))}</div>
             ${cardHTML(w)}${hooksHTML(w)}
             <div class="ha-row"><button type="button" class="ha-btn pri lg" data-go="next">${last ? "Tự nhớ lại →" : "Từ tiếp theo →"}</button></div>`);
         const box = el("ha-parts"), note = el("ha-note");
@@ -516,21 +561,106 @@ html.ha-lock{overflow:hidden}
         const ids = new Set([...A.learned].concat([...A.knownDone].filter(id => A.weak.has(id))));
         const ws = A.words.filter(w => ids.has(w.id));
         A.fq = { queue: shuffle(ws).map(w => ({ w, retry: false })), total: ws.length, n: 0, ok: 0, wrong: new Map(), done: false };
+        A.rs = null;
+        if (A.text && ws.length && settings().restore) { try { A.rs = buildRestore(ws); } catch (e) { console.error("[khôi phục bài khóa]", e); } }
         renderFinal();
+    }
+
+    // ---------- Khôi phục bài khóa: mỗi câu của bài bị nhòe do một từ vừa học "giữ"; trả lời đúng từ đó thì câu rõ lại
+    // (sai thì hỏi lại tới khi đúng, điểm vẫn tính lần đầu). Từ không có trong bài thì hỏi bằng câu ví dụ như thường.
+    const RS_MAX = 60;       // câu hỏi dài hơn thì chỉ lấy các vế quanh từ
+    // Tách câu thành mảnh, đánh dấu từ của bài (khớp dài nhất). Từ một chữ nằm trong từ khác (本 trong 本来) thì không tính, dò bằng HOC_DICT
+    function tokens(s, ids) {
+        const D = window.HOC_DICT && window.HOC_DICT.w, out = [];
+        const lesson = i => { for (let n = Math.min(12, s.length - i); n > 0; n--) if (ids.has(s.substr(i, n))) return n; return 0; };
+        const plain = t => { const l = out[out.length - 1]; if (l && !l.w) l.t += t; else out.push({ t, w: null }); };
+        for (let i = 0; i < s.length;) {
+            let n = lesson(i);
+            if (n < 2 && D) {
+                let d = Math.min(6, s.length - i);
+                while (d > 1 && !D[s.substr(i, d)]) d--;
+                for (let k = 1; k < d; k++) if (lesson(i + k) > 1) { d = 1; break; }
+                if (d > 1) { plain(s.substr(i, d)); i += d; continue; }
+            }
+            if (n) out.push({ t: s.substr(i, n), w: ids.get(s.substr(i, n)) }); else plain(s[i]);
+            i += n || 1;
+        }
+        return out;
+    }
+    function buildRestore(ws) {
+        const T = A.text(), ask = new Set(ws.map(w => w.id)), own = new Map(ws.map(w => [w.id, 0])), ctx = new Map(), ids = new Map();
+        (T.words || []).forEach(h => ids.set(h, "·"));                 // từ khác của bài: chỉ để tách cho đúng
+        ws.forEach(w => ids.set(w.hz, w.id));
+        const parts = T.parts.map(p => ({ title: p.title, paras: p.paras.map(t => (t.match(/[^。！？!?；]+[。！？!?；…]*[”’」』）]*|[。！？!?；]+/g) || []).map(zh => {
+            const toks = tokens(zh, ids);
+            return { zh, toks, ids: [...new Set(toks.filter(x => ask.has(x.w)).map(x => x.w))], by: null };
+        })) }));
+        const sents = [].concat(...parts.map(p => [].concat(...p.paras))), size = x => han(x.zh).length;
+        // câu hỏi của mỗi từ: câu ngắn nhất (từ 10 chữ) chứa từ đó, chỉ có câu cụt dưới 8 chữ thì hỏi bằng câu ví dụ; từ đó giữ luôn câu này nếu chưa ai giữ
+        ws.forEach(w => {
+            const c = sents.filter(x => x.ids.indexOf(w.id) >= 0).sort((a, b) => (size(a) < 10) - (size(b) < 10) || size(a) - size(b))[0];
+            if (!c) return;
+            ctx.set(w.id, size(c) < 8 && w.ex ? "" : askHTML(c, w.id));
+            if (!c.by) { c.by = w.id; own.set(w.id, 1); }
+        });
+        // câu còn lại giao cho từ đang giữ ít câu nhất
+        sents.filter(x => x.ids.length && !x.by).sort((a, b) => a.ids.length - b.ids.length).forEach(x => {
+            x.by = x.ids.reduce((a, b) => own.get(b) < own.get(a) ? b : a);
+            own.set(x.by, own.get(x.by) + 1);
+        });
+        if (ctx.size * 2 < ws.length) return null;       // bài khóa không khớp bảng từ
+        return { name: T.name || "bài khóa", parts, sents, ctx, left: new Set(ctx.keys()), open: false };
+    }
+    function askHTML(x, id) {
+        let toks = x.toks;
+        if (han(x.zh).length > RS_MAX) {
+            const flat = [].concat(...toks.map(t => t.w ? [t] : (t.t.match(/[^，、：,:]+[，、：,:]*|[，、：,:]+/g) || []).map(s => ({ t: s, w: null }))));
+            let a = flat.findIndex(t => t.w === id), b = a, n = han(flat[a].t).length;
+            while (n < 36 && (a > 0 || b < flat.length - 1)) {
+                if (a > 0) n += han(flat[--a].t).length;
+                if (b < flat.length - 1) n += han(flat[++b].t).length;
+            }
+            toks = (a > 0 ? [{ t: "…", w: null }] : []).concat(flat.slice(a, b + 1), b < flat.length - 1 ? [{ t: "…", w: null }] : []);
+        }
+        return toks.map(t => t.w === id ? `<span class="ha-gap">${"＿".repeat(Math.max(2, t.t.length))}</span>` : esc(t.t)).join("");
+    }
+    const rsClear = x => !x.by || !A.rs.left.has(x.by);
+    // Câu đã rõ: từ nào chưa trả lời đúng vẫn là vệt mực, để không lộ đáp án câu sau
+    const rsSent = x => x.toks.map(t => t.w && A.rs.left.has(t.w) ? `<span class="ha-ink">${"▒".repeat(t.t.length)}</span>` : esc(t.t)).join("");
+    function drawRestore() {
+        const r = A.rs, box = el("ha-rs"); if (!box) return;
+        const pg = box.querySelector(".ha-rs-page"), top = pg ? pg.scrollTop : 0;
+        box.innerHTML = `<div class="ha-rs-bar"><span>🧩 <b>${r.sents.filter(rsClear).length}/${r.sents.length}</b> câu đã rõ</span>
+                <button type="button" class="ha-btn" data-rs aria-expanded="${r.open}">${r.open ? "Ẩn" : "Xem"} ${esc(r.name)}</button></div>
+            ${r.open ? `<div class="ha-rs-page">${r.parts.map(p => (r.parts.length > 1 && p.title ? `<h4>${esc(p.title)}</h4>` : "") + p.paras.map(s => `<p>${s.map(x => rsClear(x) ? rsSent(x) : `<span class="ha-ink">${"▒".repeat(Math.min(x.zh.length, 24))}</span>`).join("")}</p>`).join("")).join("")}</div>` : ""}`;
+        if (r.open) box.querySelector(".ha-rs-page").scrollTop = top;
+    }
+    // Sau mỗi câu trả lời: phần thêm vào khung kết quả
+    function restoreAnswer(w, ok) {
+        const r = A.rs;
+        if (!r || !r.left.has(w.id)) return "";
+        if (!ok) return `<div class="ha-muted">Các câu có từ này vẫn còn nhòe, từ sẽ được hỏi lại.</div>`;
+        const got = r.sents.filter(x => x.by === w.id);
+        r.left.delete(w.id);
+        drawRestore();
+        return !got.length ? "" : `<div class="ha-rs-new"><small>🧩 Vừa khôi phục${got.length > 2 ? ` ${got.length} câu` : ""}</small>${got.slice(0, 2).map(x => `<div>${rsSent(x)}</div>`).join("")}</div>`;
     }
     function renderFinal() {
         const f = A.fq;
         f.done = false;
         if (!f.queue.length) { finish({ score: f.total ? Math.round(f.ok / f.total * 100) : 100, correct: f.ok, total: f.total, wrong: [...f.wrong.values()] }); return; }
         const it = f.queue[0], w = it.w;
-        const cl = w.cloze && w.cloze.indexOf("～") >= 0 ? w.cloze : w.ex && w.ex.indexOf(w.hz) >= 0 ? w.ex.split(w.hz).join("～") : "";
+        const rs = A.rs, cx = rs && rs.ctx.get(w.id);
+        const cl = cx ? "" : w.cloze && w.cloze.indexOf("～") >= 0 ? w.cloze : w.ex && w.ex.indexOf(w.hz) >= 0 ? w.ex.split(w.hz).join("～") : "";
         f.opts = shuffle([w].concat(distract(w, "hz")));
         prog(0.8 + 0.2 * f.n / f.total, `${Math.min(f.n + 1, f.total)}/${f.total}`);
-        html(`<div class="ha-tag">Chốt bài${it.retry ? " · <em>làm lại câu sai</em>" : ""}</div><div class="ha-card">
-            <div class="ha-c ha-muted">${cl ? "Chọn từ điền vào chỗ trống" : "Chọn chữ Hán đúng"}</div>
-            ${cl ? `<div class="ha-ex">${esc(cl).split("～").join("＿".repeat(Math.max(2, han(w.hz).length)))}</div><div class="ha-c ha-muted">${esc(cut(w.vi, 70))}</div>` : `<div class="ha-vi">${esc(w.vi)}</div>`}
+        html(`<div class="ha-tag">${rs ? "🧩 Khôi phục " + esc(rs.name) : "Chốt bài"}${it.retry ? " · <em>làm lại câu sai</em>" : ""}</div>${rs ? '<div id="ha-rs"></div>' : ""}<div class="ha-card">
+            <div class="ha-c ha-muted">${cl || cx ? "Chọn từ điền vào chỗ trống" : "Chọn chữ Hán đúng"}</div>
+            ${cx ? `<div class="ha-ex">${cx}</div><div class="ha-c ha-muted">${esc(cut(w.vi, 70))}</div>` : cl ? `<div class="ha-ex">${esc(cl).split("～").join("＿".repeat(Math.max(2, han(w.hz).length)))}</div><div class="ha-c ha-muted">${esc(cut(w.vi, 70))}</div>` : `<div class="ha-vi">${esc(w.vi)}</div>`}
             <div class="ha-opts">${f.opts.map((o, i) => `<button type="button" class="ha-o" data-f="${i}"><kbd class="ko">${i + 1}</kbd><span class="cn">${esc(o.hz)}</span></button>`).join("")}</div><div id="ha-fb"></div></div>`);
+        if (rs) drawRestore();
         onClick(e => {
+            if (e.target.closest("[data-rs]")) { rs.open = !rs.open; drawRestore(); return; }
             const b = e.target.closest("[data-f]"); if (b) { answerFinal(+b.dataset.f); return; }
             if (e.target.closest('[data-go="next"]')) finalNext();
         });
@@ -543,7 +673,7 @@ html.ha-lock{overflow:hidden}
         B().querySelectorAll(".ha-o").forEach((b, k) => { b.disabled = true; if (f.opts[k] === w) b.classList.add("ok"); else if (k === i) b.classList.add("no"); });
         if (!it.retry) { f.n++; if (ok) f.ok++; else f.wrong.set(w.id, w); }
         f.again = !ok;
-        el("ha-fb").innerHTML = `<div class="ha-fb ${ok ? "ok" : "no"}"><div class="t">${ok ? "Chính xác! 🎉" : "Chưa đúng"}</div>${fbWord(w)}<button type="button" class="ha-btn pri" data-go="next">Tiếp tục <span class="ko">(Enter)</span></button></div>`;
+        el("ha-fb").innerHTML = `<div class="ha-fb ${ok ? "ok" : "no"}"><div class="t">${ok ? "Chính xác! 🎉" : "Chưa đúng"}</div>${fbWord(w)}${restoreAnswer(w, ok)}<button type="button" class="ha-btn pri" data-go="next">Tiếp tục <span class="ko">(Enter)</span></button></div>`;
         el("ha-fb").scrollIntoView({ block: "nearest" });
         autoSay(w.hz);
     }
@@ -557,18 +687,23 @@ html.ha-lock{overflow:hidden}
     function finish(res) {
         if (res && A.onFail) res.wrong.forEach(w => A.onFail(w.id));
         flush();
-        A.dirty = false; A.fq = null;
+        const rs = A.rs;
+        A.dirty = false; A.fq = null; A.rs = null;
         if (A.onFinish) A.onFinish(res);
         prog(1, "✓ Xong");
         const nl = A.learned.size, nk = A.knownDone.size, same = A.kind && settings().sameDay && nl;
         html(`<div class="ha-card ha-c"><h2 style="margin:0 0 6px">${nl ? "Xong phần từ vựng!" : "Bạn đã biết hết các từ này!"}</h2>
             ${res ? `<div class="ha-score">${res.score}%</div><div class="ha-muted">${res.correct}/${res.total} câu chốt đúng ngay lần đầu</div>` : ""}
+            ${rs ? `<p>🧩 Đã khôi phục xong ${esc(rs.name)}: <b>${rs.sents.length}/${rs.sents.length}</b> câu.</p>` : ""}
             <p>${nl ? `${nl} từ mới` : ""}${nl && nk ? " và " : ""}${nk ? `${nk} từ đã biết` : ""} đã vào lịch ôn.${res && res.wrong.length ? " Từ làm sai được hẹn ôn lại sau 10 phút." : ""}${same ? " Từ mới còn được hỏi lại trong ngày ở trang Buổi học hôm nay." : ""}</p>
             ${res && res.wrong.length ? `<ul class="ha-list" style="text-align:left">${res.wrong.map(w => `<li><span class="hz">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> ${esc(cut(w.vi, 60))}</li>`).join("")}</ul>` : ""}
-            <div class="ha-row">${nl ? '<button type="button" class="ha-btn" data-go="all">🧾 Thử nhớ lại hết</button>' : ""}<button type="button" class="ha-btn pri lg" data-go="close">${esc(A.doneLabel || "Xong")}</button></div></div>`);
+            <div class="ha-row">${nl ? '<button type="button" class="ha-btn" data-go="all">🧾 Thử nhớ lại hết</button>' : ""}<button type="button" class="ha-btn${A.next ? "" : " pri lg"}" data-go="close">${esc(A.doneLabel || "Xong")}</button>${A.next ? `<button type="button" class="ha-btn pri lg" data-go="next">${esc(A.next.label)}</button>` : ""}</div></div>`);
         onClick(e => {
             const b = e.target.closest("[data-go]"); if (!b) return;
-            if (b.dataset.go === "all") recallAll(); else shut();
+            if (b.dataset.go === "all") { recallAll(); return; }
+            const go = b.dataset.go === "next" && A.next && A.next.go;
+            shut();
+            if (go) go();
         });
     }
     function recallAll() {
@@ -668,6 +803,7 @@ html.ha-lock{overflow:hidden}
         if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT" || e.ctrlKey || e.metaKey || e.altKey) return;
         const num = /^[0-4]$/.test(e.key) ? +e.key : -1;
         if (A.vf) { if (num >= 0) { e.preventDefault(); answerVerify(num === 0 ? -2 : num - 1); } return; }
+        if (A.guess && e.key === " " && tag !== "BUTTON" && B().querySelector("[data-clue]")) { e.preventDefault(); if (Date.now() - A.shownAt > 300) openClue(); return; }
         if (A.guess) { if (num >= 0) { e.preventDefault(); revealGuess(num - 1); } return; }
         if (A.fq && !A.fq.done) { if (num >= 1 && num <= A.fq.opts.length) { e.preventDefault(); answerFinal(num - 1); } return; }
         const yes = B().querySelector('[data-rc="yes"]');

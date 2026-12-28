@@ -165,7 +165,7 @@ def main():
                 words[w["id"]] = [clean_hz(w["hz"]), w.get("py", ""), mean]
                 # câu ví dụ đã soạn (examples[0] + ex_vi, xem tools/ap_vi_du_boya.py)
                 if w.get("ex_vi"):
-                    zh = w["examples"][0].replace("～", re.sub(r"[（(][^）)]*[）)]|[*＊]", "", w["hz"]).strip())
+                    zh = w["examples"][0].replace("～", re.sub(r"[（(][^）)]*[）)]|[*＊※]", "", w["hz"]).strip())
                     if usable(zh):
                         sents.append([w["id"], "|".join(chunks(zh, w.get("ex_py", ""))), w.get("ex_py", ""), w["ex_vi"]])
             owner = f"L:{b['id']}_{l['lesson_num']}"

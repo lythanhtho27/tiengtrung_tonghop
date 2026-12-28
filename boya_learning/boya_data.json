@@ -3,7 +3,7 @@
   "updated_at": "2026-12-28",
   "total_books": 7,
   "total_lessons": 82,
-  "total_vocab": 5348,
+  "total_vocab": 5354,
   "total_readings": 134,
   "books": [
     {
@@ -10366,7 +10366,7 @@
       "icon": "📙",
       "description": "Giáo trình Boya Chuẩn Trung Cấp Tăng Tốc II - 16 bài học nâng cao ngữ pháp, kết cấu câu phức và đọc hiểu sâu sắc.",
       "total_lessons": 16,
-      "total_vocab": 762,
+      "total_vocab": 768,
       "lessons": [
         {
           "lesson_id": "tc2_bai1",
@@ -11656,7 +11656,7 @@
               "type": "【名】",
               "mean": "...đến nay /",
               "examples": [
-                "来中国以来，我认识了很多新朋友。",
+                "来中国～，我认识了很多新朋友。",
                 "自……～ / 出生～ / 高中毕业～ / 到中国留学～"
               ],
               "is_proper": false,
@@ -12371,7 +12371,7 @@
               "type": "【助】",
               "mean": "khoảng /",
               "examples": [
-                "教室里只有十来个学生，很安静。",
+                "教室里只有十～个学生，很安静。",
                 "50～岁 / 三斤～重"
               ],
               "is_proper": false,
@@ -12794,7 +12794,7 @@
               "type": "【副】",
               "mean": "mỗi /",
               "examples": [
-                "每到春天，这里就开满了花。"
+                "～到春天，这里就开满了花。"
               ],
               "is_proper": false,
               "ex_py": "Měidào chūntiān, zhèlǐ jiù kāimǎn le huā.",
@@ -15890,7 +15890,7 @@
               "type": "【介】",
               "mean": "do",
               "examples": [
-                "这个问题由你们自己决定，我不管。"
+                "这个问题～你们自己决定，我不管。"
               ],
               "is_proper": false,
               "ex_py": "Zhège wèntí yóu nǐmen zìjǐ juédìng, wǒ bùguǎn.",
@@ -18673,884 +18673,1017 @@
           "audio_baikhoa": "audio/Trung cap 2/第11课 Bai Khoa.mp3",
           "audio_tuvung": "audio/Trung cap 2/第11课 Tu Vung.mp3",
           "audio_docthem": null,
-          "total_vocab": 53,
+          "total_vocab": 59,
           "words": [
             {
-              "id": "tc2_11_1",
+              "id": "tc2_11_101",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "至于※",
-              "py": "zhìyú",
+              "hz": "天堂",
+              "py": "tiāntáng",
+              "type": "【名】",
+              "mean": "thiên đường",
+              "examples": [
+                "这儿的风景太美了，就好像到了～一样。"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhè'ér de fēngjǐng tàiměi le, jiù hǎoxiàng dào le tiāntáng yīyàng.",
+              "ex_vi": "Phong cảnh ở đây đẹp quá, cứ như lạc vào thiên đường vậy."
+            },
+            {
+              "id": "tc2_11_102",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "具有",
+              "py": "jùyǒu",
+              "type": "【动】",
+              "mean": "có, mang (dùng với thứ trừu tượng)",
+              "examples": [
+                "这首诗～早期诗歌的特点。",
+                "～重要意义 / ～……资格 / ～……特征",
+                "电脑在现代社会生活中～无法代替的作用。"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèshǒu shī jùyǒu zǎoqī shīgē de tèdiǎn.",
+              "ex_vi": "Bài thơ này mang đặc điểm của thơ ca thời kỳ đầu."
+            },
+            {
+              "id": "tc2_11_103",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "镇",
+              "py": "zhèn",
+              "type": "【名】",
+              "mean": "thị trấn",
+              "examples": [
+                "我奶奶住在江南的一个小～上。",
+                "江南小～ / 欧洲小～"
+              ],
+              "is_proper": false,
+              "ex_py": "Wǒ nǎinǎi zhù zài jiāngnán de yígè xiǎozhèn shàng.",
+              "ex_vi": "Bà tôi sống ở một thị trấn nhỏ vùng Giang Nam."
+            },
+            {
+              "id": "tc2_11_104",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "位于",
+              "py": "wèiyú",
+              "type": "【动】",
+              "mean": "nằm ở, tọa lạc ở",
+              "examples": [
+                "天安门～北京的中心。",
+                "中国～亚洲的东部。"
+              ],
+              "is_proper": false,
+              "ex_py": "Tiān'ānmén wèiyú běijīng de zhōngxīn.",
+              "ex_vi": "Thiên An Môn nằm ở trung tâm Bắc Kinh."
+            },
+            {
+              "id": "tc2_11_105",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "面积",
+              "py": "miànjī",
+              "type": "【名】",
+              "mean": "diện tích",
+              "examples": [
+                "你的房间～有多少？",
+                "住房～ / 森林～"
+              ],
+              "is_proper": false,
+              "ex_py": "Nǐ de fángjiān miànjī yǒu duōshǎo?",
+              "ex_vi": "Phòng của bạn diện tích bao nhiêu?"
+            },
+            {
+              "id": "tc2_11_106",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "平方",
+              "py": "píngfāng",
+              "type": "【名】",
+              "mean": "vuông (đơn vị diện tích)",
+              "examples": [
+                "这套房子总面积70～米，每月租金3500元。",
+                "中国的国土面积是960万～公里。"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhètào fángzi zǒngmiànjī 70 píngfāng mǐ, měi yuèzūjīn 3500 yuán.",
+              "ex_vi": "Căn hộ này tổng diện tích 70 mét vuông, tiền thuê mỗi tháng 3.500 tệ."
+            },
+            {
+              "id": "tc2_11_107",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "较",
+              "py": "jiào",
+              "type": "【副】",
+              "mean": "tương đối, khá (văn viết)",
+              "examples": [
+                "最近几年中国的经济发展速度～稳定。",
+                "王小毛，男，35岁，个子大约一米七，头发～长，脸～瘦，眼睛～小，鼻子～高，皮肤～黑，于4月1日下午离家，至今未归。请知情者马上与他的家人联系……"
+              ],
+              "is_proper": false,
+              "ex_py": "Zuìjìn jǐnián zhōngguó de jīngjì fāzhǎn sùdù jiào wěndìng.",
+              "ex_vi": "Mấy năm gần đây tốc độ phát triển kinh tế của Trung Quốc khá ổn định."
+            },
+            {
+              "id": "tc2_11_108",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "外界",
+              "py": "wàijiè",
+              "type": "【名】",
+              "mean": "thế giới bên ngoài",
+              "examples": [
+                "以前中国大学生主要呆在校园里，现在的学生跟～的接触显然多得多。"
+              ],
+              "is_proper": false,
+              "ex_py": "Yǐqián zhōngguó dàxuéshēng zhǔyào dāi zài xiàoyuán lǐ, xiànzài de xuéshēng gēn wàijiè de jiēchù xiǎnrán duōdéduō.",
+              "ex_vi": "Trước đây sinh viên Trung Quốc chủ yếu ở trong trường, sinh viên bây giờ rõ ràng tiếp xúc với bên ngoài nhiều hơn hẳn."
+            },
+            {
+              "id": "tc2_11_109",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "保存",
+              "py": "bǎocún",
+              "type": "【动】",
+              "mean": "giữ gìn, bảo quản, lưu giữ",
+              "examples": [
+                "我父母还～着我小时候画的画儿。",
+                "① 寒冷地区的人们秋天的时候常常～一些蔬菜留到冬天吃。 / ② 这幅画儿已经～了好几百年了。 / ③ 故宫里大部分的建筑～得较好。"
+              ],
+              "is_proper": false,
+              "ex_py": "Wǒ fùmǔ hái bǎocún zhe wǒ xiǎoshíhòu huà de huà'ér.",
+              "ex_vi": "Bố mẹ tôi vẫn còn giữ những bức tranh tôi vẽ hồi nhỏ."
+            },
+            {
+              "id": "tc2_11_110",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "古代",
+              "py": "gǔdài",
+              "type": "【名】",
+              "mean": "thời cổ đại",
+              "examples": [
+                "我对中国～历史很感兴趣。",
+                "～历史 / ～社会 / ～文化 / ～建筑 / ～城市"
+              ],
+              "is_proper": false,
+              "ex_py": "Wǒ duì zhōngguó gǔdài lìshǐ hěngǎnxīngqù.",
+              "ex_vi": "Tôi rất hứng thú với lịch sử Trung Quốc cổ đại."
+            },
+            {
+              "id": "tc2_11_111",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "面貌",
+              "py": "miànmào",
+              "type": "【名】",
+              "mean": "diện mạo, bộ mặt (của sự vật)",
+              "examples": [
+                "这几年，这座城市的～改变了很多。",
+                "城市～ / 社会～ / 历史～ / 改变～ / 恢复原来的～ / 真实～ / 落后的～ / 本来的～"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhè jǐnián, zhèzuò chéngshì de miànmào gǎibiàn le hěnduō.",
+              "ex_vi": "Mấy năm nay, diện mạo của thành phố này thay đổi rất nhiều."
+            },
+            {
+              "id": "tc2_11_112",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "建筑",
+              "py": "jiànzhù",
+              "type": "【名】",
+              "mean": "công trình kiến trúc",
+              "examples": [
+                "这座古老的～已经有五百年的历史了。",
+                "现代～ / 古代～ / 传统～ / ～学 / ～特点"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèzuò gǔlǎo de jiànzhù yǐjīng yǒu wǔbǎinián de lìshǐ le.",
+              "ex_vi": "Công trình kiến trúc cổ này đã có năm trăm năm lịch sử."
+            },
+            {
+              "id": "tc2_11_113",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "富",
+              "py": "fù",
+              "type": "【形】",
+              "mean": "giàu",
+              "examples": [
+                "那时的政策是让一部分人先～起来。",
+                "20%的～人掌握了80%的财富，贫～不均是很多国家面临的问题。"
+              ],
+              "is_proper": false,
+              "ex_py": "Nàshí de zhèngcè shì ràng yībùfēn rén xiānfùqǐlái.",
+              "ex_vi": "Chính sách thời đó là để một bộ phận người giàu lên trước."
+            },
+            {
+              "id": "tc2_11_114",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "供",
+              "py": "gōng",
+              "type": "【动】",
+              "mean": "để cho, phục vụ cho (ai dùng, làm gì)",
+              "examples": [
+                "这本教材～中级以上汉语水平的人学习。",
+                "① 故宫原来是皇帝住的地方，现在变成了～人们参观的博物馆。 / ② 我们公司为这名女明星专门租了一间房，～她拍电影的时候换衣服、休息。"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèběn jiàocái gōng zhōngjí yǐshàng hànyǔ shuǐpíng de rén xuéxí.",
+              "ex_vi": "Giáo trình này dành cho người có trình độ tiếng Trung từ trung cấp trở lên học."
+            },
+            {
+              "id": "tc2_11_115",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "园林",
+              "py": "yuánlín",
+              "type": "【名】",
+              "mean": "lâm viên, vườn cảnh",
+              "examples": [
+                "北京～和苏州～是中国两种不同～的代表。",
+                "苏州～ / ～艺术"
+              ],
+              "is_proper": false,
+              "ex_py": "Běijīng yuánlín hé sūzhōu yuánlín shì zhōngguó liǎngzhǒng bùtóng yuánlín de dàibiǎo.",
+              "ex_vi": "Lâm viên Bắc Kinh và lâm viên Tô Châu tiêu biểu cho hai kiểu lâm viên khác nhau của Trung Quốc."
+            },
+            {
+              "id": "tc2_11_116",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "连",
+              "py": "lián",
+              "type": "【动】",
+              "mean": "nối liền, liền với",
+              "examples": [
+                "远处的海～着天，不知道哪个是海，哪个是天。",
+                "① 我的老家在山里，门前山～着山，看不到外边的世界。 / ② 这个练习是把这两句话～成一句话。"
+              ],
+              "is_proper": false,
+              "ex_py": "Yuǎnchù de hǎilián zhe tiān, bù zhīdào nǎge shì hǎi, nǎge shì tiān.",
+              "ex_vi": "Phía xa biển liền với trời, chẳng biết đâu là biển, đâu là trời."
+            },
+            {
+              "id": "tc2_11_117",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "井",
+              "py": "jǐng",
+              "type": "【名】",
+              "mean": "cái giếng",
+              "examples": [
+                "夏天的时候，～水特别凉。",
+                "一口～"
+              ],
+              "is_proper": false,
+              "ex_py": "Xiàtiān de shíhòu, jǐngshuǐ tèbié liáng.",
+              "ex_vi": "Mùa hè nước giếng đặc biệt mát."
+            },
+            {
+              "id": "tc2_11_118",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "包",
+              "py": "bāo",
+              "type": "【动】",
+              "mean": "gói, bọc",
+              "examples": [
+                "请帮我把这个礼物～起来。",
+                "～饺子 / 把礼物～起来"
+              ],
+              "is_proper": false,
+              "ex_py": "Qǐng bāng wǒ bǎ zhège lǐwù bāo qǐlái.",
+              "ex_vi": "Làm ơn gói món quà này lại giúp tôi."
+            },
+            {
+              "id": "tc2_11_119",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "花",
+              "py": "huā",
+              "type": "【形】",
+              "mean": "sặc sỡ, có hoa văn; loang màu",
+              "examples": [
+                "她今天穿了一件～衬衫。",
+                "～衬衫 / 小～狗 / 小～猫"
+              ],
+              "is_proper": false,
+              "ex_py": "Tā jīntiān chuān le yījiàn huā chènshān.",
+              "ex_vi": "Hôm nay cô ấy mặc một chiếc áo sơ mi hoa."
+            },
+            {
+              "id": "tc2_11_120",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "毛巾",
+              "py": "máojīn",
+              "type": "【名】",
+              "mean": "khăn mặt, khăn bông",
+              "examples": [
+                "洗完脸，他用～擦了擦。",
+                "一条～"
+              ],
+              "is_proper": false,
+              "ex_py": "Xǐwán liǎn, tā yòng máojīn cā le cā.",
+              "ex_vi": "Rửa mặt xong, anh ấy lấy khăn lau qua."
+            },
+            {
+              "id": "tc2_11_121",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "服装",
+              "py": "fúzhuāng",
+              "type": "【名】",
+              "mean": "trang phục, quần áo",
+              "examples": [
+                "过节的时候，他们都穿传统～。",
+                "传统～ / ～市场 / ～店 / ～广告"
+              ],
+              "is_proper": false,
+              "ex_py": "Guòjié de shíhòu, tāmen dōu chuān chuántǒng fúzhuāng.",
+              "ex_vi": "Vào dịp lễ, họ đều mặc trang phục truyền thống."
+            },
+            {
+              "id": "tc2_11_122",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "形成",
+              "py": "xíngchéng",
+              "type": "【动】",
+              "mean": "hình thành, tạo thành",
+              "examples": [
+                "一个人的性格～以后很难改变。",
+                "① 艺术家都希望能够～自己独特的风格。 / ② 王教授专门研究汉字的～过程。"
+              ],
+              "is_proper": false,
+              "ex_py": "Yígè rén de xìnggé xíngchéng yǐhòu hěnnán gǎibiàn.",
+              "ex_vi": "Tính cách của một người sau khi đã hình thành thì rất khó thay đổi."
+            },
+            {
+              "id": "tc2_11_123",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "分别",
+              "py": "fēnbié",
+              "type": "【副】",
+              "mean": "lần lượt, riêng từng (người, thứ)",
+              "examples": [
+                "过年的时候，小王和妻子～回自己的父母家。",
+                "① 儿童节的时候，老王～给三个孙子准备了不同的礼物。 / ② 比赛开始前，两个球队的队员～向自己的球迷挥手。"
+              ],
+              "is_proper": false,
+              "ex_py": "Guònián de shíhòu, xiǎowáng hé qīzǐ fēnbié huí zìjǐ de fùmǔ jiā.",
+              "ex_vi": "Dịp Tết, Tiểu Vương và vợ ai về nhà bố mẹ người nấy."
+            },
+            {
+              "id": "tc2_11_124",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "独特",
+              "py": "dútè",
+              "type": "【形】",
+              "mean": "độc đáo",
+              "examples": [
+                "这家饭馆的菜有～的味道。",
+                "～的风景 / ～的性格 / ～的风格 / ～的方法"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèjiā fànguǎn de cài yǒu dútè de wèidào.",
+              "ex_vi": "Món ăn của quán này có hương vị độc đáo."
+            },
+            {
+              "id": "tc2_11_125",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "故",
+              "py": "gù",
+              "type": "【动】",
+              "mean": "qua đời (văn viết)",
+              "examples": [
+                "这幅画是一位已～著名画家的作品。",
+                "友人病～ / 已～著名画家"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèfú huà shì yīwèi yǐgù zhùmínghuàjiā de zuòpǐn.",
+              "ex_vi": "Bức tranh này là tác phẩm của một họa sĩ nổi tiếng đã qua đời."
+            },
+            {
+              "id": "tc2_11_126",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "著名",
+              "py": "zhùmíng",
+              "type": "【形】",
+              "mean": "nổi tiếng",
+              "examples": [
+                "武则天是中国历史上～的女皇帝。",
+                "～的画家 / ～的城市",
+                "长城非常～。"
+              ],
+              "is_proper": false,
+              "ex_py": "Wǔzétiān shì zhōngguó lìshǐ shàng zhùmíng de nǚ huángdì.",
+              "ex_vi": "Võ Tắc Thiên là nữ hoàng đế nổi tiếng trong lịch sử Trung Quốc."
+            },
+            {
+              "id": "tc2_11_127",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "故乡",
+              "py": "gùxiāng",
+              "type": "【名】",
+              "mean": "quê hương",
+              "examples": [
+                "虽然离开～已经三十年了，可他说话还带着～的口音。",
+                "中国是我的第二～。"
+              ],
+              "is_proper": false,
+              "ex_py": "Suīrán líkāi gùxiāng yǐjīng sānshínián le, kě tā shuōhuà hái dài zhe gùxiāng de kǒuyīn.",
+              "ex_vi": "Tuy đã xa quê ba mươi năm, nhưng anh ấy nói chuyện vẫn mang giọng quê."
+            },
+            {
+              "id": "tc2_11_128",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "石油",
+              "py": "shíyóu",
+              "type": "【名】",
+              "mean": "dầu mỏ",
+              "examples": [
+                "这个国家的～资源非常丰富。",
+                "中国～大学 / ～资源"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhège guójiā de shíyóu zīyuán fēicháng fēngfù.",
+              "ex_vi": "Tài nguyên dầu mỏ của nước này vô cùng phong phú."
+            },
+            {
+              "id": "tc2_11_129",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "大王",
+              "py": "dàwáng",
+              "type": "【名】",
+              "mean": "ông vua (trùm một ngành)",
+              "examples": [
+                "他年轻时很穷，后来成了石油～。",
+                "石油～ / 钢铁～"
+              ],
+              "is_proper": false,
+              "ex_py": "Tā niánqīng shí hěnqióng, hòulái chéng le shíyóu dàwáng.",
+              "ex_vi": "Hồi trẻ ông ấy rất nghèo, về sau trở thành ông vua dầu mỏ."
+            },
+            {
+              "id": "tc2_11_130",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "将※",
+              "py": "jiāng",
               "type": "【介】",
-              "mean": "cho đến, còn như, còn về /",
+              "mean": "đem, lấy (như 把, văn viết)",
               "examples": [
-                "① 只要我们努力,这次比赛咱们队就一定能得第一名;～能得到什么奖品,这不重要。 / ② 我只知道他去过很多国家,～去过哪些国家,我也不太清楚。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_2",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "心事",
-              "py": "xīnshì",
-              "type": "【名】",
-              "mean": "tâm sự, chuyện bận lòng /",
-              "examples": [
-                "有～ / 重重 / 满腹～",
-                "这几天她一句话也不说,好像有什么～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_3",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "公开",
-              "py": "gōngkāi",
-              "type": "【动】【形】",
-              "mean": "công khai /",
-              "examples": [
-                "～秘密 / ～信 / ～出版 / ～活动",
-                "① 既然大家都知道了,我也就不用再瞒着大家了,现在我把这件事情～。 / ② 虽然他们恋爱的事还没有～,但实际上大家都已经知道了。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_4",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "秘密",
-              "py": "mìmì",
-              "type": "【名】【形】",
-              "mean": "bí mật /",
-              "examples": [
-                "国家～ / 商业～ / 个人～",
-                "这是一个～,你千万别告诉别人。",
-                "～会议 / ～活动 / ～警察"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_5",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "日常",
-              "py": "rìcháng",
-              "type": "【形】",
-              "mean": "thường ngày, hàng ngày /",
-              "examples": [
-                "除了～工作，他晚上还要学习外语。",
-                "～生活 / ～工作 / ～事务"
+                "老王～自己的经历写成了一本书。",
+                "那位著名的画家～自己的一些画作送给了国家博物馆。"
               ],
               "is_proper": false,
-              "ex_py": "Chúle rìcháng gōngzuò, tā wǎnshàng háiyào xuéxíwàiyǔ.",
-              "ex_vi": "Ngoài công việc thường ngày, buổi tối anh ấy còn phải học ngoại ngữ."
+              "ex_py": "Lǎowáng jiāng zìjǐ de jīnglì xiěchéng le yī běnshū.",
+              "ex_vi": "Ông Vương đem những trải nghiệm của mình viết thành một cuốn sách."
             },
             {
-              "id": "tc2_11_6",
+              "id": "tc2_11_131",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "淡",
-              "py": "dàn",
-              "type": "【形】",
-              "mean": "nhạt, nhạt nhẽo /",
-              "examples": [
-                "这个汤太～了，再放一点儿盐吧。",
-                "菜很～ / 颜色很～ / 味道很～ / 感情～了"
-              ],
-              "is_proper": false,
-              "ex_py": "Zhège tāngtàidàn le, zàifàng yīdiǎn'ér yán ba.",
-              "ex_vi": "Canh này nhạt quá, cho thêm chút muối đi."
-            },
-            {
-              "id": "tc2_11_7",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "初中",
-              "py": "chūzhōng",
-              "type": "【名】",
-              "mean": "trung học cơ sở (cấp 2) /",
-              "examples": [
-                "他儿子今年十三岁，刚上～。",
-                "～生 / ～毕业 / ～三年级"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā érzi jīnnián shísānsuì, gāngshàng chūzhōng.",
-              "ex_vi": "Con trai anh ấy năm nay mười ba tuổi, mới vào cấp hai."
-            },
-            {
-              "id": "tc2_11_8",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "高中",
-              "py": "gāozhōng",
-              "type": "【名】",
-              "mean": "trung học phổ thông (cấp 3) /",
-              "examples": [
-                "～毕业以后，他考上了北京的大学。",
-                "～生 / ～毕业 / ～一年级"
-              ],
-              "is_proper": false,
-              "ex_py": "Gāozhōng bìyè yǐhòu, tā kǎoshàng le běijīng de dàxué.",
-              "ex_vi": "Tốt nghiệp cấp ba, cậu ấy đỗ đại học ở Bắc Kinh."
-            },
-            {
-              "id": "tc2_11_9",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "配",
-              "py": "pèi",
+              "hz": "吸引",
+              "py": "xīyǐn",
               "type": "【动】",
-              "mean": "phối, xứng, kết hợp /",
+              "mean": "thu hút, hấp dẫn",
               "examples": [
-                "① 这条绿裙子～这件红上衣,真难看。 / ② 他那么优秀,我可～不上他。"
+                "五颜六色的鲜花～了一大群蜜蜂。",
+                "～对方的注意",
+                "观众们被精彩的比赛～住了。"
               ],
-              "is_proper": false
+              "is_proper": false,
+              "ex_py": "Wǔyánliùsè de xiānhuā xīyǐn le yīdàqún mìfēng.",
+              "ex_vi": "Những bông hoa đủ màu sắc thu hút cả một đàn ong lớn."
             },
             {
-              "id": "tc2_11_10",
+              "id": "tc2_11_132",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "几度※",
-              "py": "jǐdù",
+              "hz": "至",
+              "py": "zhì",
+              "type": "【动】",
+              "mean": "đến, tới",
+              "examples": [
+                "银行开门时间为早上9点～下午5点。",
+                "北京～上海的列车很多。"
+              ],
+              "is_proper": false,
+              "ex_py": "Yínháng kāimén shíjiān wèi zǎoshàng 9 diǎnzhì xiàwǔ 5 diǎn.",
+              "ex_vi": "Giờ mở cửa của ngân hàng là từ 9 giờ sáng đến 5 giờ chiều."
+            },
+            {
+              "id": "tc2_11_133",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "阿婆",
+              "py": "āpó",
+              "type": "【名】",
+              "mean": "bà cụ (cách gọi phụ nữ lớn tuổi)",
+              "examples": [
+                "这位～一直生活在这里。"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèwèi āpó yìzhí shēnghuó zài zhèlǐ.",
+              "ex_vi": "Bà cụ này vẫn luôn sống ở đây."
+            },
+            {
+              "id": "tc2_11_134",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "满月",
+              "py": "mǎnyuè",
+              "type": "【动】",
+              "mean": "đầy tháng (trẻ sơ sinh)",
+              "examples": [
+                "孩子～的时候，父母要请亲朋好友吃饭。",
+                "在中国，孩子没～前，父母不会带他们出门。"
+              ],
+              "is_proper": false,
+              "ex_py": "Háizi mǎnyuè de shíhòu, fùmǔ yào qǐng qīnpénghǎoyǒu chīfàn.",
+              "ex_vi": "Khi con đầy tháng, bố mẹ phải mời họ hàng bạn bè ăn cơm."
+            },
+            {
+              "id": "tc2_11_135",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "如",
+              "py": "rú",
+              "type": "【动】",
+              "mean": "như, giống như",
+              "examples": [
+                "老王每天第一个到办公室，三十年～一日。",
+                "风景～画 / 心急～火 / 泪～雨下 / 吓得面～土色"
+              ],
+              "is_proper": false,
+              "ex_py": "Lǎowáng měitiān dìyīgè dào bàngōngshì, sān shíniánrúyīrì.",
+              "ex_vi": "Ông Vương ngày nào cũng đến văn phòng đầu tiên, ba mươi năm như một ngày."
+            },
+            {
+              "id": "tc2_11_136",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "土地",
+              "py": "tǔdì",
+              "type": "【名】",
+              "mean": "đất đai, mảnh đất",
+              "examples": [
+                "农民们非常爱自己的～。",
+                "～交易 / ～面积"
+              ],
+              "is_proper": false,
+              "ex_py": "Nóngmín men fēicháng ài zìjǐ de tǔdì.",
+              "ex_vi": "Những người nông dân rất yêu mảnh đất của mình."
+            },
+            {
+              "id": "tc2_11_137",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "旅游",
+              "py": "lǚyóu",
+              "type": "【动】",
+              "mean": "du lịch",
+              "examples": [
+                "寒假的时候，我打算去南方～。"
+              ],
+              "is_proper": false,
+              "ex_py": "Hánjià de shíhòu, wǒ dǎsuàn qù nánfāng lǚyóu.",
+              "ex_vi": "Kỳ nghỉ đông tôi định đi du lịch miền Nam."
+            },
+            {
+              "id": "tc2_11_138",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "名胜",
+              "py": "míngshèng",
+              "type": "【名】",
+              "mean": "danh lam thắng cảnh",
+              "examples": [
+                "北京有很多～，一个星期也看不完。",
+                "～古迹 / 风景～ / 参观～ / 保护～"
+              ],
+              "is_proper": false,
+              "ex_py": "Běijīng yǒu hěnduō míngshèng, yígè xīngqī yě kànbùwán.",
+              "ex_vi": "Bắc Kinh có rất nhiều danh thắng, một tuần cũng xem không hết."
+            },
+            {
+              "id": "tc2_11_139",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "纷纷※",
+              "py": "fēnfēn",
               "type": "【副】",
-              "mean": "vài lần, nhiều lần /",
+              "mean": "lũ lượt, liên tiếp, ào ào",
               "examples": [
-                "① 这个节目的演员们表演得太感人了,台下的观众～落泪。 / ② 因为经济困难,他们的婚礼～推迟。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_11",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "落泪",
-              "py": "luò lèi",
-              "type": "",
-              "mean": "rơi lệ, chảy nước mắt /",
-              "examples": [
-                "听了他的不幸故事,大家都感动得直～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_12",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "独生子女",
-              "py": "dúshēng zǐnǚ",
-              "type": "【名】",
-              "mean": "con một /",
-              "examples": [
-                "独生子 / 独生女",
-                "现在的年轻人很多都是～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_13",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "愿望",
-              "py": "yuànwàng",
-              "type": "【名】",
-              "mean": "nguyện vọng, ước muốn /",
-              "examples": [
-                "他的～是带父母去看一次大海。",
-                "美好的～ / 共同的～ / 实现～"
+                "这家公司换了老板以后，很多人～离开了这儿。",
+                "改革开放以后，外国人～来到中国，中国人～走向国外。"
               ],
               "is_proper": false,
-              "ex_py": "Tā de yuànwàng shì dài fùmǔ qù kàn yīcì dàhǎi.",
-              "ex_vi": "Nguyện vọng của anh ấy là đưa bố mẹ đi ngắm biển một lần."
+              "ex_py": "Zhèjiā gōngsī huàn le lǎobǎn yǐhòu, hěnduō rén fēnfēn líkāi le zhè'ér.",
+              "ex_vi": "Sau khi công ty này đổi chủ, rất nhiều người lũ lượt rời khỏi đây."
             },
             {
-              "id": "tc2_11_14",
+              "id": "tc2_11_140",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "各※",
-              "py": "gè",
-              "type": "【代】",
-              "mean": "các, mỗi (đại từ) /",
-              "examples": [
-                "～个 / ～位 / ～省 / ～市 / ～国",
-                "① 欢迎～位专家来我校参加学术会议。 / ② 开会时,大家～抒己见,讨论得非常热烈。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_15",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "自※",
-              "py": "zì",
-              "type": "【代】",
-              "mean": "tự, chính mình (đại từ) /",
-              "examples": [
-                "～觉 / ～愿 / ～私 / ～大 / ～满",
-                "① 经历了这次失败,他～责不已。 / ② 学习好不好主要靠～觉。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_16",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "抒※",
-              "py": "shū",
-              "type": "【动】",
-              "mean": "bày tỏ, thổ lộ /",
-              "examples": [
-                "她用写诗来抒发对家乡的感情。",
-                "～情 / ～怀"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā yòng xiěshī lái shūfā duì jiāxiāng de gǎnqíng.",
-              "ex_vi": "Cô ấy làm thơ để bày tỏ tình cảm với quê hương."
-            },
-            {
-              "id": "tc2_11_17",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "己※",
-              "py": "jǐ",
-              "type": "【代】",
-              "mean": "kỷ, bản thân (đại từ) /",
-              "examples": [
-                "他舍己救人，跳进河里救了那个孩子。",
-                "知己 / 己见 / 舍己为人 / 自己"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā shějǐjiùrén, tiàojìn hélǐ jiù le nàge háizi.",
-              "ex_vi": "Anh ấy quên mình cứu người, nhảy xuống sông cứu đứa bé đó."
-            },
-            {
-              "id": "tc2_11_18",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "见※",
-              "py": "jiàn",
-              "type": "【名】",
-              "mean": "kiến giải, ý kiến /",
-              "examples": [
-                "对这件事，每个人都有自己的见解。",
-                "意见 / 见解 / 偏见"
-              ],
-              "is_proper": false,
-              "ex_py": "Duì zhèjiàn shì, měigè rén dōu yǒu zìjǐ de jiànjiě.",
-              "ex_vi": "Về chuyện này, mỗi người đều có kiến giải riêng."
-            },
-            {
-              "id": "tc2_11_19",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "各抒己见",
-              "py": "gè shū jǐ jiàn",
-              "type": "",
-              "mean": "mỗi người phát biểu ý kiến riêng /",
-              "examples": [
-                "在昨天的班会上,大家就如何过元旦的问题～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_20",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "勉强",
-              "py": "miǎnqiǎng",
-              "type": "【动】【形】【副】",
-              "mean": "miễn cưỡng, gượng gạo /",
-              "examples": [
-                "① 既然他不愿意去,你就别～他了。 / ② 听到这个消息,他脸上露出了～的微笑。 / ③ 虽然他病还没好,但他还是～坚持来上班。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_21",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "难怪※",
-              "py": "nánguài",
-              "type": "【副】",
-              "mean": "thảo nào, chẳng trách /",
-              "examples": [
-                "① 听说小王在国外住了十年,～他的英语说得那么好。 / ② A: 他的自行车丢了。 B: ～他今天不高兴。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_22",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "特殊",
-              "py": "tèshū",
+              "hz": "悠久",
+              "py": "yōujiǔ",
               "type": "【形】",
-              "mean": "đặc biệt, đặc thù /",
+              "mean": "lâu đời",
               "examples": [
-                "～情况 / ～关系 / ～日子",
-                "这件事情情况～,需要特殊处理。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_23",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "往往※",
-              "py": "wǎngwǎng",
-              "type": "【副】",
-              "mean": "thường, thường hay (theo quy luật) /",
-              "examples": [
-                "① 星期六晚上大商店～人都很多。 / ② 独生子女在性格上～有一些明显的特点。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_24",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "基本",
-              "py": "jīběn",
-              "type": "【形】【副】",
-              "mean": "cơ bản /",
-              "examples": [
-                "～词汇 / ～人权 / ～规定",
-                "这篇小说我～上看懂了,但有一些词语不太明白。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_25",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "倾向",
-              "py": "qīngxiàng",
-              "type": "【动】【名】",
-              "mean": "khuynh hướng, xu hướng, thiên về /",
-              "examples": [
-                "① 我在找工作的时候,比较～于选择外资企业。 / ② 随着社会的不断发展,目前的结婚年龄有推迟的～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_26",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "集中",
-              "py": "jízhōng",
-              "type": "【动】",
-              "mean": "tập trung /",
-              "examples": [
-                "外面太吵了，我没办法～注意力。",
-                "～精力 / ～时间 / ～精力学习 / ～注意力听讲"
+                "中国是一个历史～的国家。",
+                "历史～"
               ],
               "is_proper": false,
-              "ex_py": "Wàimiàn tàichǎo le, wǒ méi bànfǎ jízhōng zhùyìlì.",
-              "ex_vi": "Bên ngoài ồn quá, tôi không tập trung được."
+              "ex_py": "Zhōngguó shì yígè lìshǐ yōujiǔ de guójiā.",
+              "ex_vi": "Trung Quốc là một đất nước có lịch sử lâu đời."
             },
             {
-              "id": "tc2_11_27",
+              "id": "tc2_11_141",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "承受",
-              "py": "chéngshòu",
-              "type": "【动】",
-              "mean": "gánh vác, chịu đựng /",
-              "examples": [
-                "他～不住这么大的压力，病倒了。",
-                "～压力 / ～重量 / ～痛苦 / ～得住 / ～不住"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā chéngshòu búzhù zhème dà de yālì, bìngdào le.",
-              "ex_vi": "Anh ấy không chịu nổi áp lực lớn như vậy nên đổ bệnh."
-            },
-            {
-              "id": "tc2_11_28",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "期望",
-              "py": "qīwàng",
-              "type": "【名】【动】",
-              "mean": "kỳ vọng, mong mỏi /",
-              "examples": [
-                "抱有很大的～ / 辜负(gūfù)了父母的～",
-                "父母～孩子学有所成。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_29",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "过度",
-              "py": "guòdù",
-              "type": "【副】",
-              "mean": "quá độ, quá mức /",
-              "examples": [
-                "～紧张会影响考试成绩。",
-                "～紧张 / ～兴奋 / ～保护 / ～关心 / 疲劳～"
-              ],
-              "is_proper": false,
-              "ex_py": "Guòdù jǐnzhāng huì yǐngxiǎng kǎoshìchéngjì.",
-              "ex_vi": "Căng thẳng quá mức sẽ ảnh hưởng đến kết quả thi."
-            },
-            {
-              "id": "tc2_11_30",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "保护",
-              "py": "bǎohù",
-              "type": "【动】",
-              "mean": "bảo vệ /",
-              "examples": [
-                "夏天出门要戴墨镜，～眼睛。",
-                "～环境 / ～儿童 / ～眼睛 / 受到～"
-              ],
-              "is_proper": false,
-              "ex_py": "Xiàtiān chūmén yào dài mòjìng, bǎohù yǎnjīng.",
-              "ex_vi": "Mùa hè ra ngoài nên đeo kính râm để bảo vệ mắt."
-            },
-            {
-              "id": "tc2_11_31",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "缺乏",
-              "py": "quēfá",
-              "type": "【动】",
-              "mean": "thiếu thốn, thiếu (trừu tượng) /",
-              "examples": [
-                "他～信心，总觉得自己做不好。",
-                "～经验 / ～信心 / ～能力 / ～营养 / ～睡眠"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā quēfá xìnxīn, zǒng juéde zìjǐ zuò bùhǎo.",
-              "ex_vi": "Cậu ấy thiếu tự tin, lúc nào cũng nghĩ mình làm không tốt."
-            },
-            {
-              "id": "tc2_11_32",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "独立",
-              "py": "dúlì",
-              "type": "【动】【形】",
-              "mean": "độc lập /",
-              "examples": [
-                "国家～ / 宣布～",
-                "现在的孩子生活～能力比较差。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_33",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "资格",
-              "py": "zīgé",
-              "type": "【名】",
-              "mean": "tư cách /",
-              "examples": [
-                "你没学过法律，没有～当律师。",
-                "律师～ / 教师～ / (没)有～参加比赛",
-                "老王在我们公司～最老,大家都非常敬重他。"
-              ],
-              "is_proper": false,
-              "ex_py": "Nǐ méixuéguò fǎlǜ, méiyǒu zīgé dāng lǜshī.",
-              "ex_vi": "Bạn chưa học luật, không có tư cách làm luật sư."
-            },
-            {
-              "id": "tc2_11_34",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "粗暴",
-              "py": "cūbào",
-              "type": "【形】",
-              "mean": "thô bạo, cục cằn /",
-              "examples": [
-                "他态度很～，对孩子又打又骂。",
-                "态度～ / 脾气～ / 行为～ / 方式～"
-              ],
-              "is_proper": false,
-              "ex_py": "Tā tàidù hěn cūbào, duì háizi yòudǎyòumà.",
-              "ex_vi": "Thái độ anh ta rất thô bạo, vừa đánh vừa mắng con."
-            },
-            {
-              "id": "tc2_11_35",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "剥夺",
-              "py": "bōduó",
-              "type": "【动】",
-              "mean": "tước đoạt, bóc lột /",
-              "examples": [
-                "谁也不能～孩子上学的权利。",
-                "～权利 / ～自由 / ～资格"
-              ],
-              "is_proper": false,
-              "ex_py": "Shuí yě bùnéng bōduó háizi shàngxué de quánlì.",
-              "ex_vi": "Không ai được tước đoạt quyền đi học của trẻ em."
-            },
-            {
-              "id": "tc2_11_36",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "自由",
-              "py": "zìyóu",
-              "type": "【名】【形】",
-              "mean": "tự do /",
-              "examples": [
-                "一个人生活很～，想做什么就做什么。",
-                "言论～ / 婚姻～ / 人身～ / 争取～",
-                "～恋爱 / ～发展 / ～市场 / 时间很～"
-              ],
-              "is_proper": false,
-              "ex_py": "Yígè rén shēnghuó hěn zìyóu, xiǎng zuò shénme jiù zuò shénme.",
-              "ex_vi": "Sống một mình rất tự do, muốn làm gì thì làm."
-            },
-            {
-              "id": "tc2_11_37",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "痛恨",
-              "py": "tònghèn",
-              "type": "【动】",
-              "mean": "căm hận, ghét cay ghét đắng /",
-              "examples": [
-                "人们十分～那些不讲信用、到处欺骗别人的人。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_38",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "甚至※",
-              "py": "shènzhì",
-              "type": "【副】",
-              "mean": "thậm chí /",
-              "examples": [
-                "① 小王这个人不爱说话,每天在办公室里很少说话,～连一句废话也没有。 / ② 这个字太难了,别说学生不认识,～连老师也可能不认识。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_39",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "心狠",
-              "py": "xīn hěn",
-              "type": "",
-              "mean": "nhẫn tâm, lòng dạ độc ác /",
-              "examples": [
-                "狠心",
-                "这个人真是～,竟然连自己的亲生父母都不管。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_40",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "逃跑",
-              "py": "táo pǎo",
-              "type": "",
-              "mean": "chạy trốn, bỏ trốn /",
-              "examples": [
-                "犯人～了 / 从学校～出来"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_41",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "看作※",
-              "py": "kànzuò",
-              "type": "【动】",
-              "mean": "coi là, xem như là /",
-              "examples": [
-                "① 老师把学生～自己的孩子。 / ② 很多人把养宠物～生活中的一部分。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_42",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "私有财产",
-              "py": "sīyǒu cáichǎn",
-              "type": "【名】",
-              "mean": "tài sản cá nhân, tư hữu /",
-              "examples": [
-                "这座房子是他的～，别人不能随便进。",
-                "公有财产 / 个人财产"
-              ],
-              "is_proper": false,
-              "ex_py": "Zhèzuò fángzi shì tā de sīyǒucáichǎn, biérén bùnéng suíbiàn jìn.",
-              "ex_vi": "Ngôi nhà này là tài sản riêng của ông ấy, người khác không được tùy tiện vào."
-            },
-            {
-              "id": "tc2_11_43",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "财产",
-              "py": "cáichǎn",
-              "type": "【名】",
-              "mean": "tài sản /",
-              "examples": [
-                "老人去世前，把～都留给了女儿。",
-                "国家～ / 集体～ / 个人～ / 保护～"
-              ],
-              "is_proper": false,
-              "ex_py": "Lǎorén qùshì qián, bǎ cáichǎn dōu liúgěi le nǚ'ér.",
-              "ex_vi": "Trước khi mất, cụ già để lại hết tài sản cho con gái."
-            },
-            {
-              "id": "tc2_11_44",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "消费",
-              "py": "xiāofèi",
-              "type": "【动】【名】",
-              "mean": "tiêu dùng, tiêu xài /",
-              "examples": [
-                "～水平 / 引导～ / 高～ / 免费",
-                "这家餐厅的～太高了,我们换一家吧。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_45",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "观念",
-              "py": "guānniàn",
-              "type": "【名】",
-              "mean": "quan niệm /",
-              "examples": [
-                "年轻人和老人的消费～很不一样。",
-                "思想～ / 消费～ / 传统～ / 新～ / 旧～"
-              ],
-              "is_proper": false,
-              "ex_py": "Niánqīngrén hé lǎorén de xiāofèi guānniàn hěn bù yīyàng.",
-              "ex_vi": "Quan niệm tiêu dùng của người trẻ và người già rất khác nhau."
-            },
-            {
-              "id": "tc2_11_46",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "平等",
-              "py": "píngděng",
-              "type": "【形】",
-              "mean": "bình đẳng /",
-              "examples": [
-                "男女～ / 机会～ / 法律面前人人～",
-                "夫妻之间应该建立一种～的关系。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_47",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "由于※",
-              "py": "yóuyú",
-              "type": "【介】",
-              "mean": "do, bởi vì /",
-              "examples": [
-                "① ～天气原因,今天的足球比赛推迟。 / ② ～多年战争,这个国家的经济发展非常缓慢。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_48",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "心理",
-              "py": "xīnlǐ",
-              "type": "【名】",
-              "mean": "tâm lý /",
-              "examples": [
-                "考试以前紧张是很正常的～。",
-                "～学 / ～疾病 / ～医生 / 消费～ / 考试～ / ～状态"
-              ],
-              "is_proper": false,
-              "ex_py": "Kǎoshì yǐqián jǐnzhāng shì hěn zhèngcháng de xīnlǐ.",
-              "ex_vi": "Căng thẳng trước kỳ thi là tâm lý rất bình thường."
-            },
-            {
-              "id": "tc2_11_49",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "而※",
-              "py": "ér",
+              "hz": "则※",
+              "py": "zé",
               "type": "【连】",
-              "mean": "mà, mà lại, nhưng (liên từ) /",
+              "mean": "thì, còn thì (nêu sự đối lập, đứng ở vế sau)",
               "examples": [
-                "① 独生子女在性格上有往往比较集中、承受力弱的倾向,～非独生子女往往比较独立。 / ② 这种新产品质量好～价格便宜,非常受市民欢迎。"
+                "婚姻就像一座城，城外的人想进去，城里的人～想出来。"
               ],
-              "is_proper": false
+              "is_proper": false,
+              "ex_py": "Hūnyīn jiù xiàng yīzuò chéng, chéngwài de rén xiǎng jìnqù, chénglǐ de rén zé xiǎng chūlái.",
+              "ex_vi": "Hôn nhân giống như một tòa thành, người ở ngoài muốn vào, còn người ở trong thì lại muốn ra."
             },
             {
-              "id": "tc2_11_50",
+              "id": "tc2_11_142",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "长辈",
-              "py": "zhǎngbèi",
+              "hz": "大批※",
+              "py": "dàpī",
+              "type": "【形】",
+              "mean": "hàng loạt, số lượng lớn",
+              "examples": [
+                "最近几年～海外留学生回到了国内。",
+                "～图书资料 / ～知识分子"
+              ],
+              "is_proper": false,
+              "ex_py": "Zuìjìn jǐnián dàpī hǎiwài liúxuéshēng huídào le guónèi.",
+              "ex_vi": "Mấy năm gần đây, hàng loạt du học sinh ở nước ngoài đã về nước."
+            },
+            {
+              "id": "tc2_11_143",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "游人",
+              "py": "yóurén",
               "type": "【名】",
-              "mean": "bề trên, bậc tiền bối, trưởng bối /",
+              "mean": "du khách, người đi chơi",
               "examples": [
-                "晚辈",
-                "对待～要有礼貌。"
+                "今年我们公园进口了很多珍贵的花草供～欣赏。",
+                "办公区，～止步！"
               ],
-              "is_proper": false
+              "is_proper": false,
+              "ex_py": "Jīnnián wǒmen gōngyuán jìnkǒu le hěnduō zhēnguì de huācǎo gōng yóurén xīnshǎng.",
+              "ex_vi": "Năm nay công viên chúng tôi nhập nhiều hoa cỏ quý để du khách thưởng ngoạn."
             },
             {
-              "id": "tc2_11_51",
+              "id": "tc2_11_144",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "晚辈",
-              "py": "wǎnbèi",
-              "type": "【名】",
-              "mean": "bậc hậu bối, con cháu, vãn bối /",
-              "examples": [
-                "长辈应该关心和爱护～。"
-              ],
-              "is_proper": false
-            },
-            {
-              "id": "tc2_11_52",
-              "book_id": "tc2",
-              "book_name": "Trung Cấp 2",
-              "lesson_num": 11,
-              "lesson_title": "周庄",
-              "hz": "沟通",
-              "py": "gōutōng",
+              "hz": "促进",
+              "py": "cùjìn",
               "type": "【动】",
-              "mean": "giao tiếp, kết nối, thông suốt /",
+              "mean": "thúc đẩy",
               "examples": [
-                "～感情 / ～思想 / 进行～ / 缺少～",
-                "父母和孩子之间应该多一些～,少一些粗暴。"
+                "这次活动～了两国的文化交流。",
+                "～经济发展 / ～中外文化交流"
               ],
-              "is_proper": false
+              "is_proper": false,
+              "ex_py": "Zhècì huódòng cùjìn le liǎngguó de wénhuàjiāoliú.",
+              "ex_vi": "Hoạt động lần này đã thúc đẩy giao lưu văn hóa giữa hai nước."
             },
             {
-              "id": "tc2_11_53",
+              "id": "tc2_11_145",
               "book_id": "tc2",
               "book_name": "Trung Cấp 2",
               "lesson_num": 11,
               "lesson_title": "周庄",
-              "hz": "生前",
-              "py": "shēngqián",
+              "hz": "商业",
+              "py": "shāngyè",
               "type": "【名】",
-              "mean": "lúc sinh thời, khi còn sống /",
+              "mean": "thương mại, thương nghiệp",
               "examples": [
-                "死后",
-                "这位老人生前是一位著名的桥梁设计专家。"
+                "这里是城市的～中心，商店特别多。",
+                "～区 / ～中心 / ～活动 / 发展～"
               ],
-              "is_proper": false
+              "is_proper": false,
+              "ex_py": "Zhèlǐ shì chéngshì de shāngyè zhōngxīn, shāngdiàn tèbié duō.",
+              "ex_vi": "Đây là trung tâm thương mại của thành phố, cửa hàng đặc biệt nhiều."
+            },
+            {
+              "id": "tc2_11_146",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "古老",
+              "py": "gǔlǎo",
+              "type": "【形】",
+              "mean": "cổ xưa, lâu đời",
+              "examples": [
+                "这座～的小镇吸引了很多游客。",
+                "～的民族 / ～的国家 / ～的文化 / ～的建筑"
+              ],
+              "is_proper": false,
+              "ex_py": "Zhèzuò gǔlǎo de xiǎozhèn xīyǐn le hěnduō yóukè.",
+              "ex_vi": "Thị trấn cổ xưa này thu hút rất nhiều du khách."
+            },
+            {
+              "id": "tc2_11_147",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "结合",
+              "py": "jiéhé",
+              "type": "【动】",
+              "mean": "kết hợp",
+              "examples": [
+                "请大家～自己的生活经历写一篇作文。",
+                "① 各国的经济发展要～本国的具体情况。 / ② 学校教育、家庭教育、社会教育三者互相～才能有较好的效果。"
+              ],
+              "is_proper": false,
+              "ex_py": "Qǐng dàjiā jiéhé zìjǐ de shēnghuó jīnglì xiě yīpiān zuòwén.",
+              "ex_vi": "Mời mọi người kết hợp với trải nghiệm sống của mình để viết một bài văn."
+            },
+            {
+              "id": "tc2_11_148",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "长途",
+              "py": "chángtú",
+              "type": "【名】",
+              "mean": "đường dài",
+              "examples": [
+                "从这儿到上海，坐～汽车要六个小时。",
+                "～电话 / ～汽车 / ～旅行"
+              ],
+              "is_proper": false,
+              "ex_py": "Cóng zhè'ér dào shànghǎi, zuò chángtú qìchē yào liùgè xiǎoshí.",
+              "ex_vi": "Từ đây đến Thượng Hải đi xe khách đường dài mất sáu tiếng."
+            },
+            {
+              "id": "tc2_11_149",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "旅馆",
+              "py": "lǚguǎn",
+              "type": "【名】",
+              "mean": "nhà nghỉ, khách sạn",
+              "examples": [
+                "我们在火车站附近找了一家便宜的～。",
+                "一家～ / 住～"
+              ],
+              "is_proper": false,
+              "ex_py": "Wǒmen zài huǒchēzhàn fùjìn zhǎo le yījiā piányi de lǚguǎn.",
+              "ex_vi": "Chúng tôi tìm được một nhà nghỉ rẻ ở gần ga tàu."
+            },
+            {
+              "id": "tc2_11_150",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "周庄",
+              "py": "Zhōuzhuāng",
+              "type": "【专名】",
+              "mean": "Chu Trang (thị trấn nằm giữa Tô Châu và Thượng Hải)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_151",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "江南",
+              "py": "Jiāngnán",
+              "type": "【专名】",
+              "mean": "Giang Nam (vùng phía nam hạ lưu Trường Giang, gồm nam Giang Tô, nam An Huy và bắc Chiết Giang)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_152",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "上海虹桥机场",
+              "py": "Shànghǎi Hóngqiáo Jīchǎng",
+              "type": "【专名】",
+              "mean": "Sân bay Hồng Kiều Thượng Hải",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_153",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "明朝",
+              "py": "Míng cháo",
+              "type": "【专名】",
+              "mean": "triều Minh",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_154",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "清朝",
+              "py": "Qīng cháo",
+              "type": "【专名】",
+              "mean": "triều Thanh",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_155",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "沈厅",
+              "py": "Shěntīng",
+              "type": "【专名】",
+              "mean": "Thẩm Sảnh (tên một khu nhà vườn ở Chu Trang)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_156",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "张厅",
+              "py": "Zhāngtīng",
+              "type": "【专名】",
+              "mean": "Trương Sảnh (tên một khu nhà vườn ở Chu Trang)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_157",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "双桥",
+              "py": "Shuāngqiáo",
+              "type": "【专名】",
+              "mean": "Song Kiều, cầu Đôi (tên cầu ở Chu Trang)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_158",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "陈逸飞",
+              "py": "Chén Yìfēi",
+              "type": "【专名】",
+              "mean": "Trần Dật Phi (họa sĩ nổi tiếng Trung Quốc)",
+              "examples": [],
+              "is_proper": true
+            },
+            {
+              "id": "tc2_11_159",
+              "book_id": "tc2",
+              "book_name": "Trung Cấp 2",
+              "lesson_num": 11,
+              "lesson_title": "周庄",
+              "hz": "邓小平",
+              "py": "Dèng Xiǎopíng",
+              "type": "【专名】",
+              "mean": "Đặng Tiểu Bình (cựu lãnh đạo Trung Quốc)",
+              "examples": [],
+              "is_proper": true
             }
           ],
           "readings": [
@@ -19558,14 +19691,18 @@
               "sub_id": "bai11-baikhoa",
               "title": "Bài khóa",
               "audio": "audio/Trung cap 2/第11课 Bai Khoa.mp3",
-              "chinese_html": "<!-- Tiêu đề -->\n                <span class=\"block\" style=\"text-align: center; font-weight: bold; margin: 20px 0;\"><ruby>周庄<rt>Zhōuzhuāng</rt></ruby></span>\n\n                <!-- Đoạn 1 -->\n                <span class=\"block\"><span class=\"indent\"></span>【1】<ruby>上<rt>Shàng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>天堂<rt>tiāntáng</rt></ruby>，<ruby>下<rt>xià</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>苏杭<rt>Sū-Háng</rt></ruby>，<ruby>中间<rt>zhōngjiān</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>个<rt>gè</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>。</span>\n\n                <!-- Đoạn 2 -->\n                <span class=\"block\"><span class=\"indent\"></span>【2】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>个<rt>gè</rt></ruby><ruby>具有<rt>jùyǒu</rt></ruby>900<ruby>多<rt>duō</rt></ruby><ruby>年<rt>nián</rt></ruby><ruby>历史<rt>lìshǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby>。 <ruby>它<rt>Tā</rt></ruby><ruby>位于<rt>wèiyú</rt></ruby><ruby>上海<rt>Shànghǎi</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby><ruby>之间<rt>zhījiān</rt></ruby>，<ruby>距离<rt>jùlí</rt></ruby><ruby>上海<rt>Shànghǎi</rt></ruby><ruby>虹桥<rt>Hóngqiáo</rt></ruby><ruby>机场<rt>jīchǎng</rt></ruby>65<ruby>公里<rt>gōnglǐ</rt></ruby>，<ruby>距离<rt>jùlí</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby><ruby>城<rt>chéng</rt></ruby><ruby>大约<rt>dàyuē</rt></ruby>38<ruby>公里<rt>gōnglǐ</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>面积<rt>miànjī</rt></ruby><ruby>有<rt>yǒu</rt></ruby>80<ruby>平方公里<rt>píngfāng gōnglǐ</rt></ruby>，<ruby>人口<rt>rénkǒu</rt></ruby><ruby>大约<rt>dàyuē</rt></ruby><ruby>是<rt>shì</rt></ruby>13.8<ruby>万<rt>wàn</rt></ruby>。 <ruby>由于<rt>Yóuyú</rt></ruby><ruby>过去<rt>guòqù</rt></ruby><ruby>交通<rt>jiāotōng</rt></ruby><ruby>不便<rt>búbiàn</rt></ruby>，<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>跟<rt>gēn</rt></ruby><ruby>外界<rt>wàijiè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>接触<rt>jiēchù</rt></ruby><ruby>不像<rt>búxiàng</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby>、<ruby>上海<rt>Shànghǎi</rt></ruby><ruby>那么<rt>nàme</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>所以<rt>suǒyǐ</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>较好地<rt>jiàohǎode</rt></ruby><ruby>保存<rt>bǎocún</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>古代<rt>gǔdài</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>面貌<rt>miànmào</rt></ruby>。 <ruby>在这里<rt>Zài zhèlǐ</rt></ruby>，50%<ruby>以上<rt>yǐshàng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>房子<rt>fángzi</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>明清<rt>Míng-Qīng</rt></ruby><ruby>时候<rt>shíhou</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>建筑<rt>jiànzhù</rt></ruby>。 <ruby>过去<rt>Guòqù</rt></ruby><ruby>一些<rt>yìxiē</rt></ruby><ruby>富人<rt>fùrén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>院子<rt>yuànzi</rt></ruby>，<ruby>如今<rt>rújīn</rt></ruby><ruby>已<rt>yǐ</rt></ruby><ruby>变成<rt>biànchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>供<rt>gōng</rt></ruby><ruby>人们<rt>rénmen</rt></ruby><ruby>参观<rt>cānguān</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>园林<rt>yuánlín</rt></ruby>，<ruby>例如<rt>lìrú</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>名<rt>míng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>沈厅<rt>Shěntīng</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>张厅<rt>Zhāngtīng</rt></ruby>。</span>\n\n                <!-- Đoạn 3 -->\n                <span class=\"block\"><span class=\"indent\"></span>【3】<ruby>作为<rt>Zuòwéi</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>代表<rt>dàibiǎo</rt></ruby>，<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>一个<rt>yígè</rt></ruby><ruby>水<rt>shuǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby>，<ruby>到处<rt>dàochù</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>河<rt>hé</rt></ruby>、<ruby>有<rt>yǒu</rt></ruby><ruby>水<rt>shuǐ</rt></ruby>，<ruby>这些<rt>zhèxiē</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>连<rt>lián</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>像<rt>xiàng</rt></ruby><ruby>一个<rt>yígè</rt></ruby>“<ruby>井<rt>jǐng</rt></ruby>”<ruby>字<rt>zì</rt></ruby>。 <ruby>河上<rt>Héshàng</rt></ruby><ruby>常常<rt>chángcháng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>小船<rt>xiǎochuán</rt></ruby><ruby>经过<rt>jīngguò</rt></ruby>，<ruby>船上<rt>chuánshàng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>妇女<rt>fùnǚ</rt></ruby><ruby>头<rt>tóu</rt></ruby><ruby>上<rt>shang</rt></ruby><ruby>包着<rt>bāozhe</rt></ruby><ruby>一块<rt>yíkuài</rt></ruby><ruby>花<rt>huā</rt></ruby><ruby>毛巾<rt>máojīn</rt></ruby><ruby>或<rt>huò</rt></ruby><ruby>一块<rt>yíkuài</rt></ruby><ruby>蓝布<rt>lánbù</rt></ruby>，<ruby>穿着<rt>chuānzhe</rt></ruby><ruby>传统<rt>chuántǒng</rt></ruby><ruby>服装<rt>fúzhuāng</rt></ruby>，<ruby>一边<rt>yìbiān</rt></ruby><ruby>摇着<rt>yáozhe</rt></ruby><ruby>船<rt>chuán</rt></ruby>，<ruby>一边<rt>yìbiān</rt></ruby><ruby>唱着<rt>chàngzhe</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>民歌<rt>míngē</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>桥<rt>qiáo</rt></ruby><ruby>自然<rt>zìrán</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>其中<rt>qízhōng</rt></ruby><ruby>最<rt>zuì</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>双桥<rt>Shuāngqiáo</rt></ruby>。 <ruby>双桥<rt>Shuāngqiáo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>桥洞<rt>qiáodòng</rt></ruby><ruby>一方<rt>yìfāng</rt></ruby><ruby>一圆<rt>yìyuán</rt></ruby>，<ruby>两座<rt>liǎngzuò</rt></ruby><ruby>桥<rt>qiáo</rt></ruby><ruby>连<rt>lián</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby>，<ruby>形成<rt>xíngchéng</rt></ruby><ruby>一个<rt>yígè</rt></ruby>90°<ruby>的<rt>de</rt></ruby><ruby>角<rt>jiǎo</rt></ruby>，<ruby>你<rt>nǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>两只脚<rt>liǎngzhījiǎo</rt></ruby><ruby>可以<rt>kěyǐ</rt></ruby><ruby>分别<rt>fēnbié</rt></ruby><ruby>同时<rt>tóngshí</rt></ruby><ruby>站在<rt>zhànzài</rt></ruby><ruby>两座<rt>liǎngzuò</rt></ruby><ruby>桥<rt>qiáo</rt></ruby><ruby>上<rt>shang</rt></ruby>。 <ruby>双桥<rt>Shuāngqiáo</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby>，<ruby>不仅<rt>bùjǐn</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>因为<rt>yīnwèi</rt></ruby><ruby>它们<rt>tāmen</rt></ruby><ruby>形状<rt>xíngzhuàng</rt></ruby><ruby>独特<rt>dútè</rt></ruby>，<ruby>还<rt>hái</rt></ruby><ruby>因为<rt>yīnwèi</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>它们<rt>tāmen</rt></ruby><ruby>让<rt>ràng</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>走向<rt>zǒuxiàng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby>，<ruby>让<rt>ràng</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby><ruby>开始<rt>kāishǐ</rt></ruby><ruby>了解<rt>liǎojiě</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>。 <ruby>当年<rt>Dāngnián</rt></ruby>，<ruby>已故<rt>yǐgù</rt></ruby><ruby>著名<rt>zhùmíng</rt></ruby><ruby>画家<rt>huàjiā</rt></ruby><ruby>陈逸飞<rt>Chén Yìfēi</rt></ruby><ruby>画了<rt>huàle</rt></ruby><ruby>一幅<rt>yìfú</rt></ruby>《<ruby>故乡<rt>Gùxiāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>回忆<rt>huíyì</rt></ruby>》。 <ruby>这幅画<rt>Zhèfúhuà</rt></ruby><ruby>被<rt>bèi</rt></ruby><ruby>美国<rt>Měiguó</rt></ruby><ruby>一位<rt>yíwèi</rt></ruby><ruby>石油<rt>shíyóu</rt></ruby><ruby>大王<rt>dàwáng</rt></ruby><ruby>买<rt>mǎi</rt></ruby><ruby>去<rt>qù</rt></ruby>。 <ruby>后来<rt>Hòulái</rt></ruby><ruby>这位<rt>zhèwèi</rt></ruby><ruby>石油<rt>shíyóu</rt></ruby><ruby>大王<rt>dàwáng</rt></ruby><ruby>访问<rt>fǎngwèn</rt></ruby><ruby>中国<rt>Zhōngguó</rt></ruby><ruby>时<rt>shí</rt></ruby>，<ruby>将<rt>jiāng</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>送给<rt>sònggěi</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>中国<rt>Zhōngguó</rt></ruby><ruby>当时<rt>dāngshí</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>国家<rt>guójiā</rt></ruby><ruby>领导人<rt>lǐngdǎorén</rt></ruby><ruby>邓小平<rt>Dèng Xiǎopíng</rt></ruby>。 <ruby>邓小平<rt>Dèng Xiǎopíng</rt></ruby><ruby>被<rt>bèi</rt></ruby><ruby>画中<rt>huàzhōng</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby><ruby>所<rt>suǒ</rt></ruby><ruby>吸引<rt>xīyǐn</rt></ruby>，<ruby>就很<rt>jiùhěn</rt></ruby><ruby>想<rt>xiǎng</rt></ruby><ruby>知道<rt>zhīdào</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>是什么<rt>shìshénme</rt></ruby><ruby>地方<rt>dìfang</rt></ruby>。 <ruby>后来<rt>Hòulái</rt></ruby><ruby>他<rt>tā</rt></ruby><ruby>了解到<rt>liǎojiědào</rt></ruby>，<ruby>原来<rt>yuánlái</rt></ruby><ruby>这<rt>zhè</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>双桥<rt>Shuāngqiáo</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>从此<rt>cóngcǐ</rt></ruby><ruby>越来越<rt>yuèláiyuè</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby>。</span>\n\n                <!-- Đoạn 4 -->\n                <span class=\"block\"><span class=\"indent\"></span>【4】<ruby>因为<rt>Yīnwèi</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>水<rt>shuǐ</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>过去<rt>guòqù</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>很多<rt>hěnduō</rt></ruby><ruby>与<rt>yǔ</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>有关<rt>yǒuguān</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>活动<rt>huódòng</rt></ruby>。 <ruby>例如<rt>Lìrú</rt></ruby>，<ruby>每年<rt>měinián</rt></ruby><ruby>春天<rt>chūntiān</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>秋天<rt>qiūtiān</rt></ruby><ruby>到了<rt>dàole</rt></ruby><ruby>收获<rt>shōuhuò</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>时候<rt>shíhou</rt></ruby>，<ruby>或者<rt>huòzhě</rt></ruby><ruby>有人<rt>yǒuren</rt></ruby><ruby>结婚<rt>jiéhūn</rt></ruby>，<ruby>人们<rt>rénmen</rt></ruby><ruby>常常<rt>chángcháng</rt></ruby><ruby>会<rt>huì</rt></ruby><ruby>举行<rt>jǔxíng</rt></ruby><ruby>摇船<rt>yáochuán</rt></ruby><ruby>比赛<rt>bǐsài</rt></ruby>。 <ruby>如果<rt>Rúguǒ</rt></ruby><ruby>天气<rt>tiānqì</rt></ruby><ruby>好<rt>hǎo</rt></ruby>，<ruby>到了<rt>dàole</rt></ruby><ruby>晚上<rt>wǎnshang</rt></ruby>，<ruby>人们<rt>rénmen</rt></ruby><ruby>还会<rt>háihuì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>船上<rt>chuánshàng</rt></ruby><ruby>点着<rt>diǎnzhe</rt></ruby><ruby>各种<rt>gèzhǒng</rt></ruby><ruby>颜色<rt>yánsè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>灯<rt>dēng</rt></ruby>，<ruby>几十条<rt>jǐshítiáo</rt></ruby><ruby>船<rt>chuán</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>像<rt>xiàng</rt></ruby><ruby>一条<rt>yìtiáo</rt></ruby><ruby>五颜六色<rt>wǔyánliùsè</rt></ruby><ruby>的<rt>de</rt></ruby>“<ruby>龙<rt>lóng</rt></ruby>”。 <ruby>这条<rt>Zhètiáo</rt></ruby>“<ruby>龙<rt>lóng</rt></ruby>”<ruby>从头至尾<rt>cóngtóuzhìwěi</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>几十里<rt>jǐshílǐ</rt></ruby><ruby>长<rt>cháng</rt></ruby>，<ruby>它<rt>tā</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>音乐<rt>yīnyuè</rt></ruby><ruby>声<rt>shēng</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>慢慢地<rt>mànmànde</rt></ruby><ruby>向前<rt>xiàngqián</rt></ruby><ruby>游动<rt>yóudòng</rt></ruby>，<ruby>给人<rt>gěirén</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>感觉<rt>gǎnjué</rt></ruby><ruby>既<rt>jì</rt></ruby><ruby>浪漫<rt>làngmàn</rt></ruby><ruby>又<rt>yòu</rt></ruby><ruby>美丽<rt>měilì</rt></ruby>。</span>\n\n                <!-- Đoạn 5 -->\n                <span class=\"block\"><span class=\"indent\"></span>【5】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>爱<rt>ài</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>而且<rt>érqiě</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>很多<rt>hěnduō</rt></ruby><ruby>讲究<rt>jiǎngjiu</rt></ruby>，<ruby>比如<rt>bǐrú</rt></ruby>“<ruby>阿婆茶<rt>Āpó-chá</rt></ruby>”<ruby>、“<rt></rt></ruby><ruby>春茶<rt>chūnchá</rt></ruby>”<ruby>和<rt>hé</rt></ruby>“<ruby>满月茶<rt>mǎnyuèchá</rt></ruby>”<ruby>等等<rt>děngděng</rt></ruby>。 <ruby>在<rt>Zài</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>，<ruby>你<rt>nǐ</rt></ruby><ruby>经常<rt>jīngcháng</rt></ruby><ruby>可以看到<rt>kěyǐ kàndào</rt></ruby><ruby>六七十岁<rt>liùqīshísuì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>老太太<rt>lǎotàitai</rt></ruby><ruby>们<rt>men</rt></ruby><ruby>坐<rt>zuò</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>、<ruby>吃<rt>chī</rt></ruby><ruby>小吃<rt>xiǎochī</rt></ruby>。 <ruby>这就是<rt>Zhè jiùshì</rt></ruby><ruby>所谓<rt>suǒwèi</rt></ruby><ruby>的<rt>de</rt></ruby>“<ruby>阿婆茶<rt>Āpó-chá</rt></ruby>”。<ruby>“<rt></rt></ruby><ruby>春茶<rt>chūnchá</rt></ruby>”<ruby>是指<rt>shìzhǐ</rt></ruby><ruby>每年<rt>měinián</rt></ruby><ruby>春节<rt>chūnjié</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>时候<rt>shíhou</rt></ruby><ruby>到<rt>dào</rt></ruby><ruby>别人<rt>biérén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>每天<rt>měitiān</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>一家<rt>yìjiā</rt></ruby>，<ruby>一直到<rt>yìzhídào</rt></ruby><ruby>所有人<rt>suǒyǒurén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>去过<rt>qùguò</rt></ruby><ruby>才<rt>cái</rt></ruby><ruby>结束<rt>jiéshù</rt></ruby>。 <ruby>“<rt></rt></ruby><ruby>满月茶<rt>mǎnyuèchá</rt></ruby>”<ruby>则<rt>zé</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>孩子<rt>háizi</rt></ruby><ruby>出生<rt>chūshēng</rt></ruby><ruby>一个月<rt>yígèyuè</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>请<rt>qǐng</rt></ruby><ruby>亲戚<rt>qīnqi</rt></ruby><ruby>朋友<rt>péngyou</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>庆祝<rt>qìngzhù</rt></ruby><ruby>孩子<rt>háizi</rt></ruby><ruby>满月<rt>mǎnyuè</rt></ruby>。</span>\n\n                <!-- Đoạn 6 -->\n                <span class=\"block\"><span class=\"indent\"></span>【6】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>最大<rt>zuìdà</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>特点<rt>tèdiǎn</rt></ruby><ruby>就是<rt>jiùshì</rt></ruby><ruby>小桥<rt>xiǎoqiáo</rt></ruby>、<ruby>流水<rt>liúshuǐ</rt></ruby>、<ruby>人家<rt>rénjiā</rt></ruby>。 <ruby>这里<rt>Zhèlǐ</rt></ruby><ruby>春夏秋冬<rt>Chūn-xià-qiū-dōng</rt></ruby>，<ruby>一年四季<rt>yìnián sìjì</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby><ruby>如画<rt>rúhuà</rt></ruby>。 <ruby>历史<rt>Lìshǐ</rt></ruby><ruby>上<rt>shang</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>这<rt>zhè</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>土地<rt>tǔdì</rt></ruby><ruby>上<rt>shang</rt></ruby>，<ruby>一直<rt>yìzhí</rt></ruby><ruby>过着<rt>guòzhe</rt></ruby><ruby>平静<rt>píngjìng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby>。 <ruby>可是<rt>Kěshì</rt></ruby>，<ruby>现在<rt>xiànzài</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>一下子<rt>yíxiàzi</rt></ruby><ruby>变成<rt>biànchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>旅游<rt>lǚyóu</rt></ruby><ruby>名胜<rt>míngshèng</rt></ruby>，<ruby>热闹<rt>rènao</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>起来<rt>qǐlái</rt></ruby>。 <ruby>人们<rt>Rénmen</rt></ruby><ruby>纷纷<rt>fēnfēn</rt></ruby><ruby>从<rt>cóng</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby><ruby>各地<rt>gèdì</rt></ruby><ruby>来到<rt>láidào</rt></ruby><ruby>这里<rt>zhèlǐ</rt></ruby>——<ruby>有的<rt>yǒude</rt></ruby><ruby>为了<rt>wèile</rt></ruby><ruby>欣赏<rt>xīnshǎng</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby>；<ruby>有的<rt>yǒude</rt></ruby><ruby>为了<rt>wèile</rt></ruby><ruby>了解<rt>liǎojiě</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>悠久<rt>yōujiǔ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>历史<rt>lìshǐ</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>古老<rt>gǔlǎo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>文化<rt>wénhuà</rt></ruby>；<ruby>还有<rt>háiyǒu</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>则<rt>zé</rt></ruby><ruby>希望<rt>xīwàng</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>这里<rt>zhèlǐ</rt></ruby><ruby>找到<rt>zhǎodào</rt></ruby><ruby>一份<rt>yífèn</rt></ruby><ruby>好<rt>hǎo</rt></ruby><ruby>心情<rt>xīnqíng</rt></ruby>……<ruby>大批<rt>Dàpī</rt></ruby><ruby>游客<rt>yóukè</rt></ruby><ruby>来到<rt>láidào</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>，<ruby>一方面<rt>yìfāngmiàn</rt></ruby><ruby>促进<rt>cùjìn</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>经济<rt>jīngjì</rt></ruby><ruby>发展<rt>fāzhǎn</rt></ruby>，<ruby>改善<rt>gǎishàn</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>当地<rt>dāngdì</rt></ruby><ruby>人民<rt>rénmín</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby>；<ruby>可<rt>kě</rt></ruby><ruby>另一方面<rt>lìngyìfāngmiàn</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>使<rt>shǐ</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>失去<rt>shīqù</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>原来<rt>yuánlái</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>平静<rt>píngjìng</rt></ruby>，<ruby>变得<rt>biànde</rt></ruby><ruby>哪儿<rt>nǎr</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>游客<rt>yóukè</rt></ruby>，<ruby>哪儿<rt>nǎr</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>商店<rt>shāngdiàn</rt></ruby>。 <ruby>不过<rt>Búguò</rt></ruby>，<ruby>也有<rt>yěyǒu</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>说<rt>shuō</rt></ruby>，<ruby>现代<rt>xiàndài</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>商业<rt>shāngyè</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>古老<rt>gǔlǎo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>文化<rt>wénhuà</rt></ruby><ruby>结合<rt>jiéhé</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby>，<ruby>正好<rt>zhènghǎo</rt></ruby><ruby>形成<rt>xíngchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>独特<rt>dútè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby>。</span>\n            </div>",
+              "chinese_html": "<!-- Tiêu đề -->\n                <span class=\"block\" style=\"text-align: center; font-weight: bold; margin: 20px 0;\"><ruby>周庄<rt>Zhōuzhuāng</rt></ruby></span>\n\n                <!-- Đoạn 1 -->\n                <span class=\"block\"><span class=\"indent\"></span>【1】<ruby>上<rt>Shàng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>天堂<rt>tiāntáng</rt></ruby>，<ruby>下<rt>xià</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>苏杭<rt>Sū-Háng</rt></ruby>，<ruby>中间<rt>zhōngjiān</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>个<rt>gè</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>。</span>\n\n                <!-- Đoạn 2 -->\n                <span class=\"block\"><span class=\"indent\"></span>【2】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>个<rt>gè</rt></ruby><ruby>具有<rt>jùyǒu</rt></ruby>900<ruby>多<rt>duō</rt></ruby><ruby>年<rt>nián</rt></ruby><ruby>历史<rt>lìshǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby>。 <ruby>它<rt>Tā</rt></ruby><ruby>位于<rt>wèiyú</rt></ruby><ruby>上海<rt>Shànghǎi</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby><ruby>之间<rt>zhījiān</rt></ruby>，<ruby>距离<rt>jùlí</rt></ruby><ruby>上海<rt>Shànghǎi</rt></ruby><ruby>虹桥<rt>Hóngqiáo</rt></ruby><ruby>机场<rt>jīchǎng</rt></ruby>65<ruby>公里<rt>gōnglǐ</rt></ruby>，<ruby>距离<rt>jùlí</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby><ruby>城<rt>chéng</rt></ruby><ruby>大约<rt>dàyuē</rt></ruby>38<ruby>公里<rt>gōnglǐ</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>面积<rt>miànjī</rt></ruby><ruby>有<rt>yǒu</rt></ruby>80<ruby>平方公里<rt>píngfāng gōnglǐ</rt></ruby>，<ruby>人口<rt>rénkǒu</rt></ruby><ruby>大约<rt>dàyuē</rt></ruby><ruby>是<rt>shì</rt></ruby>13.8<ruby>万<rt>wàn</rt></ruby>。 <ruby>由于<rt>Yóuyú</rt></ruby><ruby>过去<rt>guòqù</rt></ruby><ruby>交通<rt>jiāotōng</rt></ruby><ruby>不便<rt>búbiàn</rt></ruby>，<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>跟<rt>gēn</rt></ruby><ruby>外界<rt>wàijiè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>接触<rt>jiēchù</rt></ruby><ruby>不像<rt>búxiàng</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby>、<ruby>上海<rt>Shànghǎi</rt></ruby><ruby>那么<rt>nàme</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>所以<rt>suǒyǐ</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>较好地<rt>jiàohǎode</rt></ruby><ruby>保存<rt>bǎocún</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>古代<rt>gǔdài</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>面貌<rt>miànmào</rt></ruby>。 <ruby>在这里<rt>Zài zhèlǐ</rt></ruby>，50%<ruby>以上<rt>yǐshàng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>房子<rt>fángzi</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>明清<rt>Míng-Qīng</rt></ruby><ruby>时候<rt>shíhou</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>建筑<rt>jiànzhù</rt></ruby>。 <ruby>过去<rt>Guòqù</rt></ruby><ruby>一些<rt>yìxiē</rt></ruby><ruby>富人<rt>fùrén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>院子<rt>yuànzi</rt></ruby>，<ruby>如今<rt>rújīn</rt></ruby><ruby>已<rt>yǐ</rt></ruby><ruby>变成<rt>biànchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>供<rt>gōng</rt></ruby><ruby>人们<rt>rénmen</rt></ruby><ruby>参观<rt>cānguān</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>园林<rt>yuánlín</rt></ruby>，<ruby>例如<rt>lìrú</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>名<rt>míng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>沈厅<rt>Shěntīng</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>张厅<rt>Zhāngtīng</rt></ruby>。</span>\n\n                <!-- Đoạn 3 -->\n                <span class=\"block\"><span class=\"indent\"></span>【3】<ruby>作为<rt>Zuòwéi</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>小镇<rt>xiǎozhèn</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>代表<rt>dàibiǎo</rt></ruby>，<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>一个<rt>yígè</rt></ruby><ruby>水<rt>shuǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby>，<ruby>到处<rt>dàochù</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>河<rt>hé</rt></ruby>、<ruby>有<rt>yǒu</rt></ruby><ruby>水<rt>shuǐ</rt></ruby>，<ruby>这些<rt>zhèxiē</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>连<rt>lián</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>像<rt>xiàng</rt></ruby><ruby>一个<rt>yígè</rt></ruby>“<ruby>井<rt>jǐng</rt></ruby>”<ruby>字<rt>zì</rt></ruby>。 <ruby>河上<rt>Héshàng</rt></ruby><ruby>常常<rt>chángcháng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>小船<rt>xiǎochuán</rt></ruby><ruby>经过<rt>jīngguò</rt></ruby>，<ruby>船上<rt>chuánshàng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>妇女<rt>fùnǚ</rt></ruby><ruby>头<rt>tóu</rt></ruby><ruby>上<rt>shang</rt></ruby><ruby>包着<rt>bāozhe</rt></ruby><ruby>一块<rt>yíkuài</rt></ruby><ruby>花<rt>huā</rt></ruby><ruby>毛巾<rt>máojīn</rt></ruby><ruby>或<rt>huò</rt></ruby><ruby>一块<rt>yíkuài</rt></ruby><ruby>蓝布<rt>lánbù</rt></ruby>，<ruby>穿着<rt>chuānzhe</rt></ruby><ruby>传统<rt>chuántǒng</rt></ruby><ruby>服装<rt>fúzhuāng</rt></ruby>，<ruby>一边<rt>yìbiān</rt></ruby><ruby>摇着<rt>yáozhe</rt></ruby><ruby>船<rt>chuán</rt></ruby>，<ruby>一边<rt>yìbiān</rt></ruby><ruby>唱着<rt>chàngzhe</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>民歌<rt>míngē</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>桥<rt>qiáo</rt></ruby><ruby>自然<rt>zìrán</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>其中<rt>qízhōng</rt></ruby><ruby>最<rt>zuì</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>双桥<rt>Shuāngqiáo</rt></ruby>。 <ruby>双桥<rt>Shuāngqiáo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>桥洞<rt>qiáodòng</rt></ruby><ruby>一方<rt>yìfāng</rt></ruby><ruby>一圆<rt>yìyuán</rt></ruby>，<ruby>两座<rt>liǎngzuò</rt></ruby><ruby>桥<rt>qiáo</rt></ruby><ruby>连<rt>lián</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby>，<ruby>形成<rt>xíngchéng</rt></ruby><ruby>一个<rt>yígè</rt></ruby>90°<ruby>的<rt>de</rt></ruby><ruby>角<rt>jiǎo</rt></ruby>，<ruby>你<rt>nǐ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>两只脚<rt>liǎngzhījiǎo</rt></ruby><ruby>可以<rt>kěyǐ</rt></ruby><ruby>分别<rt>fēnbié</rt></ruby><ruby>同时<rt>tóngshí</rt></ruby><ruby>站在<rt>zhànzài</rt></ruby><ruby>两座<rt>liǎngzuò</rt></ruby><ruby>桥<rt>qiáo</rt></ruby><ruby>上<rt>shang</rt></ruby>。 <ruby>双桥<rt>Shuāngqiáo</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby>，<ruby>不仅<rt>bùjǐn</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>因为<rt>yīnwèi</rt></ruby><ruby>它们<rt>tāmen</rt></ruby><ruby>形状<rt>xíngzhuàng</rt></ruby><ruby>独特<rt>dútè</rt></ruby>，<ruby>还<rt>hái</rt></ruby><ruby>因为<rt>yīnwèi</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>它们<rt>tāmen</rt></ruby><ruby>让<rt>ràng</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>走向<rt>zǒuxiàng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby>，<ruby>让<rt>ràng</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby><ruby>开始<rt>kāishǐ</rt></ruby><ruby>了解<rt>liǎojiě</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>。 <ruby>当年<rt>Dāngnián</rt></ruby>，<ruby>已故<rt>yǐgù</rt></ruby><ruby>著名<rt>zhùmíng</rt></ruby><ruby>画家<rt>huàjiā</rt></ruby><ruby>陈逸飞<rt>Chén Yìfēi</rt></ruby><ruby>画了<rt>huàle</rt></ruby><ruby>一幅<rt>yìfú</rt></ruby>《<ruby>故乡<rt>Gùxiāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>回忆<rt>huíyì</rt></ruby>》。 <ruby>这幅画<rt>Zhèfúhuà</rt></ruby><ruby>被<rt>bèi</rt></ruby><ruby>美国<rt>Měiguó</rt></ruby><ruby>一位<rt>yíwèi</rt></ruby><ruby>石油<rt>shíyóu</rt></ruby><ruby>大王<rt>dàwáng</rt></ruby><ruby>买<rt>mǎi</rt></ruby><ruby>去<rt>qù</rt></ruby>。 <ruby>后来<rt>Hòulái</rt></ruby><ruby>这位<rt>zhèwèi</rt></ruby><ruby>石油<rt>shíyóu</rt></ruby><ruby>大王<rt>dàwáng</rt></ruby><ruby>访问<rt>fǎngwèn</rt></ruby><ruby>中国<rt>Zhōngguó</rt></ruby><ruby>时<rt>shí</rt></ruby>，<ruby>将<rt>jiāng</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>送给<rt>sònggěi</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>中国<rt>Zhōngguó</rt></ruby><ruby>当时<rt>dāngshí</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>国家<rt>guójiā</rt></ruby><ruby>领导人<rt>lǐngdǎorén</rt></ruby><ruby>邓小平<rt>Dèng Xiǎopíng</rt></ruby>。 <ruby>邓小平<rt>Dèng Xiǎopíng</rt></ruby><ruby>被<rt>bèi</rt></ruby><ruby>画中<rt>huàzhōng</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby><ruby>所<rt>suǒ</rt></ruby><ruby>吸引<rt>xīyǐn</rt></ruby>，<ruby>就很<rt>jiùhěn</rt></ruby><ruby>想<rt>xiǎng</rt></ruby><ruby>知道<rt>zhīdào</rt></ruby><ruby>它<rt>tā</rt></ruby><ruby>是什么<rt>shìshénme</rt></ruby><ruby>地方<rt>dìfang</rt></ruby>。 <ruby>后来<rt>Hòulái</rt></ruby><ruby>他<rt>tā</rt></ruby><ruby>了解到<rt>liǎojiědào</rt></ruby>，<ruby>原来<rt>yuánlái</rt></ruby><ruby>这<rt>zhè</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>双桥<rt>Shuāngqiáo</rt></ruby>。 <ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>从此<rt>cóngcǐ</rt></ruby><ruby>越来越<rt>yuèláiyuè</rt></ruby><ruby>有名<rt>yǒumíng</rt></ruby>。</span>\n\n                <!-- Đoạn 4 -->\n                <span class=\"block\"><span class=\"indent\"></span>【4】<ruby>因为<rt>Yīnwèi</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>多<rt>duō</rt></ruby><ruby>水<rt>shuǐ</rt></ruby><ruby>多<rt>duō</rt></ruby>，<ruby>过去<rt>guòqù</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>很多<rt>hěnduō</rt></ruby><ruby>与<rt>yǔ</rt></ruby><ruby>河<rt>hé</rt></ruby><ruby>有关<rt>yǒuguān</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>活动<rt>huódòng</rt></ruby>。 <ruby>例如<rt>Lìrú</rt></ruby>，<ruby>每年<rt>měinián</rt></ruby><ruby>春天<rt>chūntiān</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>秋天<rt>qiūtiān</rt></ruby><ruby>到了<rt>dàole</rt></ruby><ruby>收获<rt>shōuhuò</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>时候<rt>shíhou</rt></ruby>，<ruby>或者<rt>huòzhě</rt></ruby><ruby>有人<rt>yǒuren</rt></ruby><ruby>结婚<rt>jiéhūn</rt></ruby>，<ruby>人们<rt>rénmen</rt></ruby><ruby>常常<rt>chángcháng</rt></ruby><ruby>会<rt>huì</rt></ruby><ruby>举行<rt>jǔxíng</rt></ruby><ruby>摇船<rt>yáochuán</rt></ruby><ruby>比赛<rt>bǐsài</rt></ruby>。 <ruby>如果<rt>Rúguǒ</rt></ruby><ruby>天气<rt>tiānqì</rt></ruby><ruby>好<rt>hǎo</rt></ruby>，<ruby>到了<rt>dàole</rt></ruby><ruby>晚上<rt>wǎnshang</rt></ruby>，<ruby>人们<rt>rénmen</rt></ruby><ruby>还会<rt>háihuì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>船上<rt>chuánshàng</rt></ruby><ruby>点着<rt>diǎnzhe</rt></ruby><ruby>各种<rt>gèzhǒng</rt></ruby><ruby>颜色<rt>yánsè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>灯<rt>dēng</rt></ruby>，<ruby>几十条<rt>jǐshítiáo</rt></ruby><ruby>船<rt>chuán</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>像<rt>xiàng</rt></ruby><ruby>一条<rt>yìtiáo</rt></ruby><ruby>五颜六色<rt>wǔyánliùsè</rt></ruby><ruby>的<rt>de</rt></ruby>“<ruby>龙<rt>lóng</rt></ruby>”。 <ruby>这条<rt>Zhètiáo</rt></ruby>“<ruby>龙<rt>lóng</rt></ruby>”<ruby>从头至尾<rt>cóngtóuzhìwěi</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>几十里<rt>jǐshílǐ</rt></ruby><ruby>长<rt>cháng</rt></ruby>，<ruby>它<rt>tā</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>音乐<rt>yīnyuè</rt></ruby><ruby>声<rt>shēng</rt></ruby><ruby>中<rt>zhōng</rt></ruby><ruby>慢慢地<rt>mànmànde</rt></ruby><ruby>向前<rt>xiàngqián</rt></ruby><ruby>游动<rt>yóudòng</rt></ruby>，<ruby>给人<rt>gěirén</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>感觉<rt>gǎnjué</rt></ruby><ruby>既<rt>jì</rt></ruby><ruby>浪漫<rt>làngmàn</rt></ruby><ruby>又<rt>yòu</rt></ruby><ruby>美丽<rt>měilì</rt></ruby>。</span>\n\n                <!-- Đoạn 5 -->\n                <span class=\"block\"><span class=\"indent\"></span>【5】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>爱<rt>ài</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>而且<rt>érqiě</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>很多<rt>hěnduō</rt></ruby><ruby>讲究<rt>jiǎngjiu</rt></ruby>，<ruby>比如<rt>bǐrú</rt></ruby>“<ruby>阿婆茶<rt>Āpó-chá</rt></ruby>”<ruby>、“<rt></rt></ruby><ruby>春茶<rt>chūnchá</rt></ruby>”<ruby>和<rt>hé</rt></ruby>“<ruby>满月茶<rt>mǎnyuèchá</rt></ruby>”<ruby>等等<rt>děngděng</rt></ruby>。 <ruby>在<rt>Zài</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>，<ruby>你<rt>nǐ</rt></ruby><ruby>经常<rt>jīngcháng</rt></ruby><ruby>可以看到<rt>kěyǐ kàndào</rt></ruby><ruby>六七十岁<rt>liùqīshísuì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>老太太<rt>lǎotàitai</rt></ruby><ruby>们<rt>men</rt></ruby><ruby>坐<rt>zuò</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>、<ruby>吃<rt>chī</rt></ruby><ruby>小吃<rt>xiǎochī</rt></ruby>。 <ruby>这就是<rt>Zhè jiùshì</rt></ruby><ruby>所谓<rt>suǒwèi</rt></ruby><ruby>的<rt>de</rt></ruby>“<ruby>阿婆茶<rt>Āpó-chá</rt></ruby>”。<ruby>“<rt></rt></ruby><ruby>春茶<rt>chūnchá</rt></ruby>”<ruby>是指<rt>shìzhǐ</rt></ruby><ruby>每年<rt>měinián</rt></ruby><ruby>春节<rt>chūnjié</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>时候<rt>shíhou</rt></ruby><ruby>到<rt>dào</rt></ruby><ruby>别人<rt>biérén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>每天<rt>měitiān</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>一家<rt>yìjiā</rt></ruby>，<ruby>一直到<rt>yìzhídào</rt></ruby><ruby>所有人<rt>suǒyǒurén</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>去过<rt>qùguò</rt></ruby><ruby>才<rt>cái</rt></ruby><ruby>结束<rt>jiéshù</rt></ruby>。 <ruby>“<rt></rt></ruby><ruby>满月茶<rt>mǎnyuèchá</rt></ruby>”<ruby>则<rt>zé</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>孩子<rt>háizi</rt></ruby><ruby>出生<rt>chūshēng</rt></ruby><ruby>一个月<rt>yígèyuè</rt></ruby><ruby>时<rt>shí</rt></ruby><ruby>请<rt>qǐng</rt></ruby><ruby>亲戚<rt>qīnqi</rt></ruby><ruby>朋友<rt>péngyou</rt></ruby><ruby>喝茶<rt>hēchá</rt></ruby>，<ruby>庆祝<rt>qìngzhù</rt></ruby><ruby>孩子<rt>háizi</rt></ruby><ruby>满月<rt>mǎnyuè</rt></ruby>。</span>\n\n                <!-- Đoạn 6 -->\n                <span class=\"block\"><span class=\"indent\"></span>【6】<ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>最大<rt>zuìdà</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>特点<rt>tèdiǎn</rt></ruby><ruby>就是<rt>jiùshì</rt></ruby><ruby>小桥<rt>xiǎoqiáo</rt></ruby>、<ruby>流水<rt>liúshuǐ</rt></ruby>、<ruby>人家<rt>rénjiā</rt></ruby>。 <ruby>这里<rt>Zhèlǐ</rt></ruby><ruby>春夏秋冬<rt>Chūn-xià-qiū-dōng</rt></ruby>，<ruby>一年四季<rt>yìnián sìjì</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby><ruby>如画<rt>rúhuà</rt></ruby>。 <ruby>历史<rt>Lìshǐ</rt></ruby><ruby>上<rt>shang</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>这<rt>zhè</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>土地<rt>tǔdì</rt></ruby><ruby>上<rt>shang</rt></ruby>，<ruby>一直<rt>yìzhí</rt></ruby><ruby>过着<rt>guòzhe</rt></ruby><ruby>平静<rt>píngjìng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby>。 <ruby>可是<rt>Kěshì</rt></ruby>，<ruby>现在<rt>xiànzài</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>一下子<rt>yíxiàzi</rt></ruby><ruby>变成<rt>biànchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>旅游<rt>lǚyóu</rt></ruby><ruby>名胜<rt>míngshèng</rt></ruby>，<ruby>热闹<rt>rènao</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>起来<rt>qǐlái</rt></ruby>。 <ruby>人们<rt>Rénmen</rt></ruby><ruby>纷纷<rt>fēnfēn</rt></ruby><ruby>从<rt>cóng</rt></ruby><ruby>世界<rt>shìjiè</rt></ruby><ruby>各地<rt>gèdì</rt></ruby><ruby>来到<rt>láidào</rt></ruby><ruby>这里<rt>zhèlǐ</rt></ruby>——<ruby>有的<rt>yǒude</rt></ruby><ruby>为了<rt>wèile</rt></ruby><ruby>欣赏<rt>xīnshǎng</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>美丽<rt>měilì</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby>；<ruby>有的<rt>yǒude</rt></ruby><ruby>为了<rt>wèile</rt></ruby><ruby>了解<rt>liǎojiě</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>悠久<rt>yōujiǔ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>历史<rt>lìshǐ</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>古老<rt>gǔlǎo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>文化<rt>wénhuà</rt></ruby>；<ruby>还有<rt>háiyǒu</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>则<rt>zé</rt></ruby><ruby>希望<rt>xīwàng</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>这里<rt>zhèlǐ</rt></ruby><ruby>找到<rt>zhǎodào</rt></ruby><ruby>一份<rt>yífèn</rt></ruby><ruby>好<rt>hǎo</rt></ruby><ruby>心情<rt>xīnqíng</rt></ruby>……<ruby>大批<rt>Dàpī</rt></ruby><ruby>游人<rt>yóurén</rt></ruby><ruby>来到<rt>láidào</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>，<ruby>一方面<rt>yìfāngmiàn</rt></ruby><ruby>促进<rt>cùjìn</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>经济<rt>jīngjì</rt></ruby><ruby>发展<rt>fāzhǎn</rt></ruby>，<ruby>改善<rt>gǎishàn</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>当地<rt>dāngdì</rt></ruby><ruby>人民<rt>rénmín</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>生活<rt>shēnghuó</rt></ruby>；<ruby>可<rt>kě</rt></ruby><ruby>另一方面<rt>lìngyìfāngmiàn</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>使<rt>shǐ</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>失去<rt>shīqù</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>原来<rt>yuánlái</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>平静<rt>píngjìng</rt></ruby>，<ruby>变得<rt>biànde</rt></ruby><ruby>哪儿<rt>nǎr</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>游人<rt>yóurén</rt></ruby>，<ruby>哪儿<rt>nǎr</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>商店<rt>shāngdiàn</rt></ruby>。 <ruby>不过<rt>Búguò</rt></ruby>，<ruby>也有<rt>yěyǒu</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>说<rt>shuō</rt></ruby>，<ruby>现代<rt>xiàndài</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>商业<rt>shāngyè</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>古老<rt>gǔlǎo</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>文化<rt>wénhuà</rt></ruby><ruby>结合<rt>jiéhé</rt></ruby><ruby>在一起<rt>zài yìqǐ</rt></ruby>，<ruby>正好<rt>zhènghǎo</rt></ruby><ruby>形成<rt>xíngchéng</rt></ruby><ruby>了<rt>le</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>独特<rt>dútè</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby>。</span>\n\n                <!-- Thông tin du lịch cuối bài (sách tr. 164) -->\n                <span class=\"block\"><span class=\"indent\"></span><ruby>旅游<rt>Lǚyóu</rt></ruby><ruby>时间<rt>shíjiān</rt></ruby>：<ruby>游<rt>Yóu</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby>，<ruby>春夏秋冬<rt>chūn-xià-qiū-dōng</rt></ruby><ruby>一年<rt>yì nián</rt></ruby><ruby>四季<rt>sìjì</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>可以<rt>kěyǐ</rt></ruby>，<ruby>不过<rt>búguò</rt></ruby><ruby>最好<rt>zuìhǎo</rt></ruby><ruby>不要<rt>búyào</rt></ruby><ruby>周末<rt>zhōumò</rt></ruby><ruby>去<rt>qù</rt></ruby>，<ruby>因为<rt>yīnwèi</rt></ruby><ruby>人<rt>rén</rt></ruby><ruby>太<rt>tài</rt></ruby><ruby>多<rt>duō</rt></ruby>。</span>\n                <span class=\"block\"><span class=\"indent\"></span><ruby>交通<rt>Jiāotōng</rt></ruby>：<ruby>从<rt>Cóng</rt></ruby><ruby>上海<rt>Shànghǎi</rt></ruby><ruby>和<rt>hé</rt></ruby><ruby>苏州<rt>Sūzhōu</rt></ruby><ruby>都<rt>dōu</rt></ruby><ruby>有<rt>yǒu</rt></ruby><ruby>到<rt>dào</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>长途<rt>chángtú</rt></ruby><ruby>汽车<rt>qìchē</rt></ruby>。</span>\n                <span class=\"block\"><span class=\"indent\"></span><ruby>住<rt>Zhù</rt></ruby>：<ruby>可以<rt>Kěyǐ</rt></ruby><ruby>住<rt>zhù</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>当地人<rt>dāngdì rén</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>家里<rt>jiāli</rt></ruby>，<ruby>比<rt>bǐ</rt></ruby><ruby>住<rt>zhù</rt></ruby><ruby>旅馆<rt>lǚguǎn</rt></ruby><ruby>便宜<rt>piányi</rt></ruby><ruby>一点儿<rt>yìdiǎnr</rt></ruby>。</span>\n                <span class=\"block\"><span class=\"indent\"></span><ruby>玩<rt>Wán</rt></ruby>：<ruby>可以<rt>Kěyǐ</rt></ruby><ruby>坐船<rt>zuò chuán</rt></ruby><ruby>看<rt>kàn</rt></ruby><ruby>周庄<rt>Zhōuzhuāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>风景<rt>fēngjǐng</rt></ruby>，<ruby>听<rt>tīng</rt></ruby><ruby>江南<rt>Jiāngnán</rt></ruby><ruby>民歌<rt>míngē</rt></ruby>。</span>\n            </div>",
               "translations": [
                 "【1】 Trên có thiên đường, dưới có Tô Hàng, ở giữa có Chu Trang.",
                 "【2】 Chu Trang là một thị trấn nhỏ vùng Giang Nam có lịch sử hơn 900 năm. Nó nằm giữa Thượng Hải và Tô Châu, cách sân bay Hồng Kiều Thượng Hải 65 km, cách thành phố Tô Châu khoảng 38 km. Diện tích của Chu Trang là 80 km vuông, dân số khoảng 138 ngàn người. Do giao thông trong quá khứ không thuận tiện, việc tiếp xúc của Chu Trang với thế giới bên ngoài không nhiều như Tô Châu hay Thượng Hải, vì vậy nó đã bảo tồn được khá tốt diện mạo của thị trấn cổ Giang Nam. Tại đây, hơn 50% nhà cửa đều là công trình kiến trúc từ thời Minh - Thanh. Một số sân nhà của người giàu có ngày xưa, ngày nay đã biến thành các khu vườn cảnh quan để mọi người tham quan, ví dụ như Thẩm Sảnh và Trương Sảnh nổi tiếng.",
                 "【3】 Là đại diện tiêu biểu của các thị trấn nhỏ vùng Giang Nam, Chu Trang là một thế giới của nước, đâu đâu cũng có sông, có nước, những dòng sông này kết nối lại với nhau trông giống như một chữ \"Tỉnh\" (井). Trên sông thường xuyên có thuyền nhỏ qua lại, phụ nữ Chu Trang trên thuyền đầu quấn khăn hoa hoặc khăn xanh, mặc trang phục truyền thống, vừa chèo thuyền vừa hát dân ca Giang Nam. Chu Trang nhiều sông, nên dĩ nhiên cũng nhiều cầu, trong đó nổi tiếng nhất là cầu Đôi (Song Kiều). Cầu Đôi có nhịp cầu một vuông một tròn, hai cây cầu nối liền với nhau tạo thành một góc 90°, hai chân bạn có thể đứng riêng biệt trên cả hai cây cầu cùng một lúc. Cầu Đôi nổi tiếng không chỉ vì hình dáng độc đáo của chúng, mà còn vì chúng đã đưa Chu Trang hướng ra thế giới, để thế giới bắt đầu biết đến Chu Trang. Năm đó, cố họa sĩ nổi tiếng Trần Dật Phi đã vẽ một bức tranh tên là \"Hồi ức quê hương\". Bức tranh này đã được một vị đại gia dầu mỏ người Mỹ mua lại. Sau đó khi vị đại gia dầu mỏ này tới thăm Trung Quốc, đã tặng lại bức tranh cho nhà lãnh đạo quốc gia Trung Quốc thời bấy giờ là Đặng Tiểu Bình. Đặng Tiểu Bình bị khung cảnh xinh đẹp trong tranh cuốn hút nên rất muốn biết đó là nơi nào. Sau đó ông đã hiểu ra, hóa ra đó là cầu Đôi của Chu Trang. Từ đó Chu Trang ngày càng nổi tiếng.",
                 "【4】 Bởi vì sông nhiều nước nhiều, nên trong đời sống của người Chu Trang xưa kia có rất nhiều hoạt động liên quan đến sông ngòi. Ví dụ như vào mỗi dịp xuân thu đến mùa thu hoạch, hoặc có người kết hôn, người dân thường tổ chức các cuộc đua thuyền. Nếu thời tiết đẹp, khi đêm xuống, mọi người còn thắp trên thuyền các loại đèn đủ màu sắc, hàng chục con thuyền cùng nhau trông giống như một \"con rồng\" đa sắc màu. Con \"rồng\" này dài tới hàng chục dặm từ đầu đến cuối, nó chầm chậm di chuyển dưới tiếng nhạc, mang lại cho người ta cảm giác vừa lãng mạn lại vừa xinh đẹp.",
                 "【5】 Người Chu Trang thích uống trà, hơn nữa uống trà có rất nhiều sự cầu kỳ, chẳng hạn như \"A bà trà\" (trà của các cụ bà), \"Xuân trà\", \"Mãn nguyệt trà\", v.v... Ở Chu Trang, bạn thường xuyên có thể bắt gặp các cụ bà 60, 70 tuổi ngồi cùng nhau uống trà, ăn món ăn nhẹ. Đây chính là cái gọi là \"A bà trà\". \"Xuân trà\" chỉ việc đến nhà người khác uống trà vào mỗi dịp Tết, mỗi ngày đi một nhà, mãi cho đến khi đi hết tất cả các nhà mới kết thúc. Còn \"Mãn nguyệt trà\" là dịp mời người thân bạn bè đến uống trà khi đứa trẻ đầy tháng, ăn mừng lễ đầy tháng của trẻ.",
-                "【6】 Đặc điểm lớn nhất của Chu Trang chính là cầu nhỏ, nước chảy, nhà ở. Nơi đây xuân hạ thu đông, phong cảnh bốn mùa như họa. Người Chu Trang trong lịch sử từ bao đời nay vẫn luôn sống cuộc sống bình lặng trên mảnh đất xinh đẹp này. Thế nhưng, Chu Trang ngày nay đã bất ngờ trở thành một danh thắng du lịch, trở nên vô cùng náo nhiệt. Mọi người lũ lượt từ khắp nơi trên thế giới tới đây —— có người là để chiêm ngưỡng phong cảnh xinh đẹp của Chu Trang; có người là để tìm hiểu lịch sử lâu đời và văn hóa cổ kính của Chu Trang; cũng có người hy vọng tìm được một tâm trạng tốt lành tại nơi đây... Hàng loạt lượt khách du lịch đến với Chu Trang, một mặt thúc đẩy sự phát triển kinh tế của Chu Trang, cải thiện đời sống của nhân dân địa phương; nhưng mặt khác cũng khiến Chu Trang đánh mất đi vẻ bình lặng vốn có, trở nên đâu đâu cũng là khách du lịch, đâu đâu cũng là cửa hàng. Tuy nhiên, cũng có người nói rằng, sự kết hợp giữa thương mại hiện đại và văn hóa cổ kính lại vừa khéo tạo nên một phong cảnh độc đáo của Chu Trang."
+                "【6】 Đặc điểm lớn nhất của Chu Trang chính là cầu nhỏ, nước chảy, nhà ở. Nơi đây xuân hạ thu đông, phong cảnh bốn mùa như họa. Người Chu Trang trong lịch sử từ bao đời nay vẫn luôn sống cuộc sống bình lặng trên mảnh đất xinh đẹp này. Thế nhưng, Chu Trang ngày nay đã bất ngờ trở thành một danh thắng du lịch, trở nên vô cùng náo nhiệt. Mọi người lũ lượt từ khắp nơi trên thế giới tới đây —— có người là để chiêm ngưỡng phong cảnh xinh đẹp của Chu Trang; có người là để tìm hiểu lịch sử lâu đời và văn hóa cổ kính của Chu Trang; cũng có người hy vọng tìm được một tâm trạng tốt lành tại nơi đây... Hàng loạt lượt khách du lịch đến với Chu Trang, một mặt thúc đẩy sự phát triển kinh tế của Chu Trang, cải thiện đời sống của nhân dân địa phương; nhưng mặt khác cũng khiến Chu Trang đánh mất đi vẻ bình lặng vốn có, trở nên đâu đâu cũng là khách du lịch, đâu đâu cũng là cửa hàng. Tuy nhiên, cũng có người nói rằng, sự kết hợp giữa thương mại hiện đại và văn hóa cổ kính lại vừa khéo tạo nên một phong cảnh độc đáo của Chu Trang.",
+                "Thời gian du lịch: đi Chu Trang thì xuân hạ thu đông, bốn mùa trong năm đều được, nhưng tốt nhất đừng đi vào cuối tuần vì quá đông người.",
+                "Giao thông: từ Thượng Hải và Tô Châu đều có xe khách đường dài đến Chu Trang.",
+                "Chỗ ở: có thể ở trong nhà người dân địa phương, rẻ hơn ở nhà nghỉ một chút.",
+                "Vui chơi: có thể ngồi thuyền ngắm phong cảnh Chu Trang, nghe dân ca Giang Nam."
               ]
             }
           ],

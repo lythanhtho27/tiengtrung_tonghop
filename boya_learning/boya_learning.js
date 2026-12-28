@@ -338,7 +338,7 @@
     function isLessonDone(book, lesson) { const L = peekLesson(lessonId(book, lesson)); return !!(L && L.done); }
 
     // Chữ Hán sạch: bỏ dấu *, chú thích trong ngoặc
-    function cleanHz(hz) { return String(hz || '').replace(/[*＊]/g, '').replace(/[（(][^）)]*[）)]/g, '').trim(); }
+    function cleanHz(hz) { return String(hz || '').replace(/[*＊※]/g, '').replace(/[（(][^）)]*[）)]/g, '').trim(); }
     function cleanMean(m) { return String(m || '').replace(/\s*\/\s*$/, '').replace(/\s+/g, ' ').trim(); }
 
     // Từ dùng cho thẻ/kiểm tra: có chữ Hán, không trùng chữ trong bài
@@ -723,7 +723,7 @@
         const dueBy = {}, now = Date.now(), bo = BT ? BT.opts() : null;
         Object.keys(P.srs).forEach(id => {
             const c = P.srs[id];
-            if (!c || c.due > now || id.indexOf(book.id + '_') !== 0 || (BT && BT.hidden(id, bo))) return;
+            if (!c || c.due > now || !WORDS.has(id) || id.indexOf(book.id + '_') !== 0 || (BT && BT.hidden(id, bo))) return;
             const n = id.split('_')[1];
             dueBy[n] = (dueBy[n] || 0) + 1;
         });
@@ -976,7 +976,8 @@
         for (let i = 0; i < blockMatches.length; i++) {
             const start = blockMatches[i].index;
             const end = (i + 1 < blockMatches.length) ? blockMatches[i + 1].index : html.length;
-            rawBlocks.push(html.slice(start, end).trim());
+            const b = html.slice(start, end).trim();
+            rawBlocks.push(b.includes('<div') ? b : b.replace(/(\s*<\/div>)+$/, ''));     // khối cuối dính thẻ đóng của khung ngoài
         }
 
         const shadowBtn = `<button class="btn-shadow" type="button" title="Nghe-nhại: máy đọc đoạn này, bạn đọc lại theo (3 lượt)">🗣 Nhại</button>`;
@@ -1008,7 +1009,7 @@
                 if (seqTransIdx < seqTrans.length) {
                     matchedTrans = seqTrans[seqTransIdx];
                     seqTransIdx++;
-                    paraLabel = `Đoạn ${seqTransIdx}`;
+                    paraLabel = numbered.size ? '' : `Đoạn ${seqTransIdx}`;
                 }
             }
 
@@ -2572,7 +2573,7 @@
                 ${learnModeHtml()}
                 <div class="lm-card">
                     <h3>${left.length ? (left.length < all.length ? `Học tiếp ${left.length} từ còn lại` : `${all.length} từ của bài`) : `✓ Cả ${all.length} từ của bài đã vào lịch ôn`}</h3>
-                    <p>Lọc từ đã biết, rồi học từng lượt 5 từ: đoán nghĩa, xem thẻ, tự nhớ lại. Cuối cùng là điền từ vào câu. Xong lượt nào lưu lượt đó.</p>
+                    <p>Lọc từ đã biết, rồi học từng lượt 5 từ: phá án nghĩa của từ, xem thẻ, tự nhớ lại. Cuối cùng là khôi phục bài khóa bị nhòe bằng các từ vừa học. Xong lượt nào lưu lượt đó.</p>
                     <button class="lm-go" id="btnActiveGo">${left.length ? `Học ${left.length} từ →` : 'Học lại cả bài →'}</button>
                     <div class="lm-words">${all.map(w => `<span class="lm-w ${P.srs[w.id] ? 'in' : ''}" title="${escapeHtml(w.py)} · ${escapeHtml(cleanMean(w.mean))}">${escapeHtml(cleanHz(w.hz))}</span>`).join('')}</div>
                     <p class="lm-note">${info.done ? '✓ Bước Từ vựng đã hoàn thành.' : `Bước 1 · Từ vựng: đã xong ${info.n}/${info.total} từ.`}</p>
@@ -2589,6 +2590,18 @@
             ex: mainExample(w) || speechExample(w) || ttsClean(exampleFor(w).split(/\s*\/\s*|\s*◎\s*/)[0]), exvi: w.ex_vi || '',
             cloze: (clozeSentence(w) || '').replace(/～+/g, '～')
         };
+    }
+    // Bài khóa cho bước "Khôi phục bài khóa" của HocActive: chữ của từng khối, bỏ pinyin và số đoạn
+    function restoreText(lesson) {
+        const parts = (lesson.readings || []).map(r => {
+            const doc = new DOMParser().parseFromString(r.chinese_html || '', 'text/html');
+            doc.querySelectorAll('rt').forEach(x => x.remove());
+            return {
+                title: r.title || '',
+                paras: Array.from(doc.querySelectorAll('.block')).map(b => b.textContent.replace(/【\d+】/g, '').replace(/\s+/g, '')).filter(t => /\p{Script=Han}/u.test(t))
+            };
+        }).filter(p => p.paras.length);
+        return { name: 'bài khóa', parts, words: eligibleWords(lesson).map(w => cleanHz(w.hz)) };
     }
     function startActiveVocab() {
         if (!window.HocActive) { showToast('Không tải được phần Học chủ động'); return; }
@@ -2616,8 +2629,12 @@
         }
         const learnedList = Object.keys(P.srs).map(id => WORDS.get(id)).filter(Boolean).map(e => e.w);
         const soon = c => Object.assign(c, { iv: 0, reps: 0, last: Date.now(), due: Date.now() + 10 * 60000 });
+        const hasText = (lesson.readings || []).some(r => r.chinese_html);
         stopRoleplay();
+        loadDict();                     // để tách từ khi khôi phục bài khóa
         HocActive.open({
+            clues: true, text: hasText ? () => restoreText(lesson) : null,
+            next: hasText ? { label: '📖 Đọc bài khóa →', go: () => switchMode('reading') } : null,
             title: `${book.name} · Bài ${lesson.lesson_num}`, kind: 'boya', doneLabel: 'Về bài học',
             words: todo.map(activeWord),
             pool: shuffle(bookWords(book)).slice(0, 300).map(w => ({ hz: cleanHz(w.hz), vi: splitLessonMean(w.mean).vi || cleanMean(w.mean) })),

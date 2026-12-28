@@ -23,7 +23,7 @@ HAN = re.compile(r"[㐀-鿿]")
 
 
 def clean_hz(s):           # giống cleanHz() trong boya_learning.js
-    return re.sub(r"[（(][^）)]*[）)]", "", re.sub(r"[*＊]", "", s or "")).strip()
+    return re.sub(r"[（(][^）)]*[）)]", "", re.sub(r"[*＊※]", "", s or "")).strip()
 
 
 def tach(zh, tu=""):
