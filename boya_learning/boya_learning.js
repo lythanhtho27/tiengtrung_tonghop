@@ -2168,9 +2168,9 @@
                                         <div class="vc-meaning">${escapeHtml(w.mean)}</div>
                                         ${w.examples && w.examples.length > 0 ? `
                                             <div class="vc-examples-list">
-                                                ${w.examples.map(ex => `
+                                                ${w.examples.map((ex, i) => `
                                                     <div class="vc-example-item">
-                                                        <span class="vc-example-text">${escapeHtml(ex)}</span>
+                                                        <span class="vc-example-text">${i === 0 && w.ex_vi ? `${escapeHtml(fillTilde(ex, w.hz))}<small class="ex-vi">${escapeHtml(w.ex_vi)}</small>` : escapeHtml(ex)}</span>
                                                         <button class="btn-icon-round btn-speak-ex" data-text="${escapeHtml(fillTilde(ex, w.hz))}" title="Nghe câu ví dụ">🔊</button>
                                                     </div>
                                                 `).join('')}
@@ -2538,6 +2538,9 @@
         return ex ? fillTilde(ex, word.hz) : '';
     }
 
+    // Câu ví dụ đã soạn kèm bản dịch (examples[0] + ex_vi, sinh bởi tools/ap_vi_du_boya.py)
+    function mainExample(word) { return word.ex_vi ? exampleFor(word) : ''; }
+
     // ---------- Học chủ động (shared/active.js): bước Từ vựng, thay cho lật thẻ khi state.learnMode = 'active'
     function learnModeHtml() {
         return `<div class="lm-switch" role="radiogroup" aria-label="Cách học từ vựng">
@@ -2580,7 +2583,7 @@
         const m = splitLessonMean(w.mean);
         return {
             id: w.id, hz: cleanHz(w.hz), py: w.py || '', hv: m.hv, vi: m.vi || cleanMean(w.mean),
-            ex: speechExample(w) || ttsClean(exampleFor(w).split(/\s*\/\s*|\s*◎\s*/)[0]), exvi: '',
+            ex: mainExample(w) || speechExample(w) || ttsClean(exampleFor(w).split(/\s*\/\s*|\s*◎\s*/)[0]), exvi: w.ex_vi || '',
             cloze: (clozeSentence(w) || '').replace(/～+/g, '～')
         };
     }
@@ -2722,7 +2725,7 @@
                                 <div class="fc-back-py">${escapeHtml(w.py)}</div>
                             </div>
                             <div class="fc-back-meaning">${escapeHtml(cleanMean(w.mean))}</div>
-                            ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}</div>` : ''}
+                            ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}${w.ex_vi ? `<small class="ex-vi">${escapeHtml(w.ex_vi)}</small>` : ''}</div>` : ''}
                             <div class="fc-vis-row"><button class="rt-btn" id="btnSpeakFc">🔊 Phát âm</button>${window.HocVisual ? HocVisual.barHTML(w.hz, { compact: true }) : ''}</div>
                             ${window.HocExtra ? HocExtra.badgesHTML(w.hz, { compact: true }) : ''}
                         </div>
@@ -2836,6 +2839,7 @@
 
     // Câu ví dụ có "～" dùng làm câu điền từ; ưu tiên câu hoàn chỉnh
     function clozeSentence(word) {
+        if (word.ex_vi && word.examples[0].includes('～')) return word.examples[0];
         const parts = [];
         (word.examples || []).forEach(ex => String(ex).split(/\s*\/\s*/).forEach(p => {
             const s = p.replace(/[①-⑳]/g, '').trim();
@@ -3415,7 +3419,7 @@
                                 <div class="fc-back-py">${escapeHtml(w.py)}</div>
                             </div>
                             <div class="fc-back-meaning">${escapeHtml(cleanMean(w.mean))}</div>
-                            ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}</div>` : ''}
+                            ${ex ? `<div class="fc-back-examples">${escapeHtml(ex)}${w.ex_vi ? `<small class="ex-vi">${escapeHtml(w.ex_vi)}</small>` : ''}</div>` : ''}
                             <div class="fc-vis-row"><button class="rt-btn" id="btnSpeakFc">🔊 Phát âm</button>${window.HocVisual ? HocVisual.barHTML(w.hz, { compact: true }) : ''}</div>
                             ${window.HocExtra ? HocExtra.badgesHTML(w.hz, { compact: true }) : ''}
                         </div>
@@ -3622,6 +3626,7 @@
 
     // Câu ví dụ để ĐỌC khi lật thẻ: bỏ qua mục chỉ là cụm kết hợp (～……就, 跟某人～), lấy mục đầu tiên là câu thật
     function speechExample(word) {
+        if (word.ex_vi) return mainExample(word);
         const parts = [];
         (word.examples || []).forEach(e => String(e || '').split(/\s*\/\s*|\s*◎\s*/).forEach(x => parts.push(x)));
         for (const raw of parts) {

@@ -63,3 +63,7 @@ print(f"Total Vocabulary: {master['total_vocab']}")
 print(f"Total Readings: {master['total_readings']}")
 for b in master["books"]:
     print(f"  [{b['id']}] {b['title']}: {len(b['lessons'])} bài, {b['total_vocab']} từ vựng, PDF: {b['pdf']}")
+
+# Chèn lại câu ví dụ đã soạn (tools/ra_vi_du/)
+import subprocess, sys
+subprocess.run([sys.executable, "-X", "utf8", "tools/ap_vi_du_boya.py"], check=True)
