@@ -96,6 +96,8 @@
                     recall: "type",       // bước tự nhớ lại: "type" (gõ chữ Hán / pinyin) | "self" (tự chấm)
                     sameDay: true,        // nhớ lại từ mới trong ngày (sau 10 phút + buổi tối)
                     preRead: true,        // đọc truyện nhỏ / câu ngữ cảnh chứa từ của bài trước khi học (hsk_story_data.js)
+                    clues: true,          // Học chủ động: đoán nghĩa kiểu "Phá án" (mở từng manh mối, đoán sớm được nhiều sao)
+                    restore: true,        // Học chủ động: chốt bài kiểu "Khôi phục truyện" (đoạn kết khóa tới cuối bài)
                     qtLearn: ["meaning", "pinyin", "hanzi", "listen", "cloze"],     // loại câu hỏi khi học bài mới (luyện tập bài + kiểm tra chặng)
                     qtReview: ["meaning", "pinyin", "hanzi", "listen", "cloze"] },  // loại câu hỏi ở tab Ôn tập (Ôn từ hay sai, Trắc nghiệm nhanh)
         units: {},     // key -> { done, best, stars, at }
@@ -805,6 +807,10 @@
             // nạp xong dữ liệu Boya thì đánh dấu thêm, trừ các từ người học đã tự chạm
             loadOther().then(() => { if (session === s && $("ac-go")) { s_mark(); renderFilter(); } });
         };
+        if (S.settings.clues && window.HocVisual && HocVisual.loadParts) HocVisual.loadParts().catch(() => {});
+        // không đọc trước thì nạp truyện ở nền, dùng cho manh mối và bước Khôi phục truyện
+        if ((relearn || !S.settings.preRead) && (S.settings.clues || S.settings.restore))
+            loadStory(u).then(st => { if (session === s && !s.story && !s.rs && st && !st.corpus) setStory(s, st); });
         relearn ? go() : preReadThen(u, go);
     }
     function s_mark() {
@@ -893,30 +899,67 @@
         setProgress(s.did / s.total * 0.75, batchLabel(s));
         s.opts = shuffle([w].concat(pickDistractors(w, 3, LEVELS[w.level].words, "vi")));
         s.guess = w;
+        s.shownAt = Date.now();
+        s.clue = S.settings.clues ? { list: cluesOf(w), n: 0 } : null;
+        const hvShow = w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0;
         body().innerHTML = `<div class="step-tag">${batchLabel(s)} · Đoán nghĩa ${s.gi + 1}/${b.length}</div>
             <div class="quiz ac-guess">
-                <div class="q-type">Đoán nghĩa trước khi xem đáp án</div>
+                <div class="q-type">${s.clue ? "🔍 Phá án: từ này nghĩa là gì?" : "Đoán nghĩa trước khi xem đáp án"}</div>
                 <div class="q-prompt">
                     <div class="q-hz">${esc(w.hz)}</div>
-                    ${w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0 ? `<div class="q-sub">Hán Việt: <b>${esc(w.hv)}</b></div>` : ""}
+                    ${s.clue ? `<div id="ac-clues"></div>` : `${hvShow ? `<div class="q-sub">Hán Việt: <b>${esc(w.hv)}</b></div>` : ""}
                     ${storyGuessHTML(w)}
-                    ${w.ex ? `<div class="ac-ex">${highlight(w.ex, w.clean)}</div>` : ""}
+                    ${w.ex ? `<div class="ac-ex">${highlight(w.ex, w.clean)}</div>` : ""}`}
                 </div>
                 <div class="opts">${s.opts.map((o, i) => `<button class="opt" data-g="${i}"><kbd>${i + 1}</kbd><span>${esc(o.vi)}</span></button>`).join("")}</div>
                 <div class="btn-row center"><button class="btn" data-g="-1">Không đoán được <kbd class="kbd-only">0</kbd></button></div>
             </div>`;
-        body().onclick = e => { const g = e.target.closest("[data-g]"); if (g) revealGuess(+g.dataset.g); };
+        if (s.clue) drawClues();
+        $("session").scrollTop = 0;
+        body().onclick = e => {
+            if (e.target.closest("[data-clue]")) { openClue(); return; }
+            const g = e.target.closest("[data-g]"); if (g) revealGuess(+g.dataset.g);
+        };
+    }
+    // Manh mối của một từ, từ khó đoán tới dễ đoán; loại nào từ này không có thì bỏ. Hán Việt trùng nghĩa cũng bỏ
+    function cluesOf(w) {
+        const V = window.HocVisual, out = [], st = storySentence(session.story, w, session.sealed);
+        const parts = V && V.partsHTML(w.clean);
+        if (parts) out.push({ label: "🧩 Bộ phận chữ", html: parts });
+        if (st) out.push({ label: "📖 Câu trong truyện", html: `<div class="ac-ex">${highlight(st[0], w.clean)}</div>` });
+        else if (w.ex) out.push({ label: "💬 Câu ví dụ", html: `<div class="ac-ex">${highlight(w.ex, w.clean)}</div>` });
+        if (w.hv && norm(w.vi).indexOf(norm(w.hv)) < 0) out.push({ label: "🔤 Âm Hán Việt", html: `<b>${esc(w.hv)}</b>` });
+        const img = V && V.aiPhoto(w.clean), emo = V && !img && V.emoji(w.clean);
+        if (img) out.push({ label: "🖼️ Hình ảnh", html: V.photoHTML(w.clean, img) });
+        else if (emo) out.push({ label: "🖼️ Hình ảnh", html: `<span class="clue-emo">${emo}</span>` });
+        return out;
+    }
+    const clueStars = n => n === 0 ? 3 : n <= 2 ? 2 : 1;
+    const starRow = n => `<span class="clue-stars" aria-label="${n} sao">${"★".repeat(n)}<i>${"★".repeat(3 - n)}</i></span>`;
+    function drawClues() {
+        const c = session.clue, next = c.list[c.n];
+        $("ac-clues").innerHTML = `${c.list.slice(0, c.n).map(x => `<div class="clue"><small>${x.label}</small>${x.html}</div>`).join("")}
+            <div class="clue-next">${next ? `<button type="button" class="btn" data-clue>🔍 Mở manh mối: ${next.label.replace(/^\S+ /, "")} <kbd class="kbd-only">Space</kbd></button>` : ""}
+            <span class="muted">Đoán đúng lúc này: ${starRow(clueStars(c.n))}</span></div>`;
+    }
+    function openClue() {
+        const s = session, c = s.clue;
+        if (!s.guess || !c || c.n >= c.list.length) return;
+        c.n++; drawClues();
+        const b = body().querySelector("[data-clue]"); if (b) b.focus({ preventScroll: true });
     }
     function revealGuess(i) {
         const s = session, w = s.guess; if (!w) return;
         const ok = i >= 0 && s.opts[i] === w;
         s.guess = null; s.shownAt = Date.now();
         if (!ok) s.weak.add(w.id);
+        const got = s.clue && ok ? clueStars(s.clue.n) : 0;
+        if (s.clue) { s.stars = (s.stars || 0) + got; s.starMax = (s.starMax || 0) + 3; }
         s.did++;
         const b = s.batches[s.bi], last = s.gi === b.length - 1;
         setProgress(s.did / s.total * 0.75, batchLabel(s));
         body().innerHTML = `<div class="step-tag">${batchLabel(s)} · Từ ${s.gi + 1}/${b.length}</div>
-            <div class="ac-verdict ${ok ? "ok" : "bad"}">${ok ? "✓ Đoán đúng!" : i < 0 ? "Xem thẻ và tìm một cách nhớ nhé" : `✗ Bạn đoán: ${esc(s.opts[i].vi)}`}</div>
+            <div class="ac-verdict ${ok ? "ok" : "bad"}">${ok ? (s.clue ? `${starRow(got)} ${s.clue.n ? `Phá án với ${s.clue.n} manh mối!` : "Phá án không cần manh mối!"}` : "✓ Đoán đúng!") : i < 0 ? "Xem thẻ và tìm một cách nhớ nhé" : `✗ Bạn đoán: ${esc(s.opts[i].vi)}`}</div>
             ${wordCardHTML(w)}
             ${hooksHTML(w)}
             <div class="btn-row center"><button class="btn btn-primary btn-lg" data-ac="next">${last ? "Tự nhớ lại →" : "Từ tiếp theo →"}</button></div>`;
@@ -1121,12 +1164,64 @@
         // chốt những từ còn đang học; từ đã biết chắc (iv ≥ 7) không hỏi lại. Cả bài đều biết thì xong luôn
         const need = s.relearn || s.retryAll ? s.words : s.words.filter(w => !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV);
         if (!need.length) { finishUnit({ score: 100, correct: s.words.length, total: s.words.length, wrong: [] }, true); return; }
+        const rs = s.rs = S.settings.restore && s.story && !s.story.corpus ? buildRestore(s, need) : null;
         runQuiz({
-            title: "Chốt bài",
-            questions: shuffle(need).map(w => makeQuestion(w, types[Math.floor(Math.random() * types.length)], pool)),
+            title: rs ? "🧩 Khôi phục truyện" : "Chốt bài",
+            questions: shuffle(need).map(w => makeQuestion(w, types[Math.floor(Math.random() * types.length)], pool, rs && rs.ctx.get(w.id))),
             retryWrong: true,
+            untilRight: !!rs,
+            side: rs && restoreHTML,
+            onAnswer: rs && restoreAnswer,
             onDone: res => finishUnit(res),
         });
+    }
+
+    // ---------- Khôi phục truyện (settings.restore): bước chốt của Học chủ động
+    // Đọc trước dừng ngay trước đoạn kết. Ở bước chốt mỗi câu truyện bị nhòe do một từ "giữ", trả lời đúng từ đó thì rõ lại;
+    // sai thì hỏi lại tới khi đúng. Điểm vẫn tính ở lần trả lời đầu. Xong hết thì mở đoạn kết (renderStory "end").
+    const storySize = st => st.p.reduce((a, p) => a + p.length, 0);
+    // Truyện bỏ đoạn kết (tối đa 3 câu cuối, không quá 1/4 truyện)
+    function storyHead(st) {
+        const last = st.p[st.p.length - 1], k = Math.max(1, Math.min(3, last.length, Math.floor(storySize(st) / 4)));
+        const rest = last.slice(0, last.length - k);
+        return st.p.slice(0, -1).concat(rest.length ? [rest] : []);
+    }
+    function setStory(s, st) {
+        s.story = st;
+        s.sealed = !!(st && !st.corpus && s.kind === "active" && S.settings.restore && storySize(st) >= 5 && !(S.units[s.unit.key] || {}).done);
+    }
+    function buildRestore(s, need) {
+        const ask = new Set(need.map(w => w.id)), own = new Map(need.map(w => [w.id, 0])), ctx = new Map();
+        const paras = (s.sealed ? storyHead(s.story) : s.story.p).map(p => p.map(x => {
+            const toks = taleTokens(x[0], s.unit.words);
+            return { zh: x[0], vi: x[1] || "", toks, ids: [...new Set(toks.filter(t => t.w && ask.has(t.w.id)).map(t => t.w.id))], by: null };
+        }));
+        const sents = [].concat(...paras);
+        // câu ít từ chia trước, mỗi câu giao cho từ đang giữ ít câu nhất
+        sents.filter(x => x.ids.length).sort((a, b) => a.ids.length - b.ids.length).forEach(x => {
+            x.by = x.ids.reduce((a, b) => own.get(b) < own.get(a) ? b : a);
+            own.set(x.by, own.get(x.by) + 1);
+            if (!ctx.has(x.by)) ctx.set(x.by, { vi: x.vi, html: x.toks.map(t => t.w && t.w.id === x.by ? `<span class="blank">${"＿".repeat(t.t.length)}</span>` : esc(t.t)).join("") });
+        });
+        return { paras, sents, ctx, left: ask, open: false };
+    }
+    const rsClear = (rs, x) => !x.by || !rs.left.has(x.by);
+    // Câu đã rõ: từ nào chưa trả lời đúng vẫn là vệt mực, để không lộ đáp án của câu hỏi sau
+    const rsSentHTML = (rs, x) => x.toks.map(t => t.w && rs.left.has(t.w.id) ? `<span class="rs-ink">${"▒".repeat(t.t.length)}</span>` : esc(t.t)).join("");
+    function restoreHTML() {
+        const s = session, rs = s.rs, n = rs.sents.filter(x => rsClear(rs, x)).length;
+        return `<div class="rs-bar"><span>🧩 <b>${n}/${rs.sents.length}</b> câu đã rõ${s.sealed ? " · 🔒 đoạn kết" : ""}</span>
+                <button type="button" class="btn sm" data-rs aria-expanded="${rs.open}">${rs.open ? "Ẩn trang truyện" : "Xem trang truyện"}</button></div>
+            ${rs.open ? `<div class="rs-page">${rs.paras.map(p => `<p>${p.map(x => rsClear(rs, x) ? rsSentHTML(rs, x) : `<span class="rs-ink">${"▒".repeat(Math.min(x.zh.length, 24))}</span>`).join("")}</p>`).join("")}${s.sealed ? `<p class="rs-lock">🔒 Đoạn kết mở khi khôi phục xong trang này</p>` : ""}</div>` : ""}`;
+    }
+    // Sau mỗi câu trả lời: trả về phần thêm vào khung kết quả
+    function restoreAnswer(w, ok) {
+        const rs = session.rs;
+        if (!ok) return `<div class="muted">Trang truyện vẫn còn nhòe, từ này sẽ được hỏi lại.</div>`;
+        const fresh = rs.sents.filter(x => x.by === w.id && rs.left.has(w.id));
+        rs.left.delete(w.id);
+        $("q-side").innerHTML = restoreHTML();
+        return fresh.length ? `<div class="rs-new"><small>🧩 Vừa khôi phục</small>${fresh.map(x => `<div class="hz">${rsSentHTML(rs, x)}</div>`).join("")}</div>` : "";
     }
     // Tùy chọn cuối bài: nhìn nghĩa, tự nhớ lại toàn bộ từ của bài rồi tự chấm
     function renderRecallAll(u) {
@@ -1232,40 +1327,45 @@
     }
     // Ở bước đoán nghĩa: câu trong truyện vừa đọc có chứa từ (chưa dịch), để đoán theo ngữ cảnh
     function storyGuessHTML(w) {
-        const x = storySentence(session && session.story, w);
+        const x = storySentence(session && session.story, w, session && session.sealed);
         return x ? `<div class="ac-ex ac-story" title="Câu trong truyện vừa đọc">📖 ${highlight(x[0], w.clean)}</div>` : "";
     }
     // Câu đầu tiên trong truyện có chứa từ w (dùng ở bước đoán nghĩa)
-    function storySentence(st, w) {
+    // sealed: đoạn kết còn khóa thì không lấy câu ở đó
+    function storySentence(st, w, sealed) {
         if (!st || !w.clean) return null;
-        for (const p of st.p) for (const s of p) if (s[0].indexOf(w.clean) >= 0) return s;
+        for (const p of sealed ? storyHead(st) : st.p) for (const s of p) if (s[0].indexOf(w.clean) >= 0) return s;
         return null;
     }
+    // mode "end": truyện vừa khôi phục, bấm để mở đoạn kết còn khóa (s.sealed)
     // mode "pre": đọc trước (che bản dịch, chạm từ để xem nghĩa) · "post": đọc lại sau khi học (hiện sẵn dịch nếu bật)
     function renderStory(u, st, mode, onNext) {
-        const s = session, pre = mode === "pre";
+        const s = session, pre = mode === "pre", end = mode === "end";
+        const P = () => s.sealed && (pre || end) ? storyHead(st) : st.p;
         s.storyVi = !!s.storyVi; s.storyPy = !!s.storyPy;
-        const n = st.p.reduce((a, p) => a + p.reduce((b, x) => b + (x[0].match(/[一-鿿]/g) || []).length, 0), 0);
+        const count = () => P().reduce((a, p) => a + p.reduce((b, x) => b + (x[0].match(/[一-鿿]/g) || []).length, 0), 0);
         const draw = () => {
             let si = 0;
-            setProgress(pre ? 0 : 1, pre ? "Đọc trước" : "Đọc lại");
-            body().innerHTML = `<div class="step-tag">${pre ? "📖 Đọc trước, học sau" : "📖 Đọc lại truyện"}</div>
+            const headN = end && !s.sealed ? storySize({ p: storyHead(st) }) : Infinity;    // câu từ đây trở đi là đoạn kết vừa mở
+            setProgress(pre ? 0 : 1, pre ? "Đọc trước" : end ? "Đoạn kết" : "Đọc lại");
+            body().innerHTML = `<div class="step-tag">${pre ? "📖 Đọc trước, học sau" : end ? "🧩 Truyện đã khôi phục" : "📖 Đọc lại truyện"}</div>
                 <div class="story ${s.storyPy ? "py-on" : ""} ${s.storyVi ? "vi-on" : ""}">
                     ${st.t ? `<h3 class="st-title"><span class="hz">${esc(st.t)}</span><small>${esc(st.tv)}</small></h3>` : `<h3 class="st-title"><small>${esc(st.tv)}</small></h3>`}
                     <p class="ac-lead">${pre
-                        ? `${st.corpus ? "Mấy câu dưới đây" : "Truyện ngắn này"} dùng ${st.corpus ? "nhiều" : "đủ"} từ của bài (<mark class="sw">tô vàng</mark>). Đọc thử, đoán nghĩa từ ngữ cảnh; chạm chữ bất kỳ để tra từ (có nút dịch câu đó).`
+                        ? `${st.corpus ? "Mấy câu dưới đây" : "Truyện ngắn này"} dùng ${st.corpus ? "nhiều" : "đủ"} từ của bài (<mark class="sw">tô vàng</mark>). Đọc thử, đoán nghĩa từ ngữ cảnh; chạm chữ bất kỳ để tra từ (có nút dịch câu đó).${s.sealed ? " <b>Đoạn kết bị khóa</b>, học xong bài sẽ mở." : ""}`
+                        : end ? (s.sealed ? "Trang truyện đã rõ lại. Đọc lướt một lượt rồi mở đoạn kết nhé." : "Đoạn kết đã mở!")
                         : "Bây giờ bạn đã học các từ của bài. Đọc lại xem hiểu được bao nhiêu nhé."}</p>
                     <div class="st-bar">
                         ${st.corpus ? "" : `<button type="button" class="btn sm" data-st="py">${s.storyPy ? "Ẩn" : "Hiện"} pinyin</button>`}
                         <button type="button" class="btn sm" data-st="vi">${s.storyVi ? "Ẩn" : "Hiện"} bản dịch</button>
                         <button type="button" class="btn sm" data-st="say">🔊 Nghe cả bài</button>
-                        <span class="muted">${n} chữ</span>
+                        <span class="muted">${count()} chữ</span>
                     </div>
-                    <div class="st-body">${st.p.map(p => `<p class="st-p">${p.map(x => `${st.corpus ? "" : storyArtHTML(u, si++)}<span class="st-s">
-                        <span class="st-zh" data-lk-text="${esc(x[0])}" data-vi="${esc(x[1] || "")}">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}</div>
+                    <div class="st-body">${P().map(p => `<p class="st-p">${p.map(x => `${st.corpus ? "" : storyArtHTML(u, si++)}<span class="st-s ${si > headN ? "st-end" : ""}">
+                        <span class="st-zh" data-lk-text="${esc(x[0])}" data-vi="${esc(x[1] || "")}">${storyMarkHTML(x[0], u.words)}</span>${x[2] ? `<span class="st-py">${esc(x[2])}</span>` : ""}${x[1] ? `<span class="st-vi">${esc(x[1])}</span>` : ""}${st.corpus && x[3] ? `<span class="st-src">— ${esc(x[3])}</span>` : ""}</span>`).join("")}</p>`).join("")}${s.sealed && (pre || end) ? `<p class="rs-lock">🔒 Đoạn kết</p>` : ""}</div>
                     <div class="btn-row center">
                         ${pre ? `<button class="btn" data-st="skip">Bỏ qua</button>` : ""}
-                        <button class="btn btn-primary btn-lg" data-st="next">${pre ? "Bắt đầu học từ →" : "Xong"}</button>
+                        <button class="btn btn-primary btn-lg" data-st="${end && s.sealed ? "open" : "next"}">${pre ? "Bắt đầu học từ →" : end ? (s.sealed ? "🔓 Mở đoạn kết" : "Xem kết quả →") : "Xong"}</button>
                     </div>
                     ${pre ? `<p class="center muted small"><label><input type="checkbox" id="st-off"> Không đọc trước nữa (bật lại trong Cài đặt)</label></p>` : ""}
                 </div>`;
@@ -1278,7 +1378,16 @@
                 const a = b.dataset.st;
                 if (a === "py") { s.storyPy = !s.storyPy; draw(); return; }
                 if (a === "vi") { s.storyVi = !s.storyVi; draw(); return; }
-                if (a === "say") { speak(st.p.map(p => p.map(x => x[0]).join("")).join("\n")); return; }
+                if (a === "open") {
+                    s.sealed = false; draw();
+                    const x = body().querySelector(".st-end"); if (x) x.scrollIntoView({ block: "center" });
+                    return;
+                }
+                if (a === "say" && s.sealed && clips) {      // giọng AI: phát từ đầu tới hết câu cuối trước đoạn kết
+                    const all = [].concat(...P().map(p => p.map(x => x[0]))), c = clips.at.get(all[all.length - 1]);
+                    if (c) clips.at.set(all.join(""), [0, c[1]]);
+                }
+                if (a === "say") { speak(P().map(p => p.map(x => x[0]).join("")).join("\n")); return; }
                 if (a === "skip" || a === "next") {
                     const off = $("st-off");
                     if (off && off.checked) { S.settings.preRead = false; save(); toast("Đã tắt Đọc trước (bật lại trong Cài đặt)"); }
@@ -1297,7 +1406,7 @@
         body().innerHTML = `<div class="step-tag">📖 Đọc trước</div><p class="center muted">Đang tìm truyện cho bài…</p>`;
         loadStory(u).then(st => {
             if (session !== s) return;
-            s.story = st;
+            setStory(s, st);
             st ? renderStory(u, st, "pre", () => go(st)) : go(null);
         });
     }
@@ -1996,18 +2105,18 @@
     function renderQtBoxes() {
         document.querySelectorAll("[data-qt]").forEach(el => { el.innerHTML = qtChipsHTML(el.dataset.qt); });
     }
-    function makeQuestion(w, type, pool) {
-        if (type === "cloze" && (!w.ex || w.ex.indexOf(w.clean) < 0)) type = "hanzi";
+    function makeQuestion(w, type, pool, ctx) {      // ctx: { html, vi } câu truyện đã che từ, dùng thay câu ví dụ
+        if (type === "cloze" && !ctx && (!w.ex || w.ex.indexOf(w.clean) < 0)) type = "hanzi";
         const ds = pickDistractors(w, 3, pool, type === "meaning" ? "vi" : type === "pinyin" ? "py" : "clean");
         const opts = shuffle([w].concat(ds));
-        const q = { w, type, opts, answer: opts.indexOf(w) };
+        const q = { w, type, opts, ctx, answer: opts.indexOf(w) };
         if (type === "meaning") { q.prompt = `<div class="q-hz" data-say="${esc(w.clean)}">${esc(w.hz)}</div><div class="q-sub">${esc(w.py)}</div>`; q.label = o => esc(o.vi); }
         if (type === "pinyin") { q.prompt = `<div class="q-hz">${esc(w.hz)}</div>`; q.label = o => esc(o.py); }
         if (type === "hanzi") { q.prompt = `<div class="q-vi">${esc(w.vi)}</div>${twinNoteHTML(w)}`; q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`; }
         if (type === "listen") { q.prompt = `<button class="listen-btn" data-say="${esc(w.clean)}">🔊</button><div class="q-sub">Bấm để nghe lại</div>`; q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`; q.say = w.clean; }
         if (type === "cloze") {
-            const blank = esc(w.ex).split(esc(w.clean)).join(`<span class="blank">${"＿".repeat(w.clean.length)}</span>`);
-            q.prompt = `<div class="q-cloze">${blank}</div><div class="q-sub">${esc(w.exvi)}</div>`;
+            const blank = ctx ? ctx.html : esc(w.ex).split(esc(w.clean)).join(`<span class="blank">${"＿".repeat(w.clean.length)}</span>`);
+            q.prompt = `<div class="q-cloze">${blank}</div><div class="q-sub">${esc(ctx ? ctx.vi : w.exvi)}</div>`;
             q.label = o => `<span class="opt-hz">${esc(o.clean)}</span>`;
         }
         return q;
@@ -2051,6 +2160,7 @@
         document.body.classList.remove("fb-open");
         body().innerHTML = `<div class="step-tag">${q.cfg.title}${cur.retry ? " · <em>làm lại câu sai</em>" : ""}</div>
             <div class="quiz">
+                ${q.cfg.side ? `<div id="q-side">${q.cfg.side()}</div>` : ""}
                 <div class="q-type">${QTYPES[cur.type]}</div>
                 <div class="q-prompt">${cur.prompt}</div>
                 <div class="opts">${cur.opts.map((o, i) => `<button class="opt" data-i="${i}"><kbd>${i + 1}</kbd><span>${cur.label(o)}</span></button>`).join("")}</div>
@@ -2060,6 +2170,7 @@
         body().onclick = e => {
             const say = e.target.closest("[data-say]"); if (say) { speak(say.dataset.say); return; }
             const o = e.target.closest(".opt"); if (o && !q.answered) { answer(+o.dataset.i); return; }
+            if (e.target.closest("[data-rs]")) { session.rs.open = !session.rs.open; $("q-side").innerHTML = q.cfg.side(); return; }
             if (e.target.closest("#btn-continue")) tryContinue();
         };
     }
@@ -2073,19 +2184,20 @@
         if (!cur.retry) { if (ok) q.firstTry++; q.marks[cur.qi] = ok ? "ok" : "bad"; setSegments(q.marks, cur.qi, `Câu ${q.done + 1}/${q.total}`); }
         if (!ok) {
             q.wrongWords.set(cur.w.id, cur.w);
-            if (q.cfg.retryWrong && !cur.retry) {
-                const again = makeQuestion(cur.w, cur.type, LEVELS[cur.w.level].words);
+            if (q.cfg.retryWrong && (!cur.retry || q.cfg.untilRight)) {
+                const again = makeQuestion(cur.w, cur.type, LEVELS[cur.w.level].words, cur.ctx);
                 again.retry = true;
                 again.qi = cur.qi;
                 q.queue.splice(Math.min(q.queue.length, 4), 0, again);
             }
         }
-        const w = cur.w;
+        const w = cur.w, extra = q.cfg.onAnswer ? q.cfg.onAnswer(w, ok) : "";
         $("feedback").innerHTML = `<div class="fb ${ok ? "fb-ok" : "fb-bad"}">
             <div class="fb-title">${ok ? "Chính xác! 🎉" : "Chưa đúng"}</div>
             <div class="fb-word"><span class="fb-hz">${esc(w.hz)}</span> <span class="py">${esc(w.py)}</span> — ${esc(w.vi)}
                 <button class="say-btn sm" data-say="${esc(w.clean)}">🔊</button></div>
             ${!ok && w.ex ? `<div class="fb-ex">${highlight(w.ex, w.clean)}<br><small>${esc(w.exvi)}</small></div>` : ""}
+            ${extra}
             <button class="btn btn-primary" id="btn-continue">Tiếp tục <span class="kbd-only">(Enter)</span></button>
         </div>`;
         q.answeredAt = Date.now();
@@ -2130,8 +2242,9 @@
         s.dirty = false;
         setProgress(1);
         const next = passed ? nextStep() : null;
-        renderResult({
-            passed, res, stars, line: s.kind === "tale" ? `Nhớ ${res.correct}/${res.total} từ của bài` : "",
+        const show = () => { setProgress(1); renderResult({
+            passed, res, stars, line: s.kind === "tale" ? `Nhớ ${res.correct}/${res.total} từ của bài`
+                : s.starMax ? `${res.correct}/${res.total} câu đúng ngay lần đầu · 🔍 Phá án ${s.stars}/${s.starMax} sao` : "",
             title: allKnown ? "Bạn đã biết cả bài!" : passed ? "Hoàn thành bài học!" : "Chưa đạt — hãy thử lại",
             note: allKnown ? "Mọi từ của bài đều đã nhớ chắc nên không cần làm bài chốt. Các từ vẫn được hẹn ôn theo lịch." : passed
                 ? `${newCount ? newCount + " từ mới đã được thêm vào lịch ôn tập. " : ""}Các từ trả lời sai sẽ được hẹn ôn lại sau 10 phút.${S.settings.sameDay && newCount ? " Từ mới còn được hỏi lại trong ngày." : ""}`
@@ -2146,12 +2259,14 @@
                 if (s.kind === "tale" && id === "retry") { s.introduced = new Set(); taleRecall(res.wrong); return; }
                 if (s.kind === "tale" && id === "relearn") { S.tale[u.key] = { sc: 0, done: true, at: Date.now() }; save(); }
                 if (act && id === "relearn") { startUnit(u); return; }
-                if (act && id === "retry") { session = { kind: "active", unit: u, words: u.words, known: new Set(), introduced: new Set(), weak: new Set(), retryAll: !u.words.some(w => !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV) }; startFinal(); return; }
+                if (act && id === "retry") { session = { kind: "active", unit: u, words: u.words, known: new Set(), introduced: new Set(), weak: new Set(), story: s.story, retryAll: !u.words.some(w => !S.srs[w.id] || S.srs[w.id].iv < KNOWN_IV) }; startFinal(); return; }
                 if (id === "retry") { session = { kind: "unit", unit: u, words: u.words, i: 0 }; startPractice(); }
                 if (id === "relearn") { session = { kind: "unit", unit: u, words: u.words, i: 0 }; renderLearnCard(); }
                 if (id === "next") { closeSession(true); next.type === "unit" ? startUnit(next.u) : startStage(next.st); }
             },
-        });
+        }); };
+        // tiến độ đã lưu ở trên; đoạn kết còn khóa thì mở cho đọc rồi mới hiện kết quả
+        if (s.sealed) { document.body.classList.remove("fb-open"); renderStory(u, s.story, "end", show); } else show();
     }
 
     function renderResult(o) {
@@ -2971,6 +3086,8 @@
         $("set-recall").value = S.settings.recall === "self" ? "self" : "type";
         $("set-sameday").checked = !!S.settings.sameDay;
         $("set-preread").checked = !!S.settings.preRead;
+        $("set-clues").checked = !!S.settings.clues;
+        $("set-restore").checked = !!S.settings.restore;
         $("set-listen").checked = listenOn();
         renderQtBoxes();
     }
@@ -2994,6 +3111,8 @@
         $("set-listen").onchange = e => setListen(e.target.checked);
         $("set-sameday").onchange = e => { S.settings.sameDay = e.target.checked; save(); };
         $("set-preread").onchange = e => { S.settings.preRead = e.target.checked; save(); };
+        $("set-clues").onchange = e => { S.settings.clues = e.target.checked; save(); };
+        $("set-restore").onchange = e => { S.settings.restore = e.target.checked; save(); };
         $("set-goal").onchange = e => { S.settings.goal = +e.target.value; save(); toast("Đã lưu mục tiêu"); };
         $("set-speak").onchange = e => { S.settings.speak = e.target.checked; save(); };
         $("set-rate").onchange = e => { S.settings.rate = +e.target.value; save(); speak("你好，欢迎学习汉语"); };
@@ -3059,7 +3178,9 @@
         }
         if (session.kind === "tale" && !session.rc) { taleKey(e); return; }
         if (session.kind === "active" || session.kind === "fresh" || session.kind === "tale") {
-            if (session.guess) { if (/^[0-4]$/.test(e.key)) { e.preventDefault(); revealGuess(+e.key - 1); } return; }
+            if (session.guess) { if (/^[0-4]$/.test(e.key)) { e.preventDefault(); revealGuess(+e.key - 1); }
+                else if (e.key === " " && e.target.tagName !== "BUTTON" && body().querySelector("[data-clue]")) { e.preventDefault(); if (Date.now() - (session.shownAt || 0) > 300) openClue(); }
+                return; }
             const self1 = body().querySelector('[data-rc="self1"]');
             if (self1) {
                 if ((e.key === "1" || e.key === "2") && Date.now() - session.shownAt > 300) { e.preventDefault(); (e.key === "2" ? self1 : body().querySelector('[data-rc="self0"]')).click(); }

@@ -781,3 +781,21 @@ mark.sw .lk-c.lk-hl { background: color-mix(in srgb, var(--ui-primary) 35%, tran
 .tale-miss { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .tale-miss span { border: 1px solid var(--bad); border-radius: 99px; padding: 3px 12px; font-size: 14px; }
 .tale-miss .hz { font-family: var(--font-cn); font-size: 17px; }
+
+/* Phá án nghĩa của từ + Khôi phục truyện (Học chủ động) */
+.clue { max-width: 560px; margin: 10px auto 0; padding: 8px 12px; border: 1px solid var(--border); border-radius: 12px; background: var(--card); animation: fade 0.2s; }
+.clue > small { display: block; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+.clue .ac-ex { margin-top: 2px; }
+.clue-emo { font-size: 44px; line-height: 1.2; }
+.clue-next { display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: center; margin-top: 12px; font-size: 14px; }
+.clue-stars { color: var(--ui-warning); letter-spacing: 1px; }
+.clue-stars i { color: var(--border); font-style: normal; }
+.rs-bar { display: flex; gap: 10px; align-items: center; justify-content: space-between; font-size: 14px; margin-bottom: 10px; }
+.rs-bar .btn.sm { padding: 6px 12px; font-size: 13px; }
+.rs-page { font-family: var(--font-cn); font-size: 18px; line-height: 1.9; border: 1px solid var(--border); border-radius: 12px; background: var(--card); padding: 12px 14px; margin-bottom: 12px; overflow-wrap: anywhere; }
+.rs-page p { margin: 0 0 8px; }
+.rs-ink { color: var(--muted); opacity: 0.55; }
+.rs-lock { text-align: center; color: var(--muted); font-size: 14px; font-weight: 600; margin: 8px 0 0; }
+.rs-new { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--ok); background: var(--card); border-radius: 8px; color: var(--text); animation: fade 0.3s; }
+.rs-new .hz { font-family: var(--font-cn); font-size: 18px; line-height: 1.6; }
+.st-end .st-zh { background: var(--ok-soft); border-radius: 6px; padding: 3px 0; }
