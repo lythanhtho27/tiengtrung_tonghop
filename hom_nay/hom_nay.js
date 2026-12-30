@@ -637,6 +637,8 @@
     const CHOICE_Q = new Set(["pick", "mchz", "tone", "lchz", "mcloze", "colloc"]);     // trả lời bằng 4 phương án (phím 1–4)
     const TYPED_Q = new Set(["type", "ltype", "cloze"]);                       // gõ chữ Hán / pinyin
     const Q_SLOW = { pick: 7000, mchz: 8000, tone: 8000, lchz: 8000, mcloze: 10000, colloc: 9000, build: 15000, tf: 4000 };
+    const RIPE_IV = 21;            // từ đã chín (thuộc lâu)
+    const ivOf = g => Math.max.apply(null, g.cards.map(c => (c.card && c.card.iv) || 0));
     function activeOn() { return S.settings.review !== "flip" && !!window.HocActive; }
     let HSK_LV_MAP = null;
     function hskLvOfGroup(g) {
@@ -846,6 +848,46 @@
             <div class="fold-body"><div class="tw-sub">Cùng nghĩa “${esc(normMean(g.vi))}”:</div><ul>${row({ hz: hzOnly(g.hz), py: g.py }, true)}${tw.map(o => row(o)).join("")}</ul></div></details>`;
     }
 
+    // Phương án nhiễu cho "Chọn từ đi cặp": chung chữ / nghĩa gần / cùng cấp HSK (±1), xếp dễ nhầm nhất trước rồi lấy 16 từ
+    function collocPool(g) {
+        const hz = hzOnly(g.hz), tk = vTokens(g.vi), lv = hskLvOfGroup(g), scored = [];
+        for (const o of wordPool()) {
+            if (o.hz === hz || o.hz.length !== hz.length) continue;
+            let sc = Math.random() * 2;
+            for (const ch of new Set(hz)) if (o.hz.indexOf(ch) >= 0) sc += 3;
+            for (const w of vTokens(o.vi)) if (tk.has(w)) { sc += 2; break; }
+            const ol = HSK_LV_MAP && HSK_LV_MAP.get(o.hz) || 0;
+            if (lv && ol && Math.abs(ol - lv) <= 1) sc += 2;
+            else if (!lv && o.learn) sc += 1;
+            if (!o.learn) sc -= 2;
+            scored.push([sc, o]);
+        }
+        return scored.sort((a, b) => b[0] - a[0]).slice(0, 16).map(x => x[1]);
+    }
+    // Cụm có thật: có trong danh sách cụm kết hợp hoặc xuất hiện trong kho câu truyện → không dùng làm phương án sai
+    let phraseText = "", phraseSents = false;
+    function isPhrase(ph) {
+        const D = window.DOC_SENTS;
+        if (!phraseText || (!phraseSents && D)) {
+            const C = (window.HOC_EXTRA && HOC_EXTRA.colloc) || {};
+            phraseText = Object.keys(C).map(k => C[k].join("\n")).join("\n") + (D ? "\n" + D.s.map(s => s[0]).join("\n") : "");
+            phraseSents = !!D;
+        }
+        return phraseText.indexOf(ph) >= 0;
+    }
+    // Câu truyện ngắn nhất có chứa cả cụm vừa hỏi (để thấy cụm được dùng thật); không có thì giữ câu ví dụ thường
+    function phraseExample(g, ph) {
+        const st = storySents(hzOnly(g.hz)), has = x => x.zh.indexOf(ph) >= 0 && hanOnly(x.zh).length <= 40;
+        const c = st.read.filter(has).concat(st.other.filter(has));
+        return c.sort((a, b) => hanOnly(a.zh).length - hanOnly(b.zh).length)[0] || null;
+    }
+    // Pinyin viết liền theo từ như trong câu ví dụ: "zuò yòng" → "zuòyòng" (chỉ từ 2 chữ; âm sau bắt đầu bằng a/e/o thì thêm dấu ')
+    function joinPy(py, hz) {
+        const p = String(py || "").trim(), a = p.split(/\s+/);
+        if (hanOnly(hz).length !== 2 || hzOnly(hz).length !== 2 || a.length !== 2 || /[^\p{L}\p{M}\s]/u.test(p)) return p;
+        return a[0] + (/^[aeo]/i.test(a[1].normalize("NFD")) ? "'" : "") + a[1];
+    }
+
     // how = "hz": giống mặt chữ / nghĩa gần (chọn chữ, điền câu, ghép chữ) · "py": âm đọc gần (nghe chọn từ)
     function similarWords(g, n, how) {
         const hz = hzOnly(g.hz), len = hz.length, ts = senses(g.vi), tk = vTokens(g.vi);
@@ -936,7 +978,7 @@
         }
         if (q === "colloc") {
             if (!window.HocExtra) return false;
-            const cq = HocExtra.collocQuestion(hz, wordPool());
+            const cq = HocExtra.collocQuestion(hz, collocPool(g), isPhrase);
             if (!cq) return false;
             it.colloc = cq;
             it.right = cq.right;
@@ -1094,8 +1136,10 @@
             const whz = hzOnly(typed), thz = hzOnly(it.g.hz);
             if (whz && whz !== thz && isRealWord(whz)) HocSRS.recordConfusion(thz, whz);
         }
-        const ms = performance.now() - s.t0, slow = ms > (Q_SLOW[it.q] || 25000);
-        it.res = { ok, typed: typed || "", sugg: !ok ? 1 : slow || it.hint ? 2 : 3, why: ok && it.hint ? "có gợi ý" : ok && slow ? "hơi lâu" : "" };
+        // Từ đã chín: nới ngưỡng giờ, đúng mà chậm vẫn gợi ý Nhớ (chỉ ghi chú) để hệ số giãn cách không tụt dần
+        const ripe = ivOf(it.g) >= RIPE_IV;
+        const ms = performance.now() - s.t0, slow = ms > (Q_SLOW[it.q] || 25000) * (ripe ? 1.7 : 1);
+        it.res = { ok, typed: typed || "", sugg: !ok ? 1 : (slow && !ripe) || it.hint ? 2 : 3, why: ok && it.hint ? "có gợi ý" : ok && slow ? "hơi lâu" : "" };
         if (ok && it.twinTried && it.twinTried.length) { it.res.sugg = Math.min(it.res.sugg, 2); it.res.why = "lần đầu nhầm sang từ cùng nghĩa"; }
         if (ok && it.q === "tf" && it.res.sugg > 2) { it.res.sugg = 2; it.res.why = "câu Đúng/Sai dễ đoán"; }
         s.ansAt = Date.now();
@@ -1144,6 +1188,25 @@
         const msg = window.HNGame ? HNGame.answer(it, ok) : "";
         if (msg) toast(msg);
     }
+    // Thông tin thẻ cho Đấu trùm: k = dạng câu hỏi / kiểu thẻ, iv, số lần quên, số ngày quá hạn (xét điểm yếu của trùm)
+    function bossInfo(it) {
+        const gs = it.g ? [it.g] : it.ss ? it.ss.gs : [], cs = [].concat(...gs.map(g => g.cards.map(c => c.card || {})));
+        if (it.sent) cs.push(it.sent.card || {});
+        const k = it.g ? it.q || it.mode : it.ss ? "ss" : it.cf ? "cf" : it.sent ? "cloze" : "gram";
+        if (!cs.length) return { k, iv: 10, lapses: 0, over: 0 };          // ngữ pháp / phân biệt: chỉ xét theo dạng câu
+        return { k, iv: Math.max(...cs.map(c => c.iv || 0)), lapses: Math.max(...cs.map(forgotCount)), over: Math.max(...cs.map(c => c.due ? (startOfDay() - startOfDay(c.due)) / DAY : 0)) };
+    }
+    // Các từ của thẻ (làm "lính" khi quên)
+    const bossKeys = it => it.g ? [hzOnly(it.g.hz)] : it.ss ? it.ss.gs.map(g => hzOnly(g.hz)) : it.sent ? [hanOnly(it.sent.target)] : [];
+    // Dạng câu hỏi có thể gặp với cài đặt hiện tại không
+    function bossCan(q) {
+        if (q === "lchz" || q === "ltype" || q === "listen") { if (!("speechSynthesis" in window)) return false; if (activeOn() && !HocActive.audio().listen) return false; }
+        if (q === "hz" || q === "vi" || q === "listen") return !activeOn() && (S.settings.cardMode === "mix" || S.settings.cardMode === q);
+        if (!activeOn()) return false;
+        if (q === "type" || q === "ltype" || q === "cloze") return S.settings.answer === "type";
+        return q === "pick" || (S.settings.answer !== "type" && ["mchz", "build", "tone", "lchz", "mcloze", "colloc", "tf"].includes(q) && !(S.settings.qtOff || []).includes(q));
+    }
+    function useSkill(k) { const msg = window.HNGame ? HNGame.skill(k) : ""; if (msg) toast(msg); }
     // Tự sang thẻ sau khi trả lời đúng và nhanh (settings.autoNext, mặc định tắt)
     let autoT = 0;
     function cancelAuto() {
@@ -1305,7 +1368,7 @@
         for (let i = 0; i < a.length;) {
             if (!HAN.test(a[i])) { if (/[，。！？、；：,.!?]/.test(a[i]) && out.length) out[out.length - 1] += a[i]; i++; continue; }
             let hit = 0;
-            for (let L = Math.min(4, a.length - i); L >= 2; L--) { const w = DICT.w[a.slice(i, i + L).join("")]; if (w && w[0]) { out.push(w[0]); hit = L; break; } }
+            for (let L = Math.min(4, a.length - i); L >= 2; L--) { const wz = a.slice(i, i + L).join(""), w = DICT.w[wz]; if (w && w[0]) { out.push(joinPy(w[0], wz)); hit = L; break; } }
             if (!hit) { const c = DICT.c[a[i]]; out.push(c && c[0] ? c[0] : a[i]); hit = 1; }
             i += hit;
         }
@@ -1350,7 +1413,7 @@
         const s = session, e = it.ss;
         if (s.flipped) return;
         const ok = i >= 0 && e.opts[i] === e.vi, slow = performance.now() - s.t0 > SS_SLOW;
-        it.res = { ok, typed: i >= 0 ? e.opts[i] : "", sugg: !ok ? 1 : slow ? 2 : 3, why: ok && slow ? "hơi lâu" : "" };
+        it.res = { ok, typed: i >= 0 ? e.opts[i] : "", sugg: !ok ? 1 : slow && !e.gs.every(g => ivOf(g) >= RIPE_IV) ? 2 : 3, why: ok && slow ? "hơi lâu" : "" };
         it.optsShown = true;            // khối các lựa chọn đã có ở mặt sau, không lặp dòng "Bạn chọn"
         s.ansAt = Date.now();
         flip();
@@ -1701,6 +1764,7 @@
             ssWords: 0, ssN: 0, cfOk: 0, cfN: 0,
             flipped: false, t0: 0, ms: 0,
         };
+        setUndo(null);
         readDone = null;
         if (groups.some(g => g.cards.some(c => c.src === "wl"))) ensureWLSents();
         ensureSents();
@@ -1868,6 +1932,7 @@
         const cl = g && g.cl;          // chùm từ chung chữ (ôn theo chùm)
         $("fc-clchip").hidden = !cl;
         if (cl) { $("fc-clchip").textContent = `🌳 ${cl.ch} · ${cl.i + 1}/${cl.mem.length}`; $("fc-clchip").title = `Chùm từ có chữ “${cl.ch}”: ôn liền nhau`; }
+        if (window.HNGame && !g) HNGame.card(it);
         if (it.sent) { renderSentCard(it); return; }
         if (it.gram) { renderGramCard(it); return; }
         if (it.np) { renderNpCard(it); return; }
@@ -1877,6 +1942,7 @@
             it.q = activeOn() ? pickActive(it) : "";
             it.mode = it.q || pickMode(g);
         }
+        if (window.HNGame) HNGame.card(it);
         $("fc-mode").textContent = MODES[it.mode];
         $("fc-mode").className = "fc-mode m-" + it.mode;
         $("fc-src").innerHTML = uniqSrc(g).map(src => `<span class="s-${src}">${esc(SRC[src].name)}</span>`).join("");
@@ -1968,13 +2034,15 @@
             const right = o === it.right, mine = !!picked && o === picked && !right, twin = !right && tw.includes(o);
             const w = it.q === "pick" ? optWord(it.optHz && it.optHz[o] || "", it.g) : optWord(o, it.g);
             const mean = it.q === "pick" ? o : w.vi;
-            const word = w.hz ? `<button class="op-hz" type="button" data-say="${esc(hzOnly(w.hz))}" title="Nghe">${esc(w.hz)}</button>${w.py ? `<span class="op-py">${esc(w.py)}</span>` : ""}` : "";
+            const word = w.hz ? `<button class="op-hz" type="button" data-say="${esc(hzOnly(w.hz))}" title="Nghe">${esc(w.hz)}</button>${w.py ? `<span class="op-py">${esc(joinPy(w.py, w.hz))}</span>` : ""}` : "";
             const tag = right ? (r && r.ok ? "✓ đúng" : "✓ đáp án") : mine ? "✗ bạn chọn" : twin ? "cùng nghĩa" : "";
             return `<li class="op${right ? " right" : ""}${mine ? " mine" : ""}"><span class="op-n">${i + 1}</span>
                 <span class="op-main">${it.q === "pick" ? `<span class="op-vi">${viHTML(mean)}</span><span class="op-w">${word}</span>` : `<span class="op-w">${word}</span>${mean ? `<span class="op-vi">${viHTML(mean.length > 80 ? mean.slice(0, 80) + "…" : mean)}</span>` : ""}`}</span>
                 ${tag ? `<span class="op-tag">${tag}</span>` : ""}</li>`;
         }).join("");
-        return `<div class="op-head">📋 Các lựa chọn</div><ol class="op-list">${rows}</ol>`;
+        // đúng thì thu thành một dòng, sai (hoặc đã nhầm sang từ cùng nghĩa) thì mở sẵn
+        const open = !(r && r.ok) || tw.length;
+        return `<details class="fold"${open ? " open" : ""}><summary>📋 Các lựa chọn<span class="op-sum">: <span class="${it.q === "pick" ? "" : "cn"}">${it.opts.map(o => esc(o.length > 24 ? o.slice(0, 24) + "…" : o)).join(" · ")}</span></span></summary><div class="fold-body"><ol class="op-list">${rows}</ol></div></details>`;
     }
     // Nghĩa bắt đầu bằng "…" (vd "…đến nay" của 以来): làm mờ phần "…" để đọc tự nhiên hơn
     function viHTML(vi) {
@@ -1987,11 +2055,13 @@
         s.flipped = true;
         s.ms = performance.now() - s.t0;
         const it = s.queue[0], g = it.g;
+        if (window.HNGame) HNGame.card(it, true);
         const opb = it.sent || it.gram || it.np || it.ss || it.cf ? "" : optsBackHTML(it);
         it.optsShown = !!opb;
         $("fc-opts").innerHTML = opb;
         $("fc-opts").hidden = !opb;
         $("fc-cl").hidden = true;
+        $("fc-col").hidden = true;
         if (it.ss) { flipSs(it); showActiveRes(it); return; }
         if (it.cf) { flipCf(it); return; }
         if (it.sent) { flipSent(it); showActiveRes(it); return; }
@@ -2000,7 +2070,7 @@
         $("fc-front").className = "fc-front m-back";
         $("fc-front").innerHTML = `<div class="fc-hz" title="Chạm chữ để xem họ chữ">${zizuHTML(g.hz)}</div>
             <button class="say" id="fc-say" type="button" title="Nghe phát âm" aria-label="Nghe phát âm">🔊</button>`;
-        $("fc-py").textContent = g.py || "";
+        $("fc-py").textContent = joinPy(g.py, g.hz);
         $("fc-hv").textContent = g.hv ? g.hv.toUpperCase() : "";
         $("fc-vi").innerHTML = viHTML(g.vi);
         const res = it.res, wrong = !!res && !res.ok;
@@ -2010,13 +2080,21 @@
         const cfb = confuseBackHTML(g, res && !res.ok && res.typed ? hzOnly(res.typed) : "");
         $("fc-confuse").innerHTML = cfb;
         $("fc-confuse").hidden = !cfb;
-        $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz) : "";
+        $("fc-extra").innerHTML = window.HocExtra ? HocExtra.badgesHTML(g.hz, { poly: wrong || ivOf(g) < 7 }) : "";
         // emoji · nét viết + quy tắc Hán Việt → pinyin từng chữ (shared/visual.js). Ảnh Wikimedia không hiện vì làm thẻ dài,
         // phải cuộn (người dùng yêu cầu bỏ, 12/2026); chỉ hiện ảnh người dùng tự vẽ bằng AI (HocVisual.aiPhoto), thay cho emoji.
         const aiImg = window.HocVisual && HocVisual.aiPhoto ? HocVisual.aiPhoto(g.hz) : "";
         $("fc-img").innerHTML = aiImg ? HocVisual.photoHTML(g.hz, aiImg) : "";
         $("fc-img").hidden = !aiImg;
         $("fc-vis").innerHTML = window.HocVisual ? HocVisual.barHTML(g.hz, { photo: false, emoji: !aiImg }) + HocVisual.readingHTML(g.hz, g.py, g.hv) : "";
+        const cph = it.q === "colloc" && it.colloc ? it.colloc.full : "";      // cụm vừa hỏi: hiện ngay dưới nghĩa
+        if (cph) {
+            const pi = dictInfo(it.colloc.partner), pv = it.colloc.partner.length > 1 ? meaningOnly(pi.vi) || pi.vi : "";
+            it.ex = phraseExample(g, cph) || it.ex;
+            $("fc-col").innerHTML = `<button type="button" data-say="${esc(cph)}" title="Nghe cụm từ">${esc(cph).split(esc(hzOnly(g.hz))).join(`<mark>${esc(hzOnly(g.hz))}</mark>`)} 🔊</button><span class="op-py">${esc(sentPinyin(cph))}</span>`
+                + (pv ? `<span class="muted"><span class="cn">${esc(it.colloc.partner)}</span>: ${esc(pv.length > 40 ? pv.slice(0, 40) + "…" : pv)}</span>` : "");
+        }
+        $("fc-col").hidden = !cph;
         const ex = it.ex || (it.ex = pickExample(g));
         s.curEx = ex || null;
         if (ex) {
@@ -2063,12 +2141,73 @@
         } catch (e) {}
         return null;
     }
+    // ---------------------------------------------------------------------- ↶ Hoàn tác thẻ vừa chấm (nút / phím Z), chỉ một bước
+    // Chụp trước khi chấm: phiên ôn, thẻ, bộ đếm ngày + giá trị thô của các key mà việc chấm có thể ghi. Khi hoàn tác chỉ trả lại
+    // những key thật sự đổi; key lịch ôn đã bị tab khác sửa thêm thì thôi, không ghi đè.
+    const UNDO_KEYS = ["hsk_lotrinh_v1", "boya_learning_progress_v2", "boya_tv_srs", "boya_tv_days", "hsk_wl_srs_v3", "hsk_wl_json_progress_v2", "hoc_mywords_v1", "hoc_sentences_v1", "hoc_grammar_v1", NP_KEY];
+    const UNDO_SOFT = ["hoc_confuse_v1", "hoc_summary_v1:ngu_phap"];       // phụ: lệch thì bỏ qua, vẫn hoàn tác phần còn lại
+    let undoSt = null;
+    function setUndo(u) { undoSt = u; $("btn-undo").disabled = !u; }
     function rate(r) {
+        const s = session;
+        if (!s || !s.flipped || !s.queue.length) return;
+        const it = s.queue[0], gs = it.g ? [it.g] : it.ss ? it.ss.gs : [], raw = {}, k = dayKey();
+        UNDO_KEYS.concat(UNDO_SOFT).forEach(x => { raw[x] = localStorage.getItem(x); });
+        const u = {
+            s, it, copy: Object.assign({}, it), unsure: it.ss ? new Set(it.ss.unsure) : null, cards: gs.map(g => g.cards.map(c => c.card)), gs,
+            sess: Object.assign({}, s, { queue: s.queue.slice(), stats: Object.assign({}, s.stats) }),
+            k, day: S.days[k] ? JSON.stringify(S.days[k]) : "", streak: JSON.stringify(S.streak),
+            game: window.HNGame ? HNGame.snap() : "", ch: [],
+        };
+        rateNow(r);
+        if (session !== s) { setUndo(null); return; }      // vừa hết phiên
+        Object.keys(raw).forEach(x => { const v = localStorage.getItem(x); if (v !== raw[x]) u.ch.push([x, raw[x], v]); });
+        setUndo(u);
+    }
+    function undoRate() {
+        const u = undoSt, s = session;
+        if (!u || u.s !== s) return;
+        cancelAuto();
+        const same = c => localStorage.getItem(c[0]) === c[2];
+        if (u.ch.some(c => UNDO_KEYS.includes(c[0]) && !same(c))) { setUndo(null); toast("Không hoàn tác được: lịch ôn vừa được sửa ở nơi khác"); return; }
+        u.ch.filter(same).forEach(c => { if (c[1] === null) localStorage.removeItem(c[0]); else localStorage.setItem(c[0], c[1]); });
+        // thẻ đang hiện: bỏ câu trả lời dở (nếu có) để lát nữa hỏi lại từ đầu
+        const nx = s.queue[0];
+        if (nx) {
+            if (nx.tfTimer) { clearTimeout(nx.tfTimer); nx.tfTimer = null; }
+            if (s.flipped) {
+                ["res", "bossOk", "bossUndo", "typed", "optsShown", "twinTried", "hint"].forEach(x => { delete nx[x]; });
+                if (nx.g) { delete nx.q; delete nx.mode; }
+                if (nx.ss) nx.ss.unsure.clear();
+            }
+        }
+        u.gs.forEach((g, i) => g.cards.forEach((c, j) => { c.card = u.cards[i][j]; }));
+        Object.assign(s, u.sess);
+        if (u.day) S.days[u.k] = JSON.parse(u.day); else delete S.days[u.k];
+        S.streak = JSON.parse(u.streak);
+        save();
+        new Set([].concat(...u.gs.map(g => g.cards.map(c => c.src)))).forEach(src => SOURCES[src].summary());
+        if (u.game) HNGame.restore(u.game);
+        setUndo(null);
+        // mở lại mặt sau thẻ cũ để chấm lại
+        const it = u.it, ms = u.sess.ms;
+        renderCard();
+        if (it.tfTimer) clearTimeout(it.tfTimer);
+        Object.assign(it, u.copy, { tfTimer: null });
+        if (it.ss) it.ss.unsure = new Set(u.unsure);
+        flip();
+        cancelAuto();
+        s.ms = ms;
+        s.ansAt = Date.now();
+        toast("↶ Đã hoàn tác, chọn lại mức chấm");
+    }
+    function rateNow(r) {
         cancelAuto();
         const s = session;
         if (!s || !s.flipped || !s.queue.length) return;
         const it = s.queue.shift();
         bossAnswer(it, it.res ? !!it.res.ok : r >= 2);      // thẻ lật / tự chấm: Khó trở lên là nhớ được
+        if (window.HNGame && r >= 2 && !it.ss && it.res && !it.res.ok) HNGame.drop(it);
         if (it.sent) { rateSent(it, r); return; }
         if (it.gram) { rateGram(it, r); return; }
         if (it.np) { rateNp(it, r); return; }
@@ -3063,6 +3202,7 @@
             ${th.k === "cf" ? "" : window.HocSRS && HocSRS.allConfused(2).length ? ` <a href="#" id="btn-cfdrill">🔀 Làm bài phân biệt</a>` : ""}</div>`;
     }
     function renderHome() {
+        $("brand-date").textContent = "Ôn tập · Bài mới · " + (S.settings.npStep ? "Ngữ pháp · " : "") + "Đọc";
         const due = collectDue();
         const sdue = sentDue();
         const gdue = gramDueList();
@@ -3204,7 +3344,7 @@
         renderHard();
         renderSentBox();
         $("opt-boss").checked = S.settings.boss !== false;
-        if (window.HNGame) HNGame.renderCard();
+        if (window.HNGame) { HNGame.renderCard(); HNGame.renderTaleBox(); }
 
         // Bước 2
         setTag("learn-tag", st.learn.done, st.learn.done ? `${fmt(st.learn.n)} từ mới` : "Chưa học");
@@ -3401,7 +3541,7 @@
     $("opt-sent-share").onchange = e => { S.settings.sentShare = +e.target.value; save(); renderHome(); };
     $("opt-day-theme").onchange = e => { S.settings.dayTheme = e.target.checked; save(); renderHome(); };
     $("opt-boss").onchange = e => { S.settings.boss = e.target.checked; save(); };
-    if (window.HNGame) HNGame.init({ ready: clueReady, today: () => dayKey(), speak: t => speak(t) });
+    if (window.HNGame) HNGame.init({ info: bossInfo, keys: bossKeys, can: bossCan, bossOn: () => S.settings.boss !== false, ready: clueReady, today: () => dayKey(), speak: t => speak(t) });
     document.addEventListener("hngame:case", () => { const b = $("res-case"), cs = HNGame.caseState(); if (b && !cs.can && !cs.full) b.remove(); });
     $("opt-cluster").onchange = e => { S.settings.cluster = e.target.checked; save(); renderHome(); };
     $("review-theme").addEventListener("change", e => {
@@ -3549,6 +3689,8 @@
         flip();
     });
     $("rate-row").addEventListener("click", e => { const b = e.target.closest("[data-rate]"); if (b) rate(+b.dataset.rate); });
+    $("boss-bar").addEventListener("click", e => { const b = e.target.closest("[data-skill]"); if (b) { b.blur(); useSkill(b.dataset.skill); } });
+    $("btn-undo").onclick = e => { e.currentTarget.blur(); undoRate(); };
     $("btn-quit").onclick = () => { if (session) finishReview(true); };
     // Bảng Họ chữ đang mở thì phím tắt thuộc về bảng (zizu.js đóng bảng bằng Esc trước khi tới đây nên phải ghi nhận ở pha capture)
     let zzOpenAtKey = false;
@@ -3559,6 +3701,9 @@
         if (autoT && e.key !== "Enter" && !/^[1-4]$/.test(e.key)) cancelAuto();
         const tag = e.target && e.target.tagName;
         if (tag === "INPUT" || tag === "SELECT" || tag === "TEXTAREA") return;
+        if ((e.key === "z" || e.key === "Z") && undoSt) { e.preventDefault(); undoRate(); return; }
+        const sk = { q: "hit", w: "heal", e: "shield" }[e.key.toLowerCase()];
+        if (sk) { useSkill(sk); return; }
         const it0 = curItem(), need = it0 && it0.q && !it0.self && !session.flipped;       // đang chờ trả lời
         if (it0 && it0.cf) {                    // bài phân biệt: 1–2 chọn; xong thì Enter / Space / số để sang câu sau
             if (!session.flipped && /^[1-4]$/.test(e.key)) { e.preventDefault(); answerCf(it0, +e.key - 1); }
@@ -3615,6 +3760,6 @@
     const hashBox = { "#skip-book-box": "skip-book-box", "#skip-box": "skip-box", "#settings": "" }[location.hash];
     if (hashBox != null) openSettings(hashBox ? [hashBox] : []);
     // test tự động có thể dùng
-    window.__HN = { startYoung, startFreshAll, hskFreshReady, hskFreshDone, pickWithYoung, newRetention, readSuggestions, pickActive, pickExample, collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
+    window.__HN = { undoRate, collocPool, joinPy, newSession, startYoung, startFreshAll, hskFreshReady, hskFreshDone, pickWithYoung, newRetention, readSuggestions, pickActive, pickExample, collectDue, collectHard, startReview, startPractice, flip, rate, finishReview, stepState, renderHard, pickMode, meaningOnly, state: () => S, session: () => session, SOURCES,
         sentDue, pickExample, storySents, pickActive, answerActive, ensureSents, readSuggestions, rereadDue, readCountToday, buildKnown, knownPctOf, ensureDocIndex, renderHome, renderCard, twinsOf, prepChoice, npDueList, npStepState, ensureNP, chooseNpOpt, boyaDueByBook, nextLessons };
 })();

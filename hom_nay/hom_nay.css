@@ -168,6 +168,16 @@ select { padding: 7px 10px; border-radius: 10px; border: 1px solid var(--ui-bord
 /* Các lựa chọn của câu hỏi 4 phương án (mặt sau) */
 .fc-opts { margin: 10px 0 4px; text-align: left; }
 .fc-opts[hidden] { display: none; }
+.fc-opts .fold > summary { font-weight: 700; font-size: 13.5px; color: var(--muted); }
+.fc-opts .fold > summary .cn { font-family: var(--cn); font-weight: 500; font-size: 15px; }
+.fc-opts .fold[open] > summary .op-sum { display: none; }
+/* Cụm từ vừa hỏi (dạng Chọn từ đi cặp), ngay dưới nghĩa */
+.fc-col { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: center; gap: 4px 10px; margin: 8px 0 2px; }
+.fc-col[hidden] { display: none; }
+.fc-col button { font-family: var(--cn); font-size: 24px; border: 0; background: none; color: var(--text); padding: 0; cursor: pointer; }
+.fc-col mark { background: none; color: var(--ok); font-weight: 700; }
+#btn-undo:disabled { opacity: .4; cursor: default; }
+@media (max-width: 640px) { .undo-txt { display: none; } }
 .op-head { font-weight: 700; font-size: 13.5px; color: var(--muted); margin-bottom: 4px; }
 .op-list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
 .op { display: flex; align-items: flex-start; gap: 8px; padding: 7px 10px; border-radius: 10px; border: 1.5px solid var(--border); background: var(--surface-2); font-size: 14px; line-height: 1.4; }

@@ -122,7 +122,7 @@
         Array.from(hz).forEach(function (ch) {
             if (!seenC[ch] && d.poly && d.poly[ch]) { seenC[ch] = true; polyChars.push(ch); }
         });
-        if (polyChars.length) {
+        if (polyChars.length && opts.poly !== false) {
             var pLimit = compact ? 1 : 2;
             rows.push('<div class="he-poly">⚠️ <b>Chữ đa âm:</b> ' +
                 polyChars.slice(0, pLimit).map(function (ch) {
@@ -141,7 +141,8 @@
     }
 
     // Tạo câu hỏi ghép cụm collocation cho từ hz (dùng ở hom_nay)
-    function collocQuestion(rawHz, pool) {
+    // pool: phương án nhiễu do trang chọn sẵn (nên là từ dễ nhầm); isPhrase(cụm) = true thì cụm đó có thật, không dùng làm nhiễu
+    function collocQuestion(rawHz, pool, isPhrase) {
         var d = E();
         if (!d || !d.colloc) return null;
         var hz = hzOnly(rawHz);
@@ -165,13 +166,14 @@
 
         var dist = [];
         var src = Array.isArray(pool) ? pool : [];
-        for (var i = 0; i < src.length && dist.length < 30; i++) {
+        for (var i = 0; i < src.length; i++) {
             var o = src[i];
             var ohz = hzOnly(o.hz || o);
             if (!ohz || ohz === hz || ohz.length !== hz.length) continue;
             var candFull = idx === 0 ? ohz + partner : partner + ohz;
             if (d.colloc[ohz] && d.colloc[ohz].indexOf(candFull) >= 0) continue;
             if (D && D[candFull]) continue; // ghép ra một từ thật khác thì bỏ
+            if (isPhrase && isPhrase(candFull)) continue;
             var os = sensesOf(o.vi || (D && D[ohz] && D[ohz][2]) || "");
             if (os.some(function (s) { return ts[s]; })) continue;
             if (dist.indexOf(ohz) < 0) dist.push(ohz);

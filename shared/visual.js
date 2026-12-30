@@ -321,7 +321,7 @@
     // Tách âm tiết pinyin: chép từ shared/lookup.js (splitPinyin) để file này tự chạy được ở mọi trang.
     var INITIAL = "(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?";
     var FINAL = "(?:iang|iong|uang|ang|eng|ing|ong|ian|iao|uai|uan|van|ue|ve|ai|ao|an|ei|en|er|ia|ie|in|iu|ou|ua|uo|ui|un|vn|a|o|e|i|u|v)";
-    var SYL = new RegExp("^" + INITIAL + FINAL + "$");
+    var SYL = new RegExp("^(?![iuv])" + INITIAL + FINAL + "$");      // không âm tiết nào mở đầu bằng i/u/ü (nánguò = nán·guò)
     var TONE_OF = {}, PLAIN = {};
     ["āēīōūǖ", "áéíóúǘ", "ǎěǐǒǔǚ", "àèìòùǜ"].forEach(function (s, t) {
         Array.from(s).forEach(function (c, k) { TONE_OF[c] = t + 1; PLAIN[c] = "aeiouv"[k]; });

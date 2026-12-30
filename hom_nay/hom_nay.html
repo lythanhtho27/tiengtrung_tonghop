@@ -20,7 +20,7 @@
     <header class="topbar">
         <div class="topbar-inner">
             <a class="back" href="../index.html" title="Về trang chủ">←</a>
-            <div class="brand"><strong>Buổi học hôm nay</strong><small id="brand-date">Ôn tập · Bài mới · Ngữ pháp · Đọc</small></div>
+            <div class="brand"><strong>Buổi học hôm nay</strong><small id="brand-date">Ôn tập · Bài mới · Đọc</small></div>
             <button class="account-btn" data-hoc-account type="button">Đăng nhập</button>
             <button class="ui-voice-btn" data-hoc-voice title="Giọng đọc (chọn giọng, luân phiên, đọc nhập vai)" aria-label="Giọng đọc">🔊</button>
             <button class="ui-theme-toggle" data-ui-theme-toggle title="Đổi giao diện sáng / tối" aria-label="Đổi giao diện sáng / tối"></button>
@@ -112,6 +112,7 @@
             </ol>
 
             <!-- Hồ sơ vụ án: mỗi ngày ôn xong mở một manh mối (game.js + case_data.js) -->
+            <div class="card case-box" id="tale-box" hidden></div>
             <div class="card case-box" id="case-box" hidden></div>
 
             <!-- Cài đặt buổi học (gom từ các bước; chỉnh một lần rồi thôi) -->
@@ -161,7 +162,7 @@
                                 <option value="0.4">Vừa (~40% số từ)</option>
                             </select>
                         </label>
-                        <label class="check"><input type="checkbox" id="opt-boss"> ⚔️ Đấu trùm khi ôn <small class="muted">(đúng thì trùm mất máu, sai thì mất tim; không đổi lịch ôn)</small></label>
+                        <label class="check"><input type="checkbox" id="opt-boss"> ⚔️ Đấu trùm khi ôn <small class="muted">(đúng thì trùm mất máu, hạ trùm mở cảnh truyện mới; không đổi lịch ôn)</small></label>
                         <label class="check"><input type="checkbox" id="opt-day-theme"> 📅 Mỗi ngày một kiểu ôn <small class="muted">(T2 nghe · T3 câu · T4 nhớ ngược · T5 phân biệt · T6 chùm từ · T7 truyện · CN trộn)</small></label>
                         <label class="check"><input type="checkbox" id="opt-cluster"> 🌳 Ngày nào cũng ôn theo chùm <small class="muted">(từ có chung chữ đứng liền nhau)</small></label>
                         <label class="check" id="wrap-listen"><input type="checkbox" id="opt-listen"> 🎧 Có câu nghe</label>
@@ -253,6 +254,7 @@
                 <button class="btn btn-ghost" id="btn-quit" title="Kết thúc phiên (Esc)">✕</button>
                 <div class="progress"><i id="prog-bar"></i></div>
                 <span class="prog-text" id="prog-text">0/0</span>
+                <button class="btn btn-sm" id="btn-undo" type="button" title="Hoàn tác thẻ vừa chấm (phím Z)" disabled>↶<span class="undo-txt"> Hoàn tác</span></button>
             </div>
             <div class="boss-bar" id="boss-bar" hidden></div>
             <div class="practice-note" id="practice-note" hidden>🎯 Luyện riêng từ cứng đầu · <b>không thay đổi lịch ôn</b> (chấm “Quên” cũng không sao)</div>
@@ -270,6 +272,7 @@
                     <div class="fc-py" id="fc-py"></div>
                     <div class="fc-hv" id="fc-hv"></div>
                     <div class="fc-vi" id="fc-vi"></div>
+                    <div class="fc-col" id="fc-col" hidden></div>
                     <div class="fc-img" id="fc-img" hidden></div>
                     <div class="fc-wrong" id="fc-wrong" hidden></div>
                     <div class="fc-ex" id="fc-ex"></div>
@@ -331,6 +334,7 @@
     <script src="../shared/dict_vi.js"></script>
     <script src="../shared/lookup.js"></script>
     <script src="case_data.js"></script>
+    <script src="tale_data.js"></script>
     <script src="game.js"></script>
     <script src="hom_nay.js"></script>
 </body>

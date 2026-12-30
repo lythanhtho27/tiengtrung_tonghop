@@ -1,0 +1,166 @@
+{
+ "series": "trum",
+ "title": "被撕掉的日记 · Những trang nhật ký bị xé (Đấu trùm)",
+ "chars_file": "characters_hsk.json",
+ "_note": "Tranh cho hom_nay/tale_data.js; mỗi cảnh một khung, id c01…c24.",
+ "characters": {
+  "nan": "Nan Xing (a slim young clouded leopard with golden-grey fur, dark cloud-shaped spots, a long thick spotted tail and gentle green eyes, standing upright on two legs, wearing a brown short trench coat and a dark green scarf)",
+  "su": "Su Su (a small cream-colored fennec fox with a furry fox face and very large pointed ears, standing upright on two legs, wearing a light blue blouse and a brown leather craft apron)",
+  "mu": "old Mu (an elderly brown beaver with a furry beaver head, two front teeth, grey whiskers and a flat tail, standing upright on two legs, wearing a dark blue cardigan and leaning on a wooden cane)",
+  "lan": "Lan Xin (an elegant old white egret with a feathered egret head, a long yellow beak and a long white neck, standing upright on two legs, wearing a long pale jade-green coat)",
+  "cheng": "Boss Cheng (a tall fat wild boar with a furry boar head, small tusks and dark brown bristly fur, standing upright on two legs, wearing a checkered brown suit)",
+  "lanyoung": "Lan (a young white egret with a feathered egret head, a yellow beak and a long white neck, standing upright on two legs, wearing a long pale green coat dress with sleeves)",
+  "zhou": "Zhou (a young brown beaver boatman with a furry beaver head, standing upright on two legs, wearing a straw hat, a blue vest and brown trousers)"
+ },
+ "places": {
+  "lib": "the warm cozy hall of an old two-storey wooden library, tall bookshelves full of old books, brass lamps",
+  "dock": "an old wooden dock on a calm lake with a small rowing boat, osmanthus trees and hills behind",
+  "town": "an old lakeside town street with wooden houses and red lanterns"
+ },
+ "chapters": {
+  "c01": [
+   {
+    "n": 1,
+    "prompt": "In {@lib}, morning light, {su} holds a big old open diary with torn page edges and looks shocked, her huge ears straight up"
+   }
+  ],
+  "c02": [
+   {
+    "n": 1,
+    "prompt": "In {@lib}, {nan} writes in a small notebook with a pencil, {su} stands opposite him with crossed arms and a doubtful look"
+   }
+  ],
+  "c03": [
+   {
+    "n": 1,
+    "prompt": "Outside a library window, many tiny strange footprints in the muddy flower bed, {nan} crouches with a magnifying glass, {mu} looks out from the window"
+   }
+  ],
+  "c04": [
+   {
+    "n": 1,
+    "prompt": "Spring at {@dock}, {zhou} on the left shyly holds out a small branch of yellow osmanthus flowers to {lanyoung} on the right, an empty rowing boat behind them"
+   }
+  ],
+  "c05": [
+   {
+    "n": 1,
+    "prompt": "In a small workroom at night, {su} and {nan} stand behind a wooden desk and look down at several old yellowed paper sheets lying on the desk under a warm desk lamp"
+   }
+  ],
+  "c06": [
+   {
+    "n": 1,
+    "prompt": "Night, a street lamp behind an old library, {cheng} hugs a big cloth sack against his chest and looks around nervously"
+   }
+  ],
+  "c07": [
+   {
+    "n": 1,
+    "prompt": "In {@lib}, {cheng} shyly opens a big cloth sack full of colorful picture books, {su} smiles warmly"
+   }
+  ],
+  "c08": [
+   {
+    "n": 1,
+    "prompt": "Dark library at night, {nan} and {su} hide behind a bookshelf, each holding a glowing flashlight, his tail is puffed up"
+   }
+  ],
+  "c09": [
+   {
+    "n": 1,
+    "prompt": "Night, {mu} places a small glowing oil lamp on the library window sill, a moonlit lake and a wooden dock outside the window"
+   }
+  ],
+  "c10": [
+   {
+    "n": 1,
+    "prompt": "Autumn evening at {@dock}, a small brown suitcase on the planks, a young white egret in a pale green dress looks at the golden sunset over the lake, yellow osmanthus blossoms falling"
+   }
+  ],
+  "c11": [
+   {
+    "n": 1,
+    "prompt": "In {@lib}, a small open notebook lies on the floor, {su} blushes with drooping ears, {nan} scratches his head in embarrassment"
+   }
+  ],
+  "c12": [
+   {
+    "n": 1,
+    "prompt": "Close view of an old carved wooden library door with a big brass lock, {nan} examines the lock with a magnifying glass, {mu} holds up an old brass key"
+   }
+  ],
+  "c13": [
+   {
+    "n": 1,
+    "prompt": "At a wooden workbench with book repair tools, {su} holds up one long white feather in the lamp light, {nan} looks at it with bright eyes"
+   }
+  ],
+  "c14": [
+   {
+    "n": 1,
+    "prompt": "At the wooden reception desk of a small old inn, a plump calico cat innkeeper in a flowered dress with a furry cat head talks and points to the door, {nan} and {su} listen anxiously"
+   }
+  ],
+  "c15": [
+   {
+    "n": 1,
+    "prompt": "{su} pulls {nan} by the hand, both running over a small stone bridge in {@town} at dusk, an old green bus waits far ahead"
+   }
+  ],
+  "c16": [
+   {
+    "n": 1,
+    "prompt": "At a small bus stop at dusk beside an old green bus, {lan} turns her head back, an old brass key in her hand, golden light"
+   }
+  ],
+  "c17": [
+   {
+    "n": 1,
+    "prompt": "On a wooden bench at a small bus stop in the evening, {lan} holds an old yellowed envelope with a tiny drawing of yellow flowers, {su} sits beside her"
+   }
+  ],
+  "c18": [
+   {
+    "n": 1,
+    "prompt": "Stormy night, a broken wooden bridge over a rushing river, a young brown beaver with a furry beaver head swims and lifts a small wild boar cub out of the water"
+   }
+  ],
+  "c19": [
+   {
+    "n": 1,
+    "prompt": "At a small bus stop in the evening, {lan} looks down sadly with a letter in her hands, {su} wipes her tears, a street lamp glows"
+   }
+  ],
+  "c20": [
+   {
+    "n": 1,
+    "prompt": "Night at a small bus stop with a glowing street lamp, {nan} reads aloud from his small notebook with an amazed face, {lan} in her long buttoned coat with sleeves listens and presses one gloved hand to her chest, an old key on the ground"
+   }
+  ],
+  "c21": [
+   {
+    "n": 1,
+    "prompt": "In {@lib}, {su} gives a small branch of yellow osmanthus flowers to {mu}, he looks at it with tears in his eyes"
+   }
+  ],
+  "c22": [
+   {
+    "n": 1,
+    "prompt": "Moonlit night at {@dock}, {mu} on the left holds out a small branch of yellow flowers to {lan} on the right, who wears her long buttoned coat with sleeves and smiles, silver moonlight on the lake"
+   }
+  ],
+  "c23": [
+   {
+    "n": 1,
+    "prompt": "In {@lib} decorated with paper lanterns, {cheng} reads aloud from a big old book to a tiny wild boar girl in a pink dress sitting on his arm"
+   }
+  ],
+  "c24": [
+   {
+    "n": 1,
+    "prompt": "In {@lib} beside an open window with blooming yellow osmanthus, {su} holds a small notebook and smiles, {nan} stands close to her with a shy smile"
+   }
+  ]
+ }
+}
